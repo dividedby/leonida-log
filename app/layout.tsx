@@ -55,6 +55,8 @@ export default function RootLayout({
       className={`${anton.variable} ${workSans.variable}`}
       data-theme={themeAttribute(progress.theme)}
       data-gate-stamp={gateStamp(progress)}
+      // A saved page gets data-offline in its HTML from the worker (ADR 0013).
+      suppressHydrationWarning
     >
       <body>
         <OfflineBanner />
