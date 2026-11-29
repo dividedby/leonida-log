@@ -5,7 +5,7 @@ import { GateStamp } from "@/components/GateStamp/GateStamp";
 import { NavRow } from "@/components/NavRow/NavRow";
 import { PostcardHeader } from "@/components/PostcardHeader/PostcardHeader";
 import { TabBar } from "@/components/TabBar/TabBar";
-import { collectionsView } from "@/lib/collections";
+import { collectionsView, setsAt100Label } from "@/lib/collections";
 import { moreView } from "@/lib/more";
 import { getCurated, getRepository } from "@/lib/server/data";
 import { requestProgress } from "@/lib/server/request";
@@ -52,11 +52,7 @@ export default function More() {
           href="/more/collections"
           name="Collections"
           badge={0}
-          subtitle={
-            collections.visible > 0
-              ? `${collections.at100} of ${collections.visible} sets at 100%`
-              : undefined
-          }
+          subtitle={setsAt100Label(collections)}
         />
         {view.research.map((section) => (
           <section key={section.title} className={styles.row}>

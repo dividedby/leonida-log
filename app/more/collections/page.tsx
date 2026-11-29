@@ -5,7 +5,7 @@ import { GateStamp } from "@/components/GateStamp/GateStamp";
 import { LockedRow } from "@/components/LockedRow/LockedRow";
 import { PostcardHeader } from "@/components/PostcardHeader/PostcardHeader";
 import { TabBar } from "@/components/TabBar/TabBar";
-import { collectionsView } from "@/lib/collections";
+import { collectionsView, setsAt100Label } from "@/lib/collections";
 import { getCurated, getRepository } from "@/lib/server/data";
 import { requestProgress } from "@/lib/server/request";
 import { setCollectibleCount } from "./actions";
@@ -37,11 +37,7 @@ export default function Collections() {
       <PostcardHeader
         eyebrow="More"
         title="Collections"
-        subtitle={
-          header.visible > 0
-            ? `${header.at100} of ${header.visible} sets at 100%`
-            : undefined
-        }
+        subtitle={setsAt100Label(header)}
       />
       <main className={styles.main}>
         {groups.map((group) => (
