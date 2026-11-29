@@ -88,7 +88,7 @@ function counterRow(
     name: set.name,
     found,
     total: set.total,
-    at100: stored >= target,
+    at100: found >= target,
     completionTarget: set.completion_target ?? null,
     trophy: shownTrophy,
     ticks: {
