@@ -1,7 +1,7 @@
 # 2. Spoiler gating by current mission
 
 Date: 2026-11-25
-Status: Accepted. Extended 2026-11-27 by [ADR 0010](0010-map-by-area.md): areas are gated like missions. Extended 2026-11-29 by [ADR 0012](0012-stats-how-to.md): the Stats how-to is gated like items. Extended 2026-11-29 by [ADR 0014](0014-trophy-list.md): trophies are gated like mission titles, with their linked entries counted on the detail page.
+Status: Accepted. Extended 2026-11-27 by [ADR 0010](0010-map-by-area.md): areas are gated like missions. Extended 2026-11-29 by [ADR 0012](0012-stats-how-to.md): the Stats how-to is gated like items. Extended 2026-11-29 by [ADR 0013](0013-offline-reading.md): a saved page is served offline only while its gate stamp, a digest of the current mission and spoiler mode, is the newest the phone has seen. Extended 2026-11-29 by [ADR 0014](0014-trophy-list.md): trophies are gated like mission titles, with their linked entries counted on the detail page.
 
 ## Context
 
@@ -51,4 +51,4 @@ Checklist, detail and done pages (fourth amendment, 2026-11-27):
 - Every item must carry `visible_after_mission`, the single visibility field; curated data validation fails without it.
 - The onboarding mission picker must itself be spoiler-safe: chapter first (named "Chapter N" until reached), then missions within the chosen chapter listed by number, with a title revealed only for the one the user selects.
 - `lib/gates.ts` returns mission ids and numbers, never titles. Titles come from a separate lookup, so each place a title is shown is a deliberate, reviewable call.
-- Opening later content on purpose (a spoiler mode) is a setting, off by default. Not built in v1: nothing reads `spoilerMode`, and More shows "Spoilers: safe" read-only (2026-11-27).
+- Opening later content on purpose (a spoiler mode) is a setting, off by default. Not built in v1: no screen reads `spoilerMode` for gating, and More shows "Spoilers: safe" read-only (2026-11-27). (2026-11-29: the gate stamp of [ADR 0013](0013-offline-reading.md) is the first reader of `spoilerMode`; it hashes it so a future change wipes saved pages. It gates nothing.)
