@@ -10,14 +10,16 @@ export function CategoryHeader({
   title,
   ...counts
 }: { title: string } & (
-  { done: number; total: number } | { count: number } | Record<never, never>
+  | { done: number; total: number; count?: never }
+  | { count: number; done?: never; total?: never }
+  | { done?: never; total?: never; count?: never }
 )) {
   return (
     <div className={styles.header}>
       <h2 className={styles.title}>{title}</h2>
-      {"count" in counts ? (
+      {counts.count !== undefined ? (
         <span className={styles.count}>{counts.count}</span>
-      ) : "done" in counts ? (
+      ) : counts.done !== undefined ? (
         <span className={styles.count}>
           {formatCount(counts.done, counts.total)}
         </span>
