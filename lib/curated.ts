@@ -55,9 +55,13 @@ const evidenceSchema = z.strictObject({
   note: text.optional(),
 });
 
+export const AREA_KINDS = ["county", "region", "district"] as const;
+
 const areaSchema = z.strictObject({
   slug,
   name: text,
+  /** county > region > district; the parent rules are in parseCurated. */
+  kind: z.enum(AREA_KINDS),
   /** Other names the text rule also treats as naming this area. */
   aliases: z.array(text).optional(),
   visible_after_mission: slug,
@@ -172,7 +176,7 @@ export type Source = z.infer<typeof sourceSchema>;
 export type EvidenceBasis = (typeof EVIDENCE_BASES)[number];
 /** An item as the app sees it: research background (`verified`, `evidence`) removed. */
 export type Item = Omit<RawItem, "verified" | "evidence">;
-/** A map region (or district, with a `parent`); research background (`evidence`) removed. */
+/** A county, map region or district; research background (`evidence`) removed. */
 export type Area = Omit<RawArea, "evidence">;
 export type Category = (typeof CATEGORIES)[number];
 export type MissionKind = (typeof MISSION_KINDS)[number];
@@ -505,18 +509,32 @@ export function parseCurated(raw: CuratedRaw): CuratedData {
     }
   }
   for (const a of areas) {
-    if (a.parent === undefined) continue;
     const where = `areas.yaml: area "${a.slug}"`;
+    if (a.parent === undefined) {
+      if (a.kind === "region") {
+        issues.push(`${where} is a region and needs a parent county`);
+      } else if (a.kind === "district") {
+        issues.push(`${where} is a district and needs a parent`);
+      }
+      continue;
+    }
     const parent = areaBySlug.get(a.parent);
     if (a.parent === a.slug) {
       issues.push(`${where} is its own parent`);
     } else if (parent === undefined) {
       issues.push(`${where} has unknown parent "${a.parent}"`);
-    } else if (parent.parent !== undefined) {
-      issues.push(
-        `${where} has parent "${a.parent}" which has a parent itself (areas nest one level)`,
-      );
     } else {
+      if (a.kind === "county") {
+        issues.push(`${where} is a county and has no parent`);
+      } else if (a.kind === "region" && parent.kind !== "county") {
+        issues.push(
+          `${where} is a region whose parent "${a.parent}" is not a county`,
+        );
+      } else if (a.kind === "district" && parent.kind === "district") {
+        issues.push(
+          `${where} is a district whose parent "${a.parent}" is a district (districts don't nest)`,
+        );
+      }
       const own = areaOrder.get(a.slug);
       const theirs = areaOrder.get(a.parent);
       if (own !== undefined && theirs !== undefined && own < theirs) {

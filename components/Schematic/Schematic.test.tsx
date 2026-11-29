@@ -10,15 +10,15 @@ const real = loadCurated();
 const placed = placedData();
 const none = new Set<string>();
 
-const topLevel = (data: CuratedData) =>
-  data.areas.filter((a) => a.parent === undefined);
+const regionsOf = (data: CuratedData) =>
+  data.areas.filter((a) => a.kind === "region");
 
 const render = (regions: MapRegion[]) =>
   renderToStaticMarkup(<Schematic regions={regions} />);
 
 /** Every region of `data` as reached, with a badge of `index`. */
 const allReached = (data: CuratedData): MapRegion[] =>
-  topLevel(data).map((a, index) => ({
+  regionsOf(data).map((a, index) => ({
     reached: true,
     index,
     name: a.name,
@@ -27,14 +27,14 @@ const allReached = (data: CuratedData): MapRegion[] =>
   }));
 
 const allUnreached = (data: CuratedData): MapRegion[] =>
-  topLevel(data).map((_, index) => ({ reached: false, index }));
+  regionsOf(data).map((_, index) => ({ reached: false, index }));
 
 const count = (markup: string, needle: string) =>
   markup.split(needle).length - 1;
 
 describe("Schematic shapes", () => {
-  it("has one shape per top-level area, in areas.yaml order", () => {
-    expect(SHAPE_SLUGS).toEqual(topLevel(real).map((a) => a.slug));
+  it("has one shape per region, in areas.yaml order", () => {
+    expect(SHAPE_SLUGS).toEqual(regionsOf(real).map((a) => a.slug));
   });
 
   it("draws one link per reached region, in index order, to its sheet", () => {
@@ -42,8 +42,8 @@ describe("Schematic shapes", () => {
     const hrefs = [...markup.matchAll(/<a [^>]*href="([^"]+)"/g)].map(
       (m) => m[1],
     );
-    expect(hrefs).toEqual(topLevel(real).map((a) => `/map/${a.slug}`));
-    for (const area of topLevel(real)) expect(markup).toContain(area.name);
+    expect(hrefs).toEqual(regionsOf(real).map((a) => `/map/${a.slug}`));
+    for (const area of regionsOf(real)) expect(markup).toContain(area.name);
   });
 
   it("makes the Keys chain a single link", () => {
@@ -74,11 +74,11 @@ describe("Schematic hides what is not reached", () => {
     expect(count(markup, "<text")).toBe(0);
     expect(count(markup, "<circle")).toBe(0);
     expect(count(markup, "<title")).toBe(0);
-    expect(count(markup, 'aria-hidden="true"')).toBe(topLevel(real).length);
+    expect(count(markup, 'aria-hidden="true"')).toBe(regionsOf(real).length);
   });
 
   it("carries no area name or slug", () => {
-    for (const area of topLevel(real)) {
+    for (const area of regionsOf(real)) {
       expect(markup).not.toContain(area.name);
       expect(markup).not.toContain(area.slug);
     }
@@ -93,7 +93,7 @@ describe("Schematic on the fixture with later areas", () => {
       expect(count(markup, "<path"), mission.slug).toBe(regions.length);
       for (const region of regions) {
         if (region.reached) continue;
-        const area = topLevel(placed)[region.index];
+        const area = regionsOf(placed)[region.index];
         for (const text of [area.name, area.slug, ...(area.aliases ?? [])]) {
           expect(markup, `${mission.slug}: ${text}`).not.toContain(text);
         }

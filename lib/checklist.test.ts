@@ -569,7 +569,9 @@ describe("itemDetail sources", () => {
   });
 });
 
-describe("itemDetail leaks (real data)", () => {
+// Sweeps every entry at every main mission; under the parallel full suite it
+// can pass the 5s default, so it gets its own timeout.
+describe("itemDetail leaks (real data)", { timeout: 30_000 }, () => {
   const mains = real.missions;
 
   it("exists only for visible items and opened optional missions", () => {

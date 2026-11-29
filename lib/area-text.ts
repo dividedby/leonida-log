@@ -2,8 +2,9 @@ import { normalizeAreaName, type Area, type CuratedData } from "./curated";
 
 /**
  * The area text rule (ADR 0010), used by the curated data tests: curated text
- * must not name an area before the area is visible at the point the text can
- * show. Pure; the app never calls it.
+ * must not name an area of any kind (county, region or district) before the
+ * area is visible at the point the text can show. Pure; the app never calls
+ * it.
  */
 
 /** Global order of the first main mission, where every region is visible. */

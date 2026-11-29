@@ -226,19 +226,65 @@ describe("real curated data", () => {
     expect(leaks).toEqual([]);
   });
 
-  it("has the six regions, all on the open map from the first mission", () => {
-    expect(data.areas.map((a) => a.slug)).toEqual([
-      "vice-city",
-      "leonida-keys",
-      "grassrivers",
-      "port-gellhorn",
-      "ambrosia",
-      "mount-kalaga",
+  const ofKind = (kind: string) => data.areas.filter((a) => a.kind === kind);
+
+  it("has the five counties, with no parent and no aliases", () => {
+    expect(ofKind("county").map((a) => [a.slug, a.name])).toEqual([
+      ["kelly-county", "Kelly County"],
+      ["vice-dale-county", "Vice-Dale County"],
+      ["mariana-county", "Mariana County"],
+      ["lummox-county", "Lummox County"],
+      ["leonard-county", "Leonard County"],
     ]);
+    for (const county of ofKind("county")) {
+      expect(county).not.toHaveProperty("parent");
+      expect(county).not.toHaveProperty("aliases");
+    }
+  });
+
+  it("has the six regions in map order, each under its county", () => {
+    expect(ofKind("region").map((a) => [a.slug, a.parent])).toEqual([
+      ["vice-city", "vice-dale-county"],
+      ["leonida-keys", "mariana-county"],
+      ["grassrivers", "mariana-county"],
+      ["port-gellhorn", "kelly-county"],
+      ["ambrosia", "kelly-county"],
+      ["mount-kalaga", "lummox-county"],
+    ]);
+  });
+
+  it("has the eleven districts, each under its listed parent", () => {
+    expect(ofKind("district").map((a) => [a.slug, a.parent])).toEqual([
+      ["bayside", "vice-city"],
+      ["la-perle", "vice-city"],
+      ["salton", "vice-city"],
+      ["stockyard", "vice-city"],
+      ["rockridge", "vice-city"],
+      ["little-cuba", "vice-city"],
+      ["downtown-vice-city", "vice-city"],
+      ["vice-beach", "vice-city"],
+      ["capri", "mariana-county"],
+      ["millport", "lummox-county"],
+      ["hamlet", "vice-dale-county"],
+    ]);
+  });
+
+  // Until the county and district sheets (v3 steps 4 and 5), a placed entry's
+  // Area link and row tag must not point at a slug that has no sheet.
+  it("places every entry in a region, none on a county or district yet", () => {
+    const regions = new Set(ofKind("region").map((a) => a.slug));
+    const placed = [...data.items, ...data.optionalMissions]
+      .map((e) => e.area)
+      .filter((a): a is string => a !== undefined);
+    expect(placed.length).toBeGreaterThan(0);
+    for (const area of placed) expect(regions.has(area), area).toBe(true);
+  });
+
+  it("has every area on the open map from the first mission", () => {
+    expect(data.areas).toHaveLength(22);
     expect(data.areas.map((a) => a.visible_after_mission)).toEqual(
       data.areas.map(() => data.missions[0].slug),
     );
-    expect(data.areas.filter((a) => a.parent !== undefined)).toEqual([]);
   });
 
   // ADR 0010 (updated 2026-11-27): no curated text the app can render names an
