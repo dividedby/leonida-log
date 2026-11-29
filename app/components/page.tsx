@@ -11,6 +11,7 @@ import { PrimaryButton } from "@/components/PrimaryButton/PrimaryButton";
 import { ProgressBar } from "@/components/ProgressBar/ProgressBar";
 import { DistrictMap } from "@/components/Schematic/DistrictMap";
 import { Schematic } from "@/components/Schematic/Schematic";
+import { SearchField } from "@/components/SearchField/SearchField";
 import { StatRing } from "@/components/StatRing/StatRing";
 import { StatStrip } from "@/components/StatStrip/StatStrip";
 import { StatRule } from "@/components/StatRule/StatRule";
@@ -345,6 +346,11 @@ function Column({ theme }: { theme: "light" | "dark" }) {
         <CategoryHeader title="Districts" count={2} />
         <NavRow href="/map/stockyard" name="Stockyard" badge={3} />
         <NavRow href="/map/vice-beach" name="Vice Beach" badge={0} />
+      </Specimen>
+
+      <Specimen name="SearchField">
+        <SearchField />
+        <SearchField q="keys" />
       </Specimen>
 
       <Specimen name="Chip">

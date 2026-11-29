@@ -1,0 +1,234 @@
+import { CATEGORIES, type CuratedData } from "../curated";
+import { isAreaVisible, isTickable, isVisible } from "../gates";
+
+/**
+ * The reference data set of the no-oracle tests (ADR 0015): the same data with
+ * no hidden text at all. Hidden items, unopened optional missions and unreached
+ * areas are removed. Later main missions and unreached chapters stay as
+ * structure (slug, order, chapter, chapterOrder, missionCount) because the
+ * countdown and "Soon lost" chips on visible rows are computed from them, but
+ * their titles are replaced, so no code path can read a hidden title from the
+ * reference. Gates after the next one keep their mission and order, but their
+ * `lost` entries and sources are replaced too: only the next gate's list is ever
+ * shown. The slugs of later missions and unreached chapters are renamed too
+ * (`mission-12`, `chapter-3`), everywhere they appear, because the real slugs
+ * are the titles in kebab case. Trophies and training, which search does not
+ * read, are emptied.
+ * Written against orders directly, not the gates it checks.
+ *
+ * Keep this a redaction and not a filter: a page that reads a later mission's
+ * title behaves the same on the full data and on a filtered copy, so only the
+ * replaced titles let the comparison see it.
+ */
+export function withoutHidden(data: CuratedData, current: string): CuratedData {
+  const order = new Map(data.missions.map((m) => [m.slug, m.order]));
+  const at = order.get(current)!;
+  const reached = (mission: string) => order.get(mission)! <= at;
+  const chapterSlug = data.missions.find((m) => m.slug === current)!.chapter;
+  const chapterAt = data.chapters.find((c) => c.slug === chapterSlug)!.order;
+  const nextAt = laterGateFrom(data, at);
+  const renamed = new Map<string, string>([
+    ...data.missions
+      .filter((m) => m.order > at)
+      .map((m): [string, string] => [m.slug, `mission-${m.order}`]),
+    ...data.chapters
+      .filter((c) => c.order > chapterAt)
+      .map((c): [string, string] => [c.slug, `chapter-${c.order}`]),
+  ]);
+  const r = (slug: string) => renamed.get(slug) ?? slug;
+  const rOpt = (slug: string | undefined) =>
+    slug === undefined ? undefined : r(slug);
+  return {
+    ...data,
+    missions: data.missions.map((m) =>
+      m.order <= at
+        ? m
+        : {
+            ...m,
+            slug: r(m.slug),
+            chapter: r(m.chapter),
+            title: `Mission ${m.order}`,
+          },
+    ),
+    chapters: data.chapters.map((c) =>
+      c.order <= chapterAt
+        ? c
+        : { ...c, slug: r(c.slug), title: `Chapter ${c.order}` },
+    ),
+    items: data.items
+      .filter((i) => reached(i.visible_after_mission))
+      .map((i) => ({
+        ...i,
+        before_gate: r(i.before_gate),
+        lost_at_mission: rOpt(i.lost_at_mission),
+      })),
+    optionalMissions: data.optionalMissions
+      .filter((o) => o.opensOrder <= at)
+      .map((o) => ({
+        ...o,
+        chapter: r(o.chapter),
+        opensAnchor: r(o.opensAnchor),
+        closesAt: r(o.closesAt),
+      })),
+    areas: data.areas.filter((a) => reached(a.visible_after_mission)),
+    gates: data.gates.map((g) =>
+      g.order <= nextAt
+        ? { ...g, mission: r(g.mission) }
+        : {
+            ...g,
+            mission: r(g.mission),
+            lost: g.lost.map((_, i) => `Lost ${g.order}.${i + 1}`),
+            sources: g.sources.map((s, i) => ({
+              ...s,
+              url: `https://example.invalid/gate-${g.order}-${i + 1}`,
+              title: `Source ${g.order}.${i + 1}`,
+            })),
+          },
+    ),
+    trophies: [],
+    training: { rules: [], places: [], challenges: [] },
+  };
+}
+
+/** Order of the next gate (the first at or after `at`), or Infinity after the last. */
+function laterGateFrom(data: CuratedData, at: number): number {
+  return data.gates.find((g) => g.order >= at)?.order ?? Infinity;
+}
+
+/** A slug as typed both ways: `moses-car-sales` and `moses car sales`. */
+const forms = (slug: string) => [slug, slug.replace(/-/g, " ")];
+
+const NONSENSE = ["qzxjv", "zzzz zzzz", "xyzzy plugh"];
+const COMMON = ["the", "car", "a", "e", "to do", "o"];
+
+/** Every query ADR 0015 lists for one current mission, plus the hidden text's own words. */
+export function leakQueries(data: CuratedData, current: string): string[] {
+  const at = data.missions.find((m) => m.slug === current)!.order;
+  const chapterSlug = data.missions.find((m) => m.slug === current)!.chapter;
+  const chapterAt = data.chapters.find((c) => c.slug === chapterSlug)!.order;
+  const hiddenItems = data.items.filter(
+    (i) =>
+      data.missions.find((m) => m.slug === i.visible_after_mission)!.order > at,
+  );
+  const hiddenOptionals = data.optionalMissions.filter(
+    (o) => o.opensOrder > at,
+  );
+  const hiddenAreas = data.areas.filter(
+    (a) =>
+      data.missions.find((m) => m.slug === a.visible_after_mission)!.order > at,
+  );
+  const later = data.missions.filter((m) => m.order > at);
+  const isLater = (mission: string) =>
+    data.missions.find((m) => m.slug === mission)!.order > at;
+  const unreached = data.chapters.filter((c) => c.order > chapterAt);
+  return [
+    // Ids and slugs are kebab-case names that can differ from the titles, so
+    // each is probed hyphenated and spaced.
+    ...hiddenItems.flatMap((i) => [
+      i.title,
+      i.how_to,
+      i.location ?? "",
+      ...forms(i.id),
+      ...i.sources.map((src) => src.title),
+    ]),
+    ...hiddenOptionals.flatMap((o) => [
+      o.title,
+      o.note ?? "",
+      ...forms(o.slug),
+      ...o.sources.map((src) => src.title),
+    ]),
+    ...hiddenAreas.flatMap((a) => [
+      a.name,
+      ...(a.aliases ?? []),
+      ...forms(a.slug),
+    ]),
+    ...later.flatMap((m) => [m.title, ...forms(m.slug)]),
+    ...unreached.flatMap((c) => [c.title, ...forms(c.slug)]),
+    ...data.gates
+      .filter((g) => g.order > laterGateFrom(data, at))
+      .flatMap((g) => [...g.lost, ...g.sources.map((s) => s.title)]),
+    // Search reads none of these, so a page that did would show on a query for
+    // one: the reference holds none of them.
+    ...data.trophies
+      .filter((t) => isLater(t.visible_after_mission))
+      .flatMap((t) => [t.name, ...forms(t.id)]),
+    ...data.training.places
+      .filter((p) => isLater(p.visible_after_mission))
+      .flatMap((p) => [p.name, ...forms(p.id)]),
+    ...data.training.challenges
+      .filter((c) => isLater(c.visible_after_mission))
+      .flatMap((c) => [c.title, ...forms(c.id)]),
+    ...NONSENSE,
+    ...COMMON,
+  ].filter((q) => q.trim() !== "");
+}
+
+/** Ids from a mix of hidden and visible entries, as ticks left from an earlier position. */
+export function mixedChecked(data: CuratedData): Set<string> {
+  const ids = [
+    ...data.items.map((i) => i.id),
+    ...data.optionalMissions.map((o) => o.slug),
+  ];
+  return new Set(ids.filter((_, index) => index % 3 !== 1));
+}
+
+/**
+ * The titles and names a page must not carry at `mission`, as [kind, text]
+ * pairs: later missions, hidden items, unopened optional missions, unreached
+ * areas (name and aliases) and unreached chapters. Unlike `withoutHidden`, this
+ * reads the app's own gates: a page that shows banned text the gates hide is a
+ * leak, whatever the reference says.
+ */
+export function bannedAt(
+  data: CuratedData,
+  mission: string,
+): [kind: string, text: string][] {
+  const current = data.missions.find((m) => m.slug === mission)!;
+  const chapterAt = data.chapters.find(
+    (c) => c.slug === current.chapter,
+  )!.order;
+  return [
+    ...data.missions
+      .filter((m) => m.order > current.order)
+      .map((m): [string, string] => ["mission", m.title]),
+    ...data.items
+      .filter((i) => !isVisible(data, i, mission))
+      .map((i): [string, string] => ["item", i.title]),
+    ...data.optionalMissions
+      .filter((o) => !isTickable(data, o.slug, mission))
+      .map((o): [string, string] => ["optional", o.title]),
+    ...data.areas
+      .filter((a) => !isAreaVisible(data, a, mission))
+      .flatMap((a) =>
+        [a.name, ...(a.aliases ?? [])].map((n): [string, string] => [
+          "area",
+          n,
+        ]),
+      ),
+    ...data.chapters
+      .filter((c) => c.order > chapterAt)
+      .map((c): [string, string] => ["chapter", c.title]),
+  ];
+}
+
+/**
+ * The text a page may carry at `mission`, from the gates alone and not from
+ * `searchView`: visible items' title, how-to and location, opened optional
+ * missions, reached areas and their aliases, and the fixed headings. A banned
+ * string inside one of these is visible, not a leak.
+ */
+export function visibleTextAt(data: CuratedData, mission: string): string[] {
+  return [
+    ...data.items
+      .filter((i) => isVisible(data, i, mission))
+      .flatMap((i) => [i.title, i.how_to, i.location ?? ""]),
+    ...data.optionalMissions
+      .filter((o) => isTickable(data, o.slug, mission))
+      .map((o) => o.title),
+    ...data.areas
+      .filter((a) => isAreaVisible(data, a, mission))
+      .flatMap((a) => [a.name, ...(a.aliases ?? [])]),
+    ...CATEGORIES,
+    "Optional missions",
+  ].filter((s) => s !== "");
+}

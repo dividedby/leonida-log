@@ -58,6 +58,7 @@ const { default: More } = await import("./more/page");
 const { default: Trophies } = await import("./more/trophies/page");
 const { default: TrophyDetail } = await import("./more/trophies/[id]/page");
 const { default: Onboarding } = await import("./onboarding/page");
+const { default: Search } = await import("./search/page");
 const { default: Stats } = await import("./stats/page");
 const { default: Components } = await import("./components/page");
 
@@ -97,6 +98,11 @@ const pages: [string, string, () => unknown][] = [
     "app/onboarding/page.tsx",
     "/onboarding",
     () => Onboarding({ searchParams: Promise.resolve({}) }),
+  ],
+  [
+    "app/search/page.tsx",
+    "/search?q=keys",
+    () => Search({ searchParams: Promise.resolve({ q: "keys" }) }),
   ],
   ["app/stats/page.tsx", "/stats", () => Stats()],
   ["app/components/page.tsx", "/components", () => Components()],

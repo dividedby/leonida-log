@@ -2,6 +2,7 @@ import { redirect } from "next/navigation";
 import { GateStamp } from "@/components/GateStamp/GateStamp";
 import { PostcardHeader } from "@/components/PostcardHeader/PostcardHeader";
 import { Schematic } from "@/components/Schematic/Schematic";
+import { SearchField } from "@/components/SearchField/SearchField";
 import { TabBar } from "@/components/TabBar/TabBar";
 import { mapView } from "@/lib/map";
 import { getCurated, getRepository } from "@/lib/server/data";
@@ -25,9 +26,10 @@ export default function MapScreen() {
       <PostcardHeader
         eyebrow={view.header.eyebrow}
         title={view.header.title}
-        subtitle="Tap a region or a county"
+        subtitle="Tap an area, or search"
       />
       <main className={styles.main}>
+        <SearchField />
         <Schematic counties={view.counties} regions={view.regions} />
         {view.anywhere ? <SectionRows section={view.anywhere} /> : null}
       </main>

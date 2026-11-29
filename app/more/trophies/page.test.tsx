@@ -2,6 +2,7 @@ import { renderToStaticMarkup } from "react-dom/server";
 import { beforeEach, describe, expect, it, vi } from "vitest";
 import { loadCurated } from "@/lib/curated-load";
 import { isAreaVisible, isTrophyVisible, nextGate } from "@/lib/gates";
+import { thrownDigest } from "@/lib/test-fixtures/next";
 import { trophiesView } from "@/lib/trophies";
 
 const state = vi.hoisted(() => ({
@@ -35,15 +36,6 @@ const escaped = (text: string) =>
     .replaceAll(">", "&gt;")
     .replaceAll('"', "&quot;")
     .replaceAll("'", "&#x27;");
-
-async function thrownDigest(run: () => unknown): Promise<string> {
-  try {
-    await run();
-  } catch (error) {
-    return String((error as { digest?: string }).digest);
-  }
-  throw new Error("did not throw");
-}
 
 /** One labelled section's markup. Sections don't nest. */
 const section = (markup: string, title: string) => {

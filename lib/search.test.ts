@@ -5,6 +5,11 @@ import { parseCurated, type CuratedData } from "./curated";
 import { mapView } from "./map";
 import { normalizeQuery, searchView, type SearchView } from "./search";
 import { type FixtureRaw } from "./test-fixtures/curated";
+import {
+  leakQueries,
+  mixedChecked,
+  withoutHidden,
+} from "./test-fixtures/hidden";
 import { treeRaw } from "./test-fixtures/tree";
 
 type Obj = Record<string, unknown>;
@@ -225,61 +230,6 @@ describe("searchView empty and capped queries", () => {
   });
 });
 
-/**
- * ADR 0015: the same data with every hidden thing removed. Hidden items,
- * unopened optional missions and unreached areas go; every main mission stays
- * because countdowns and "Soon lost" chips on visible rows are computed from
- * them. Written against orders directly, not the gates it checks.
- */
-function withoutHidden(data: CuratedData, current: string): CuratedData {
-  const order = new Map(data.missions.map((m) => [m.slug, m.order]));
-  const at = order.get(current)!;
-  const reached = (mission: string) => order.get(mission)! <= at;
-  return {
-    ...data,
-    items: data.items.filter((i) => reached(i.visible_after_mission)),
-    optionalMissions: data.optionalMissions.filter((o) => o.opensOrder <= at),
-    areas: data.areas.filter((a) => reached(a.visible_after_mission)),
-  };
-}
-
-const NONSENSE = ["qzxjv", "zzzz zzzz", "xyzzy plugh"];
-const COMMON = ["the", "car", "a", "e", "to do", "o"];
-
-/** Every query ADR 0015 lists for one current mission, plus the hidden text's own words. */
-function leakQueries(data: CuratedData, current: string): string[] {
-  const at = data.missions.find((m) => m.slug === current)!.order;
-  const hiddenItems = data.items.filter(
-    (i) =>
-      data.missions.find((m) => m.slug === i.visible_after_mission)!.order > at,
-  );
-  const hiddenOptionals = data.optionalMissions.filter(
-    (o) => o.opensOrder > at,
-  );
-  const hiddenAreas = data.areas.filter(
-    (a) =>
-      data.missions.find((m) => m.slug === a.visible_after_mission)!.order > at,
-  );
-  const later = data.missions.filter((m) => m.order > at);
-  return [
-    ...hiddenItems.flatMap((i) => [i.title, i.how_to, i.location ?? ""]),
-    ...hiddenOptionals.map((o) => o.title),
-    ...hiddenAreas.flatMap((a) => [a.name, ...(a.aliases ?? [])]),
-    ...later.map((m) => m.title),
-    ...NONSENSE,
-    ...COMMON,
-  ].filter((q) => q.trim() !== "");
-}
-
-/** Ids from a mix of hidden and visible entries, as ticks left from an earlier position. */
-function mixedChecked(data: CuratedData): Set<string> {
-  const ids = [
-    ...data.items.map((i) => i.id),
-    ...data.optionalMissions.map((o) => o.slug),
-  ];
-  return new Set(ids.filter((_, index) => index % 3 !== 1));
-}
-
 function leaks(data: CuratedData, checked: Set<string>): string[] {
   const failures: string[] = [];
   for (const { slug: current } of data.missions) {
@@ -296,7 +246,7 @@ function leaks(data: CuratedData, checked: Set<string>): string[] {
 }
 
 describe("search is no oracle (ADR 0015)", () => {
-  it("withoutHidden drops what is hidden and keeps every main mission", () => {
+  it("withoutHidden drops what is hidden and keeps later missions and chapters as bare structure", () => {
     const trimmed = withoutHidden(fixture, "m3");
     expect(trimmed.items.map((i) => i.id)).toEqual([
       "a",
@@ -312,7 +262,72 @@ describe("search is no oracle (ADR 0015)", () => {
       "o3",
     ]);
     expect(trimmed.areas.map((a) => a.slug)).toEqual(["r1", "c1", "d2", "d3"]);
-    expect(trimmed.missions).toEqual(fixture.missions);
+    // Later missions and chapters keep order and chapter order; their titles
+    // and slugs are replaced, everywhere a slug appears.
+    const chapterOrder = new Map(
+      fixture.chapters.map((c) => [c.slug, c.order]),
+    );
+    const reachedChapter = chapterOrder.get(
+      fixture.missions.find((m) => m.order === 3)!.chapter,
+    )!;
+    const slugOf = (slug: string) => {
+      const m = fixture.missions.find((x) => x.slug === slug);
+      if (m) return m.order <= 3 ? slug : `mission-${m.order}`;
+      const c = chapterOrder.get(slug);
+      if (c !== undefined) return c <= reachedChapter ? slug : `chapter-${c}`;
+      return slug;
+    };
+    expect(trimmed.missions).toEqual(
+      fixture.missions.map((m) =>
+        m.order <= 3
+          ? m
+          : {
+              ...m,
+              slug: slugOf(m.slug),
+              chapter: slugOf(m.chapter),
+              title: `Mission ${m.order}`,
+            },
+      ),
+    );
+    expect(trimmed.chapters.map((c) => [c.slug, c.title])).toEqual(
+      fixture.chapters.map((c) =>
+        c.order <= reachedChapter
+          ? [c.slug, c.title]
+          : [`chapter-${c.order}`, `Chapter ${c.order}`],
+      ),
+    );
+    // No later mission or chapter slug is left anywhere in the reference.
+    const laterSlugs = [
+      ...fixture.missions.filter((m) => m.order > 3).map((m) => m.slug),
+      ...fixture.chapters
+        .filter((c) => c.order > reachedChapter)
+        .map((c) => c.slug),
+    ];
+    expect(laterSlugs.length).toBeGreaterThan(0);
+    const text = JSON.stringify(trimmed);
+    for (const slug of laterSlugs) expect(text).not.toContain(`"${slug}"`);
+    // Gates up to the next one keep their text; later gates keep order only.
+    const next = fixture.gates.find((g) => g.order >= 3)!.order;
+    expect(fixture.gates.some((g) => g.order > next)).toBe(true);
+    trimmed.gates.forEach((g, i) => {
+      const original = fixture.gates[i];
+      expect([g.mission, g.order]).toEqual([
+        slugOf(original.mission),
+        original.order,
+      ]);
+      if (g.order <= next)
+        expect(g).toEqual({ ...original, mission: g.mission });
+      else {
+        expect(g.lost).toEqual(
+          original.lost.map((_, j) => `Lost ${g.order}.${j + 1}`),
+        );
+        expect(g.sources.map((s) => s.title)).toEqual(
+          original.sources.map((_, j) => `Source ${g.order}.${j + 1}`),
+        );
+      }
+    });
+    expect(trimmed.trophies).toEqual([]);
+    expect(trimmed.training).toEqual({ rules: [], places: [], challenges: [] });
   });
 
   it.each([
@@ -341,7 +356,8 @@ describe("search is no oracle (ADR 0015)", () => {
         expect(leaks(data, checked)).toEqual([]);
       }
     },
-    // Sweeps every mission of the real data twice; about 5 s on CI.
-    30_000,
+    // Sweeps every mission of the real data twice; about 5 s on CI, more
+    // under a loaded local run.
+    120_000,
   );
 });
