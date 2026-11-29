@@ -20,7 +20,7 @@ Item text rule (amended 2026-11-26):
 
 - An item's text (`title`, `how_to`, `location`) may not name any mission after the item's own `visible_after_mission`, except the title of the gate the item belongs to. This replaces the earlier looser check (no mission after the gate).
 - Earlier cutoffs (a mission that closes an optional job before the gate) are carried only by `lost_at_mission`, never by name in text. The app shows "Closes in N missions" and "Do this before your next story mission" from `lost_at_mission`.
-- Honest Abe, Pay Abe's Fee and Unfinished Business are off-list objective titles and stay banned in all item text. "Pay Abe's Fee" is used by both a Chapter 4 ($75,000) and a Chapter 5 ($150,000) BuckMe step.
+- Honest Abe, Pay Abe's Fee and Unfinished Business are off-list objective titles and stay banned in all item text. "Pay Abe's Fee" is used by both a Chapter 4 ($75,000) and a Chapter 5 ($150,000) BuckMe step (amended 2026-11-29).
 - Item titles (amended 2026-11-28): no renderable curated text names an item's title before that item is visible. The text is matched whole-word and case-insensitively (the same normalisation as the area rule), at the earliest mission it can show: item `title`, `how_to` and `location` at the item's `visible_after_mission`, optional `title` and `note` at the opens-after anchor, chapter names at the chapter's first mission, and main mission titles and gate `lost` entries at the first mission. An item may name itself. Item titles must be unique and at least 3 words or 8 characters, so the match can't hit unrelated text. Enforced by `lib/item-text.ts` (tested in `lib/item-text.test.ts`) through `lib/curated.data.test.ts`.
 - Enforced by `lib/curated.data.test.ts`.
 
