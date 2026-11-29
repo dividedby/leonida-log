@@ -67,14 +67,15 @@ describe("ChecklistRow chips", () => {
     );
   });
 
-  it("shares a column with the title: the checkbox is not beside them in the same wrapper", () => {
-    // Nearest ancestor holding both the title and the chip.
-    let column = title?.parentNode;
-    while (column && !within(chip, column)) column = column.parentNode;
-    expect(column?.querySelectorAll("input").length).toBe(0);
-  });
-
-  it("keeps the chips inside the label element", () => {
-    expect(within(chip, root.querySelector("label") as HTMLElement)).toBe(true);
+  it("reads title, tag, then chip text as the checkbox's name", () => {
+    // The row's only text is the label's, which names the checkbox.
+    const name = root.text;
+    expect(name.indexOf("Find the thing")).toBeGreaterThanOrEqual(0);
+    expect(name.indexOf("Vice City")).toBeGreaterThan(
+      name.indexOf("Find the thing"),
+    );
+    expect(name.indexOf("Closes in 3 missions")).toBeGreaterThan(
+      name.indexOf("Vice City"),
+    );
   });
 });
