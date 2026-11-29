@@ -256,7 +256,7 @@ describe("real curated data", () => {
     ]);
   });
 
-  it("has the eleven districts, each under its listed parent", () => {
+  it("has the sixteen districts, each under its listed parent", () => {
     expect(ofKind("district").map((a) => [a.slug, a.parent])).toEqual([
       ["bayside", "vice-city"],
       ["la-perle", "vice-city"],
@@ -269,22 +269,16 @@ describe("real curated data", () => {
       ["capri", "mariana-county"],
       ["millport", "lummox-county"],
       ["hamlet", "vice-dale-county"],
+      ["key-lento", "leonida-keys"],
+      ["watson-bay", "grassrivers"],
+      ["grayson", "lummox-county"],
+      ["belville", "leonard-county"],
+      ["emerald-springs", "kelly-county"],
     ]);
   });
 
-  // Until the county and district sheets (v3 steps 4 and 5), a placed entry's
-  // Area link and row tag must not point at a slug that has no sheet.
-  it("places every entry in a region, none on a county or district yet", () => {
-    const regions = new Set(ofKind("region").map((a) => a.slug));
-    const placed = [...data.items, ...data.optionalMissions]
-      .map((e) => e.area)
-      .filter((a): a is string => a !== undefined);
-    expect(placed.length).toBeGreaterThan(0);
-    for (const area of placed) expect(regions.has(area), area).toBe(true);
-  });
-
   it("has every area on the open map from the first mission", () => {
-    expect(data.areas).toHaveLength(22);
+    expect(data.areas).toHaveLength(27);
     expect(data.areas.map((a) => a.visible_after_mission)).toEqual(
       data.areas.map(() => data.missions[0].slug),
     );

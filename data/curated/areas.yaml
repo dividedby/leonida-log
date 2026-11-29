@@ -321,3 +321,78 @@ areas:
       - url: https://gta.wiki/w/Vice-Dale_County
         title: "gta.wiki: Vice-Dale County"
         accessed: "2026-11-28"
+  - slug: key-lento
+    name: Key Lento
+    kind: district
+    parent: leonida-keys
+    visible_after_mission: prologue
+    evidence:
+      basis: best-guess
+      note: gta.wiki puts Key Lento on the island of the same name in the Leonida Keys region of Mariana County. A town inside a region, so a district of the Keys. Owner ruling 2026-11-29 (plan v3 step 6).
+    sources:
+      - url: https://gta.wiki/w/Key_Lento
+        title: "gta.wiki: Key Lento"
+        accessed: "2026-11-29"
+      - url: https://gta.wiki/w/Mariana_County
+        title: "gta.wiki: Mariana County"
+        accessed: "2026-11-28"
+  - slug: watson-bay
+    name: Watson Bay
+    kind: district
+    parent: grassrivers
+    visible_after_mission: prologue
+    evidence:
+      basis: best-guess
+      note: gta.wiki's Watson Bay page puts it in the Grassrivers region of Mariana County; another page lists it among Mariana's towns without a region. Owner ruling 2026-11-29 (plan v3 step 6) - Grassrivers.
+    sources:
+      - url: https://gta.wiki/w/Watson_Bay
+        title: "gta.wiki: Watson Bay"
+        accessed: "2026-11-29"
+      - url: https://gta.wiki/w/Mariana_County
+        title: "gta.wiki: Mariana County"
+        accessed: "2026-11-28"
+  - slug: grayson
+    name: Grayson
+    kind: district
+    parent: lummox-county
+    visible_after_mission: prologue
+    evidence:
+      basis: best-guess
+      note: gta.wiki calls Grayson a town in Lummox County, in no region. Placed directly under its county, like Millport.
+    sources:
+      - url: https://gta.wiki/w/Grayson
+        title: "gta.wiki: Grayson"
+        accessed: "2026-11-29"
+      - url: https://gta.wiki/w/Lummox_County
+        title: "gta.wiki: Lummox County"
+        accessed: "2026-11-28"
+  - slug: belville
+    name: Belville
+    kind: district
+    parent: leonard-county
+    visible_after_mission: prologue
+    evidence:
+      basis: best-guess
+      note: gta.wiki calls Belville a city in Leonard County, which has no region. Placed directly under its county.
+    sources:
+      - url: https://gta.wiki/w/Belville
+        title: "gta.wiki: Belville"
+        accessed: "2026-11-29"
+      - url: https://gta.wiki/w/Leonard_County
+        title: "gta.wiki: Leonard County"
+        accessed: "2026-11-28"
+  - slug: emerald-springs
+    name: Emerald Springs
+    kind: district
+    parent: kelly-county
+    visible_after_mission: prologue
+    evidence:
+      basis: best-guess
+      note: gta.wiki calls Emerald Springs a town in Kelly County and puts it in neither Port Gellhorn nor Ambrosia. Placed directly under its county.
+    sources:
+      - url: https://gta.wiki/w/Emerald_Springs
+        title: "gta.wiki: Emerald Springs"
+        accessed: "2026-11-29"
+      - url: https://gta.wiki/w/Kelly_County
+        title: "gta.wiki: Kelly County"
+        accessed: "2026-11-28"
