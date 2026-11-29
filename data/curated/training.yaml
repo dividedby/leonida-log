@@ -499,7 +499,7 @@ challenges:
         accessed: "2026-11-29"
   - id: tequesta-swim
     title: Tequesta Swim
-    requirement: Swim from Tequesta Retreat to Starfish Island within a 15-minute limit.
+    requirement: Start at Tequesta Retreat and swim out to Starfish Island, taking 15 minutes at most.
     visible_after_mission: prologue
     area: vice-city
     evidence:
