@@ -32,3 +32,7 @@ Until now an entry needed two independent sources, one explicit non-AI source, o
 - Some values will be wrong in the safe direction: a few items close earlier than they really do, or show later than they could. Weekly research narrows them.
 - The Research chip and the orange "needs research" meaning are gone. Orange stays the sun disc colour.
 - Candidates (ADR 0003) are still never rendered raw. A candidate shows only after review promotes it to curated, now without a flag.
+
+## Note (2026-11-28): VI Field Guide counts as an explicit source until proven otherwise
+
+One VI Field Guide fact can carry a curated value on its own, as `explicit-source`, and its evidence note says "VI Field Guide only". If a named A source or first-hand play shows a fact that rests on it alone to be wrong, it drops to tier B and every entry that rests on it alone is re-checked. The rule and the first tests are in docs/sources.md ("VI Field Guide").

@@ -12,6 +12,7 @@ import { ign } from "./ign";
 import { keengamer } from "./keengamer";
 import { powerpyx } from "./powerpyx";
 import { vandal } from "./vandal";
+import { vifieldguide } from "./vifieldguide";
 
 function discover(
   mod: SourceModule,
@@ -50,8 +51,9 @@ const index = (...entries: [string, string?][]) =>
     .join("")}</sitemapindex>`;
 
 describe("registry", () => {
-  it("lists the eight sources in rank order, all enabled, with unique ids", () => {
+  it("lists the nine sources in rank order, all enabled, with unique ids", () => {
     expect(SOURCES.map((s) => s.id)).toEqual([
+      "vifieldguide",
       "powerpyx",
       "gtabase",
       "ign",
@@ -355,5 +357,60 @@ describe("vandal", () => {
     ]);
     expect(result[0].body).toContain("Guía inventada");
     expect(result[1].body).toBeUndefined();
+  });
+});
+
+describe("vifieldguide", () => {
+  const SITEMAP = "https://vifieldguide.com/sitemap.xml";
+  const html = readFileSync(
+    new URL("../__fixtures__/vifieldguide-page.html", import.meta.url),
+    "utf8",
+  );
+
+  it("returns every sitemap URL with its lastmod, unfiltered", async () => {
+    const { refs } = discover(vifieldguide, {
+      [SITEMAP]: {
+        body: urlset(
+          ["https://vifieldguide.com/", "2026-11-26"],
+          ["https://vifieldguide.com/missions/made-up", "2026-11-20"],
+          ["https://vifieldguide.com/about"],
+        ),
+      },
+    });
+    expect(await refs).toEqual([
+      {
+        url: "https://vifieldguide.com/",
+        remoteModified: "2026-11-26T00:00:00.000Z",
+      },
+      {
+        url: "https://vifieldguide.com/missions/made-up",
+        remoteModified: "2026-11-20T00:00:00.000Z",
+      },
+      { url: "https://vifieldguide.com/about", remoteModified: undefined },
+    ]);
+  });
+
+  it("keeps the guide and spoiler text and drops the stamp and report link inside main", () => {
+    const ex = vifieldguide.extract!(html, "https://vifieldguide.com/m");
+    expect(ex.text).toBe(
+      [
+        "# Made Up Mission Guide",
+        "Meet the contact at the made-up pier after the previous mission.",
+        "## Steps",
+        "- Drive to the made-up pier.",
+        "- Speak to the contact.",
+        "- Follow the marker to the warehouse.",
+        "The contact turns out to be working for the made-up rival.",
+      ].join("\n"),
+    );
+    expect(ex.remoteModified).toBe("2026-11-20T00:00:00.000Z");
+  });
+
+  it("gives the same hash when only the stamp's 'Last updated' date changes", () => {
+    const bumped = html.replace(/20\s+Nov\s+2026/, "27 Nov 2026");
+    expect(bumped).not.toBe(html);
+    expect(vifieldguide.extract!(bumped, "u").hash).toBe(
+      vifieldguide.extract!(html, "u").hash,
+    );
   });
 });
