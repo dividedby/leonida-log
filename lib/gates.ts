@@ -400,6 +400,33 @@ export function trophiesLocked(
 }
 
 /**
+ * A collectible set shows once the user has reached its visible_after_mission
+ * and its area, if set, is visible (ADR 0016): the TrainingGate rule.
+ */
+export function isSetVisible(
+  data: CuratedData,
+  set: TrainingGate,
+  current: string,
+): boolean {
+  return isTrainingVisible(data, set, current);
+}
+
+/**
+ * Whether the user may write a count for set `id` at `current`: the set is
+ * visible. A hidden, unknown, item, trophy or mission id is not, so a forged
+ * form can't reach a set past the current mission. Sets are never tickable:
+ * isTickable stays false for their ids.
+ */
+export function isSetCountable(
+  data: CuratedData,
+  id: string,
+  current: string,
+): boolean {
+  const set = data.collectibles.find((s) => s.id === id);
+  return set !== undefined && isSetVisible(data, set, current);
+}
+
+/**
  * Whether the user may tick `id` at `current`: a visible item, an opened
  * optional mission, a visible Fitness challenge or a visible trophy. Anything
  * hidden or unknown is not, so a forged form can't reach content past the

@@ -215,3 +215,65 @@ describe("stat levels", () => {
     expect(repo.getStatLevels()).toHaveLength(0);
   });
 });
+
+describe("collectible counts", () => {
+  it("starts empty", () => {
+    const { repo } = setup();
+    expect(repo.collectibleCounts()).toEqual(new Map());
+  });
+
+  it("upserts per set, 0 and the total included", () => {
+    const { repo } = setup();
+    repo.setCollectibleCount("s1", 7);
+    repo.setCollectibleCount("s1", 9);
+    repo.setCollectibleCount("s2", 0);
+    repo.setCollectibleCount("s3", 50);
+    expect(repo.collectibleCounts()).toEqual(
+      new Map([
+        ["s1", 9],
+        ["s2", 0],
+        ["s3", 50],
+      ]),
+    );
+  });
+
+  it("is idempotent for a repeated value and stamps the time", () => {
+    const { repo, opened } = setup();
+    repo.setCollectibleCount("s1", 7, new Date(1000));
+    repo.setCollectibleCount("s1", 7, new Date(2000));
+    expect(repo.collectibleCounts()).toEqual(new Map([["s1", 7]]));
+    const row = opened.sqlite
+      .prepare("select updated_at from collectible_counts where set_id = 's1'")
+      .get() as { updated_at: number };
+    expect(row.updated_at).toBe(2000);
+  });
+
+  it("writes a hidden set's count: the current mission is the caller's gate", () => {
+    const { repo } = setup();
+    repo.setCollectibleCount("s5", 3);
+    expect(repo.collectibleCounts().get("s5")).toBe(3);
+  });
+
+  it.each([
+    ["negative", -1],
+    ["above the total", 21],
+    ["fractional", 1.5],
+    ["not a number", Number.NaN],
+    ["infinite", Number.POSITIVE_INFINITY],
+  ])("rejects a count that is %s", (_name, found) => {
+    const { repo } = setup();
+    expect(() => repo.setCollectibleCount("s1", found)).toThrow(
+      InvalidValueError,
+    );
+    expect(repo.collectibleCounts().size).toBe(0);
+  });
+
+  it.each(["nope", "a", "tr1", "m1", "o3", ""])(
+    "rejects %j as an unknown collectible set",
+    (id) => {
+      const { repo } = setup();
+      expect(() => repo.setCollectibleCount(id, 1)).toThrow(UnknownRefError);
+      expect(repo.collectibleCounts().size).toBe(0);
+    },
+  );
+});
