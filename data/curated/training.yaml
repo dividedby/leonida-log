@@ -25,7 +25,7 @@
 
 rules:
   - stat: Strength
-    line: Strength rises from weight equipment such as the bench, squat rack and kettlebells. Finish the workout or the gain doesn't count, and skip workouts for long enough and you drop a level.
+    line: Strength rises from weight equipment such as the bench, squat rack and kettlebells. A workout only counts once you complete it, and skipping workouts for long enough costs you a level.
     visible_after_mission: prologue
     evidence:
       basis: two-sources
@@ -44,7 +44,7 @@ rules:
         title: "VI Field Guide: stats and fitness"
         accessed: "2026-11-29"
   - stat: Cardio
-    line: Cardio rises from treadmills, exercise bikes and punching bags, and from running, cycling, swimming and kayaking outdoors. Finish the workout or the gain doesn't count, and skip workouts for long enough and you drop a level.
+    line: Cardio rises from treadmills, exercise bikes and punching bags, and from running, cycling, swimming and kayaking outdoors. A workout only counts once you complete it, and skipping workouts for long enough costs you a level.
     visible_after_mission: prologue
     evidence:
       basis: two-sources
@@ -377,7 +377,7 @@ challenges:
     area: vice-city
     evidence:
       basis: two-sources
-      note: PowerPyx and VI Field Guide give the same name and a matching requirement; they may both copy the in-game text, so they count as one source for it. Gate is the latest plausible (safe-bound) - every gym is in Vice City and two Reddit posters say gyms appear in Chapter 3 - although both guides say challenges are open from the start.
+      note: PowerPyx and VI Field Guide give the same name and a matching requirement; they may both copy the in-game text, so they count as one source for it. Gate is the latest plausible - every gym is in Vice City and two Reddit posters say gyms appear in Chapter 3 - although both guides say challenges are open from the start.
     sources:
       - url: https://www.powerpyx.com/gta-6-all-challenges/
         title: "PowerPyx: all GTA 6 challenges"
@@ -418,7 +418,7 @@ challenges:
         accessed: "2026-11-29"
   - id: pro-swimmer
     title: Pro Swimmer
-    requirement: Swim a total of 3 miles within one day.
+    requirement: "Swimming only: log 3 miles of it before the day is out."
     visible_after_mission: prologue
     evidence:
       basis: two-sources
@@ -432,7 +432,7 @@ challenges:
         accessed: "2026-11-29"
   - id: balanced-workout
     title: Balanced Workout
-    requirement: Try every kind of gym equipment within one day.
+    requirement: Finish a session on every equipment type the gyms offer before the day ends.
     visible_after_mission: operation-savage-glory
     area: vice-city
     evidence:
@@ -499,7 +499,7 @@ challenges:
         accessed: "2026-11-29"
   - id: tequesta-swim
     title: Tequesta Swim
-    requirement: Swim the stretch between Tequesta Retreat and Starfish Island with a 15 minute limit.
+    requirement: Swim from Tequesta Retreat to Starfish Island within a 15-minute limit.
     visible_after_mission: prologue
     area: vice-city
     evidence:
@@ -514,7 +514,7 @@ challenges:
         accessed: "2026-11-29"
   - id: southwind-cycle
     title: Southwind Cycle
-    requirement: Bike from Williams Guest House in Grayson to Chicky's Tiki Bar in Southwind within 22 minutes, staying on the bike all the way.
+    requirement: Within 22 minutes, bike from Williams Guest House in Grayson to Chicky's Tiki Bar in Southwind without ever coming off the bike.
     visible_after_mission: prologue
     area: lummox-county
     evidence:
