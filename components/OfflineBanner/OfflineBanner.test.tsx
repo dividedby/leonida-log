@@ -4,21 +4,31 @@ import { describe, expect, it } from "vitest";
 import { OfflinePreview } from "@/lib/offline/store";
 import { OfflineBanner } from "./OfflineBanner";
 
+const render = (offline?: boolean) =>
+  parse(
+    renderToStaticMarkup(
+      offline === undefined ? (
+        <OfflineBanner />
+      ) : (
+        <OfflinePreview offline={offline}>
+          <OfflineBanner />
+        </OfflinePreview>
+      ),
+    ),
+  );
+
+// Always mounted, so a screen reader that ignores a live region inserted with
+// its text already in it still announces the change.
 describe("OfflineBanner", () => {
-  it("renders nothing while online", () => {
-    expect(renderToStaticMarkup(<OfflineBanner />)).toBe("");
+  it("is an empty status region while online", () => {
+    const status = render().querySelector('[role="status"]');
+    expect(status).not.toBeNull();
+    expect(status?.innerHTML).toBe("");
   });
 
-  it("is a status region reading exactly Offline when offline", () => {
-    const root = parse(
-      renderToStaticMarkup(
-        <OfflinePreview offline>
-          <OfflineBanner />
-        </OfflinePreview>,
-      ),
-    );
-    const banner = root.querySelector('[role="status"]');
-    expect(banner?.text).toBe("Offline");
-    expect(banner?.children).toHaveLength(0);
+  it("holds exactly Offline inside the status region when offline", () => {
+    const status = render(true).querySelector('[role="status"]');
+    expect(status?.text).toBe("Offline");
+    expect(status?.querySelectorAll("*")).toHaveLength(1);
   });
 });

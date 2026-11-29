@@ -68,10 +68,10 @@ describe("TrophyRow", () => {
 });
 
 describe("TrophyRow offline", () => {
-  const offlineRow = () =>
+  const row = (offline: boolean) =>
     parse(
       renderToStaticMarkup(
-        <OfflinePreview offline>
+        <OfflinePreview offline={offline}>
           <TrophyRow
             id="dont-touch-my-deck"
             name="Don't Touch My Deck"
@@ -86,12 +86,12 @@ describe("TrophyRow offline", () => {
     );
 
   it("disables the checkbox, keeps the text and the details link", () => {
-    const root = offlineRow();
+    const root = row(true);
     expect(
       root.querySelector('input[type="checkbox"]')?.hasAttribute("disabled"),
     ).toBe(true);
-    expect(root.querySelector("label")?.text).toContain(
-      "Don't Touch My Deck · Silver",
+    expect(root.querySelector("label")?.text).toBe(
+      row(false).querySelector("label")?.text,
     );
     expect(root.querySelector("a")?.getAttribute("href")).toBe(
       "/more/trophies/dont-touch-my-deck",
