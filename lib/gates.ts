@@ -216,6 +216,24 @@ export function missionTitle(data: CuratedData, mission: string): string {
   return found.title;
 }
 
+/** A LockedRow: the hidden count and its unlock mission's title, never a hidden entry's text. */
+export interface LockedRow {
+  count: number;
+  unlockTitle: string;
+}
+
+/** The LockedRow for a summary; null when nothing is locked. */
+export function lockedRow(
+  data: CuratedData,
+  summary: LockedSummary,
+): LockedRow | null {
+  if (summary.count === 0 || summary.unlockMission === null) return null;
+  return {
+    count: summary.count,
+    unlockTitle: missionTitle(data, summary.unlockMission),
+  };
+}
+
 /** An area shows (and may be named) once the user has reached its visible_after_mission. */
 export function isAreaVisible(
   data: CuratedData,

@@ -6,9 +6,10 @@ import {
   closesIn,
   countdownLabel,
   isTrainingVisible,
-  missionTitle,
+  lockedRow,
   trainingLocked,
   type AreaTag,
+  type LockedRow,
   type TrainingGate,
 } from "./gates";
 import { MAX_STAT_LEVEL } from "./stat-level";
@@ -59,15 +60,6 @@ export function statsView(levels: StatLevel[]): StatCard[] {
   }));
 }
 
-/**
- * A section's hidden entries: the count and the one mission that unlocks the
- * earliest of them (a LockedRow). Never a hidden entry's text, area or id.
- */
-export interface HowToLocked {
-  count: number;
-  unlockTitle: string;
-}
-
 export interface HowToRule {
   stat: TrainingStat;
   line: string;
@@ -92,16 +84,16 @@ export interface HowToChallenge {
 }
 
 export interface StatsHowTo {
-  rules: { rows: HowToRule[]; locked: HowToLocked | null };
+  rules: { rows: HowToRule[]; locked: LockedRow | null };
   /** Closed places are left out, as a closed row is on the checklist. */
-  places: { rows: HowToPlace[]; locked: HowToLocked | null };
+  places: { rows: HowToPlace[]; locked: LockedRow | null };
   challenges: {
     rows: HowToChallenge[];
     /** Ticked among the visible rows only. */
     done: number;
     /** The visible rows only: never a count that includes hidden ones. */
     total: number;
-    locked: HowToLocked | null;
+    locked: LockedRow | null;
   };
 }
 
@@ -117,14 +109,8 @@ export function statsHowTo(
   current: string,
   checked: ReadonlySet<string>,
 ): StatsHowTo {
-  const lockedFor = (entries: TrainingGate[]): HowToLocked | null => {
-    const summary = trainingLocked(data, entries, current);
-    if (summary.count === 0 || summary.unlockMission === null) return null;
-    return {
-      count: summary.count,
-      unlockTitle: missionTitle(data, summary.unlockMission),
-    };
-  };
+  const lockedFor = (entries: TrainingGate[]) =>
+    lockedRow(data, trainingLocked(data, entries, current));
   const shown = <T extends TrainingGate>(entries: T[]) =>
     entries.filter((e) => isTrainingVisible(data, e, current));
 
