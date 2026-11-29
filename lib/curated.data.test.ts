@@ -31,20 +31,20 @@ import { TROPHY_DESCRIPTION_LINES } from "./test-fixtures/trophy-descriptions";
 describe("real curated data", () => {
   const data = loadCurated();
 
-  it("has 5 chapters with 22/11/26/26/7 missions (92 total)", () => {
+  it("has 5 chapters with 22/11/26/25/7 missions (91 total)", () => {
     expect(data.chapters.map((c) => c.missionCount)).toEqual([
-      22, 11, 26, 26, 7,
+      22, 11, 26, 25, 7,
     ]);
-    expect(data.missions).toHaveLength(92);
+    expect(data.missions).toHaveLength(91);
   });
 
-  it("has Tourist Trap (20), Checking Out (33), The Cartel Heist (59) and Sunset (84) as gates, each with checklist items", () => {
+  it("has Tourist Trap (20), Checking Out (33), The Cartel Heist (59) and Sunset (83) as gates, each with checklist items", () => {
     const order = (mission: string) =>
       data.gates.find((g) => g.mission === mission)?.order;
     expect(order("tourist-trap")).toBe(20);
     expect(order("checking-out")).toBe(33);
     expect(order("the-cartel-heist")).toBe(59);
-    expect(order("sunset")).toBe(84);
+    expect(order("sunset")).toBe(83);
     expect(data.gates.map((g) => g.mission)).toEqual([
       "tourist-trap",
       "checking-out",
@@ -145,7 +145,7 @@ describe("real curated data", () => {
     ["daily-driver", "gellhorns-missing-tourists", true],
     ["moses", "gellhorns-missing-tourists", false],
     ["company-cars", "the-last-mile-passing-the-torch", true],
-    ["pool-day", "the-last-mile-passing-the-torch", false],
+    ["another-life", "the-last-mile-passing-the-torch", false],
     ["sunset", "thats-where-the-money-is", true],
     ["vcia-takedown", "thats-where-the-money-is", false],
   ])(
