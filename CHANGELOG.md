@@ -8,7 +8,7 @@ All notable changes to this project are documented in this file. The format is b
 
 ### Added
 
-- Docs: the offline reading design. ADR 0013 (read-only offline reading of opened pages from a service worker, network-first and HTML only, saved pages tied to a server-rendered gate stamp and wiped whenever the current mission, spoiler mode or build changes, with the owner's rulings and the rejected alternatives) amends ADR 0001's "No offline mode in v1" and supersedes ADR 0010's "Online only" bullet, whose Status lines point to it. New glossary terms in `CONTEXT.md` (offline reading, saved page, gate stamp, device stamp, wipe, offline banner, not-saved page, write control), v5 scope and Offline reading (v5) in `docs/design.md`, and the plan in `docs/plans/v5.md`. No code change.
+- Docs: the offline reading design. ADR 0013 (read-only offline reading of opened pages from a service worker, network-first and HTML only, saved pages tied to a server-rendered gate stamp and wiped whenever the current mission, spoiler mode or build changes, with the owner's rulings and the rejected alternatives) amends ADR 0001's "No offline mode in v1" and supersedes ADR 0010's "Online only" bullet and extends ADR 0002 and ADR 0005, whose Status lines point to it. New glossary terms in `CONTEXT.md` (offline reading, saved page, gate stamp, device stamp, wipe, offline banner, not-saved page, write control), v5 scope and Offline reading (v5) in `docs/design.md`, and the plan in `docs/plans/v5.md`. No code change.
 
 ## [0.3.0] - 2026-11-29
 

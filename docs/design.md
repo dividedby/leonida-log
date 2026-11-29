@@ -37,7 +37,7 @@ Built from the [idea page](https://github.com/dividedby/ideas/tree/main/projects
 ## v5 scope
 
 - **Offline reading:** the pages the user has opened can be read with no network, read-only, from a service worker; an "Offline" banner shows and write controls are disabled (ADR 0013, plan in [plans/v5.md](plans/v5.md)).
-- **Out of v5:** writing offline (no queue, no sync), saving pages that were never opened, fetching ahead, refreshing saved pages in the background, an age limit on saved pages, caching RSC payloads, push notifications.
+- **Out of v5:** writing offline (no queue, no sync), saving pages that were never opened, fetching ahead, refreshing or re-saving saved pages in the background or after a write, an age limit on saved pages, caching RSC payloads, push notifications.
 
 ## Components
 
@@ -161,7 +161,7 @@ Decided in [ADR 0011](adr/0011-counties-and-districts.md); plan in [plans/v3.md]
 
 Decided in [ADR 0013](adr/0013-offline-reading.md); plan in [plans/v5.md](plans/v5.md). Not built yet. The design reference gets the banner, the disabled controls and the not-saved page in plan step 2, and the owner picks the look before any UI code; the copy below is fixed.
 
-- **What is saved:** the HTML document of each page the user opens while online (Home, Checklist, Map, an area sheet, Stats, an item's detail page, More, and so on), network-first. A page is saved when it is opened, not before: nothing is fetched ahead and nothing is refreshed in the background. The fonts, scripts, styles and icons a saved page needs are kept with it.
+- **What is saved:** the HTML document of each page the user opens while online (Home, Checklist, Map, an area sheet, Stats, an item's detail page, More, and so on), network-first. A page is saved when it is opened, not before: nothing is fetched ahead, nothing is refreshed in the background and nothing is re-saved after a write, so a saved page, the current one included, shows the old state until it is next opened online. The fonts, scripts, styles and icons a saved page needs are kept with it.
 - **What is not saved:** a page the user never opened; any write (a tick, Mark done, a stat level, the theme, a story position); `/api`; the Cloudflare Access login or anything on another origin; redirects and any response that is not a plain 200 from this app. A server error (5xx) while the phone has signal passes through as the error.
 - **When a saved page is shown:** only when the phone has no network, and only while the page was gated at the mission and spoiler mode the phone last saw online. Any change to the current mission or spoiler mode, from this phone or another device, wipes every saved page the next time the phone is online and opens a page. A slow network waits for the network; "Offline" always means offline.
 - **OfflineBanner** `{}` (client, in the root layout): `role="status"`, the text "Offline" and nothing more, shown whenever the phone is offline (a saved page was served, the browser reports no connection, or a write just failed for lack of network). Hidden online. Placement and look are decided in the mock.
@@ -170,7 +170,7 @@ Decided in [ADR 0013](adr/0013-offline-reading.md); plan in [plans/v5.md](plans/
   - **ActionForm** `{ action, className?, children }` (client) replaces every plain `<form action={serverAction}>` (MarkDone, `/done`, the stat picker, the theme buttons, onboarding's save). It renders `<form><fieldset disabled={offline}>…</fieldset></form>`: a disabled fieldset disables every button inside it and leaves links (Cancel, Details) working. A form's flex layout moves onto the fieldset, checked at 375px.
   - **ChecklistRow:** the checkbox gets `disabled || offline`. The mock decides whether an offline row looks like a closed row or lighter.
   - **Before the page hydrates:** a saved page carries `data-offline` on `<html>`, and CSS turns off pointer events on submit buttons and checkboxes. A form submitted without JS is answered with a redirect back to the saved page.
-- **A write attempted as the signal drops:** the control reverts and the banner appears; no tick is shown that was not saved. If the Access session has expired the page reloads to the login.
+- **A write attempted as the signal drops:** the control reverts and the banner appears; no tick is shown that was not saved. If the Access session has expired the page reloads to the login. After a write succeeds, `guardAction` posts the stamp from the action's result to the service worker, so Mark done and undoing a mission wipe the saved pages at once.
 - **Back online** from a saved page: it reloads once for the fresh page and the controls enable.
 - **Copy:** "Offline" for the banner; "This page isn't saved on this phone." and "Home" on the not-saved page.
 
