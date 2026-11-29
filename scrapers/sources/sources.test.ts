@@ -390,7 +390,7 @@ describe("vifieldguide", () => {
     ]);
   });
 
-  it("keeps the guide and spoiler text, drops the stamp, report link, progress, checkbox, rating band and footer", () => {
+  it("keeps the guide and spoiler text and drops the stamp and report link inside main", () => {
     const ex = vifieldguide.extract!(html, "https://vifieldguide.com/m");
     expect(ex.text).toBe(
       [
