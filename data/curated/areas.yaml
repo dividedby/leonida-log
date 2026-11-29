@@ -18,7 +18,7 @@
 # latest plausible mission when sources split; here they agree on the open map.
 
 areas:
-  # Counties: not drawn and not on the Map until the county sheet (plan v3 step 4).
+  # Counties: the view models build county sheets (plan v3 step 4); the Map draws them and their routes open in step 5.
   - slug: kelly-county
     name: Kelly County
     kind: county
