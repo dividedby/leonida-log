@@ -351,13 +351,13 @@ describe("search is no oracle (ADR 0015)", () => {
     ["the real data", real],
   ])(
     "on %s, full data equals data with every hidden thing removed",
-    { timeout: 120_000 },
     (_n, data) => {
       for (const checked of [mixedChecked(data), none]) {
         expect(leaks(data, checked)).toEqual([]);
       }
     },
-    // Sweeps every mission of the real data twice; about 5 s on CI.
-    30_000,
+    // Sweeps every mission of the real data twice; about 5 s on CI, more
+    // under a loaded local run.
+    120_000,
   );
 });
