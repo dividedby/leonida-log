@@ -9,6 +9,7 @@ export interface FixtureRaw {
   areas: { areas: Obj[] };
   itemFiles: Record<string, { items: Obj[] }>;
   training: { rules: Obj[]; places: Obj[]; challenges: Obj[] };
+  trophies: { trophies: Obj[] };
 }
 
 const source = {
@@ -108,6 +109,25 @@ function challenge(id: string, visibleAfter: string, extra: Obj = {}): Obj {
   };
 }
 
+function trophy(
+  id: string,
+  visibleAfter: string,
+  kind: string,
+  extra: Obj = {},
+): Obj {
+  return {
+    id,
+    name: `Trophy ${id}`,
+    grade: "Bronze",
+    kind,
+    requirement: "Do the thing once.",
+    visible_after_mission: visibleAfter,
+    links: [],
+    sources: [source],
+    ...extra,
+  };
+}
+
 /**
  * Valid raw curated input: 2 chapters, 8 main missions (m1-m4, m5-m8), gates
  * at m3 and m7, and 4 optionals listed after the mains: o1 (opens m1, closes
@@ -117,8 +137,11 @@ function challenge(id: string, visibleAfter: string, extra: Obj = {}): Obj {
  * (m6), and county c1 "County One" (m1) last, parent of both regions; none is
  * placed on an item or optional. Training: one rule per stat (all m1), places
  * p1 "Place p1" (Strength, m1, r1, fee "$100") and p2 (Strength and Cardio, m5,
- * r2, lost at m7), challenges ch1 "Challenge ch1" (m1) and ch2 (m6, d1). A
- * fresh copy per call so tests can mutate it freely.
+ * r2, lost at m7), challenges ch1 "Challenge ch1" (m1) and ch2 (m6, d1).
+ * Trophies: tr1 "Trophy tr1" (collect, m1), tr2 (side, m3, links item a and
+ * optional o3), tr3 "Second Chapter" (story, m5: a chapter trophy, named after
+ * the chapter that starts at m5) and tr4 (activity, m7, links item d and
+ * optional o4). A fresh copy per call so tests can mutate it freely.
  */
 export function fixtureRaw(): FixtureRaw {
   return {
@@ -190,6 +213,14 @@ export function fixtureRaw(): FixtureRaw {
       challenges: [
         challenge("ch1", "m1"),
         challenge("ch2", "m6", { area: "d1" }),
+      ],
+    },
+    trophies: {
+      trophies: [
+        trophy("tr1", "m1", "collect"),
+        trophy("tr2", "m3", "side", { links: ["a", "o3"] }),
+        trophy("tr3", "m5", "story", { name: "Second Chapter" }),
+        trophy("tr4", "m7", "activity", { links: ["d", "o4"] }),
       ],
     },
   };

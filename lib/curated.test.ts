@@ -1,5 +1,10 @@
 import { describe, expect, it } from "vitest";
-import { CuratedValidationError, parseCurated } from "./curated";
+import {
+  CuratedValidationError,
+  parseCurated,
+  trophyCountIssues,
+  type Trophy,
+} from "./curated";
 import { fixtureRaw, type FixtureRaw } from "./test-fixtures/curated";
 
 describe("parseCurated", () => {
@@ -70,6 +75,7 @@ describe("parseCurated", () => {
     const withoutOptionals = fixtureRaw();
     withoutOptionals.missions.missions =
       withoutOptionals.missions.missions.slice(0, 8);
+    for (const t of withoutOptionals.trophies.trophies) t.links = [];
     // Optionals that open at mains only, so they stay valid with no chain.
     const interleaved = withoutOptionals.missions.missions.slice();
     const base = fixtureRaw().missions.missions;
@@ -865,6 +871,238 @@ describe("parseCurated", () => {
       raw.training.challenges[1].area = "r2";
       raw.training.challenges[1].visible_after_mission = "m5";
       expect(() => parseCurated(raw)).not.toThrow();
+    });
+  });
+  describe("trophies", () => {
+    it("keeps trophies in file order, without evidence", () => {
+      const raw = fixtureRaw();
+      raw.trophies.trophies[1].evidence = { basis: "best-guess", note: "Why." };
+      const { trophies } = parseCurated(raw);
+      expect(trophies.map((t) => t.id)).toEqual(["tr1", "tr2", "tr3", "tr4"]);
+      expect(trophies[1]).toMatchObject({
+        name: "Trophy tr2",
+        grade: "Bronze",
+        kind: "side",
+        visible_after_mission: "m3",
+        links: ["a", "o3"],
+      });
+      expect(JSON.stringify(trophies)).not.toContain('"evidence"');
+    });
+
+    const invalid: {
+      name: string;
+      edit: (raw: FixtureRaw) => void;
+      error: string;
+    }[] = [
+      {
+        name: "a trophy without visible_after_mission",
+        edit: (r) => delete r.trophies.trophies[0].visible_after_mission,
+        error: "trophies.yaml: trophies.0.visible_after_mission",
+      },
+      {
+        name: "a trophy with an unknown visible_after_mission",
+        edit: (r) => (r.trophies.trophies[0].visible_after_mission = "nope"),
+        error: 'trophy "tr1" has unknown visible_after_mission "nope"',
+      },
+      {
+        name: "a trophy visible after an optional mission",
+        edit: (r) => (r.trophies.trophies[0].visible_after_mission = "o1"),
+        error: 'trophy "tr1" has unknown visible_after_mission "o1"',
+      },
+      {
+        name: "a trophy without a source",
+        edit: (r) => (r.trophies.trophies[0].sources = []),
+        error: "trophies.yaml: trophies.0.sources",
+      },
+      {
+        name: "a trophy with a non-https source",
+        edit: (r) => {
+          r.trophies.trophies[0].sources = [
+            { url: "http://example.com", title: "t", accessed: "2026-11-29" },
+          ];
+        },
+        error: "trophies.yaml: trophies.0.sources.0.url",
+      },
+      {
+        name: "a trophy without a links field",
+        edit: (r) => delete r.trophies.trophies[0].links,
+        error: "trophies.yaml: trophies.0.links",
+      },
+      {
+        name: "an unknown grade",
+        edit: (r) => (r.trophies.trophies[0].grade = "Mythic"),
+        error: "trophies.yaml: trophies.0.grade",
+      },
+      {
+        name: "an unknown kind",
+        edit: (r) => (r.trophies.trophies[0].kind = "online"),
+        error: "trophies.yaml: trophies.0.kind",
+      },
+      {
+        name: "a blank requirement",
+        edit: (r) => (r.trophies.trophies[0].requirement = "  "),
+        error: "trophies.yaml: trophies.0.requirement",
+      },
+      {
+        name: "an id that is not a slug",
+        edit: (r) => (r.trophies.trophies[0].id = "Trophy One"),
+        error: "trophies.yaml: trophies.0.id",
+      },
+      {
+        name: "an unknown field (no cutoffs: strict)",
+        edit: (r) => (r.trophies.trophies[0].lost_at_mission = "m4"),
+        error: "trophies.yaml",
+      },
+      {
+        name: "an unknown evidence basis",
+        edit: (r) => (r.trophies.trophies[0].evidence = { basis: "unknown" }),
+        error: "trophies.yaml: trophies.0.evidence.basis",
+      },
+      {
+        name: "a link to an unknown id",
+        edit: (r) => (r.trophies.trophies[1].links = ["a", "nope"]),
+        error: 'trophy "tr2" has unknown link "nope"',
+      },
+      {
+        name: "a link to a main mission",
+        edit: (r) => (r.trophies.trophies[1].links = ["m2"]),
+        error: 'trophy "tr2" has link "m2" which is a main mission',
+      },
+      {
+        name: "a link listed twice",
+        edit: (r) => (r.trophies.trophies[1].links = ["a", "a"]),
+        error: 'trophy "tr2" lists link "a" twice',
+      },
+      {
+        name: "two trophies with one id",
+        edit: (r) => (r.trophies.trophies[1].id = "tr1"),
+        error: 'trophies.yaml: duplicate trophy id "tr1"',
+      },
+      {
+        name: "a trophy id that is an item id",
+        edit: (r) => (r.trophies.trophies[0].id = "a"),
+        error: 'trophies.yaml: trophy id "a" is also an item id',
+      },
+      {
+        name: "a trophy id that is an optional mission slug",
+        edit: (r) => (r.trophies.trophies[0].id = "o3"),
+        error: 'trophies.yaml: trophy id "o3" is also a mission slug',
+      },
+      {
+        name: "a trophy id that is a main mission slug",
+        edit: (r) => (r.trophies.trophies[0].id = "m4"),
+        error: 'trophies.yaml: trophy id "m4" is also a mission slug',
+      },
+      {
+        name: "a trophy id that is a challenge id",
+        edit: (r) => (r.trophies.trophies[0].id = "ch1"),
+        error: 'trophies.yaml: trophy id "ch1" is also a challenge id',
+      },
+      {
+        name: "a chapter trophy visible before its chapter's first mission",
+        edit: (r) => (r.trophies.trophies[2].visible_after_mission = "m4"),
+        error:
+          'trophy "tr3" is named after chapter "second-chapter" but becomes visible before its first mission "m5"',
+      },
+      {
+        name: "a chapter trophy whose name matches ignoring case and punctuation",
+        edit: (r) => {
+          r.trophies.trophies[2].name = "SECOND chapter!";
+          r.trophies.trophies[2].visible_after_mission = "m2";
+        },
+        error: 'trophy "tr3" is named after chapter "second-chapter"',
+      },
+    ];
+
+    it.each(invalid)("rejects $name", ({ edit, error }) => {
+      const raw = fixtureRaw();
+      edit(raw);
+      const run = () => parseCurated(raw);
+      expect(run).toThrow(CuratedValidationError);
+      expect(run).toThrow(error);
+    });
+
+    it("rejects a file missing its trophies list", () => {
+      const raw = fixtureRaw();
+      delete (raw.trophies as Partial<FixtureRaw["trophies"]>).trophies;
+      expect(() => parseCurated(raw)).toThrow("trophies.yaml: trophies");
+    });
+
+    it.each([
+      {
+        name: "a chapter trophy at its chapter's first mission",
+        edit: (r: FixtureRaw) =>
+          (r.trophies.trophies[2].visible_after_mission = "m5"),
+      },
+      {
+        name: "a chapter trophy later in the chapter",
+        edit: (r: FixtureRaw) =>
+          (r.trophies.trophies[2].visible_after_mission = "m8"),
+      },
+      {
+        name: "the first chapter's trophy awarded after its first mission",
+        edit: (r: FixtureRaw) => {
+          r.trophies.trophies[0].name = "First Chapter";
+          r.trophies.trophies[0].visible_after_mission = "m2";
+        },
+      },
+      {
+        name: "a trophy id that is a place id: places are never ticked",
+        edit: (r: FixtureRaw) => (r.trophies.trophies[0].id = "p1"),
+      },
+      {
+        name: "no trophies",
+        edit: (r: FixtureRaw) => (r.trophies.trophies = []),
+      },
+    ])("accepts $name", ({ edit }) => {
+      const raw = fixtureRaw();
+      edit(raw);
+      expect(() => parseCurated(raw)).not.toThrow();
+    });
+  });
+
+  describe("trophyCountIssues", () => {
+    const list = (grades: Partial<Record<Trophy["grade"], number>>): Trophy[] =>
+      Object.entries(grades).flatMap(([grade, n]) =>
+        Array.from({ length: n ?? 0 }, (_, i) => ({
+          ...parseCurated(fixtureRaw()).trophies[0],
+          id: `${grade}-${i}`,
+          grade: grade as Trophy["grade"],
+        })),
+      );
+
+    it("accepts 55 trophies split 1/2/6/46", () => {
+      expect(
+        trophyCountIssues(
+          list({ Platinum: 1, Gold: 2, Silver: 6, Bronze: 46 }),
+        ),
+      ).toEqual([]);
+    });
+
+    it.each([
+      {
+        name: "a short list",
+        grades: { Platinum: 1, Gold: 2, Silver: 6, Bronze: 45 },
+        issues: [
+          "expected 55 trophies, found 54",
+          "expected 46 Bronze, found 45",
+        ],
+      },
+      {
+        name: "the right total with a wrong split",
+        grades: { Platinum: 1, Gold: 3, Silver: 5, Bronze: 46 },
+        issues: ["expected 2 Gold, found 3", "expected 6 Silver, found 5"],
+      },
+      {
+        name: "a missing Platinum",
+        grades: { Gold: 2, Silver: 6, Bronze: 47 },
+        issues: [
+          "expected 1 Platinum, found 0",
+          "expected 46 Bronze, found 47",
+        ],
+      },
+    ])("flags $name", ({ grades, issues }) => {
+      expect(trophyCountIssues(list(grades))).toEqual(issues);
     });
   });
 });
