@@ -23,3 +23,7 @@ KeenGamer's article pages and `/rss` answer 403 with a Cloudflare challenge (`cf
 `https://www.keengamer.com/feed/` is open, allowed by robots.txt and carries the full article HTML of its newest 20 items (about 9 hours). The `keengamer` source therefore stores the feed items tagged "Grand Theft Auto VI", using the feed's HTML as the page body, and fetches no article page. A 4-hourly systemd timer polls the feed alone (`pnpm scrape --feed-only`); the weekly scrape reads it too and uses the sitemaps for each item's lastmod. The Wayback fallback for KeenGamer is removed.
 
 Consequences: KeenGamer coverage is what the feed shows at poll time (anything older than the newest 20 items is not seen, and robots.txt rules out paging and the REST API), and it is limited to articles tagged "Grand Theft Auto VI".
+
+## Note (2026-11-28): VI Field Guide
+
+The `vifieldguide` source scrapes vifieldguide.com in full from its sitemap (237 URLs, every page's lastmod watched; the whole site is GTA 6). robots.txt allows `*` and lists the sitemap. The site has no terms, privacy or legal pages and no API, and plain requests got 200 through Cloudflare with no challenge on 2026-11-28. Its Atom feed holds summaries only, so it is not used. Stop-on-403 applies as for every source: a 403 or a challenge ends the run for that host and nothing tries to get past it. If the site objects, remove the module and purge its pages and candidates with `pnpm scrape --purge vifieldguide`.

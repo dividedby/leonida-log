@@ -7,9 +7,11 @@ import { ign } from "./ign";
 import { keengamer } from "./keengamer";
 import { powerpyx } from "./powerpyx";
 import { vandal } from "./vandal";
+import { vifieldguide } from "./vifieldguide";
 
 /** In rank order: earlier sources run first. */
 export const SOURCES: SourceModule[] = [
+  vifieldguide,
   powerpyx,
   gtabase,
   ign,
