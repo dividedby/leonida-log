@@ -137,6 +137,9 @@ items:
       - url: https://www.youtube.com/watch?v=6V1aBbzt-tk
         title: "Cavaliers Gaming (YouTube): Starlet Motel magazine cover on screen, 00:38"
         accessed: "2026-11-26"
+      - url: https://gta.wiki/w/Starlet_Motel
+        title: "gta.wiki: Starlet Motel"
+        accessed: "2026-11-29"
 
   - id: motel-storage
     title: Empty the motel's wardrobe and storage
@@ -241,6 +244,9 @@ items:
       - url: https://www.gtabase.com/gta-6/missions/moses
         title: "gtabase: Moses mission"
         accessed: "2026-11-28"
+      - url: https://www.gtabase.com/gta-6/strangers/collect-moses-gift
+        title: "gtabase: Collect Moses' Gift stranger mission"
+        accessed: "2026-11-29"
 
   - id: range-focus
     title: Train Focus at Rodgers Ranch
@@ -338,6 +344,9 @@ items:
       - url: https://www.gtabase.com/gta-6/missions/moses
         title: "gtabase: Moses mission"
         accessed: "2026-11-28"
+      - url: https://www.gtabase.com/gta-6/strangers/collect-moses-gift
+        title: "gtabase: Collect Moses' Gift stranger mission"
+        accessed: "2026-11-29"
 
   - id: avery-pawn-job
     title: Take the Hit Avery Pawn job
@@ -430,7 +439,7 @@ items:
       note: "IGN calls it the Paradise RV Park garage; Tech4Gamers puts it in Grassrivers, Mariana County, about a day later."
     how_to: "After Billy's Thrillbillies job, Wyman texts and marks a garage on the map. Collect the buggy there; Rockstar's edition text says it's kept at the Paradise Garage in Watson Bay."
     location: "The garage marked on the map; Paradise Garage, Watson Bay."
-    area: grassrivers
+    area: watson-bay
     sources:
       - url: https://gta.tech4gamers.com/gta-6/vehicles/67-vapid-dominator-buggy/
         title: "Tech4Gamers: '67 Vapid Dominator Buggy"
@@ -438,6 +447,9 @@ items:
       - url: https://www.ign.com/wikis/gta-6/Wyman%27s_Cars_(Ultimate_Edition_Exclusive)
         title: "IGN: Wyman's Cars (Ultimate Edition exclusive)"
         accessed: "2026-11-26"
+      - url: https://gta.wiki/w/Watson_Bay
+        title: "gta.wiki: Watson Bay"
+        accessed: "2026-11-29"
 
   - id: motel-rent
     title: See Linda first and pay the rent early
@@ -480,7 +492,7 @@ items:
       basis: two-sources
       note: "IGN and Beebom agree. Game Checklists' player reports (two) say skipping Andy's earlier offer doesn't lose the jacket. lost_at is the next main mission because the unlock is inside Home Sweet Home. No source names the jacket's in-game item or says whether a shop sells it."
     how_to: Once Lucia is out of the house, call Andy and reach her car without being spotted. That unlocks Andy's jacket for Lucia, and it's your only chance.
-    area: leonida-keys
+    area: key-lento
     sources:
       - url: https://www.ign.com/wikis/gta-6/All_Chapter_1_Missables
         title: "IGN: All Chapter 1 missables"
@@ -491,6 +503,9 @@ items:
       - url: https://www.gtabase.com/gta-6/missions/home-sweet-home
         title: "gtabase: Home Sweet Home mission"
         accessed: "2026-11-26"
+      - url: https://gta.wiki/w/Key_Lento
+        title: "gta.wiki: Key Lento"
+        accessed: "2026-11-29"
   - id: mud-club-vendors
     title: Use the Mud Club vendors and merch stand
     category: Money
