@@ -279,6 +279,24 @@ describe("search is no oracle (ADR 0015)", () => {
       "First Chapter",
       "Chapter 2",
     ]);
+    // Gates up to the next one stay; later gates keep mission and order only.
+    const next = fixture.gates.find((g) => g.order >= 3)!.order;
+    expect(fixture.gates.some((g) => g.order > next)).toBe(true);
+    expect(trimmed.gates.map((g) => [g.mission, g.order])).toEqual(
+      fixture.gates.map((g) => [g.mission, g.order]),
+    );
+    trimmed.gates.forEach((g, i) => {
+      const original = fixture.gates[i];
+      if (g.order <= next) expect(g).toEqual(original);
+      else {
+        expect(g.lost).toEqual(
+          original.lost.map((_, j) => `Lost ${g.order}.${j + 1}`),
+        );
+        expect(g.sources.map((s) => s.title)).toEqual(
+          original.sources.map((_, j) => `Source ${g.order}.${j + 1}`),
+        );
+      }
+    });
     expect(trimmed.trophies).toEqual([]);
     expect(trimmed.training).toEqual({ rules: [], places: [], challenges: [] });
   });

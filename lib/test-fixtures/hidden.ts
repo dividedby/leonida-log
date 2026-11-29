@@ -7,7 +7,9 @@ import type { CuratedData } from "../curated";
  * structure (slug, order, chapter, chapterOrder, missionCount) because the
  * countdown and "Soon lost" chips on visible rows are computed from them, but
  * their titles are replaced, so no code path can read a hidden title from the
- * reference. Trophies and training, which search does not read, are emptied.
+ * reference. Gates after the next one keep their mission and order, but their
+ * `lost` entries and sources are replaced too: only the next gate's list is ever
+ * shown. Trophies and training, which search does not read, are emptied.
  * Written against orders directly, not the gates it checks.
  *
  * Keep this a redaction and not a filter: a page that reads a later mission's
@@ -20,6 +22,7 @@ export function withoutHidden(data: CuratedData, current: string): CuratedData {
   const reached = (mission: string) => order.get(mission)! <= at;
   const chapterSlug = data.missions.find((m) => m.slug === current)!.chapter;
   const chapterAt = data.chapters.find((c) => c.slug === chapterSlug)!.order;
+  const nextAt = laterGateFrom(data, at);
   return {
     ...data,
     missions: data.missions.map((m) =>
@@ -31,9 +34,27 @@ export function withoutHidden(data: CuratedData, current: string): CuratedData {
     items: data.items.filter((i) => reached(i.visible_after_mission)),
     optionalMissions: data.optionalMissions.filter((o) => o.opensOrder <= at),
     areas: data.areas.filter((a) => reached(a.visible_after_mission)),
+    gates: data.gates.map((g) =>
+      g.order <= nextAt
+        ? g
+        : {
+            ...g,
+            lost: g.lost.map((_, i) => `Lost ${g.order}.${i + 1}`),
+            sources: g.sources.map((s, i) => ({
+              ...s,
+              url: `https://example.invalid/gate-${g.order}-${i + 1}`,
+              title: `Source ${g.order}.${i + 1}`,
+            })),
+          },
+    ),
     trophies: [],
     training: { rules: [], places: [], challenges: [] },
   };
+}
+
+/** Order of the next gate (the first at or after `at`), or Infinity after the last. */
+function laterGateFrom(data: CuratedData, at: number): number {
+  return data.gates.find((g) => g.order >= at)?.order ?? Infinity;
 }
 
 const NONSENSE = ["qzxjv", "zzzz zzzz", "xyzzy plugh"];
@@ -65,6 +86,9 @@ export function leakQueries(data: CuratedData, current: string): string[] {
     ...hiddenAreas.flatMap((a) => [a.name, ...(a.aliases ?? [])]),
     ...later.map((m) => m.title),
     ...unreached.map((c) => c.title),
+    ...data.gates
+      .filter((g) => g.order > laterGateFrom(data, at))
+      .flatMap((g) => [...g.lost, ...g.sources.map((s) => s.title)]),
     // Search reads none of these, so a page that did would show on a query for
     // one: the reference holds none of them.
     ...data.trophies
