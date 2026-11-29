@@ -101,16 +101,32 @@ describe("Schematic county labels", () => {
     expect(count(markup, "<circle")).toBe(regionsOf(real).length - 1);
   });
 
-  it("draws no label for a county that is not in the list", () => {
-    const [first, ...rest] = counties;
-    const without = render(allReached(real), rest);
-    expect(without).not.toContain(first.href);
-    expect(without).not.toContain(first.name);
-    expect(without).not.toContain(first.name.replace(" County", ""));
-    expect(hrefs(without)).toHaveLength(
-      regionsOf(real).length + counties.length - 1,
-    );
-  });
+  // An unreached county is one missing from `counties` (the view model leaves
+  // it out), so each real slug is dropped in turn.
+  it.each(COUNTY_SLUGS)(
+    "says nothing of %s when it is unreached, but still draws its border",
+    (slug) => {
+      const county = countiesOf(real).find((a) => a.slug === slug);
+      if (!county) throw new Error(`no county ${slug}`);
+      const without = render(
+        allReached(real),
+        counties.filter((c) => c.href !== `/map/${slug}`),
+      );
+      for (const text of [
+        county.name,
+        county.name.replace(" County", ""),
+        slug,
+        `/map/${slug}`,
+      ]) {
+        expect(without, text).not.toContain(text);
+      }
+      expect(without).not.toMatch(new RegExp(`aria-label="${county.name}`));
+      expect(hrefs(without)).toHaveLength(
+        regionsOf(real).length + counties.length - 1,
+      );
+      expect(count(without, "border"), "borders").toBe(counties.length);
+    },
+  );
 
   it("keeps a 44px tap target on every county label", () => {
     // 270 viewBox units span 335px at 375px, so 44px is at least 35.5 units.
