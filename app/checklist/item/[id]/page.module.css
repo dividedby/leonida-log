@@ -25,10 +25,17 @@
 
 .area {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 0.35em;
+  gap: 0 0.35em;
   margin: 0;
   color: var(--muted);
+}
+
+/* A level's link and the comma after it stay together when the line wraps. */
+.level {
+  display: inline-flex;
+  align-items: center;
 }
 
 .areaLink {

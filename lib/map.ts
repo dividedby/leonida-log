@@ -94,6 +94,12 @@ interface SheetBase {
   sections: ChecklistSection[];
   /** Where "Back" goes: the map, or a district's parent. */
   back: { href: string; label: string };
+  /**
+   * The parent area's name (a region's county, a district's region or county);
+   * absent for a county. For the sheet's "Map · <parent>" eyebrow. A sheet is
+   * only built for a shown area, so its parent is shown too.
+   */
+  parent?: string;
 }
 
 export type AreaSheet =
@@ -222,6 +228,10 @@ function backOf(data: CuratedData, area: Area): SheetBase["back"] {
     : { href: "/map", label: "Back to map" };
 }
 
+function parentName(data: CuratedData, area: Area): string | undefined {
+  return data.areas.find((a) => a.slug === area.parent)?.name;
+}
+
 function sheetFor(
   data: CuratedData,
   sections: ChecklistSection[],
@@ -229,7 +239,12 @@ function sheetFor(
   current: string,
   districtMapRegions: readonly string[],
 ): AreaSheet {
-  const base = { ...sheetBase(data, sections, area), back: backOf(data, area) };
+  const parent = parentName(data, area);
+  const base = {
+    ...sheetBase(data, sections, area),
+    back: backOf(data, area),
+    ...(parent !== undefined && { parent }),
+  };
   const link = (a: Area) => linkTo(data, sections, a);
   switch (area.kind) {
     case "county":
