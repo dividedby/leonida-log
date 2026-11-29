@@ -1,4 +1,11 @@
-import type { Area, CuratedData, Gate, Item, OptionalMission } from "./curated";
+import type {
+  Area,
+  CuratedData,
+  Gate,
+  Item,
+  OptionalMission,
+  Trophy,
+} from "./curated";
 
 /**
  * Spoiler gating. Pure functions over CuratedData; the only gate input is the
@@ -371,10 +378,32 @@ export function trainingLocked(
   return { count, unlockMission };
 }
 
+/** A trophy shows once the user has reached its visible_after_mission (ADR 0014). */
+export function isTrophyVisible(
+  data: CuratedData,
+  trophy: Pick<Trophy, "visible_after_mission">,
+  current: string,
+): boolean {
+  return orderOf(data, trophy.visible_after_mission) <= orderOf(data, current);
+}
+
+/**
+ * The hidden trophies among `trophies` (a section's, or all of them): only the
+ * count and the earliest unlock mission (a main mission slug) show.
+ */
+export function trophiesLocked(
+  data: CuratedData,
+  trophies: Pick<Trophy, "visible_after_mission">[],
+  current: string,
+): LockedSummary {
+  return trainingLocked(data, trophies, current);
+}
+
 /**
  * Whether the user may tick `id` at `current`: a visible item, an opened
- * optional mission or a visible Fitness challenge. Anything hidden or unknown
- * is not, so a forged form can't reach content past the current mission.
+ * optional mission, a visible Fitness challenge or a visible trophy. Anything
+ * hidden or unknown is not, so a forged form can't reach content past the
+ * current mission.
  */
 export function isTickable(
   data: CuratedData,
@@ -386,5 +415,7 @@ export function isTickable(
   const optional = data.optionalMissions.find((o) => o.slug === id);
   if (optional) return optional.opensOrder <= orderOf(data, current);
   const challenge = data.training.challenges.find((c) => c.id === id);
-  return challenge !== undefined && isTrainingVisible(data, challenge, current);
+  if (challenge) return isTrainingVisible(data, challenge, current);
+  const trophy = data.trophies.find((t) => t.id === id);
+  return trophy !== undefined && isTrophyVisible(data, trophy, current);
 }
