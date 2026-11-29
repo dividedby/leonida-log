@@ -1,10 +1,12 @@
 import { redirect } from "next/navigation";
 import { CategoryHeader } from "@/components/CategoryHeader/CategoryHeader";
+import { GateStamp } from "@/components/GateStamp/GateStamp";
 import { LockedRow } from "@/components/LockedRow/LockedRow";
 import { PostcardHeader } from "@/components/PostcardHeader/PostcardHeader";
 import { TabBar } from "@/components/TabBar/TabBar";
 import { TrophyRow } from "@/components/TrophyRow/TrophyRow";
 import { getCurated, getRepository } from "@/lib/server/data";
+import { requestProgress } from "@/lib/server/request";
 import { trophiesView } from "@/lib/trophies";
 import { setItemChecked } from "../../actions";
 import styles from "./page.module.css";
@@ -19,7 +21,7 @@ export const dynamic = "force-dynamic";
  */
 export default function Trophies() {
   const repo = getRepository();
-  const { currentMission } = repo.getProgress();
+  const { currentMission } = requestProgress();
   if (currentMission === null) redirect("/onboarding");
 
   const { header, sections } = trophiesView(
@@ -30,6 +32,7 @@ export default function Trophies() {
 
   return (
     <div className={styles.frame}>
+      <GateStamp />
       <PostcardHeader
         eyebrow="More"
         title="Trophies"

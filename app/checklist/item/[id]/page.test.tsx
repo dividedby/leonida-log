@@ -14,7 +14,10 @@ vi.mock("@/app/actions", () => ({
 vi.mock("@/lib/server/data", () => ({
   getCurated: () => data,
   getRepository: () => ({
-    getProgress: () => ({ currentMission: state.current }),
+    getProgress: () => ({
+      currentMission: state.current,
+      spoilerMode: "safe",
+    }),
     checkedItemIds: () => new Set<string>(),
   }),
 }));
