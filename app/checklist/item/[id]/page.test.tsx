@@ -1,6 +1,6 @@
 import { renderToStaticMarkup } from "react-dom/server";
 import { beforeEach, describe, expect, it, vi } from "vitest";
-import { isAreaVisible } from "@/lib/gates";
+import { isAreaVisible, nextGate } from "@/lib/gates";
 import { treeData } from "@/lib/test-fixtures/tree";
 
 const state = vi.hoisted(() => ({ current: null as string | null }));
@@ -60,7 +60,7 @@ describe("item detail area path", () => {
     expect(markup).not.toContain('href="/map/');
   });
 
-  it("names no area that isn't visible yet, at every mission", async () => {
+  it("names no later area or mission, at every mission", async () => {
     const ids = [
       ...data.items.map((i) => i.id),
       ...data.optionalMissions.map((o) => o.slug),
@@ -82,6 +82,22 @@ describe("item detail area path", () => {
             );
           }
           expect(markup).not.toContain(`/map/${area.slug}`);
+        }
+        const gate = nextGate(data, mission.slug);
+        for (const later of data.missions) {
+          if (later.order <= mission.order || later.slug === gate?.mission) {
+            continue;
+          }
+          expect(markup, `${mission.slug}/${id}: ${later.title}`).not.toContain(
+            later.title,
+          );
+        }
+        for (const optional of data.optionalMissions) {
+          if (optional.opensOrder <= mission.order) continue;
+          expect(
+            markup,
+            `${mission.slug}/${id}: ${optional.title}`,
+          ).not.toContain(optional.title);
         }
       }
     }
