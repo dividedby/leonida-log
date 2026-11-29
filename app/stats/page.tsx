@@ -1,4 +1,5 @@
 import { redirect } from "next/navigation";
+import { ActionForm } from "@/components/ActionForm/ActionForm";
 import { CategoryHeader } from "@/components/CategoryHeader/CategoryHeader";
 import { ChecklistRow } from "@/components/ChecklistRow/ChecklistRow";
 import { Chip } from "@/components/Chip/Chip";
@@ -73,7 +74,7 @@ export default function Stats() {
                   </summary>
                   <div className={styles.picker}>
                     {stat.options.map((option) => (
-                      <form key={option.level} action={setStatLevel}>
+                      <ActionForm key={option.level} action={setStatLevel}>
                         <input
                           type="hidden"
                           name="character"
@@ -97,7 +98,7 @@ export default function Stats() {
                         >
                           {option.level}
                         </button>
-                      </form>
+                      </ActionForm>
                     ))}
                   </div>
                 </details>

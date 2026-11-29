@@ -1,3 +1,5 @@
+import { Children } from "react";
+import type { ReactElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 
@@ -20,6 +22,10 @@ vi.mock("@/lib/server/data", () => ({
 
 const { default: RootLayout } = await import("./layout");
 const { gateStamp } = await import("@/lib/offline/stamp-server");
+const { OfflineBanner } =
+  await import("@/components/OfflineBanner/OfflineBanner");
+const { ReloadOnReconnect } =
+  await import("@/components/ReloadOnReconnect/ReloadOnReconnect");
 
 const render = () => renderToStaticMarkup(RootLayout({ children: null }));
 
@@ -64,5 +70,18 @@ describe("root layout", () => {
   it("still sets the theme from the same progress", () => {
     state.progress = { ...state.progress, theme: "dark" };
     expect(render()).toContain('data-theme="dark"');
+  });
+
+  it("puts the offline banner first in the body and registers the online reload once", () => {
+    const body = (
+      RootLayout({ children: <main /> }).props as {
+        children: ReactElement<{ children: ReactElement[] }>;
+      }
+    ).children;
+    const kids = Children.toArray(body.props.children) as ReactElement[];
+    expect(kids[0].type).toBe(OfflineBanner);
+    expect(kids.filter((kid) => kid.type === ReloadOnReconnect)).toHaveLength(
+      1,
+    );
   });
 });

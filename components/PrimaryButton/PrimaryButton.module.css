@@ -13,7 +13,9 @@
   cursor: pointer;
 }
 
+/* Rule fill with muted text: 4.5:1 in both themes, where opacity would not be (branding.md, Contrast). */
 .button:disabled {
-  opacity: 0.5;
+  background: var(--rule);
+  color: var(--muted);
   cursor: not-allowed;
 }

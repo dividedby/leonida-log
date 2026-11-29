@@ -5,6 +5,7 @@ import { ChecklistRow } from "@/components/ChecklistRow/ChecklistRow";
 import { ExitSign } from "@/components/ExitSign/ExitSign";
 import { GateStamp } from "@/components/GateStamp/GateStamp";
 import { MarkDone } from "@/components/MarkDone/MarkDone";
+import { OfflineNote } from "@/components/OfflineNote/OfflineNote";
 import { PostcardHeader } from "@/components/PostcardHeader/PostcardHeader";
 import { StatStrip } from "@/components/StatStrip/StatStrip";
 import { TabBar } from "@/components/TabBar/TabBar";
@@ -82,6 +83,7 @@ export default function Home() {
           returnTo="/"
           action={markMissionDone}
         />
+        <OfflineNote />
         <Link className={styles.link} href="/onboarding">
           Change story position
         </Link>

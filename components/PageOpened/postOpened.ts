@@ -1,3 +1,5 @@
+import type { OpenedMessage } from "@/lib/offline/sw-types";
+
 export interface OpenedTarget {
   postMessage(message: unknown): void;
 }
@@ -12,6 +14,7 @@ export function postOpened(
   stamp: string,
 ): boolean {
   if (!controller) return false;
-  controller.postMessage({ type: "opened", url, stamp });
+  const message: OpenedMessage = { type: "opened", url, stamp };
+  controller.postMessage(message);
   return true;
 }

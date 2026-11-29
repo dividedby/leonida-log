@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { redirect } from "next/navigation";
+import { ActionForm } from "@/components/ActionForm/ActionForm";
 import { GateStamp } from "@/components/GateStamp/GateStamp";
 import { PostcardHeader } from "@/components/PostcardHeader/PostcardHeader";
 import { PrimaryButton } from "@/components/PrimaryButton/PrimaryButton";
@@ -48,14 +49,14 @@ export default function Done() {
           </ul>
         </section>
         <p className={styles.unticked}>{untickedCopy(view.unticked)}</p>
-        <form action={markMissionDone} className={styles.actions}>
+        <ActionForm action={markMissionDone} className={styles.actions}>
           <input type="hidden" name="from" value={control.from} />
           <input type="hidden" name="confirmed" value="true" />
           <PrimaryButton type="submit">Mark done and move on</PrimaryButton>
           <Link className={styles.cancel} href="/">
             Cancel
           </Link>
-        </form>
+        </ActionForm>
       </main>
       <TabBar active="story" />
     </div>

@@ -38,9 +38,13 @@ export function parseStamp(html: string): Stamp | null {
     value = attr[2] ?? attr[3] ?? attr[4] ?? "";
   }
   if (seen !== 1 || value === undefined) return null;
+  return readStamp(value);
+}
 
-  const match = STAMP.exec(value);
-  return match ? { rev: match[1], hash: match[2], raw: value } : null;
+/** A stamp from its `<rev>.<hash>` text, or null when malformed. */
+export function readStamp(raw: string): Stamp | null {
+  const match = STAMP.exec(raw);
+  return match ? { rev: match[1], hash: match[2], raw } : null;
 }
 
 /** Equal stamps mean equal gate inputs. A missing stamp equals nothing. */

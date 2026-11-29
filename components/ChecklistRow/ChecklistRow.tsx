@@ -3,6 +3,8 @@
 import Link from "next/link";
 import { useOptimistic, useRef } from "react";
 import type { ChangeEvent, ReactNode } from "react";
+import { guardAction } from "@/lib/offline/guard";
+import { useOffline } from "@/lib/offline/store";
 import styles from "./ChecklistRow.module.css";
 
 /**
@@ -15,6 +17,10 @@ import styles from "./ChecklistRow.module.css";
  * muted text (not a chip), so it joins the checkbox's accessible name.
  * `chips` sit on their own line under the title and its tag, so a long title
  * keeps the row's full width.
+ *
+ * Offline (ADR 0013) the box is disabled and drawn dashed and faded; the row
+ * text keeps full ink and the details link still works. The action runs
+ * through `guardAction`, so a tick as the signal drops reverts the box.
  *
  * With `href` the row gets a details link beside the label, not inside it: a
  * link in the label would toggle the box.
@@ -40,6 +46,7 @@ export function ChecklistRow({
   href?: string;
   tag?: string;
 }) {
+  const offline = useOffline();
   const [optimistic, setOptimistic] = useOptimistic(
     checked,
     (_current, next: boolean) => next,
@@ -51,7 +58,7 @@ export function ChecklistRow({
     const next = formData.get("checked") === "true";
     setOptimistic(next);
     onToggle?.(id, next);
-    await action?.(formData);
+    await guardAction(() => action?.(formData));
   }
 
   function handleChange(event: ChangeEvent<HTMLInputElement>) {
@@ -60,6 +67,14 @@ export function ChecklistRow({
     }
     formRef.current?.requestSubmit();
   }
+
+  const rowClass = [
+    styles.item,
+    disabled ? styles.off : null,
+    offline ? styles.offline : null,
+  ]
+    .filter(Boolean)
+    .join(" ");
 
   return (
     <form ref={formRef} action={submit}>
@@ -70,14 +85,14 @@ export function ChecklistRow({
         name="checked"
         defaultValue={String(!checked)}
       />
-      <div className={disabled ? `${styles.item} ${styles.off}` : styles.item}>
+      <div className={rowClass}>
         <label className={styles.row}>
           <span className={styles.control}>
             <input
               className={styles.input}
               type="checkbox"
               checked={optimistic}
-              disabled={disabled}
+              disabled={disabled || offline}
               onChange={handleChange}
             />
             <span className={styles.box} aria-hidden="true" />
