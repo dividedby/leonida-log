@@ -1,7 +1,7 @@
 # 2. Spoiler gating by current mission
 
 Date: 2026-11-25
-Status: Accepted. Extended 2026-11-27 by [ADR 0010](0010-map-by-area.md): areas are gated like missions. Extended 2026-11-29 by [ADR 0012](0012-stats-how-to.md): the Stats how-to is gated like items. Extended 2026-11-29 by [ADR 0013](0013-offline-reading.md): a saved page is served offline only while its gate stamp, a digest of the current mission and spoiler mode, is the newest the phone has seen. Extended 2026-11-29 by [ADR 0014](0014-trophy-list.md): trophies are gated like mission titles, with their linked entries counted on the detail page.
+Status: Accepted. Extended 2026-11-27 by [ADR 0010](0010-map-by-area.md): areas are gated like missions. Extended 2026-11-29 by [ADR 0012](0012-stats-how-to.md): the Stats how-to is gated like items. Extended 2026-11-29 by [ADR 0013](0013-offline-reading.md): a saved page is served offline only while its gate stamp, a digest of the current mission and spoiler mode, is the newest the phone has seen. Extended 2026-11-29 by [ADR 0014](0014-trophy-list.md): trophies are gated like mission titles, with their linked entries counted on the detail page. Extended 2026-11-29 by [ADR 0015](0015-search.md): search runs only over visible items, opened optional missions and reached areas, so it is never an oracle for hidden ones.
 
 ## Context
 
