@@ -11,7 +11,9 @@ import { DistrictMap } from "@/components/Schematic/DistrictMap";
 import { Schematic } from "@/components/Schematic/Schematic";
 import { StatRing } from "@/components/StatRing/StatRing";
 import { StatStrip } from "@/components/StatStrip/StatStrip";
+import { StatRule } from "@/components/StatRule/StatRule";
 import { TabBar } from "@/components/TabBar/TabBar";
+import { TrainingPlaceRow } from "@/components/TrainingPlaceRow/TrainingPlaceRow";
 import { countdownLabel } from "@/lib/gates";
 import type { DistrictShape, MapCounty, MapRegion } from "@/lib/map";
 import { ChecklistDemo } from "./ChecklistDemo";
@@ -203,6 +205,58 @@ function Column({ theme }: { theme: "light" | "dark" }) {
             },
           ]}
         />
+      </Specimen>
+
+      <Specimen name="TrainingPlaceRow">
+        <TrainingPlaceRow
+          name="Muscle Sands"
+          tag="Vice Beach"
+          detail="Strength · Free"
+        />
+        <TrainingPlaceRow
+          name="Starlet Motel pool weights"
+          tag="Port Gellhorn"
+          detail="Strength · Free"
+          chips={
+            <>
+              <Chip variant="soon-lost">Soon lost</Chip>
+              <Chip variant="countdown">
+                {countdownLabel({ state: "open", missions: 2 })}
+              </Chip>
+            </>
+          }
+        />
+      </Specimen>
+
+      <Specimen name="Stats how-to">
+        <CategoryHeader title="How stats rise" />
+        <StatRule
+          stat="Focus"
+          line="Focus rises from range challenges. It never slips."
+        />
+        <CategoryHeader title="Where to train" count={1} />
+        <TrainingPlaceRow
+          name="Ajax Gym"
+          tag="Vice City"
+          detail="Strength · $1,800"
+        />
+        <LockedRow count={8} unlockMission="Welcome to Vice City" />
+        <CategoryHeader title="Fitness challenges" done={1} total={2} />
+        <ChecklistDemo
+          rows={[
+            {
+              id: `${theme}-foot-travel`,
+              label: "Foot Travel: Go 5 miles on your own two feet",
+              checked: true,
+            },
+            {
+              id: `${theme}-pro-cyclist`,
+              label: "Pro Cyclist: Ride a bike for 15 miles",
+              checked: false,
+            },
+          ]}
+        />
+        <LockedRow count={2} unlockMission="Welcome to Vice City" />
       </Specimen>
 
       <Specimen name="NavRow">

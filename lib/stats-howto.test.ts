@@ -83,12 +83,14 @@ describe("statsHowTo", () => {
         fee: "$100",
         area: { slug: "r1", name: "Region One" },
         countdownLabel: null,
+        closes: { state: "never" },
       },
       {
         id: "p4",
         name: "Place p4",
         stats: ["Strength"],
         countdownLabel: "Do this before your next story mission",
+        closes: { state: "open", missions: 1 },
       },
     ]);
     expect(view.places.locked).toEqual({ count: 2, unlockTitle: "Mission m2" });
