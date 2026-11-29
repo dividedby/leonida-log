@@ -1,19 +1,89 @@
-# Map regions (ADR 0010). Each is visible from the first mission: the map is open
-# from the start and every region name is on the in-game map. Counties (Kelly
-# County, Mariana County, Vice-Dale) are not areas. No districts yet; `parent`
-# is in the schema for later.
+# Map areas (ADR 0010, ADR 0011): counties, regions and districts. Every area is
+# visible from the first mission: the map is open from the start and the names
+# are on the in-game map.
 #
-# `aliases` are other names the text rule also treats as naming the region
+# `kind` is required. A county has no `parent`. A region's parent is a county;
+# the six regions are the shapes on the Schematic, in file order, so a new region
+# goes at the end of the regions, never in the middle. A district's parent is a
+# region or a county (districts don't nest) and is not drawn. A child is never
+# visible before its parent.
+#
+# `aliases` are other names the text rule also treats as naming the area
 # (lib/curated.data.test.ts): no item, optional mission, mission title,
-# chapter name or gate entry may name a region before it is visible. Matching is
-# case-insensitive on whole words.
+# chapter name or gate entry may name an area of any kind before it is visible.
+# Matching is case-insensitive on whole words. The counties and districts have
+# no aliases.
 #
 # Evidence (ADR 0008): background only, never rendered. Visibility takes the
 # latest plausible mission when sources split; here they agree on the open map.
 
 areas:
+  # Counties: not drawn and not on the Map until the county sheet (plan v3 step 4).
+  - slug: kelly-county
+    name: Kelly County
+    kind: county
+    visible_after_mission: prologue
+    evidence:
+      basis: best-guess
+      note: Named on the westbound I-404 sign in Vice City (trailer 1); gta.wiki lists it as the western county.
+    sources:
+      - url: https://gta.wiki/w/Kelly_County
+        title: "gta.wiki: Kelly County"
+        accessed: "2026-11-28"
+  - slug: vice-dale-county
+    name: Vice-Dale County
+    kind: county
+    visible_after_mission: prologue
+    evidence:
+      basis: best-guess
+      note: Named on an I-404 sign in Port Gellhorn (trailer 2, 2:28); gta.wiki describes it as the southern county.
+    sources:
+      - url: https://gta.wiki/w/Vice-Dale_County
+        title: "gta.wiki: Vice-Dale County"
+        accessed: "2026-11-28"
+      - url: https://gta.wiki/w/Leonida
+        title: "gta.wiki: Leonida"
+        accessed: "2026-11-28"
+  - slug: mariana-county
+    name: Mariana County
+    kind: county
+    visible_after_mission: prologue
+    evidence:
+      basis: best-guess
+      note: Named on the same I-404 sign as Vice-Dale County (trailer 2, 2:28).
+    sources:
+      - url: https://gta.wiki/w/Mariana_County
+        title: "gta.wiki: Mariana County"
+        accessed: "2026-11-28"
+  - slug: lummox-county
+    name: Lummox County
+    kind: county
+    visible_after_mission: prologue
+    evidence:
+      basis: best-guess
+      note: Name and bounds seen in the August 2026 leaked full map; gta.wiki describes it as the northern county.
+    sources:
+      - url: https://gta.wiki/w/Lummox_County
+        title: "gta.wiki: Lummox County"
+        accessed: "2026-11-28"
+  - slug: leonard-county
+    name: Leonard County
+    kind: county
+    visible_after_mission: prologue
+    evidence:
+      basis: best-guess
+      note: gta.wiki only; no trailer sign or map evidence.
+    sources:
+      - url: https://gta.wiki/w/Leonard_County
+        title: "gta.wiki: Leonard County"
+        accessed: "2026-11-28"
+      - url: https://gta.wiki/w/Leonida
+        title: "gta.wiki: Leonida"
+        accessed: "2026-11-28"
   - slug: vice-city
     name: Vice City
+    kind: region
+    parent: vice-dale-county
     visible_after_mission: prologue
     evidence:
       basis: best-guess
@@ -27,6 +97,8 @@ areas:
         accessed: "2026-11-27"
   - slug: leonida-keys
     name: Leonida Keys
+    kind: region
+    parent: mariana-county
     aliases:
       - the Keys
     visible_after_mission: prologue
@@ -42,6 +114,8 @@ areas:
         accessed: "2026-11-27"
   - slug: grassrivers
     name: Grassrivers
+    kind: region
+    parent: mariana-county
     visible_after_mission: prologue
     evidence:
       basis: best-guess
@@ -55,6 +129,8 @@ areas:
         accessed: "2026-11-27"
   - slug: port-gellhorn
     name: Port Gellhorn
+    kind: region
+    parent: kelly-county
     aliases:
       - Gellhorn
     visible_after_mission: prologue
@@ -70,6 +146,8 @@ areas:
         accessed: "2026-11-27"
   - slug: ambrosia
     name: Ambrosia
+    kind: region
+    parent: kelly-county
     visible_after_mission: prologue
     evidence:
       basis: best-guess
@@ -83,6 +161,8 @@ areas:
         accessed: "2026-11-27"
   - slug: mount-kalaga
     name: Mount Kalaga National Park
+    kind: region
+    parent: lummox-county
     aliases:
       - Mount Kalaga
       - Kalaga
@@ -97,3 +177,147 @@ areas:
       - url: https://www.dexerto.com/gta/rockstar-says-gtas-6s-map-is-so-big-you-wont-see-it-all-just-by-playing-story-missions-3414118/
         title: "Dexerto: Rockstar says GTA 6's map is so big you won't see it all"
         accessed: "2026-11-27"
+  # Districts. All prologue by default: nothing gives a first-visit mission for
+  # any. If one is ever made later-visible, the text rule starts to bite on the
+  # bare names: "Bayside" (Bayside Books), "Hamlet" and "Downtown" are common
+  # words in item text and would need a qualified name or a reworded item.
+  - slug: bayside
+    name: Bayside
+    kind: district
+    parent: vice-city
+    visible_after_mission: prologue
+    evidence:
+      basis: best-guess
+      note: Listed as a Vice City district on gta.wiki.
+    sources:
+      - url: https://gta.wiki/w/Vice_City
+        title: "gta.wiki: Vice City"
+        accessed: "2026-11-28"
+  - slug: la-perle
+    name: La Perle
+    kind: district
+    parent: vice-city
+    visible_after_mission: prologue
+    evidence:
+      basis: best-guess
+      note: Listed as a Vice City district on gta.wiki.
+    sources:
+      - url: https://gta.wiki/w/Vice_City
+        title: "gta.wiki: Vice City"
+        accessed: "2026-11-28"
+  - slug: salton
+    name: Salton
+    kind: district
+    parent: vice-city
+    visible_after_mission: prologue
+    evidence:
+      basis: best-guess
+      note: Listed as a Vice City district on gta.wiki.
+    sources:
+      - url: https://gta.wiki/w/Vice_City
+        title: "gta.wiki: Vice City"
+        accessed: "2026-11-28"
+  - slug: stockyard
+    name: Stockyard
+    kind: district
+    parent: vice-city
+    visible_after_mission: prologue
+    evidence:
+      basis: best-guess
+      note: Listed as a Vice City district on gta.wiki.
+    sources:
+      - url: https://gta.wiki/w/Vice_City
+        title: "gta.wiki: Vice City"
+        accessed: "2026-11-28"
+  - slug: rockridge
+    name: Rockridge
+    kind: district
+    parent: vice-city
+    visible_after_mission: prologue
+    evidence:
+      basis: best-guess
+      note: Listed as a Vice City district on gta.wiki.
+    sources:
+      - url: https://gta.wiki/w/Vice_City
+        title: "gta.wiki: Vice City"
+        accessed: "2026-11-28"
+  - slug: little-cuba
+    name: Little Cuba
+    kind: district
+    parent: vice-city
+    visible_after_mission: prologue
+    evidence:
+      basis: best-guess
+      note: Listed as a Vice City district on gta.wiki.
+    sources:
+      - url: https://gta.wiki/w/Vice_City
+        title: "gta.wiki: Vice City"
+        accessed: "2026-11-28"
+  - slug: downtown-vice-city
+    name: Downtown Vice City
+    kind: district
+    parent: vice-city
+    visible_after_mission: prologue
+    evidence:
+      basis: best-guess
+      note: Listed as a Vice City district on gta.wiki.
+    sources:
+      - url: https://gta.wiki/w/Vice_City
+        title: "gta.wiki: Vice City"
+        accessed: "2026-11-28"
+  - slug: vice-beach
+    name: Vice Beach
+    kind: district
+    parent: vice-city
+    visible_after_mission: prologue
+    evidence:
+      basis: best-guess
+      note: >-
+        Sources conflict. gta.wiki's Vice Beach page calls it a separate city in
+        Vice-Dale County that is part of the Vice City metropolitan area; its Vice
+        City page lists it as a neighbouring city, not a district. Owner ruling
+        2026-11-28: a Vice City district. Washington Beach is not a district and
+        not an alias.
+    sources:
+      - url: https://gta.wiki/w/Vice_Beach
+        title: "gta.wiki: Vice Beach"
+        accessed: "2026-11-28"
+      - url: https://gta.wiki/w/Vice_City
+        title: "gta.wiki: Vice City"
+        accessed: "2026-11-28"
+  - slug: capri
+    name: Capri
+    kind: district
+    parent: mariana-county
+    visible_after_mission: prologue
+    evidence:
+      basis: best-guess
+      note: Listed as a city of Mariana County on gta.wiki.
+    sources:
+      - url: https://gta.wiki/w/Mariana_County
+        title: "gta.wiki: Mariana County"
+        accessed: "2026-11-28"
+  - slug: millport
+    name: Millport
+    kind: district
+    parent: lummox-county
+    visible_after_mission: prologue
+    evidence:
+      basis: best-guess
+      note: Listed as a settlement of Lummox County on gta.wiki.
+    sources:
+      - url: https://gta.wiki/w/Lummox_County
+        title: "gta.wiki: Lummox County"
+        accessed: "2026-11-28"
+  - slug: hamlet
+    name: Hamlet
+    kind: district
+    parent: vice-dale-county
+    visible_after_mission: prologue
+    evidence:
+      basis: best-guess
+      note: Listed under Vice-Dale County on gta.wiki.
+    sources:
+      - url: https://gta.wiki/w/Vice-Dale_County
+        title: "gta.wiki: Vice-Dale County"
+        accessed: "2026-11-28"

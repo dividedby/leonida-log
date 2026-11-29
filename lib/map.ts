@@ -13,10 +13,11 @@ import { isAreaVisible, missionTitle, nextGate } from "./gates";
  * but "No longer available"), so counts, chips and ticks match the checklist.
  *
  * An unreached region is identified only by its `index`: its position among
- * the top-level areas (no `parent`) in areas.yaml file order. It carries no
- * name, slug or href, and no count of any kind, so the map can't say where
- * hidden content is. The schematic draws one shape per region in that order,
- * so a new region goes at the end of areas.yaml, never in the middle.
+ * the regions (`kind` "region"; counties and districts don't count) in
+ * areas.yaml file order. It carries no name, slug or href, and no count of any
+ * kind, so the map can't say where hidden content is. The schematic draws one
+ * shape per region in that order, so a new region goes at the end of the
+ * regions in areas.yaml, never in the middle.
  */
 
 export type MapRegion =
@@ -108,7 +109,7 @@ export function mapView(
   const sections = mapSections(data, current, checks);
   const gate = nextGate(data, current);
   const regions = data.areas
-    .filter((a) => a.parent === undefined)
+    .filter((a) => a.kind === "region")
     .map((area, index): MapRegion => {
       if (!isAreaVisible(data, area, current)) return { reached: false, index };
       return {
@@ -134,9 +135,9 @@ export function mapView(
 }
 
 /**
- * The sheet for a region or district; null for an unknown slug, an area not
- * yet visible, or a district whose region is not visible, so the route can't
- * tell them apart.
+ * The sheet for a region or district; null for an unknown slug, a county (no
+ * county sheet yet), an area not yet visible, or a district whose region is
+ * not visible, so the route can't tell them apart.
  */
 export function areaSheet(
   data: CuratedData,
@@ -146,7 +147,8 @@ export function areaSheet(
 ): AreaSheet | null {
   const sections = mapSections(data, current, checks);
   const area = data.areas.find((a) => a.slug === slug);
-  if (!area || !isAreaVisible(data, area, current)) return null;
+  if (!area || area.kind === "county") return null;
+  if (!isAreaVisible(data, area, current)) return null;
   const parent =
     area.parent === undefined
       ? undefined

@@ -372,14 +372,69 @@ describe("parseCurated", () => {
       error: 'area "r1" is its own parent',
     },
     {
-      name: "parent that has a parent itself",
+      name: "area without a kind",
+      edit: (r) => delete r.areas.areas[0].kind,
+      error: "areas.yaml: areas.0.kind",
+    },
+    {
+      name: "area with an unknown kind",
+      edit: (r) => (r.areas.areas[0].kind = "town"),
+      error: "areas.yaml: areas.0.kind",
+    },
+    {
+      name: "county with a parent",
+      edit: (r) => (r.areas.areas[3].parent = "r1"),
+      error: 'area "c1" is a county and has no parent',
+    },
+    {
+      name: "region without a parent",
+      edit: (r) => delete r.areas.areas[0].parent,
+      error: 'area "r1" is a region and needs a parent county',
+    },
+    {
+      name: "region whose parent is a region",
       edit: (r) => (r.areas.areas[1].parent = "r1"),
-      error: 'area "d1" has parent "r2" which has a parent itself',
+      error: 'area "r2" is a region whose parent "r1" is not a county',
+    },
+    {
+      name: "region whose parent is a district",
+      edit: (r) => (r.areas.areas[0].parent = "d1"),
+      error: 'area "r1" is a region whose parent "d1" is not a county',
+    },
+    {
+      name: "district without a parent",
+      edit: (r) => delete r.areas.areas[2].parent,
+      error: 'area "d1" is a district and needs a parent',
+    },
+    {
+      name: "district whose parent is a district",
+      edit: (r) => (r.areas.areas[1].kind = "district"),
+      error:
+        'area "d1" is a district whose parent "r2" is a district (districts don\'t nest)',
     },
     {
       name: "district visible before its parent",
       edit: (r) => (r.areas.areas[2].visible_after_mission = "m4"),
       error: 'area "d1" is visible before its parent "r2"',
+    },
+    {
+      name: "district visible before its county parent",
+      edit: (r) => {
+        r.areas.areas[2].parent = "c1";
+        r.areas.areas[2].visible_after_mission = "m4";
+        r.areas.areas[3].visible_after_mission = "m5";
+      },
+      error: 'area "d1" is visible before its parent "c1"',
+    },
+    {
+      name: "county name already used (case-insensitive)",
+      edit: (r) => (r.areas.areas[3].name = "REGION one"),
+      error: 'area "c1" has name "REGION one" already used by area "r1"',
+    },
+    {
+      name: "county alias already used by another area",
+      edit: (r) => (r.areas.areas[3].aliases = ["the region"]),
+      error: 'area "c1" has alias "the region" already used by area "r1"',
     },
     {
       name: "area with an unknown visible_after_mission",
@@ -498,14 +553,16 @@ describe("parseCurated", () => {
   });
 
   describe("areas", () => {
-    it("keeps slug, name, aliases, visibility, parent and sources, in file order", () => {
+    it("keeps slug, name, kind, aliases, visibility, parent and sources, in file order", () => {
       const { areas } = parseCurated(fixtureRaw());
       expect(areas).toEqual([
         {
           slug: "r1",
           name: "Region One",
+          kind: "region",
           aliases: ["the Region"],
           visible_after_mission: "m1",
+          parent: "c1",
           sources: [
             {
               url: "https://example.com/guide",
@@ -514,15 +571,22 @@ describe("parseCurated", () => {
             },
           ],
         },
-        expect.objectContaining({ slug: "r2", visible_after_mission: "m5" }),
+        expect.objectContaining({
+          slug: "r2",
+          kind: "region",
+          parent: "c1",
+          visible_after_mission: "m5",
+        }),
         expect.objectContaining({
           slug: "d1",
+          kind: "district",
           parent: "r2",
           visible_after_mission: "m6",
         }),
+        expect.objectContaining({ slug: "c1", kind: "county" }),
       ]);
       expect(areas[1]).not.toHaveProperty("aliases");
-      expect(areas[1]).not.toHaveProperty("parent");
+      expect(areas[3]).not.toHaveProperty("parent");
     });
 
     it("accepts an empty areas list", () => {
@@ -537,6 +601,14 @@ describe("parseCurated", () => {
       const data = parseCurated(raw);
       expect(JSON.stringify(data)).not.toContain('"evidence"');
       expect(data.areas[0].slug).toBe("r1");
+    });
+
+    it("accepts a district under a county as well as under a region", () => {
+      const raw = fixtureRaw();
+      raw.areas.areas[2].parent = "c1";
+      raw.areas.areas[2].visible_after_mission = "m1";
+      const data = parseCurated(raw);
+      expect(data.areas[2]).toMatchObject({ kind: "district", parent: "c1" });
     });
 
     it("accepts a district visible at the same mission as its parent", () => {

@@ -1,10 +1,10 @@
 import { describe, expect, it } from "vitest";
 import { checklistView } from "./checklist";
 import { loadCurated } from "./curated-load";
-import type { CuratedData } from "./curated";
+import { parseCurated, type CuratedData } from "./curated";
 import { isAreaVisible, nextGate } from "./gates";
 import { areaSheet, mapView } from "./map";
-import { placedData } from "./test-fixtures/placed";
+import { placedData, placedRaw } from "./test-fixtures/placed";
 
 const data = placedData();
 const real = loadCurated();
@@ -24,6 +24,10 @@ function sheetOf(
   if (!sheet) throw new Error(`no sheet ${slug} at ${current}`);
   return sheet;
 }
+
+/** The map's regions, in areas.yaml order: the index space of the schematic. */
+const regionsOf = (curated: CuratedData) =>
+  curated.areas.filter((a) => a.kind === "region");
 
 function regionAt(current: string, index: number, checks = none) {
   const region = mapView(data, current, checks).regions[index];
@@ -91,14 +95,42 @@ describe("mapView regions", () => {
   });
 
   it("keeps one index space for reached and unreached regions", () => {
-    // index is the position among top-level areas in areas.yaml: the schematic
-    // draws region i with shape i whether or not it is reached.
-    const topLevel = data.areas.filter((a) => a.parent === undefined);
-    expect(topLevel.map((a) => a.slug)).toEqual(["r1", "r2"]);
+    // index is the position among regions in areas.yaml: the schematic draws
+    // region i with shape i whether or not it is reached.
+    const regions = regionsOf(data);
+    expect(regions.map((a) => a.slug)).toEqual(["r1", "r2"]);
     const reached = mapView(data, "m8", none).regions;
     expect(reached.map((r) => (r.reached ? r.name : null))).toEqual(
-      topLevel.map((a) => a.name),
+      regions.map((a) => a.name),
     );
+  });
+
+  it("leaves a county out of the view; its name, slug and href appear nowhere", () => {
+    expect(data.areas.some((a) => a.kind === "county")).toBe(true);
+    for (const current of mainSlugs) {
+      const view = mapView(data, current, none);
+      expect(view.regions).toHaveLength(2);
+      const json = JSON.stringify(view);
+      for (const text of ["County One", "c1", "/map/c1"]) {
+        expect(json, `${current}: ${text}`).not.toContain(text);
+      }
+    }
+  });
+
+  it("keeps the index when a county is placed first in the file", () => {
+    const first = {
+      ...data,
+      areas: [
+        ...data.areas.filter((a) => a.kind === "county"),
+        ...data.areas.filter((a) => a.kind !== "county"),
+      ],
+    };
+    expect(first.areas[0].kind).toBe("county");
+    for (const current of mainSlugs) {
+      expect(mapView(first, current, none)).toEqual(
+        mapView(data, current, none),
+      );
+    }
   });
 });
 
@@ -325,6 +357,43 @@ describe("areaSheet", () => {
     expect(areaSheet(data, current, none, slug)).toBeNull();
   });
 
+  it("is null for a county at every mission, though its regions are open", () => {
+    for (const curated of [data, real]) {
+      for (const county of curated.areas.filter((a) => a.kind === "county")) {
+        for (const mission of curated.missions) {
+          expect(
+            areaSheet(curated, mission.slug, none, county.slug),
+            `${county.slug} at ${mission.slug}`,
+          ).toBeNull();
+        }
+      }
+    }
+  });
+
+  it("gives a region the same sheet and badge when a district with no rows is added", () => {
+    const raw = placedRaw();
+    raw.areas.areas.push({
+      slug: "d2",
+      name: "District Two",
+      kind: "district",
+      parent: "r2",
+      visible_after_mission: "m5",
+      sources: raw.areas.areas[0].sources,
+    });
+    const grown = parseCurated(raw);
+    for (const current of mainSlugs) {
+      expect(mapView(grown, current, none), current).toEqual(
+        mapView(data, current, none),
+      );
+      for (const slug of ["r1", "r2"]) {
+        expect(
+          areaSheet(grown, current, none, slug),
+          `${slug} at ${current}`,
+        ).toEqual(areaSheet(data, current, none, slug));
+      }
+    }
+  });
+
   it("is present for a visible district", () => {
     expect(areaSheet(data, "m6", none, "d1")).not.toBeNull();
   });
@@ -434,6 +503,7 @@ describe.each([
       for (const a of curated.areas) {
         const sheet = areaSheet(curated, mission.slug, none, a.slug);
         const open =
+          a.kind !== "county" &&
           isAreaVisible(curated, a, mission.slug) &&
           (a.parent === undefined ||
             isAreaVisible(
@@ -449,7 +519,7 @@ describe.each([
   it("show every region by index and name only the reached ones", () => {
     for (const mission of curated.missions) {
       const view = mapView(curated, mission.slug, none);
-      const top = curated.areas.filter((a) => a.parent === undefined);
+      const top = regionsOf(curated);
       expect(view.regions.map((r) => r.index)).toEqual(top.map((_, i) => i));
       view.regions.forEach((r, i) => {
         expect(r.reached, `${top[i].slug} at ${mission.slug}`).toBe(

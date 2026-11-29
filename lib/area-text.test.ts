@@ -6,6 +6,7 @@ import { areaTextLeaks, namesArea } from "./area-text";
 const keys: Area = {
   slug: "keys",
   name: "Leonida Keys",
+  kind: "region",
   aliases: ["the Keys"],
   visible_after_mission: "m1",
   sources: [],
@@ -28,7 +29,7 @@ describe("namesArea", () => {
 });
 
 describe("areaTextLeaks", () => {
-  // r1 visible m1, r2 ("Region Two") m5, d1 ("District One") m6
+  // r1 visible m1, r2 ("Region Two") m5, d1 ("District One") m6, c1 m1
   it("is empty for the fixture", () => {
     expect(areaTextLeaks(parseCurated(fixtureRaw()))).toEqual([]);
   });
@@ -104,5 +105,46 @@ describe("areaTextLeaks", () => {
     const raw = fixtureRaw();
     edit(raw);
     expect(areaTextLeaks(parseCurated(raw))).toEqual([]);
+  });
+});
+
+describe("areaTextLeaks for a district under a county", () => {
+  // d1 becomes "Town One", under county c1, visible at m6.
+  const townOne = (raw: FixtureRaw) => {
+    raw.areas.areas[2].name = "Town One";
+    raw.areas.areas[2].parent = "c1";
+  };
+  const leaks = (edit: (raw: FixtureRaw) => void) => {
+    const raw = fixtureRaw();
+    townOne(raw);
+    edit(raw);
+    return areaTextLeaks(parseCurated(raw));
+  };
+
+  it("flags an item that names it before it is visible", () => {
+    expect(
+      leaks((r) => (r.itemFiles.m3.items[0].how_to = "Head to Town One.")),
+    ).toContain("item a names Town One");
+  });
+
+  it("allows an item visible once it is", () => {
+    expect(
+      leaks((r) => (r.itemFiles.m7.items[1].how_to = "Head to Town One.")),
+    ).toEqual([]);
+  });
+
+  it("flags a mission title that names it", () => {
+    expect(
+      leaks((r) => (r.missions.missions[10].title = "Trip to Town One")),
+    ).toContain("optional o3 names Town One");
+  });
+
+  it("does not match its name inside a longer word", () => {
+    expect(
+      leaks(
+        (r) =>
+          (r.itemFiles.m3.items[0].how_to = "Town Oneself, or Uptown One."),
+      ),
+    ).toEqual([]);
   });
 });

@@ -75,8 +75,9 @@ function area(
  * Valid raw curated input: 2 chapters, 8 main missions (m1-m4, m5-m8), gates
  * at m3 and m7, and 4 optionals listed after the mains: o1 (opens m1, closes
  * m3), o2 (opens o1, closes m3), o3 (opens m2, closes m7), o4 (opens m5,
- * never closes). Areas: r1 "Region One" (visible m1, alias "the Region"), r2
- * "Region Two" (m5) and district d1 "District One" under r2 (m6); none is
+ * never closes). Areas: r1 "Region One" (region, visible m1, alias "the
+ * Region"), r2 "Region Two" (region, m5), district d1 "District One" under r2
+ * (m6), and county c1 "County One" (m1) last, parent of both regions; none is
  * placed on an item or optional. A fresh copy per call so tests can mutate it freely.
  */
 export function fixtureRaw(): FixtureRaw {
@@ -111,9 +112,14 @@ export function fixtureRaw(): FixtureRaw {
     },
     areas: {
       areas: [
-        area("r1", "Region One", "m1", { aliases: ["the Region"] }),
-        area("r2", "Region Two", "m5"),
-        area("d1", "District One", "m6", { parent: "r2" }),
+        area("r1", "Region One", "m1", {
+          kind: "region",
+          parent: "c1",
+          aliases: ["the Region"],
+        }),
+        area("r2", "Region Two", "m5", { kind: "region", parent: "c1" }),
+        area("d1", "District One", "m6", { kind: "district", parent: "r2" }),
+        area("c1", "County One", "m1", { kind: "county" }),
       ],
     },
     itemFiles: {
