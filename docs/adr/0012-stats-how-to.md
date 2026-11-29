@@ -8,7 +8,7 @@ Status: Accepted. Extends [ADR 0002](0002-spoiler-gating-by-current-mission.md) 
 Issue #61 asks for a how-to on Stats: how each stat rises, where to train, and what the game's Fitness challenges ask. ADR 0009 left `/stats` as two cards of StatRings and one Tip chip, with "no how-to links: no curated source backs one". Research on 2026-11-29 (20 agents, issue #61) now backs one:
 
 - **Rules:** Strength rises from weights, Cardio from cardio kit and outdoor exercise, Focus from range challenges. Focus never slips (IGN, VI Field Guide); Strength and Cardio can.
-- **Places:** nine gyms and outdoor gyms with fees, from PowerPyx and Game8 (two sources, agreeing on every name and price), with gta.wiki as a third source for most fees. Memberships are paid once and shared by both characters (Shacknews, a first-hand report); gains stay per character.
+- **Places:** nine gyms and outdoor gyms with fees, from PowerPyx and Game8 (two sources; only PowerPyx was rechecked, Game8 answered 403), with gta.wiki as a third source for most fees. Memberships are paid once and shared by both characters (Shacknews, a first-hand report); gains stay per character.
 - **Fitness challenges:** the game lists ten under Progress > Challenges (PowerPyx and VI Field Guide, word for word, so possible copies of the in-game text; Reddit first-hand reports for three). No Fitness challenge is required by a trophy or by 100%, and none can be missed.
 
 Not every how-to belongs in a checklist. An item belongs to a gate's checklist; a gym or a rule has no gate. The content also names areas, so it can leak: a gym's area name, or a gym that only exists after a late mission.
@@ -27,7 +27,7 @@ Three layouts were mocked in the design reference (v8, section "Stats how-to"): 
 - **Not on the Map or Home.** ADR 0010 and 0011 keep locked counts off the Map and the Map shows checklist rows only. Training places and challenges are not checklist rows. Home is unchanged.
 - **Confidence:** no labels (ADR 0008). Where sources split a fee, the higher one shows, so the player brings enough (Zenith: $900 against $750); the split goes in `evidence`.
 - **Characters:** a membership is paid once and shared by Jason and Lucia. Gains are per character. The two Regime challenges need both characters at level 4.
-- **Gym gates:** no source ties a gym to a mission. Under ADR 0008 (latest plausible) a place takes the latest plausible mission, recorded in `evidence`.
+- **Gym gates:** no source names the mission a gym opens after; players report using Vice City gyms early. Under ADR 0008 (latest plausible) a place takes the latest plausible mission, recorded in `evidence`.
 
 ## Extends
 
