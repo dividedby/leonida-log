@@ -299,10 +299,64 @@ export function pickerChapters(
   }));
 }
 
+/** What a training rule, place or challenge carries for gating (ADR 0012). */
+export interface TrainingGate {
+  visible_after_mission: string;
+  area?: string;
+}
+
 /**
- * Whether the user may tick `id` at `current`: a visible item or an opened
- * optional mission. Anything hidden or unknown is not, so a forged form
- * can't reach content past the current mission.
+ * A training entry shows once the user has reached its visible_after_mission
+ * and its area, if set, is visible. An unknown area is hidden.
+ */
+export function isTrainingVisible(
+  data: CuratedData,
+  entry: TrainingGate,
+  current: string,
+): boolean {
+  if (orderOf(data, entry.visible_after_mission) > orderOf(data, current)) {
+    return false;
+  }
+  if (entry.area === undefined) return true;
+  const area = data.areas.find((a) => a.slug === entry.area);
+  return area !== undefined && isAreaVisible(data, area, current);
+}
+
+/**
+ * The hidden entries of one training section. Only the count and the unlock
+ * mission (a main mission slug) show. An entry unlocks at the later of its own
+ * mission and its area's; the summary names the earliest of those.
+ */
+export function trainingLocked(
+  data: CuratedData,
+  entries: TrainingGate[],
+  current: string,
+): LockedSummary {
+  let count = 0;
+  let unlockOrder = Infinity;
+  let unlockMission: string | null = null;
+  for (const entry of entries) {
+    if (isTrainingVisible(data, entry, current)) continue;
+    count++;
+    const areaMission = data.areas.find(
+      (a) => a.slug === entry.area,
+    )?.visible_after_mission;
+    let mission = entry.visible_after_mission;
+    if (areaMission && orderOf(data, areaMission) > orderOf(data, mission)) {
+      mission = areaMission;
+    }
+    if (orderOf(data, mission) < unlockOrder) {
+      unlockOrder = orderOf(data, mission);
+      unlockMission = mission;
+    }
+  }
+  return { count, unlockMission };
+}
+
+/**
+ * Whether the user may tick `id` at `current`: a visible item, an opened
+ * optional mission or a visible Fitness challenge. Anything hidden or unknown
+ * is not, so a forged form can't reach content past the current mission.
  */
 export function isTickable(
   data: CuratedData,
@@ -312,7 +366,7 @@ export function isTickable(
   const item = data.items.find((i) => i.id === id);
   if (item) return isVisible(data, item, current);
   const optional = data.optionalMissions.find((o) => o.slug === id);
-  return (
-    optional !== undefined && optional.opensOrder <= orderOf(data, current)
-  );
+  if (optional) return optional.opensOrder <= orderOf(data, current);
+  const challenge = data.training.challenges.find((c) => c.id === id);
+  return challenge !== undefined && isTrainingVisible(data, challenge, current);
 }

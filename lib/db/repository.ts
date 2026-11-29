@@ -62,10 +62,12 @@ function oneOf<T extends string>(
  */
 export function createRepository(db: Db, curated: CuratedData) {
   const missionSlugs = new Set(curated.missions.map((m) => m.slug));
-  // Optional missions are derived checklist rows, ticked like items.
+  // Optional missions are derived checklist rows and Fitness challenges are
+  // training entries; both are ticked like items, under one key space.
   const itemIds = new Set([
     ...curated.items.map((i) => i.id),
     ...curated.optionalMissions.map((o) => o.slug),
+    ...curated.training.challenges.map((c) => c.id),
   ]);
 
   function upsertProgress(
