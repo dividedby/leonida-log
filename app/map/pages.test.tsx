@@ -1,13 +1,21 @@
 import { renderToStaticMarkup } from "react-dom/server";
 import { beforeEach, describe, expect, it, vi } from "vitest";
+import type { CuratedData } from "@/lib/curated";
+import { loadCurated } from "@/lib/curated-load";
 import { isAreaVisible, nextGate } from "@/lib/gates";
 import { placedData } from "@/lib/test-fixtures/placed";
+import { treeData } from "@/lib/test-fixtures/tree";
 
 const state = vi.hoisted(() => ({
   current: null as string | null,
   checked: new Set<string>(),
+  data: null as unknown as CuratedData,
 }));
-const data = placedData();
+const placed = placedData();
+const tree = treeData();
+const real = loadCurated();
+// The first tests run on the placed fixture; later ones switch `state.data`.
+const data = placed;
 
 vi.mock("server-only", () => ({}));
 vi.mock("@/app/actions", () => ({
@@ -15,7 +23,7 @@ vi.mock("@/app/actions", () => ({
   markMissionDone: vi.fn(),
 }));
 vi.mock("@/lib/server/data", () => ({
-  getCurated: () => data,
+  getCurated: () => state.data,
   getRepository: () => ({
     getProgress: () => ({ currentMission: state.current }),
     checkedItemIds: () => state.checked,
@@ -44,6 +52,7 @@ async function thrownDigest(run: () => unknown): Promise<string> {
 beforeEach(() => {
   state.current = "m1";
   state.checked = new Set();
+  state.data = placed;
 });
 
 describe("/map", () => {
@@ -101,7 +110,7 @@ describe("/map/[area]", () => {
     const markup = await renderArea("r1");
     expect(markup).toContain("Region One");
     expect(markup).toContain("Item a");
-    expect(markup).not.toContain("·");
+    expect(markup).not.toContain('aria-hidden="true">·<');
     expect(markup).toContain('href="/map"');
   });
 
@@ -130,33 +139,171 @@ describe("/map/[area]", () => {
       /^NEXT_REDIRECT;.*\/onboarding/,
     );
   });
+});
 
-  it("names nothing past the current mission at any mission", async () => {
-    for (const mission of data.missions) {
+/** The eyebrow and subtitle: the header's `small` paragraphs. */
+const smalls = (markup: string) =>
+  [...markup.matchAll(/<p class="[^"]*small[^"]*">([^<]*)<\/p>/g)].map(
+    (m) => m[1],
+  );
+/** The NavRows: area links (not the back link) with their aria-label. */
+const navLinks = (markup: string) =>
+  [...markup.matchAll(/<a [^>]*>/g)]
+    .map(([tag]) => [
+      /href="(\/map\/[^"]+)"/.exec(tag)?.[1],
+      /aria-label="([^"]+)"/.exec(tag)?.[1],
+    ])
+    .filter(([href, label]) => href && label);
+const groups = (markup: string) =>
+  [...markup.matchAll(/<h2 class="[^"]*">([^<]*)<\/h2>/g)].map((m) => m[1]);
+
+describe("/map/[area] on the tree fixture", () => {
+  beforeEach(() => {
+    state.data = tree;
+  });
+
+  it("renders a county with its regions, rows and towns", async () => {
+    state.current = "m3";
+    const markup = await renderArea("c1");
+    expect(smalls(markup)).toEqual(["Map", "Regions and towns"]);
+    expect(markup).toContain("County One");
+    expect(markup).toContain("Back to map");
+    // Region One (reached) and Town Three (m3), each with its count.
+    expect(navLinks(markup)).toEqual([
+      ["/map/r1", "Region One, 3 to do"],
+      ["/map/d3", "Town Three, 1 to do"],
+    ]);
+    expect(groups(markup)).toEqual(
+      expect.arrayContaining(["Regions", "Towns"]),
+    );
+    expect(markup).toContain("Item f");
+    expect(markup).toContain("Item h");
+    expect(markup).not.toContain("Region Two");
+  });
+
+  it("orders a county's groups: regions, then rows, then towns", async () => {
+    state.current = "m3";
+    const markup = await renderArea("c1");
+    const at = (text: string) => markup.indexOf(text);
+    expect(at(">Regions<")).toBeLessThan(at("Item f"));
+    expect(at("Item f")).toBeLessThan(at(">Towns<"));
+  });
+
+  it("leaves out a county's empty Towns group", async () => {
+    state.current = "m1";
+    const markup = await renderArea("c1");
+    expect(groups(markup)).not.toContain("Towns");
+    expect(markup).not.toContain("Town Three");
+  });
+
+  it("renders a region with its county in the eyebrow and its districts as rows", async () => {
+    state.current = "m6";
+    const markup = await renderArea("r2");
+    expect(smalls(markup)[0]).toBe("Map · County One");
+    expect(smalls(markup)[1]).toMatch(/to do here$/);
+    // District One has nothing to do yet, so its row carries no count.
+    expect(navLinks(markup)).toEqual([["/map/d1", "District One"]]);
+    expect(groups(markup)).toContain("Districts");
+    expect(markup).toContain('href="/map"');
+  });
+
+  it("shows a district row's count on its region's sheet", async () => {
+    state.current = "m1";
+    expect(navLinks(await renderArea("r1"))).toContainEqual([
+      "/map/d2",
+      "District Two, 1 to do",
+    ]);
+  });
+
+  it("lists only reached districts on a region sheet", async () => {
+    state.current = "m5";
+    const markup = await renderArea("r2");
+    expect(markup).not.toContain("District One");
+    expect(markup).not.toContain("/map/d1");
+    expect(groups(markup)).not.toContain("Districts");
+  });
+
+  it("renders a district with its region in the eyebrow and a back link to it", async () => {
+    state.current = "m1";
+    const markup = await renderArea("d2");
+    expect(smalls(markup)).toEqual(["Map · Region One", "1 to do here"]);
+    expect(markup).toContain("District Two");
+    expect(markup).toContain("Item g");
+    expect(markup).toContain('href="/map/r1"');
+    expect(markup).toContain("Back to Region One");
+    // The sheet's own rows carry no area tag.
+    expect(markup).not.toContain('aria-hidden="true">·<');
+  });
+
+  it("sends a town's back link to its county", async () => {
+    state.current = "m3";
+    const markup = await renderArea("d3");
+    expect(smalls(markup)[0]).toBe("Map · County One");
+    expect(markup).toContain('href="/map/c1"');
+    expect(markup).toContain("Back to County One");
+  });
+
+  it("shows no count on a row with nothing left", async () => {
+    state.current = "m3";
+    state.checked = new Set(["h"]);
+    const markup = await renderArea("c1");
+    expect(navLinks(markup)).toContainEqual(["/map/d3", "Town Three"]);
+  });
+
+  it.each([
+    ["a hidden county", "c2"],
+    ["a hidden region", "r2"],
+    ["a hidden region of a hidden county", "r3"],
+    ["a hidden district", "d1"],
+    ["a hidden town", "d3"],
+  ])("answers %s with the same 404 as an unknown slug", async (_, slug) => {
+    state.current = "m1";
+    const hidden = await thrownDigest(() => renderArea(slug));
+    const unknown = await thrownDigest(() => renderArea("not-an-area"));
+    expect(hidden).toMatch(/404/);
+    expect(hidden).toBe(unknown);
+  });
+});
+
+describe("/map/[area] names nothing past the current mission", () => {
+  it.each([
+    ["the placed fixture", placed],
+    ["the tree fixture", tree],
+    ["the real data", real],
+  ])("on %s, at every mission", { timeout: 120_000 }, async (_, curated) => {
+    state.data = curated;
+    for (const mission of curated.missions) {
       state.current = mission.slug;
-      const gate = nextGate(data, mission.slug);
-      for (const area of data.areas) {
-        if (!isAreaVisible(data, area, mission.slug)) continue;
-        let markup: string;
-        try {
-          markup = await renderArea(area.slug);
-        } catch {
-          continue;
-        }
-        for (const hidden of data.areas) {
-          if (isAreaVisible(data, hidden, mission.slug)) continue;
-          expect(markup, `${mission.slug}/${area.slug}`).not.toContain(
-            hidden.name,
+      const gate = nextGate(curated, mission.slug);
+      for (const area of curated.areas) {
+        if (!isAreaVisible(curated, area, mission.slug)) continue;
+        const markup = await renderArea(area.slug);
+        const where = `${mission.slug}/${area.slug}`;
+        for (const hidden of curated.areas) {
+          if (isAreaVisible(curated, hidden, mission.slug)) continue;
+          for (const text of [hidden.name, ...(hidden.aliases ?? [])]) {
+            expect(markup, `${where}: ${text}`).not.toContain(text);
+          }
+          expect(markup, `${where}: /map/${hidden.slug}`).not.toContain(
+            `/map/${hidden.slug}`,
           );
         }
-        for (const later of data.missions) {
+        for (const later of curated.missions) {
           if (later.order <= mission.order || later.slug === gate?.mission) {
             continue;
           }
-          expect(markup).not.toContain(later.title);
+          expect(markup, `${where}: ${later.title}`).not.toContain(later.title);
         }
-        expect(markup).not.toMatch(/unlock|locked/i);
+        expect(markup, where).not.toMatch(/unlock|locked/i);
       }
     }
+  });
+
+  it("has hidden areas to leak on the tree fixture", () => {
+    // The sweep proves nothing if every area is visible from the start.
+    const first = tree.missions[0].slug;
+    expect(
+      tree.areas.filter((a) => !isAreaVisible(tree, a, first)).length,
+    ).toBeGreaterThan(3);
   });
 });

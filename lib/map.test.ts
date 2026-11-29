@@ -365,6 +365,7 @@ describe("areaSheet", () => {
     expect(sheetOf("m8", "r1")).toEqual({
       kind: "region",
       back: { href: "/map", label: "Back to map" },
+      parent: "County One",
       districts: [],
       header: {
         name: "Region One",
@@ -634,6 +635,7 @@ describe("district sheet", () => {
       "back",
       "header",
       "kind",
+      "parent",
       "sections",
     ]);
   });
@@ -676,6 +678,21 @@ describe("area sheet back target", () => {
     },
   ])("is $back.href for $slug", ({ current, slug, back }) => {
     expect(sheetOf(current, slug, none, tree).back).toEqual(back);
+  });
+});
+
+describe("area sheet parent", () => {
+  it.each([
+    { current: "m1", slug: "c1", parent: undefined },
+    { current: "m1", slug: "r1", parent: "County One" },
+    { current: "m1", slug: "d2", parent: "Region One" },
+    { current: "m3", slug: "d3", parent: "County One" },
+    { current: "m6", slug: "d1", parent: "Region Two" },
+  ])("is $parent for $slug", ({ current, slug, parent }) => {
+    const sheet = sheetOf(current, slug, none, tree);
+    expect(sheet.parent).toBe(parent);
+    // A county has no parent key at all, not an undefined one.
+    expect("parent" in sheet).toBe(parent !== undefined);
   });
 });
 
@@ -947,8 +964,8 @@ const LINK = ["badge", "href", "name"];
 const REACHED = ["badge", "href", "index", "name", "reached"];
 const SHEET_KEYS = {
   county: ["back", "header", "kind", "regions", "sections", "towns"],
-  region: ["back", "districts", "header", "kind", "sections"],
-  district: ["back", "header", "kind", "sections"],
+  region: ["back", "districts", "header", "kind", "parent", "sections"],
+  district: ["back", "header", "kind", "parent", "sections"],
 };
 
 /**

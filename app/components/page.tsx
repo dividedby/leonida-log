@@ -3,6 +3,7 @@ import { CategoryHeader } from "@/components/CategoryHeader/CategoryHeader";
 import { Chip } from "@/components/Chip/Chip";
 import { ExitSign } from "@/components/ExitSign/ExitSign";
 import { LockedRow } from "@/components/LockedRow/LockedRow";
+import { NavRow } from "@/components/NavRow/NavRow";
 import { PostcardHeader } from "@/components/PostcardHeader/PostcardHeader";
 import { PrimaryButton } from "@/components/PrimaryButton/PrimaryButton";
 import { ProgressBar } from "@/components/ProgressBar/ProgressBar";
@@ -138,6 +139,12 @@ function Column({ theme }: { theme: "light" | "dark" }) {
             },
           ]}
         />
+      </Specimen>
+
+      <Specimen name="NavRow">
+        <CategoryHeader title="Districts" count={2} />
+        <NavRow href="/map/stockyard" name="Stockyard" badge={3} />
+        <NavRow href="/map/vice-beach" name="Vice Beach" badge={0} />
       </Specimen>
 
       <Specimen name="Chip">

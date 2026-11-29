@@ -36,6 +36,8 @@ export default async function ItemDetail({
   if (detail === null) notFound();
 
   const chips = chipsFor(detail.closes);
+  // Absent while any level is hidden; never fall back to `area` alone.
+  const { path } = detail;
 
   return (
     <div className={styles.frame}>
@@ -47,12 +49,17 @@ export default async function ItemDetail({
         <Link className={styles.back} href="/checklist">
           Back to checklist
         </Link>
-        {detail.area ? (
+        {path ? (
           <p className={styles.area}>
             Area:{" "}
-            <Link className={styles.areaLink} href={`/map/${detail.area.slug}`}>
-              {detail.area.name}
-            </Link>
+            {path.map((level, i) => (
+              <span key={level.slug} className={styles.level}>
+                <Link className={styles.areaLink} href={`/map/${level.slug}`}>
+                  {level.name}
+                </Link>
+                {i < path.length - 1 ? "," : null}
+              </span>
+            ))}
           </p>
         ) : null}
         {chips.length > 0 ? (
