@@ -30,6 +30,8 @@ export async function setItemChecked(formData: FormData): Promise<void> {
   revalidatePath("/more/trophies/[id]", "page");
   // The map's badges and every area sheet count the same rows.
   revalidatePath("/map", "layout");
+  // A result row ticks from the search page (ADR 0015).
+  revalidatePath("/search");
 }
 
 /**

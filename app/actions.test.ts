@@ -40,6 +40,7 @@ describe("setItemChecked", () => {
         "/more/trophies",
         "/more/trophies/[id] page",
         "/map layout",
+        "/search",
       ]),
     );
     expect(setItemCheckedInDb).toHaveBeenCalledWith(real.items[0].id, true);

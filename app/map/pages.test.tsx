@@ -106,7 +106,18 @@ describe("/map", () => {
       if (area.kind === "district") continue;
       expect(markup).toContain(`href="/map/${area.slug}"`);
     }
-    expect(markup).toContain("Tap a region or a county");
+    expect(markup).toContain("Tap an area, or search");
+  });
+
+  it("puts the search field under the header, above the schematic", () => {
+    const markup = renderMap();
+    const field = markup.indexOf('role="search"');
+    expect(field).toBeGreaterThan(markup.indexOf("</header>"));
+    expect(field).toBeLessThan(markup.indexOf('href="/map/'));
+    const form = /<form[^>]*role="search"[^>]*>/.exec(markup)?.[0] ?? "";
+    expect(form).toContain('action="/search"');
+    expect(form).toContain('method="get"');
+    expect(markup).toContain('name="q"');
   });
 
   it("names no later mission and shows no locked count, at every mission", () => {
