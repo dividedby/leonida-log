@@ -1,5 +1,11 @@
 import type { StatStripRow } from "@/components/StatStrip/StatStrip";
-import type { Category, CuratedData, Gate } from "./curated";
+import type {
+  Category,
+  CuratedData,
+  Gate,
+  Item,
+  OptionalMission,
+} from "./curated";
 import {
   areaTag,
   closesIn,
@@ -37,6 +43,39 @@ export interface ChecklistRowData {
   closes: Countdown;
 }
 
+/** An item as a checklist row: built here only, shared with the trophy detail's linked entries. */
+export function itemRowData(
+  data: CuratedData,
+  item: Item,
+  current: string,
+): ChecklistRowData {
+  return {
+    id: item.id,
+    kind: "item",
+    title: item.title,
+    category: item.category,
+    ...(item.area !== undefined && { area: item.area }),
+    closes:
+      item.lost_at_mission === undefined
+        ? { state: "never" }
+        : closesIn(data, current, item.lost_at_mission),
+  };
+}
+
+/** An optional mission as a checklist row with its countdown. */
+export function optionalRowData(
+  mission: OptionalMission,
+  closes: Countdown,
+): ChecklistRowData {
+  return {
+    id: mission.slug,
+    kind: "optional",
+    title: mission.title,
+    ...(mission.area !== undefined && { area: mission.area }),
+    closes,
+  };
+}
+
 /**
  * A gate's rows at the current mission: visible items in file order, then
  * opened optional missions. An item past its cutoff stays listed (closed).
@@ -50,25 +89,9 @@ export function gateChecklist(
     .filter(
       (i) => i.before_gate === gate.mission && isVisible(data, i, current),
     )
-    .map((i): ChecklistRowData => ({
-      id: i.id,
-      kind: "item",
-      title: i.title,
-      category: i.category,
-      ...(i.area !== undefined && { area: i.area }),
-      closes:
-        i.lost_at_mission === undefined
-          ? { state: "never" }
-          : closesIn(data, current, i.lost_at_mission),
-    }));
+    .map((i) => itemRowData(data, i, current));
   const optionals = gateOptionals(data, gate, current).map(
-    ({ mission, countdown }): ChecklistRowData => ({
-      id: mission.slug,
-      kind: "optional",
-      title: mission.title,
-      ...(mission.area !== undefined && { area: mission.area }),
-      closes: countdown,
-    }),
+    ({ mission, countdown }) => optionalRowData(mission, countdown),
   );
   return [...items, ...optionals];
 }
@@ -78,13 +101,9 @@ export function safeChecklist(
   data: CuratedData,
   current: string,
 ): ChecklistRowData[] {
-  return safeToLeave(data, current).map((o): ChecklistRowData => ({
-    id: o.slug,
-    kind: "optional",
-    title: o.title,
-    ...(o.area !== undefined && { area: o.area }),
-    closes: { state: "never" },
-  }));
+  return safeToLeave(data, current).map((o) =>
+    optionalRowData(o, { state: "never" }),
+  );
 }
 
 export function gateProgress(

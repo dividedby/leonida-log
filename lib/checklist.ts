@@ -65,11 +65,11 @@ export interface ChecklistView {
   lost: { label: string; entries: string[] } | null;
 }
 
-function rowView(
+export function rowView(
   data: CuratedData,
   current: string,
   row: ChecklistRowData,
-  checked: Set<string>,
+  checked: ReadonlySet<string>,
   disabled = false,
 ): ChecklistRowView {
   const isChecked = checked.has(row.id);
@@ -234,7 +234,7 @@ function slugified(text: string): string {
  * withheld; the entry's own gate may be named, as in its text (ADR 0002). An
  * optional's own detail only exists once it has opened, so it may name itself.
  */
-function safeSources(
+export function safeSources(
   data: CuratedData,
   current: string,
   ownGate: string | null,
