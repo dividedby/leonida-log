@@ -193,6 +193,8 @@ describe("/more/trophies", () => {
             .map((later): [string, string] => ["mission", later.title]),
         ];
         for (const [kind, text] of banned) {
+          // A shown trophy may carry a linked title in its own text: the
+          // trophy "Spin On This!" names its mission "Spin On This".
           if (shownText.some((s) => s.includes(text))) continue;
           if (markup.includes(escaped(text))) {
             leaks.push(`${mission.slug}: ${kind} ${text}`);
