@@ -6,6 +6,10 @@ All notable changes to this project are documented in this file. The format is b
 
 ## [Unreleased]
 
+### Added
+
+- Docs: the offline reading design. ADR 0013 (read-only offline reading of opened pages from a service worker, network-first and HTML only, saved pages tied to a server-rendered gate stamp and wiped whenever the current mission, spoiler mode or build changes, with the owner's rulings and the rejected alternatives) amends ADR 0001's "No offline mode in v1" and supersedes ADR 0010's "Online only" bullet, whose Status lines point to it. New glossary terms in `CONTEXT.md` (offline reading, saved page, gate stamp, device stamp, wipe, offline banner, not-saved page, write control), v5 scope and Offline reading (v5) in `docs/design.md`, and the plan in `docs/plans/v5.md`. No code change.
+
 ## [0.3.0] - 2026-11-29
 
 Map detail: five counties above the regions and districts below them, on a redrawn hand-made schematic with dashed county borders and county links, a Vice City district map, county, region and district sheets with NavRow lists, and the full area path on detail pages. Every entry is re-checked to its finest sourced level, with five new districts (Key Lento, Watson Bay, Grayson, Belville, Emerald Springs) and optional missions placed going from 10 to 51. Also: the VI Field Guide scraper source, the missables research, the Stats how-to decision, an item-title spoiler rule, and faster leak sweeps that no longer time out under load.

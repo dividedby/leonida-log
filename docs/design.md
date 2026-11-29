@@ -34,6 +34,11 @@ Built from the [idea page](https://github.com/dividedby/ideas/tree/main/projects
 - **Stats how-to:** three sections under the stat cards on `/stats`: How stats rise, Where to train and Fitness challenges, from a new curated file `training.yaml` (ADR 0012, plan in [plans/v4.md](plans/v4.md)).
 - **Out of v4:** golf and range golds as ticks, a how-to on the Map or Home, a route of its own for the how-to, confidence labels.
 
+## v5 scope
+
+- **Offline reading:** the pages the user has opened can be read with no network, read-only, from a service worker; an "Offline" banner shows and write controls are disabled (ADR 0013, plan in [plans/v5.md](plans/v5.md)).
+- **Out of v5:** writing offline (no queue, no sync), saving pages that were never opened, fetching ahead, refreshing saved pages in the background, an age limit on saved pages, caching RSC payloads, push notifications.
+
 ## Components
 
 In `components/<Name>/` (a component plus its CSS module). All are server components except ChecklistRow. MarkDone isn't in the design reference: it's a form (or link) styled as PrimaryButton. `/components` shows each one in both themes at 375px; it is `noindex`. Tokens and contrast: [branding.md](branding.md).
@@ -151,6 +156,23 @@ Decided in [ADR 0011](adr/0011-counties-and-districts.md); plan in [plans/v3.md]
 - **Romance** and **Criminal profile:** non-link rows reading "Research in progress". `data/curated` has nothing for either, and the relationship facts under Open questions are later-story spoilers, so none is rendered. Research-first plan: a later `data/curated/*.yaml` must carry `visible_after_mission` on every entry, with zod validation and leak tests, before a screen shows any of it.
 - **Settings:** the theme as three buttons (System, Light, Dark) with `aria-pressed`, posting `setTheme` (`app/more/actions.ts`). The root layout reads the saved theme per request and sets `data-theme` on `<html>` (absent for System, so the OS preference applies), so a change shows on the next render with no flash. The viewport `themeColor` stays media-based, so the browser chrome follows the OS, not the setting. A read-only line says "Spoilers: safe. Opening later content isn't available in v1."; the spoiler-mode control is deferred (ADR 0002), and `setSpoilerMode` and the column go unused.
 - With no saved mission, `/more` redirects to `/onboarding`, as Home does.
+
+### Offline reading (v5)
+
+Decided in [ADR 0013](adr/0013-offline-reading.md); plan in [plans/v5.md](plans/v5.md). Not built yet. The design reference gets the banner, the disabled controls and the not-saved page in plan step 2, and the owner picks the look before any UI code; the copy below is fixed.
+
+- **What is saved:** the HTML document of each page the user opens while online (Home, Checklist, Map, an area sheet, Stats, an item's detail page, More, and so on), network-first. A page is saved when it is opened, not before: nothing is fetched ahead and nothing is refreshed in the background. The fonts, scripts, styles and icons a saved page needs are kept with it.
+- **What is not saved:** a page the user never opened; any write (a tick, Mark done, a stat level, the theme, a story position); `/api`; the Cloudflare Access login or anything on another origin; redirects and any response that is not a plain 200 from this app. A server error (5xx) while the phone has signal passes through as the error.
+- **When a saved page is shown:** only when the phone has no network, and only while the page was gated at the mission and spoiler mode the phone last saw online. Any change to the current mission or spoiler mode, from this phone or another device, wipes every saved page the next time the phone is online and opens a page. A slow network waits for the network; "Offline" always means offline.
+- **OfflineBanner** `{}` (client, in the root layout): `role="status"`, the text "Offline" and nothing more, shown whenever the phone is offline (a saved page was served, the browser reports no connection, or a write just failed for lack of network). Hidden online. Placement and look are decided in the mock.
+- **Not-saved page:** when the phone is offline and the page was never opened (or was wiped), a fixed page replaces it: the "Offline" banner, then "This page isn't saved on this phone." and a link to Home (44px). It has no tab bar and no data.
+- **Disabled write controls:**
+  - **ActionForm** `{ action, className?, children }` (client) replaces every plain `<form action={serverAction}>` (MarkDone, `/done`, the stat picker, the theme buttons, onboarding's save). It renders `<form><fieldset disabled={offline}>…</fieldset></form>`: a disabled fieldset disables every button inside it and leaves links (Cancel, Details) working. A form's flex layout moves onto the fieldset, checked at 375px.
+  - **ChecklistRow:** the checkbox gets `disabled || offline`. The mock decides whether an offline row looks like a closed row or lighter.
+  - **Before the page hydrates:** a saved page carries `data-offline` on `<html>`, and CSS turns off pointer events on submit buttons and checkboxes. A form submitted without JS is answered with a redirect back to the saved page.
+- **A write attempted as the signal drops:** the control reverts and the banner appears; no tick is shown that was not saved. If the Access session has expired the page reloads to the login.
+- **Back online** from a saved page: it reloads once for the fresh page and the controls enable.
+- **Copy:** "Offline" for the banner; "This page isn't saved on this phone." and "Home" on the not-saved page.
 
 ### Flows
 
