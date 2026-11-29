@@ -4,8 +4,9 @@
 
 .mag {
   position: absolute;
-  top: 14px;
+  top: 50%;
   left: 14px;
+  transform: translateY(-50%);
   color: var(--muted);
   pointer-events: none;
 }

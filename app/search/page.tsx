@@ -21,10 +21,15 @@ function queryParam(value: string | string[] | undefined): string {
   return typeof first === "string" ? first : "";
 }
 
+function matchLabel(count: number): string {
+  if (count === 0) return "No matches";
+  return count === 1 ? "1 match" : `${count} matches`;
+}
+
 /**
  * Search results (ADR 0015). The query is matched on the server against the
- * visible sets only, so a hidden title gives the page nonsense gives. The
- * query is echoed as text and never reaches the page title.
+ * visible sets only, so a hidden title gets the same page as a nonsense query.
+ * The query is echoed as text and never reaches the page title.
  */
 export default async function Search({
   searchParams,
@@ -43,13 +48,7 @@ export default async function Search({
     queryParam(params.q),
   );
   const searched = normalizeQuery(view.query).length > 0;
-  const subtitle = !searched
-    ? undefined
-    : view.count === 0
-      ? "No matches"
-      : view.count === 1
-        ? "1 match"
-        : `${view.count} matches`;
+  const subtitle = searched ? matchLabel(view.count) : undefined;
 
   return (
     <div className={styles.frame}>
@@ -59,7 +58,7 @@ export default async function Search({
         <Link className={styles.back} href="/map">
           Back to map
         </Link>
-        <SearchField value={view.query} />
+        <SearchField q={view.query} />
         {searched && view.count === 0 ? (
           <>
             <p className={styles.none}>

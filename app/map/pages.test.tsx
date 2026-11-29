@@ -3,6 +3,7 @@ import { beforeEach, describe, expect, it, vi } from "vitest";
 import type { CuratedData } from "@/lib/curated";
 import { loadCurated } from "@/lib/curated-load";
 import { isAreaVisible, nextGate } from "@/lib/gates";
+import { thrownDigest } from "@/lib/test-fixtures/next";
 import { placedData } from "@/lib/test-fixtures/placed";
 import { treeData } from "@/lib/test-fixtures/tree";
 
@@ -41,16 +42,6 @@ const renderArea = async (slug: string) =>
   renderToStaticMarkup(
     await AreaPage({ params: Promise.resolve({ area: slug }) }),
   );
-
-/** The digest Next puts on the error `notFound()` or `redirect()` throws. */
-async function thrownDigest(run: () => unknown): Promise<string> {
-  try {
-    await run();
-  } catch (error) {
-    return String((error as { digest?: string }).digest);
-  }
-  throw new Error("did not throw");
-}
 
 beforeEach(() => {
   state.current = "m1";

@@ -3,6 +3,7 @@ import { beforeEach, describe, expect, it, vi } from "vitest";
 import { loadCurated } from "@/lib/curated-load";
 import { isAreaVisible, isTrainingVisible, nextGate } from "@/lib/gates";
 import { statsHowTo } from "@/lib/stats";
+import { thrownDigest } from "@/lib/test-fixtures/next";
 
 const state = vi.hoisted(() => ({
   current: null as string | null,
@@ -37,15 +38,6 @@ const escaped = (text: string) =>
     .replaceAll(">", "&gt;")
     .replaceAll('"', "&quot;")
     .replaceAll("'", "&#x27;");
-
-async function thrownDigest(run: () => unknown): Promise<string> {
-  try {
-    await run();
-  } catch (error) {
-    return String((error as { digest?: string }).digest);
-  }
-  throw new Error("did not throw");
-}
 
 /** One labelled section's markup. Sections don't nest. */
 const section = (markup: string, title: string) => {

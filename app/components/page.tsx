@@ -350,7 +350,7 @@ function Column({ theme }: { theme: "light" | "dark" }) {
 
       <Specimen name="SearchField">
         <SearchField />
-        <SearchField value="keys" />
+        <SearchField q="keys" />
       </Specimen>
 
       <Specimen name="Chip">

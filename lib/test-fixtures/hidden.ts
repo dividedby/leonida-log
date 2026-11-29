@@ -1,4 +1,5 @@
-import type { CuratedData } from "../curated";
+import { CATEGORIES, type CuratedData } from "../curated";
+import { isAreaVisible, isTickable, isVisible } from "../gates";
 
 /**
  * The reference data set of the no-oracle tests (ADR 0015): the same data with
@@ -169,4 +170,65 @@ export function mixedChecked(data: CuratedData): Set<string> {
     ...data.optionalMissions.map((o) => o.slug),
   ];
   return new Set(ids.filter((_, index) => index % 3 !== 1));
+}
+
+/**
+ * The titles and names a page must not carry at `mission`, as [kind, text]
+ * pairs: later missions, hidden items, unopened optional missions, unreached
+ * areas (name and aliases) and unreached chapters. Unlike `withoutHidden`, this
+ * reads the app's own gates: a page that shows banned text the gates hide is a
+ * leak, whatever the reference says.
+ */
+export function bannedAt(
+  data: CuratedData,
+  mission: string,
+): [kind: string, text: string][] {
+  const current = data.missions.find((m) => m.slug === mission)!;
+  const chapterAt = data.chapters.find(
+    (c) => c.slug === current.chapter,
+  )!.order;
+  return [
+    ...data.missions
+      .filter((m) => m.order > current.order)
+      .map((m): [string, string] => ["mission", m.title]),
+    ...data.items
+      .filter((i) => !isVisible(data, i, mission))
+      .map((i): [string, string] => ["item", i.title]),
+    ...data.optionalMissions
+      .filter((o) => !isTickable(data, o.slug, mission))
+      .map((o): [string, string] => ["optional", o.title]),
+    ...data.areas
+      .filter((a) => !isAreaVisible(data, a, mission))
+      .flatMap((a) =>
+        [a.name, ...(a.aliases ?? [])].map((n): [string, string] => [
+          "area",
+          n,
+        ]),
+      ),
+    ...data.chapters
+      .filter((c) => c.order > chapterAt)
+      .map((c): [string, string] => ["chapter", c.title]),
+  ];
+}
+
+/**
+ * The text a page may carry at `mission`, from the gates alone and not from
+ * `searchView`: visible items' title, how-to and location, opened optional
+ * missions, reached areas and their aliases, and the fixed headings. A banned
+ * string inside one of these is visible, not a leak.
+ */
+export function visibleTextAt(data: CuratedData, mission: string): string[] {
+  return [
+    ...data.items
+      .filter((i) => isVisible(data, i, mission))
+      .flatMap((i) => [i.title, i.how_to, i.location ?? ""]),
+    ...data.optionalMissions
+      .filter((o) => isTickable(data, o.slug, mission))
+      .map((o) => o.title),
+    ...data.areas
+      .filter((a) => isAreaVisible(data, a, mission))
+      .flatMap((a) => [a.name, ...(a.aliases ?? [])]),
+    ...CATEGORIES,
+    "Optional missions",
+  ].filter((s) => s !== "");
 }

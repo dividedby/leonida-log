@@ -1,19 +1,18 @@
-import { isValidElement, type ReactElement, type ReactNode } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { parse } from "node-html-parser";
 import { beforeEach, describe, expect, it, vi } from "vitest";
-import { setItemChecked } from "@/app/actions";
-import { ChecklistRow } from "@/components/ChecklistRow/ChecklistRow";
-import { CATEGORIES, type CuratedData } from "@/lib/curated";
+import type { CuratedData } from "@/lib/curated";
 import { loadCurated } from "@/lib/curated-load";
-import { isAreaVisible, isTickable, isVisible } from "@/lib/gates";
+import { isVisible } from "@/lib/gates";
 import { MAX_QUERY_LENGTH, searchView } from "@/lib/search";
 import {
+  bannedAt,
   leakQueries,
   mixedChecked,
+  visibleTextAt,
   withoutHidden,
 } from "@/lib/test-fixtures/hidden";
-import { SectionRows } from "../SectionRows";
+import { thrownDigest } from "@/lib/test-fixtures/next";
 
 const state = vi.hoisted(() => ({
   current: null as string | null,
@@ -52,15 +51,6 @@ const escaped = (text: string) =>
     .replaceAll('"', "&quot;")
     .replaceAll("'", "&#x27;");
 
-async function thrownDigest(fn: () => unknown): Promise<string> {
-  try {
-    await fn();
-  } catch (error) {
-    return String((error as { digest?: string }).digest);
-  }
-  throw new Error("did not throw");
-}
-
 /** The header's `small` paragraphs: the eyebrow and the subtitle. */
 const smalls = (markup: string) =>
   [...markup.matchAll(/<p class="[^"]*small[^"]*">([^<]*)<\/p>/g)].map(
@@ -79,7 +69,6 @@ beforeEach(() => {
   state.current = MISSION;
   state.checked = new Set();
   state.data = real;
-  vi.mocked(setItemChecked).mockClear();
 });
 
 describe("/search", () => {
@@ -222,32 +211,28 @@ describe("/search", () => {
     ).toBe(true);
   });
 
-  it("ticks a visible result through setItemChecked", async () => {
+  it("posts a visible result's id with the state a tick would set", async () => {
     const row = searchView(real, MISSION, new Set(), "key").groups[0].rows[0];
-    const found: ReactElement<{ id: string; action: unknown }>[] = [];
-    // SectionRows is a plain function component: expand it to reach its rows.
-    const walk = (node: ReactNode): void => {
-      if (Array.isArray(node)) return node.forEach(walk);
-      if (!isValidElement(node)) return;
-      const element = node as ReactElement<{
-        children?: ReactNode;
-        id: string;
-        action: unknown;
-      }>;
-      if (element.type === ChecklistRow) found.push(element);
-      else if (element.type === SectionRows) {
-        walk((element.type as (props: unknown) => ReactNode)(element.props));
-      } else walk(element.props.children);
+    const rowForm = async () => {
+      const root = parse(await render("key"));
+      const id = root
+        .querySelectorAll('input[name="id"]')
+        .find((el) => el.getAttribute("value") === row.id);
+      return id?.parentNode;
     };
-    walk(await run("key"));
 
-    const result = found.find((el) => el.props.id === row.id);
-    expect(result?.props.action).toBe(setItemChecked);
-    const form = new FormData();
-    form.set("id", row.id);
-    form.set("checked", "true");
-    await (result?.props.action as (f: FormData) => Promise<void>)(form);
-    expect(setItemChecked).toHaveBeenCalledWith(form);
+    const open = await rowForm();
+    expect(open?.querySelector("input[type=checkbox]")).not.toBeNull();
+    expect(
+      open?.querySelector('input[name="checked"]')?.getAttribute("value"),
+    ).toBe("true");
+
+    state.checked = new Set([row.id]);
+    expect(
+      (await rowForm())
+        ?.querySelector('input[name="checked"]')
+        ?.getAttribute("value"),
+    ).toBe("false");
   });
 });
 
@@ -262,8 +247,6 @@ describe("/search leaks nothing past the current mission", () => {
     "renders the same on the full data as on data with no hidden text, and names no hidden text, at every mission",
     { timeout: 120_000 },
     async () => {
-      const chapterOf = new Map(real.missions.map((m) => [m.slug, m.chapter]));
-      const chapterOrder = new Map(real.chapters.map((c) => [c.slug, c.order]));
       const checked = mixedChecked(real);
       const leaks: string[] = [];
       let renders = 0;
@@ -288,53 +271,8 @@ describe("/search leaks nothing past the current mission", () => {
         state.current = mission.slug;
         state.checked = checked;
         const ref = withoutHidden(real, mission.slug);
-        const hiddenItems = real.items.filter(
-          (i) => !isVisible(real, i, mission.slug),
-        );
-        const hiddenOptionals = real.optionalMissions.filter(
-          (o) => !isTickable(real, o.slug, mission.slug),
-        );
-        const hiddenAreas = real.areas.filter(
-          (a) => !isAreaVisible(real, a, mission.slug),
-        );
-        const later = real.missions.filter((m) => m.order > mission.order);
-        const unreached = real.chapters.filter(
-          (c) =>
-            c.order >
-            (chapterOrder.get(chapterOf.get(mission.slug) ?? "") ?? 0),
-        );
-
-        const banned: [string, string][] = [
-          ...later.map((m): [string, string] => ["mission", m.title]),
-          ...hiddenItems.map((i): [string, string] => ["item", i.title]),
-          ...hiddenOptionals.map((o): [string, string] => [
-            "optional",
-            o.title,
-          ]),
-          ...hiddenAreas.flatMap((a) =>
-            [a.name, ...(a.aliases ?? [])].map((n): [string, string] => [
-              "area",
-              n,
-            ]),
-          ),
-          ...unreached.map((c): [string, string] => ["chapter", c.title]),
-        ];
-
-        // The text a page may carry at this mission, from the gates alone and
-        // not from searchView: a banned string inside one of these is visible.
-        const visibleText = [
-          ...real.items
-            .filter((i) => isVisible(real, i, mission.slug))
-            .flatMap((i) => [i.title, i.how_to, i.location ?? ""]),
-          ...real.optionalMissions
-            .filter((o) => isTickable(real, o.slug, mission.slug))
-            .map((o) => o.title),
-          ...real.areas
-            .filter((a) => isAreaVisible(real, a, mission.slug))
-            .flatMap((a) => [a.name, ...(a.aliases ?? [])]),
-          ...CATEGORIES,
-          "Optional missions",
-        ].filter((s) => s !== "");
+        const banned = bannedAt(real, mission.slug);
+        const visibleText = visibleTextAt(real, mission.slug);
 
         for (const query of new Set(leakQueries(real, mission.slug))) {
           state.data = real;
