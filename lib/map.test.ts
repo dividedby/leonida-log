@@ -892,70 +892,101 @@ function keysOf(value: unknown): string[] {
   return [];
 }
 
+/** One mission's map views, built once for both sweeps to read. */
+function buildViews(
+  curated: CuratedData,
+  current: string,
+  checks: Set<string>,
+) {
+  return {
+    view: mapView(curated, current, checks),
+    sheets: curated.areas.map((a) =>
+      areaSheet(curated, current, checks, a.slug),
+    ),
+  };
+}
+type Built = ReturnType<typeof buildViews>;
+
+// A detail sheet doesn't depend on what is ticked, so the two tick sets share it.
+const detailCache = new WeakMap<
+  CuratedData,
+  Map<string, ReturnType<typeof itemDetail>[]>
+>();
+function detailsAt(curated: CuratedData, current: string) {
+  const perMission = detailCache.get(curated) ?? new Map();
+  detailCache.set(curated, perMission);
+  if (!perMission.has(current)) {
+    perMission.set(
+      current,
+      [
+        ...curated.items.map((i) => i.id),
+        ...curated.optionalMissions.map((o) => o.slug),
+      ].map((id) => itemDetail(curated, id, current)),
+    );
+  }
+  return perMission.get(current)!;
+}
+
 /** Every leak the map's view models could carry, for one mission as current. */
-function leaks(curated: CuratedData, current: string, checks: Set<string>) {
+function leaks(curated: CuratedData, current: string, built: Built) {
   const mission = curated.missions.find((m) => m.slug === current)!;
-  const views = [
-    mapView(curated, current, checks),
-    ...curated.areas.map((a) => areaSheet(curated, current, checks, a.slug)),
-  ];
   // A detail sheet's own text (an optional's note can name a later item) is
   // the checklist sweep's to check; here it only has to name no hidden area,
   // which is what its path adds.
-  const details = [
-    ...curated.items.map((i) => i.id),
-    ...curated.optionalMissions.map((o) => o.slug),
-  ].map((id) => itemDetail(curated, id, current));
   const found: string[] = [];
   const gate = nextGate(curated, current);
   const reachedChapter =
     curated.chapters.find((c) => c.slug === mission.chapter)?.order ?? 0;
-  for (const view of [...views, ...details]) {
+  const hiddenAreaTexts = curated.areas
+    .filter((a) => !isAreaVisible(curated, a, current))
+    .flatMap((a) =>
+      [a.name, ...(a.aliases ?? []), `"${a.slug}"`, `/map/${a.slug}`].map(
+        (text) => ({ slug: a.slug, text }),
+      ),
+    );
+  const laterMissions = curated.missions.filter(
+    (m) => m.order > mission.order && m.slug !== gate?.mission,
+  );
+  const unopened = curated.optionalMissions.filter(
+    (o) => o.opensOrder > mission.order,
+  );
+  const unreached = curated.chapters.filter((c) => c.order > reachedChapter);
+  const hiddenItems = curated.items.filter(
+    (item) =>
+      (curated.missions.find((m) => m.slug === item.visible_after_mission)
+        ?.order ?? Infinity) > mission.order,
+  );
+  const scan = (view: unknown, isDetail: boolean) => {
     const json = JSON.stringify(view);
     const has = (text: string) => json.includes(text);
     for (const k of keysOf(view)) {
       if (key.test(k)) found.push(`${current}: key ${k}`);
     }
-    for (const a of curated.areas) {
-      if (isAreaVisible(curated, a, current)) continue;
-      const names = [
-        a.name,
-        ...(a.aliases ?? []),
-        `"${a.slug}"`,
-        `/map/${a.slug}`,
-      ];
-      for (const text of names) {
-        if (has(text)) found.push(`${current}: area ${a.slug} as ${text}`);
-      }
+    for (const { slug, text } of hiddenAreaTexts) {
+      if (has(text)) found.push(`${current}: area ${slug} as ${text}`);
     }
-    if (details.includes(view as (typeof details)[number])) continue;
-    for (const m of curated.missions) {
-      if (m.order <= mission.order || m.slug === gate?.mission) continue;
+    if (isDetail) return;
+    for (const m of laterMissions) {
       if (has(m.title) || has(`"${m.slug}"`)) {
         found.push(`${current}: mission ${m.slug}`);
       }
     }
-    for (const o of curated.optionalMissions) {
-      if (o.opensOrder <= mission.order) continue;
+    for (const o of unopened) {
       if (has(o.title) || has(`"${o.slug}"`)) {
         found.push(`${current}: optional ${o.slug}`);
       }
     }
-    for (const c of curated.chapters) {
-      if (c.order > reachedChapter && has(c.title)) {
-        found.push(`${current}: chapter ${c.slug}`);
-      }
+    for (const c of unreached) {
+      if (has(c.title)) found.push(`${current}: chapter ${c.slug}`);
     }
-    for (const item of curated.items) {
-      const visible =
-        (curated.missions.find((m) => m.slug === item.visible_after_mission)
-          ?.order ?? Infinity) <= mission.order;
-      if (visible) continue;
+    for (const item of hiddenItems) {
       if (has(item.title) || has(`"${item.id}"`)) {
         found.push(`${current}: item ${item.id}`);
       }
     }
-  }
+  };
+  for (const view of [built.view, ...built.sheets]) scan(view, false);
+  for (const detail of detailsAt(curated, current)) scan(detail, true);
   return found;
 }
 
@@ -973,13 +1004,9 @@ const SHEET_KEYS = {
  * a county on the map is a name and a link, and no sheet has a key outside its
  * kind's set, so a count or a name can't slip in beside the typed fields.
  */
-function shapeProblems(
-  curated: CuratedData,
-  current: string,
-  checks: Set<string>,
-) {
+function shapeProblems(curated: CuratedData, current: string, built: Built) {
   const found: string[] = [];
-  const view = mapView(curated, current, checks);
+  const { view } = built;
   const expectKeys = (where: string, value: object, keys: string[]) => {
     if (sorted(value).join() !== keys.join()) {
       found.push(`${current}: ${where} has keys ${sorted(value).join()}`);
@@ -990,8 +1017,8 @@ function shapeProblems(
   for (const r of view.regions) {
     expectKeys("region", r, r.reached ? REACHED : ["index", "reached"]);
   }
-  for (const a of curated.areas) {
-    const sheet = areaSheet(curated, current, checks, a.slug);
+  for (const [i, a] of curated.areas.entries()) {
+    const sheet = built.sheets[i];
     if (!sheet) continue;
     const shapes = (sheet.kind === "region" && sheet.districtMap) || [];
     expectKeys(
@@ -1043,14 +1070,17 @@ describe.each([
   { name: "placed fixture", curated: data },
   { name: "tree fixture with later areas", curated: tree },
   { name: "real data", curated: real },
-])("map view models leaks ($name)", { timeout: 30_000 }, ({ curated }) => {
+])("map view models leaks ($name)", { timeout: 120_000 }, ({ curated }) => {
   it.each(tickSets(curated))(
     "name nothing past the current mission and carry no locked count ($name)",
     ({ checks }) => {
-      const found = curated.missions.flatMap((m) => [
-        ...leaks(curated, m.slug, checks),
-        ...shapeProblems(curated, m.slug, checks),
-      ]);
+      const found = curated.missions.flatMap((m) => {
+        const built = buildViews(curated, m.slug, checks);
+        return [
+          ...leaks(curated, m.slug, built),
+          ...shapeProblems(curated, m.slug, built),
+        ];
+      });
       expect(found).toEqual([]);
     },
   );

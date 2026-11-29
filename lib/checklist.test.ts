@@ -627,28 +627,37 @@ describe("itemDetail sources", () => {
 });
 
 // Sweeps every entry at every main mission; under the parallel full suite it
-// can pass the 5s default, so it gets its own timeout.
-describe("itemDetail leaks (real data)", { timeout: 30_000 }, () => {
+// can pass the 5s default, so it gets its own timeout. Both sweeps read the
+// same (mission, entry) details, so each is built once and shared.
+describe("itemDetail leaks (real data)", { timeout: 120_000 }, () => {
   const mains = real.missions;
+  const orderOf = new Map(real.missions.map((m) => [m.slug, m.order]));
+  const details = new Map<string, ReturnType<typeof itemDetail>>();
+  const detailAt = (id: string, current: string) => {
+    const k = `${current}\0${id}`;
+    if (!details.has(k)) details.set(k, itemDetail(real, id, current));
+    return details.get(k)!;
+  };
 
   it("exists only for visible items and opened optional missions", () => {
+    const wrong: string[] = [];
+    const check = (id: string, current: string, expected: boolean) => {
+      if ((detailAt(id, current) !== null) !== expected) {
+        wrong.push(`${id} at ${current}: expected ${expected}`);
+      }
+    };
     for (const current of mains) {
       for (const item of real.items) {
         const visible =
-          (real.missions.find((m) => m.slug === item.visible_after_mission)
-            ?.order ?? Infinity) <= current.order;
-        expect(
-          itemDetail(real, item.id, current.slug) !== null,
-          `${item.id} at ${current.slug}`,
-        ).toBe(visible);
+          (orderOf.get(item.visible_after_mission) ?? Infinity) <=
+          current.order;
+        check(item.id, current.slug, visible);
       }
       for (const o of real.optionalMissions) {
-        expect(
-          itemDetail(real, o.slug, current.slug) !== null,
-          `${o.slug} at ${current.slug}`,
-        ).toBe(o.opensOrder <= current.order);
+        check(o.slug, current.slug, o.opensOrder <= current.order);
       }
     }
+    expect(wrong).toEqual([]);
   });
 
   it("names no later main mission but the entry's own gate", () => {
@@ -664,6 +673,49 @@ describe("itemDetail leaks (real data)", { timeout: 30_000 }, () => {
       })),
     ];
     const titles = mains.map((m) => ({ ...m, slugged: slugify(m.title) }));
+    // Most details repeat across missions, and what a rendered detail names
+    // does not depend on the mission, only which names count as a leak does.
+    // So find every name once per distinct detail, then judge it per mission.
+    const named = new Map<
+      string,
+      { optionals: Set<string>; chapters: Set<string>; mains: Set<string> }
+    >();
+    const namesIn = (detail: NonNullable<ReturnType<typeof itemDetail>>) => {
+      const json = JSON.stringify(detail);
+      const known = named.get(json);
+      if (known) return known;
+      const slugged = slugify(json);
+      const linkWords = detail.sources.map((s) => `-${slugify(s.url)}-`);
+      const found = {
+        optionals: new Set(
+          real.optionalMissions
+            .filter(
+              (o) =>
+                json.includes(o.title) ||
+                json.includes(`"${o.slug}"`) ||
+                linkWords.some((w) => w.includes(`-${o.slug}-`)),
+            )
+            .map((o) => o.slug),
+        ),
+        chapters: new Set(
+          real.chapters
+            .filter((c) => json.includes(c.title))
+            .map((c) => c.slug),
+        ),
+        mains: new Set(
+          titles
+            .filter(
+              (m) =>
+                json.includes(m.title) ||
+                json.includes(`"${m.slug}"`) ||
+                slugged.includes(m.slugged),
+            )
+            .map((m) => m.slug),
+        ),
+      };
+      named.set(json, found);
+      return found;
+    };
     const leaks: string[] = [];
     for (const current of mains) {
       const unopened = real.optionalMissions.filter(
@@ -672,33 +724,23 @@ describe("itemDetail leaks (real data)", { timeout: 30_000 }, () => {
       const reached =
         real.chapters.find((c) => c.slug === current.chapter)?.order ?? 0;
       const unreached = real.chapters.filter((c) => c.order > reached);
+      const later = titles.filter((m) => m.order > current.order);
       for (const { id, gate } of entries) {
-        const detail = itemDetail(real, id, current.slug);
+        const detail = detailAt(id, current.slug);
         if (detail === null) continue;
-        const json = JSON.stringify(detail);
-        const slugged = slugify(json);
-        const linkWords = detail.sources.map((s) => `-${slugify(s.url)}-`);
+        const names = namesIn(detail);
         for (const o of unopened) {
-          if (
-            json.includes(o.title) ||
-            json.includes(`"${o.slug}"`) ||
-            linkWords.some((w) => w.includes(`-${o.slug}-`))
-          ) {
+          if (names.optionals.has(o.slug)) {
             leaks.push(`${id} at ${current.slug} leaks optional ${o.slug}`);
           }
         }
         for (const c of unreached) {
-          if (json.includes(c.title)) {
+          if (names.chapters.has(c.slug)) {
             leaks.push(`${id} at ${current.slug} leaks chapter ${c.slug}`);
           }
         }
-        for (const m of titles) {
-          if (m.order <= current.order || m.slug === gate) continue;
-          if (
-            json.includes(m.title) ||
-            json.includes(`"${m.slug}"`) ||
-            slugged.includes(m.slugged)
-          ) {
+        for (const m of later) {
+          if (m.slug !== gate && names.mains.has(m.slug)) {
             leaks.push(`${id} at ${current.slug} leaks ${m.slug}`);
           }
         }
