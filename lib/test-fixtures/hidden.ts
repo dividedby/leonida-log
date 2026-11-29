@@ -9,7 +9,10 @@ import type { CuratedData } from "../curated";
  * their titles are replaced, so no code path can read a hidden title from the
  * reference. Gates after the next one keep their mission and order, but their
  * `lost` entries and sources are replaced too: only the next gate's list is ever
- * shown. Trophies and training, which search does not read, are emptied.
+ * shown. The slugs of later missions and unreached chapters are renamed too
+ * (`mission-12`, `chapter-3`), everywhere they appear, because the real slugs
+ * are the titles in kebab case. Trophies and training, which search does not
+ * read, are emptied.
  * Written against orders directly, not the gates it checks.
  *
  * Keep this a redaction and not a filter: a page that reads a later mission's
@@ -23,22 +26,56 @@ export function withoutHidden(data: CuratedData, current: string): CuratedData {
   const chapterSlug = data.missions.find((m) => m.slug === current)!.chapter;
   const chapterAt = data.chapters.find((c) => c.slug === chapterSlug)!.order;
   const nextAt = laterGateFrom(data, at);
+  const renamed = new Map<string, string>([
+    ...data.missions
+      .filter((m) => m.order > at)
+      .map((m): [string, string] => [m.slug, `mission-${m.order}`]),
+    ...data.chapters
+      .filter((c) => c.order > chapterAt)
+      .map((c): [string, string] => [c.slug, `chapter-${c.order}`]),
+  ]);
+  const r = (slug: string) => renamed.get(slug) ?? slug;
+  const rOpt = (slug: string | undefined) =>
+    slug === undefined ? undefined : r(slug);
   return {
     ...data,
     missions: data.missions.map((m) =>
-      m.order <= at ? m : { ...m, title: `Mission ${m.order}` },
+      m.order <= at
+        ? m
+        : {
+            ...m,
+            slug: r(m.slug),
+            chapter: r(m.chapter),
+            title: `Mission ${m.order}`,
+          },
     ),
     chapters: data.chapters.map((c) =>
-      c.order <= chapterAt ? c : { ...c, title: `Chapter ${c.order}` },
+      c.order <= chapterAt
+        ? c
+        : { ...c, slug: r(c.slug), title: `Chapter ${c.order}` },
     ),
-    items: data.items.filter((i) => reached(i.visible_after_mission)),
-    optionalMissions: data.optionalMissions.filter((o) => o.opensOrder <= at),
+    items: data.items
+      .filter((i) => reached(i.visible_after_mission))
+      .map((i) => ({
+        ...i,
+        before_gate: r(i.before_gate),
+        lost_at_mission: rOpt(i.lost_at_mission),
+      })),
+    optionalMissions: data.optionalMissions
+      .filter((o) => o.opensOrder <= at)
+      .map((o) => ({
+        ...o,
+        chapter: r(o.chapter),
+        opensAnchor: r(o.opensAnchor),
+        closesAt: r(o.closesAt),
+      })),
     areas: data.areas.filter((a) => reached(a.visible_after_mission)),
     gates: data.gates.map((g) =>
       g.order <= nextAt
-        ? g
+        ? { ...g, mission: r(g.mission) }
         : {
             ...g,
+            mission: r(g.mission),
             lost: g.lost.map((_, i) => `Lost ${g.order}.${i + 1}`),
             sources: g.sources.map((s, i) => ({
               ...s,
@@ -84,8 +121,8 @@ export function leakQueries(data: CuratedData, current: string): string[] {
     ...hiddenItems.flatMap((i) => [i.title, i.how_to, i.location ?? ""]),
     ...hiddenOptionals.map((o) => o.title),
     ...hiddenAreas.flatMap((a) => [a.name, ...(a.aliases ?? [])]),
-    ...later.map((m) => m.title),
-    ...unreached.map((c) => c.title),
+    ...later.flatMap((m) => [m.title, m.slug, m.slug.replace(/-/g, " ")]),
+    ...unreached.flatMap((c) => [c.title, c.slug, c.slug.replace(/-/g, " ")]),
     ...data.gates
       .filter((g) => g.order > laterGateFrom(data, at))
       .flatMap((g) => [...g.lost, ...g.sources.map((s) => s.title)]),

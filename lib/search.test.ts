@@ -262,32 +262,61 @@ describe("search is no oracle (ADR 0015)", () => {
       "o3",
     ]);
     expect(trimmed.areas.map((a) => a.slug)).toEqual(["r1", "c1", "d2", "d3"]);
-    // Later missions keep slug, order and chapter; their titles are replaced.
-    const structure = (m: (typeof fixture.missions)[number]) => ({
-      ...m,
-      title: "",
-    });
-    expect(trimmed.missions.map(structure)).toEqual(
-      fixture.missions.map(structure),
+    // Later missions and chapters keep order and chapter order; their titles
+    // and slugs are replaced, everywhere a slug appears.
+    const chapterOrder = new Map(
+      fixture.chapters.map((c) => [c.slug, c.order]),
     );
-    expect(trimmed.missions.map((m) => m.title)).toEqual(
+    const reachedChapter = chapterOrder.get(
+      fixture.missions.find((m) => m.order === 3)!.chapter,
+    )!;
+    const slugOf = (slug: string) => {
+      const m = fixture.missions.find((x) => x.slug === slug);
+      if (m) return m.order <= 3 ? slug : `mission-${m.order}`;
+      const c = chapterOrder.get(slug);
+      if (c !== undefined) return c <= reachedChapter ? slug : `chapter-${c}`;
+      return slug;
+    };
+    expect(trimmed.missions).toEqual(
       fixture.missions.map((m) =>
-        m.order <= 3 ? m.title : `Mission ${m.order}`,
+        m.order <= 3
+          ? m
+          : {
+              ...m,
+              slug: slugOf(m.slug),
+              chapter: slugOf(m.chapter),
+              title: `Mission ${m.order}`,
+            },
       ),
     );
-    expect(trimmed.chapters.map((c) => c.title)).toEqual([
-      "First Chapter",
-      "Chapter 2",
-    ]);
-    // Gates up to the next one stay; later gates keep mission and order only.
+    expect(trimmed.chapters.map((c) => [c.slug, c.title])).toEqual(
+      fixture.chapters.map((c) =>
+        c.order <= reachedChapter
+          ? [c.slug, c.title]
+          : [`chapter-${c.order}`, `Chapter ${c.order}`],
+      ),
+    );
+    // No later mission or chapter slug is left anywhere in the reference.
+    const laterSlugs = [
+      ...fixture.missions.filter((m) => m.order > 3).map((m) => m.slug),
+      ...fixture.chapters
+        .filter((c) => c.order > reachedChapter)
+        .map((c) => c.slug),
+    ];
+    expect(laterSlugs.length).toBeGreaterThan(0);
+    const text = JSON.stringify(trimmed);
+    for (const slug of laterSlugs) expect(text).not.toContain(`"${slug}"`);
+    // Gates up to the next one keep their text; later gates keep order only.
     const next = fixture.gates.find((g) => g.order >= 3)!.order;
     expect(fixture.gates.some((g) => g.order > next)).toBe(true);
-    expect(trimmed.gates.map((g) => [g.mission, g.order])).toEqual(
-      fixture.gates.map((g) => [g.mission, g.order]),
-    );
     trimmed.gates.forEach((g, i) => {
       const original = fixture.gates[i];
-      if (g.order <= next) expect(g).toEqual(original);
+      expect([g.mission, g.order]).toEqual([
+        slugOf(original.mission),
+        original.order,
+      ]);
+      if (g.order <= next)
+        expect(g).toEqual({ ...original, mission: g.mission });
       else {
         expect(g.lost).toEqual(
           original.lost.map((_, j) => `Lost ${g.order}.${j + 1}`),
