@@ -11,7 +11,7 @@ import { normalizeAreaName, trainingTexts, type CuratedData } from "./curated";
 const FIRST_MISSION_ORDER = 1;
 
 /** True when `text` contains `title` as whole words, ignoring case and punctuation. */
-function namesTitle(text: string, title: string): boolean {
+export function namesTitle(text: string, title: string): boolean {
   return ` ${normalizeAreaName(text)} `.includes(
     ` ${normalizeAreaName(title)} `,
   );
