@@ -110,12 +110,25 @@ const ARTICLES = new Set(["a", "an", "the"]);
  * so swapping "ten" for "10" or "the" for "a" cannot hide a copy.
  */
 function words(text: string): string[] {
-  const normalized = normalizeAreaName(text);
+  // One form for money: "$100,000" and "100k" both become 100000.
+  const plain = text
+    .replace(/(\d),(?=\d{3}\b)/g, "$1")
+    .replace(/\b(\d+)k\b/gi, "$1000");
+  const normalized = normalizeAreaName(plain);
   if (normalized === "") return [];
-  return normalized
-    .split(" ")
-    .filter((w) => !ARTICLES.has(w))
-    .map((w) => NUMERAL.get(w) ?? w);
+  const out: string[] = [];
+  for (const raw of normalized.split(" ")) {
+    if (ARTICLES.has(raw)) continue;
+    const word = NUMERAL.get(raw) ?? raw;
+    const last = out[out.length - 1];
+    // "twenty-five" is "twenty five" once punctuation is gone: join to "25".
+    if (/^[2-9]0$/.test(last ?? "") && /^[1-9]$/.test(word)) {
+      out[out.length - 1] = String(Number(last) + Number(word));
+    } else {
+      out.push(word);
+    }
+  }
+  return out;
 }
 
 /**
@@ -140,10 +153,75 @@ export function longestSharedRun(a: string, b: string): number {
   return best;
 }
 
+/** Words that carry no fact of their own, left out of the overlap check. */
+const FUNCTION_WORDS = new Set([
+  "at",
+  "of",
+  "on",
+  "in",
+  "to",
+  "with",
+  "for",
+  "and",
+  "as",
+  "by",
+  "from",
+  "its",
+  "your",
+  "it",
+  "you",
+  "is",
+  "be",
+  "that",
+  "then",
+  "into",
+]);
+
+/** Share of a requirement's content words found in one line that makes it a copy. */
+export const NEAR_COPY_OVERLAP = 0.6;
+/** ...provided they share at least this many content words. */
+export const NEAR_COPY_OVERLAP_MIN = 3;
+
+/** Strips a trailing ing, ed or s, never leaving fewer than three letters. */
+function stem(word: string): string {
+  for (const suffix of ["ing", "ed", "s"]) {
+    if (word.endsWith(suffix) && word.length - suffix.length >= 3) {
+      return word.slice(0, -suffix.length);
+    }
+  }
+  return word;
+}
+
+function contentWords(text: string): Set<string> {
+  return new Set(
+    words(text)
+      .filter((w) => !FUNCTION_WORDS.has(w))
+      .map(stem),
+  );
+}
+
+/**
+ * How many content words of `text` also appear in `line` (articles and
+ * function words dropped, numerals and light stems matched, order ignored),
+ * and what share of `text`'s content words that is.
+ */
+export function contentOverlap(
+  text: string,
+  line: string,
+): { shared: number; ratio: number } {
+  const own = contentWords(text);
+  const other = contentWords(line);
+  const shared = [...own].filter((w) => other.has(w)).length;
+  return { shared, ratio: own.size === 0 ? 0 : shared / own.size };
+}
+
 /**
  * The near-copy rule (the one #75 applied by hand): a requirement is a near
- * copy of a description line when they share a run of NEAR_COPY_RUN words, or
- * when a requirement of three or more words lies wholly inside the line.
+ * copy of a description line when they share a run of NEAR_COPY_RUN words,
+ * when a requirement of three or more words lies wholly inside the line, or
+ * when at least NEAR_COPY_OVERLAP of its content words (and at least
+ * NEAR_COPY_OVERLAP_MIN) are in the line in any order, which catches reorders
+ * and one-word swaps.
  * `lines` maps a trophy id to the description lines to compare it with.
  */
 export function trophyNearCopies(
@@ -155,7 +233,13 @@ export function trophyNearCopies(
     const own = words(t.requirement).length;
     for (const line of lines[t.id] ?? []) {
       const run = longestSharedRun(t.requirement, line);
-      if (run >= NEAR_COPY_RUN || (run === own && run >= 3)) {
+      const overlap = contentOverlap(t.requirement, line);
+      if (
+        run >= NEAR_COPY_RUN ||
+        (run === own && run >= 3) ||
+        (overlap.shared >= NEAR_COPY_OVERLAP_MIN &&
+          overlap.ratio >= NEAR_COPY_OVERLAP)
+      ) {
         copies.push(`trophy ${t.id} requirement copies "${line}"`);
       }
     }

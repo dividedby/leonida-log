@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import { parseCurated } from "./curated";
 import { fixtureRaw, type FixtureRaw } from "./test-fixtures/curated";
 import {
+  contentOverlap,
   longestSharedRun,
   trophyChapterNameLeaks,
   trophyMissionTitleLeaks,
@@ -123,12 +124,32 @@ describe("longestSharedRun", () => {
     ["Win the drone race at the spot", "Win a drone race at a spot", 5],
     ["Register ten vehicles", "Register 10 vehicles with Scooter Bros", 3],
     ["twenty different races", "Win 20 different races", 3],
+    ["twenty-five different races", "Win 25 different races", 3],
+    ["Launder $250,000 now", "launder $250k", 2],
+    ["Spend $100,000 in shops", "spend 100k in shops", 4],
     ["Kill 5 in ONE focus!", "five kills in one Focus use", 3],
     ["one two three", "three two one", 1],
     ["alpha beta", "gamma delta", 0],
     ["", "anything", 0],
   ])("%j against %j is %i words", (a, b, run) => {
     expect(longestSharedRun(a, b)).toBe(run);
+  });
+});
+
+describe("contentOverlap", () => {
+  it.each([
+    // Function words and articles are dropped, numerals and stems are matched.
+    ["Win the drone races at 14 spots", "win drone race at all 14 spots", 5],
+    ["Registered ten vehicles", "Register 10 vehicle with Scooter Bros", 3],
+    ["Rob and run at the end", "to of in on", 0],
+  ])("%j against %j shares %i content words", (a, b, shared) => {
+    expect(contentOverlap(a, b).shared).toBe(shared);
+  });
+
+  it("is the share of the first text's content words found in the second", () => {
+    expect(contentOverlap("red fox jumps", "red fox sleeps").ratio).toBeCloseTo(
+      2 / 3,
+    );
   });
 });
 
@@ -152,6 +173,18 @@ describe("trophyNearCopies", () => {
     {
       name: "a three-word requirement inside the line, ignoring case and punctuation",
       requirement: "DO the THING, once!",
+    },
+    {
+      name: "the same words in another order",
+      requirement: "Once the thing do then rest.",
+    },
+    {
+      name: "the same sentence with one word swapped for another",
+      requirement: "Do the item once, then rest.",
+    },
+    {
+      name: "a reorder with an extra word and a different stem",
+      requirement: "Then resting once you did the thing.",
     },
     {
       name: "the same words with the articles swapped",
@@ -182,8 +215,8 @@ describe("trophyNearCopies", () => {
       requirement: "Do the thing quickly.",
     },
     {
-      name: "the same words in another order",
-      requirement: "Once the thing do then rest.",
+      name: "a few shared words among many others",
+      requirement: "Rest once you do something unrelated and different.",
     },
     {
       name: "a two-word requirement taken from the text",

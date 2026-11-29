@@ -455,7 +455,7 @@ trophies:
     name: Bad Luck, I Guess
     grade: Bronze
     kind: side
-    requirement: As Lucia, hit the Payday Loans shop twice, fleeing on foot the second time.
+    requirement: As Lucia, repeat the Payday Loans robbery and get away without a car.
     visible_after_mission: credit-check
     links: []
     evidence:
@@ -562,7 +562,7 @@ trophies:
     name: The Shootist
     grade: Silver
     kind: activity
-    requirement: Earn the best medal in every challenge at the shooting range, 42 in total.
+    requirement: Hit the top medal tier in all 42 firing range tests.
     visible_after_mission: prologue
     links: []
     sources:
@@ -576,7 +576,7 @@ trophies:
     name: Top Fun
     grade: Bronze
     kind: activity
-    requirement: Come first in the drone races held across 14 spots.
+    requirement: Fly the drone to first place on each of the 14 courses.
     visible_after_mission: prologue
     links: []
     sources:
@@ -680,7 +680,7 @@ trophies:
     name: Hot Together
     grade: Bronze
     kind: activity
-    requirement: Shake off four stars of police attention alongside your partner.
+    requirement: As a pair, shake the cops after they escalate to four stars.
     visible_after_mission: prologue
     links: []
     evidence:
@@ -728,7 +728,7 @@ trophies:
     name: Challenging Tank
     grade: Bronze
     kind: activity
-    requirement: Take control of a tank and engage soldiers with it.
+    requirement: Roll out in a tank and trade fire with the soldiers.
     visible_after_mission: prologue
     links: []
     evidence:
@@ -751,7 +751,7 @@ trophies:
     name: In The Beginning...
     grade: Bronze
     kind: activity
-    requirement: Order a cocktail at the rooftop bar on Ocean Beach.
+    requirement: Have an Apple Martini on the roof terrace of the Ocean Beach bar.
     visible_after_mission: ocean-beach
     links: []
     evidence:
@@ -806,7 +806,7 @@ trophies:
     name: Actions Speak Louder
     grade: Bronze
     kind: activity
-    requirement: Make 500 choices that count toward your criminal profile.
+    requirement: Reach a tally of 500 in the Criminal Profile menu.
     visible_after_mission: prologue
     links: []
     evidence:
@@ -823,7 +823,7 @@ trophies:
     name: Ten Pin
     grade: Bronze
     kind: activity
-    requirement: Knock ten people off your bike with kicks inside sixty seconds.
+    requirement: While riding, send ten pedestrians flying with kicks inside a minute.
     visible_after_mission: prologue
     links: []
     evidence:
@@ -854,7 +854,7 @@ trophies:
     name: Treat Yo Self
     grade: Bronze
     kind: activity
-    requirement: Put $100,000 into shop purchases.
+    requirement: Your combined purchases in stores must reach $100,000.
     visible_after_mission: prologue
     links: []
     sources:
@@ -921,7 +921,7 @@ trophies:
     name: Whip It Good
     grade: Bronze
     kind: collect
-    requirement: Add 100 vehicles to your discovered list.
+    requirement: Your discovery log must reach 100 different rides.
     visible_after_mission: prologue
     links: []
     sources:
@@ -935,7 +935,7 @@ trophies:
     name: The Goodtime State
     grade: Bronze
     kind: collect
-    requirement: Clear the fog from all 52 pieces of the map.
+    requirement: "Leave no part of the map covered in fog: there are 52 to clear."
     visible_after_mission: prologue
     links:
       - finish-exploring
@@ -973,7 +973,7 @@ trophies:
     name: On the Spot
     grade: Bronze
     kind: collect
-    requirement: Get ten of your vehicles registered in the Scooter Bros app.
+    requirement: Complete ten registrations through the Scooter Bros service.
     visible_after_mission: moses
     links: []
     evidence:
