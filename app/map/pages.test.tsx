@@ -315,31 +315,38 @@ describe("/map/[area] names nothing past the current mission", () => {
     ["the real data", real],
   ])("on %s, at every mission", { timeout: 120_000 }, async (_, curated) => {
     state.data = curated;
+    const leaks: string[] = [];
     for (const mission of curated.missions) {
       state.current = mission.slug;
       const gate = nextGate(curated, mission.slug);
+      // What no page may name is the same for every page at this mission.
+      const banned = [
+        ...curated.areas
+          .filter((hidden) => !isAreaVisible(curated, hidden, mission.slug))
+          .flatMap((hidden) => [
+            hidden.name,
+            ...(hidden.aliases ?? []),
+            `/map/${hidden.slug}`,
+          ]),
+        ...curated.missions
+          .filter(
+            (later) =>
+              later.order > mission.order && later.slug !== gate?.mission,
+          )
+          .map((later) => later.title),
+      ];
       for (const area of curated.areas) {
         if (!isAreaVisible(curated, area, mission.slug)) continue;
         const markup = await renderArea(area.slug);
         const where = `${mission.slug}/${area.slug}`;
-        for (const hidden of curated.areas) {
-          if (isAreaVisible(curated, hidden, mission.slug)) continue;
-          for (const text of [hidden.name, ...(hidden.aliases ?? [])]) {
-            expect(markup, `${where}: ${text}`).not.toContain(text);
-          }
-          expect(markup, `${where}: /map/${hidden.slug}`).not.toContain(
-            `/map/${hidden.slug}`,
-          );
+        for (const text of banned) {
+          if (markup.includes(text)) leaks.push(`${where}: ${text}`);
         }
-        for (const later of curated.missions) {
-          if (later.order <= mission.order || later.slug === gate?.mission) {
-            continue;
-          }
-          expect(markup, `${where}: ${later.title}`).not.toContain(later.title);
-        }
-        expect(markup, where).not.toMatch(/unlock|locked/i);
+        if (/unlock|locked/i.test(markup))
+          leaks.push(`${where}: unlock/locked`);
       }
     }
+    expect(leaks).toEqual([]);
   });
 
   it("has hidden areas to leak on the tree fixture", () => {
