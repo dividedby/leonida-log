@@ -145,9 +145,9 @@ Decided in ADR 0015 (design reference v14, section "Search", light and dark at 3
 
 Decided in ADR 0016 (design reference v16, section "Collectible counters", light and dark at 375px; v15 has the three options); plan in [plans/v4.md](plans/v4.md). Reached from a Collections NavRow on More. Not on Home or the Map, and the Map carries no set counts.
 
-- **More NavRow:** "Collections" under Trophies, with the muted line "N of M sets at 100%" (the design reference's `.nav` with a small muted note). N and M count visible sets only, so the total of all sets is never shown before every set is visible.
-- **Collections screen** (`/more/collections`): PostcardHeader with the eyebrow "More", the title "Collections" and the subtitle "N of M sets at 100%". Four groups in a fixed order, the game's own Progress screens' order: Collections, Exploration, Activities, Discovery. Each group has:
-  - a CategoryHeader with the number of its visible sets at 100% over its visible sets ("1/3"),
+- **More NavRow:** "Collections" under Trophies, with the muted line "N of M sets at 100%" (the design reference's `.nav` with a small muted note). N and M count visible sets only, so the total of all sets is never shown before every set is visible. While no set is visible (before Gone Fishing) the row has no subtitle: "0 of 0" would be noise, and a count of hidden sets belongs only in a LockedRow (ADR 0010, 0011).
+- **Collections screen** (`/more/collections`): PostcardHeader with the eyebrow "More", the title "Collections" and the subtitle "N of M sets at 100%" (left out while no set is visible, as on the More row). Four groups in a fixed order, the game's own Progress screens' order: Collections, Exploration, Activities, Discovery. Each group has:
+  - a CategoryHeader with the number of its visible sets at 100% over its visible sets ("1/3"); a group with no visible set shows the title alone, with no "0/0" (its LockedRow is all it has),
   - one CounterRow per visible set, in file order,
   - one LockedRow when some of its sets are hidden: "N more sets unlock after {mission}", the count and the earliest unlock mission for that group only.
   - A group with no visible and no hidden sets is left out. A hidden set's name, id, total and targets never render.

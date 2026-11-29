@@ -37,16 +37,25 @@ export default function Collections() {
       <PostcardHeader
         eyebrow="More"
         title="Collections"
-        subtitle={`${header.at100} of ${header.visible} sets at 100%`}
+        subtitle={
+          header.visible > 0
+            ? `${header.at100} of ${header.visible} sets at 100%`
+            : undefined
+        }
       />
       <main className={styles.main}>
         {groups.map((group) => (
           <section key={group.group} aria-label={group.title}>
-            <CategoryHeader
-              title={group.title}
-              done={group.at100}
-              total={group.visible}
-            />
+            {/* No "0/0" for a group with no visible set: its LockedRow is all it has. */}
+            {group.visible > 0 ? (
+              <CategoryHeader
+                title={group.title}
+                done={group.at100}
+                total={group.visible}
+              />
+            ) : (
+              <CategoryHeader title={group.title} />
+            )}
             {group.rows.map((row) => (
               <CounterRow key={row.id} {...row} action={setCollectibleCount} />
             ))}

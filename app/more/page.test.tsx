@@ -54,13 +54,27 @@ describe("/more", () => {
   });
 
   it("counts visible sets only, so an early mission never shows the full total", () => {
-    const first = real.missions[0].slug;
+    state.current = "ambulance-chaser";
     const all = real.collectibles.length;
-    const visible = collectionsView(real, first, new Map()).header.visible;
+    const visible = collectionsView(real, state.current, new Map()).header
+      .visible;
+    expect(visible).toBeGreaterThan(0);
     expect(visible).toBeLessThan(all);
     const link = parse(renderToStaticMarkup(More())).querySelector(
       'a[href="/more/collections"]',
     );
     expect(link?.text).toContain(`0 of ${visible} sets at 100%`);
+  });
+
+  it("gives the Collections row no subtitle while no set is visible", () => {
+    state.current = real.missions[0].slug;
+    expect(collectionsView(real, state.current, new Map()).header.visible).toBe(
+      0,
+    );
+    const link = parse(renderToStaticMarkup(More())).querySelector(
+      'a[href="/more/collections"]',
+    );
+    expect(link?.text.trim()).toBe("Collections");
+    expect(link?.getAttribute("aria-label")).toBe("Collections");
   });
 });

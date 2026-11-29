@@ -99,7 +99,9 @@ describe("/more/collections", () => {
       const html = section(markup, group.title);
       expect(markup.indexOf(html)).toBeGreaterThan(last);
       last = markup.indexOf(html);
-      expect(html).toContain(`>0/${group.visible}<`);
+      if (group.visible > 0) {
+        expect(html).toContain(`>0/${group.visible}<`);
+      }
       expect(html.match(/role="progressbar"/g) ?? []).toHaveLength(
         group.rows.length,
       );
@@ -107,6 +109,34 @@ describe("/more/collections", () => {
         expect(html).toContain(escaped(row.name));
         expect(html).toContain(`0 of ${row.total}`);
       }
+    }
+  });
+
+  it("gives a group with no visible set no count, only its LockedRow", () => {
+    const view = collectionsView(real, "ambulance-chaser", new Map());
+    const empty = view.groups.filter((g) => g.visible === 0);
+    expect(empty.length, "a group with only hidden sets").toBeGreaterThan(0);
+    const markup = render();
+    for (const group of empty) {
+      const html = section(markup, group.title);
+      expect(html).not.toMatch(/\d+\/\d+/);
+      expect(html).toContain(`${group.locked?.count} more set`);
+      expect(html).not.toContain('role="progressbar"');
+    }
+  });
+
+  it("leaves the subtitle out while no set is visible, and shows only the LockedRows", () => {
+    state.current = real.missions[0].slug;
+    const view = collectionsView(real, state.current, new Map());
+    expect(view.header.visible).toBe(0);
+    const markup = render();
+    expect(markup).not.toContain("sets at 100%");
+    expect(markup).not.toMatch(/\d+ of \d+ sets/);
+    expect(markup).not.toContain('role="progressbar"');
+    for (const group of view.groups) {
+      expect(markup).toContain(
+        `${group.locked?.count} more ${group.locked?.count === 1 ? "set unlocks" : "sets unlock"} after ${escaped(group.locked?.unlockTitle ?? "")}`,
+      );
     }
   });
 

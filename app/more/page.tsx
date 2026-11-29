@@ -52,7 +52,11 @@ export default function More() {
           href="/more/collections"
           name="Collections"
           badge={0}
-          subtitle={`${collections.at100} of ${collections.visible} sets at 100%`}
+          subtitle={
+            collections.visible > 0
+              ? `${collections.at100} of ${collections.visible} sets at 100%`
+              : undefined
+          }
         />
         {view.research.map((section) => (
           <section key={section.title} className={styles.row}>
