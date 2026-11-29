@@ -118,3 +118,8 @@
   color: var(--muted);
   font-size: 11px;
 }
+
+/* The dot stays with the name; the space before it is the only break. */
+.tagText {
+  white-space: nowrap;
+}

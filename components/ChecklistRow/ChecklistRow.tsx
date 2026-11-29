@@ -88,7 +88,9 @@ export function ChecklistRow({
               {tag ? (
                 <span className={styles.tag}>
                   {" "}
-                  <span aria-hidden="true">·</span> {tag}
+                  <span className={styles.tagText}>
+                    <span aria-hidden="true">·</span> {tag}
+                  </span>
                 </span>
               ) : null}
             </span>
