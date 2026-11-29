@@ -669,16 +669,16 @@ describe("real curated data", () => {
         "discovered-styles",
         "basketball-hoops",
         "stunts",
-        "animals",
       ]) {
         expect(gate(id), id).toBe("gone-fishing");
       }
       expect(gate("ahol-street-art")).toBe("welcome-to-vice-city");
       expect(gate("meditation-spots")).toBe("down-to-earth");
       expect(gate("underwater-discoveries")).toBe("island-dreams");
-      expect(gate("kenton-sets")).toBe("island-dreams");
-      expect(gate("vehicles")).toBe("moses");
-      expect(gate("weapons")).toBe("moses");
+      expect(gate("kenton-sets")).toBe("feng-shui");
+      for (const id of ["vehicles", "weapons", "animals"]) {
+        expect(gate(id), id).toBe("moses");
+      }
     });
 
     it("gates no set before the first free-roam mission, Gone Fishing", () => {

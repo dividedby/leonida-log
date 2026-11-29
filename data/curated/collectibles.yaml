@@ -162,10 +162,10 @@ sets:
     group: exploration
     total: 7
     completion_target: 5
-    visible_after_mission: island-dreams
+    visible_after_mission: feng-shui
     evidence:
       basis: explicit-source
-      note: Kenton calls after Island Dreams (PowerPyx, VI Field Guide, GTABase). 7 sets with 41 treasures; 5 sets for 100%. Sets 6 and 7 open in a later chapter, so the counter is not completable early. No trophy link, because This Was No Boat Accident is Kenton's job chain and not a count of sets (KeenGamer), though one earlier source read it as 7 shipwrecks.
+      note: Kenton calls a few hours after Island Dreams (PowerPyx, VI Field Guide, GTABase), so the gate is the next main mission, Feng Shui, the same anchor as the Search the Dive Sites optional mission (latest plausible, ADR 0008). 7 sets with 41 treasures; 5 sets for 100%. Sets 6 and 7 open in a later chapter, so the counter is not completable early. No trophy link, because This Was No Boat Accident is Kenton's job chain and not a count of sets (KeenGamer), though one earlier source read it as 7 shipwrecks.
     sources:
       - url: https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/
         title: "PowerPyx: all Kenton sets locations (Search the Dive Sites)"
@@ -311,10 +311,10 @@ sets:
     group: discovery
     total: 255
     completion_target: 100
-    visible_after_mission: gone-fishing
+    visible_after_mission: moses
     evidence:
-      basis: two-sources
-      note: Three sources (GTABase, VI Field Guide, Beatcop) put animal studying from the start or Chapter 1, and Beatcop has species spotted with binoculars in Gone Fishing. 255 species with 100 for 100%. The VI Field Guide places the whole encyclopedia at mission 27, and a GTABase comment says the registry is locked in Gone Fishing; neither is relied on. Fair Game is a hunt for Bret, not an animal count.
+      basis: best-guess
+      note: Three sources (GTABase, VI Field Guide, Beatcop) put animal studying from the start or Chapter 1, and Beatcop has species spotted with binoculars in Gone Fishing. The VI Field Guide places the whole encyclopedia at mission 27 (Moses), and a GTABase comment says the registry is locked in Gone Fishing. Sources split, so the latest plausible gate is taken (ADR 0008), the same as vehicles and weapons. 255 species with 100 for 100%. Fair Game is a hunt for Bret, not an animal count.
     sources:
       - url: https://gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist
         title: "GTABase: GTA 6 100% completion guide and checklist"
