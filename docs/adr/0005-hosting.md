@@ -1,7 +1,7 @@
 # 5. Hosting: compose on the VPS behind Cloudflare
 
 Date: 2026-11-25
-Status: Accepted. Amended 2026-11-29 by [ADR 0013](0013-offline-reading.md): Access no longer fronts a saved page read offline.
+Status: Accepted. Extended 2026-11-29 by [ADR 0013](0013-offline-reading.md): Access no longer fronts a saved page read offline.
 
 ## Context
 

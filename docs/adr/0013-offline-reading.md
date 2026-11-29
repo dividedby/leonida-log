@@ -39,7 +39,7 @@ The phone can open the pages it has already opened while offline, read-only. A s
 - **Served as a static file at `/sw.js`, scope `/`.** `next.config.ts` sets `Content-Type: application/javascript; charset=utf-8` and `Cache-Control: no-cache, no-store, must-revalidate` on it, so neither the browser nor Cloudflare's edge keeps an old copy.
 - **Registered from a client component in the root layout, production only,** with `updateViaCache: "none"`. Offline is tried locally with `pnpm build && pnpm start`, never in `pnpm dev`.
 - **Update.** `install` calls `skipWaiting()`; `activate` deletes caches it does not know and calls `clients.claim()`. `sw.js` holds no build id, so most deploys leave it byte-identical and nothing reinstalls. Cache names carry a schema version (`leonida-pages-v1`, `leonida-static-v1`), bumped by hand only when the stored format changes.
-- **Deploy invalidation.** The gate stamp starts with the build revision, so the first stamped response after a deploy wipes the saved pages and the static cache. Until that first online visit the old pages and their old chunks stay together and still open offline.
+- **Deploy wipe.** The gate stamp starts with the build revision, so the first stamped response after a deploy wipes the saved pages and the static cache. Until that first online visit the old pages and their old chunks stay together and still open offline.
 - **Kill switch** (in `deploy/README.md`): ship a `sw.js` that deletes all caches and calls `registration.unregister()`.
 
 ### What is saved
@@ -73,7 +73,7 @@ A page is saved only if all of these hold (`isSavable`):
 - `Content-Type` starts with `text/html`;
 - the body's `<html ...>` tag carries a well-formed `data-gate-stamp`. This is positive proof that our root layout rendered the body. A Cloudflare Access login page, an Access error page, a Cloudflare challenge or 5xx page and a page from a rolled-back image have no stamp and can never be saved, whatever their status or URL.
 
-So POSTs and server actions (ignored), non-200 responses, redirects (a navigation's 302 arrives as an `opaqueredirect`, status 0, and is handed back to the browser untouched), cross-origin responses and `/api` are each excluded by a rule with its own test row. A 5xx passes through unchanged and touches no cache.
+So POSTs (a form POST is never saved; a server action is class `action`, observed but never saved), non-200 responses, redirects (a navigation's 302 arrives as an `opaqueredirect`, status 0, and is handed back to the browser untouched), cross-origin responses and `/api` are each excluded by a rule with its own test row. A 5xx passes through unchanged and touches no cache.
 
 ### Gate stamp and wipe
 
@@ -140,7 +140,7 @@ Outside the worker's reach and unchanged from today: a tab left open keeps showi
 
 - **ADR 0001:** the Consequences line "No offline mode in v1: the app needs the server for progress writes" is replaced. The app has read-only offline reading of opened pages, and still needs the server for every write. The rest of ADR 0001 stands (Next.js, the PWA manifest and icons, phone-first). ADR 0001 carries a dated note pointing here.
 
-Unchanged: ADR 0002's rule that nothing past the current mission is rendered (the gate stamp is how a saved page keeps it) and ADR 0005's hosting and Access arrangement. ADR 0010's "Online only, no service worker" bullet is superseded in the same way as ADR 0001's line: the Map's pages are saved like any other. ADR 0011's "online only" line (under Unchanged) restates ADR 0010's and needs no edit: it describes the Map's own behaviour, and this ADR's supersession of ADR 0010 covers it.
+Unchanged: ADR 0002's rule that nothing past the current mission is rendered (the gate stamp is how a saved page keeps it) and ADR 0005's hosting and Access arrangement (Access itself is unchanged; ADR 0005 is extended only for saved pages read offline). ADR 0010's "Online only, no service worker" bullet is superseded in the same way as ADR 0001's line: the Map's pages are saved like any other. ADR 0011's "online only" line (under Unchanged) restates ADR 0010's and needs no edit: it describes the Map's own behaviour, and this ADR's supersession of ADR 0010 covers it.
 
 Extended: [ADR 0002](0002-spoiler-gating-by-current-mission.md) (a saved page keeps its gate through the gate stamp, and the stamp reads `spoilerMode`) and [ADR 0005](0005-hosting.md) (Access no longer fronts a saved page read offline). Both carry dated notes.
 
