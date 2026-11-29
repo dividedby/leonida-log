@@ -127,7 +127,7 @@ export type AreaSheet =
 export const DISTRICT_MAP_REGIONS: readonly string[] = ["vice-city"];
 
 /** The checklist's sections without the closed, unticked rows. */
-function mapSections(
+export function mapSections(
   data: CuratedData,
   current: string,
   checks: Set<string>,
@@ -206,7 +206,8 @@ function sheetBase(
   };
 }
 
-function linkTo(
+/** The row linking to an area's sheet, with its badge (the unticked rows there). */
+export function linkTo(
   data: CuratedData,
   sections: ChecklistSection[],
   area: Area,
