@@ -1,0 +1,68 @@
+import { normalizeAreaName, type CuratedData } from "./curated";
+
+/**
+ * The item title text rule (ADR 0002), used by the curated data tests: curated
+ * text must not name an item's title before the item is visible at the point
+ * the text can show. Same shape as the area text rule (lib/area-text.ts). Pure;
+ * the app never calls it.
+ */
+
+/** Global order of the first main mission, where the first gate and every main mission title can already show. */
+const FIRST_MISSION_ORDER = 1;
+
+/** True when `text` contains `title` as whole words, ignoring case and punctuation. */
+function namesTitle(text: string, title: string): boolean {
+  return ` ${normalizeAreaName(text)} `.includes(
+    ` ${normalizeAreaName(title)} `,
+  );
+}
+
+/**
+ * Every place where curated text names an item's title earlier than the item
+ * is visible. The earliest mission each kind of text can show at is the same
+ * as for the area rule:
+ *  - item title/how_to/location: its visible_after_mission,
+ *  - optional mission title/note: its opens_after anchor,
+ *  - chapter name: the chapter's first mission,
+ *  - main mission title and gate `lost` entry: the first mission.
+ * An item naming itself (same order) is fine.
+ */
+export function itemTitleLeaks(data: CuratedData): string[] {
+  const order = new Map(data.missions.map((m) => [m.slug, m.order]));
+  const orderOf = (slug: string) => order.get(slug) ?? 0;
+  const leaks: string[] = [];
+  const check = (where: string, text: string, showsAt: number) => {
+    for (const item of data.items) {
+      if (
+        orderOf(item.visible_after_mission) > showsAt &&
+        namesTitle(text, item.title)
+      ) {
+        leaks.push(`${where} names item ${item.id}`);
+      }
+    }
+  };
+
+  for (const item of data.items) {
+    check(
+      `item ${item.id}`,
+      `${item.title} ${item.how_to} ${item.location ?? ""}`,
+      orderOf(item.visible_after_mission),
+    );
+  }
+  for (const o of data.optionalMissions) {
+    check(`optional ${o.slug}`, `${o.title} ${o.note ?? ""}`, o.opensOrder);
+  }
+  for (const m of data.missions) {
+    check(`mission ${m.slug}`, m.title, FIRST_MISSION_ORDER);
+  }
+  for (const c of data.chapters) {
+    const first = data.missions.find((m) => m.chapter === c.slug);
+    check(`chapter ${c.slug}`, c.title, first?.order ?? FIRST_MISSION_ORDER);
+  }
+  for (const gate of data.gates) {
+    for (const entry of gate.lost) {
+      check(`gate ${gate.mission} lost "${entry}"`, entry, FIRST_MISSION_ORDER);
+    }
+  }
+  return leaks;
+}

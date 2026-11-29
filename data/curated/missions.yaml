@@ -547,7 +547,7 @@ missions:
     character: both
     opens_after: party-hard
     closes_at: power-play
-    note: Only if Felipe didn't show at the Cartel Heist (you didn't get the full $10M). Killing Felipe pays $20,000; sparing him opens Collect Felipe's Gift. Look as soon as the previous job is done.
+    note: Only if Felipe didn't show at the Cartel Heist (you didn't get the full $10M). Killing Felipe pays $20,000; sparing him opens a follow-up reward, which the checklist shows when it's time. Look as soon as the previous job is done.
     evidence:
       basis: two-sources
       note: "GameWith confirms the 4章パワープレイ開始で消滅 cutoff."
@@ -1210,7 +1210,7 @@ missions:
     character: both
     opens_after: gellhorns-missing-tourists
     closes_at: never
-    note: Alvan's second case; the tip line calls after all three bodies are found. Finish it in Chapter 2 if you can, because early in Chapter 3 a bug can leave Jason greyed out; make a manual save before the final warehouse meeting.
+    note: Alvan's second case; the tip line calls after all three bodies are found. Finish it in Chapter 2 if you can, because early in Chapter 3 a bug can leave Jason greyed out; save by hand before the final warehouse meeting.
     evidence:
       basis: best-guess
       note: "PowerPyx titles it 'Missing Person (Return to the Trophy Room)' and gta.wiki also uses the singular; Output Lag, Polygon, KeenGamer, GTA6Bugs and the gtabase heading say Missing Persons. No in-game title card exists."
