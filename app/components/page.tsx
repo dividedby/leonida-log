@@ -19,7 +19,7 @@ import { TrainingPlaceRow } from "@/components/TrainingPlaceRow/TrainingPlaceRow
 import { countdownLabel } from "@/lib/gates";
 import type { DistrictShape, MapCounty, MapRegion } from "@/lib/map";
 import { ChecklistDemo } from "./ChecklistDemo";
-import { Offline, OfflineMarkDone } from "./OfflineDemo";
+import { Offline, OfflineMarkDone, OfflineThemeButtons } from "./OfflineDemo";
 import { TrophyDemo } from "./TrophyDemo";
 import styles from "./page.module.css";
 
@@ -417,6 +417,7 @@ function Column({ theme }: { theme: "light" | "dark" }) {
 
       <Specimen name="ActionForm (offline)">
         <OfflineMarkDone />
+        <OfflineThemeButtons />
       </Specimen>
 
       <Specimen name="Schematic">

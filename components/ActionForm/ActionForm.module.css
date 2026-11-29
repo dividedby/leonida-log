@@ -19,6 +19,18 @@
   border: 0;
 }
 
+/*
+ * Offline, every button inside takes the disabled look, including a pressed or
+ * current one (muted on rule, 4.5:1). Class + :disabled + type is (0,2,1), so
+ * it outranks a page's single-class button rules without !important.
+ */
 .fieldset:disabled button {
+  background: var(--rule);
+  color: var(--muted);
   cursor: not-allowed;
+}
+
+/* The chosen option keeps an outline, so "which is current" still reads. */
+.fieldset:disabled button[aria-pressed="true"] {
+  border-color: var(--muted);
 }
