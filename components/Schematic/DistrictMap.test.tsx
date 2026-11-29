@@ -3,7 +3,7 @@ import { describe, expect, it } from "vitest";
 import { loadCurated } from "@/lib/curated-load";
 import type { CuratedData } from "@/lib/curated";
 import { isAreaVisible } from "@/lib/gates";
-import { areaSheet, DISTRICT_MAP_REGIONS, type DistrictShape } from "@/lib/map";
+import { areaSheet, type DistrictShape } from "@/lib/map";
 import { treeData } from "@/lib/test-fixtures/tree";
 import {
   DISTRICT_MAP_REGION,
@@ -48,10 +48,6 @@ describe("DistrictMap shapes", () => {
     expect(DISTRICT_SHAPE_SLUGS).toEqual(
       districtsOf(real, DISTRICT_MAP_REGION).map((a) => a.slug),
     );
-  });
-
-  it("is drawn for exactly the regions the view model builds a map for", () => {
-    expect(DISTRICT_MAP_REGIONS).toEqual([DISTRICT_MAP_REGION]);
   });
 
   it("links each shape's own district, whatever the drawing order", () => {

@@ -105,7 +105,7 @@ function District({
       href={district.href}
       aria-label={areaLabel(district.name, district.badge)}
     >
-      {shape.hit ? <rect {...shape.hit} fill="transparent" /> : null}
+      {shape.hit ? <rect className={styles.hit} {...shape.hit} /> : null}
       <path className={styles.region} d={shape.d} />
       <ShapeName
         name={district.name}

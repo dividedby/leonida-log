@@ -11,7 +11,8 @@ const LINE_HEIGHT = 10;
 /**
  * An area's name on its shape. `breakAfter` wraps it onto two lines after that
  * many words ("Downtown" / "Vice City"); `vertical` rotates it to read upward
- * (a narrow strip); `small` drops the size a step for a narrow shape. The accessible name is the link's aria-label, never this.
+ * (a narrow strip); `small` drops the size a step for a narrow shape. The
+ * accessible name is the link's aria-label, never this.
  */
 export function ShapeName({
   name,

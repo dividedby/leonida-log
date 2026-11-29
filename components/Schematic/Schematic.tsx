@@ -153,7 +153,7 @@ function Region({ region, shape }: { region: MapRegion; shape: Shape }) {
       href={region.href}
       aria-label={areaLabel(region.name, region.badge)}
     >
-      {shape.hit ? <rect {...shape.hit} fill="transparent" /> : null}
+      {shape.hit ? <rect className={styles.hit} {...shape.hit} /> : null}
       <path className={styles.region} d={shape.d} />
       <ShapeName
         name={region.name}
