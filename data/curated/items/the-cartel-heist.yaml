@@ -26,6 +26,7 @@
 # (Vice Missions only), the bank-job and Yasmani items, and codes (Beebom prints
 # the garage code; the safe code is left out).
 # The payout: IGN says a full success (no alarm, all $10M, armoured-van exit) pays a $150,000 BuckMe advance and other results pay less in proportion to the take; PowerPyx and Rare Thief's save show $120,000. Not listed: Nicole's fate (no later content depends on it) and the Ark Royal Ashore watch (also a Key Valuable at two Illegal Operations).
+# 1010 Murals: VI Field Guide alone gives Sinfrontera National Bank as the cutoff; first-hand saves lose the post as early as Dubious Provenance, so the earliest is kept (VI Field Guide demotion trigger, ADR 0008 tie-break). The loss is inferred from progress and mission order varies, so the cutoff stays soft.
 
 items:
   - id: vanessas-laptop
@@ -345,3 +346,50 @@ items:
       - url: https://www.polygon.com/gta-6-soft-lock-bug-chapter-3-game-breaking/
         title: "Polygon: GTA 6 Chapter 3 soft-lock bug"
         accessed: "2026-11-26"
+
+  - id: 1010-murals
+    title: Open the 1010 Snapmatic post and photograph the five 1010 murals
+    category: Collectibles
+    before_gate: the-cartel-heist
+    visible_after_mission: dealers-choice
+    lost_at_mission: dubious-provenance
+    verified: true
+    evidence:
+      basis: first-hand
+      note: "Reward, code and locations: PowerPyx and KeenGamer agree (VI Field Guide matches, possible copy); KeenGamer does not cover the post. Appearance: players see the post right after Dealer's Choice (danny88232, WaschBaer__); one partner saw it after Tyrone at 46%. Cutoff: one player saw it gone after Dubious Provenance (43%), others by 46-54%, others still found it at 55-57%; VI Field Guide alone puts the cutoff at Sinfrontera National Bank. The loss is inferred from progress (the 43% report hedges, and Chapter 3 is played out of order); that player did Mami Knows Best before Dubious Provenance, and another ties the loss to Brian's mission (Port Gellhorn police scene cleared), possibly Meet the Heders. Earliest first-hand cutoff kept (ADR 0008). Open: is Meet the Heders the earlier cutoff? Without the post, photos don't register and the keypad rejects the code (No_Yak8063 only). Seeing it may be enough, but GeneralBlueberry saw it vanish after viewing it with the murals already unlocked. Workarounds, unconfirmed: save and reload (Tak_Riuto, 53%); a Liked-tab theory (Swordofsatan666) is speculation."
+    how_to: "Right after Dealer's Choice, check Snapmatic for a post from the artist 1010 about a Grotti collab and look at it (opening it is safest). That starts the 1010 Murals, and photos taken without it don't count. Check both Jason's and Lucia's phones, and both the Home and Discover tabs: the post can be on one character's phone only. Open it as soon as you see it, because it can vanish once you've viewed it without opening it, and it can drop out of the feed soon. If it's gone, open another 1010 post on the Home tab and find it on 1010's profile. Photograph all five murals before the heist. A clue then leads to a Southside Storage garage. Enter 1010 on the keypad to get a custom 1010 Grotti Cheetah and a one-car garage. Pay to register the car, or sell it. It isn't the Ultimate Edition Cheetah."
+    location: "Murals: Parlor Apartments roof, Rockridge (shoot the round building to the west); southern antenna of Piker Financial Center, Downtown (shoot the roof below); northwest corner of the New Quay Plaza roof, Downtown (shoot the roof to the west); Barlow St sidewalk, near the beach (shoot the underside of the parking garage); sidewalk south of Crosstown Station (the painted train, once it stops). Garage: Southside Storage, south tip of Salton, just north of Slator Towing."
+    sources:
+      - url: https://www.powerpyx.com/gta-6-all-1010-mural-locations/
+        title: "PowerPyx: GTA 6 all 1010 mural locations"
+        accessed: "2026-11-29"
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-5-1010-mural-locations-and-cheetah-garage-code/
+        title: "KeenGamer: all 5 1010 mural locations and Cheetah garage code"
+        accessed: "2026-11-29"
+      - url: https://vifieldguide.com/collectibles/1010-murals/
+        title: "VI Field Guide: 1010 Murals"
+        accessed: "2026-11-29"
+      - url: https://www.reddit.com/comments/1y5e33f/_/19taf3amk021u/
+        title: "r/GTA6: Swordofsatan666 on when the 1010 post disappears"
+        accessed: "2026-11-29"
+      - url: https://www.reddit.com/comments/1y5e33f/_/19ta8zyjhprvl/
+        title: "r/GTA6: danny88232 on the 1010 post after Dealer's Choice"
+        accessed: "2026-11-29"
+      - url: https://www.reddit.com/comments/1y5e33f/_/19t92lowm002p/
+        title: "r/GTA6: WaschBaer__ on the 1010 post showing up"
+        accessed: "2026-11-29"
+      - url: https://www.reddit.com/comments/1y5e33f/_/19tboxccc174x/
+        title: "r/GTA6: Helpful-State-6654 on the post on Lucia's phone only"
+        accessed: "2026-11-29"
+      - url: https://www.reddit.com/comments/1y5e33f/_/19ta8o21tidlw/
+        title: "r/GTA6: GeneralBlueberry on the post vanishing after you see it"
+        accessed: "2026-11-29"
+      - url: https://www.reddit.com/comments/1y5e33f/_/19tcennon8ig2/
+        title: "r/GTA6: loevenhaupt on what removes the 1010 post"
+        accessed: "2026-11-29"
+      - url: https://www.reddit.com/comments/1y7er9x/_/19tcpnqyp07ut/
+        title: "r/GTA6: fuzzpops on finding the post via 1010's profile"
+        accessed: "2026-11-29"
+      - url: https://www.reddit.com/comments/1y7wvo7/_/19tc57xwfsmhu/
+        title: "r/GTA6: No_Yak8063 on photos and keypad without the post"
+        accessed: "2026-11-29"

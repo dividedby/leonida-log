@@ -15,6 +15,8 @@
 # Motel magazine: the cover reads Children of Wizard Wang on screen (Cavaliers
 # Gaming footage, round 5 cross-check); PowerPyx and Game Checklists shorten it to
 # Wizard Wang, which is likely the collectible-list label.
+# Motel cards: the three-card count (Vicki, Victor Maravilla, Bryson Powers) rests on Vice, Beebom and Jacob Fox's first-hand video description; VI Field Guide's missables FAQ counts two, and PowerPyx and gtabase list two. Three is kept pending a check of Jacob Fox's footage (ADR 0008 tie-break); if the footage shows no Bryson pickup at the motel, this becomes a VI Field Guide demotion.
+# Kingpin Bowling: the three valuables and code 0300 are two-source (IGN, Game8 JP) and match the owner's own play. VI Field Guide's sticky-bomb advice comes from PowerPyx and is contradicted by IGN and Game8 JP (a code opens the safe), so the code is given and the bomb is optional. The cutoff is unsourced, so the item stays best-guess with no lost_at.
 # Spoiler rule (ADR 0002, 2026-11-26): text never names a later mission;
 # cutoffs live in lost_at_mission.
 # Veteran Hunted, Thrillbillies, Twist Wrist, Smash, Grab, Check Out McKittrick Farm, Collect Chemicals for Kyle, Steal Vehicles for Moses, Collect Moses' Gift and the Circles of Hell encounter are no longer items: they are optional missions that stay open after the story, so they show under 'safe to leave'. moses-car-sales (open-ended sales), avery-pawn-job (its mission card vanishes partway through Chapter 2, per player reports) and kingpin-bowling-job (no cutoff sourced) stay items.
@@ -86,46 +88,55 @@ items:
     visible_after_mission: ambulance-chaser
     lost_at_mission: checking-out
     verified: true
+    evidence:
+      basis: two-sources
+      note: "Bryson Powers: Vice and Beebom (same item order and wording, published a day apart, so not confirmed independent of each other), plus Jacob Fox's first-hand video description ('all five' = 3 cards + 2 magazines; footage not checked). VI Field Guide's missables FAQ counts two cards and PowerPyx and gtabase list two; this conflicts with the three-card count (pending VIFG demotion check; check Jacob Fox's footage to settle it). Victor Maravilla: Vice says 'in the fridge'; PowerPyx, Beebom, VI Field Guide and Leonida Streets put it on the fridge door."
     how_to: The Starlet Motel holds three collectible cards, Vicki, Victor Maravilla and Bryson Powers, plus two magazines, Help Me, Help You, Help Me and Children of Wizard Wang (the cover reads this on screen; some guides shorten it to Wizard Wang). The motel stops being your home at the gate. IGN lists an open-world copy of each card, so the motel cards aren't your only chance at the sets; take the magazines and cards while you can.
-    location: Starlet Motel. Vicki is in the office bathroom, Victor Maravilla in the communal kitchen fridge and Bryson Powers in the laundry room washing machine. The magazines are at reception and in the cafeteria.
+    location: Starlet Motel. Vicki is on the office bathroom floor by the toilet, Victor Maravilla is pinned to the communal kitchen fridge door, and Bryson Powers is on top of the laundry room washing machine. The magazines are at reception and on the cafeteria counter by the window.
     area: port-gellhorn
     sources:
+      - url: https://www.vice.com/en/article/gta-6-chapter-2-length-missions-missables/
+        title: "Vice: GTA 6 Chapter 2 length, missions and missables"
+        accessed: "2026-11-29"
+      - url: https://beebom.com/gta-6-chapter-2-missables-items/
+        title: "Beebom: GTA 6 Chapter 2 missable items"
+        accessed: "2026-11-29"
+      - url: https://www.youtube.com/watch?v=o5Najqm2tog
+        title: "Jacob Fox (YouTube): Overnight Charges guide, all 5 missable Starlet Motel collectibles"
+        accessed: "2026-11-29"
       - url: https://leonidastreets.com/gta-6-checking-out-walkthrough/
         title: "Leonida Streets: Checking Out walkthrough"
         accessed: "2026-11-25"
-      - url: https://www.gtabase.com/gta-6/missions/checking-out
-        title: "gtabase: Checking Out mission"
-        accessed: "2026-11-25"
-      - url: https://thegameswiki.com/gta6/wiki/missable-content-and-points-of-no-return
-        title: "The Games Wiki: missable content and points of no return"
-        accessed: "2026-11-25"
-      - url: https://wantedstate.com/gta-6/how-to/missables/
-        title: "Wanted State: GTA 6 missables"
-        accessed: "2026-11-25"
-      - url: https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/
-        title: "PowerPyx: GTA 6 all magazines, books and comics locations"
-        accessed: "2026-11-25"
-      - url: https://gta6collectiblesmap.com/articles/gta-6-chapter-2-missables
-        title: "GTA6 Collectibles Map: Chapter 2 missables"
-        accessed: "2026-11-25"
+      - url: https://vifieldguide.com/guides/missables/
+        title: "VI Field Guide: missables"
+        accessed: "2026-11-29"
+      - url: https://www.powerpyx.com/gta-6-los-santos-corkers-collectible-card-set-locations/
+        title: "PowerPyx: Los Santos Corkers card set locations"
+        accessed: "2026-11-29"
+      - url: https://www.powerpyx.com/gta-6-delights-dancers-collectible-card-set-locations/
+        title: "PowerPyx: Delights Dancers card set locations"
+        accessed: "2026-11-29"
+      - url: https://www.ign.com/wikis/gta-6/All_Vice_City_Narcos_Basketball_Card_Locations
+        title: "IGN: all Vice City Narcos card locations"
+        accessed: "2026-11-29"
       - url: https://www.ign.com/wikis/gta-6/All_Delights_Dancers_Card_Locations
         title: "IGN: all Delights Dancers card locations"
         accessed: "2026-11-25"
       - url: https://www.ign.com/wikis/gta-6/All_Los_Santos_Corkers_Baseball_Card_Locations
         title: "IGN: all Los Santos Corkers baseball card locations"
         accessed: "2026-11-25"
-      - url: https://www.ign.com/wikis/gta-6/All_Vice_City_Narcos_Basketball_Card_Locations
-        title: "IGN: all Vice City Narcos basketball card locations"
+      - url: https://www.gtabase.com/gta-6/missions/checking-out
+        title: "gtabase: Checking Out mission"
         accessed: "2026-11-25"
-      - url: https://www.youtube.com/watch?v=o5Najqm2tog
-        title: "Jacob Fox (YouTube): Starlet Motel cards and magazines, first-hand; description read"
-        accessed: "2026-11-26"
+      - url: https://wantedstate.com/gta-6/how-to/missables/
+        title: "Wanted State: GTA 6 missables"
+        accessed: "2026-11-25"
+      - url: https://gta6collectiblesmap.com/articles/gta-6-chapter-2-missables
+        title: "GTA6 Collectibles Map: Chapter 2 missables"
+        accessed: "2026-11-25"
       - url: https://www.youtube.com/watch?v=6V1aBbzt-tk
         title: "Cavaliers Gaming (YouTube): Starlet Motel magazine cover on screen, 00:38"
         accessed: "2026-11-26"
-      - url: https://gta.wiki/w/Starlet_Motel
-        title: "gta.wiki: Starlet Motel"
-        accessed: "2026-11-28"
 
   - id: motel-storage
     title: Empty the motel's wardrobe and storage
@@ -372,8 +383,8 @@ items:
     verified: false
     evidence:
       basis: best-guess
-      note: "Not lost at Checking Out: PowerPyx, Game8 JP and GameWith say the Kingpin alley returns in Chapter 3. No source affirms the job after the story, so no lost_at is set. No source gives a cash amount."
-    how_to: "It's a robbery rather than a stranger job, offered around Coffee Break, and Eurogamer says it pays plenty of cash and unique gear, which helps toward the $15,000. Kingpin Bowling is a Kolt & Associates operation, and IGN, Vice City Tracker and PowerPyx all name the Gutterball Moreland 850 as a key valuable looted inside it, on the north-east pool table. PowerPyx says the alley can be hit again in Chapter 3 after a cooldown."
+      note: "Not lost at Checking Out: PowerPyx, Game8 JP, GameWith and IGN say the Kingpin alley comes back later. No source affirms the job after the story, so no lost_at is set. Valuables: IGN (editor played it) and Game8 JP both name the Crowex Octane 'Orca' watch and cash in the safe (PowerPyx calls the watch a Style collectible), and the owner's own play (first-hand) confirms the three valuables. IGN and Game8 JP say a code opens the safe without a bomb; the value 0300 is from Game8 JP (The Click agrees), matching the Reddit 'PERFECT' hint. The sticky-bomb wording comes from PowerPyx and VI Field Guide (a possible copy of PowerPyx) and is contradicted by IGN and Game8 JP. No source gives a cash amount."
+    how_to: "It's a robbery rather than a stranger job, offered around Coffee Break, and Eurogamer says it pays plenty of cash and unique gear, which helps toward the $15,000. Kingpin Bowling is a Kolt & Associates operation with three key valuables. The Crowex Octane 'Orca' luxury watch (a Style collectible) sits on a small corner table in the south-east room beside the lanes. The Gutterball Moreland 850 lies on the north-east pool table. The safe is in the small north-east office, through the Storage door by the staff counter. It holds cash: key in 0300, or blow it with a sticky bomb from Ammu-Nation, though the blast burns some of the cash. Taking all three earns the Let's Go Bowling trophy, which pops shortly after you drive away. Anything you leave behind can be collected later: PowerPyx says the alley can be hit again in Chapter 3 after a cooldown. One player reports a roof hatch that drops you near the safe."
     location: Kingpin Bowling Alley.
     area: port-gellhorn
     sources:
@@ -394,7 +405,19 @@ items:
         accessed: "2026-11-26"
       - url: https://game8.jp/gta6/844704
         title: "Game8 JP: Kingpin Bowling guide"
-        accessed: "2026-11-26"
+        accessed: "2026-11-29"
+      - url: https://www.ign.com/wikis/gta-6/Kingpin_Bowling
+        title: "IGN: Kingpin Bowling walkthrough"
+        accessed: "2026-11-29"
+      - url: https://vifieldguide.com/trophies/lets-go-bowling/
+        title: "VI Field Guide: Let's Go Bowling trophy"
+        accessed: "2026-11-29"
+      - url: https://www.reddit.com/comments/1y169y1/_/19sxdt9qifuow/
+        title: "r/GTA6 Chapter 2 help thread: Kingpin safe code hint"
+        accessed: "2026-11-29"
+      - url: https://www.reddit.com/comments/1y169y1/_/19t0ggat3waas/
+        title: "r/GTA6 Chapter 2 help thread: roof hatch entry"
+        accessed: "2026-11-29"
 
   - id: dominator-buggy
     title: Pick up the '67 Dominator Buggy (Ultimate Edition)
