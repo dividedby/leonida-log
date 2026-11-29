@@ -13,7 +13,7 @@ Three placements were mocked in the design reference (v13, all three options; v1
 - **B, a search field on the Map, with results on their own page** (picked).
 - **C, a search button in every header** (dropped): a new control on every screen, and it sits on the PostcardHeader's sun disc.
 
-A sixth tab doesn't fit either: five tabs are already about 75px each at 375px (ADR 0010).
+A sixth tab doesn't fit either: five tabs are already about 75px each at 375px.
 
 The Map is the right home because it already covers everything the player has reached. The checklist only covers the next gate, so a search there would miss most of what is visible.
 
@@ -39,11 +39,11 @@ The Map is the right home because it already covers everything the player has re
 - **No oracle (extends ADR 0002):**
   - Search runs only over the visible sets. A hidden entry is never matched, counted or named.
   - With no matches the page reads "Nothing you've reached matches “q”." and the same note under it for every query: "Search looks through the checklist, the optional missions you've opened and the areas you've reached." A query for something hidden and a query for nonsense give the same page apart from the echoed query.
-  - **Property test:** search on the full data returns exactly what it returns on the same data with every hidden thing removed. "Removed" means hidden items, unopened optional missions and unreached areas. Later main missions stay in the data, because the countdown and "Soon lost" chips on visible rows are computed from them. It runs for every mission as the current one, on the real data and on a fixture with hidden items, optional missions and areas. The queries are every hidden item and optional mission title, every hidden area name and alias, every later main mission title, and nonsense. The tests compare the whole view (count, areas and rows), not a sample.
+  - **Property test:** search on the full data returns exactly what it returns on the same data with every hidden thing removed. "Removed" means hidden items, unopened optional missions and unreached areas. Later main missions stay in the data, because the countdown and "Soon lost" chips on visible rows are computed from them. It runs for every mission as the current one, on the real data and on a fixture with hidden items, optional missions and areas, and with `checkedIds` that also hold hidden ids (ticks left from an earlier story position), so a done count can't leak either. The queries are every hidden item and optional mission title, every hidden area name and alias, every later main mission title, and nonsense. The tests compare the whole view (count, areas and rows), not a sample.
   - **Render sweep:** on top of the property test, the rendered page for each of those queries is checked for banned text (a later mission title, a hidden item, optional or area name, an unreached chapter name).
 - **The form:**
   - SearchField is a plain GET form: one `q` input, a visually hidden Search button, no client JS and no suggestions as you type. The page that answers is server-rendered from `searchParams`, so a query is only ever matched on the server, against the gated data.
-  - It is a new allowed exception to ADR 0013's ESLint rule against a raw `<form` outside `ActionForm` and `ChecklistRow`. That rule exists to disable writes offline; a GET form writes nothing.
+  - It is a new allowed exception to ADR 0013's ESLint rule against a raw `<form` outside `ActionForm` and `ChecklistRow`. That rule exists to disable writes offline; a GET form writes nothing. If the rule isn't on `main` yet when search is built, the ADR 0013 step that adds it adds this exception too.
   - **Offline:** a results page the user has opened is saved like any other page (ADR 0013: the key is origin, path and search) and wiped on a gate change. Any other query, including a new one typed offline, gets the not-saved page.
 - **Other ADRs:**
   - ADR 0008: no confidence labels on results.
