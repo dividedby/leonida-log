@@ -94,6 +94,9 @@ function laterGateFrom(data: CuratedData, at: number): number {
   return data.gates.find((g) => g.order >= at)?.order ?? Infinity;
 }
 
+/** A slug as typed both ways: `moses-car-sales` and `moses car sales`. */
+const forms = (slug: string) => [slug, slug.replace(/-/g, " ")];
+
 const NONSENSE = ["qzxjv", "zzzz zzzz", "xyzzy plugh"];
 const COMMON = ["the", "car", "a", "e", "to do", "o"];
 
@@ -118,11 +121,22 @@ export function leakQueries(data: CuratedData, current: string): string[] {
     data.missions.find((m) => m.slug === mission)!.order > at;
   const unreached = data.chapters.filter((c) => c.order > chapterAt);
   return [
-    ...hiddenItems.flatMap((i) => [i.title, i.how_to, i.location ?? ""]),
-    ...hiddenOptionals.map((o) => o.title),
-    ...hiddenAreas.flatMap((a) => [a.name, ...(a.aliases ?? [])]),
-    ...later.flatMap((m) => [m.title, m.slug, m.slug.replace(/-/g, " ")]),
-    ...unreached.flatMap((c) => [c.title, c.slug, c.slug.replace(/-/g, " ")]),
+    // Ids and slugs are kebab-case names that can differ from the titles, so
+    // each is probed hyphenated and spaced.
+    ...hiddenItems.flatMap((i) => [
+      i.title,
+      i.how_to,
+      i.location ?? "",
+      ...forms(i.id),
+    ]),
+    ...hiddenOptionals.flatMap((o) => [o.title, ...forms(o.slug)]),
+    ...hiddenAreas.flatMap((a) => [
+      a.name,
+      ...(a.aliases ?? []),
+      ...forms(a.slug),
+    ]),
+    ...later.flatMap((m) => [m.title, ...forms(m.slug)]),
+    ...unreached.flatMap((c) => [c.title, ...forms(c.slug)]),
     ...data.gates
       .filter((g) => g.order > laterGateFrom(data, at))
       .flatMap((g) => [...g.lost, ...g.sources.map((s) => s.title)]),
@@ -130,13 +144,13 @@ export function leakQueries(data: CuratedData, current: string): string[] {
     // one: the reference holds none of them.
     ...data.trophies
       .filter((t) => isLater(t.visible_after_mission))
-      .map((t) => t.name),
+      .flatMap((t) => [t.name, ...forms(t.id)]),
     ...data.training.places
       .filter((p) => isLater(p.visible_after_mission))
-      .map((p) => p.name),
+      .flatMap((p) => [p.name, ...forms(p.id)]),
     ...data.training.challenges
       .filter((c) => isLater(c.visible_after_mission))
-      .map((c) => c.title),
+      .flatMap((c) => [c.title, ...forms(c.id)]),
     ...NONSENSE,
     ...COMMON,
   ].filter((q) => q.trim() !== "");
