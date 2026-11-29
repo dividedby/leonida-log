@@ -10,6 +10,7 @@ export interface FixtureRaw {
   itemFiles: Record<string, { items: Obj[] }>;
   training: { rules: Obj[]; places: Obj[]; challenges: Obj[] };
   trophies: { trophies: Obj[] };
+  collectibles: { sets: Obj[] };
 }
 
 const source = {
@@ -128,6 +129,25 @@ function trophy(
   };
 }
 
+function set(
+  id: string,
+  group: string,
+  total: number,
+  visibleAfter: string,
+  extra: Obj = {},
+): Obj {
+  return {
+    id,
+    name: `Set ${id}`,
+    group,
+    total,
+    visible_after_mission: visibleAfter,
+    sources: [source],
+    evidence: { basis: "best-guess", note: "Latest plausible mission." },
+    ...extra,
+  };
+}
+
 /**
  * Valid raw curated input: 2 chapters, 8 main missions (m1-m4, m5-m8), gates
  * at m3 and m7, and 4 optionals listed after the mains: o1 (opens m1, closes
@@ -141,7 +161,12 @@ function trophy(
  * Trophies: tr1 "Trophy tr1" (collect, m1), tr2 (side, m3, links item a and
  * optional o3), tr3 "Second Chapter" (story, m5: a chapter trophy, named after
  * the chapter that starts at m5) and tr4 (activity, m7, links item d and
- * optional o4). A fresh copy per call so tests can mutate it freely.
+ * optional o4). Collectible sets (all "Set sN"): s1 (collections, 20, target
+ * 15, trophy tr1 at 5; m1), s2 (exploration, 10; m1), s3 (activities, 50,
+ * target 40, trophy tr2 at 25, so its trophy is hidden when the set shows; m2),
+ * s4 (discovery, 30; m5, area r2), s5 (collections, 8, target 6, trophy tr4 at
+ * 8; m7) and s6 (exploration, 12; m6, area d1). A fresh copy per call so
+ * tests can mutate it freely.
  */
 export function fixtureRaw(): FixtureRaw {
   return {
@@ -221,6 +246,28 @@ export function fixtureRaw(): FixtureRaw {
         trophy("tr2", "m3", "side", { links: ["a", "o3"] }),
         trophy("tr3", "m5", "story", { name: "Second Chapter" }),
         trophy("tr4", "m7", "activity", { links: ["d", "o4"] }),
+      ],
+    },
+    collectibles: {
+      sets: [
+        set("s1", "collections", 20, "m1", {
+          completion_target: 15,
+          trophy: "tr1",
+          trophy_target: 5,
+        }),
+        set("s2", "exploration", 10, "m1"),
+        set("s3", "activities", 50, "m2", {
+          completion_target: 40,
+          trophy: "tr2",
+          trophy_target: 25,
+        }),
+        set("s4", "discovery", 30, "m5", { area: "r2" }),
+        set("s5", "collections", 8, "m7", {
+          completion_target: 6,
+          trophy: "tr4",
+          trophy_target: 8,
+        }),
+        set("s6", "exploration", 12, "m6", { area: "d1" }),
       ],
     },
   };

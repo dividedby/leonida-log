@@ -48,6 +48,10 @@ describe("constraints reject bad rows", () => {
       "insert into stat_levels (character, stat, level, updated_at) values ('jason', 'strength', -1, 0)",
     ],
     [
+      "collectible_counts_found",
+      "insert into collectible_counts (set_id, found, updated_at) values ('s1', -1, 0)",
+    ],
+    [
       "candidates_status_values",
       "insert into sources (id, url, host, fetched_at) values (1, 'https://a.test/x', 'a.test', 0); insert into candidates (source_id, raw_extract, status, created_at) values (1, 'x', 'maybe', 0)",
     ],

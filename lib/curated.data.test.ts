@@ -1,11 +1,21 @@
+import { readFileSync } from "node:fs";
+import path from "node:path";
+import { parse } from "yaml";
 import { describe, expect, it } from "vitest";
 import {
+  COLLECTIBLE_GROUPS,
+  collectibleTexts,
   normalizeAreaName,
   trainingTexts,
   trophyCountIssues,
   trophyTexts,
 } from "./curated";
-import { loadCurated } from "./curated-load";
+import { CURATED_DIR, loadCurated } from "./curated-load";
+import {
+  collectibleChapterNameLeaks,
+  collectibleMissionTitleLeaks,
+  collectibleTrophyNameLeaks,
+} from "./collectible-text";
 import { gateOptionals, safeToLeave } from "./gates";
 import { areaTextLeaks } from "./area-text";
 import { itemTitleLeaks } from "./item-text";
@@ -581,6 +591,165 @@ describe("real curated data", () => {
 
     it("keeps evidence out of the parsed data", () => {
       expect(JSON.stringify(trophies)).not.toContain('"evidence"');
+    });
+  });
+
+  describe("collectibles.yaml (ADR 0016)", () => {
+    const sets = data.collectibles;
+    const byId = new Map(sets.map((s) => [s.id, s]));
+    const order = new Map(data.missions.map((m) => [m.slug, m.order]));
+    const raw = parse(
+      readFileSync(path.join(CURATED_DIR, "collectibles.yaml"), "utf8"),
+    ) as { sets: { id: string; evidence?: { note?: string } }[] };
+
+    it("lists the fourteen counted sets, grouped in the screen's order", () => {
+      expect(sets.map((s) => [s.group, s.id])).toEqual([
+        ["collections", "card-sets"],
+        ["collections", "waink-locations"],
+        ["collections", "ahol-street-art"],
+        ["exploration", "cocaine-flamingos"],
+        ["exploration", "meditation-spots"],
+        ["exploration", "underwater-discoveries"],
+        ["exploration", "kenton-sets"],
+        ["exploration", "reading-material"],
+        ["exploration", "discovered-styles"],
+        ["activities", "basketball-hoops"],
+        ["activities", "stunts"],
+        ["discovery", "vehicles"],
+        ["discovery", "weapons"],
+        ["discovery", "animals"],
+      ]);
+      const ranks = sets.map((s) => COLLECTIBLE_GROUPS.indexOf(s.group));
+      expect(ranks).toEqual([...ranks].sort((a, b) => a - b));
+    });
+
+    // The ADR 0008 tie-break: a total takes the higher figure where sources
+    // split, and the 100% figure is the game's own.
+    it.each([
+      ["card-sets", 18, 15],
+      ["waink-locations", 108, 100],
+      ["ahol-street-art", 112, undefined],
+      ["cocaine-flamingos", 125, 100],
+      ["meditation-spots", 18, 15],
+      ["underwater-discoveries", 33, undefined],
+      ["kenton-sets", 7, 5],
+      ["reading-material", 34, 30],
+      ["discovered-styles", 79, 70],
+      ["basketball-hoops", 100, 90],
+      ["stunts", 397, 300],
+      ["vehicles", 277, 200],
+      ["weapons", 66, 50],
+      ["animals", 255, 100],
+    ])("%s has total %i and 100%% at %s", (id, total, target) => {
+      expect(byId.get(id)?.total).toBe(total);
+      expect(byId.get(id)?.completion_target).toBe(target);
+    });
+
+    it("names a trophy and its count only where the game ties one to the set", () => {
+      expect(
+        sets
+          .filter((s) => s.trophy !== undefined)
+          .map((s) => [s.id, s.trophy, s.trophy_target]),
+      ).toEqual([
+        ["card-sets", "dont-touch-my-deck", 3],
+        ["waink-locations", "you-wainker", 100],
+        ["meditation-spots", "positive-mental-attitude", 18],
+        ["stunts", "cunning-stunts", 250],
+        ["vehicles", "whip-it-good", 100],
+      ]);
+    });
+
+    it("takes the latest plausible mission where sources split (ADR 0008)", () => {
+      const gate = (id: string) => byId.get(id)?.visible_after_mission;
+      for (const id of [
+        "card-sets",
+        "waink-locations",
+        "cocaine-flamingos",
+        "reading-material",
+        "discovered-styles",
+        "basketball-hoops",
+        "stunts",
+      ]) {
+        expect(gate(id), id).toBe("gone-fishing");
+      }
+      expect(gate("ahol-street-art")).toBe("welcome-to-vice-city");
+      expect(gate("meditation-spots")).toBe("down-to-earth");
+      expect(gate("underwater-discoveries")).toBe("island-dreams");
+      expect(gate("kenton-sets")).toBe("feng-shui");
+      for (const id of ["vehicles", "weapons", "animals"]) {
+        expect(gate(id), id).toBe("moses");
+      }
+    });
+
+    it("gates no set before the first free-roam mission, Gone Fishing", () => {
+      const first = order.get("gone-fishing") as number;
+      for (const s of sets) {
+        expect(order.get(s.visible_after_mission), s.id).toBeGreaterThanOrEqual(
+          first,
+        );
+      }
+    });
+
+    it("cites at least one https source with an access date on every set", () => {
+      for (const s of sets) {
+        expect(s.sources.length, s.id).toBeGreaterThan(0);
+        for (const source of s.sources) {
+          expect(source.url, s.id).toMatch(/^https:\/\//);
+          expect(source.accessed, s.id).toBe("2026-11-29");
+        }
+      }
+    });
+
+    it("no set id is an item id, a mission slug, a challenge id or a trophy id (shared id space)", () => {
+      const taken = new Set([
+        ...data.items.map((i) => i.id),
+        ...data.missions.map((m) => m.slug),
+        ...data.optionalMissions.map((o) => o.slug),
+        ...data.training.challenges.map((c) => c.id),
+        ...data.trophies.map((t) => t.id),
+      ]);
+      expect(sets.filter((s) => taken.has(s.id))).toEqual([]);
+    });
+
+    // ADR 0002 and ADR 0016: the text rules run over each set's name.
+    it("no set name names an area, an item title, a mission, a chapter or a hidden trophy before it is visible", () => {
+      const own = (leaks: string[]) =>
+        leaks.filter((l) => l.startsWith("set "));
+      expect(own(areaTextLeaks(data))).toEqual([]);
+      expect(own(itemTitleLeaks(data))).toEqual([]);
+      expect(collectibleMissionTitleLeaks(data)).toEqual([]);
+      expect(collectibleChapterNameLeaks(data)).toEqual([]);
+      expect(collectibleTrophyNameLeaks(data)).toEqual([]);
+    });
+
+    it("has no confidence wording in any name (ADR 0008)", () => {
+      const doubt =
+        /\b(unconfirmed|unverified|disputed|probably|possibly|reportedly|allegedly|likely|maybe|rumou?red?|confidence|best[- ]guess|sources? differ)\b/i;
+      for (const t of collectibleTexts(sets)) {
+        expect(t.text, t.where).not.toMatch(doubt);
+      }
+    });
+
+    it("keeps evidence out of the parsed data", () => {
+      expect(JSON.stringify(sets)).not.toContain('"evidence"');
+    });
+
+    it("carries an evidence note on every set in the file", () => {
+      expect(raw.sets.map((s) => s.id)).toEqual(sets.map((s) => s.id));
+      for (const s of raw.sets) {
+        expect(s.evidence?.note?.trim().length ?? 0, s.id).toBeGreaterThan(0);
+      }
+    });
+
+    it("says 'VI Field Guide only' in the evidence of each set that rests on it alone", () => {
+      const only = raw.sets
+        .filter((s) => s.evidence?.note?.includes("VI Field Guide only"))
+        .map((s) => s.id);
+      expect(only).toEqual([
+        "ahol-street-art",
+        "discovered-styles",
+        "basketball-hoops",
+      ]);
     });
   });
 });

@@ -4,7 +4,7 @@ import {
   type CuratedData,
   type Trophy,
 } from "./curated";
-import { missionOrderOf, missionTitleLeaks, namesTitle } from "./item-text";
+import { chapterNameLeaks, missionTitleLeaks } from "./item-text";
 
 /**
  * The text rules for trophies.yaml (ADR 0014), used by the curated data tests:
@@ -31,18 +31,7 @@ export function trophyMissionTitleLeaks(data: CuratedData): string[] {
  * first mission or later, so its own name passes at its own gate.
  */
 export function trophyChapterNameLeaks(data: CuratedData): string[] {
-  const orderOf = missionOrderOf(data);
-  const leaks: string[] = [];
-  for (const t of trophyTexts(data.trophies)) {
-    const showsAt = orderOf(t.visibleAfter);
-    for (const c of data.chapters) {
-      const first = data.missions.find((m) => m.chapter === c.slug);
-      if (first && first.order > showsAt && namesTitle(t.text, c.title)) {
-        leaks.push(`${t.where} names chapter ${c.slug}`);
-      }
-    }
-  }
-  return leaks;
+  return chapterNameLeaks(trophyTexts(data.trophies), data);
 }
 
 /** Words shared in a row at or above this length make a requirement a near copy. */

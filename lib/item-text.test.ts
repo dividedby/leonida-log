@@ -92,6 +92,11 @@ describe("itemTitleLeaks", () => {
         (r.trophies.trophies[1].requirement = "Hold Item d for a day."),
       leak: "trophy tr2 names item d",
     },
+    {
+      name: "collectible set name",
+      edit: (r) => (r.collectibles.sets[0].name = "Set of Item e"),
+      leak: "set s1 names item e",
+    },
   ];
 
   it.each(leaking)("flags $name", ({ edit, leak }) => {
@@ -129,6 +134,11 @@ describe("itemTitleLeaks", () => {
       name: "a trophy naming an item visible by then",
       edit: (r: FixtureRaw) =>
         (r.trophies.trophies[3].requirement = "Hold Item d and Item c."),
+    },
+    {
+      name: "a collectible set naming an item visible by then",
+      edit: (r: FixtureRaw) =>
+        (r.collectibles.sets[4].name = "Sets of Item d and Item c"),
     },
     {
       name: "a title only as part of a longer word",
