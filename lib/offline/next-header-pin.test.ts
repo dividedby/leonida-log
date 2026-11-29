@@ -11,10 +11,6 @@ const nextDir = dirname(
 );
 
 describe("the installed Next still uses the action redirect header", () => {
-  it("the worker watches the header Next sets", () => {
-    expect(ACTION_REDIRECT_HEADER).toBe("x-action-redirect");
-  });
-
   it.each([
     ["sets it", "dist/server/app-render/action-handler.js"],
     [

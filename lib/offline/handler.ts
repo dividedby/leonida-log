@@ -2,7 +2,7 @@
 // clock injected (ADR 0013). No Node imports: this runs in the worker.
 import { observe } from "./observe";
 import { cacheKey, classify, isSavable } from "./rules";
-import { parseStamp, type Stamp } from "./stamp";
+import { parseStamp, readStamp, type Stamp } from "./stamp";
 import {
   ACTION_REDIRECT_HEADER,
   PAGES_CACHE,
@@ -120,7 +120,7 @@ export function createHandler(options: HandlerOptions): Handler {
       const { D, lastRev } = parsed as { D?: unknown; lastRev?: unknown };
       state = {
         ...state,
-        D: typeof D === "string" ? stampFromRaw(D) : null,
+        D: typeof D === "string" ? readStamp(D) : null,
         lastRev: typeof lastRev === "string" ? lastRev : null,
       };
     } catch {
@@ -431,7 +431,7 @@ export function createHandler(options: HandlerOptions): Handler {
     const { type, url, stamp } = msg as Record<string, unknown>;
     if (type !== "opened" || typeof url !== "string") return null;
     if (typeof stamp !== "string") return null;
-    const parsedStamp = stampFromRaw(stamp);
+    const parsedStamp = readStamp(stamp);
     if (!parsedStamp) return null;
     let target: URL;
     try {
@@ -493,10 +493,4 @@ function urlOrigin(url: string): string | null {
   } catch {
     return null;
   }
-}
-
-/** A stamp from its `<rev>.<hash>` text, validated by the shared parser. */
-function stampFromRaw(raw: string): Stamp | null {
-  if (!/^[A-Za-z0-9._-]+$/.test(raw)) return null;
-  return parseStamp(`<html data-gate-stamp="${raw}">`);
 }
