@@ -7,7 +7,7 @@ import { ChecklistRow } from "@/components/ChecklistRow/ChecklistRow";
 import { CATEGORIES } from "@/lib/curated";
 import { loadCurated } from "@/lib/curated-load";
 import { isAreaVisible, isTickable, isVisible } from "@/lib/gates";
-import { searchView } from "@/lib/search";
+import { normalizeQuery, searchView } from "@/lib/search";
 import { SectionRows } from "../SectionRows";
 
 const state = vi.hoisted(() => ({
@@ -295,19 +295,41 @@ describe("/search leaks nothing past the current mission", () => {
 
         // The text a page may carry at this mission, from the gates alone and
         // not from searchView: a banned string inside one of these is visible.
-        const visibleText = [
+        // One entry per searchable thing, with the fields a query may match.
+        const visibleEntries: string[][] = [
           ...real.items
             .filter((i) => isVisible(real, i, mission.slug))
-            .flatMap((i) => [i.title, i.how_to, i.location ?? ""]),
+            .map((i) => [i.title, i.how_to, i.location ?? ""]),
           ...real.optionalMissions
             .filter((o) => isTickable(real, o.slug, mission.slug))
-            .map((o) => o.title),
+            .map((o) => [o.title]),
           ...real.areas
             .filter((a) => isAreaVisible(real, a, mission.slug))
-            .flatMap((a) => [a.name, ...(a.aliases ?? [])]),
+            .map((a) => [a.name, ...(a.aliases ?? [])]),
+        ];
+        const visibleText = [
+          ...visibleEntries.flat(),
           ...CATEGORIES,
           "Optional missions",
         ].filter((s) => s !== "");
+        // Normalised as the search does, word by word (normalizeQuery cuts at
+        // 100 characters, and how_to runs longer).
+        const normalised = (text: string) =>
+          text
+            .split(/\s+/)
+            .flatMap((w) => normalizeQuery(w))
+            .join(" ");
+        const entryTexts = visibleEntries.map((fields) =>
+          fields.map(normalised).join(" "),
+        );
+        // From the gates alone: does some visible entry hold every query word?
+        const hasVisibleMatch = (query: string) => {
+          const words = normalizeQuery(query);
+          return (
+            words.length > 0 &&
+            entryTexts.some((text) => words.every((w) => text.includes(w)))
+          );
+        };
 
         const nonsense = await render("qzxjv");
         const bareNonsense = nonsense.replaceAll("qzxjv", "Q");
@@ -327,17 +349,28 @@ describe("/search leaks nothing past the current mission", () => {
               leaks.push(`${mission.slug}: ${kind} "${text}" for "${query}"`);
             }
           }
-          // Decided from the page itself: a no-match page must equal nonsense's.
-          if (markup.includes(NOTE)) {
+          // Whether the query has a visible match is decided by the gates, never
+          // by the page under test.
+          const noMatchSentence = `Nothing you&#x27;ve reached matches “${echo}”.`;
+          const isNoMatchPage =
+            markup.includes(noMatchSentence) && markup.includes(NOTE);
+          if (!hasVisibleMatch(query)) {
             noMatchPages++;
-            const bare = markup.replaceAll(escaped(query), "Q");
-            if (bare !== bareNonsense) {
+            const bare = markup.replaceAll(echo, "Q");
+            if (!isNoMatchPage) {
+              leaks.push(`${mission.slug}: no no-match page for "${query}"`);
+            } else if (bare !== bareNonsense) {
               leaks.push(
                 `${mission.slug}: no-match page differs for "${query}"`,
               );
             }
           } else {
             matchedPages++;
+            if (isNoMatchPage) {
+              leaks.push(
+                `${mission.slug}: visible match missing for "${query}"`,
+              );
+            }
           }
         }
       }
