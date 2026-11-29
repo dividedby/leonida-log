@@ -43,8 +43,8 @@ The Map is the right home because it already covers everything the player has re
   - **Render sweep:** on top of the property test, the rendered page for each of those queries is checked for banned text (a later mission title, a hidden item, optional or area name, an unreached chapter name).
 - **The form:**
   - SearchField is a plain GET form: one `q` input, a visually hidden Search button, no client JS and no suggestions as you type. The page that answers is server-rendered from `searchParams`, so a query is only ever matched on the server, against the gated data.
-  - It is a new allowed exception to ADR 0013's ESLint rule against a raw `<form` outside `ActionForm` and `ChecklistRow`. That rule exists to disable writes offline; a GET form writes nothing. If the rule isn't on `main` yet when search is built, the ADR 0013 step that adds it adds this exception too.
-  - **Offline:** a results page the user has opened is saved like any other page (ADR 0013: the key is origin, path and search) and wiped on a gate change. Any other query, including a new one typed offline, gets the not-saved page.
+  - It is a new allowed exception to the offline plan's ESLint rule (docs/plans/v5.md, which builds ADR 0013) against a raw `<form` outside `ActionForm` and `ChecklistRow`. That rule exists to disable writes offline; a GET form writes nothing. If the rule isn't on `main` yet when search is built, the plans/v5.md step that adds it adds this exception too.
+  - **Offline:** a results page the user has opened is saved like any other page (ADR 0013: the key is origin, path and search) and wiped on a gate change. Any other query, including a new one typed offline, gets the not-saved page. ADR 0013 itself is unchanged: a search page is an ordinary saved page under it.
 - **Other ADRs:**
   - ADR 0008: no confidence labels on results.
   - ADR 0003: curated text only, never scraped text.
