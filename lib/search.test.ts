@@ -5,6 +5,11 @@ import { parseCurated, type CuratedData } from "./curated";
 import { mapView } from "./map";
 import { normalizeQuery, searchView, type SearchView } from "./search";
 import { type FixtureRaw } from "./test-fixtures/curated";
+import {
+  leakQueries,
+  mixedChecked,
+  withoutHidden,
+} from "./test-fixtures/hidden";
 import { treeRaw } from "./test-fixtures/tree";
 
 type Obj = Record<string, unknown>;
@@ -225,61 +230,6 @@ describe("searchView empty and capped queries", () => {
   });
 });
 
-/**
- * ADR 0015: the same data with every hidden thing removed. Hidden items,
- * unopened optional missions and unreached areas go; every main mission stays
- * because countdowns and "Soon lost" chips on visible rows are computed from
- * them. Written against orders directly, not the gates it checks.
- */
-function withoutHidden(data: CuratedData, current: string): CuratedData {
-  const order = new Map(data.missions.map((m) => [m.slug, m.order]));
-  const at = order.get(current)!;
-  const reached = (mission: string) => order.get(mission)! <= at;
-  return {
-    ...data,
-    items: data.items.filter((i) => reached(i.visible_after_mission)),
-    optionalMissions: data.optionalMissions.filter((o) => o.opensOrder <= at),
-    areas: data.areas.filter((a) => reached(a.visible_after_mission)),
-  };
-}
-
-const NONSENSE = ["qzxjv", "zzzz zzzz", "xyzzy plugh"];
-const COMMON = ["the", "car", "a", "e", "to do", "o"];
-
-/** Every query ADR 0015 lists for one current mission, plus the hidden text's own words. */
-function leakQueries(data: CuratedData, current: string): string[] {
-  const at = data.missions.find((m) => m.slug === current)!.order;
-  const hiddenItems = data.items.filter(
-    (i) =>
-      data.missions.find((m) => m.slug === i.visible_after_mission)!.order > at,
-  );
-  const hiddenOptionals = data.optionalMissions.filter(
-    (o) => o.opensOrder > at,
-  );
-  const hiddenAreas = data.areas.filter(
-    (a) =>
-      data.missions.find((m) => m.slug === a.visible_after_mission)!.order > at,
-  );
-  const later = data.missions.filter((m) => m.order > at);
-  return [
-    ...hiddenItems.flatMap((i) => [i.title, i.how_to, i.location ?? ""]),
-    ...hiddenOptionals.map((o) => o.title),
-    ...hiddenAreas.flatMap((a) => [a.name, ...(a.aliases ?? [])]),
-    ...later.map((m) => m.title),
-    ...NONSENSE,
-    ...COMMON,
-  ].filter((q) => q.trim() !== "");
-}
-
-/** Ids from a mix of hidden and visible entries, as ticks left from an earlier position. */
-function mixedChecked(data: CuratedData): Set<string> {
-  const ids = [
-    ...data.items.map((i) => i.id),
-    ...data.optionalMissions.map((o) => o.slug),
-  ];
-  return new Set(ids.filter((_, index) => index % 3 !== 1));
-}
-
 function leaks(data: CuratedData, checked: Set<string>): string[] {
   const failures: string[] = [];
   for (const { slug: current } of data.missions) {
@@ -296,7 +246,7 @@ function leaks(data: CuratedData, checked: Set<string>): string[] {
 }
 
 describe("search is no oracle (ADR 0015)", () => {
-  it("withoutHidden drops what is hidden and keeps every main mission", () => {
+  it("withoutHidden drops what is hidden and keeps later missions and chapters as bare structure", () => {
     const trimmed = withoutHidden(fixture, "m3");
     expect(trimmed.items.map((i) => i.id)).toEqual([
       "a",
@@ -312,7 +262,25 @@ describe("search is no oracle (ADR 0015)", () => {
       "o3",
     ]);
     expect(trimmed.areas.map((a) => a.slug)).toEqual(["r1", "c1", "d2", "d3"]);
-    expect(trimmed.missions).toEqual(fixture.missions);
+    // Later missions keep slug, order and chapter; their titles are replaced.
+    const structure = (m: (typeof fixture.missions)[number]) => ({
+      ...m,
+      title: "",
+    });
+    expect(trimmed.missions.map(structure)).toEqual(
+      fixture.missions.map(structure),
+    );
+    expect(trimmed.missions.map((m) => m.title)).toEqual(
+      fixture.missions.map((m) =>
+        m.order <= 3 ? m.title : `Mission ${m.order}`,
+      ),
+    );
+    expect(trimmed.chapters.map((c) => c.title)).toEqual([
+      "First Chapter",
+      "Chapter 2",
+    ]);
+    expect(trimmed.trophies).toEqual([]);
+    expect(trimmed.training).toEqual({ rules: [], places: [], challenges: [] });
   });
 
   it.each([

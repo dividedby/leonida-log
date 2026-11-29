@@ -4,22 +4,28 @@ import { parse } from "node-html-parser";
 import { beforeEach, describe, expect, it, vi } from "vitest";
 import { setItemChecked } from "@/app/actions";
 import { ChecklistRow } from "@/components/ChecklistRow/ChecklistRow";
-import { CATEGORIES } from "@/lib/curated";
+import { CATEGORIES, type CuratedData } from "@/lib/curated";
 import { loadCurated } from "@/lib/curated-load";
 import { isAreaVisible, isTickable, isVisible } from "@/lib/gates";
-import { normalizeQuery, searchView } from "@/lib/search";
+import { MAX_QUERY_LENGTH, searchView } from "@/lib/search";
+import {
+  leakQueries,
+  mixedChecked,
+  withoutHidden,
+} from "@/lib/test-fixtures/hidden";
 import { SectionRows } from "../SectionRows";
 
 const state = vi.hoisted(() => ({
   current: null as string | null,
   checked: new Set<string>(),
+  data: null as unknown as CuratedData,
 }));
 const real = loadCurated();
 
 vi.mock("server-only", () => ({}));
 vi.mock("@/app/actions", () => ({ setItemChecked: vi.fn() }));
 vi.mock("@/lib/server/data", () => ({
-  getCurated: () => real,
+  getCurated: () => state.data,
   getRepository: () => ({
     getProgress: () => ({
       currentMission: state.current,
@@ -72,6 +78,7 @@ const MISSION = "ambulance-chaser";
 beforeEach(() => {
   state.current = MISSION;
   state.checked = new Set();
+  state.data = real;
   vi.mocked(setItemChecked).mockClear();
 });
 
@@ -245,21 +252,42 @@ describe("/search", () => {
 });
 
 describe("/search leaks nothing past the current mission", () => {
-  // One render per mission and query, shared by the banned-text check and the
-  // no-match comparison. The full set runs; no sampling.
+  // The page reads curated data only through getCurated(), mocked to
+  // `state.data`. Each mission and query is rendered on the real data and on
+  // the reference with no hidden text at all (lib/test-fixtures/hidden.ts);
+  // the two pages must be the same string, nothing normalised. The echoed
+  // query and the gate stamp are the same on both sides. The full set runs;
+  // no sampling.
   it(
-    "names no hidden title or name, and reads a hidden query like nonsense, at every mission",
+    "renders the same on the full data as on data with no hidden text, and names no hidden text, at every mission",
     { timeout: 120_000 },
     async () => {
       const chapterOf = new Map(real.missions.map((m) => [m.slug, m.chapter]));
       const chapterOrder = new Map(real.chapters.map((c) => [c.slug, c.order]));
+      const checked = mixedChecked(real);
       const leaks: string[] = [];
       let renders = 0;
-      let noMatchPages = 0;
-      let matchedPages = 0;
+      let checkboxPages = 0;
+
+      // Canary: dropping one visible matching item from the reference must
+      // show. If it doesn't, the data swap is dead and every equality is vacuous.
+      const visibleItem = real.items.find((i) => isVisible(real, i, MISSION));
+      expect(visibleItem, "a visible item").toBeDefined();
+      const reference = withoutHidden(real, MISSION);
+      const missing = {
+        ...reference,
+        items: reference.items.filter((i) => i.id !== visibleItem?.id),
+      };
+      state.checked = checked;
+      state.data = real;
+      const withItem = await render(visibleItem?.title);
+      state.data = missing;
+      expect(await render(visibleItem?.title)).not.toBe(withItem);
 
       for (const mission of real.missions) {
         state.current = mission.slug;
+        state.checked = checked;
+        const ref = withoutHidden(real, mission.slug);
         const hiddenItems = real.items.filter(
           (i) => !isVisible(real, i, mission.slug),
         );
@@ -291,55 +319,38 @@ describe("/search leaks nothing past the current mission", () => {
           ),
           ...unreached.map((c): [string, string] => ["chapter", c.title]),
         ];
-        const queries = new Set([...banned.map(([, text]) => text), "qzxjv"]);
 
         // The text a page may carry at this mission, from the gates alone and
         // not from searchView: a banned string inside one of these is visible.
-        // One entry per searchable thing, with the fields a query may match.
-        const visibleEntries: string[][] = [
+        const visibleText = [
           ...real.items
             .filter((i) => isVisible(real, i, mission.slug))
-            .map((i) => [i.title, i.how_to, i.location ?? ""]),
+            .flatMap((i) => [i.title, i.how_to, i.location ?? ""]),
           ...real.optionalMissions
             .filter((o) => isTickable(real, o.slug, mission.slug))
-            .map((o) => [o.title]),
+            .map((o) => o.title),
           ...real.areas
             .filter((a) => isAreaVisible(real, a, mission.slug))
-            .map((a) => [a.name, ...(a.aliases ?? [])]),
-        ];
-        const visibleText = [
-          ...visibleEntries.flat(),
+            .flatMap((a) => [a.name, ...(a.aliases ?? [])]),
           ...CATEGORIES,
           "Optional missions",
         ].filter((s) => s !== "");
-        // Normalised as the search does, word by word (normalizeQuery cuts at
-        // 100 characters, and how_to runs longer).
-        const normalised = (text: string) =>
-          text
-            .split(/\s+/)
-            .flatMap((w) => normalizeQuery(w))
-            .join(" ");
-        const entryTexts = visibleEntries.map((fields) =>
-          fields.map(normalised).join(" "),
-        );
-        // From the gates alone: does some visible entry hold every query word?
-        const hasVisibleMatch = (query: string) => {
-          const words = normalizeQuery(query);
-          return (
-            words.length > 0 &&
-            entryTexts.some((text) => words.every((w) => text.includes(w)))
-          );
-        };
 
-        const nonsense = await render("qzxjv");
-        const bareNonsense = nonsense.replaceAll("qzxjv", "Q");
-        for (const query of queries) {
+        for (const query of new Set(leakQueries(real, mission.slug))) {
+          state.data = real;
           const markup = await render(query);
-          renders++;
+          state.data = ref;
+          const bare = await render(query);
+          renders += 2;
+          if (markup.includes('type="checkbox"')) checkboxPages++;
+          if (markup !== bare) {
+            leaks.push(`${mission.slug}: differs on "${query}"`);
+          }
           // The echoed query is the one thing the page repeats from the visitor:
           // the input's value and the no-match sentence. Only those two spots
           // are cut, so a result row that names the query's own text still shows.
-          const echo = escaped(query);
+          // The page echoes the query cut at 100 characters, as searchView does.
+          const echo = escaped([...query].slice(0, MAX_QUERY_LENGTH).join(""));
           const body = markup
             .replace(`value="${echo}"`, "")
             .replace(`matches “${echo}”.`, "");
@@ -349,36 +360,12 @@ describe("/search leaks nothing past the current mission", () => {
               leaks.push(`${mission.slug}: ${kind} "${text}" for "${query}"`);
             }
           }
-          // Whether the query has a visible match is decided by the gates, never
-          // by the page under test.
-          const noMatchSentence = `Nothing you&#x27;ve reached matches “${echo}”.`;
-          const isNoMatchPage =
-            markup.includes(noMatchSentence) && markup.includes(NOTE);
-          if (!hasVisibleMatch(query)) {
-            noMatchPages++;
-            const bare = markup.replaceAll(echo, "Q");
-            if (!isNoMatchPage) {
-              leaks.push(`${mission.slug}: no no-match page for "${query}"`);
-            } else if (bare !== bareNonsense) {
-              leaks.push(
-                `${mission.slug}: no-match page differs for "${query}"`,
-              );
-            }
-          } else {
-            matchedPages++;
-            if (isNoMatchPage) {
-              leaks.push(
-                `${mission.slug}: visible match missing for "${query}"`,
-              );
-            }
-          }
         }
       }
-      expect(renders).toBeGreaterThan(1000);
-      // Neither check may go quiet: most hidden queries match nothing, and
-      // some legitimately match visible text and still face the banned list.
-      expect(noMatchPages).toBeGreaterThan(1000);
-      expect(matchedPages).toBeGreaterThan(0);
+      expect(renders).toBeGreaterThan(10_000);
+      // Some queries must reach result rows, or the comparison sees only the
+      // no-match page.
+      expect(checkboxPages).toBeGreaterThan(0);
       expect(leaks).toEqual([]);
     },
   );

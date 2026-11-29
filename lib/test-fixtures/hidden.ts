@@ -1,0 +1,91 @@
+import type { CuratedData } from "../curated";
+
+/**
+ * The reference data set of the no-oracle tests (ADR 0015): the same data with
+ * no hidden text at all. Hidden items, unopened optional missions and unreached
+ * areas are removed. Later main missions and unreached chapters stay as
+ * structure (slug, order, chapter, chapterOrder, missionCount) because the
+ * countdown and "Soon lost" chips on visible rows are computed from them, but
+ * their titles are replaced, so no code path can read a hidden title from the
+ * reference. Trophies and training, which search does not read, are emptied.
+ * Written against orders directly, not the gates it checks.
+ *
+ * Keep this a redaction and not a filter: a page that reads a later mission's
+ * title behaves the same on the full data and on a filtered copy, so only the
+ * replaced titles let the comparison see it.
+ */
+export function withoutHidden(data: CuratedData, current: string): CuratedData {
+  const order = new Map(data.missions.map((m) => [m.slug, m.order]));
+  const at = order.get(current)!;
+  const reached = (mission: string) => order.get(mission)! <= at;
+  const chapterSlug = data.missions.find((m) => m.slug === current)!.chapter;
+  const chapterAt = data.chapters.find((c) => c.slug === chapterSlug)!.order;
+  return {
+    ...data,
+    missions: data.missions.map((m) =>
+      m.order <= at ? m : { ...m, title: `Mission ${m.order}` },
+    ),
+    chapters: data.chapters.map((c) =>
+      c.order <= chapterAt ? c : { ...c, title: `Chapter ${c.order}` },
+    ),
+    items: data.items.filter((i) => reached(i.visible_after_mission)),
+    optionalMissions: data.optionalMissions.filter((o) => o.opensOrder <= at),
+    areas: data.areas.filter((a) => reached(a.visible_after_mission)),
+    trophies: [],
+    training: { rules: [], places: [], challenges: [] },
+  };
+}
+
+const NONSENSE = ["qzxjv", "zzzz zzzz", "xyzzy plugh"];
+const COMMON = ["the", "car", "a", "e", "to do", "o"];
+
+/** Every query ADR 0015 lists for one current mission, plus the hidden text's own words. */
+export function leakQueries(data: CuratedData, current: string): string[] {
+  const at = data.missions.find((m) => m.slug === current)!.order;
+  const chapterSlug = data.missions.find((m) => m.slug === current)!.chapter;
+  const chapterAt = data.chapters.find((c) => c.slug === chapterSlug)!.order;
+  const hiddenItems = data.items.filter(
+    (i) =>
+      data.missions.find((m) => m.slug === i.visible_after_mission)!.order > at,
+  );
+  const hiddenOptionals = data.optionalMissions.filter(
+    (o) => o.opensOrder > at,
+  );
+  const hiddenAreas = data.areas.filter(
+    (a) =>
+      data.missions.find((m) => m.slug === a.visible_after_mission)!.order > at,
+  );
+  const later = data.missions.filter((m) => m.order > at);
+  const isLater = (mission: string) =>
+    data.missions.find((m) => m.slug === mission)!.order > at;
+  const unreached = data.chapters.filter((c) => c.order > chapterAt);
+  return [
+    ...hiddenItems.flatMap((i) => [i.title, i.how_to, i.location ?? ""]),
+    ...hiddenOptionals.map((o) => o.title),
+    ...hiddenAreas.flatMap((a) => [a.name, ...(a.aliases ?? [])]),
+    ...later.map((m) => m.title),
+    ...unreached.map((c) => c.title),
+    // Search reads none of these, so a page that did would show on a query for
+    // one: the reference holds none of them.
+    ...data.trophies
+      .filter((t) => isLater(t.visible_after_mission))
+      .map((t) => t.name),
+    ...data.training.places
+      .filter((p) => isLater(p.visible_after_mission))
+      .map((p) => p.name),
+    ...data.training.challenges
+      .filter((c) => isLater(c.visible_after_mission))
+      .map((c) => c.title),
+    ...NONSENSE,
+    ...COMMON,
+  ].filter((q) => q.trim() !== "");
+}
+
+/** Ids from a mix of hidden and visible entries, as ticks left from an earlier position. */
+export function mixedChecked(data: CuratedData): Set<string> {
+  const ids = [
+    ...data.items.map((i) => i.id),
+    ...data.optionalMissions.map((o) => o.slug),
+  ];
+  return new Set(ids.filter((_, index) => index % 3 !== 1));
+}
