@@ -1,12 +1,15 @@
 import { lockedLabel } from "./lockedLabel";
 import styles from "./LockedRow.module.css";
 
+/** `kind` "counts" words it for a trophy's hidden links: "N more count toward it after ...". */
 export function LockedRow({
   count,
   unlockMission,
+  kind,
 }: {
   count: number;
   unlockMission: string;
+  kind?: "unlocks" | "counts";
 }) {
   return (
     <div className={styles.row}>
@@ -34,7 +37,7 @@ export function LockedRow({
           strokeWidth="1.6"
         />
       </svg>
-      <span>{lockedLabel(count, unlockMission)}</span>
+      <span>{lockedLabel(count, unlockMission, kind)}</span>
     </div>
   );
 }

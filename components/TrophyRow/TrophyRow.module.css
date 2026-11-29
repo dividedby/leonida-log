@@ -1,0 +1,8 @@
+/* The requirement takes a line of its own and wraps; the chip sits under it. */
+.requirement {
+  flex: 1 0 100%;
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.35;
+  white-space: normal;
+}
