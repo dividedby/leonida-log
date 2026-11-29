@@ -26,6 +26,9 @@ Use these terms in code, issues, tests and docs. Component names (PostcardHeader
 - **Source:** a guide page or database an item or candidate cites, with URL and fetch time.
 - **Stats:** Strength (max health), Cardio (max stamina), Focus (slow-motion length); levels 0-4, per character, set by hand (ADR 0009). There is no workout log.
 - **Characters:** Jason, Lucia.
+- **Stat rule:** a curated one-line how-a-stat-rises line in `training.yaml` ("Focus never slips"), shown under How stats rise on `/stats` (ADR 0012).
+- **Training place:** a place to train a stat: a gym, outdoor gym, range or loop, with its area, stat and fee. Curated in `training.yaml`, shown under Where to train, never ticked. Not an item: it has no gate. A membership is paid once and shared by both characters.
+- **Fitness challenge:** one of the game's ten Fitness challenges (Progress > Challenges), curated in `training.yaml` and tickable. Its tick is stored like an item's, keyed by its id, so ids are unique across items, optional missions and challenges.
 - **Spoiler mode:** `safe` (hide everything past the current mission) or `open` (show it); stored in `progress`, default `safe`. v1 only ever uses `safe`; More shows it read-only.
 - **County:** the top level of the map: one of Kelly, Vice-Dale, Mariana, Lummox or Leonard, each holding regions and towns (ADR 0011). It has no parent.
 - **Area:** a named part of Leonida that an item or optional mission is placed in, with its own visibility (an area name past the current mission is a spoiler). A county, a region or a district. Avoid "zone" and "location" (`location` is an item's free-text how-to-find line).

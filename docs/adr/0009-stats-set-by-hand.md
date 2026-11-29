@@ -1,7 +1,7 @@
 # 9. Stats are set by hand, no workout log
 
 Date: 2026-11-27
-Status: Accepted (supersedes [0006](0006-stat-decay-manual-log.md))
+Status: Accepted (supersedes [0006](0006-stat-decay-manual-log.md)). Extended 2026-11-29 by [ADR 0012](0012-stats-how-to.md): Stats gets a curated how-to.
 
 ## Context
 
