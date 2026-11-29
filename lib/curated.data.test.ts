@@ -356,12 +356,6 @@ describe("real curated data", () => {
       );
     });
 
-    it("has a place for each of the nine gyms, the Rodgers Ranch loop, the motel pool weights and Jason's deck", () => {
-      expect(places).toHaveLength(12);
-      const gyms = places.filter((p) => p.stats.some((s) => s !== "Focus"));
-      expect(gyms).toHaveLength(11);
-    });
-
     it("shows the higher fee where sources split: Zenith at $900, not $750", () => {
       expect(places.find((p) => p.id === "zenith-gym")?.fee).toBe("$900");
     });

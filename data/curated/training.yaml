@@ -301,11 +301,11 @@ places:
     stats: [Focus]
     fee: $5 waiver
     visible_after_mission: girls-trip
-    area: port-gellhorn
+    area: kelly-county
     evidence:
       basis: explicit-source
       note: >-
-        The loop (Market Range Beginner takes about five seconds, pick Quit, restart) and the $5 waiver are PowerPyx; VI Field Guide matches it fact for fact and is a possible copy. No source gives a Focus amount per run, so none is stated. Players on r/GTA6unmoderated report range Focus missing since patch 01.002.002 (23 November): in two of three reports Jason gets 0% and Lucia still gains, and the original poster gets 0% on both. One poster says the gain stalled at Focus 3 and others see no gain from other small acts either, so it may be a cap or a bug rather than a range rule. The loop stays listed until a patch note or more reports settle it. Market tiers need no rental. The gate is the earliest plausible, not the latest: the mission visits the gun range and ends at Dunk's trailer, and no source says when the waiver opens (ADR 0008 would take a later mission if one is sourced). Location is north-east Port Gellhorn per PowerPyx; Kelly County is the safe fallback.
+        The loop (Market Range Beginner takes about five seconds, pick Quit, restart) and the $5 waiver are PowerPyx; VI Field Guide matches it fact for fact and is a possible copy. No source gives a Focus amount per run, so none is stated. Players on r/GTA6unmoderated report range Focus missing since patch 01.002.002 (23 November): in two of three reports Jason gets 0% and Lucia still gains, and the original poster gets 0% on both. One poster says the gain stalled at Focus 3 and others see no gain from other small acts either, so it may be a cap or a bug rather than a range rule. The loop stays listed until a patch note or more reports settle it. Market tiers need no rental. The gate is the earliest plausible, not the latest: the mission visits the gun range and ends at Dunk's trailer, and no source says when the waiver opens (ADR 0008 would take a later mission if one is sourced). The area is Kelly County, the level the sources agree on: PowerPyx says north-east Port Gellhorn, VI Field Guide says Kelly County north-east of Port Gellhorn and IGN says north-west Kelly County, so Port Gellhorn is not two-sourced.
     sources:
       - url: https://www.powerpyx.com/gta-6-how-to-increase-character-stats-health-cardio-focus/
         title: "PowerPyx: GTA 6 stats guide"
@@ -372,7 +372,7 @@ places:
 challenges:
   - id: gym-member
     title: Gym Member
-    requirement: Join any gym.
+    requirement: Sign up for a gym membership.
     visible_after_mission: welcome-to-vice-city
     area: vice-city
     evidence:
@@ -390,7 +390,7 @@ challenges:
         accessed: "2026-11-29"
   - id: foot-travel
     title: Foot Travel
-    requirement: Cover 5 miles on foot in a single day.
+    requirement: Go 5 miles on your own two feet within one day.
     visible_after_mission: prologue
     evidence:
       basis: two-sources
@@ -404,7 +404,7 @@ challenges:
         accessed: "2026-11-29"
   - id: pro-cyclist
     title: Pro Cyclist
-    requirement: Cycle 15 miles in a single day.
+    requirement: Ride a bike for 15 miles within one day.
     visible_after_mission: prologue
     evidence:
       basis: two-sources
@@ -418,7 +418,7 @@ challenges:
         accessed: "2026-11-29"
   - id: pro-swimmer
     title: Pro Swimmer
-    requirement: Swim 3 miles in a single day.
+    requirement: Swim a total of 3 miles within one day.
     visible_after_mission: prologue
     evidence:
       basis: two-sources
@@ -432,7 +432,7 @@ challenges:
         accessed: "2026-11-29"
   - id: balanced-workout
     title: Balanced Workout
-    requirement: Use every type of gym equipment in a single day.
+    requirement: Try every kind of gym equipment within one day.
     visible_after_mission: operation-savage-glory
     area: vice-city
     evidence:
@@ -453,7 +453,7 @@ challenges:
         accessed: "2026-11-29"
   - id: strength-regime
     title: Strength Regime
-    requirement: Keep both Jason and Lucia at Strength level 4 for 5 days in a row.
+    requirement: Hold Strength at level 4 on both Jason and Lucia for five days running.
     visible_after_mission: coffee-break
     evidence:
       basis: two-sources
@@ -467,7 +467,7 @@ challenges:
         accessed: "2026-11-29"
   - id: cardio-regime
     title: Cardio Regime
-    requirement: Keep both Jason and Lucia at Cardio level 4 for 5 days in a row.
+    requirement: Hold Cardio at level 4 on both Jason and Lucia for five days running.
     visible_after_mission: coffee-break
     evidence:
       basis: two-sources
@@ -481,7 +481,7 @@ challenges:
         accessed: "2026-11-29"
   - id: waning-sands-run
     title: Waning Sands Run
-    requirement: Run from the pier gate at The Tip to Waning Sands in under 13 minutes without taking damage.
+    requirement: Reach Waning Sands on foot from the pier gate at The Tip in under 13 minutes, unhurt.
     visible_after_mission: prologue
     area: leonard-county
     evidence:
@@ -499,7 +499,7 @@ challenges:
         accessed: "2026-11-29"
   - id: tequesta-swim
     title: Tequesta Swim
-    requirement: Swim from Tequesta Retreat to Starfish Island in under 15 minutes.
+    requirement: Swim the stretch between Tequesta Retreat and Starfish Island with a 15 minute limit.
     visible_after_mission: prologue
     area: vice-city
     evidence:
@@ -514,7 +514,7 @@ challenges:
         accessed: "2026-11-29"
   - id: southwind-cycle
     title: Southwind Cycle
-    requirement: Cycle from Williams Guest House in Grayson to Chicky's Tiki Bar in Southwind in under 22 minutes without falling off.
+    requirement: Bike from Williams Guest House in Grayson to Chicky's Tiki Bar in Southwind within 22 minutes, staying on the bike all the way.
     visible_after_mission: prologue
     area: lummox-county
     evidence:
