@@ -5,8 +5,9 @@ import { GateStamp } from "@/components/GateStamp/GateStamp";
 import { NavRow } from "@/components/NavRow/NavRow";
 import { PostcardHeader } from "@/components/PostcardHeader/PostcardHeader";
 import { TabBar } from "@/components/TabBar/TabBar";
+import { collectionsView } from "@/lib/collections";
 import { moreView } from "@/lib/more";
-import { getCurated } from "@/lib/server/data";
+import { getCurated, getRepository } from "@/lib/server/data";
 import { requestProgress } from "@/lib/server/request";
 import { setTheme } from "./actions";
 import styles from "./page.module.css";
@@ -18,7 +19,14 @@ export default function More() {
   const { currentMission, theme } = requestProgress();
   if (currentMission === null) redirect("/onboarding");
 
-  const view = moreView(getCurated(), currentMission, theme);
+  const curated = getCurated();
+  const view = moreView(curated, currentMission, theme);
+  // Visible sets only, so the total of all sets never shows early (ADR 0016).
+  const collections = collectionsView(
+    curated,
+    currentMission,
+    getRepository().collectibleCounts(),
+  ).header;
 
   return (
     <div className={styles.frame}>
@@ -40,6 +48,12 @@ export default function More() {
         </section>
         {/* No count: earned or total trophies could reveal the 55 early (ADR 0014). */}
         <NavRow href="/more/trophies" name="Trophies" badge={0} />
+        <NavRow
+          href="/more/collections"
+          name="Collections"
+          badge={0}
+          subtitle={`${collections.at100} of ${collections.visible} sets at 100%`}
+        />
         {view.research.map((section) => (
           <section key={section.title} className={styles.row}>
             <h2 className={styles.heading}>{section.title}</h2>

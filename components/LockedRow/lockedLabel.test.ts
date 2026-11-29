@@ -16,4 +16,11 @@ describe("lockedLabel", () => {
   ])("counting toward a trophy, count $count", ({ count, expected }) => {
     expect(lockedLabel(count, "Day Release", "counts")).toBe(expected);
   });
+
+  it.each([
+    { count: 1, expected: "1 more set unlocks after Afternoon Delight" },
+    { count: 3, expected: "3 more sets unlock after Afternoon Delight" },
+  ])("for a group's hidden sets, count $count", ({ count, expected }) => {
+    expect(lockedLabel(count, "Afternoon Delight", "sets")).toBe(expected);
+  });
 });

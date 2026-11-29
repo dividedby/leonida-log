@@ -13,6 +13,13 @@
   font-weight: 600;
 }
 
+.subtitle {
+  min-width: 0;
+  color: var(--muted);
+  font-size: 12px;
+  text-align: right;
+}
+
 .badge {
   flex: none;
   min-width: 18px;
