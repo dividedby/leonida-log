@@ -26,7 +26,7 @@ Three placements were mocked in the design reference (v15, all three options, li
   - `visible_after_mission` (required), an optional `area`, `sources[]` (at least one) and `evidence` (background only, never rendered, ADR 0008; stripped on load like a training place's). Every set carries an `evidence` note, enforced by a test on the raw YAML.
   - No confidence labels (ADR 0008). Curated data only (ADR 0003).
 - **Validation (cross-file):**
-  - Set ids are unique, and share the id space with items, optional and main missions, challenges and trophies (`item_checks` keeps one key space, and a collision would let one id name two things).
+  - Set ids are unique, and share the id space with items, optional and main missions, challenges and trophies (counts live in `collectible_counts`, not `item_checks`, but ids stay unambiguous across `isTickable` and `isSetCountable`, so an id never names two things).
   - `visible_after_mission` is a known main mission. An `area` is known and visible no later than the set.
   - `trophy` and `trophy_target` come together, and the trophy exists.
   - `1 <= completion_target < total`, and `trophy_target <= total`.
