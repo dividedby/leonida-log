@@ -1,0 +1,186 @@
+import { parse, type HTMLElement } from "node-html-parser";
+import { renderToStaticMarkup } from "react-dom/server";
+import { describe, expect, it, vi } from "vitest";
+import type { CounterRowView } from "@/lib/collections";
+import { CounterRow, targetsLine } from "./CounterRow";
+
+const base: CounterRowView = {
+  id: "card-sets",
+  name: "Card sets",
+  found: 5,
+  total: 18,
+  at100: false,
+  completionTarget: null,
+  trophy: null,
+  ticks: { completion: null, trophy: null },
+};
+
+function render(row: Partial<CounterRowView> = {}): HTMLElement {
+  return parse(
+    renderToStaticMarkup(<CounterRow {...base} {...row} action={vi.fn()} />),
+  );
+}
+
+/** The hidden fields a button's form posts: the button sits in a fieldset with them. */
+function posted(button: HTMLElement | null | undefined) {
+  const fieldset = button?.parentNode;
+  return {
+    id: fieldset?.querySelector('input[name="id"]')?.getAttribute("value"),
+    found: fieldset
+      ?.querySelector('input[name="found"]')
+      ?.getAttribute("value"),
+  };
+}
+
+const byLabel = (root: HTMLElement, label: string) =>
+  root
+    .querySelectorAll("button")
+    .find((b) => b.getAttribute("aria-label") === label);
+
+describe("targetsLine", () => {
+  it.each([
+    { name: "neither", row: {}, line: null },
+    {
+      name: "a 100% target",
+      row: { completionTarget: 15 },
+      line: "100% at 15",
+    },
+    {
+      name: "a trophy short of the total",
+      row: { trophy: { name: "Don't Touch My Deck", target: 3 } },
+      line: "Trophy at 3 · Don't Touch My Deck",
+    },
+    {
+      name: "a trophy that needs every one",
+      row: { trophy: { name: "Positive Mental Attitude", target: 18 } },
+      line: "Trophy needs all · Positive Mental Attitude",
+    },
+    {
+      name: "both, joined",
+      row: {
+        completionTarget: 15,
+        trophy: { name: "You WAiNKer!", target: 10 },
+      },
+      line: "100% at 15 · Trophy at 10 · You WAiNKer!",
+    },
+  ])("reads $name", ({ row, line }) => {
+    expect(targetsLine({ ...base, ...row })).toBe(line);
+  });
+});
+
+describe("CounterRow", () => {
+  it("shows the name, found of total and the targets line", () => {
+    const text = render({
+      completionTarget: 15,
+      trophy: { name: "You WAiNKer!", target: 10 },
+    }).text;
+    expect(text).toContain("Card sets");
+    expect(text).toContain("5 of 18");
+    expect(text).toContain("100% at 15 · Trophy at 10 · You WAiNKer!");
+  });
+
+  it("shows no targets line for a set with neither target", () => {
+    expect(render().text).not.toMatch(/100% at|Trophy/);
+  });
+
+  it.each([
+    { found: 5, fewer: "4", more: "6" },
+    { found: 1, fewer: "0", more: "2" },
+    { found: 17, fewer: "16", more: "18" },
+  ])(
+    "posts the set id and the count one off $found, never a delta",
+    ({ found, fewer, more }) => {
+      const root = render({ found });
+      expect(posted(byLabel(root, "One fewer Card sets"))).toEqual({
+        id: "card-sets",
+        found: fewer,
+      });
+      expect(posted(byLabel(root, "One more Card sets"))).toEqual({
+        id: "card-sets",
+        found: more,
+      });
+    },
+  );
+
+  it.each([
+    { found: 0, label: "One fewer Card sets", posts: "0" },
+    { found: 18, label: "One more Card sets", posts: "18" },
+  ])(
+    "disables the stepper at the bound and clamps what it posts ($label)",
+    ({ found, label, posts }) => {
+      const button = byLabel(render({ found }), label);
+      expect(button?.hasAttribute("disabled")).toBe(true);
+      expect(posted(button).found).toBe(posts);
+    },
+  );
+
+  it("leaves both stepper buttons enabled between the bounds", () => {
+    const root = render({ found: 5 });
+    expect(byLabel(root, "One fewer Card sets")?.hasAttribute("disabled")).toBe(
+      false,
+    );
+    expect(byLabel(root, "One more Card sets")?.hasAttribute("disabled")).toBe(
+      false,
+    );
+  });
+
+  it("opens a number field from the number, bounded 0 to the total", () => {
+    const root = render({ found: 5 });
+    const summary = root.querySelector("details > summary");
+    expect(summary?.text).toBe("5");
+    const field = root.querySelector('details input[name="found"]');
+    expect(field?.getAttribute("type")).toBe("number");
+    expect(field?.getAttribute("inputmode")).toBe("numeric");
+    expect(field?.getAttribute("min")).toBe("0");
+    expect(field?.getAttribute("max")).toBe("18");
+    expect(field?.getAttribute("value")).toBe("5");
+    expect(
+      root.querySelector('details input[name="id"]')?.getAttribute("value"),
+    ).toBe("card-sets");
+    expect(root.querySelector("details button")?.text).toBe("Save");
+  });
+
+  it("names the set in every control", () => {
+    const labels = render()
+      .querySelectorAll("[aria-label]")
+      .map((el) => el.getAttribute("aria-label"));
+    expect(labels).toEqual(
+      expect.arrayContaining([
+        "One fewer Card sets",
+        "One more Card sets",
+        "Card sets, 5 of 18. Enter a number",
+        "Card sets, number found",
+        "Save Card sets",
+      ]),
+    );
+  });
+
+  it("puts a tick on the bar only where the view gives one", () => {
+    const none = render().querySelectorAll("i");
+    expect(none).toHaveLength(0);
+    const both = render({ ticks: { completion: 9, trophy: 12 } });
+    const ticks = both.querySelectorAll("i");
+    expect(ticks.map((t) => t.getAttribute("title"))).toEqual([
+      "100%",
+      "Trophy",
+    ]);
+    expect(ticks.map((t) => t.getAttribute("style"))).toEqual([
+      "left:50.0%",
+      "left:66.7%",
+    ]);
+    expect(
+      render({ ticks: { completion: null, trophy: 12 } })
+        .querySelectorAll("i")
+        .map((t) => t.getAttribute("title")),
+    ).toEqual(["Trophy"]);
+  });
+
+  it("reports the count on the bar", () => {
+    const bar = render({ found: 9 }).querySelector('[role="progressbar"]');
+    expect(bar?.getAttribute("aria-valuenow")).toBe("9");
+    expect(bar?.getAttribute("aria-valuemax")).toBe("18");
+    expect(bar?.querySelector("div")?.getAttribute("style")).toBe(
+      "width:50.0%",
+    );
+  });
+});

@@ -1,14 +1,21 @@
+export type LockedKind = "unlocks" | "counts" | "sets";
+
 /**
  * "4 more unlock after Day Release"; one reads "1 more unlocks after ...".
  * With `kind` "counts" it reads "4 more count toward it after ..." for the
- * hidden links of a trophy.
+ * hidden links of a trophy, and with "sets" "4 more sets unlock after ..."
+ * ("1 more set unlocks after ...") for a Collections group's hidden sets.
  */
 export function lockedLabel(
   count: number,
   unlockMission: string,
-  kind: "unlocks" | "counts" = "unlocks",
+  kind: LockedKind = "unlocks",
 ): string {
-  const verb = kind === "counts" ? "count toward it" : "unlock";
-  const one = kind === "counts" ? "counts toward it" : "unlocks";
-  return `${count} more ${count === 1 ? one : verb} after ${unlockMission}`;
+  const one = count === 1;
+  const phrase = {
+    unlocks: one ? "more unlocks" : "more unlock",
+    counts: one ? "more counts toward it" : "more count toward it",
+    sets: one ? "more set unlocks" : "more sets unlock",
+  }[kind];
+  return `${count} ${phrase} after ${unlockMission}`;
 }

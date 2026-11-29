@@ -65,6 +65,15 @@ export interface CollectionsView {
   groups: CollectionsGroup[];
 }
 
+/** The page's and More's subtitle; none while no set is visible (no locked count outside a LockedRow). */
+export function setsAt100Label(
+  header: CollectionsView["header"],
+): string | undefined {
+  return header.visible > 0
+    ? `${header.at100} of ${header.visible} sets at 100%`
+    : undefined;
+}
+
 function counterRow(
   data: CuratedData,
   current: string,

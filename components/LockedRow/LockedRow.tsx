@@ -1,7 +1,11 @@
-import { lockedLabel } from "./lockedLabel";
+import { lockedLabel, type LockedKind } from "./lockedLabel";
 import styles from "./LockedRow.module.css";
 
-/** `kind` "counts" words it for a trophy's hidden links: "N more count toward it after ...". */
+/**
+ * `kind` "counts" words it for a trophy's hidden links ("N more count toward it
+ * after ..."), "sets" for a Collections group's hidden sets ("N more sets
+ * unlock after ...").
+ */
 export function LockedRow({
   count,
   unlockMission,
@@ -9,7 +13,7 @@ export function LockedRow({
 }: {
   count: number;
   unlockMission: string;
-  kind?: "unlocks" | "counts";
+  kind?: LockedKind;
 }) {
   return (
     <div className={styles.row}>

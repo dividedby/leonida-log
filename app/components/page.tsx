@@ -20,6 +20,7 @@ import { TrainingPlaceRow } from "@/components/TrainingPlaceRow/TrainingPlaceRow
 import { countdownLabel } from "@/lib/gates";
 import type { DistrictShape, MapCounty, MapRegion } from "@/lib/map";
 import { ChecklistDemo } from "./ChecklistDemo";
+import { CounterDemo } from "./CounterDemo";
 import { Offline, OfflineMarkDone, OfflineThemeButtons } from "./OfflineDemo";
 import { TrophyDemo } from "./TrophyDemo";
 import styles from "./page.module.css";
@@ -342,10 +343,76 @@ function Column({ theme }: { theme: "light" | "dark" }) {
         <LockedRow count={1} unlockMission="Afternoon Delight" kind="counts" />
       </Specimen>
 
+      <Specimen name="CounterRow">
+        <CategoryHeader title="Collections" done={1} total={3} />
+        <CounterDemo
+          rows={[
+            {
+              id: `${theme}-waink`,
+              name: "WAiNK locations",
+              found: 37,
+              total: 108,
+              at100: false,
+              completionTarget: 100,
+              trophy: { name: "You WAiNKer!", target: 100 },
+              ticks: { completion: 100, trophy: 100 },
+            },
+            {
+              id: `${theme}-cards`,
+              name: "Trading cards",
+              found: 212,
+              total: 480,
+              at100: false,
+              completionTarget: 420,
+              trophy: null,
+              ticks: { completion: 420, trophy: null },
+            },
+            {
+              id: `${theme}-meditation`,
+              name: "Meditation spots",
+              found: 4,
+              total: 18,
+              at100: false,
+              completionTarget: null,
+              trophy: { name: "Positive Mental Attitude", target: 18 },
+              ticks: { completion: null, trophy: null },
+            },
+            {
+              id: `${theme}-flamingos`,
+              name: "Cocaine flamingos",
+              found: 125,
+              total: 125,
+              at100: true,
+              completionTarget: 100,
+              trophy: null,
+              ticks: { completion: 100, trophy: null },
+            },
+            {
+              id: `${theme}-murals`,
+              name: "Ahol street art",
+              found: 0,
+              total: 112,
+              at100: false,
+              completionTarget: null,
+              trophy: null,
+              ticks: { completion: null, trophy: null },
+            },
+          ]}
+        />
+        <LockedRow count={3} unlockMission="Afternoon Delight" kind="sets" />
+        <LockedRow count={1} unlockMission="Afternoon Delight" kind="sets" />
+      </Specimen>
+
       <Specimen name="NavRow">
         <CategoryHeader title="Districts" count={2} />
         <NavRow href="/map/stockyard" name="Stockyard" badge={3} />
         <NavRow href="/map/vice-beach" name="Vice Beach" badge={0} />
+        <NavRow
+          href="/more/collections"
+          name="Collections"
+          badge={0}
+          subtitle="2 of 6 sets at 100%"
+        />
       </Specimen>
 
       <Specimen name="SearchField">
