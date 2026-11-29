@@ -180,6 +180,18 @@ function Column({ theme }: { theme: "light" | "dark" }) {
               tag: "Vice City",
             },
             {
+              id: `${theme}-long`,
+              label:
+                "Collect every Ultimate Edition car from the Y Hotel garage",
+              checked: false,
+              chips: (
+                <Chip variant="countdown">
+                  {countdownLabel({ state: "open", missions: 2 })}
+                </Chip>
+              ),
+              tag: "Leonida Keys",
+            },
+            {
               id: `${theme}-cash`,
               label: "Check what cash carries into Chapter 2",
               checked: false,
