@@ -11,7 +11,7 @@ Issue #63 asks for the game's trophy list in the app. Research on 2026-11-29 (15
 - **Hidden:** 28 are hidden on PSNProfiles. VI Field Guide says 27; the disputed one is Challenging Tank. Under ADR 0008 (latest plausible visibility) it is treated as hidden.
 - **Missables:** none. PowerPyx and first-hand Reddit reports agree. One player report of being stuck at 17/18 on Positive Mental Attitude is the demotion trigger, below.
 - **Spoilers:** the hidden trophies' names and descriptions name later missions, chapters and characters, so a trophy is as much a spoiler as a mission title.
-- **Counters:** the game tracks most counts itself (stunts, range golds, scans and so on). Copying those numbers into the app is a separate feature (#60, collectible counters).
+- **Counters:** the game tracks most counts itself (stunts, range golds, scans and so on). Copying those numbers into the app is a separate feature (#60, collectible counters; [ADR 0016](0016-collectible-counters.md)).
 
 Three layouts were mocked in the design reference (v10, section "Trophy list"):
 
@@ -34,7 +34,7 @@ Three layouts were mocked in the design reference (v10, section "Trophy list"):
 - **Earned is a manual tick.** The player ticks a trophy when the game awards it. The tick is stored in `item_checks` under the trophy's id: no migration. Ids must be unique across items, optional missions, challenges and trophies, and the uniqueness test covers the shared id space. `isTickable` and the repository's write guard accept a visible trophy id and reject a hidden or unknown one before any write.
 - **Linked progress is derived.** "D of N linked done" counts the existing ticks on the trophy's visible linked items and optional missions. Hidden links don't count, and show only as a LockedRow on the detail page ("N more count toward it after {mission}"). A tick on a hidden id counts nowhere.
 - **Nothing is ticked automatically.** All linked entries done does not tick the trophy: only the game knows it popped.
-- **Counters** (stunts 0/250, WAiNK 0/100 and the like) belong to #60. This decision stores none.
+- **Counters** (stunts 0/250, WAiNK 0/100 and the like) belong to #60 ([ADR 0016](0016-collectible-counters.md)). This decision stores none.
 - **Counts show visible trophies only.** Each section's done/total and the header's "N of M earned so far" count visible trophies, so the 55 total is never shown before every trophy is visible.
 - **Grade:** a muted inline tag, not a confidence label (ADR 0008). No confidence labels anywhere. No PlayStation art, trophy icons or other third-party marks.
 - **Detail page:** the trophy's requirement, then its visible linked entries as ChecklistRows grouped by category, ticking as on the checklist, then one LockedRow for the hidden links. A checklist row doesn't name its trophy, which keeps the checklist gate-scoped (option C stays dropped).
