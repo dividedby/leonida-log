@@ -3,6 +3,7 @@ import { CategoryHeader } from "@/components/CategoryHeader/CategoryHeader";
 import { Chip } from "@/components/Chip/Chip";
 import { ExitSign } from "@/components/ExitSign/ExitSign";
 import { GateStamp } from "@/components/GateStamp/GateStamp";
+import { OfflineBanner } from "@/components/OfflineBanner/OfflineBanner";
 import { LockedRow } from "@/components/LockedRow/LockedRow";
 import { NavRow } from "@/components/NavRow/NavRow";
 import { PostcardHeader } from "@/components/PostcardHeader/PostcardHeader";
@@ -18,6 +19,7 @@ import { TrainingPlaceRow } from "@/components/TrainingPlaceRow/TrainingPlaceRow
 import { countdownLabel } from "@/lib/gates";
 import type { DistrictShape, MapCounty, MapRegion } from "@/lib/map";
 import { ChecklistDemo } from "./ChecklistDemo";
+import { Offline, OfflineMarkDone, OfflineThemeButtons } from "./OfflineDemo";
 import { TrophyDemo } from "./TrophyDemo";
 import styles from "./page.module.css";
 
@@ -365,6 +367,57 @@ function Column({ theme }: { theme: "light" | "dark" }) {
 
       <Specimen name="PrimaryButton">
         <PrimaryButton>Mark mission done</PrimaryButton>
+      </Specimen>
+
+      <Specimen name="OfflineBanner">
+        <Offline>
+          <OfflineBanner />
+        </Offline>
+      </Specimen>
+
+      <Specimen name="ChecklistRow (offline)">
+        <Offline>
+          <ChecklistDemo
+            rows={[
+              {
+                id: `${theme}-offline-cars`,
+                label: "Drive the Ultimate Edition cars",
+                checked: false,
+                chips: <Chip variant="soon-lost">Soon lost</Chip>,
+                tag: "Vice City",
+                href: "/checklist",
+              },
+              {
+                id: `${theme}-offline-weights`,
+                label: "Use Jason's back-deck gym while you have it",
+                checked: true,
+              },
+            ]}
+          />
+        </Offline>
+      </Specimen>
+
+      <Specimen name="TrophyRow (offline)">
+        <Offline>
+          <TrophyDemo
+            rows={[
+              {
+                id: `${theme}-offline-trophy`,
+                name: "Don't Touch My Deck",
+                grade: "Silver",
+                requirement: "Complete the card sets.",
+                checked: false,
+                linked: { done: 1, total: 2 },
+                href: "/more/trophies/dont-touch-my-deck",
+              },
+            ]}
+          />
+        </Offline>
+      </Specimen>
+
+      <Specimen name="ActionForm (offline)">
+        <OfflineMarkDone />
+        <OfflineThemeButtons />
       </Specimen>
 
       <Specimen name="Schematic">

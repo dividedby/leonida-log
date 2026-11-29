@@ -91,6 +91,12 @@
   opacity: 0.5;
 }
 
+/* Offline: the box says "not now" while the row text keeps full ink. */
+.offline .input:disabled + .box {
+  border-style: dashed;
+  opacity: 0.55;
+}
+
 /* The title and the chip line under it. */
 .body {
   flex: 1;

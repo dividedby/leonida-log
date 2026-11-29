@@ -1,5 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Anton, Work_Sans } from "next/font/google";
+import { OfflineBanner } from "@/components/OfflineBanner/OfflineBanner";
+import { ReloadOnReconnect } from "@/components/ReloadOnReconnect/ReloadOnReconnect";
 import { themeAttribute } from "@/lib/settings";
 import { gateStamp } from "@/lib/offline/stamp-server";
 import { requestProgress } from "@/lib/server/request";
@@ -53,8 +55,14 @@ export default function RootLayout({
       className={`${anton.variable} ${workSans.variable}`}
       data-theme={themeAttribute(progress.theme)}
       data-gate-stamp={gateStamp(progress)}
+      // A saved page gets data-offline in its HTML from the worker (ADR 0013).
+      suppressHydrationWarning
     >
-      <body>{children}</body>
+      <body>
+        <OfflineBanner />
+        <ReloadOnReconnect />
+        {children}
+      </body>
     </html>
   );
 }

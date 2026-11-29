@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { redirect } from "next/navigation";
+import { ActionForm } from "@/components/ActionForm/ActionForm";
 import { GateStamp } from "@/components/GateStamp/GateStamp";
 import { NavRow } from "@/components/NavRow/NavRow";
 import { PostcardHeader } from "@/components/PostcardHeader/PostcardHeader";
@@ -49,7 +50,7 @@ export default function More() {
           <h2 id="settings-heading" className={styles.heading}>
             Settings
           </h2>
-          <form action={setTheme} className={styles.theme}>
+          <ActionForm action={setTheme} className={styles.theme}>
             <span id="theme-label" className={styles.themeLabel}>
               Theme
             </span>
@@ -75,7 +76,7 @@ export default function More() {
                 </button>
               ))}
             </div>
-          </form>
+          </ActionForm>
           <p className={styles.muted}>{view.spoilers}</p>
         </section>
       </main>
