@@ -1,5 +1,10 @@
 import { CATEGORIES, type CuratedData } from "../curated";
-import { isAreaVisible, isTickable, isVisible } from "../gates";
+import {
+  isAreaVisible,
+  isTickable,
+  isTrainingVisible,
+  isVisible,
+} from "../gates";
 
 /**
  * The reference data set of the no-oracle tests (ADR 0015): the same data with
@@ -13,7 +18,8 @@ import { isAreaVisible, isTickable, isVisible } from "../gates";
  * shown. The slugs of later missions and unreached chapters are renamed too
  * (`mission-12`, `chapter-3`), everywhere they appear, because the real slugs
  * are the titles in kebab case. Trophies and training, which search does not
- * read, are emptied.
+ * read, are emptied, and so are the collectible sets (ADR 0016), which search does
+ * not read either.
  * Written against orders directly, not the gates it checks.
  *
  * Keep this a redaction and not a filter: a page that reads a later mission's
@@ -87,6 +93,7 @@ export function withoutHidden(data: CuratedData, current: string): CuratedData {
     ),
     trophies: [],
     training: { rules: [], places: [], challenges: [] },
+    collectibles: [],
   };
 }
 
@@ -117,6 +124,10 @@ export function leakQueries(data: CuratedData, current: string): string[] {
     (a) =>
       data.missions.find((m) => m.slug === a.visible_after_mission)!.order > at,
   );
+  const hiddenSets = data.collectibles.filter(
+    (s) =>
+      data.missions.find((m) => m.slug === s.visible_after_mission)!.order > at,
+  );
   const later = data.missions.filter((m) => m.order > at);
   const isLater = (mission: string) =>
     data.missions.find((m) => m.slug === mission)!.order > at;
@@ -142,6 +153,7 @@ export function leakQueries(data: CuratedData, current: string): string[] {
       ...(a.aliases ?? []),
       ...forms(a.slug),
     ]),
+    ...hiddenSets.flatMap((s) => [s.name, ...forms(s.id)]),
     ...later.flatMap((m) => [m.title, ...forms(m.slug)]),
     ...unreached.flatMap((c) => [c.title, ...forms(c.slug)]),
     ...data.gates
@@ -175,7 +187,8 @@ export function mixedChecked(data: CuratedData): Set<string> {
 /**
  * The titles and names a page must not carry at `mission`, as [kind, text]
  * pairs: later missions, hidden items, unopened optional missions, unreached
- * areas (name and aliases) and unreached chapters. Unlike `withoutHidden`, this
+ * areas (name and aliases), unreached chapters and hidden collectible sets (name
+ * and id, hyphenated and spaced). Unlike `withoutHidden`, this
  * reads the app's own gates: a page that shows banned text the gates hide is a
  * leak, whatever the reference says.
  */
@@ -208,6 +221,11 @@ export function bannedAt(
     ...data.chapters
       .filter((c) => c.order > chapterAt)
       .map((c): [string, string] => ["chapter", c.title]),
+    ...data.collectibles
+      .filter((s) => !isTrainingVisible(data, s, mission))
+      .flatMap((s) =>
+        [s.name, ...forms(s.id)].map((t): [string, string] => ["set", t]),
+      ),
   ];
 }
 

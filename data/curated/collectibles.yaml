@@ -1,0 +1,330 @@
+# The collectible sets the Collections screen counts (ADR 0016, docs/plans/v4.md
+# "Collectible counters (#60)"): the sets the game counts on its Progress screens
+# that our sources give a total for, listed by `group` in the screen's order
+# (collections, exploration, activities, discovery). Small or missable sets stay
+# checklist items, not counters: the 1010 murals (5, missable) and the motel
+# cards. The two unique playlists are too small for a counter.
+#
+# A set is not an item: it has no gate of its own, so each carries
+# visible_after_mission (ADR 0002), and an optional `area`. Its id is the key of
+# its row in collectible_counts, and is unique across items, missions,
+# challenges, trophies and sets (checked in lib/curated.ts). `name` is ours; the
+# text rules (item text, area name, mission title, chapter name and the
+# hidden-trophy-name rule, lib/collectible-text.ts) run over it in
+# lib/curated.data.test.ts. No confidence wording in it (ADR 0008): doubt lives in
+# `evidence`, which parseCurated drops, so the app can never render it. Every
+# set carries an evidence note (a test reads this file for it).
+#
+# Totals and targets (ADR 0008): where sources split on a total the higher figure
+# is used, and `completion_target` is the figure the game calls 100% when it is
+# below the total (omitted when there is none). `trophy` and `trophy_target` come
+# together: the trophy that counts toward the set and the count that earns it.
+#
+# Gates: most sets have no source tying them to a mission, so each takes the
+# latest plausible visible_after_mission (ADR 0008). Where a source says "from
+# the start" the first free-roam mission, Gone Fishing, is used, because the
+# prologue is a scripted opener. A set resting only on the VI Field Guide says
+# "VI Field Guide only" in its evidence, and is listed as a demotion trigger in
+# the PR that added the file.
+#
+# Sources read in the 2026-11-29 research runs (#60, #102).
+
+sets:
+  - id: card-sets
+    name: Card sets
+    group: collections
+    total: 18
+    completion_target: 15
+    trophy: dont-touch-my-deck
+    trophy_target: 3
+    visible_after_mission: gone-fishing
+    evidence:
+      basis: two-sources
+      note: Counted in sets (480 cards in 18 sets), not cards; 15 sets are the game's 100% and any 3 earn Don't Touch My Deck (gta.wiki, VI Field Guide, KeenGamer). gta.wiki says the sets unlock after Gone Fishing; VI Field Guide says from Chapter 1 with no mission named. "From the start" is read as the first free-roam mission. Sold cards stay counted. Two Chapter 2 cards at the Starlet Motel are missable (VI Field Guide).
+    sources:
+      - url: https://gta.wiki/w/Collectible_Card_Sets
+        title: "gta.wiki: Collectible Card Sets"
+        accessed: 2026-11-29
+      - url: https://vifieldguide.com/collectibles/collectible-cards/
+        title: "VI Field Guide: collectible cards"
+        accessed: 2026-11-29
+      - url: https://vifieldguide.com/guides/100-percent-route/
+        title: "VI Field Guide: 100% route guide"
+        accessed: 2026-11-29
+      - url: https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/
+        title: "KeenGamer: GTA 6 trophy guide and platinum roadmap"
+        accessed: 2026-11-29
+  - id: waink-locations
+    name: WAiNK locations
+    group: collections
+    total: 108
+    completion_target: 100
+    trophy: you-wainker
+    trophy_target: 100
+    visible_after_mission: gone-fishing
+    evidence:
+      basis: two-sources
+      note: 108 per PowerPyx and gta.wiki; the VI Field Guide tracker shows 100, taken as the 100% figure, which is also the trophy count. No source names an unlock mission; the VI Field Guide route and GTABase say scanning is available from the start, read as the first free-roam mission. Ahol street art and the 1010 murals do not count toward the 100.
+    sources:
+      - url: https://www.powerpyx.com/gta-6-all-waink-scan-locations/
+        title: "PowerPyx: all WAiNK scan locations"
+        accessed: 2026-11-29
+      - url: https://vifieldguide.com/collectibles/waink-locations/
+        title: "VI Field Guide: WAiNK locations"
+        accessed: 2026-11-29
+      - url: https://vifieldguide.com/guides/100-percent-route/
+        title: "VI Field Guide: 100% route guide"
+        accessed: 2026-11-29
+      - url: https://gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist
+        title: "GTABase: GTA 6 100% completion guide and checklist"
+        accessed: 2026-11-29
+  - id: ahol-street-art
+    name: Ahol street art
+    group: collections
+    total: 112
+    visible_after_mission: welcome-to-vice-city
+    evidence:
+      basis: best-guess
+      note: VI Field Guide only for the timing, which puts the Vice City, Vice Beach and Vice-Dale items from Chapter 3, whose first mission is Welcome to Vice City. PowerPyx confirms 112 in 11 types, Vice City only, and that it counts toward no trophy and not the 100%. Whether Vice City can be reached sooner is not covered by any source.
+    sources:
+      - url: https://www.powerpyx.com/gta-6-all-ahol-street-art-locations-geographies-of-trash/
+        title: "PowerPyx: all Ahol street art locations"
+        accessed: 2026-11-29
+      - url: https://vifieldguide.com/collectibles/
+        title: "VI Field Guide: collectibles"
+        accessed: 2026-11-29
+      - url: https://www.powerpyx.com/gta-6-collectible-guide/
+        title: "PowerPyx: GTA 6 collectible guide"
+        accessed: 2026-11-29
+  - id: cocaine-flamingos
+    name: Cocaine flamingos
+    group: exploration
+    total: 125
+    completion_target: 100
+    visible_after_mission: gone-fishing
+    evidence:
+      basis: two-sources
+      note: Two sources on the gate (PowerPyx, VI Field Guide) say findable from the start, area by area; the first free-roam mission is used. 125 total and 100 for 100% agree across PowerPyx, VI Field Guide and gta.wiki. No trophy.
+    sources:
+      - url: https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/
+        title: "PowerPyx: all cocaine flamingo locations"
+        accessed: 2026-11-29
+      - url: https://vifieldguide.com/collectibles/cocaine-flamingos/
+        title: "VI Field Guide: cocaine flamingos"
+        accessed: 2026-11-29
+      - url: https://vifieldguide.com/guides/100-percent-route/
+        title: "VI Field Guide: 100% route guide"
+        accessed: 2026-11-29
+      - url: https://gta.wiki/w/Cocaine_Flamingos
+        title: "gta.wiki: Cocaine Flamingos"
+        accessed: 2026-11-29
+  - id: meditation-spots
+    name: Meditation spots
+    group: exploration
+    total: 18
+    completion_target: 15
+    trophy: positive-mental-attitude
+    trophy_target: 18
+    visible_after_mission: down-to-earth
+    evidence:
+      basis: two-sources
+      note: Three sources (PowerPyx, VI Field Guide, KeenGamer). 18 meditations over 10 spots; 15 for 100%; the trophy needs all 18. Lucia offers the Chapter 1 balcony spot the morning after Down to Earth; the others need both characters, after Coffee Break. PowerPyx says the Chapter 1 balcony spot may not count toward the trophy; KeenGamer is unclear.
+    sources:
+      - url: https://www.powerpyx.com/gta-6-all-meditation-spot-locations/
+        title: "PowerPyx: all meditation spot locations"
+        accessed: 2026-11-29
+      - url: https://vifieldguide.com/guides/100-percent-route/
+        title: "VI Field Guide: 100% route guide"
+        accessed: 2026-11-29
+      - url: https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/
+        title: "KeenGamer: GTA 6 trophy guide and platinum roadmap"
+        accessed: 2026-11-29
+  - id: underwater-discoveries
+    name: Underwater discoveries
+    group: exploration
+    total: 33
+    visible_after_mission: island-dreams
+    evidence:
+      basis: best-guess
+      note: PowerPyx ties the metal-detector questline to Island Dreams and counts the discoveries with it; the VI Field Guide says they are found while diving from the start. The latest plausible mission is taken. 33 of 33 are needed for 100%, so no completion_target. No trophy.
+    sources:
+      - url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
+        title: "PowerPyx: all underwater discoveries locations"
+        accessed: 2026-11-29
+      - url: https://www.powerpyx.com/gta-6-100-completion-checklist/
+        title: "PowerPyx: GTA 6 100% completion checklist"
+        accessed: 2026-11-29
+      - url: https://vifieldguide.com/guides/100-percent-route/
+        title: "VI Field Guide: 100% route guide"
+        accessed: 2026-11-29
+  - id: kenton-sets
+    name: Kenton sets
+    group: exploration
+    total: 7
+    completion_target: 5
+    visible_after_mission: island-dreams
+    evidence:
+      basis: explicit-source
+      note: Kenton calls after Island Dreams (PowerPyx, VI Field Guide, GTABase). 7 sets with 41 treasures; 5 sets for 100%. Sets 6 and 7 open in a later chapter, so the counter is not completable early. No trophy link, because This Was No Boat Accident is Kenton's job chain and not a count of sets (KeenGamer), though one earlier source read it as 7 shipwrecks.
+    sources:
+      - url: https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/
+        title: "PowerPyx: all Kenton sets locations (Search the Dive Sites)"
+        accessed: 2026-11-29
+      - url: https://vifieldguide.com/guides/100-percent-route/
+        title: "VI Field Guide: 100% route guide"
+        accessed: 2026-11-29
+      - url: https://gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist
+        title: "GTABase: GTA 6 100% completion guide and checklist"
+        accessed: 2026-11-29
+      - url: https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/
+        title: "KeenGamer: GTA 6 trophy guide and platinum roadmap"
+        accessed: 2026-11-29
+  - id: reading-material
+    name: Magazines, books and comics
+    group: exploration
+    total: 34
+    completion_target: 30
+    visible_after_mission: gone-fishing
+    evidence:
+      basis: two-sources
+      note: 27 items plus 7 Book Swaps is 34 (VI Field Guide); 30 for 100% only fits the 34 total, so the higher figure is used. gta.wiki says collectibles unlock after Gone Fishing and the VI Field Guide says from the start, which agree once Jason's house opens at Gone Fishing. Some are missable in Chapters 1 to 3 (VI Field Guide), though PowerPyx says they can be found again.
+    sources:
+      - url: https://gta.wiki/w/Magazines,_Books_%26_Comics
+        title: "gta.wiki: Magazines, Books & Comics"
+        accessed: 2026-11-29
+      - url: https://vifieldguide.com/guides/100-percent-route/
+        title: "VI Field Guide: 100% route guide"
+        accessed: 2026-11-29
+      - url: https://vifieldguide.com/collectibles/
+        title: "VI Field Guide: collectibles"
+        accessed: 2026-11-29
+      - url: https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/
+        title: "PowerPyx: all magazines, books and comics locations"
+        accessed: 2026-11-29
+  - id: discovered-styles
+    name: Discovered styles
+    group: exploration
+    total: 79
+    completion_target: 70
+    visible_after_mission: gone-fishing
+    evidence:
+      basis: best-guess
+      note: VI Field Guide only for the timing (available from the start by scanning magazines or posters). 79 total and 70 for 100% are in the VI Field Guide and the PowerPyx checklist. Some may sit in areas that open later, such as the Vice City shops; no primary guide says so.
+    sources:
+      - url: https://vifieldguide.com/guides/100-percent-route/
+        title: "VI Field Guide: 100% route guide"
+        accessed: 2026-11-29
+      - url: https://vifieldguide.com/collectibles/
+        title: "VI Field Guide: collectibles"
+        accessed: 2026-11-29
+      - url: https://www.powerpyx.com/gta-6-100-completion-checklist/
+        title: "PowerPyx: GTA 6 100% completion checklist"
+        accessed: 2026-11-29
+  - id: basketball-hoops
+    name: Basketball hoops
+    group: activities
+    total: 100
+    completion_target: 90
+    visible_after_mission: gone-fishing
+    evidence:
+      basis: best-guess
+      note: VI Field Guide only for the timing (available from the start, one shot at each hoop). 100 total and 90 for 100% are on the PowerPyx checklist and GTABase, with no timing. Whether Slam Dunk introduces the hoops is untested.
+    sources:
+      - url: https://vifieldguide.com/guides/100-percent-route/
+        title: "VI Field Guide: 100% route guide"
+        accessed: 2026-11-29
+      - url: https://www.powerpyx.com/gta-6-100-completion-checklist/
+        title: "PowerPyx: GTA 6 100% completion checklist"
+        accessed: 2026-11-29
+      - url: https://gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist
+        title: "GTABase: GTA 6 100% completion guide and checklist"
+        accessed: 2026-11-29
+  - id: stunts
+    name: Stunts
+    group: activities
+    total: 397
+    completion_target: 300
+    trophy: cunning-stunts
+    trophy_target: 250
+    visible_after_mission: gone-fishing
+    evidence:
+      basis: best-guess
+      note: One counter for all four types (130 stunt jumps, 202 under-the-bridges, 40 knife flights, 25 base jumps), because the 100% figure and the trophy count any mix (PowerPyx, KeenGamer). No source gates stunts to a mission, so the first free-roam mission is used. Cunning Stunts is already visible from the prologue in trophies.yaml. The VI Field Guide route row "free roam, after the credits" is route advice, not a gate. Trophy wording varies between 250 stunt jumps and 250 unique stunts.
+    sources:
+      - url: https://www.powerpyx.com/gta-6-all-stunt-jump-locations/
+        title: "PowerPyx: all stunt jump locations"
+        accessed: 2026-11-29
+      - url: https://www.powerpyx.com/gta-6-100-completion-checklist/
+        title: "PowerPyx: GTA 6 100% completion checklist"
+        accessed: 2026-11-29
+      - url: https://vifieldguide.com/guides/100-percent-route/
+        title: "VI Field Guide: 100% route guide"
+        accessed: 2026-11-29
+      - url: https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/
+        title: "KeenGamer: GTA 6 trophy guide and platinum roadmap"
+        accessed: 2026-11-29
+  - id: vehicles
+    name: Vehicles discovered
+    group: discovery
+    total: 277
+    completion_target: 200
+    trophy: whip-it-good
+    trophy_target: 100
+    visible_after_mission: moses
+    evidence:
+      basis: best-guess
+      note: The VI Field Guide opens the encyclopedia at Chapter 2 Part A, mission 27 (Moses); GTABase and KeenGamer say scanning is available from the start. The latest plausible mission is taken. 277 counts base models; PowerPyx also cites 557 with 280 standout vehicles, which do not count.
+    sources:
+      - url: https://gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist
+        title: "GTABase: GTA 6 100% completion guide and checklist"
+        accessed: 2026-11-29
+      - url: https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/
+        title: "KeenGamer: GTA 6 trophy guide and platinum roadmap"
+        accessed: 2026-11-29
+      - url: https://vifieldguide.com/guides/100-percent-route/
+        title: "VI Field Guide: 100% route guide"
+        accessed: 2026-11-29
+      - url: https://www.powerpyx.com/gta-6-100-completion-checklist/
+        title: "PowerPyx: GTA 6 100% completion checklist"
+        accessed: 2026-11-29
+  - id: weapons
+    name: Weapons discovered
+    group: discovery
+    total: 66
+    completion_target: 50
+    visible_after_mission: moses
+    evidence:
+      basis: best-guess
+      note: No source gives a weapon-specific unlock. Moses is used as the latest plausible, matching the encyclopedia in the VI Field Guide (mission 27). 66 standard weapons (53 guns, 9 melee, 4 explosives) with 50 for 100%; an earlier count of 196 included variants.
+    sources:
+      - url: https://www.powerpyx.com/gta-6-100-completion-checklist/
+        title: "PowerPyx: GTA 6 100% completion checklist"
+        accessed: 2026-11-29
+      - url: https://vifieldguide.com/guides/100-percent-route/
+        title: "VI Field Guide: 100% route guide"
+        accessed: 2026-11-29
+      - url: https://www.powerpyx.com/gta-6-collectible-guide/
+        title: "PowerPyx: GTA 6 collectible guide"
+        accessed: 2026-11-29
+  - id: animals
+    name: Animals discovered
+    group: discovery
+    total: 255
+    completion_target: 100
+    visible_after_mission: gone-fishing
+    evidence:
+      basis: two-sources
+      note: Three sources (GTABase, VI Field Guide, Beatcop) put animal studying from the start or Chapter 1, and Beatcop has species spotted with binoculars in Gone Fishing. 255 species with 100 for 100%. The VI Field Guide places the whole encyclopedia at mission 27, and a GTABase comment says the registry is locked in Gone Fishing; neither is relied on. Fair Game is a hunt for Bret, not an animal count.
+    sources:
+      - url: https://gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist
+        title: "GTABase: GTA 6 100% completion guide and checklist"
+        accessed: 2026-11-29
+      - url: https://vifieldguide.com/guides/100-percent-route/
+        title: "VI Field Guide: 100% route guide"
+        accessed: 2026-11-29
+      - url: https://beatcopgame.com/gta-6-gone-fishing-mission-guide/
+        title: "Beatcop: Gone Fishing mission guide"
+        accessed: 2026-11-29
+      - url: https://www.powerpyx.com/gta-6-how-to-study-animals-scan-vehicles/
+        title: "PowerPyx: how to study animals and scan vehicles"
+        accessed: 2026-11-29

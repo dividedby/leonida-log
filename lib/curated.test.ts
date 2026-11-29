@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import {
+  COLLECTIBLE_GROUPS,
   CuratedValidationError,
   parseCurated,
   trophyCountIssues,
@@ -601,6 +602,7 @@ describe("parseCurated", () => {
       for (const entry of [
         ...raw.training.places,
         ...raw.training.challenges,
+        ...raw.collectibles.sets,
       ]) {
         delete entry.area;
       }
@@ -1048,11 +1050,263 @@ describe("parseCurated", () => {
       },
       {
         name: "a trophy id that is a place id: places are never ticked",
-        edit: (r: FixtureRaw) => (r.trophies.trophies[0].id = "p1"),
+        edit: (r: FixtureRaw) => {
+          r.trophies.trophies[0].id = "p1";
+          r.collectibles.sets[0].trophy = "p1";
+        },
       },
       {
         name: "no trophies",
-        edit: (r: FixtureRaw) => (r.trophies.trophies = []),
+        edit: (r: FixtureRaw) => {
+          r.trophies.trophies = [];
+          for (const set of r.collectibles.sets) {
+            delete set.trophy;
+            delete set.trophy_target;
+          }
+        },
+      },
+    ])("accepts $name", ({ edit }) => {
+      const raw = fixtureRaw();
+      edit(raw);
+      expect(() => parseCurated(raw)).not.toThrow();
+    });
+  });
+
+  describe("collectibles", () => {
+    it("keeps sets in file order, without evidence", () => {
+      const { collectibles } = parseCurated(fixtureRaw());
+      expect(collectibles.map((s) => s.id)).toEqual([
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6",
+      ]);
+      expect(collectibles[0]).toMatchObject({
+        name: "Set s1",
+        group: "collections",
+        total: 20,
+        completion_target: 15,
+        trophy: "tr1",
+        trophy_target: 5,
+        visible_after_mission: "m1",
+      });
+      expect(collectibles[3]).toMatchObject({ area: "r2" });
+      expect(JSON.stringify(collectibles)).not.toContain('"evidence"');
+    });
+
+    it("exports the groups in the screen's section order", () => {
+      expect(COLLECTIBLE_GROUPS).toEqual([
+        "collections",
+        "exploration",
+        "activities",
+        "discovery",
+      ]);
+    });
+
+    const invalid: {
+      name: string;
+      edit: (raw: FixtureRaw) => void;
+      error: string;
+    }[] = [
+      {
+        name: "a set without visible_after_mission",
+        edit: (r) => delete r.collectibles.sets[0].visible_after_mission,
+        error: "collectibles.yaml: sets.0.visible_after_mission",
+      },
+      {
+        name: "a set with an unknown visible_after_mission",
+        edit: (r) => (r.collectibles.sets[0].visible_after_mission = "nope"),
+        error: 'set "s1" has unknown visible_after_mission "nope"',
+      },
+      {
+        name: "a set visible after an optional mission",
+        edit: (r) => (r.collectibles.sets[0].visible_after_mission = "o1"),
+        error: 'set "s1" has unknown visible_after_mission "o1"',
+      },
+      {
+        name: "a set without a source",
+        edit: (r) => (r.collectibles.sets[0].sources = []),
+        error: "collectibles.yaml: sets.0.sources",
+      },
+      {
+        name: "a set with a non-https source",
+        edit: (r) => {
+          r.collectibles.sets[0].sources = [
+            { url: "http://example.com", title: "t", accessed: "2026-11-29" },
+          ];
+        },
+        error: "collectibles.yaml: sets.0.sources.0.url",
+      },
+      {
+        name: "an unknown group",
+        edit: (r) => (r.collectibles.sets[0].group = "social"),
+        error: "collectibles.yaml: sets.0.group",
+      },
+      {
+        name: "an id that is not a slug",
+        edit: (r) => (r.collectibles.sets[0].id = "Set One"),
+        error: "collectibles.yaml: sets.0.id",
+      },
+      {
+        name: "a blank name",
+        edit: (r) => (r.collectibles.sets[0].name = "  "),
+        error: "collectibles.yaml: sets.0.name",
+      },
+      {
+        name: "a zero total",
+        edit: (r) => (r.collectibles.sets[1].total = 0),
+        error: "collectibles.yaml: sets.1.total",
+      },
+      {
+        name: "a fractional total",
+        edit: (r) => (r.collectibles.sets[1].total = 10.5),
+        error: "collectibles.yaml: sets.1.total",
+      },
+      {
+        name: "an unknown field (strict)",
+        edit: (r) => (r.collectibles.sets[0].lost_at_mission = "m4"),
+        error: "collectibles.yaml",
+      },
+      {
+        name: "an unknown evidence basis",
+        edit: (r) => (r.collectibles.sets[0].evidence = { basis: "unknown" }),
+        error: "collectibles.yaml: sets.0.evidence.basis",
+      },
+      {
+        name: "two sets with one id",
+        edit: (r) => (r.collectibles.sets[1].id = "s1"),
+        error: 'collectibles.yaml: duplicate set id "s1"',
+      },
+      {
+        name: "a set id that is an item id",
+        edit: (r) => (r.collectibles.sets[0].id = "a"),
+        error: 'collectibles.yaml: set id "a" is also an item id',
+      },
+      {
+        name: "a set id that is a main mission slug",
+        edit: (r) => (r.collectibles.sets[0].id = "m4"),
+        error: 'collectibles.yaml: set id "m4" is also a mission slug',
+      },
+      {
+        name: "a set id that is an optional mission slug",
+        edit: (r) => (r.collectibles.sets[0].id = "o3"),
+        error: 'collectibles.yaml: set id "o3" is also a mission slug',
+      },
+      {
+        name: "a set id that is a challenge id",
+        edit: (r) => (r.collectibles.sets[0].id = "ch1"),
+        error: 'collectibles.yaml: set id "ch1" is also a challenge id',
+      },
+      {
+        name: "a set id that is a trophy id",
+        edit: (r) => (r.collectibles.sets[0].id = "tr2"),
+        error: 'collectibles.yaml: set id "tr2" is also a trophy id',
+      },
+      {
+        name: "an unknown area",
+        edit: (r) => (r.collectibles.sets[1].area = "nowhere"),
+        error: 'set "s2" has unknown area "nowhere"',
+      },
+      {
+        name: "an area that becomes visible after the set",
+        // s4 shows at m5; d1 shows at m6.
+        edit: (r) => (r.collectibles.sets[3].area = "d1"),
+        error:
+          'set "s4" has area "d1" which becomes visible after the set (area visible_after_mission > set visible_after_mission)',
+      },
+      {
+        name: "a trophy without a target",
+        edit: (r) => delete r.collectibles.sets[0].trophy_target,
+        error: 'set "s1" has a trophy but no trophy_target',
+      },
+      {
+        name: "a target without a trophy",
+        edit: (r) => delete r.collectibles.sets[0].trophy,
+        error: 'set "s1" has a trophy_target but no trophy',
+      },
+      {
+        name: "an unknown trophy",
+        edit: (r) => (r.collectibles.sets[0].trophy = "nope"),
+        error: 'set "s1" has unknown trophy "nope"',
+      },
+      {
+        name: "a trophy_target above the total",
+        edit: (r) => (r.collectibles.sets[0].trophy_target = 21),
+        error: 'set "s1" has trophy_target 21 above its total 20',
+      },
+      {
+        name: "a zero trophy_target",
+        edit: (r) => (r.collectibles.sets[0].trophy_target = 0),
+        error: "collectibles.yaml: sets.0.trophy_target",
+      },
+      {
+        name: "a completion_target equal to the total",
+        edit: (r) => (r.collectibles.sets[0].completion_target = 20),
+        error:
+          'set "s1" has completion_target 20 which is not below its total 20',
+      },
+      {
+        name: "a completion_target above the total",
+        edit: (r) => (r.collectibles.sets[0].completion_target = 25),
+        error:
+          'set "s1" has completion_target 25 which is not below its total 20',
+      },
+      {
+        name: "a zero completion_target",
+        edit: (r) => (r.collectibles.sets[0].completion_target = 0),
+        error: "collectibles.yaml: sets.0.completion_target",
+      },
+    ];
+
+    it.each(invalid)("rejects $name", ({ edit, error }) => {
+      const raw = fixtureRaw();
+      edit(raw);
+      const run = () => parseCurated(raw);
+      expect(run).toThrow(CuratedValidationError);
+      expect(run).toThrow(error);
+    });
+
+    it("rejects a file missing its sets list", () => {
+      const raw = fixtureRaw();
+      delete (raw.collectibles as Partial<FixtureRaw["collectibles"]>).sets;
+      expect(() => parseCurated(raw)).toThrow("collectibles.yaml: sets");
+    });
+
+    it.each([
+      {
+        name: "a trophy_target equal to the total",
+        edit: (r: FixtureRaw) => (r.collectibles.sets[0].trophy_target = 20),
+      },
+      {
+        name: "a completion_target one below the total",
+        edit: (r: FixtureRaw) =>
+          (r.collectibles.sets[0].completion_target = 19),
+      },
+      {
+        name: "a completion_target of 1",
+        edit: (r: FixtureRaw) => (r.collectibles.sets[0].completion_target = 1),
+      },
+      {
+        name: "a trophy_target above the completion_target",
+        edit: (r: FixtureRaw) => (r.collectibles.sets[0].trophy_target = 18),
+      },
+      {
+        name: "a set whose trophy shows later than the set",
+        edit: (r: FixtureRaw) => (r.collectibles.sets[2].trophy = "tr4"),
+      },
+      {
+        name: "an area that shows at the set's own mission",
+        edit: (r: FixtureRaw) => (r.collectibles.sets[5].area = "r2"),
+      },
+      {
+        name: "a set id that is a place id: places are never ticked",
+        edit: (r: FixtureRaw) => (r.collectibles.sets[0].id = "p1"),
+      },
+      {
+        name: "no sets",
+        edit: (r: FixtureRaw) => (r.collectibles.sets = []),
       },
     ])("accepts $name", ({ edit }) => {
       const raw = fixtureRaw();

@@ -1,4 +1,5 @@
 import {
+  collectibleTexts,
   normalizeAreaName,
   trainingTexts,
   trophyTexts,
@@ -32,7 +33,8 @@ export function namesTitle(text: string, title: string): boolean {
  *  - main mission title and gate `lost` entry: the first mission,
  *  - training rule line, place name and fee, challenge title and requirement:
  *    the entry's visible_after_mission (ADR 0012),
- *  - trophy name and requirement: its visible_after_mission (ADR 0014).
+ *  - trophy name and requirement: its visible_after_mission (ADR 0014),
+ *  - collectible set name: its visible_after_mission (ADR 0016).
  * An item naming itself (same order) is fine.
  */
 export function itemTitleLeaks(data: CuratedData): string[] {
@@ -78,6 +80,9 @@ export function itemTitleLeaks(data: CuratedData): string[] {
   for (const t of trophyTexts(data.trophies)) {
     check(t.where, t.text, orderOf(t.visibleAfter));
   }
+  for (const t of collectibleTexts(data.collectibles)) {
+    check(t.where, t.text, orderOf(t.visibleAfter));
+  }
   return leaks;
 }
 
@@ -85,6 +90,28 @@ export function itemTitleLeaks(data: CuratedData): string[] {
 export function missionOrderOf(data: CuratedData): (slug: string) => number {
   const order = new Map(data.missions.map((m) => [m.slug, m.order]));
   return (slug) => order.get(slug) ?? 0;
+}
+
+/**
+ * Every place where gated text names a chapter title before the chapter's
+ * first main mission (ADR 0002 shows a chapter's name from its first mission).
+ */
+export function chapterNameLeaks(
+  texts: { where: string; text: string; visibleAfter: string }[],
+  data: CuratedData,
+): string[] {
+  const orderOf = missionOrderOf(data);
+  const leaks: string[] = [];
+  for (const t of texts) {
+    const showsAt = orderOf(t.visibleAfter);
+    for (const c of data.chapters) {
+      const first = data.missions.find((m) => m.chapter === c.slug);
+      if (first && first.order > showsAt && namesTitle(t.text, c.title)) {
+        leaks.push(`${t.where} names chapter ${c.slug}`);
+      }
+    }
+  }
+  return leaks;
 }
 
 /**

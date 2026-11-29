@@ -17,6 +17,12 @@ import { z } from "zod";
  * visible_after_mission, and a trophy id is ticked in item_checks like an item
  * id, so it is unique across items, optional missions, challenges and trophies.
  *
+ * collectibles.yaml (ADR 0016) holds the collectible sets the Collections
+ * screen counts. Each set carries its own visible_after_mission (and an
+ * optional area), like a training entry. A set id is stored in
+ * collectible_counts, not item_checks, but it still shares one id space with
+ * items, missions, challenges and trophies so an id never names two things.
+ *
  * Areas (ADR 0010) are map regions and districts named in areas.yaml. They are
  * a separate namespace from missions and items: only their own slugs and names
  * must be unique.
@@ -176,6 +182,36 @@ const trophiesFileSchema = z.strictObject({ trophies: z.array(trophySchema) });
 
 type RawTrophy = z.infer<typeof trophySchema>;
 
+/** The four groups of the Collections screen, in order (ADR 0016). */
+export const COLLECTIBLE_GROUPS = [
+  "collections",
+  "exploration",
+  "activities",
+  "discovery",
+] as const;
+
+const collectibleSetSchema = z.strictObject({
+  id: slug,
+  name: text,
+  group: z.enum(COLLECTIBLE_GROUPS),
+  total: z.int().min(1),
+  /** The figure the game calls 100% when it is below the total. */
+  completion_target: z.int().min(1).optional(),
+  /** A trophy id and the count that earns it: both or neither. */
+  trophy: slug.optional(),
+  trophy_target: z.int().min(1).optional(),
+  visible_after_mission: slug,
+  area: slug.optional(),
+  sources: requiredSources,
+  evidence: evidenceSchema.optional(),
+});
+
+const collectiblesFileSchema = z.strictObject({
+  sets: z.array(collectibleSetSchema),
+});
+
+type RawCollectibleSet = z.infer<typeof collectibleSetSchema>;
+
 export const MISSION_KINDS = [
   "main",
   "optional",
@@ -277,6 +313,9 @@ export interface Training {
 export type Trophy = Omit<RawTrophy, "evidence">;
 export type TrophyGrade = (typeof TROPHY_GRADES)[number];
 export type TrophyKind = (typeof TROPHY_KINDS)[number];
+/** A collectible set as the app sees it: research background (`evidence`) removed. */
+export type CollectibleSet = Omit<RawCollectibleSet, "evidence">;
+export type CollectibleGroup = (typeof COLLECTIBLE_GROUPS)[number];
 export type MissionKind = (typeof MISSION_KINDS)[number];
 export type Character = (typeof CHARACTERS)[number];
 
@@ -346,6 +385,8 @@ export interface CuratedData {
   training: Training;
   /** In file order, which is section order. */
   trophies: Trophy[];
+  /** In file order; the screen groups them by `group`. */
+  collectibles: CollectibleSet[];
 }
 
 /** Parsed-but-unvalidated file contents, keyed the way the loader reads them. */
@@ -355,6 +396,7 @@ export interface CuratedRaw {
   areas: unknown;
   training: unknown;
   trophies: unknown;
+  collectibles: unknown;
   /** Keyed by file name without extension (`items/<key>.yaml`). */
   itemFiles: Record<string, unknown>;
 }
@@ -463,6 +505,27 @@ export function trophyTexts(trophies: Trophy[]): TrophyText[] {
   }));
 }
 
+/** One piece of collectible text the app can render, and the mission it can first show at. */
+export interface CollectibleText {
+  where: string;
+  text: string;
+  visibleAfter: string;
+}
+
+/**
+ * The renderable text of every collectible set, for the text rules: its name,
+ * no earlier than its own visible_after_mission (its area, if set, shows no
+ * later, which parseCurated checks). Source titles and evidence are never
+ * rendered.
+ */
+export function collectibleTexts(sets: CollectibleSet[]): CollectibleText[] {
+  return sets.map((s) => ({
+    where: `set ${s.id}`,
+    text: s.name,
+    visibleAfter: s.visible_after_mission,
+  }));
+}
+
 /**
  * Problems with the list's size or grade split against the game's 55 (1
  * Platinum, 2 Gold, 6 Silver, 46 Bronze). Not part of parseCurated: a fixture
@@ -516,6 +579,10 @@ export function parseCurated(raw: CuratedRaw): CuratedData {
   if (!trophiesFile.success) {
     issues.push(...schemaIssues("trophies.yaml", trophiesFile.error));
   }
+  const collectiblesFile = collectiblesFileSchema.safeParse(raw.collectibles);
+  if (!collectiblesFile.success) {
+    issues.push(...schemaIssues("collectibles.yaml", collectiblesFile.error));
+  }
   const itemFiles: [string, RawItem[]][] = [];
   for (const [name, content] of Object.entries(raw.itemFiles).sort(([a], [b]) =>
     a.localeCompare(b),
@@ -531,6 +598,7 @@ export function parseCurated(raw: CuratedRaw): CuratedData {
     !areasFile.success ||
     !trainingFile.success ||
     !trophiesFile.success ||
+    !collectiblesFile.success ||
     issues.length > 0
   ) {
     throw new CuratedValidationError(issues);
@@ -550,6 +618,9 @@ export function parseCurated(raw: CuratedRaw): CuratedData {
   };
   const rawTrophies = trophiesFile.data.trophies;
   const trophies: Trophy[] = rawTrophies.map(withoutTrainingBackground);
+  const collectibles: CollectibleSet[] = collectiblesFile.data.sets.map(
+    withoutTrainingBackground,
+  );
 
   const chapterIndex = new Map(chapters.map((c, i) => [c.slug, i]));
   const missionOrder = new Map(missions.map((m, i) => [m.slug, i + 1]));
@@ -619,6 +690,27 @@ export function parseCurated(raw: CuratedRaw): CuratedData {
     }
     if (challengeIds.has(t.id)) {
       issues.push(`trophies.yaml: trophy id "${t.id}" is also a challenge id`);
+    }
+  }
+
+  for (const d of duplicates(collectibles.map((s) => s.id))) {
+    issues.push(`collectibles.yaml: duplicate set id "${d}"`);
+  }
+  // counts live in collectible_counts, but a set id still shares one id space
+  // with items, missions, challenges and trophies (isTickable, isSetCountable).
+  const trophyIds = new Set(trophies.map((t) => t.id));
+  for (const s of collectibles) {
+    if (itemIds.has(s.id)) {
+      issues.push(`collectibles.yaml: set id "${s.id}" is also an item id`);
+    }
+    if (missionSlugs.has(s.id)) {
+      issues.push(`collectibles.yaml: set id "${s.id}" is also a mission slug`);
+    }
+    if (challengeIds.has(s.id)) {
+      issues.push(`collectibles.yaml: set id "${s.id}" is also a challenge id`);
+    }
+    if (trophyIds.has(s.id)) {
+      issues.push(`collectibles.yaml: set id "${s.id}" is also a trophy id`);
     }
   }
 
@@ -956,6 +1048,49 @@ export function parseCurated(raw: CuratedRaw): CuratedData {
     }
   }
 
+  for (const s of collectibles) {
+    const where = `collectibles.yaml: set "${s.id}"`;
+    const visible = missionOrder.get(s.visible_after_mission);
+    if (visible === undefined) {
+      issues.push(
+        `${where} has unknown visible_after_mission "${s.visible_after_mission}"`,
+      );
+    }
+    if (s.area !== undefined) {
+      const areaVisible = areaOrder.get(s.area);
+      if (!areaBySlug.has(s.area)) {
+        issues.push(`${where} has unknown area "${s.area}"`);
+      } else if (
+        visible !== undefined &&
+        areaVisible !== undefined &&
+        areaVisible > visible
+      ) {
+        issues.push(
+          `${where} has area "${s.area}" which becomes visible after the set (area visible_after_mission > set visible_after_mission)`,
+        );
+      }
+    }
+    if (s.trophy !== undefined && s.trophy_target === undefined) {
+      issues.push(`${where} has a trophy but no trophy_target`);
+    }
+    if (s.trophy === undefined && s.trophy_target !== undefined) {
+      issues.push(`${where} has a trophy_target but no trophy`);
+    }
+    if (s.trophy !== undefined && !trophyIds.has(s.trophy)) {
+      issues.push(`${where} has unknown trophy "${s.trophy}"`);
+    }
+    if (s.trophy_target !== undefined && s.trophy_target > s.total) {
+      issues.push(
+        `${where} has trophy_target ${s.trophy_target} above its total ${s.total}`,
+      );
+    }
+    if (s.completion_target !== undefined && s.completion_target >= s.total) {
+      issues.push(
+        `${where} has completion_target ${s.completion_target} which is not below its total ${s.total}`,
+      );
+    }
+  }
+
   if (issues.length > 0) throw new CuratedValidationError(issues);
 
   const chapterOrders = new Map<string, number>();
@@ -1007,5 +1142,6 @@ export function parseCurated(raw: CuratedRaw): CuratedData {
     areas,
     training,
     trophies,
+    collectibles,
   };
 }
