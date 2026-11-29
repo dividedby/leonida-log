@@ -120,6 +120,13 @@ describe("gateStamp", () => {
     },
   );
 
+  it("matches a pinned stamp", () => {
+    vi.stubEnv("APP_REVISION", "0123456789abcdef0123");
+    expect(
+      gateStamp({ currentMission: "tourist-trap", spoilerMode: "safe" }),
+    ).toBe("0123456789ab.cfaa8cc0a477a12753f28ea8c55ea3aa");
+  });
+
   it("carries the mission only as a digest", () => {
     vi.stubEnv("APP_REVISION", "abcdef0123456789");
     expect(gateStamp(base)).not.toContain("tourist");

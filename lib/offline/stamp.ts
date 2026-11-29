@@ -11,6 +11,11 @@ export interface Stamp {
 
 const STAMP = /^([A-Za-z0-9._-]{1,12})\.([0-9a-f]{32})$/;
 
+/** A revision as a stamp's `rev` part: characters STAMP rejects become "-", cut to 12. */
+export function stampRev(revision: string): string {
+  return revision.replace(/[^A-Za-z0-9._-]/g, "-").slice(0, 12);
+}
+
 // The first <html> tag, whose attributes may hold a quoted `>`.
 const HTML_TAG = /<html(?=[\s/>])((?:[^>"']|"[^"]*"|'[^']*')*)>/i;
 const ATTRIBUTE =
