@@ -190,6 +190,7 @@ items:
       note: "Name and placement: VI Field Guide, PowerPyx and gtabase (gtabase likely paraphrases PowerPyx; VI Field Guide may mirror PowerPyx's objective list, possible copy). The gtabase weapons page gives the full name Goodwin Francisco's LMG 6 and that it can't be modded and lists no purchase route; VI Field Guide says it is yours to keep. Missable after the mission: VI Field Guide only (walkthrough page; its missables page says only 'only yours if you pick it up during the last fight'); PowerPyx and gtabase are silent. Real cutoff is the van step inside VCIA Takedown; sunset is the next main mission in missions.yaml (VI Field Guide numbers VCIA Takedown 84 and Sunset 85; the gtabase mission page also names Sunset next, PowerPyx names Tie Up Loose Ends)."
     how_to: "In the last shootout as Jason, while you hold off NOOSE so Andrea can load the bags, Francisco's own LMG 6 lies on the ground. Pick it up before you get in the van. It's a unique variant you keep, and you can't come back for it after the mission. The standard LMG 6 at Ammu-Nation is a different gun."
     location: On the ground where Jason defends Andrea.
+    area: vice-city
     sources:
       - url: https://vifieldguide.com/walkthrough/vcia-takedown/
         title: "VI Field Guide: VCIA Takedown walkthrough"
@@ -208,6 +209,9 @@ items:
         accessed: "2026-11-29"
       - url: https://www.gtabase.com/gta-6/weapons/lmg-6
         title: "gtabase: LMG 6"
+        accessed: "2026-11-29"
+      - url: https://gta.wiki/w/Vice_City
+        title: "gta.wiki: Vice City"
         accessed: "2026-11-29"
 
   - id: abe-law-firm-fee
