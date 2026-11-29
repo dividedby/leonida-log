@@ -9,6 +9,7 @@ import {
   lockedRow,
   trainingLocked,
   type AreaTag,
+  type Countdown,
   type LockedRow,
   type TrainingGate,
 } from "./gates";
@@ -74,6 +75,8 @@ export interface HowToPlace {
   area?: AreaTag;
   /** "Closes in N missions" and the like; null when it never goes away. */
   countdownLabel: string | null;
+  /** The countdown itself, for the chips (`chipsFor`); never "closed" on a row. */
+  closes: Countdown;
 }
 
 export interface HowToChallenge {
@@ -129,6 +132,7 @@ export function statsHowTo(
       ...(place.fee === undefined ? {} : { fee: place.fee }),
       ...(area === undefined ? {} : { area }),
       countdownLabel: countdownLabel(closes),
+      closes,
     });
   }
 

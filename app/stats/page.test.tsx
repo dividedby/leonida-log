@@ -94,14 +94,33 @@ describe("/stats", () => {
     expect(places).toContain("Starlet Motel pool weights");
     expect(places).toContain("Port Gellhorn");
     expect(places).toMatch(/Strength · Free/);
-    expect(places).toContain("Soon lost");
-    expect(places).toMatch(/Closes in \d+ missions|before your next story/);
+    expect(places).toContain("Closes in 9 missions");
     // No checkbox and no chevron on a place.
     expect(places).not.toContain('type="checkbox"');
     expect(places).not.toContain("<a ");
     // Its count is the visible places only.
     expect(places).toMatch(/<span class="[^"]*count[^"]*">1<\/span>/);
   });
+
+  // The motel pool weights close at Checking Out, 9 missions on from here.
+  it.each([
+    { current: "ambulance-chaser", label: "Closes in 9 missions", soon: false },
+    { current: "slam-dunk", label: "Closes in 4 missions", soon: false },
+    { current: "breakfast-run", label: "Closes in 3 missions", soon: true },
+    {
+      current: "afternoon-delight",
+      label: "Do this before your next story mission",
+      soon: true,
+    },
+  ])(
+    'shows "Soon lost" on a place only within 3 missions of closing ($current)',
+    ({ current, label, soon }) => {
+      state.current = current;
+      const places = section(render(), "Where to train");
+      expect(places).toContain(label);
+      expect(places.includes("Soon lost")).toBe(soon);
+    },
+  );
 
   it("shows a place with no countdown and no chips", () => {
     state.current = "making-gainz";

@@ -8,6 +8,7 @@ import { StatRing } from "@/components/StatRing/StatRing";
 import { TabBar } from "@/components/TabBar/TabBar";
 import { TrainingPlaceRow } from "@/components/TrainingPlaceRow/TrainingPlaceRow";
 import type { LockedRow as LockedSummary } from "@/lib/gates";
+import { chipsFor } from "@/lib/home";
 import { getCurated, getRepository } from "@/lib/server/data";
 import { MAX_STAT_LEVEL } from "@/lib/stat-level";
 import { statsHowTo, statsView } from "@/lib/stats";
@@ -128,14 +129,11 @@ export default function Stats() {
               detail={[place.stats.join(", "), place.fee]
                 .filter(Boolean)
                 .join(" · ")}
-              chips={
-                place.countdownLabel ? (
-                  <>
-                    <Chip variant="soon-lost">Soon lost</Chip>
-                    <Chip variant="countdown">{place.countdownLabel}</Chip>
-                  </>
-                ) : undefined
-              }
+              chips={chipsFor(place.closes).map((chip) => (
+                <Chip key={chip.variant} variant={chip.variant}>
+                  {chip.text}
+                </Chip>
+              ))}
             />
           ))}
           <Locked locked={howTo.places.locked} />
