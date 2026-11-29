@@ -77,6 +77,35 @@ describe("areaTextLeaks", () => {
       edit: (r) => (r.gates.gates[1].lost = ["The docks at District One"]),
       leak: 'gate m7 lost "The docks at District One" names District One',
     },
+    {
+      name: "training rule line",
+      edit: (r) => (r.training.rules[0].line = "Best near Region Two."),
+      leak: "training rule Strength names Region Two",
+    },
+    {
+      name: "training place name",
+      edit: (r) => (r.training.places[0].name = "Gym in District One"),
+      leak: "training place p1 names District One",
+    },
+    {
+      name: "training place fee through an alias",
+      edit: (r) => {
+        r.areas.areas[1].aliases = ["Twoland"];
+        r.training.places[0].fee = "$5, Twoland only";
+      },
+      leak: "training place p1 names Region Two",
+    },
+    {
+      name: "training challenge title",
+      edit: (r) => (r.training.challenges[0].title = "Swim Region Two"),
+      leak: "training challenge ch1 names Region Two",
+    },
+    {
+      name: "training challenge requirement",
+      edit: (r) =>
+        (r.training.challenges[0].requirement = "Reach District One by bike."),
+      leak: "training challenge ch1 names District One",
+    },
   ];
 
   it.each(leaking)("flags $name", ({ edit, leak }) => {
@@ -100,6 +129,16 @@ describe("areaTextLeaks", () => {
       name: "a chapter whose first mission shows the area",
       edit: (r: FixtureRaw) =>
         (r.missions.chapters[1].title = "Region Two Rising"),
+    },
+    {
+      name: "a training place visible once the area is",
+      edit: (r: FixtureRaw) =>
+        (r.training.places[1].name = "Gym in Region Two"),
+    },
+    {
+      name: "a training challenge visible once the area is",
+      edit: (r: FixtureRaw) =>
+        (r.training.challenges[1].requirement = "Reach District One."),
     },
   ])("allows $name", ({ edit }) => {
     const raw = fixtureRaw();

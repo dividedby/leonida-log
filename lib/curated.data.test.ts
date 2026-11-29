@@ -1,9 +1,10 @@
 import { describe, expect, it } from "vitest";
-import { normalizeAreaName } from "./curated";
+import { normalizeAreaName, trainingTexts } from "./curated";
 import { loadCurated } from "./curated-load";
 import { gateOptionals, safeToLeave } from "./gates";
 import { areaTextLeaks } from "./area-text";
 import { itemTitleLeaks } from "./item-text";
+import { trainingMissionTitleLeaks } from "./training-text";
 
 // Fails on any invalid edit to data/curated.
 describe("real curated data", () => {
@@ -326,5 +327,115 @@ describe("real curated data", () => {
       }
     }
     expect(leaks).toEqual([]);
+  });
+  describe("training.yaml (ADR 0012)", () => {
+    const { rules, places, challenges } = data.training;
+    const order = new Map(data.missions.map((m) => [m.slug, m.order]));
+    const texts = trainingTexts(data.training);
+
+    it("has one rule per stat, and the Focus rule says it never slips", () => {
+      expect(rules.map((r) => r.stat)).toEqual(["Strength", "Cardio", "Focus"]);
+      const focus = rules.find((r) => r.stat === "Focus");
+      expect(focus?.line).toMatch(/never slips/i);
+    });
+
+    it("has exactly the game's ten Fitness challenges", () => {
+      expect(challenges.map((c) => c.title).sort()).toEqual(
+        [
+          "Balanced Workout",
+          "Cardio Regime",
+          "Foot Travel",
+          "Gym Member",
+          "Pro Cyclist",
+          "Pro Swimmer",
+          "Southwind Cycle",
+          "Strength Regime",
+          "Tequesta Swim",
+          "Waning Sands Run",
+        ].sort(),
+      );
+    });
+
+    it("has a place for each of the nine gyms, the Rodgers Ranch loop, the motel pool weights and Jason's deck", () => {
+      expect(places).toHaveLength(12);
+      const gyms = places.filter((p) => p.stats.some((s) => s !== "Focus"));
+      expect(gyms).toHaveLength(11);
+    });
+
+    it("shows the higher fee where sources split: Zenith at $900, not $750", () => {
+      expect(places.find((p) => p.id === "zenith-gym")?.fee).toBe("$900");
+    });
+
+    it("counts down the places that go away: Jason's deck and the motel pool weights", () => {
+      const lost = (id: string) =>
+        places.find((p) => p.id === id)?.lost_at_mission;
+      expect(lost("jason-back-deck")).toBe("tourist-trap");
+      expect(lost("starlet-motel-pool")).toBe("checking-out");
+      expect(
+        places.filter((p) => p.lost_at_mission !== undefined),
+      ).toHaveLength(2);
+    });
+
+    it("gates the gyms after Welcome to Vice City, and Ajax after Making Gainz", () => {
+      const after = (id: string) =>
+        order.get(
+          places.find((p) => p.id === id)?.visible_after_mission ?? "",
+        ) ?? 0;
+      const first = order.get("welcome-to-vice-city") as number;
+      for (const id of [
+        "muscle-sands",
+        "grand-majestic-gym",
+        "vice-seven-gym",
+        "dynamix-fitness",
+        "venus-fitness",
+        "zenith-gym",
+        "aichi-outdoor-gym",
+        "y-hotel-fitness-club",
+      ]) {
+        expect(after(id), id).toBe(first);
+      }
+      expect(after("ajax-gym")).toBe(order.get("making-gainz"));
+    });
+
+    it("cites at least one source on every place and challenge", () => {
+      for (const entry of [...places, ...challenges]) {
+        expect(entry.sources.length, entry.id).toBeGreaterThan(0);
+      }
+    });
+
+    it("no challenge id is an item id or a mission slug (item_checks key space)", () => {
+      const taken = new Set([
+        ...data.items.map((i) => i.id),
+        ...data.missions.map((m) => m.slug),
+        ...data.optionalMissions.map((o) => o.slug),
+      ]);
+      expect(challenges.filter((c) => taken.has(c.id))).toEqual([]);
+    });
+
+    // ADR 0002 and ADR 0010: the text rules run over the file's renderable text.
+    it("no training text names an area, an item title or a mission before it is visible", () => {
+      expect(
+        areaTextLeaks(data).filter((l) => l.startsWith("training")),
+      ).toEqual([]);
+      expect(
+        itemTitleLeaks(data).filter((l) => l.startsWith("training")),
+      ).toEqual([]);
+      expect(trainingMissionTitleLeaks(data)).toEqual([]);
+    });
+
+    // ADR 0008: no confidence labels; the doubt lives in evidence. A per-run
+    // Focus amount is a soft value the research could not pin down.
+    it("has no confidence wording and no percentage in any text", () => {
+      const doubt =
+        /\b(unconfirmed|unverified|disputed|probably|possibly|reportedly|allegedly|likely|maybe|rumou?red?|confidence|best[- ]guess|sources? differ)\b/i;
+      for (const t of texts) {
+        expect(t.text, t.where).not.toMatch(doubt);
+        expect(t.text, t.where).not.toMatch(/%/);
+      }
+    });
+
+    it("keeps evidence out of the parsed data", () => {
+      expect(JSON.stringify(data.training)).not.toContain('"evidence"');
+    });
   });
 });

@@ -9,6 +9,10 @@ import { z } from "zod";
  * missions (any other kind) are listed after the mains and carry no order of
  * their own: they open and close relative to main missions.
  *
+ * training.yaml (ADR 0012) holds the Stats how-to: rules, training places and
+ * Fitness challenges. Entries have no gate; each carries its own
+ * visible_after_mission.
+ *
  * Areas (ADR 0010) are map regions and districts named in areas.yaml. They are
  * a separate namespace from missions and items: only their own slugs and names
  * must be unique.
@@ -92,6 +96,51 @@ const itemSchema = z.strictObject({
 type RawItem = z.infer<typeof itemSchema>;
 
 const itemsFileSchema = z.strictObject({ items: z.array(itemSchema) });
+
+export const STATS = ["Strength", "Cardio", "Focus"] as const;
+
+/** Fields every training.yaml entry carries. `area`, if set, gates it too. */
+const trainingEntryShape = {
+  visible_after_mission: slug,
+  area: slug.optional(),
+  evidence: evidenceSchema.optional(),
+};
+const requiredSources = z.array(sourceSchema).min(1);
+
+const ruleSchema = z.strictObject({
+  stat: z.enum(STATS),
+  line: text,
+  sources: requiredSources.optional(),
+  ...trainingEntryShape,
+});
+
+const placeSchema = z.strictObject({
+  id: slug,
+  name: text,
+  stats: z.array(z.enum(STATS)).min(1),
+  fee: text.optional(),
+  lost_at_mission: slug.optional(),
+  sources: requiredSources,
+  ...trainingEntryShape,
+});
+
+const challengeSchema = z.strictObject({
+  id: slug,
+  title: text,
+  requirement: text,
+  sources: requiredSources,
+  ...trainingEntryShape,
+});
+
+const trainingFileSchema = z.strictObject({
+  rules: z.array(ruleSchema),
+  places: z.array(placeSchema),
+  challenges: z.array(challengeSchema),
+});
+
+type RawRule = z.infer<typeof ruleSchema>;
+type RawPlace = z.infer<typeof placeSchema>;
+type RawChallenge = z.infer<typeof challengeSchema>;
 
 export const MISSION_KINDS = [
   "main",
@@ -179,6 +228,17 @@ export type Item = Omit<RawItem, "verified" | "evidence">;
 /** A county, map region or district; research background (`evidence`) removed. */
 export type Area = Omit<RawArea, "evidence">;
 export type Category = (typeof CATEGORIES)[number];
+export type Stat = (typeof STATS)[number];
+/** The training entries as the app sees them: research background (`evidence`) removed. */
+export type TrainingRule = Omit<RawRule, "evidence">;
+export type TrainingPlace = Omit<RawPlace, "evidence">;
+export type FitnessChallenge = Omit<RawChallenge, "evidence">;
+export interface Training {
+  /** In file order. */
+  rules: TrainingRule[];
+  places: TrainingPlace[];
+  challenges: FitnessChallenge[];
+}
 export type MissionKind = (typeof MISSION_KINDS)[number];
 export type Character = (typeof CHARACTERS)[number];
 
@@ -245,6 +305,7 @@ export interface CuratedData {
   items: Item[];
   /** In file order. */
   areas: Area[];
+  training: Training;
 }
 
 /** Parsed-but-unvalidated file contents, keyed the way the loader reads them. */
@@ -252,6 +313,7 @@ export interface CuratedRaw {
   missions: unknown;
   gates: unknown;
   areas: unknown;
+  training: unknown;
   /** Keyed by file name without extension (`items/<key>.yaml`). */
   itemFiles: Record<string, unknown>;
 }
@@ -299,6 +361,47 @@ function withoutAreaBackground(area: RawArea): Area {
   return out as Area;
 }
 
+function withoutTrainingBackground<T extends { evidence?: unknown }>(
+  entry: T,
+): Omit<T, "evidence"> {
+  const out: Partial<T> = { ...entry };
+  delete out.evidence;
+  return out as Omit<T, "evidence">;
+}
+
+/** One piece of training text the app can render, and the mission it can first show at. */
+export interface TrainingText {
+  where: string;
+  text: string;
+  visibleAfter: string;
+}
+
+/**
+ * The renderable text of every training entry, for the text rules: a rule's
+ * line, a place's name and fee, a challenge's title and requirement. Each shows
+ * no earlier than the entry's own visible_after_mission. Source titles and
+ * evidence are never rendered.
+ */
+export function trainingTexts(training: Training): TrainingText[] {
+  return [
+    ...training.rules.map((r) => ({
+      where: `training rule ${r.stat}`,
+      text: r.line,
+      visibleAfter: r.visible_after_mission,
+    })),
+    ...training.places.map((p) => ({
+      where: `training place ${p.id}`,
+      text: `${p.name} ${p.fee ?? ""}`,
+      visibleAfter: p.visible_after_mission,
+    })),
+    ...training.challenges.map((c) => ({
+      where: `training challenge ${c.id}`,
+      text: `${c.title} ${c.requirement}`,
+      visibleAfter: c.visible_after_mission,
+    })),
+  ];
+}
+
 function duplicates(values: string[]): string[] {
   return [...new Set(values.filter((v, i) => values.indexOf(v) !== i))];
 }
@@ -322,6 +425,10 @@ export function parseCurated(raw: CuratedRaw): CuratedData {
   if (!areasFile.success) {
     issues.push(...schemaIssues("areas.yaml", areasFile.error));
   }
+  const trainingFile = trainingFileSchema.safeParse(raw.training);
+  if (!trainingFile.success) {
+    issues.push(...schemaIssues("training.yaml", trainingFile.error));
+  }
   const itemFiles: [string, RawItem[]][] = [];
   for (const [name, content] of Object.entries(raw.itemFiles).sort(([a], [b]) =>
     a.localeCompare(b),
@@ -335,6 +442,7 @@ export function parseCurated(raw: CuratedRaw): CuratedData {
     !missionsFile.success ||
     !gatesFile.success ||
     !areasFile.success ||
+    !trainingFile.success ||
     issues.length > 0
   ) {
     throw new CuratedValidationError(issues);
@@ -347,6 +455,11 @@ export function parseCurated(raw: CuratedRaw): CuratedData {
   const gates = gatesFile.data.gates;
   const areas = areasFile.data.areas.map(withoutAreaBackground);
   const items = itemFiles.flatMap(([, list]) => list.map(withoutBackground));
+  const training: Training = {
+    rules: trainingFile.data.rules.map(withoutTrainingBackground),
+    places: trainingFile.data.places.map(withoutTrainingBackground),
+    challenges: trainingFile.data.challenges.map(withoutTrainingBackground),
+  };
 
   const chapterIndex = new Map(chapters.map((c, i) => [c.slug, i]));
   const missionOrder = new Map(missions.map((m, i) => [m.slug, i + 1]));
@@ -375,6 +488,29 @@ export function parseCurated(raw: CuratedRaw): CuratedData {
   for (const item of items) {
     if (missionSlugs.has(item.id)) {
       issues.push(`items: item id "${item.id}" is also a mission slug`);
+    }
+  }
+
+  for (const d of duplicates(training.rules.map((r) => r.stat))) {
+    issues.push(`training.yaml: duplicate rule for stat "${d}"`);
+  }
+  for (const d of duplicates(training.places.map((p) => p.id))) {
+    issues.push(`training.yaml: duplicate place id "${d}"`);
+  }
+  for (const d of duplicates(training.challenges.map((c) => c.id))) {
+    issues.push(`training.yaml: duplicate challenge id "${d}"`);
+  }
+  // A challenge tick is stored in item_checks under the challenge id, the same
+  // key space as item ids and optional mission slugs. Places are never ticked.
+  const itemIds = new Set(items.map((i) => i.id));
+  for (const c of training.challenges) {
+    if (itemIds.has(c.id)) {
+      issues.push(`training.yaml: challenge id "${c.id}" is also an item id`);
+    }
+    if (missionSlugs.has(c.id)) {
+      issues.push(
+        `training.yaml: challenge id "${c.id}" is also a mission slug`,
+      );
     }
   }
 
@@ -624,6 +760,58 @@ export function parseCurated(raw: CuratedRaw): CuratedData {
     }
   }
 
+  const trainingEntries: [string, RawRule | RawPlace | RawChallenge][] = [
+    ...training.rules.map((r): [string, RawRule] => [`rule "${r.stat}"`, r]),
+    ...training.places.map((p): [string, RawPlace] => [`place "${p.id}"`, p]),
+    ...training.challenges.map((c): [string, RawChallenge] => [
+      `challenge "${c.id}"`,
+      c,
+    ]),
+  ];
+  for (const [label, entry] of trainingEntries) {
+    const where = `training.yaml: ${label}`;
+    const visible = missionOrder.get(entry.visible_after_mission);
+    if (visible === undefined) {
+      issues.push(
+        `${where} has unknown visible_after_mission "${entry.visible_after_mission}"`,
+      );
+    }
+    if (entry.area !== undefined) {
+      const areaVisible = areaOrder.get(entry.area);
+      if (!areaBySlug.has(entry.area)) {
+        issues.push(`${where} has unknown area "${entry.area}"`);
+      } else if (
+        visible !== undefined &&
+        areaVisible !== undefined &&
+        areaVisible > visible
+      ) {
+        issues.push(
+          `${where} has area "${entry.area}" which becomes visible after the entry (area visible_after_mission > entry visible_after_mission)`,
+        );
+      }
+    }
+  }
+  for (const place of training.places) {
+    const where = `training.yaml: place "${place.id}"`;
+    for (const d of duplicates(place.stats)) {
+      issues.push(`${where} lists stat "${d}" twice`);
+    }
+    if (place.lost_at_mission === undefined) continue;
+    const lost = missionOrder.get(place.lost_at_mission);
+    if (lost === undefined) {
+      issues.push(
+        `${where} has unknown lost_at_mission "${place.lost_at_mission}"`,
+      );
+      continue;
+    }
+    const visible = missionOrder.get(place.visible_after_mission);
+    if (visible !== undefined && lost < visible) {
+      issues.push(
+        `${where} is lost before it becomes visible (lost_at_mission < visible_after_mission)`,
+      );
+    }
+  }
+
   if (issues.length > 0) throw new CuratedValidationError(issues);
 
   const chapterOrders = new Map<string, number>();
@@ -673,5 +861,6 @@ export function parseCurated(raw: CuratedRaw): CuratedData {
       .sort((a, b) => a.order - b.order),
     items,
     areas,
+    training,
   };
 }

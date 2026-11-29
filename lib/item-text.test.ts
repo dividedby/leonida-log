@@ -55,6 +55,32 @@ describe("itemTitleLeaks", () => {
       edit: (r) => (r.gates.gates[1].lost = ["Item b, if you skipped it"]),
       leak: 'gate m7 lost "Item b, if you skipped it" names item b',
     },
+    {
+      name: "training rule line",
+      edit: (r) => (r.training.rules[0].line = "Like Item d, but easier."),
+      leak: "training rule Strength names item d",
+    },
+    {
+      name: "training place name",
+      edit: (r) => (r.training.places[0].name = "Gym next to Item e"),
+      leak: "training place p1 names item e",
+    },
+    {
+      name: "training place fee",
+      edit: (r) => (r.training.places[0].fee = "Pay for Item d"),
+      leak: "training place p1 names item d",
+    },
+    {
+      name: "training challenge title",
+      edit: (r) => (r.training.challenges[0].title = "Item e run"),
+      leak: "training challenge ch1 names item e",
+    },
+    {
+      name: "training challenge requirement",
+      edit: (r) =>
+        (r.training.challenges[0].requirement = "Hold Item c in one day."),
+      leak: "training challenge ch1 names item c",
+    },
   ];
 
   it.each(leaking)("flags $name", ({ edit, leak }) => {
@@ -82,6 +108,11 @@ describe("itemTitleLeaks", () => {
     {
       name: "an optional opening once the item is visible",
       edit: (r: FixtureRaw) => (r.missions.missions[11].note = "See Item d."),
+    },
+    {
+      name: "a training place naming an item visible by then",
+      edit: (r: FixtureRaw) =>
+        (r.training.places[1].name = "Gym by Item d and Item c"),
     },
     {
       name: "a title only as part of a longer word",

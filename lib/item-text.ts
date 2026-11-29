@@ -1,4 +1,4 @@
-import { normalizeAreaName, type CuratedData } from "./curated";
+import { normalizeAreaName, trainingTexts, type CuratedData } from "./curated";
 
 /**
  * The item title text rule (ADR 0002), used by the curated data tests: curated
@@ -24,7 +24,9 @@ function namesTitle(text: string, title: string): boolean {
  *  - item title/how_to/location: its visible_after_mission,
  *  - optional mission title/note: its opens_after anchor,
  *  - chapter name: the chapter's first mission,
- *  - main mission title and gate `lost` entry: the first mission.
+ *  - main mission title and gate `lost` entry: the first mission,
+ *  - training rule line, place name and fee, challenge title and requirement:
+ *    the entry's visible_after_mission (ADR 0012).
  * An item naming itself (same order) is fine.
  */
 export function itemTitleLeaks(data: CuratedData): string[] {
@@ -63,6 +65,9 @@ export function itemTitleLeaks(data: CuratedData): string[] {
     for (const entry of gate.lost) {
       check(`gate ${gate.mission} lost "${entry}"`, entry, FIRST_MISSION_ORDER);
     }
+  }
+  for (const t of trainingTexts(data.training)) {
+    check(t.where, t.text, orderOf(t.visibleAfter));
   }
   return leaks;
 }
