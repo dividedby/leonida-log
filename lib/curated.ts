@@ -444,7 +444,7 @@ function withoutAreaBackground(area: RawArea): Area {
   return out as Area;
 }
 
-function withoutTrainingBackground<T extends { evidence?: unknown }>(
+function withoutEvidence<T extends { evidence?: unknown }>(
   entry: T,
 ): Omit<T, "evidence"> {
   const out: Partial<T> = { ...entry };
@@ -612,15 +612,14 @@ export function parseCurated(raw: CuratedRaw): CuratedData {
   const areas = areasFile.data.areas.map(withoutAreaBackground);
   const items = itemFiles.flatMap(([, list]) => list.map(withoutBackground));
   const training: Training = {
-    rules: trainingFile.data.rules.map(withoutTrainingBackground),
-    places: trainingFile.data.places.map(withoutTrainingBackground),
-    challenges: trainingFile.data.challenges.map(withoutTrainingBackground),
+    rules: trainingFile.data.rules.map(withoutEvidence),
+    places: trainingFile.data.places.map(withoutEvidence),
+    challenges: trainingFile.data.challenges.map(withoutEvidence),
   };
   const rawTrophies = trophiesFile.data.trophies;
-  const trophies: Trophy[] = rawTrophies.map(withoutTrainingBackground);
-  const collectibles: CollectibleSet[] = collectiblesFile.data.sets.map(
-    withoutTrainingBackground,
-  );
+  const trophies: Trophy[] = rawTrophies.map(withoutEvidence);
+  const collectibles: CollectibleSet[] =
+    collectiblesFile.data.sets.map(withoutEvidence);
 
   const chapterIndex = new Map(chapters.map((c, i) => [c.slug, i]));
   const missionOrder = new Map(missions.map((m, i) => [m.slug, i + 1]));
