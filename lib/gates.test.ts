@@ -10,6 +10,7 @@ import {
   isAreaVisible,
   isTickable,
   isTrainingVisible,
+  isTrophyVisible,
   isVisible,
   lockedSummary,
   missionTitle,
@@ -19,6 +20,7 @@ import {
   pickerChapters,
   safeToLeave,
   trainingLocked,
+  trophiesLocked,
 } from "./gates";
 import { parseCurated } from "./curated";
 import { fixtureData, fixtureRaw } from "./test-fixtures/curated";
@@ -74,6 +76,12 @@ describe("isTickable", () => {
     { id: "ch2", current: "m6", expected: true },
     // a place or a rule is never ticked
     { id: "p1", current: "m8", expected: false },
+    // trophy tr1 opens m1, tr2 m3, tr3 m5
+    { id: "tr1", current: "m1", expected: true },
+    { id: "tr2", current: "m2", expected: false },
+    { id: "tr2", current: "m3", expected: true },
+    { id: "tr3", current: "m4", expected: false },
+    { id: "tr3", current: "m8", expected: true },
   ])("$id at $current -> $expected", ({ id, current, expected }) => {
     expect(isTickable(data, id, current)).toBe(expected);
   });
@@ -85,6 +93,41 @@ describe("isTickable", () => {
     ch1.area = "d1";
     expect(isTickable(placed, "ch1", "m5")).toBe(false);
     expect(isTickable(placed, "ch1", "m6")).toBe(true);
+  });
+});
+
+describe("isTrophyVisible and trophiesLocked", () => {
+  const trophy = (id: string) => {
+    const found = data.trophies.find((t) => t.id === id);
+    if (!found) throw new Error(`no fixture trophy ${id}`);
+    return found;
+  };
+
+  it.each([
+    { id: "tr2", current: "m2", expected: false },
+    { id: "tr2", current: "m3", expected: true },
+    { id: "tr2", current: "m8", expected: true },
+  ])("$id at $current -> $expected", ({ id, current, expected }) => {
+    expect(isTrophyVisible(data, trophy(id), current)).toBe(expected);
+  });
+
+  it.each([
+    // tr2 opens m3, tr3 m5, tr4 m7
+    { current: "m1", count: 3, unlockMission: "m3" },
+    { current: "m3", count: 2, unlockMission: "m5" },
+    { current: "m8", count: 0, unlockMission: null },
+  ])(
+    "counts the hidden trophies at $current",
+    ({ current, count, unlockMission }) => {
+      expect(trophiesLocked(data, data.trophies, current)).toEqual({
+        count,
+        unlockMission,
+      });
+    },
+  );
+
+  it("throws on an optional current mission", () => {
+    expect(() => isTrophyVisible(data, trophy("tr1"), "o1")).toThrow(/o1/);
   });
 });
 
