@@ -764,6 +764,9 @@ trophies:
       - url: https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/
         title: "PowerPyx: GTA 6 trophy guide and roadmap"
         accessed: 2026-11-29
+      - url: https://vifieldguide.com/trophies/
+        title: "VI Field Guide: trophies"
+        accessed: 2026-11-29
   - id: capital-offense
     name: Capital Offense
     grade: Bronze
@@ -823,7 +826,7 @@ trophies:
     name: Ten Pin
     grade: Bronze
     kind: activity
-    requirement: While riding, send ten pedestrians flying with kicks inside a minute.
+    requirement: On a bike, send ten pedestrians flying with kicks inside a minute.
     visible_after_mission: prologue
     links: []
     evidence:
