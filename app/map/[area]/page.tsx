@@ -31,7 +31,9 @@ export default async function AreaScreen({
     repo.checkedItemIds(),
     area,
   );
-  if (sheet === null) notFound();
+  // County and district sheets render in plan v3 step 5; until then their
+  // slugs stay the same generic 404 as a hidden area.
+  if (sheet === null || sheet.kind !== "region") notFound();
 
   return (
     <div className={styles.frame}>

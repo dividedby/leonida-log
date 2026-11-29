@@ -251,6 +251,28 @@ export function areaTag(
   return { slug: area.slug, name: area.name };
 }
 
+/**
+ * An area and its ancestors, finest first (district, region, county), or
+ * undefined when any level is unknown or not yet visible, so a path never
+ * names a hidden level.
+ */
+export function areaPath(
+  data: CuratedData,
+  current: string,
+  slug: string,
+): AreaTag[] | undefined {
+  const path: AreaTag[] = [];
+  let next: string | undefined = slug;
+  while (next !== undefined) {
+    const at: string = next;
+    const tag = areaTag(data, current, at);
+    if (!tag) return undefined;
+    path.push(tag);
+    next = data.areas.find((a) => a.slug === at)?.parent;
+  }
+  return path;
+}
+
 export interface PickerChapter {
   slug: string;
   order: number;
