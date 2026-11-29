@@ -1,7 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Anton, Work_Sans } from "next/font/google";
 import { OfflineBanner } from "@/components/OfflineBanner/OfflineBanner";
-import { ReloadOnReconnect } from "@/components/OfflineBanner/ReloadOnReconnect";
+import { ReloadOnReconnect } from "@/components/ReloadOnReconnect/ReloadOnReconnect";
 import { themeAttribute } from "@/lib/settings";
 import { gateStamp } from "@/lib/offline/stamp-server";
 import { requestProgress } from "@/lib/server/request";

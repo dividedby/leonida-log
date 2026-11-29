@@ -25,7 +25,7 @@ const { gateStamp } = await import("@/lib/offline/stamp-server");
 const { OfflineBanner } =
   await import("@/components/OfflineBanner/OfflineBanner");
 const { ReloadOnReconnect } =
-  await import("@/components/OfflineBanner/ReloadOnReconnect");
+  await import("@/components/ReloadOnReconnect/ReloadOnReconnect");
 
 const render = () => renderToStaticMarkup(RootLayout({ children: null }));
 

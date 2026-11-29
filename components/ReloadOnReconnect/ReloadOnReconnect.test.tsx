@@ -9,7 +9,8 @@ vi.mock("react", async (importOriginal) => ({
 }));
 
 const { OfflinePreview } = await import("@/lib/offline/store");
-const { OfflineBanner } = await import("./OfflineBanner");
+const { OfflineBanner } =
+  await import("@/components/OfflineBanner/OfflineBanner");
 const { ReloadOnReconnect } = await import("./ReloadOnReconnect");
 
 beforeEach(() => {

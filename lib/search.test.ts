@@ -341,5 +341,7 @@ describe("search is no oracle (ADR 0015)", () => {
         expect(leaks(data, checked)).toEqual([]);
       }
     },
+    // Sweeps every mission of the real data twice; about 5 s on CI.
+    30_000,
   );
 });
