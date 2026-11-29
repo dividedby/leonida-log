@@ -22,10 +22,10 @@ export default function MapScreen() {
       <PostcardHeader
         eyebrow={view.header.eyebrow}
         title={view.header.title}
-        subtitle="Tap an area to see what's there"
+        subtitle="Tap a region or a county"
       />
       <main className={styles.main}>
-        <Schematic regions={view.regions} />
+        <Schematic counties={view.counties} regions={view.regions} />
         {view.anywhere ? <SectionRows section={view.anywhere} /> : null}
       </main>
       <TabBar active="map" />

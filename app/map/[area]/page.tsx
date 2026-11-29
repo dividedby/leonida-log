@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
 import { CategoryHeader } from "@/components/CategoryHeader/CategoryHeader";
+import { DistrictMap } from "@/components/Schematic/DistrictMap";
 import { NavRow } from "@/components/NavRow/NavRow";
 import { PostcardHeader } from "@/components/PostcardHeader/PostcardHeader";
 import { TabBar } from "@/components/TabBar/TabBar";
@@ -63,6 +64,9 @@ export default async function AreaScreen({
         </Link>
         {sheet.kind === "county" ? (
           <LinkGroup title="Regions" links={sheet.regions} />
+        ) : null}
+        {sheet.kind === "region" && sheet.districtMap ? (
+          <DistrictMap name={sheet.header.name} shapes={sheet.districtMap} />
         ) : null}
         {sheet.kind === "region" ? (
           <LinkGroup title="Districts" links={sheet.districts} />

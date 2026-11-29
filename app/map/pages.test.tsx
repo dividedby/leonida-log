@@ -72,18 +72,38 @@ describe("/map", () => {
     );
   });
 
-  it("links a reached region and names no later one, at every mission", () => {
-    for (const mission of data.missions) {
-      state.current = mission.slug;
-      const markup = renderMap();
-      for (const area of data.areas) {
-        if (isAreaVisible(data, area, mission.slug)) continue;
-        for (const text of [area.name, ...(area.aliases ?? [])]) {
-          expect(markup, `${mission.slug}: ${text}`).not.toContain(text);
+  it.each([
+    ["the placed fixture", placed],
+    ["the tree fixture", tree],
+    ["the real data", real],
+  ])(
+    "names no later area on %s, at every mission",
+    { timeout: 60_000 },
+    (_, curated) => {
+      state.data = curated;
+      for (const mission of curated.missions) {
+        state.current = mission.slug;
+        const markup = renderMap();
+        for (const area of curated.areas) {
+          if (isAreaVisible(curated, area, mission.slug)) continue;
+          for (const text of [area.name, ...(area.aliases ?? [])]) {
+            expect(markup, `${mission.slug}: ${text}`).not.toContain(text);
+          }
+          expect(markup).not.toContain(`/map/${area.slug}`);
         }
-        expect(markup).not.toContain(`/map/${area.slug}`);
       }
+    },
+  );
+
+  it("links every reached county and region on the real data", () => {
+    state.data = real;
+    state.current = real.missions[0].slug;
+    const markup = renderMap();
+    for (const area of real.areas) {
+      if (area.kind === "district") continue;
+      expect(markup).toContain(`href="/map/${area.slug}"`);
     }
+    expect(markup).toContain("Tap a region or a county");
   });
 
   it("names no later mission and shows no locked count, at every mission", () => {
@@ -262,6 +282,29 @@ describe("/map/[area] on the tree fixture", () => {
     const unknown = await thrownDigest(() => renderArea("not-an-area"));
     expect(hidden).toMatch(/404/);
     expect(hidden).toBe(unknown);
+  });
+});
+
+describe("/map/[area] draws the Vice City district map", () => {
+  beforeEach(() => {
+    state.data = real;
+    state.current = real.missions[0].slug;
+  });
+
+  it("puts the map above the Districts group on Vice City's sheet", async () => {
+    const markup = await renderArea("vice-city");
+    const at = (text: string) => markup.indexOf(text);
+    expect(at('aria-label="Map of Vice City"')).toBeGreaterThan(-1);
+    expect(at('aria-label="Map of Vice City"')).toBeLessThan(at(">Districts<"));
+    for (const district of real.areas.filter((a) => a.parent === "vice-city")) {
+      expect(markup).toContain(`href="/map/${district.slug}"`);
+    }
+  });
+
+  it("draws no map on a region without a drawing, nor on a county or district", async () => {
+    for (const slug of ["port-gellhorn", "vice-dale-county", "stockyard"]) {
+      expect(await renderArea(slug), slug).not.toContain("Map of ");
+    }
   });
 });
 

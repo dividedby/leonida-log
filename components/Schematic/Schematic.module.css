@@ -8,13 +8,24 @@
   fill: color-mix(in srgb, var(--teal) 16%, var(--ground));
 }
 
+/* The sea inside Vice City's district map: the bay the districts face. */
+.water {
+  fill: color-mix(in srgb, var(--teal) 22%, var(--ground));
+}
+
+/* Land with no region on it. */
+.land {
+  fill: var(--land);
+  stroke: none;
+}
+
 .region {
   fill: var(--card);
   stroke: var(--pink);
   stroke-width: 1.6;
 }
 
-/* A region not yet reached: a plain shape, no text. */
+/* A region or district not yet reached: a plain shape, no text. */
 .unreached {
   fill: var(--rule);
   stroke: var(--ground);
@@ -29,6 +40,10 @@
   text-transform: uppercase;
 }
 
+.nameSmall {
+  font-size: 8.5px;
+}
+
 .badge {
   fill: var(--pink-fill);
 }
@@ -40,12 +55,44 @@
   font-weight: 700;
 }
 
+/* Dashed county borders: decoration over the land and regions. */
+.border {
+  fill: none;
+  stroke: var(--muted);
+  stroke-width: 1.1;
+  stroke-dasharray: 3 2.4;
+  stroke-linejoin: round;
+}
+
+/* A county's name on its land: small spaced caps, underlined. */
+.county {
+  fill: var(--muted);
+  font-family: var(--font-text), system-ui, sans-serif;
+  font-size: 6.4px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-decoration: underline;
+  text-transform: uppercase;
+}
+
+/* The tap target of a county label: invisible until focused. */
+.hit {
+  fill: transparent;
+  stroke: none;
+}
+
 /* The ring would sit on the viewBox edge; mark focus on the shape instead. */
-.link:focus-visible {
+.link:focus-visible,
+.countyLink:focus-visible {
   outline: none;
 }
 
 .link:focus-visible .region {
   stroke: var(--pink-text);
   stroke-width: 3.2;
+}
+
+.countyLink:focus-visible .hit {
+  stroke: var(--pink-text);
+  stroke-width: 1.6;
 }

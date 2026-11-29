@@ -120,9 +120,9 @@ export type AreaSheet =
   | (SheetBase & { kind: "district" });
 
 /**
- * The regions that have a district drawing. The Schematic's district drawing
- * (plan v3 step 5) must match this list and the districts' file order in
- * areas.yaml: one hand-made shape per district index.
+ * The regions that have a district drawing. `DistrictMap`
+ * (components/Schematic) must match this list and the districts' file order in
+ * areas.yaml: one hand-made shape per district index, pinned by its test.
  */
 export const DISTRICT_MAP_REGIONS: readonly string[] = ["vice-city"];
 
