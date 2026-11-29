@@ -72,7 +72,7 @@ areas:
     visible_after_mission: prologue
     evidence:
       basis: best-guess
-      note: gta.wiki only; no trailer sign or map evidence.
+      note: gta.wiki only; no road sign or map evidence. gta.wiki's trailer 1 caption mentions Leonard County Sheriff vehicles; the trailer itself isn't cited.
     sources:
       - url: https://gta.wiki/w/Leonard_County
         title: "gta.wiki: Leonard County"
@@ -304,7 +304,7 @@ areas:
     visible_after_mission: prologue
     evidence:
       basis: best-guess
-      note: Listed as a settlement of Lummox County on gta.wiki.
+      note: Listed under Lummox County's towns on gta.wiki.
     sources:
       - url: https://gta.wiki/w/Lummox_County
         title: "gta.wiki: Lummox County"
