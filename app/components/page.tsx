@@ -11,6 +11,7 @@ import { DistrictMap } from "@/components/Schematic/DistrictMap";
 import { Schematic } from "@/components/Schematic/Schematic";
 import { StatRing } from "@/components/StatRing/StatRing";
 import { StatStrip } from "@/components/StatStrip/StatStrip";
+import { StatRule } from "@/components/StatRule/StatRule";
 import { TabBar } from "@/components/TabBar/TabBar";
 import { TrainingPlaceRow } from "@/components/TrainingPlaceRow/TrainingPlaceRow";
 import { countdownLabel } from "@/lib/gates";
@@ -229,12 +230,10 @@ function Column({ theme }: { theme: "light" | "dark" }) {
 
       <Specimen name="Stats how-to">
         <CategoryHeader title="How stats rise" />
-        <p className={styles.rule}>
-          <b>Focus</b>{" "}
-          <span className={styles.ruleText}>
-            rises from range challenges. It never slips.
-          </span>
-        </p>
+        <StatRule
+          stat="Focus"
+          line="Focus rises from range challenges. It never slips."
+        />
         <CategoryHeader title="Where to train" count={1} />
         <TrainingPlaceRow
           name="Ajax Gym"

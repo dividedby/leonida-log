@@ -5,6 +5,7 @@ import { Chip } from "@/components/Chip/Chip";
 import { LockedRow } from "@/components/LockedRow/LockedRow";
 import { PostcardHeader } from "@/components/PostcardHeader/PostcardHeader";
 import { StatRing } from "@/components/StatRing/StatRing";
+import { StatRule } from "@/components/StatRule/StatRule";
 import { TabBar } from "@/components/TabBar/TabBar";
 import { TrainingPlaceRow } from "@/components/TrainingPlaceRow/TrainingPlaceRow";
 import type { LockedRow as LockedSummary } from "@/lib/gates";
@@ -104,15 +105,7 @@ export default function Stats() {
         <section aria-label="How stats rise">
           <CategoryHeader title="How stats rise" />
           {howTo.rules.rows.map((rule) => (
-            <p key={rule.stat} className={styles.rule}>
-              <b>{rule.stat}</b>{" "}
-              <span className={styles.ruleText}>
-                {/* A rule line opens with its stat's name: bold that word once. */}
-                {rule.line.startsWith(rule.stat)
-                  ? rule.line.slice(rule.stat.length).trimStart()
-                  : rule.line}
-              </span>
-            </p>
+            <StatRule key={rule.stat} stat={rule.stat} line={rule.line} />
           ))}
           <Locked locked={howTo.rules.locked} />
         </section>

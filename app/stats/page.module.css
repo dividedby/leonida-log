@@ -95,14 +95,3 @@
   background: var(--pink-fill);
   color: var(--on-pink);
 }
-
-/* A how-to rule: the stat in bold, then its line in muted text. */
-.rule {
-  margin: 0;
-  padding: 6px 0;
-  border-bottom: 1px solid var(--rule);
-}
-
-.ruleText {
-  color: var(--muted);
-}
