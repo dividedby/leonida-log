@@ -63,7 +63,7 @@ A merge to `main` deploys. `.github/workflows/deploy-vps.yml` re-runs typecheck,
 
 ## Data
 
-Curated data at its current best-evidence value (ADR 0008) lives in `data/curated/` and is committed: `missions.yaml` (chapters, the 92 main missions in story order, and optional missions with when they open and close), `gates.yaml` (points of no return), `areas.yaml` (the map's counties, regions and districts and when each becomes visible) and `items/<gate>.yaml` (checklist items, each with sources). It is validated on load and in tests, so an item without `visible_after_mission` fails the tests. Scrapers in `scrapers/` enrich a database that stays on the server; scraped text is never committed or shown raw.
+Curated data at its current best-evidence value (ADR 0008) lives in `data/curated/` and is committed: `missions.yaml` (chapters, the 92 main missions in story order, and optional missions with when they open and close), `gates.yaml` (points of no return), `areas.yaml` (the map's counties, regions and districts and when each becomes visible), `training.yaml` (the Stats how-to: three rules, the training places and the ten Fitness challenges, each place and challenge with sources; ADR 0012) and `items/<gate>.yaml` (checklist items, each with sources). It is validated on load and in tests, so an item, rule, place or challenge without `visible_after_mission` fails the tests. Scrapers in `scrapers/` enrich a database that stays on the server; scraped text is never committed or shown raw.
 
 ## Not affiliated
 

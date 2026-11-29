@@ -1,4 +1,9 @@
-import { normalizeAreaName, type Area, type CuratedData } from "./curated";
+import {
+  normalizeAreaName,
+  trainingTexts,
+  type Area,
+  type CuratedData,
+} from "./curated";
 
 /**
  * The area text rule (ADR 0010), used by the curated data tests: curated text
@@ -26,7 +31,9 @@ export function namesArea(text: string, area: Area): boolean {
  *  - chapter name: the chapter's first mission,
  *  - main mission title and gate `lost` entry: the first mission (a title can
  *    show as the unlock mission or next gate before it is reached, and the
- *    first gate shows from the start).
+ *    first gate shows from the start),
+ *  - training rule line, place name and fee, challenge title and requirement:
+ *    the entry's visible_after_mission (ADR 0012).
  */
 export function areaTextLeaks(data: CuratedData): string[] {
   const order = new Map(data.missions.map((m) => [m.slug, m.order]));
@@ -64,6 +71,9 @@ export function areaTextLeaks(data: CuratedData): string[] {
     for (const entry of gate.lost) {
       check(`gate ${gate.mission} lost "${entry}"`, entry, FIRST_MISSION_ORDER);
     }
+  }
+  for (const t of trainingTexts(data.training)) {
+    check(t.where, t.text, orderOf(t.visibleAfter));
   }
   return leaks;
 }

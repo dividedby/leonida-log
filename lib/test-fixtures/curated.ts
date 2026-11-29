@@ -8,6 +8,7 @@ export interface FixtureRaw {
   gates: { gates: Obj[] };
   areas: { areas: Obj[] };
   itemFiles: Record<string, { items: Obj[] }>;
+  training: { rules: Obj[]; places: Obj[]; challenges: Obj[] };
 }
 
 const source = {
@@ -71,6 +72,42 @@ function area(
   };
 }
 
+function rule(stat: string, visibleAfter: string, extra: Obj = {}): Obj {
+  return {
+    stat,
+    line: `How ${stat} rises.`,
+    visible_after_mission: visibleAfter,
+    ...extra,
+  };
+}
+
+function place(
+  id: string,
+  visibleAfter: string,
+  stats: string[],
+  extra: Obj = {},
+): Obj {
+  return {
+    id,
+    name: `Place ${id}`,
+    stats,
+    visible_after_mission: visibleAfter,
+    sources: [source],
+    ...extra,
+  };
+}
+
+function challenge(id: string, visibleAfter: string, extra: Obj = {}): Obj {
+  return {
+    id,
+    title: `Challenge ${id}`,
+    requirement: "Do it once.",
+    visible_after_mission: visibleAfter,
+    sources: [source],
+    ...extra,
+  };
+}
+
 /**
  * Valid raw curated input: 2 chapters, 8 main missions (m1-m4, m5-m8), gates
  * at m3 and m7, and 4 optionals listed after the mains: o1 (opens m1, closes
@@ -78,7 +115,10 @@ function area(
  * never closes). Areas: r1 "Region One" (region, visible m1, alias "the
  * Region"), r2 "Region Two" (region, m5), district d1 "District One" under r2
  * (m6), and county c1 "County One" (m1) last, parent of both regions; none is
- * placed on an item or optional. A fresh copy per call so tests can mutate it freely.
+ * placed on an item or optional. Training: one rule per stat (all m1), places
+ * p1 "Place p1" (Strength, m1, r1, fee "$100") and p2 (Strength and Cardio, m5,
+ * r2, lost at m7), challenges ch1 "Challenge ch1" (m1) and ch2 (m6, d1). A
+ * fresh copy per call so tests can mutate it freely.
  */
 export function fixtureRaw(): FixtureRaw {
   return {
@@ -133,6 +173,24 @@ export function fixtureRaw(): FixtureRaw {
       m7: {
         items: [item("d", "m7", "m5"), item("e", "m7", "m7")],
       },
+    },
+    training: {
+      rules: [
+        rule("Strength", "m1"),
+        rule("Cardio", "m1"),
+        rule("Focus", "m1"),
+      ],
+      places: [
+        place("p1", "m1", ["Strength"], { fee: "$100", area: "r1" }),
+        place("p2", "m5", ["Strength", "Cardio"], {
+          area: "r2",
+          lost_at_mission: "m7",
+        }),
+      ],
+      challenges: [
+        challenge("ch1", "m1"),
+        challenge("ch2", "m6", { area: "d1" }),
+      ],
     },
   };
 }
