@@ -207,7 +207,7 @@ items:
     title: Have $75,000 in BuckMe for Abe's law firm
     category: Money
     before_gate: sunset
-    # ADR 0008 latest plausible visibility: the earliest point the fee text can arrive is after Party Hard; in PowerPyx's order it also follows Heavy Lifting, and party-hard leaks nothing in either order.
+    # Visibility: the fee text arrives right after Party Hard (KeenGamer's order, ours) or after Heavy Lifting (PowerPyx's). ADR 0008's latest plausible point, heavy-lifting, is not used: in our order the unpaid fee blocks the story before Heavy Lifting, so the item would never show while it matters. party-hard leaks nothing in either order.
     visible_after_mission: party-hard
     verified: true
     evidence:
