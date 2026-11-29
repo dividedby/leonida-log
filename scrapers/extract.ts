@@ -5,6 +5,8 @@ import { sha256, toIso } from "./util";
 export interface ExtractOptions {
   /** Tried in order; the first with text wins. Falls back to main, article, body, then the whole document. */
   selectors?: string[];
+  /** CSS selectors removed before extraction: per-source chrome the generic STRIP and NOISE don't catch. */
+  drop?: string[];
 }
 
 const FALLBACK_SELECTORS = ["main", "article", "body"];
@@ -100,6 +102,9 @@ export function extractHtml(
     doc.querySelector("h1")?.text ?? doc.querySelector("title")?.text ?? "";
 
   doc.querySelectorAll(STRIP).forEach((n) => n.remove());
+  for (const selector of options.drop ?? []) {
+    doc.querySelectorAll(selector).forEach((n) => n.remove());
+  }
   doc.querySelectorAll("br").forEach((n) => n.replaceWith(" "));
 
   let root: HTMLElement = doc;
@@ -140,9 +145,10 @@ export function extractHtml(
   };
 }
 
-/** Builds a per-source extractor with its own selector list. */
+/** Builds a per-source extractor with its own selector list and optional drop list. */
 export function extractorFor(
   selectors: string[],
+  drop?: string[],
 ): (html: string, url: string) => Extract {
-  return (html, url) => extractHtml(html, url, { selectors });
+  return (html, url) => extractHtml(html, url, { selectors, drop });
 }

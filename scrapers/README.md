@@ -37,16 +37,17 @@ A `candidates` row holds the change kind, hints, content hash, a JSON diff summa
 
 ## Sources
 
-| id          | Method                   | Notes                                                                                                                                                                          |
-| ----------- | ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| `powerpyx`  | WP REST, category 258221 | Content comes with the listing, so no per-page fetch. `modified_after` from `--since`.                                                                                         |
-| `gtabase`   | sitemap index            | Index lastmod is regenerated daily, so every English child is read and per-URL lastmod compared.                                                                               |
-| `ign`       | sitemap                  | About 1,000 wiki URLs, 40 fetches per run. IGN's terms ban automated retrieval; the owner chose breadth (ADR 0007). Remove the module and purge its candidates if IGN objects. |
-| `keengamer` | RSS feed                 | Pages and `/rss` are behind a Cloudflare challenge the scrapers never try to pass, so no article page is fetched: see [KeenGamer feed](#keengamer-feed). Wayback is not used.  |
-| `game8jp`   | gzipped sitemap          | Redirects to an S3 host; its robots.txt answers 4xx, which counts as allow. Only `https://game8.jp/gta6/<digits>`. Pages carry JSON-LD `dateModified`.                         |
-| `gamewith`  | sitemap                  | Only `https://gamewith.jp/gta6/<digits>`.                                                                                                                                      |
-| `vandal`    | HTML index               | No lastmod: change detection by hash. The hub is tracked as a page; 20 chapters per run, least recently checked first. ISO-8859-1 decoded by Content-Type.                     |
-| `github`    | GitHub REST API          | Datamine files in public repos, watched by last-commit sha, plus a weekly repo search. Not a page source: see [GitHub](#github). Tier B in `docs/sources.md`.                  |
+| id             | Method                   | Notes                                                                                                                                                                                                                                            |
+| -------------- | ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `vifieldguide` | sitemap                  | Whole site (237 URLs, all GTA 6), no URL filter; 300 fetches per run covers it. Per-URL lastmod is date-only. Runs first. Tier A until proven otherwise, no feed: its Atom feed holds summaries only and is not used, so `--feed-only` skips it. |
+| `powerpyx`     | WP REST, category 258221 | Content comes with the listing, so no per-page fetch. `modified_after` from `--since`.                                                                                                                                                           |
+| `gtabase`      | sitemap index            | Index lastmod is regenerated daily, so every English child is read and per-URL lastmod compared.                                                                                                                                                 |
+| `ign`          | sitemap                  | About 1,000 wiki URLs, 40 fetches per run. IGN's terms ban automated retrieval; the owner chose breadth (ADR 0007). Remove the module and purge its candidates if IGN objects.                                                                   |
+| `keengamer`    | RSS feed                 | Pages and `/rss` are behind a Cloudflare challenge the scrapers never try to pass, so no article page is fetched: see [KeenGamer feed](#keengamer-feed). Wayback is not used.                                                                    |
+| `game8jp`      | gzipped sitemap          | Redirects to an S3 host; its robots.txt answers 4xx, which counts as allow. Only `https://game8.jp/gta6/<digits>`. Pages carry JSON-LD `dateModified`.                                                                                           |
+| `gamewith`     | sitemap                  | Only `https://gamewith.jp/gta6/<digits>`.                                                                                                                                                                                                        |
+| `vandal`       | HTML index               | No lastmod: change detection by hash. The hub is tracked as a page; 20 chapters per run, least recently checked first. ISO-8859-1 decoded by Content-Type.                                                                                       |
+| `github`       | GitHub REST API          | Datamine files in public repos, watched by last-commit sha, plus a weekly repo search. Not a page source: see [GitHub](#github). Tier B in `docs/sources.md`.                                                                                    |
 
 **Switching a source off:** set `enabled: false` in its module, or set `SCRAPERS_DISABLED=ign,keengamer` (comma list of ids) in the environment. `--source` picks among enabled sources only.
 
@@ -114,7 +115,7 @@ Exit 0 is a clean run. Any other status (1 bad setup, 2 a source's listing could
 
 ## Adding a source
 
-1. Create `sources/<id>.ts` exporting a `SourceModule` (`types.ts`): `id`, `name`, `enabled`, `hosts`, optional `minIntervalMs` and `maxPagesPerRun`, `method`, and `discover(ctx)` returning `PageRef[]`. Optional `fallback(ctx, pending)`: called once if the host is stopped mid-run, with the pages deferred by the stop; return replacement refs (e.g. Wayback captures with `fetchUrl`). Fetch only through `ctx.fetch` (the polite layer); throw if the listing can't be read. Add an `extract` built with `extractorFor([...selectors])` when the generic main-content pick isn't right.
+1. Create `sources/<id>.ts` exporting a `SourceModule` (`types.ts`): `id`, `name`, `enabled`, `hosts`, optional `minIntervalMs` and `maxPagesPerRun`, `method`, and `discover(ctx)` returning `PageRef[]`. Optional `fallback(ctx, pending)`: called once if the host is stopped mid-run, with the pages deferred by the stop; return replacement refs (e.g. Wayback captures with `fetchUrl`). Fetch only through `ctx.fetch` (the polite layer); throw if the listing can't be read. Add an `extract` built with `extractorFor([...selectors], [...drop])` when the generic main-content pick isn't right; `drop` lists selectors for chrome inside the content (a "Last updated" stamp, a rating widget) removed before hashing.
 2. Register it in `sources/index.ts` (rank order).
 3. Test `discover` against a hand-written fixture (`sources/sources.test.ts`). Fixtures are synthetic: never paste real guide text.
 4. Add it to the table above and to the changelog.
