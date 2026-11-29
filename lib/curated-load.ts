@@ -33,6 +33,7 @@ export function loadCurated(dir: string = CURATED_DIR): CuratedData {
     gates: readYaml(path.join(dir, "gates.yaml")),
     areas: readYaml(path.join(dir, "areas.yaml")),
     training: readYaml(path.join(dir, "training.yaml")),
+    trophies: readYaml(path.join(dir, "trophies.yaml")),
     itemFiles,
   });
 }

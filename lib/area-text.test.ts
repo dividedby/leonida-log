@@ -106,6 +106,17 @@ describe("areaTextLeaks", () => {
         (r.training.challenges[0].requirement = "Reach District One by bike."),
       leak: "training challenge ch1 names District One",
     },
+    {
+      name: "trophy name",
+      edit: (r) => (r.trophies.trophies[0].name = "Trophy near Region Two"),
+      leak: "trophy tr1 names Region Two",
+    },
+    {
+      name: "trophy requirement",
+      edit: (r) =>
+        (r.trophies.trophies[1].requirement = "Reach District One by bike."),
+      leak: "trophy tr2 names District One",
+    },
   ];
 
   it.each(leaking)("flags $name", ({ edit, leak }) => {
@@ -139,6 +150,11 @@ describe("areaTextLeaks", () => {
       name: "a training challenge visible once the area is",
       edit: (r: FixtureRaw) =>
         (r.training.challenges[1].requirement = "Reach District One."),
+    },
+    {
+      name: "a trophy visible once the area is",
+      edit: (r: FixtureRaw) =>
+        (r.trophies.trophies[3].requirement = "Reach District One."),
     },
   ])("allows $name", ({ edit }) => {
     const raw = fixtureRaw();
