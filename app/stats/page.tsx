@@ -3,6 +3,7 @@ import { CategoryHeader } from "@/components/CategoryHeader/CategoryHeader";
 import { ChecklistRow } from "@/components/ChecklistRow/ChecklistRow";
 import { Chip } from "@/components/Chip/Chip";
 import { LockedRow } from "@/components/LockedRow/LockedRow";
+import { GateStamp } from "@/components/GateStamp/GateStamp";
 import { PostcardHeader } from "@/components/PostcardHeader/PostcardHeader";
 import { StatRing } from "@/components/StatRing/StatRing";
 import { StatRule } from "@/components/StatRule/StatRule";
@@ -11,6 +12,7 @@ import { TrainingPlaceRow } from "@/components/TrainingPlaceRow/TrainingPlaceRow
 import type { LockedRow as LockedSummary } from "@/lib/gates";
 import { chipsFor } from "@/lib/home";
 import { getCurated, getRepository } from "@/lib/server/data";
+import { requestProgress } from "@/lib/server/request";
 import { MAX_STAT_LEVEL } from "@/lib/stat-level";
 import { statsHowTo, statsView } from "@/lib/stats";
 import { setItemChecked } from "../actions";
@@ -34,7 +36,7 @@ function Locked({ locked }: { locked: LockedSummary | null }) {
  */
 export default function Stats() {
   const repo = getRepository();
-  const { currentMission } = repo.getProgress();
+  const { currentMission } = requestProgress();
   if (currentMission === null) redirect("/onboarding");
 
   const cards = statsView(repo.getStatLevels());
@@ -42,6 +44,7 @@ export default function Stats() {
 
   return (
     <div className={styles.frame}>
+      <GateStamp />
       <PostcardHeader
         title="Stats"
         subtitle={`Max level is ${MAX_STAT_LEVEL}`}

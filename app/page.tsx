@@ -4,12 +4,14 @@ import { Chip } from "@/components/Chip/Chip";
 import { ChecklistRow } from "@/components/ChecklistRow/ChecklistRow";
 import { ExitSign } from "@/components/ExitSign/ExitSign";
 import { MarkDone } from "@/components/MarkDone/MarkDone";
+import { GateStamp } from "@/components/GateStamp/GateStamp";
 import { PostcardHeader } from "@/components/PostcardHeader/PostcardHeader";
 import { StatStrip } from "@/components/StatStrip/StatStrip";
 import { TabBar } from "@/components/TabBar/TabBar";
 import { doneControl } from "@/lib/done";
 import { homeView } from "@/lib/home";
 import { getCurated, getRepository } from "@/lib/server/data";
+import { requestProgress } from "@/lib/server/request";
 import { markMissionDone, setItemChecked } from "./actions";
 import styles from "./page.module.css";
 
@@ -18,7 +20,7 @@ export const dynamic = "force-dynamic";
 
 export default function Home() {
   const repo = getRepository();
-  const { currentMission } = repo.getProgress();
+  const { currentMission } = requestProgress();
   if (currentMission === null) redirect("/onboarding");
 
   const data = getCurated();
@@ -27,6 +29,7 @@ export default function Home() {
 
   return (
     <div className={styles.frame}>
+      <GateStamp />
       <PostcardHeader
         eyebrow={view.eyebrow}
         title={view.title}

@@ -1,9 +1,11 @@
 import Link from "next/link";
 import { redirect } from "next/navigation";
+import { GateStamp } from "@/components/GateStamp/GateStamp";
 import { PostcardHeader } from "@/components/PostcardHeader/PostcardHeader";
 import { TabBar } from "@/components/TabBar/TabBar";
 import { moreView } from "@/lib/more";
-import { getCurated, getRepository } from "@/lib/server/data";
+import { getCurated } from "@/lib/server/data";
+import { requestProgress } from "@/lib/server/request";
 import { setTheme } from "./actions";
 import styles from "./page.module.css";
 
@@ -11,14 +13,14 @@ import styles from "./page.module.css";
 export const dynamic = "force-dynamic";
 
 export default function More() {
-  const repo = getRepository();
-  const { currentMission, theme } = repo.getProgress();
+  const { currentMission, theme } = requestProgress();
   if (currentMission === null) redirect("/onboarding");
 
   const view = moreView(getCurated(), currentMission, theme);
 
   return (
     <div className={styles.frame}>
+      <GateStamp />
       <PostcardHeader title="More" />
       <main className={styles.main}>
         <section aria-labelledby="story-heading">

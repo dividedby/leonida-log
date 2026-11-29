@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { CategoryHeader } from "@/components/CategoryHeader/CategoryHeader";
 import { Chip } from "@/components/Chip/Chip";
 import { ExitSign } from "@/components/ExitSign/ExitSign";
+import { GateStamp } from "@/components/GateStamp/GateStamp";
 import { LockedRow } from "@/components/LockedRow/LockedRow";
 import { NavRow } from "@/components/NavRow/NavRow";
 import { PostcardHeader } from "@/components/PostcardHeader/PostcardHeader";
@@ -305,6 +306,7 @@ function Column({ theme }: { theme: "light" | "dark" }) {
 export default function ComponentsPage() {
   return (
     <main className={styles.page}>
+      <GateStamp />
       <h1 className={styles.heading}>Components</h1>
       <p className={styles.lede}>
         Every component at 375px, light on the left and dark on the right. Each

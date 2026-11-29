@@ -1,7 +1,8 @@
 import type { Metadata, Viewport } from "next";
 import { Anton, Work_Sans } from "next/font/google";
 import { themeAttribute } from "@/lib/settings";
-import { getRepository } from "@/lib/server/data";
+import { gateStamp } from "@/lib/offline/stamp-server";
+import { requestProgress } from "@/lib/server/request";
 import "./globals.css";
 
 const anton = Anton({
@@ -39,18 +40,19 @@ export const viewport: Viewport = {
   ],
 };
 
-// Reads the saved theme from the database per request; build has no DATABASE_PATH.
+// Reads the saved theme and gate stamp from the database per request; build has no DATABASE_PATH.
 export const dynamic = "force-dynamic";
 
 export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
-  const theme = getRepository().getProgress().theme;
+  const progress = requestProgress();
   return (
     <html
       lang="en"
       className={`${anton.variable} ${workSans.variable}`}
-      data-theme={themeAttribute(theme)}
+      data-theme={themeAttribute(progress.theme)}
+      data-gate-stamp={gateStamp(progress)}
     >
       <body>{children}</body>
     </html>
