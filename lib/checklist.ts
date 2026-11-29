@@ -6,6 +6,7 @@ import {
   type Source,
 } from "./curated";
 import {
+  areaPath,
   areaTag,
   boundGate,
   closesIn,
@@ -204,6 +205,8 @@ export type ItemDetail =
       location?: string;
       /** The item's area, only while that area is visible. */
       area?: AreaTag;
+      /** `area` and its ancestors, finest first up to the county; only while every level is visible. */
+      path?: AreaTag[];
       sources: { title: string; url: string }[];
       closes: Countdown;
     }
@@ -214,6 +217,8 @@ export type ItemDetail =
       character: Character;
       /** The optional mission's area, only while that area is visible. */
       area?: AreaTag;
+      /** `area` and its ancestors, finest first up to the county; only while every level is visible. */
+      path?: AreaTag[];
       sources: { title: string; url: string }[];
       closes: Countdown;
     };
@@ -278,10 +283,13 @@ export function itemDetail(
 
   const tagOf = (slug: string | undefined) =>
     slug === undefined ? undefined : areaTag(data, current, slug);
+  const pathOf = (slug: string | undefined) =>
+    slug === undefined ? undefined : areaPath(data, current, slug);
 
   const item = data.items.find((i) => i.id === id);
   if (item) {
     const area = tagOf(item.area);
+    const path = pathOf(item.area);
     return {
       kind: "item",
       title: item.title,
@@ -289,6 +297,7 @@ export function itemDetail(
       howTo: item.how_to,
       ...(item.location !== undefined && { location: item.location }),
       ...(area && { area }),
+      ...(path && { path }),
       sources: safeSources(data, current, item.before_gate, item.sources),
       closes: closesIn(data, current, item.lost_at_mission ?? "never"),
     };
@@ -296,12 +305,14 @@ export function itemDetail(
   const optional = data.optionalMissions.find((o) => o.slug === id);
   if (!optional) return null;
   const area = tagOf(optional.area);
+  const path = pathOf(optional.area);
   return {
     kind: "optional",
     title: optional.title,
     ...(optional.note !== undefined && { note: optional.note }),
     character: optional.character,
     ...(area && { area }),
+    ...(path && { path }),
     sources: safeSources(
       data,
       current,

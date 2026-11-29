@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import {
   areaName,
+  areaPath,
   areaTag,
   closesIn,
   countdownLabel,
@@ -19,6 +20,7 @@ import {
 } from "./gates";
 import { parseCurated } from "./curated";
 import { fixtureData, fixtureRaw } from "./test-fixtures/curated";
+import { treeData } from "./test-fixtures/tree";
 
 const data = fixtureData();
 
@@ -462,6 +464,63 @@ describe("areaTag", () => {
 
   it("throws on an unknown mission", () => {
     expect(() => areaTag(data, "nope", "r1")).toThrow(/nope/);
+  });
+});
+
+describe("areaPath", () => {
+  const tree = treeData();
+
+  it.each([
+    { current: "m1", slug: "c1", names: ["County One"] },
+    { current: "m1", slug: "r1", names: ["Region One", "County One"] },
+    {
+      current: "m1",
+      slug: "d2",
+      names: ["District Two", "Region One", "County One"],
+    },
+    { current: "m3", slug: "d3", names: ["Town Three", "County One"] },
+    {
+      current: "m6",
+      slug: "d1",
+      names: ["District One", "Region Two", "County One"],
+    },
+  ])("walks $slug from the finest area to its county at $current", (c) => {
+    const path = areaPath(tree, c.current, c.slug);
+    expect(path?.map((t) => t.name)).toEqual(c.names);
+    expect(path?.[0]).toEqual(areaTag(tree, c.current, c.slug));
+    for (const tag of path ?? [])
+      expect(Object.keys(tag).sort()).toEqual(["name", "slug"]);
+  });
+
+  it.each([
+    { name: "an unknown area", current: "m8", slug: "nope" },
+    { name: "an area not yet visible", current: "m4", slug: "r2" },
+    { name: "a district before it is visible", current: "m2", slug: "d3" },
+    {
+      name: "a district hidden until a later mission",
+      current: "m5",
+      slug: "d1",
+    },
+  ])("is undefined for $name", ({ current, slug }) => {
+    expect(areaPath(tree, current, slug)).toBeUndefined();
+  });
+
+  it("is undefined when a level in the middle is hidden, though the finest is visible", () => {
+    const broken = structuredClone(tree);
+    broken.areas.find((a) => a.slug === "r1")!.visible_after_mission = "m3";
+    expect(areaTag(broken, "m1", "d2")).toBeDefined();
+    expect(areaPath(broken, "m1", "d2")).toBeUndefined();
+    expect(areaPath(broken, "m3", "d2")).toHaveLength(3);
+  });
+
+  it("is undefined when the county is hidden, though the rest is visible", () => {
+    const broken = structuredClone(tree);
+    broken.areas.find((a) => a.slug === "c1")!.visible_after_mission = "m2";
+    expect(areaPath(broken, "m1", "r1")).toBeUndefined();
+  });
+
+  it("throws on an unknown mission", () => {
+    expect(() => areaPath(tree, "nope", "r1")).toThrow(/nope/);
   });
 });
 

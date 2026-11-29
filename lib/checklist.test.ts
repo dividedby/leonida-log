@@ -5,6 +5,7 @@ import { loadCurated } from "./curated-load";
 import { nextGate } from "./gates";
 import { fixtureData, fixtureRaw } from "./test-fixtures/curated";
 import { placedData } from "./test-fixtures/placed";
+import { treeData } from "./test-fixtures/tree";
 
 const data = fixtureData();
 const real = loadCurated();
@@ -437,6 +438,62 @@ describe("itemDetail", () => {
       { id: "e", current: "m7", area: { slug: "d1", name: "District One" } },
     ])("tags $id with its visible area", ({ id, current, area }) => {
       expect(itemDetail(placed, id, current)?.area).toEqual(area);
+    });
+
+    describe("path", () => {
+      const tree = treeData();
+      const names = (id: string, current: string) =>
+        itemDetail(tree, id, current)?.path?.map((t) => t.name);
+
+      it.each([
+        {
+          id: "g",
+          current: "m1",
+          path: ["District Two", "Region One", "County One"],
+        },
+        { id: "a", current: "m1", path: ["Region One", "County One"] },
+        { id: "f", current: "m1", path: ["County One"] },
+        { id: "h", current: "m3", path: ["Town Three", "County One"] },
+        { id: "o2", current: "m1", path: ["County One"] },
+      ])("runs $id from its finest area up to its county", (c) => {
+        expect(names(c.id, c.current)).toEqual(c.path);
+        const detail = itemDetail(tree, c.id, c.current)!;
+        expect(detail.path?.[0]).toEqual(detail.area);
+      });
+
+      it("keeps area as the finest tag alone", () => {
+        expect(itemDetail(tree, "g", "m1")?.area).toEqual({
+          slug: "d2",
+          name: "District Two",
+        });
+      });
+
+      it("has no path for an unplaced entry", () => {
+        const detail = itemDetail(tree, "o3", "m2");
+        expect(detail).not.toBeNull();
+        expect("path" in detail!).toBe(false);
+      });
+
+      it("has no path, and no area, while the finest area is hidden", () => {
+        const hidden = structuredClone(tree);
+        hidden.areas.find((a) => a.slug === "d2")!.visible_after_mission = "m4";
+        const detail = itemDetail(hidden, "g", "m1")!;
+        expect("area" in detail).toBe(false);
+        expect("path" in detail).toBe(false);
+      });
+
+      it("never carries a hidden level, even when only the middle is hidden", () => {
+        const hidden = structuredClone(tree);
+        hidden.areas.find((a) => a.slug === "r1")!.visible_after_mission = "m3";
+        const json = JSON.stringify(itemDetail(hidden, "g", "m1"));
+        expect(json).not.toContain("Region One");
+        expect("path" in itemDetail(hidden, "g", "m1")!).toBe(false);
+        expect(names("g", "m3")).toEqual([
+          "District Two",
+          "Region One",
+          "County One",
+        ]);
+      });
     });
 
     it("leaves an unplaced entry untagged", () => {
