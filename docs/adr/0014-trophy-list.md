@@ -25,7 +25,7 @@ Three layouts were mocked in the design reference (v10, section "Trophy list"):
 - **Sections:** a fixed order: Story, Side jobs, Activities and challenges, Collect and complete. The Platinum is in Collect and complete.
 - **Data:** a new curated file `data/curated/trophies.yaml` with one entry per trophy: `id`, `name`, `grade` (Platinum, Gold, Silver or Bronze), `kind` (`story`, `side`, `activity` or `collect`, which are the sections), `requirement` in our own words (the near-copy rule from #75 applies), `visible_after_mission`, `links`, `sources` with access dates and optional `evidence` (background only, never rendered, ADR 0008). `links` lists item and optional-mission ids, resolved by validation. A trophy is not an item: items belong to a gate's checklist, and a trophy is a whole-game goal with no gate. Curated data only (ADR 0003).
 - **Gating (extends ADR 0002):** a trophy's name and requirement show once its `visible_after_mission` is reached.
-  - A story trophy's gate is the mission that awards it. A chapter trophy pops when its chapter ends, so the gate is that chapter's last mission.
+  - A story trophy's gate is the mission that awards it. A chapter trophy pops when its chapter ends but is named after the next chapter, so its gate is the first main mission of the chapter it names (the latest plausible visibility, ADR 0008): Paradise Lost after `whats-in-the-bag`, Tits Ass Drug Money after `welcome-to-vice-city`, Vice City, Baby! after `ocean-beach`, Top of the World, Ma after `bird-in-the-hand`. Its name then shows no earlier than the chapter title.
   - A strand trophy's gate is the main mission that opens the strand, never the optional mission that awards it.
   - A trophy the game hides that isn't tied to the story is gated where it first becomes earnable, the latest plausible mission (ADR 0008).
   - A trophy the game shows from the start is gated at the prologue, unless its text names something later.
@@ -48,7 +48,7 @@ Three layouts were mocked in the design reference (v10, section "Trophy list"):
 ## Consequences
 
 - One more curated file to research and keep current. Several gates rest on one source or a best guess (the first-earnable mission of some side and activity trophies); under ADR 0008 they take the latest plausible mission, so the cost of being wrong is a row that appears late, not a spoiler.
-- The four chapter trophies are named after the next chapter's title. The chapter-name text rule applies to them, and the data step resolves any clash at the chapter's last mission before the file merges.
+- The four chapter trophies are named after the next chapter's title, so they show from that chapter's first mission, one mission after they pop. A player who has just finished a chapter sees its trophy once they start the next one.
 - Trophy ticks share a key space with items, optional missions and challenges, so every new id is checked against the other three lists.
 - "Earned" can disagree with the game if the player forgets a tick. The app never overrides it and never ticks it for them.
 - The source split on Challenging Tank and the best-guess gates are recorded in `evidence`; the app shows no confidence labels.
