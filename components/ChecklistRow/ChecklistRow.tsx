@@ -13,6 +13,8 @@ import styles from "./ChecklistRow.module.css";
  *
  * `tag` is the row's area name, shown inline after the label text as plain
  * muted text (not a chip), so it joins the checkbox's accessible name.
+ * `chips` sit on their own line under the title and its tag, so a long title
+ * keeps the row's full width.
  *
  * With `href` the row gets a details link beside the label, not inside it: a
  * link in the label would toggle the box.
@@ -80,16 +82,20 @@ export function ChecklistRow({
             />
             <span className={styles.box} aria-hidden="true" />
           </span>
-          <span className={styles.label}>
-            {label}
-            {tag ? (
-              <span className={styles.tag}>
-                {" "}
-                <span aria-hidden="true">·</span> {tag}
-              </span>
-            ) : null}
+          <span className={styles.body}>
+            <span className={styles.label}>
+              {label}
+              {tag ? (
+                <span className={styles.tag}>
+                  {" "}
+                  <span className={styles.tagText}>
+                    <span aria-hidden="true">·</span> {tag}
+                  </span>
+                </span>
+              ) : null}
+            </span>
+            {chips ? <span className={styles.chips}>{chips}</span> : null}
           </span>
-          {chips ? <span className={styles.chips}>{chips}</span> : null}
         </label>
         {href ? (
           <Link
