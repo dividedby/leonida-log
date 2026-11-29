@@ -7,12 +7,13 @@ import { NavRow } from "@/components/NavRow/NavRow";
 import { PostcardHeader } from "@/components/PostcardHeader/PostcardHeader";
 import { PrimaryButton } from "@/components/PrimaryButton/PrimaryButton";
 import { ProgressBar } from "@/components/ProgressBar/ProgressBar";
+import { DistrictMap } from "@/components/Schematic/DistrictMap";
 import { Schematic } from "@/components/Schematic/Schematic";
 import { StatRing } from "@/components/StatRing/StatRing";
 import { StatStrip } from "@/components/StatStrip/StatStrip";
 import { TabBar } from "@/components/TabBar/TabBar";
 import { countdownLabel } from "@/lib/gates";
-import type { MapRegion } from "@/lib/map";
+import type { DistrictShape, MapCounty, MapRegion } from "@/lib/map";
 import { ChecklistDemo } from "./ChecklistDemo";
 import styles from "./page.module.css";
 
@@ -58,6 +59,57 @@ const SCHEMATIC_REGIONS: MapRegion[] = [
   { reached: false, index: 3 },
   { reached: false, index: 4 },
   { reached: false, index: 5 },
+];
+
+// All five counties are reached from the prologue; none has a badge.
+const SCHEMATIC_COUNTIES: MapCounty[] = [
+  { name: "Kelly County", href: "/map/kelly-county" },
+  { name: "Vice-Dale County", href: "/map/vice-dale-county" },
+  { name: "Mariana County", href: "/map/mariana-county" },
+  { name: "Lummox County", href: "/map/lummox-county" },
+  { name: "Leonard County", href: "/map/leonard-county" },
+];
+
+// Vice City's districts in areas.yaml order; Little Cuba is unreached.
+const DISTRICT_SHAPES: DistrictShape[] = [
+  { reached: true, index: 0, name: "Bayside", href: "/map/bayside", badge: 0 },
+  {
+    reached: true,
+    index: 1,
+    name: "La Perle",
+    href: "/map/la-perle",
+    badge: 2,
+  },
+  { reached: true, index: 2, name: "Salton", href: "/map/salton", badge: 1 },
+  {
+    reached: true,
+    index: 3,
+    name: "Stockyard",
+    href: "/map/stockyard",
+    badge: 3,
+  },
+  {
+    reached: true,
+    index: 4,
+    name: "Rockridge",
+    href: "/map/rockridge",
+    badge: 0,
+  },
+  { reached: false, index: 5 },
+  {
+    reached: true,
+    index: 6,
+    name: "Downtown Vice City",
+    href: "/map/downtown-vice-city",
+    badge: 4,
+  },
+  {
+    reached: true,
+    index: 7,
+    name: "Vice Beach",
+    href: "/map/vice-beach",
+    badge: 1,
+  },
 ];
 
 function Specimen({
@@ -170,7 +222,11 @@ function Column({ theme }: { theme: "light" | "dark" }) {
       </Specimen>
 
       <Specimen name="Schematic">
-        <Schematic regions={SCHEMATIC_REGIONS} />
+        <Schematic counties={SCHEMATIC_COUNTIES} regions={SCHEMATIC_REGIONS} />
+      </Specimen>
+
+      <Specimen name="DistrictMap">
+        <DistrictMap name="Vice City" shapes={DISTRICT_SHAPES} />
       </Specimen>
 
       <Specimen name="TabBar">

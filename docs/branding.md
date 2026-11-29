@@ -37,14 +37,15 @@ An original mark: a sunset disc over a Gulf-teal sea with a single palm, on suns
 
 The raw palette fails 4.5:1 for small text in light mode (white on `#e5336d` is 4.18, white on `#0f8b8d` 4.12, pink on the card 3.78, teal on the card 3.73). Light mode therefore adds darkened tokens, each the palette colour scaled toward black until the pair reaches 4.5:1. In dark mode they equal the palette. `app/globals.css` holds them; `app/globals.test.ts` fails if a pair drops below its threshold.
 
-| Token         | Light     | Dark      | Use                                                        |
-| ------------- | --------- | --------- | ---------------------------------------------------------- |
-| `--pink-text` | `#cf2e63` | `#ff5c8a` | Pink text on ground or card, focus ring                    |
-| `--pink-fill` | `#db3168` | `#ff5c8a` | Pink fill under small text: header band, button, chip      |
-| `--teal-text` | `#0d7c7e` | `#3cc7c2` | Teal text on ground, card or the exit badge                |
-| `--teal-fill` | `#0e8486` | `#3cc7c2` | Teal fill under small text: exit sign, Tip chip            |
-| `--on-pink`   | `#ffffff` | `#1c0f1a` | Text on `--pink-fill`                                      |
-| `--on-teal`   | `#ffffff` | `#1c0f1a` | Text on `--teal-fill`; also the exit badge fill and border |
+| Token         | Light     | Dark      | Use                                                                                       |
+| ------------- | --------- | --------- | ----------------------------------------------------------------------------------------- |
+| `--pink-text` | `#cf2e63` | `#ff5c8a` | Pink text on ground or card, focus ring                                                   |
+| `--pink-fill` | `#db3168` | `#ff5c8a` | Pink fill under small text: header band, button, chip                                     |
+| `--teal-text` | `#0d7c7e` | `#3cc7c2` | Teal text on ground, card or the exit badge                                               |
+| `--teal-fill` | `#0e8486` | `#3cc7c2` | Teal fill under small text: exit sign, Tip chip                                           |
+| `--on-pink`   | `#ffffff` | `#1c0f1a` | Text on `--pink-fill`                                                                     |
+| `--on-teal`   | `#ffffff` | `#1c0f1a` | Text on `--teal-fill`; also the exit badge fill and border                                |
+| `--land`      | `#fbe7ee` | `#241422` | Land on the Map with no region on it; county names sit on it in `--muted` (4.5:1, tested) |
 
 Raw `--pink`, `--orange` and `--teal` stay for decoration (sun, sea strip), the Anton title on the band and non-text shapes (ring, bar, checkbox: 3:1).
 

@@ -50,6 +50,7 @@ const TEXT_PAIRS = [
   ["--ink", "--card"],
   ["--muted", "--ground"],
   ["--muted", "--card"],
+  ["--muted", "--land"],
   ["--pink-text", "--ground"],
   ["--pink-text", "--card"],
   ["--teal-text", "--ground"],

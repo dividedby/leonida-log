@@ -2,19 +2,24 @@ import { renderToStaticMarkup } from "react-dom/server";
 import { describe, expect, it } from "vitest";
 import { loadCurated } from "@/lib/curated-load";
 import type { CuratedData } from "@/lib/curated";
-import { mapView, type MapRegion } from "@/lib/map";
+import { isAreaVisible } from "@/lib/gates";
+import { mapView, type MapCounty, type MapRegion } from "@/lib/map";
 import { placedData } from "@/lib/test-fixtures/placed";
-import { Schematic, SHAPE_SLUGS } from "./Schematic";
+import { treeData } from "@/lib/test-fixtures/tree";
+import { COUNTY_SLUGS, Schematic, SHAPE_SLUGS } from "./Schematic";
 
 const real = loadCurated();
 const placed = placedData();
+const tree = treeData();
 const none = new Set<string>();
 
 const regionsOf = (data: CuratedData) =>
   data.areas.filter((a) => a.kind === "region");
+const countiesOf = (data: CuratedData) =>
+  data.areas.filter((a) => a.kind === "county");
 
-const render = (regions: MapRegion[]) =>
-  renderToStaticMarkup(<Schematic regions={regions} />);
+const render = (regions: MapRegion[], counties: MapCounty[] = []) =>
+  renderToStaticMarkup(<Schematic counties={counties} regions={regions} />);
 
 /** Every region of `data` as reached, with a badge of `index`. */
 const allReached = (data: CuratedData): MapRegion[] =>
@@ -29,20 +34,27 @@ const allReached = (data: CuratedData): MapRegion[] =>
 const allUnreached = (data: CuratedData): MapRegion[] =>
   regionsOf(data).map((_, index) => ({ reached: false, index }));
 
+const allCounties = (data: CuratedData): MapCounty[] =>
+  countiesOf(data).map((a) => ({ name: a.name, href: `/map/${a.slug}` }));
+
 const count = (markup: string, needle: string) =>
   markup.split(needle).length - 1;
 
+const hrefs = (markup: string) =>
+  [...markup.matchAll(/<a [^>]*href="([^"]+)"/g)].map((m) => m[1]);
+
 describe("Schematic shapes", () => {
-  it("has one shape per region, in areas.yaml order", () => {
+  it("has one region shape per region, in areas.yaml order", () => {
     expect(SHAPE_SLUGS).toEqual(regionsOf(real).map((a) => a.slug));
+  });
+
+  it("has one county label per county, in areas.yaml order", () => {
+    expect(COUNTY_SLUGS).toEqual(countiesOf(real).map((a) => a.slug));
   });
 
   it("draws one link per reached region, in index order, to its sheet", () => {
     const markup = render(allReached(real));
-    const hrefs = [...markup.matchAll(/<a [^>]*href="([^"]+)"/g)].map(
-      (m) => m[1],
-    );
-    expect(hrefs).toEqual(regionsOf(real).map((a) => `/map/${a.slug}`));
+    expect(hrefs(markup)).toEqual(regionsOf(real).map((a) => `/map/${a.slug}`));
     for (const area of regionsOf(real)) expect(markup).toContain(area.name);
   });
 
@@ -66,6 +78,55 @@ describe("Schematic shapes", () => {
   });
 });
 
+describe("Schematic county labels", () => {
+  const counties = allCounties(real);
+  const markup = render(allReached(real), counties);
+
+  it("links each reached county, after the regions, to its sheet", () => {
+    expect(hrefs(markup)).toEqual([
+      ...regionsOf(real).map((a) => `/map/${a.slug}`),
+      ...countiesOf(real).map((a) => `/map/${a.slug}`),
+    ]);
+  });
+
+  it("writes the county name without the word County, and announces it whole", () => {
+    for (const county of counties) {
+      expect(markup).toContain(`aria-label="${county.name}"`);
+      expect(markup).toContain(`>${county.name.replace(" County", "")}</text>`);
+    }
+    expect(markup).not.toMatch(/>[^<]*County<\/text>/);
+  });
+
+  it("gives a county no badge", () => {
+    expect(count(markup, "<circle")).toBe(regionsOf(real).length - 1);
+  });
+
+  it("draws no label for a county that is not in the list", () => {
+    const [first, ...rest] = counties;
+    const without = render(allReached(real), rest);
+    expect(without).not.toContain(first.href);
+    expect(without).not.toContain(first.name);
+    expect(without).not.toContain(first.name.replace(" County", ""));
+    expect(hrefs(without)).toHaveLength(
+      regionsOf(real).length + counties.length - 1,
+    );
+  });
+
+  it("keeps a 44px tap target on every county label", () => {
+    // 270 viewBox units span 335px at 375px, so 44px is at least 35.5 units.
+    const links = markup.match(/<a [^>]*href="\/map\/[a-z-]+-county".*?<\/a>/g);
+    expect(links).toHaveLength(counties.length);
+    for (const link of links ?? []) {
+      const rect = /<rect [^>]*>/.exec(link)?.[0] ?? "";
+      const [w, h] = ["width", "height"].map((k) =>
+        Number(new RegExp(`${k}="([\\d.]+)"`).exec(rect)?.[1]),
+      );
+      expect(w, link).toBeGreaterThanOrEqual(36);
+      expect(h, link).toBeGreaterThanOrEqual(36);
+    }
+  });
+});
+
 describe("Schematic hides what is not reached", () => {
   const markup = render(allUnreached(real));
 
@@ -74,26 +135,35 @@ describe("Schematic hides what is not reached", () => {
     expect(count(markup, "<text")).toBe(0);
     expect(count(markup, "<circle")).toBe(0);
     expect(count(markup, "<title")).toBe(0);
-    expect(count(markup, 'aria-hidden="true"')).toBe(regionsOf(real).length);
+  });
+
+  it("marks each unreached region shape aria-hidden", () => {
+    const shapes = markup.match(/<path [^>]*unreached[^>]*>/g) ?? [];
+    expect(shapes).toHaveLength(regionsOf(real).length);
+    for (const shape of shapes) expect(shape).toContain('aria-hidden="true"');
   });
 
   it("carries no area name or slug", () => {
-    for (const area of regionsOf(real)) {
+    for (const area of [...regionsOf(real), ...countiesOf(real)]) {
       expect(markup).not.toContain(area.name);
       expect(markup).not.toContain(area.slug);
     }
   });
 });
 
-describe("Schematic on the fixture with later areas", () => {
-  it("names no later area at any mission, and keeps one shape per region", () => {
-    for (const mission of placed.missions) {
-      const regions = mapView(placed, mission.slug, none).regions;
-      const markup = render(regions);
-      expect(count(markup, "<path"), mission.slug).toBe(regions.length);
-      for (const region of regions) {
-        if (region.reached) continue;
-        const area = regionsOf(placed)[region.index];
+describe("Schematic on the fixtures with later areas", () => {
+  it.each([
+    ["the placed fixture", placed],
+    ["the tree fixture", tree],
+  ])("names no later area at any mission on %s", (_, data) => {
+    for (const mission of data.missions) {
+      const view = mapView(data, mission.slug, none);
+      const markup = render(view.regions, view.counties);
+      expect(count(markup, "unreached"), mission.slug).toBe(
+        view.regions.filter((r) => !r.reached).length,
+      );
+      for (const area of data.areas) {
+        if (isAreaVisible(data, area, mission.slug)) continue;
         for (const text of [area.name, area.slug, ...(area.aliases ?? [])]) {
           expect(markup, `${mission.slug}: ${text}`).not.toContain(text);
         }
