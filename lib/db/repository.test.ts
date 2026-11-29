@@ -115,6 +115,13 @@ describe("item checks", () => {
     expect(repo.toggleItem("ch1")).toBe(false);
   });
 
+  it("ticks a trophy's id", () => {
+    const { repo } = setup();
+    expect(repo.toggleItem("tr1")).toBe(true);
+    expect(repo.checkedItemIds()).toEqual(new Set(["tr1"]));
+    expect(repo.toggleItem("tr1")).toBe(false);
+  });
+
   it("rejects an unknown item without writing", () => {
     const { repo } = setup();
     expect(() => repo.toggleItem("nope")).toThrow(UnknownRefError);
@@ -148,6 +155,14 @@ describe("setItemChecked", () => {
     const { repo } = setup();
     repo.setItemChecked("o1", true);
     expect(repo.checkedItemIds()).toEqual(new Set(["o1"]));
+  });
+
+  it("ticks a trophy's id", () => {
+    const { repo } = setup();
+    repo.setItemChecked("tr4", true);
+    expect(repo.checkedItemIds()).toEqual(new Set(["tr4"]));
+    repo.setItemChecked("tr4", false);
+    expect(repo.checkedItemIds().size).toBe(0);
   });
 
   it("ticks a Fitness challenge's id", () => {

@@ -25,6 +25,9 @@ export async function setItemChecked(formData: FormData): Promise<void> {
   revalidatePath("/");
   revalidatePath("/checklist");
   revalidatePath("/stats");
+  // A trophy's tick, and the linked rows on its detail page.
+  revalidatePath("/more/trophies");
+  revalidatePath("/more/trophies/[id]", "page");
   // The map's badges and every area sheet count the same rows.
   revalidatePath("/map", "layout");
 }

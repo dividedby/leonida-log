@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { redirect } from "next/navigation";
 import { GateStamp } from "@/components/GateStamp/GateStamp";
+import { NavRow } from "@/components/NavRow/NavRow";
 import { PostcardHeader } from "@/components/PostcardHeader/PostcardHeader";
 import { TabBar } from "@/components/TabBar/TabBar";
 import { moreView } from "@/lib/more";
@@ -36,6 +37,8 @@ export default function More() {
             Change story position
           </Link>
         </section>
+        {/* No count: earned or total trophies could reveal the 55 early (ADR 0014). */}
+        <NavRow href="/more/trophies" name="Trophies" badge={0} />
         {view.research.map((section) => (
           <section key={section.title} className={styles.row}>
             <h2 className={styles.heading}>{section.title}</h2>

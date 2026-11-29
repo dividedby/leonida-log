@@ -18,6 +18,7 @@ import { TrainingPlaceRow } from "@/components/TrainingPlaceRow/TrainingPlaceRow
 import { countdownLabel } from "@/lib/gates";
 import type { DistrictShape, MapCounty, MapRegion } from "@/lib/map";
 import { ChecklistDemo } from "./ChecklistDemo";
+import { TrophyDemo } from "./TrophyDemo";
 import styles from "./page.module.css";
 
 export const metadata: Metadata = {
@@ -258,6 +259,84 @@ function Column({ theme }: { theme: "light" | "dark" }) {
           ]}
         />
         <LockedRow count={2} unlockMission="Welcome to Vice City" />
+      </Specimen>
+
+      <Specimen name="TrophyRow">
+        <TrophyDemo
+          rows={[
+            {
+              id: `${theme}-trophy-earned`,
+              name: "Just Like Paradise",
+              grade: "Bronze",
+              requirement: "Play through the second story mission.",
+              checked: true,
+              linked: null,
+              href: null,
+            },
+            {
+              id: `${theme}-trophy-linked`,
+              name: "Don't Touch My Deck",
+              grade: "Silver",
+              requirement: "Complete the card sets.",
+              checked: false,
+              linked: { done: 1, total: 2 },
+              href: "/more/trophies/dont-touch-my-deck",
+            },
+            {
+              id: `${theme}-trophy-plain`,
+              name: "Positive Mental Attitude",
+              grade: "Bronze",
+              requirement: "Meditate at every spot on the map.",
+              checked: false,
+              linked: null,
+              href: null,
+            },
+          ]}
+        />
+      </Specimen>
+
+      <Specimen name="Trophies">
+        <CategoryHeader title="Side jobs" done={0} total={2} />
+        <TrophyDemo
+          rows={[
+            {
+              id: `${theme}-side-bowling`,
+              name: "Let's Go Bowling",
+              grade: "Bronze",
+              requirement: "Take every valuable from the Kingpin job.",
+              checked: false,
+              linked: { done: 0, total: 1 },
+              href: "/more/trophies/lets-go-bowling",
+            },
+            {
+              id: `${theme}-side-strangers`,
+              name: "Strangers & Freaks",
+              grade: "Silver",
+              requirement: "Finish every stranger strand.",
+              checked: false,
+              linked: null,
+              href: null,
+            },
+          ]}
+        />
+        <LockedRow count={4} unlockMission="Afternoon Delight" />
+        <CategoryHeader title="Collectibles" done={1} total={2} />
+        <ChecklistDemo
+          rows={[
+            {
+              id: `${theme}-detail-cards`,
+              label: "Collect the 3 cards and 2 magazines in the motel",
+              checked: true,
+              tag: "Port Gellhorn",
+            },
+            {
+              id: `${theme}-detail-more`,
+              label: "Collect the cards",
+              checked: false,
+            },
+          ]}
+        />
+        <LockedRow count={1} unlockMission="Afternoon Delight" kind="counts" />
       </Specimen>
 
       <Specimen name="NavRow">
