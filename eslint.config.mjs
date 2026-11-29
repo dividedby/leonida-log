@@ -15,6 +15,19 @@ const eslintConfig = defineConfig([
     "coverage/**",
     ".claude/worktrees/**",
   ]),
+  // One progress read per request (ADR 0013); server actions keep the repository.
+  {
+    files: ["app/**/page.tsx", "app/layout.tsx"],
+    rules: {
+      "no-restricted-syntax": [
+        "error",
+        {
+          selector: "CallExpression[callee.property.name='getProgress']",
+          message: "Read progress through requestProgress() (ADR 0013).",
+        },
+      ],
+    },
+  },
   // Must stay last: turns off stylistic rules that conflict with Prettier.
   prettier,
 ]);

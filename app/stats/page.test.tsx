@@ -16,7 +16,10 @@ vi.mock("./actions", () => ({ setStatLevel: vi.fn() }));
 vi.mock("@/lib/server/data", () => ({
   getCurated: () => real,
   getRepository: () => ({
-    getProgress: () => ({ currentMission: state.current }),
+    getProgress: () => ({
+      currentMission: state.current,
+      spoilerMode: "safe",
+    }),
     checkedItemIds: () => state.checked,
     getStatLevels: () => [],
   }),

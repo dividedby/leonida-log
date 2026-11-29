@@ -1,8 +1,10 @@
 import Link from "next/link";
+import { GateStamp } from "@/components/GateStamp/GateStamp";
 import { PostcardHeader } from "@/components/PostcardHeader/PostcardHeader";
 import { PrimaryButton } from "@/components/PrimaryButton/PrimaryButton";
 import { pickerView } from "@/lib/picker";
-import { getCurated, getRepository } from "@/lib/server/data";
+import { getCurated } from "@/lib/server/data";
+import { requestProgress } from "@/lib/server/request";
 import { saveStoryPosition } from "./actions";
 import styles from "./page.module.css";
 
@@ -28,7 +30,7 @@ export default async function Onboarding({
   searchParams: Promise<Record<string, string | string[] | undefined>>;
 }) {
   const params = await searchParams;
-  const { currentMission } = getRepository().getProgress();
+  const { currentMission } = requestProgress();
   const view = pickerView(getCurated(), currentMission, {
     chapter: numberParam(params.chapter),
     mission: numberParam(params.mission),
@@ -36,6 +38,7 @@ export default async function Onboarding({
 
   return (
     <div className={styles.frame}>
+      <GateStamp />
       {view.step === "chapter" ? (
         <>
           <PostcardHeader
