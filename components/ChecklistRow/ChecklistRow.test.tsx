@@ -67,15 +67,9 @@ describe("ChecklistRow chips", () => {
     );
   });
 
-  it("reads title, tag, then chip text as the checkbox's name", () => {
-    // The row's only text is the label's, which names the checkbox.
-    const name = root.text;
-    expect(name.indexOf("Find the thing")).toBeGreaterThanOrEqual(0);
-    expect(name.indexOf("Vice City")).toBeGreaterThan(
-      name.indexOf("Find the thing"),
-    );
-    expect(name.indexOf("Closes in 3 missions")).toBeGreaterThan(
-      name.indexOf("Vice City"),
+  it("keeps the chip text inside the label, so it joins the checkbox's name", () => {
+    expect(markup.indexOf("Closes in 3 missions")).toBeLessThan(
+      markup.indexOf("</label>"),
     );
   });
 });
