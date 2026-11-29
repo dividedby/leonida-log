@@ -49,6 +49,20 @@
 #     Protective Custody and swapping VC Baby with Doggie Bag.
 # Gate mission numbers (Tourist Trap 20, Checking Out 33, The Cartel Heist 59)
 # follow KeenGamer's list; Sunset is mission 84 with Pool Day.
+#
+# Off-list objective titles (deliberately not entered here; ADR 0002 keeps Honest
+# Abe, Pay Abe's Fee and Unfinished Business out of item text). Pay Abe's Fee
+# names two separate BuckMe phone objectives in Abe's law firm's text thread:
+#   - Chapter 4, right after Party Hard: $75,000. No map marker, no reward, the
+#     story waits until it is paid (PowerPyx, VI Field Guide). Curated as the
+#     item abe-law-firm-fee (items/sunset.yaml).
+#   - Chapter 5, after Unfinished Business and before Protective Custody: $150,000
+#     (PowerPyx; a first-hand Reddit comment,
+#     https://www.reddit.com/comments/1y16c90/_/19t4nrl9xolmp/). It falls after
+#     every gate, so it is not curated.
+# Like Deposit Cash Into BuckMe, both are phone objectives rather than missions
+# (PowerPyx and gtabase number them as main missions; KeenGamer, Gfinity and
+# Polygon leave both out).
 
 chapters:
   - slug: just-like-paradise
@@ -1890,7 +1904,7 @@ missions:
     area: vice-city
     evidence:
       basis: safe-bound
-      note: "Zero1 says the public-contact block starts when Making Gainz starts, PowerPyx says when it ends; the start is used. HoneyBeeMC says do it before Making Gainz. Zero1 calls the block temporary; no guide says the date stays playable after it. Opens after Heavy Lifting."
+      note: "Zero1 says the public-contact block starts when Making Gainz starts, PowerPyx says when it ends; the start is used. HoneyBeeMC says do it before Making Gainz. Zero1 calls the block temporary; no guide says the date stays playable after it. Opens after Photo/Shoot (opens_after photo-shoot)."
     sources:
       - url: https://www.powerpyx.com/gta-6-its-a-date-walkthrough/
         title: "PowerPyx: It's a Date! walkthrough"

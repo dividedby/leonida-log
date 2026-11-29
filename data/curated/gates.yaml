@@ -24,6 +24,12 @@
 # Custody with side missions, collectibles and 100% still open (PowerPyx, ItsCorey
 # v-A4sXv54oo, Reddit r/GTA6unmoderated 1y3saga). Whether that reload restores held
 # cash is unconfirmed. It is not a recap mission, see docs/design.md. It doesn't go into item text.
+# Pay Abe's Fee is two BuckMe steps, both deliberately off-list (see the missions.yaml
+# header): a $75,000 one in Chapter 4 right after Party Hard (the item
+# abe-law-firm-fee, before the Sunset gate) and a $150,000 one in Chapter 5, after
+# Unfinished Business and before Protective Custody. The Chapter 5 fee falls after
+# the last gate, so it is not curated (PowerPyx; first-hand Reddit comment
+# https://www.reddit.com/comments/1y16c90/_/19t4nrl9xolmp/).
 #
 # Post-story: the Starlet Motel, the Bayside apartment and Y Hotel Suite 701 stay lost
 # after the credits; the only post-story home is the Pegassi Towers penthouse

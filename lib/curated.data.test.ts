@@ -164,8 +164,9 @@ describe("real curated data", () => {
   });
 
   // ADR 0002 (amended 2026-11-26): item text may not name a mission after the
-  // item's visible_after_mission, except its own gate's title. Ch5 missions
-  // outside the Story Recap list come after every gate.
+  // item's visible_after_mission, except its own gate's title. These are
+  // off-list objective titles, not missions.yaml entries; "Pay Abe's Fee" is
+  // used by both a Chapter 4 ($75,000) and a Chapter 5 ($150,000) BuckMe step.
   const offListLate = ["Honest Abe", "Pay Abe's Fee", "Unfinished Business"];
   const norm = (s: string) =>
     s
