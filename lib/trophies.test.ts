@@ -516,15 +516,9 @@ function sweep(data: CuratedData) {
       for (const l of hiddenLinks) {
         expect(json, `${label} leaks link ${l}`).not.toContain(`"${l}"`);
         expect(json, `${label} leaks link ${l}`).not.toContain(`/${l}"`);
-        // A title that is part of the trophy's own text or a shown link's is no leak.
-        const title = titleOf.get(l) as string;
-        const own = [
-          t.name,
-          t.requirement,
-          ...visibleLinks.map((v) => titleOf.get(v) as string),
-        ];
-        if (own.some((text) => text.includes(title))) continue;
-        expect(json, `${label} leaks link ${l}`).not.toContain(title);
+        expect(json, `${label} leaks link ${l}`).not.toContain(
+          titleOf.get(l) as string,
+        );
       }
     }
   }
