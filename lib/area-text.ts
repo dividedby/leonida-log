@@ -1,6 +1,7 @@
 import {
   normalizeAreaName,
   trainingTexts,
+  trophyTexts,
   type Area,
   type CuratedData,
 } from "./curated";
@@ -33,7 +34,8 @@ export function namesArea(text: string, area: Area): boolean {
  *    show as the unlock mission or next gate before it is reached, and the
  *    first gate shows from the start),
  *  - training rule line, place name and fee, challenge title and requirement:
- *    the entry's visible_after_mission (ADR 0012).
+ *    the entry's visible_after_mission (ADR 0012),
+ *  - trophy name and requirement: its visible_after_mission (ADR 0014).
  */
 export function areaTextLeaks(data: CuratedData): string[] {
   const order = new Map(data.missions.map((m) => [m.slug, m.order]));
@@ -73,6 +75,9 @@ export function areaTextLeaks(data: CuratedData): string[] {
     }
   }
   for (const t of trainingTexts(data.training)) {
+    check(t.where, t.text, orderOf(t.visibleAfter));
+  }
+  for (const t of trophyTexts(data.trophies)) {
     check(t.where, t.text, orderOf(t.visibleAfter));
   }
   return leaks;

@@ -81,6 +81,17 @@ describe("itemTitleLeaks", () => {
         (r.training.challenges[0].requirement = "Hold Item c in one day."),
       leak: "training challenge ch1 names item c",
     },
+    {
+      name: "trophy name",
+      edit: (r) => (r.trophies.trophies[0].name = "The Item e trophy"),
+      leak: "trophy tr1 names item e",
+    },
+    {
+      name: "trophy requirement",
+      edit: (r) =>
+        (r.trophies.trophies[1].requirement = "Hold Item d for a day."),
+      leak: "trophy tr2 names item d",
+    },
   ];
 
   it.each(leaking)("flags $name", ({ edit, leak }) => {
@@ -113,6 +124,11 @@ describe("itemTitleLeaks", () => {
       name: "a training place naming an item visible by then",
       edit: (r: FixtureRaw) =>
         (r.training.places[1].name = "Gym by Item d and Item c"),
+    },
+    {
+      name: "a trophy naming an item visible by then",
+      edit: (r: FixtureRaw) =>
+        (r.trophies.trophies[3].requirement = "Hold Item d and Item c."),
     },
     {
       name: "a title only as part of a longer word",

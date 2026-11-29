@@ -1,0 +1,231 @@
+import {
+  normalizeAreaName,
+  trophyTexts,
+  type CuratedData,
+  type Trophy,
+} from "./curated";
+import { missionOrderOf, missionTitleLeaks, namesTitle } from "./item-text";
+
+/**
+ * The text rules for trophies.yaml (ADR 0014), used by the curated data tests:
+ * a trophy's name and requirement must not name a main or optional mission, or
+ * a chapter, before the trophy is visible, and a requirement must be in our
+ * own words. The item text rule and the area-name rule cover the same text
+ * (lib/item-text.ts, lib/area-text.ts). Same whole-word matching. Pure; the app
+ * never calls it.
+ */
+
+/**
+ * Every place where trophy text names a main mission later than the trophy's
+ * visible_after_mission, or an optional mission that opens later (its
+ * `opens_after` anchor). A trophy awarded by a mission may name it.
+ */
+export function trophyMissionTitleLeaks(data: CuratedData): string[] {
+  return missionTitleLeaks(trophyTexts(data.trophies), data);
+}
+
+/**
+ * Every place where trophy text names a chapter title before the chapter's
+ * first main mission (ADR 0002 shows a chapter's name from its first mission).
+ * A chapter trophy is named after a chapter, and its gate is that chapter's
+ * first mission or later, so its own name passes at its own gate.
+ */
+export function trophyChapterNameLeaks(data: CuratedData): string[] {
+  const orderOf = missionOrderOf(data);
+  const leaks: string[] = [];
+  for (const t of trophyTexts(data.trophies)) {
+    const showsAt = orderOf(t.visibleAfter);
+    for (const c of data.chapters) {
+      const first = data.missions.find((m) => m.chapter === c.slug);
+      if (first && first.order > showsAt && namesTitle(t.text, c.title)) {
+        leaks.push(`${t.where} names chapter ${c.slug}`);
+      }
+    }
+  }
+  return leaks;
+}
+
+/** Words shared in a row at or above this length make a requirement a near copy. */
+const NEAR_COPY_RUN = 4;
+
+const NUMBER_WORDS = [
+  "zero",
+  "one",
+  "two",
+  "three",
+  "four",
+  "five",
+  "six",
+  "seven",
+  "eight",
+  "nine",
+  "ten",
+  "eleven",
+  "twelve",
+  "thirteen",
+  "fourteen",
+  "fifteen",
+  "sixteen",
+  "seventeen",
+  "eighteen",
+  "nineteen",
+  "twenty",
+];
+const TENS_WORDS = [
+  "thirty",
+  "forty",
+  "fifty",
+  "sixty",
+  "seventy",
+  "eighty",
+  "ninety",
+];
+const NUMERAL = new Map<string, string>([
+  ...NUMBER_WORDS.map((w, i): [string, string] => [w, String(i)]),
+  ...TENS_WORDS.map((w, i): [string, string] => [w, String((i + 3) * 10)]),
+  ["hundred", "100"],
+]);
+const ARTICLES = new Set(["a", "an", "the"]);
+
+/**
+ * A text's words for matching: normalised like area names, number words (zero
+ * to twenty, the tens and hundred) turned into numerals, and articles dropped,
+ * so swapping "ten" for "10" or "the" for "a" cannot hide a copy.
+ */
+function words(text: string): string[] {
+  // One form for money: "$100,000" and "100k" both become 100000.
+  const plain = text
+    .replace(/(\d),(?=\d{3}\b)/g, "$1")
+    .replace(/\b(\d+)k\b/gi, "$1000");
+  const normalized = normalizeAreaName(plain);
+  if (normalized === "") return [];
+  const out: string[] = [];
+  for (const raw of normalized.split(" ")) {
+    if (ARTICLES.has(raw)) continue;
+    const word = NUMERAL.get(raw) ?? raw;
+    const last = out[out.length - 1];
+    // "twenty-five" is "twenty five" once punctuation is gone: join to "25".
+    if (/^[2-9]0$/.test(last ?? "") && /^[1-9]$/.test(word)) {
+      out[out.length - 1] = String(Number(last) + Number(word));
+    } else {
+      out.push(word);
+    }
+  }
+  return out;
+}
+
+/**
+ * The longest run of consecutive words two texts share, ignoring case and
+ * punctuation.
+ */
+export function longestSharedRun(a: string, b: string): number {
+  const x = words(a);
+  const y = words(b);
+  let best = 0;
+  let previous = new Array<number>(y.length + 1).fill(0);
+  for (let i = 1; i <= x.length; i++) {
+    const row = new Array<number>(y.length + 1).fill(0);
+    for (let j = 1; j <= y.length; j++) {
+      if (x[i - 1] === y[j - 1]) {
+        row[j] = previous[j - 1] + 1;
+        best = Math.max(best, row[j]);
+      }
+    }
+    previous = row;
+  }
+  return best;
+}
+
+/** Words that carry no fact of their own, left out of the overlap check. */
+const FUNCTION_WORDS = new Set([
+  "at",
+  "of",
+  "on",
+  "in",
+  "to",
+  "with",
+  "for",
+  "and",
+  "as",
+  "by",
+  "from",
+  "its",
+  "your",
+  "it",
+  "you",
+  "is",
+  "be",
+  "that",
+  "then",
+  "into",
+]);
+
+/** Share of a requirement's content words found in one line that makes it a copy. */
+const NEAR_COPY_OVERLAP = 0.6;
+/** ...provided they share at least this many content words. */
+const NEAR_COPY_OVERLAP_MIN = 3;
+
+/** Strips a trailing ing, ed or s, never leaving fewer than three letters. */
+function stem(word: string): string {
+  for (const suffix of ["ing", "ed", "s"]) {
+    if (word.endsWith(suffix) && word.length - suffix.length >= 3) {
+      return word.slice(0, -suffix.length);
+    }
+  }
+  return word;
+}
+
+function contentWords(text: string): Set<string> {
+  return new Set(
+    words(text)
+      .filter((w) => !FUNCTION_WORDS.has(w))
+      .map(stem),
+  );
+}
+
+/**
+ * How many content words of `text` also appear in `line` (articles and
+ * function words dropped, numerals and light stems matched, order ignored),
+ * and what share of `text`'s content words that is.
+ */
+export function contentOverlap(
+  text: string,
+  line: string,
+): { shared: number; ratio: number } {
+  const own = contentWords(text);
+  const other = contentWords(line);
+  const shared = [...own].filter((w) => other.has(w)).length;
+  return { shared, ratio: own.size === 0 ? 0 : shared / own.size };
+}
+
+/**
+ * The near-copy rule (the one #75 applied by hand): a requirement is a near
+ * copy of a description line when they share a run of NEAR_COPY_RUN words,
+ * when a requirement of three or more words lies wholly inside the line, or
+ * when at least NEAR_COPY_OVERLAP of its content words (and at least
+ * NEAR_COPY_OVERLAP_MIN) are in the line in any order, which catches reorders
+ * and one-word swaps.
+ * `lines` maps a trophy id to the description lines to compare it with.
+ */
+export function trophyNearCopies(
+  trophies: Trophy[],
+  lines: Record<string, string[]>,
+): string[] {
+  const copies: string[] = [];
+  for (const t of trophies) {
+    const own = words(t.requirement).length;
+    for (const line of lines[t.id] ?? []) {
+      const run = longestSharedRun(t.requirement, line);
+      const overlap = contentOverlap(t.requirement, line);
+      if (
+        run >= NEAR_COPY_RUN ||
+        (run === own && run >= 3) ||
+        (overlap.shared >= NEAR_COPY_OVERLAP_MIN &&
+          overlap.ratio >= NEAR_COPY_OVERLAP)
+      ) {
+        copies.push(`trophy ${t.id} requirement copies "${line}"`);
+      }
+    }
+  }
+  return copies;
+}

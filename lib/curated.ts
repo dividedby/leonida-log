@@ -13,6 +13,10 @@ import { z } from "zod";
  * Fitness challenges. Entries have no gate; each carries its own
  * visible_after_mission.
  *
+ * trophies.yaml (ADR 0014) holds the game's 55 trophies. Each carries its own
+ * visible_after_mission, and a trophy id is ticked in item_checks like an item
+ * id, so it is unique across items, optional missions, challenges and trophies.
+ *
  * Areas (ADR 0010) are map regions and districts named in areas.yaml. They are
  * a separate namespace from missions and items: only their own slugs and names
  * must be unique.
@@ -142,6 +146,36 @@ type RawRule = z.infer<typeof ruleSchema>;
 type RawPlace = z.infer<typeof placeSchema>;
 type RawChallenge = z.infer<typeof challengeSchema>;
 
+export const TROPHY_GRADES = ["Platinum", "Gold", "Silver", "Bronze"] as const;
+/** The four sections of the Trophies screen, in order (ADR 0014). */
+export const TROPHY_KINDS = ["story", "side", "activity", "collect"] as const;
+/** The game's list: 55 trophies split this way. */
+export const TROPHY_GRADE_COUNTS = {
+  Platinum: 1,
+  Gold: 2,
+  Silver: 6,
+  Bronze: 46,
+} as const satisfies Record<(typeof TROPHY_GRADES)[number], number>;
+
+const trophySchema = z.strictObject({
+  id: slug,
+  /** The in-game title as written. */
+  name: text,
+  grade: z.enum(TROPHY_GRADES),
+  kind: z.enum(TROPHY_KINDS),
+  /** Our own words, never the in-game description (the near-copy rule). */
+  requirement: text,
+  visible_after_mission: slug,
+  /** Item ids and optional mission slugs that count toward it; may be empty. */
+  links: z.array(slug),
+  sources: requiredSources,
+  evidence: evidenceSchema.optional(),
+});
+
+const trophiesFileSchema = z.strictObject({ trophies: z.array(trophySchema) });
+
+type RawTrophy = z.infer<typeof trophySchema>;
+
 export const MISSION_KINDS = [
   "main",
   "optional",
@@ -239,6 +273,10 @@ export interface Training {
   places: TrainingPlace[];
   challenges: FitnessChallenge[];
 }
+/** A trophy as the app sees it: research background (`evidence`) removed. */
+export type Trophy = Omit<RawTrophy, "evidence">;
+export type TrophyGrade = (typeof TROPHY_GRADES)[number];
+export type TrophyKind = (typeof TROPHY_KINDS)[number];
 export type MissionKind = (typeof MISSION_KINDS)[number];
 export type Character = (typeof CHARACTERS)[number];
 
@@ -306,6 +344,8 @@ export interface CuratedData {
   /** In file order. */
   areas: Area[];
   training: Training;
+  /** In file order, which is section order. */
+  trophies: Trophy[];
 }
 
 /** Parsed-but-unvalidated file contents, keyed the way the loader reads them. */
@@ -314,6 +354,7 @@ export interface CuratedRaw {
   gates: unknown;
   areas: unknown;
   training: unknown;
+  trophies: unknown;
   /** Keyed by file name without extension (`items/<key>.yaml`). */
   itemFiles: Record<string, unknown>;
 }
@@ -402,6 +443,48 @@ export function trainingTexts(training: Training): TrainingText[] {
   ];
 }
 
+/** One piece of trophy text the app can render, and the mission it can first show at. */
+export interface TrophyText {
+  where: string;
+  text: string;
+  visibleAfter: string;
+}
+
+/**
+ * The renderable text of every trophy, for the text rules: its name and
+ * requirement, no earlier than its own visible_after_mission. Source titles and
+ * evidence are never rendered.
+ */
+export function trophyTexts(trophies: Trophy[]): TrophyText[] {
+  return trophies.map((t) => ({
+    where: `trophy ${t.id}`,
+    text: `${t.name} ${t.requirement}`,
+    visibleAfter: t.visible_after_mission,
+  }));
+}
+
+/**
+ * Problems with the list's size or grade split against the game's 55 (1
+ * Platinum, 2 Gold, 6 Silver, 46 Bronze). Not part of parseCurated: a fixture
+ * has far fewer trophies. The real-data test runs it.
+ */
+export function trophyCountIssues(trophies: Trophy[]): string[] {
+  const total = Object.values(TROPHY_GRADE_COUNTS).reduce((a, b) => a + b, 0);
+  const issues: string[] = [];
+  if (trophies.length !== total) {
+    issues.push(`expected ${total} trophies, found ${trophies.length}`);
+  }
+  for (const grade of TROPHY_GRADES) {
+    const found = trophies.filter((t) => t.grade === grade).length;
+    if (found !== TROPHY_GRADE_COUNTS[grade]) {
+      issues.push(
+        `expected ${TROPHY_GRADE_COUNTS[grade]} ${grade}, found ${found}`,
+      );
+    }
+  }
+  return issues;
+}
+
 function duplicates(values: string[]): string[] {
   return [...new Set(values.filter((v, i) => values.indexOf(v) !== i))];
 }
@@ -429,6 +512,10 @@ export function parseCurated(raw: CuratedRaw): CuratedData {
   if (!trainingFile.success) {
     issues.push(...schemaIssues("training.yaml", trainingFile.error));
   }
+  const trophiesFile = trophiesFileSchema.safeParse(raw.trophies);
+  if (!trophiesFile.success) {
+    issues.push(...schemaIssues("trophies.yaml", trophiesFile.error));
+  }
   const itemFiles: [string, RawItem[]][] = [];
   for (const [name, content] of Object.entries(raw.itemFiles).sort(([a], [b]) =>
     a.localeCompare(b),
@@ -443,6 +530,7 @@ export function parseCurated(raw: CuratedRaw): CuratedData {
     !gatesFile.success ||
     !areasFile.success ||
     !trainingFile.success ||
+    !trophiesFile.success ||
     issues.length > 0
   ) {
     throw new CuratedValidationError(issues);
@@ -460,6 +548,8 @@ export function parseCurated(raw: CuratedRaw): CuratedData {
     places: trainingFile.data.places.map(withoutTrainingBackground),
     challenges: trainingFile.data.challenges.map(withoutTrainingBackground),
   };
+  const rawTrophies = trophiesFile.data.trophies;
+  const trophies: Trophy[] = rawTrophies.map(withoutTrainingBackground);
 
   const chapterIndex = new Map(chapters.map((c, i) => [c.slug, i]));
   const missionOrder = new Map(missions.map((m, i) => [m.slug, i + 1]));
@@ -511,6 +601,24 @@ export function parseCurated(raw: CuratedRaw): CuratedData {
       issues.push(
         `training.yaml: challenge id "${c.id}" is also a mission slug`,
       );
+    }
+  }
+
+  for (const d of duplicates(trophies.map((t) => t.id))) {
+    issues.push(`trophies.yaml: duplicate trophy id "${d}"`);
+  }
+  // A trophy tick is stored in item_checks under the trophy id, the same key
+  // space as item ids, optional mission slugs and challenge ids.
+  const challengeIds = new Set(training.challenges.map((c) => c.id));
+  for (const t of trophies) {
+    if (itemIds.has(t.id)) {
+      issues.push(`trophies.yaml: trophy id "${t.id}" is also an item id`);
+    }
+    if (missionSlugs.has(t.id)) {
+      issues.push(`trophies.yaml: trophy id "${t.id}" is also a mission slug`);
+    }
+    if (challengeIds.has(t.id)) {
+      issues.push(`trophies.yaml: trophy id "${t.id}" is also a challenge id`);
     }
   }
 
@@ -812,6 +920,42 @@ export function parseCurated(raw: CuratedRaw): CuratedData {
     }
   }
 
+  const chapterByName = new Map(
+    chapters.map((c) => [normalizeAreaName(c.title), c]),
+  );
+  for (const t of trophies) {
+    const where = `trophies.yaml: trophy "${t.id}"`;
+    const visible = missionOrder.get(t.visible_after_mission);
+    if (visible === undefined) {
+      issues.push(
+        `${where} has unknown visible_after_mission "${t.visible_after_mission}"`,
+      );
+    }
+    for (const d of duplicates(t.links)) {
+      issues.push(`${where} lists link "${d}" twice`);
+    }
+    for (const link of t.links) {
+      if (missionOrder.has(link)) {
+        issues.push(
+          `${where} has link "${link}" which is a main mission; a link is an item id or an optional mission slug`,
+        );
+      } else if (!itemIds.has(link) && !optionalBySlug.has(link)) {
+        issues.push(`${where} has unknown link "${link}"`);
+      }
+    }
+    // A chapter trophy is named after a chapter, so it may not show before
+    // that chapter's first mission (the chapter-name rule, ADR 0002).
+    const chapter = chapterByName.get(normalizeAreaName(t.name));
+    const first = chapter && missions.find((m) => m.chapter === chapter.slug);
+    if (chapter && first && visible !== undefined) {
+      if (visible < (missionOrder.get(first.slug) as number)) {
+        issues.push(
+          `${where} is named after chapter "${chapter.slug}" but becomes visible before its first mission "${first.slug}"`,
+        );
+      }
+    }
+  }
+
   if (issues.length > 0) throw new CuratedValidationError(issues);
 
   const chapterOrders = new Map<string, number>();
@@ -862,5 +1006,6 @@ export function parseCurated(raw: CuratedRaw): CuratedData {
     items,
     areas,
     training,
+    trophies,
   };
 }

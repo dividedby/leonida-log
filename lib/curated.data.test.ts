@@ -1,10 +1,21 @@
 import { describe, expect, it } from "vitest";
-import { normalizeAreaName, trainingTexts } from "./curated";
+import {
+  normalizeAreaName,
+  trainingTexts,
+  trophyCountIssues,
+  trophyTexts,
+} from "./curated";
 import { loadCurated } from "./curated-load";
 import { gateOptionals, safeToLeave } from "./gates";
 import { areaTextLeaks } from "./area-text";
 import { itemTitleLeaks } from "./item-text";
 import { trainingMissionTitleLeaks } from "./training-text";
+import {
+  trophyChapterNameLeaks,
+  trophyMissionTitleLeaks,
+  trophyNearCopies,
+} from "./trophy-text";
+import { TROPHY_DESCRIPTION_LINES } from "./test-fixtures/trophy-descriptions";
 
 // Fails on any invalid edit to data/curated.
 describe("real curated data", () => {
@@ -430,6 +441,146 @@ describe("real curated data", () => {
 
     it("keeps evidence out of the parsed data", () => {
       expect(JSON.stringify(data.training)).not.toContain('"evidence"');
+    });
+  });
+
+  describe("trophies.yaml (ADR 0014)", () => {
+    const { trophies } = data;
+    const byId = new Map(trophies.map((t) => [t.id, t]));
+    const gateOf = (id: string) => byId.get(id)?.visible_after_mission;
+
+    it("has the game's 55 trophies: 1 Platinum, 2 Gold, 6 Silver, 46 Bronze", () => {
+      expect(trophyCountIssues(trophies)).toEqual([]);
+      expect(
+        trophies.filter((t) => t.grade !== "Bronze" && t.grade !== "Silver"),
+      ).toHaveLength(3);
+      expect(trophies.find((t) => t.grade === "Platinum")?.name).toBe(
+        "Vice Got a Price!",
+      );
+    });
+
+    it("lists the kinds in section order: story, side, activity, collect", () => {
+      const rank = ["story", "side", "activity", "collect"];
+      const ranks = trophies.map((t) => rank.indexOf(t.kind));
+      expect(ranks).toEqual([...ranks].sort((a, b) => a - b));
+      expect(new Set(ranks).size).toBe(4);
+      expect(trophies.filter((t) => t.kind === "story")).toHaveLength(12);
+    });
+
+    it("gates each chapter trophy at the first main mission of the chapter it names (Just Like Paradise at Gone Fishing)", () => {
+      const chapterTrophies = data.chapters.map((c) => ({
+        chapter: c.slug,
+        first: data.missions.find((m) => m.chapter === c.slug)?.slug,
+        trophy: trophies.find(
+          (t) => normalizeAreaName(t.name) === normalizeAreaName(c.title),
+        ),
+      }));
+      expect(chapterTrophies.every((c) => c.trophy !== undefined)).toBe(true);
+      expect(
+        chapterTrophies.map((c) => [
+          c.trophy?.id,
+          c.trophy?.visible_after_mission,
+        ]),
+      ).toEqual([
+        ["just-like-paradise", "gone-fishing"],
+        ["paradise-lost", "whats-in-the-bag"],
+        ["tits-ass-drug-money", "welcome-to-vice-city"],
+        ["vice-city-baby", "ocean-beach"],
+        ["top-of-the-world-ma", "bird-in-the-hand"],
+      ]);
+      // Chapter 1's own trophy is awarded after its first mission; the rest
+      // show at their chapter's first.
+      for (const c of chapterTrophies.slice(1)) {
+        expect(c.trophy?.visible_after_mission, c.chapter).toBe(c.first);
+      }
+    });
+
+    it("gates a strand trophy at the main mission that opens its awarding optional mission, never the optional", () => {
+      const finale: Record<string, string> = {
+        "road-to-rehabilitation": "puff-puff-pass",
+        "this-was-no-boat-accident": "maritime-dispute",
+        "the-lone-rider": "hometown-heroes",
+        "supply-and-demand": "delivery-day",
+        "spin-on-this-trophy": "spin-on-this",
+        "fair-game": "veteran-hunted",
+      };
+      for (const [id, optional] of Object.entries(finale)) {
+        const mission = data.optionalMissions.find((o) => o.slug === optional);
+        expect(gateOf(id), id).toBe(mission?.opensAnchor);
+        expect(byId.get(id)?.links, id).toContain(optional);
+      }
+      expect(gateOf("road-to-rehabilitation")).toBe("car-service");
+      expect(gateOf("this-was-no-boat-accident")).toBe("welcome-to-vice-city");
+      expect(gateOf("spin-on-this-trophy")).toBe("here-kitty-kitty");
+    });
+
+    it("gates the other story trophies at the mission that awards them, and Capital Offense after the key cloner", () => {
+      expect(gateOf("you-gotta-know-when-to-get-off")).toBe(
+        "the-end-of-the-road",
+      );
+      expect(gateOf("trust")).toBe("breakfast-run");
+      expect(gateOf("snow-storm")).toBe("operation-savage-glory");
+      expect(gateOf("capital-offense")).toBe("steal-the-zorrusso-for-randy");
+    });
+
+    it("links the checklist entries that count toward a trophy", () => {
+      expect(byId.get("dont-touch-my-deck")?.links).toEqual([
+        "collect-cards",
+        "motel-cards",
+      ]);
+      expect(byId.get("lets-go-bowling")?.links).toEqual([
+        "kingpin-bowling-job",
+      ]);
+      expect(byId.get("personal-best")?.links).toEqual(["partner-workouts"]);
+      expect(byId.get("vice-got-a-price")?.links).toEqual([]);
+    });
+
+    it("cites at least one source on every trophy", () => {
+      for (const t of trophies) {
+        expect(t.sources.length, t.id).toBeGreaterThan(0);
+      }
+    });
+
+    it("no trophy id is an item id, a mission slug or a challenge id (item_checks key space)", () => {
+      const taken = new Set([
+        ...data.items.map((i) => i.id),
+        ...data.missions.map((m) => m.slug),
+        ...data.optionalMissions.map((o) => o.slug),
+        ...data.training.challenges.map((c) => c.id),
+      ]);
+      expect(trophies.filter((t) => taken.has(t.id))).toEqual([]);
+    });
+
+    // ADR 0002 and ADR 0014: the text rules run over name and requirement.
+    it("no trophy text names an area, an item title, a mission or a chapter before it is visible", () => {
+      const own = (leaks: string[]) =>
+        leaks.filter((l) => l.startsWith("trophy"));
+      expect(own(areaTextLeaks(data))).toEqual([]);
+      expect(own(itemTitleLeaks(data))).toEqual([]);
+      expect(trophyMissionTitleLeaks(data)).toEqual([]);
+      expect(trophyChapterNameLeaks(data)).toEqual([]);
+    });
+
+    it("writes each requirement in about 14 words or fewer, with no confidence wording (ADR 0008)", () => {
+      const doubt =
+        /\b(unconfirmed|unverified|disputed|probably|possibly|reportedly|allegedly|likely|maybe|rumou?red?|confidence|best[- ]guess|sources? differ)\b/i;
+      for (const t of trophyTexts(trophies)) {
+        expect(t.text, t.where).not.toMatch(doubt);
+      }
+      for (const t of trophies) {
+        expect(t.requirement.split(/\s+/).length, t.id).toBeLessThanOrEqual(14);
+      }
+    });
+
+    it("has a requirement that is not a near copy of the research run's description lines", () => {
+      expect(Object.keys(TROPHY_DESCRIPTION_LINES).sort()).toEqual(
+        trophies.map((t) => t.id).sort(),
+      );
+      expect(trophyNearCopies(trophies, TROPHY_DESCRIPTION_LINES)).toEqual([]);
+    });
+
+    it("keeps evidence out of the parsed data", () => {
+      expect(JSON.stringify(trophies)).not.toContain('"evidence"');
     });
   });
 });

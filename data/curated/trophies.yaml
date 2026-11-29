@@ -1,0 +1,1008 @@
+# The game's 55 trophies (ADR 0014, docs/plans/v4.md "Trophy list (#63)"): 1
+# Platinum, 2 Gold, 6 Silver and 46 Bronze, one base list with no DLC, patch or
+# online trophies, and none missable. Listed by `kind` in section order: story,
+# side, activity, collect. A trophy is not an item: it has no gate of its own, so
+# each carries visible_after_mission (ADR 0002). Its id is ticked in item_checks
+# like an item id, so it is unique across items, optional missions, challenges
+# and trophies (checked in lib/curated.ts); Spin On This! is
+# spin-on-this-trophy because spin-on-this is an optional mission's slug.
+#
+# `name` is the in-game title; `requirement` is written in our own words, never
+# the in-game description (the near-copy rule, lib/trophy-text.ts, run in
+# lib/curated.data.test.ts). The renderable text is name and requirement; the
+# item text rule, the area-name rule, the mission title rule and the chapter-name
+# rule run over it. No confidence wording in either (ADR 0008): disputed gates
+# and soft values live in `evidence`, which parseCurated drops, so the app can
+# never render it.
+#
+# Gates (docs/adr/0014-trophy-list.md, #63):
+#   - A story trophy is gated at the main mission that awards it. A chapter
+#     trophy pops when its chapter ends but is named after the next chapter, so
+#     it is gated at the first main mission of the chapter it names.
+#   - A strand trophy is gated at the main mission that opens the strand (the
+#     anchor of the optional mission that awards it), never at the optional.
+#   - A hidden trophy not tied to the story is gated at the latest plausible
+#     mission where it is first earnable (ADR 0008); a trophy the game shows from
+#     the start is gated at the prologue unless its text names something later.
+#
+# `links` lists the item ids and optional mission slugs that count toward a
+# trophy (validated in lib/curated.ts); empty when nothing in the repo counts.
+# Sources: the live PSNProfiles list, PowerPyx, VI Field Guide and KeenGamer,
+# read in the 2026-11-29 research run (#63).
+
+trophies:
+  - id: just-like-paradise
+    name: Just Like Paradise
+    grade: Bronze
+    kind: story
+    requirement: Play through the second story mission, Gone Fishing.
+    visible_after_mission: gone-fishing
+    links: []
+    evidence:
+      basis: two-sources
+      note: Awarded by Gone Fishing (PSNProfiles, VI Field Guide). Its name is chapter 1's own title, which already shows from the prologue.
+    sources:
+      - url: https://psnprofiles.com/trophies/43531-grand-theft-auto-vi
+        title: "PSNProfiles: Grand Theft Auto VI trophies"
+        accessed: 2026-11-29
+      - url: https://vifieldguide.com/trophies/
+        title: "VI Field Guide: trophies"
+        accessed: 2026-11-29
+  - id: paradise-lost
+    name: Paradise Lost
+    grade: Bronze
+    kind: story
+    requirement: Get through the story's first chapter.
+    visible_after_mission: whats-in-the-bag
+    links: []
+    evidence:
+      basis: explicit-source
+      note: "Pops when chapter 1 ends (discharge-time), but its name is the chapter 2 title, so it is gated at that chapter's first mission (#63 amendment, ADR 0014): one mission after it pops. PowerPyx puts the pop at the first chapter 2 mission."
+    sources:
+      - url: https://psnprofiles.com/trophies/43531-grand-theft-auto-vi
+        title: "PSNProfiles: Grand Theft Auto VI trophies"
+        accessed: 2026-11-29
+      - url: https://vifieldguide.com/trophies/
+        title: "VI Field Guide: trophies"
+        accessed: 2026-11-29
+      - url: https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/
+        title: "PowerPyx: GTA 6 trophy guide and roadmap"
+        accessed: 2026-11-29
+  - id: tits-ass-drug-money
+    name: Tits Ass Drug Money
+    grade: Bronze
+    kind: story
+    requirement: Get through the story's second chapter.
+    visible_after_mission: welcome-to-vice-city
+    links: []
+    evidence:
+      basis: explicit-source
+      note: Pops when chapter 2 ends (checking-out); named after chapter 3, so gated at that chapter's first mission (#63 amendment). Guides censor the title as T**s Ass Drug Money.
+    sources:
+      - url: https://psnprofiles.com/trophies/43531-grand-theft-auto-vi
+        title: "PSNProfiles: Grand Theft Auto VI trophies"
+        accessed: 2026-11-29
+      - url: https://vifieldguide.com/trophies/
+        title: "VI Field Guide: trophies"
+        accessed: 2026-11-29
+      - url: https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/
+        title: "PowerPyx: GTA 6 trophy guide and roadmap"
+        accessed: 2026-11-29
+  - id: vice-city-baby
+    name: Vice City, Baby!
+    grade: Bronze
+    kind: story
+    requirement: Get through the story's third chapter.
+    visible_after_mission: ocean-beach
+    links: []
+    evidence:
+      basis: two-sources
+      note: VI Field Guide and PowerPyx say it pops after Ocean Beach and Another Life, early in chapter 4. Gated at chapter 4's first mission, ocean-beach (#63 amendment), the chapter it is named after.
+    sources:
+      - url: https://vifieldguide.com/trophies/
+        title: "VI Field Guide: trophies"
+        accessed: 2026-11-29
+      - url: https://psnprofiles.com/trophies/43531-grand-theft-auto-vi
+        title: "PSNProfiles: Grand Theft Auto VI trophies"
+        accessed: 2026-11-29
+      - url: https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/
+        title: "PowerPyx: GTA 6 trophy guide and roadmap"
+        accessed: 2026-11-29
+  - id: top-of-the-world-ma
+    name: Top of the World, Ma
+    grade: Bronze
+    kind: story
+    requirement: Get through the story's fourth chapter.
+    visible_after_mission: bird-in-the-hand
+    links: []
+    evidence:
+      basis: two-sources
+      note: Pops at starting-from-zero (PowerPyx, VI Field Guide); named after chapter 5, so gated at that chapter's first mission (#63 amendment).
+    sources:
+      - url: https://vifieldguide.com/trophies/
+        title: "VI Field Guide: trophies"
+        accessed: 2026-11-29
+      - url: https://psnprofiles.com/trophies/43531-grand-theft-auto-vi
+        title: "PSNProfiles: Grand Theft Auto VI trophies"
+        accessed: 2026-11-29
+      - url: https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/
+        title: "PowerPyx: GTA 6 trophy guide and roadmap"
+        accessed: 2026-11-29
+  - id: you-gotta-know-when-to-get-off
+    name: You Gotta Know When to Get Off
+    grade: Gold
+    kind: story
+    requirement: Play the last story mission through, whichever ending you pick.
+    visible_after_mission: the-end-of-the-road
+    links: []
+    evidence:
+      basis: two-sources
+      note: "VI Field Guide and GamerGuides: the final mission, either choice counts. PowerPyx lists starting-from-zero, which contradicts its own five-chapter count and the PSNProfiles rarity (5.19%, below Snow Storm's 6.02%), so it is not used."
+    sources:
+      - url: https://vifieldguide.com/trophies/
+        title: "VI Field Guide: trophies"
+        accessed: 2026-11-29
+      - url: https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/
+        title: "PowerPyx: GTA 6 trophy guide and roadmap"
+        accessed: 2026-11-29
+      - url: https://www.gamerguides.com/grand-theft-auto-vi/achievements/20862
+        title: "GamerGuides: You Gotta Know When to Get Off"
+        accessed: 2026-11-29
+  - id: trust
+    name: Trust
+    grade: Bronze
+    kind: story
+    requirement: Play through Breakfast Run in the main story.
+    visible_after_mission: breakfast-run
+    links: []
+    sources:
+      - url: https://psnprofiles.com/trophies/43531-grand-theft-auto-vi
+        title: "PSNProfiles: Grand Theft Auto VI trophies"
+        accessed: 2026-11-29
+      - url: https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/
+        title: "PowerPyx: GTA 6 trophy guide and roadmap"
+        accessed: 2026-11-29
+  - id: break-the-bank
+    name: Break the Bank
+    grade: Bronze
+    kind: story
+    requirement: Play through The Cartel Heist in the main story.
+    visible_after_mission: the-cartel-heist
+    links: []
+    sources:
+      - url: https://psnprofiles.com/trophies/43531-grand-theft-auto-vi
+        title: "PSNProfiles: Grand Theft Auto VI trophies"
+        accessed: 2026-11-29
+      - url: https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/
+        title: "PowerPyx: GTA 6 trophy guide and roadmap"
+        accessed: 2026-11-29
+  - id: family-matters
+    name: Family Matters
+    grade: Bronze
+    kind: story
+    requirement: Play through Child's Play in the main story.
+    visible_after_mission: childs-play
+    links: []
+    sources:
+      - url: https://psnprofiles.com/trophies/43531-grand-theft-auto-vi
+        title: "PSNProfiles: Grand Theft Auto VI trophies"
+        accessed: 2026-11-29
+      - url: https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/
+        title: "PowerPyx: GTA 6 trophy guide and roadmap"
+        accessed: 2026-11-29
+  - id: dwnfall
+    name: DWNFALL
+    grade: Bronze
+    kind: story
+    requirement: Play through Headliners in the main story.
+    visible_after_mission: headliners
+    links: []
+    sources:
+      - url: https://psnprofiles.com/trophies/43531-grand-theft-auto-vi
+        title: "PSNProfiles: Grand Theft Auto VI trophies"
+        accessed: 2026-11-29
+      - url: https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/
+        title: "PowerPyx: GTA 6 trophy guide and roadmap"
+        accessed: 2026-11-29
+  - id: hi-jacked
+    name: Hi-Jacked
+    grade: Bronze
+    kind: story
+    requirement: Play through VCIA Takedown in the main story.
+    visible_after_mission: vcia-takedown
+    links: []
+    sources:
+      - url: https://psnprofiles.com/trophies/43531-grand-theft-auto-vi
+        title: "PSNProfiles: Grand Theft Auto VI trophies"
+        accessed: 2026-11-29
+      - url: https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/
+        title: "PowerPyx: GTA 6 trophy guide and roadmap"
+        accessed: 2026-11-29
+  - id: snow-storm
+    name: Snow Storm
+    grade: Bronze
+    kind: story
+    requirement: Play through Operation Savage Glory in the main story.
+    visible_after_mission: operation-savage-glory
+    links: []
+    sources:
+      - url: https://psnprofiles.com/trophies/43531-grand-theft-auto-vi
+        title: "PSNProfiles: Grand Theft Auto VI trophies"
+        accessed: 2026-11-29
+      - url: https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/
+        title: "PowerPyx: GTA 6 trophy guide and roadmap"
+        accessed: 2026-11-29
+  - id: road-to-rehabilitation
+    name: Road to Rehabilitation
+    grade: Bronze
+    kind: side
+    requirement: Take Andy's whole chain of jobs through to its last one as Lucia.
+    visible_after_mission: car-service
+    links:
+      - climbing-the-cellerichain
+      - pay-the-cellerica-fee
+      - peach
+      - read-the-label
+      - puff-puff-pass
+    evidence:
+      basis: two-sources
+      note: Awarded by puff-puff-pass; gated at car-service, the main mission that opens Andy's chain (a strand trophy's gate is never the optional mission that awards it).
+    sources:
+      - url: https://psnprofiles.com/trophies/43531-grand-theft-auto-vi
+        title: "PSNProfiles: Grand Theft Auto VI trophies"
+        accessed: 2026-11-29
+      - url: https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/
+        title: "PowerPyx: GTA 6 trophy guide and roadmap"
+        accessed: 2026-11-29
+  - id: this-was-no-boat-accident
+    name: This Was No Boat Accident
+    grade: Bronze
+    kind: side
+    requirement: Work through Kenton's jobs to the final one.
+    visible_after_mission: welcome-to-vice-city
+    links:
+      - search-the-dive-sites
+      - check-in-with-kenton
+      - maritime-dispute
+    evidence:
+      basis: two-sources
+      note: Awarded by maritime-dispute, which opens after welcome-to-vice-city; that main mission is the gate.
+    sources:
+      - url: https://psnprofiles.com/trophies/43531-grand-theft-auto-vi
+        title: "PSNProfiles: Grand Theft Auto VI trophies"
+        accessed: 2026-11-29
+      - url: https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/
+        title: "PowerPyx: GTA 6 trophy guide and roadmap"
+        accessed: 2026-11-29
+  - id: the-lone-rider
+    name: The Lone Rider
+    grade: Bronze
+    kind: side
+    requirement: See Billy's run of jobs through to the last one.
+    visible_after_mission: credit-check
+    links:
+      - thrillbillies
+      - twist-wrist-smash-grab
+      - mall-rats
+      - the-impaler
+      - hometown-heroes
+    evidence:
+      basis: safe-bound
+      note: Awarded by hometown-heroes; the finale chain (mall-rats, the-impaler, hometown-heroes) opens after credit-check, which is the gate. PowerPyx puts Billy's strand at coffee-break and the repo opens thrillbillies after afternoon-delight; the finale chain's anchor is the latest of these.
+    sources:
+      - url: https://psnprofiles.com/trophies/43531-grand-theft-auto-vi
+        title: "PSNProfiles: Grand Theft Auto VI trophies"
+        accessed: 2026-11-29
+      - url: https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/
+        title: "PowerPyx: GTA 6 trophy guide and roadmap"
+        accessed: 2026-11-29
+  - id: strangers-and-freaks
+    name: Strangers & Freaks
+    grade: Silver
+    kind: side
+    requirement: Wrap up eight of the strangers' storylines.
+    visible_after_mission: prologue
+    links:
+      - help-kirk-find-mr-mangrove
+      - buddy
+      - missing-persons
+      - brother-to-brother
+      - the-last-mile-over-and-out
+      - the-final-flush
+      - retest-freddies-defenses
+      - audacity-stunts
+    evidence:
+      basis: two-sources
+      note: Shown from the start. Links are the last quest of the eight strands PowerPyx counts (Kirk, Kyle, Alvan, Yago, Pete, Merle, Freddie, Papa AudaCity); a strand counts only after its last quest. The AudaCity strand has two later quests not in the repo, so audacity-stunts is the last one entered. At least nine strands qualify (first-hand, Dodos Rising).
+    sources:
+      - url: https://psnprofiles.com/trophies/43531-grand-theft-auto-vi
+        title: "PSNProfiles: Grand Theft Auto VI trophies"
+        accessed: 2026-11-29
+      - url: https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/
+        title: "PowerPyx: GTA 6 trophy guide and roadmap"
+        accessed: 2026-11-29
+      - url: https://redd.it/1y458ut
+        title: "r/Trophies: which Strangers and Freaks missions count"
+        accessed: 2026-11-29
+  - id: supply-and-demand
+    name: Supply & Demand
+    grade: Bronze
+    kind: side
+    requirement: See Randy's string of jobs through to the end.
+    visible_after_mission: steal-the-zorrusso-for-randy
+    links:
+      - randys-wish-list
+      - dale-mamba
+      - mansion-thrax
+      - delivery-day
+    evidence:
+      basis: two-sources
+      note: Awarded by delivery-day; Randy's chain opens after steal-the-zorrusso-for-randy, the gate.
+    sources:
+      - url: https://psnprofiles.com/trophies/43531-grand-theft-auto-vi
+        title: "PSNProfiles: Grand Theft Auto VI trophies"
+        accessed: 2026-11-29
+      - url: https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/
+        title: "PowerPyx: GTA 6 trophy guide and roadmap"
+        accessed: 2026-11-29
+  - id: spin-on-this-trophy
+    name: Spin On This!
+    grade: Bronze
+    kind: side
+    requirement: Play through Tyrone's whole storyline as Jason.
+    visible_after_mission: here-kitty-kitty
+    links:
+      - take-out-kitty-litter
+      - spin-on-this
+    evidence:
+      basis: two-sources
+      note: "Awarded by the optional mission spin-on-this, after take-out-kitty-litter, which opens after here-kitty-kitty, the gate. The id is not spin-on-this: that is the optional mission's slug."
+    sources:
+      - url: https://psnprofiles.com/trophies/43531-grand-theft-auto-vi
+        title: "PSNProfiles: Grand Theft Auto VI trophies"
+        accessed: 2026-11-29
+      - url: https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/
+        title: "PowerPyx: GTA 6 trophy guide and roadmap"
+        accessed: 2026-11-29
+  - id: fair-game
+    name: Fair Game
+    grade: Bronze
+    kind: side
+    requirement: Track and kill the one-of-a-kind animal Bret wants hunted.
+    visible_after_mission: afternoon-delight
+    links:
+      - veteran-hunted
+      - brets-target-decks
+    evidence:
+      basis: two-sources
+      note: Bret's strand opens after afternoon-delight in the repo (veteran-hunted); PowerPyx says coffee-break. The later one is the gate.
+    sources:
+      - url: https://psnprofiles.com/trophies/43531-grand-theft-auto-vi
+        title: "PSNProfiles: Grand Theft Auto VI trophies"
+        accessed: 2026-11-29
+      - url: https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/
+        title: "PowerPyx: GTA 6 trophy guide and roadmap"
+        accessed: 2026-11-29
+  - id: sneakthief
+    name: Sneakthief
+    grade: Bronze
+    kind: side
+    requirement: Hold up a jeweler without anyone spotting you.
+    visible_after_mission: prologue
+    links: []
+    evidence:
+      basis: two-sources
+      note: Shown from the start. The repo's yasmanis-jewelry-jobs (opens after first-impressions) may count, but only PowerPyx suggests it, so it is not linked.
+    sources:
+      - url: https://psnprofiles.com/trophies/43531-grand-theft-auto-vi
+        title: "PSNProfiles: Grand Theft Auto VI trophies"
+        accessed: 2026-11-29
+      - url: https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/
+        title: "PowerPyx: GTA 6 trophy guide and roadmap"
+        accessed: 2026-11-29
+  - id: maximum-withdrawal
+    name: Maximum Withdrawal
+    grade: Silver
+    kind: side
+    requirement: Clean out five vaults at banks, escaping after every job.
+    visible_after_mission: prologue
+    links: []
+    evidence:
+      basis: two-sources
+      note: Shown from the start. PowerPyx says the vault jobs open with the optional thats-where-the-money-is (after sunset); not linked, since the count is of vaults, not of that mission.
+    sources:
+      - url: https://psnprofiles.com/trophies/43531-grand-theft-auto-vi
+        title: "PSNProfiles: Grand Theft Auto VI trophies"
+        accessed: 2026-11-29
+      - url: https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/
+        title: "PowerPyx: GTA 6 trophy guide and roadmap"
+        accessed: 2026-11-29
+  - id: a-classic-blitz-play
+    name: A Classic Blitz Play
+    grade: Bronze
+    kind: side
+    requirement: Get clear of the police after hitting an armored truck.
+    visible_after_mission: prologue
+    links: []
+    evidence:
+      basis: two-sources
+      note: Shown from the start; PowerPyx says it pops inside the optional thats-where-the-money-is robbery.
+    sources:
+      - url: https://psnprofiles.com/trophies/43531-grand-theft-auto-vi
+        title: "PSNProfiles: Grand Theft Auto VI trophies"
+        accessed: 2026-11-29
+      - url: https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/
+        title: "PowerPyx: GTA 6 trophy guide and roadmap"
+        accessed: 2026-11-29
+  - id: retail-therapy
+    name: Retail Therapy
+    grade: Bronze
+    kind: side
+    requirement: Hold up three stores back to back alongside your partner, never losing your stars.
+    visible_after_mission: prologue
+    links: []
+    evidence:
+      basis: two-sources
+      note: "Shown from the start. VI Field Guide: three shop robberies in a row with the partner without the wanted level dropping. PowerPyx: possible from coffee-break (character switching)."
+    sources:
+      - url: https://psnprofiles.com/trophies/43531-grand-theft-auto-vi
+        title: "PSNProfiles: Grand Theft Auto VI trophies"
+        accessed: 2026-11-29
+      - url: https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/
+        title: "PowerPyx: GTA 6 trophy guide and roadmap"
+        accessed: 2026-11-29
+  - id: bad-luck-i-guess
+    name: Bad Luck, I Guess
+    grade: Bronze
+    kind: side
+    requirement: As Lucia, repeat the Payday Loans robbery and get away without a car.
+    visible_after_mission: credit-check
+    links: []
+    evidence:
+      basis: explicit-source
+      note: VI Field Guide says the Payday Loans robberies open after Credit Check, the latest plausible gate. yasmanis-payday-loans-jobs needs a repeat robbery, so a tick on it alone would not count; not linked.
+    sources:
+      - url: https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/
+        title: "PowerPyx: GTA 6 trophy guide and roadmap"
+        accessed: 2026-11-29
+      - url: https://psnprofiles.com/trophies/43531-grand-theft-auto-vi
+        title: "PSNProfiles: Grand Theft Auto VI trophies"
+        accessed: 2026-11-29
+      - url: https://vifieldguide.com/trophies/
+        title: "VI Field Guide: trophies"
+        accessed: 2026-11-29
+  - id: lets-go-bowling
+    name: Let's Go Bowling
+    grade: Bronze
+    kind: side
+    requirement: Leave the Kingpin bowling alley job carrying all three of its valuables.
+    visible_after_mission: coffee-break
+    links:
+      - kingpin-bowling-job
+    evidence:
+      basis: two-sources
+      note: "VI Field Guide and PowerPyx: after coffee-break; explicitly not missable."
+    sources:
+      - url: https://psnprofiles.com/trophies/43531-grand-theft-auto-vi
+        title: "PSNProfiles: Grand Theft Auto VI trophies"
+        accessed: 2026-11-29
+      - url: https://vifieldguide.com/trophies/
+        title: "VI Field Guide: trophies"
+        accessed: 2026-11-29
+      - url: https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/
+        title: "PowerPyx: GTA 6 trophy guide and roadmap"
+        accessed: 2026-11-29
+  - id: pest-control
+    name: Pest Control
+    grade: Bronze
+    kind: side
+    requirement: Hit a different gang's illegal setup, nine gangs in all.
+    visible_after_mission: prologue
+    links: []
+    evidence:
+      basis: two-sources
+      note: Nine gangs, one operation each. dunks-robbery-tips may contribute but is unconfirmed, so it is not linked.
+    sources:
+      - url: https://psnprofiles.com/trophies/43531-grand-theft-auto-vi
+        title: "PSNProfiles: Grand Theft Auto VI trophies"
+        accessed: 2026-11-29
+      - url: https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/
+        title: "KeenGamer: GTA 6 trophy guide and platinum roadmap"
+        accessed: 2026-11-29
+  - id: the-truth-is-out-there
+    name: The Truth Is Out There
+    grade: Bronze
+    kind: side
+    requirement: Discover and complete the hidden UFO encounter.
+    visible_after_mission: whats-in-the-bag
+    links:
+      - ufo-abduction
+    evidence:
+      basis: two-sources
+      note: "From chapter 2: ufo-abduction opens after whats-in-the-bag (PowerPyx, VI Field Guide)."
+    sources:
+      - url: https://psnprofiles.com/trophies/43531-grand-theft-auto-vi
+        title: "PSNProfiles: Grand Theft Auto VI trophies"
+        accessed: 2026-11-29
+      - url: https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/
+        title: "PowerPyx: GTA 6 trophy guide and roadmap"
+        accessed: 2026-11-29
+  - id: cunning-stunts
+    name: Cunning Stunts
+    grade: Silver
+    kind: activity
+    requirement: Land stunts until the tally hits 250.
+    visible_after_mission: prologue
+    links: []
+    evidence:
+      basis: two-sources
+      note: The trophy needs 250 stunts; the 100% checklist may need more (300 of 397, KeenGamer). That belongs to the checklist, not this trophy.
+    sources:
+      - url: https://psnprofiles.com/trophies/43531-grand-theft-auto-vi
+        title: "PSNProfiles: Grand Theft Auto VI trophies"
+        accessed: 2026-11-29
+      - url: https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/
+        title: "KeenGamer: GTA 6 trophy guide and platinum roadmap"
+        accessed: 2026-11-29
+  - id: master-of-none
+    name: Master of None
+    grade: Bronze
+    kind: activity
+    requirement: Play at least one round of every activity the game offers.
+    visible_after_mission: prologue
+    links: []
+    sources:
+      - url: https://psnprofiles.com/trophies/43531-grand-theft-auto-vi
+        title: "PSNProfiles: Grand Theft Auto VI trophies"
+        accessed: 2026-11-29
+      - url: https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/
+        title: "KeenGamer: GTA 6 trophy guide and platinum roadmap"
+        accessed: 2026-11-29
+  - id: the-shootist
+    name: The Shootist
+    grade: Silver
+    kind: activity
+    requirement: Hit the top medal tier in all 42 firing range tests.
+    visible_after_mission: prologue
+    links: []
+    sources:
+      - url: https://vifieldguide.com/trophies/
+        title: "VI Field Guide: trophies"
+        accessed: 2026-11-29
+      - url: https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/
+        title: "KeenGamer: GTA 6 trophy guide and platinum roadmap"
+        accessed: 2026-11-29
+  - id: top-fun
+    name: Top Fun
+    grade: Bronze
+    kind: activity
+    requirement: Fly the drone to first place on each of the 14 courses.
+    visible_after_mission: prologue
+    links: []
+    sources:
+      - url: https://psnprofiles.com/trophies/43531-grand-theft-auto-vi
+        title: "PSNProfiles: Grand Theft Auto VI trophies"
+        accessed: 2026-11-29
+      - url: https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/
+        title: "KeenGamer: GTA 6 trophy guide and platinum roadmap"
+        accessed: 2026-11-29
+      - url: https://redd.it/1y87ew7
+        title: "r/Trophies: Top Fun drone races"
+        accessed: 2026-11-29
+  - id: earn-cash-not-kudos
+    name: Earn Cash, Not Kudos
+    grade: Bronze
+    kind: activity
+    requirement: Take the win in twenty races, no repeats.
+    visible_after_mission: prologue
+    links: []
+    evidence:
+      basis: two-sources
+      note: VI Field Guide counts 40 races at six venues. race-against-yago and join-a-street-race partly count, but nothing ties them to this trophy, so none is linked.
+    sources:
+      - url: https://psnprofiles.com/trophies/43531-grand-theft-auto-vi
+        title: "PSNProfiles: Grand Theft Auto VI trophies"
+        accessed: 2026-11-29
+      - url: https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/
+        title: "PowerPyx: GTA 6 trophy guide and roadmap"
+        accessed: 2026-11-29
+  - id: baited-my-tackle
+    name: Baited My Tackle
+    grade: Bronze
+    kind: activity
+    requirement: Reel in the fish Cal dares you to catch.
+    visible_after_mission: coming-home
+    links:
+      - catch-a-bigger-fish
+    evidence:
+      basis: two-sources
+      note: "Not hidden. PowerPyx and VI Field Guide: after Cal's text (feng-shui); gated at coming-home, where catch-a-bigger-fish opens, the later of the two."
+    sources:
+      - url: https://psnprofiles.com/trophies/43531-grand-theft-auto-vi
+        title: "PSNProfiles: Grand Theft Auto VI trophies"
+        accessed: 2026-11-29
+      - url: https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/
+        title: "PowerPyx: GTA 6 trophy guide and roadmap"
+        accessed: 2026-11-29
+  - id: stick-fiddler
+    name: Stick Fiddler
+    grade: Bronze
+    kind: activity
+    requirement: Play an arcade game through to the end.
+    visible_after_mission: prologue
+    links: []
+    sources:
+      - url: https://psnprofiles.com/trophies/43531-grand-theft-auto-vi
+        title: "PSNProfiles: Grand Theft Auto VI trophies"
+        accessed: 2026-11-29
+      - url: https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/
+        title: "PowerPyx: GTA 6 trophy guide and roadmap"
+        accessed: 2026-11-29
+  - id: positive-mental-attitude
+    name: Positive Mental Attitude
+    grade: Bronze
+    kind: activity
+    requirement: Complete a meditation session at each of the 18 locations.
+    visible_after_mission: prologue
+    links:
+      - balcony-meditation
+    evidence:
+      basis: first-hand
+      note: "Treated as not missable (PowerPyx, VI Field Guide, r/Trophies 1y1kioi and 1y1eyb2: earned without Lucia's chapter 1 balcony session). One player reports being stuck at 17/18 without it (r/Trophies 1y6ofx8, 2026-11-28, latest patch). That report is the demotion trigger in ADR 0014; any cutoff would be tourist-trap. The balcony meditation moves the counter but is not required."
+    sources:
+      - url: https://psnprofiles.com/trophies/43531-grand-theft-auto-vi
+        title: "PSNProfiles: Grand Theft Auto VI trophies"
+        accessed: 2026-11-29
+      - url: https://redd.it/1y1kioi
+        title: "r/Trophies: Meditation is not missable"
+        accessed: 2026-11-29
+      - url: https://redd.it/1y6ofx8
+        title: "r/Trophies: the only possibly missable trophy is Chapter 1"
+        accessed: 2026-11-29
+  - id: one-last-thing
+    name: One Last Thing
+    grade: Bronze
+    kind: activity
+    requirement: Get 50 of the game's challenges ticked off.
+    visible_after_mission: prologue
+    links: []
+    evidence:
+      basis: two-sources
+      note: "VI Field Guide: 50 of 80 challenges (the 100% checklist wants 70)."
+    sources:
+      - url: https://psnprofiles.com/trophies/43531-grand-theft-auto-vi
+        title: "PSNProfiles: Grand Theft Auto VI trophies"
+        accessed: 2026-11-29
+      - url: https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/
+        title: "PowerPyx: GTA 6 trophy guide and roadmap"
+        accessed: 2026-11-29
+  - id: hot-together
+    name: Hot Together
+    grade: Bronze
+    kind: activity
+    requirement: As a pair, shake the cops after they escalate to four stars.
+    visible_after_mission: prologue
+    links: []
+    evidence:
+      basis: two-sources
+      note: Shown from the start. PowerPyx says it normally pops in thats-where-the-money-is and is earliest possible after coffee-break.
+    sources:
+      - url: https://psnprofiles.com/trophies/43531-grand-theft-auto-vi
+        title: "PSNProfiles: Grand Theft Auto VI trophies"
+        accessed: 2026-11-29
+      - url: https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/
+        title: "PowerPyx: GTA 6 trophy guide and roadmap"
+        accessed: 2026-11-29
+  - id: gunslinger
+    name: Gunslinger
+    grade: Bronze
+    kind: activity
+    requirement: Drop five foes in the course of a single Combat Focus.
+    visible_after_mission: prologue
+    links: []
+    sources:
+      - url: https://psnprofiles.com/trophies/43531-grand-theft-auto-vi
+        title: "PSNProfiles: Grand Theft Auto VI trophies"
+        accessed: 2026-11-29
+      - url: https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/
+        title: "PowerPyx: GTA 6 trophy guide and roadmap"
+        accessed: 2026-11-29
+  - id: catch-me-if-you-can
+    name: Catch Me If You Can
+    grade: Bronze
+    kind: activity
+    requirement: Steal a parked airliner at the airport and fly it away.
+    visible_after_mission: welcome-to-vice-city
+    links: []
+    evidence:
+      basis: best-guess
+      note: Hidden. No source names a mission; welcome-to-vice-city is a location guess (the airport is in Vice City). The requirement is to steal a passenger jet at a boarding bridge and fly about a kilometre away (PowerPyx, VI Field Guide, KeenGamer).
+    sources:
+      - url: https://psnprofiles.com/trophies/43531-grand-theft-auto-vi
+        title: "PSNProfiles: Grand Theft Auto VI trophies"
+        accessed: 2026-11-29
+      - url: https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/
+        title: "KeenGamer: GTA 6 trophy guide and platinum roadmap"
+        accessed: 2026-11-29
+  - id: challenging-tank
+    name: Challenging Tank
+    grade: Bronze
+    kind: activity
+    requirement: Roll out in a tank and trade fire with the soldiers.
+    visible_after_mission: prologue
+    links: []
+    evidence:
+      basis: safe-bound
+      note: "Hidden flag disputed: PSNProfiles and gtabase list it as hidden (28 hidden); VI Field Guide and GamerGuides list it as visible (27). Treated as hidden, the latest plausible visibility (ADR 0008). Latest plausible mission at which it is first earnable: chapter 1's free roam already reaches the Mile Zero tank and no source ties it to a later mission, so no later gate is supportable and the prologue holds. The requirement differs between guides (take a Mile Zero tank and fight soldiers; one AI-written guide says drive it about 25 seconds)."
+    sources:
+      - url: https://psnprofiles.com/trophies/43531-grand-theft-auto-vi
+        title: "PSNProfiles: Grand Theft Auto VI trophies"
+        accessed: 2026-11-29
+      - url: https://www.gtabase.com/gta-6/achievements
+        title: "gtabase: GTA 6 trophies and achievements"
+        accessed: 2026-11-29
+      - url: https://vifieldguide.com/trophies/challenging-tank/
+        title: "VI Field Guide: Challenging Tank"
+        accessed: 2026-11-29
+      - url: https://www.gamerguides.com/grand-theft-auto-vi/psn-trophies/challenging-tank
+        title: "GamerGuides: Challenging Tank"
+        accessed: 2026-11-29
+  - id: in-the-beginning
+    name: In The Beginning...
+    grade: Bronze
+    kind: activity
+    requirement: Have an Apple Martini on the roof terrace of the Ocean Beach bar.
+    visible_after_mission: ocean-beach
+    links: []
+    evidence:
+      basis: best-guess
+      note: Hidden. PowerPyx and VI Field Guide agree on the requirement (an Apple Martini at the Ocean View rooftop bar, Ocean Beach); only the gate is inferred, as the Ocean Beach mission.
+    sources:
+      - url: https://psnprofiles.com/trophies/43531-grand-theft-auto-vi
+        title: "PSNProfiles: Grand Theft Auto VI trophies"
+        accessed: 2026-11-29
+      - url: https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/
+        title: "PowerPyx: GTA 6 trophy guide and roadmap"
+        accessed: 2026-11-29
+      - url: https://vifieldguide.com/trophies/
+        title: "VI Field Guide: trophies"
+        accessed: 2026-11-29
+  - id: capital-offense
+    name: Capital Offense
+    grade: Bronze
+    kind: activity
+    requirement: Drive a showroom's blue sports car out through the window.
+    visible_after_mission: steal-the-zorrusso-for-randy
+    links: []
+    evidence:
+      basis: safe-bound
+      note: "Hidden. PowerPyx and VI Field Guide: the blue Banshee in the south Vice City showroom, needing the key cloner from steal-the-zorrusso-for-randy; the gate follows the #63 decision."
+    sources:
+      - url: https://psnprofiles.com/trophies/43531-grand-theft-auto-vi
+        title: "PSNProfiles: Grand Theft Auto VI trophies"
+        accessed: 2026-11-29
+      - url: https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/
+        title: "PowerPyx: GTA 6 trophy guide and roadmap"
+        accessed: 2026-11-29
+      - url: https://vifieldguide.com/trophies/
+        title: "VI Field Guide: trophies"
+        accessed: 2026-11-29
+  - id: personal-best
+    name: Personal Best
+    grade: Bronze
+    kind: activity
+    requirement: Push Strength to its cap for Jason and for Lucia.
+    visible_after_mission: coffee-break
+    links:
+      - partner-workouts
+    evidence:
+      basis: two-sources
+      note: "Hidden. Both guides: after coffee-break. The stat levels are on /stats (ADR 0009); jason-gym and motel-pool-weights also train it but go away, so only the partner workouts are linked."
+    sources:
+      - url: https://psnprofiles.com/trophies/43531-grand-theft-auto-vi
+        title: "PSNProfiles: Grand Theft Auto VI trophies"
+        accessed: 2026-11-29
+      - url: https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/
+        title: "PowerPyx: GTA 6 trophy guide and roadmap"
+        accessed: 2026-11-29
+  - id: actions-speak-louder
+    name: Actions Speak Louder
+    grade: Bronze
+    kind: activity
+    requirement: Reach a tally of 500 in the Criminal Profile menu.
+    visible_after_mission: prologue
+    links: []
+    evidence:
+      basis: two-sources
+      note: Hidden. 500 Criminal Profile actions, tracked only on the platform's progress bar.
+    sources:
+      - url: https://psnprofiles.com/trophies/43531-grand-theft-auto-vi
+        title: "PSNProfiles: Grand Theft Auto VI trophies"
+        accessed: 2026-11-29
+      - url: https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/
+        title: "PowerPyx: GTA 6 trophy guide and roadmap"
+        accessed: 2026-11-29
+  - id: ten-pin
+    name: Ten Pin
+    grade: Bronze
+    kind: activity
+    requirement: On a bike, send ten pedestrians flying with kicks inside a minute.
+    visible_after_mission: prologue
+    links: []
+    evidence:
+      basis: explicit-source
+      note: "Hidden. PowerPyx: kick 10 pedestrians off a bike within 60 seconds. No source names a mission."
+    sources:
+      - url: https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/
+        title: "PowerPyx: GTA 6 trophy guide and roadmap"
+        accessed: 2026-11-29
+      - url: https://psnprofiles.com/trophies/43531-grand-theft-auto-vi
+        title: "PSNProfiles: Grand Theft Auto VI trophies"
+        accessed: 2026-11-29
+  - id: dime-on-the-dollar
+    name: Dime on the Dollar
+    grade: Bronze
+    kind: activity
+    requirement: Clean $250,000 of dirty cash in total.
+    visible_after_mission: prologue
+    links: []
+    sources:
+      - url: https://psnprofiles.com/trophies/43531-grand-theft-auto-vi
+        title: "PSNProfiles: Grand Theft Auto VI trophies"
+        accessed: 2026-11-29
+      - url: https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/
+        title: "PowerPyx: GTA 6 trophy guide and roadmap"
+        accessed: 2026-11-29
+  - id: treat-yo-self
+    name: Treat Yo Self
+    grade: Bronze
+    kind: activity
+    requirement: Your combined purchases in stores must reach $100,000.
+    visible_after_mission: prologue
+    links: []
+    sources:
+      - url: https://psnprofiles.com/trophies/43531-grand-theft-auto-vi
+        title: "PSNProfiles: Grand Theft Auto VI trophies"
+        accessed: 2026-11-29
+      - url: https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/
+        title: "PowerPyx: GTA 6 trophy guide and roadmap"
+        accessed: 2026-11-29
+  - id: a-long-road
+    name: A Long Road
+    grade: Gold
+    kind: collect
+    requirement: Tick off every entry on the game's own progress checklist.
+    visible_after_mission: prologue
+    links: []
+    evidence:
+      basis: two-sources
+      note: The tracker target is 100%. The in-game checklist appears after the story; the tracker and the game's own percentage differ (12% against 20% in one report).
+    sources:
+      - url: https://psnprofiles.com/trophies/43531-grand-theft-auto-vi
+        title: "PSNProfiles: Grand Theft Auto VI trophies"
+        accessed: 2026-11-29
+      - url: https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/
+        title: "PowerPyx: GTA 6 trophy guide and roadmap"
+        accessed: 2026-11-29
+  - id: dont-touch-my-deck
+    name: Don't Touch My Deck
+    grade: Silver
+    kind: collect
+    requirement: Finish a trio of the collectible card sets.
+    visible_after_mission: prologue
+    links:
+      - collect-cards
+      - motel-cards
+    evidence:
+      basis: two-sources
+      note: Three of the 18 card sets.
+    sources:
+      - url: https://psnprofiles.com/trophies/43531-grand-theft-auto-vi
+        title: "PSNProfiles: Grand Theft Auto VI trophies"
+        accessed: 2026-11-29
+      - url: https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/
+        title: "KeenGamer: GTA 6 trophy guide and platinum roadmap"
+        accessed: 2026-11-29
+  - id: you-wainker
+    name: You WAiNKer!
+    grade: Silver
+    kind: collect
+    requirement: Find 100 of the WAiNK spots around the map.
+    visible_after_mission: prologue
+    links: []
+    evidence:
+      basis: two-sources
+      note: 100 of 108 WAiNK scans. collections-overview only mentions them, so nothing is linked.
+    sources:
+      - url: https://psnprofiles.com/trophies/43531-grand-theft-auto-vi
+        title: "PSNProfiles: Grand Theft Auto VI trophies"
+        accessed: 2026-11-29
+      - url: https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/
+        title: "PowerPyx: GTA 6 trophy guide and roadmap"
+        accessed: 2026-11-29
+  - id: whip-it-good
+    name: Whip It Good
+    grade: Bronze
+    kind: collect
+    requirement: Your discovery log must reach 100 different rides.
+    visible_after_mission: prologue
+    links: []
+    sources:
+      - url: https://psnprofiles.com/trophies/43531-grand-theft-auto-vi
+        title: "PSNProfiles: Grand Theft Auto VI trophies"
+        accessed: 2026-11-29
+      - url: https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/
+        title: "PowerPyx: GTA 6 trophy guide and roadmap"
+        accessed: 2026-11-29
+  - id: the-goodtime-state
+    name: The Goodtime State
+    grade: Bronze
+    kind: collect
+    requirement: "Leave no part of the map covered in fog: there are 52 to clear."
+    visible_after_mission: prologue
+    links:
+      - finish-exploring
+    evidence:
+      basis: two-sources
+      note: 52 map parts do not match the 27 areas in areas.yaml; finish-exploring is the closest checklist item.
+    sources:
+      - url: https://psnprofiles.com/trophies/43531-grand-theft-auto-vi
+        title: "PSNProfiles: Grand Theft Auto VI trophies"
+        accessed: 2026-11-29
+      - url: https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/
+        title: "KeenGamer: GTA 6 trophy guide and platinum roadmap"
+        accessed: 2026-11-29
+      - url: https://vifieldguide.com/trophies/the-goodtime-state/
+        title: "VI Field Guide: The Goodtime State"
+        accessed: 2026-11-29
+  - id: little-boxes
+    name: Little Boxes
+    grade: Bronze
+    kind: collect
+    requirement: Become the owner of the eight garages that are for sale.
+    visible_after_mission: prologue
+    links: []
+    evidence:
+      basis: two-sources
+      note: "Only the eight purchasable garages count ($160,000 in all); the free and reward garages do not. PowerPyx: they unlock after daily-driver. Forum threads report the trophy possibly bugged."
+    sources:
+      - url: https://psnprofiles.com/trophies/43531-grand-theft-auto-vi
+        title: "PSNProfiles: Grand Theft Auto VI trophies"
+        accessed: 2026-11-29
+      - url: https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/
+        title: "KeenGamer: GTA 6 trophy guide and platinum roadmap"
+        accessed: 2026-11-29
+  - id: on-the-spot
+    name: On the Spot
+    grade: Bronze
+    kind: collect
+    requirement: Complete ten registrations through the Scooter Bros service.
+    visible_after_mission: moses
+    links: []
+    evidence:
+      basis: two-sources
+      note: Names the Scooter Bros app, which comes with the moses mission, so it is gated there (the prologue otherwise). Moses registrations are the Scooter Bros path.
+    sources:
+      - url: https://psnprofiles.com/trophies/43531-grand-theft-auto-vi
+        title: "PSNProfiles: Grand Theft Auto VI trophies"
+        accessed: 2026-11-29
+      - url: https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/
+        title: "PowerPyx: GTA 6 trophy guide and roadmap"
+        accessed: 2026-11-29
+  - id: vice-got-a-price
+    name: Vice Got a Price!
+    grade: Platinum
+    kind: collect
+    requirement: Collect the rest of the list.
+    visible_after_mission: prologue
+    links: []
+    evidence:
+      basis: two-sources
+      note: The Platinum needs every other trophy. No trophy is missable (PowerPyx, VI Field Guide, r/Trophies).
+    sources:
+      - url: https://psnprofiles.com/trophies/43531-grand-theft-auto-vi
+        title: "PSNProfiles: Grand Theft Auto VI trophies"
+        accessed: 2026-11-29
+      - url: https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/
+        title: "PowerPyx: GTA 6 trophy guide and roadmap"
+        accessed: 2026-11-29
