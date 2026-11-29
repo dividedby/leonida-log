@@ -4,7 +4,7 @@ import {
   type CuratedData,
   type Trophy,
 } from "./curated";
-import { namesTitle } from "./item-text";
+import { missionOrderOf, missionTitleLeaks, namesTitle } from "./item-text";
 
 /**
  * The text rules for trophies.yaml (ADR 0014), used by the curated data tests:
@@ -21,23 +21,7 @@ import { namesTitle } from "./item-text";
  * `opens_after` anchor). A trophy awarded by a mission may name it.
  */
 export function trophyMissionTitleLeaks(data: CuratedData): string[] {
-  const order = new Map(data.missions.map((m) => [m.slug, m.order]));
-  const orderOf = (slug: string) => order.get(slug) ?? 0;
-  const leaks: string[] = [];
-  for (const t of trophyTexts(data.trophies)) {
-    const showsAt = orderOf(t.visibleAfter);
-    for (const m of data.missions) {
-      if (m.order > showsAt && namesTitle(t.text, m.title)) {
-        leaks.push(`${t.where} names mission ${m.slug}`);
-      }
-    }
-    for (const o of data.optionalMissions) {
-      if (o.opensOrder > showsAt && namesTitle(t.text, o.title)) {
-        leaks.push(`${t.where} names optional ${o.slug}`);
-      }
-    }
-  }
-  return leaks;
+  return missionTitleLeaks(trophyTexts(data.trophies), data);
 }
 
 /**
@@ -47,8 +31,7 @@ export function trophyMissionTitleLeaks(data: CuratedData): string[] {
  * first mission or later, so its own name passes at its own gate.
  */
 export function trophyChapterNameLeaks(data: CuratedData): string[] {
-  const order = new Map(data.missions.map((m) => [m.slug, m.order]));
-  const orderOf = (slug: string) => order.get(slug) ?? 0;
+  const orderOf = missionOrderOf(data);
   const leaks: string[] = [];
   for (const t of trophyTexts(data.trophies)) {
     const showsAt = orderOf(t.visibleAfter);
@@ -63,7 +46,7 @@ export function trophyChapterNameLeaks(data: CuratedData): string[] {
 }
 
 /** Words shared in a row at or above this length make a requirement a near copy. */
-export const NEAR_COPY_RUN = 4;
+const NEAR_COPY_RUN = 4;
 
 const NUMBER_WORDS = [
   "zero",
@@ -178,9 +161,9 @@ const FUNCTION_WORDS = new Set([
 ]);
 
 /** Share of a requirement's content words found in one line that makes it a copy. */
-export const NEAR_COPY_OVERLAP = 0.6;
+const NEAR_COPY_OVERLAP = 0.6;
 /** ...provided they share at least this many content words. */
-export const NEAR_COPY_OVERLAP_MIN = 3;
+const NEAR_COPY_OVERLAP_MIN = 3;
 
 /** Strips a trailing ing, ed or s, never leaving fewer than three letters. */
 function stem(word: string): string {

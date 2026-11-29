@@ -80,3 +80,36 @@ export function itemTitleLeaks(data: CuratedData): string[] {
   }
   return leaks;
 }
+
+/** A main mission's global order by slug (0 when unknown). */
+export function missionOrderOf(data: CuratedData): (slug: string) => number {
+  const order = new Map(data.missions.map((m) => [m.slug, m.order]));
+  return (slug) => order.get(slug) ?? 0;
+}
+
+/**
+ * Every place where gated text names a main mission later than the text's
+ * visible_after_mission, or an optional mission that opens later (its
+ * `opens_after` anchor). Shared by the training and trophy text rules.
+ */
+export function missionTitleLeaks(
+  texts: { where: string; text: string; visibleAfter: string }[],
+  data: CuratedData,
+): string[] {
+  const orderOf = missionOrderOf(data);
+  const leaks: string[] = [];
+  for (const t of texts) {
+    const showsAt = orderOf(t.visibleAfter);
+    for (const m of data.missions) {
+      if (m.order > showsAt && namesTitle(t.text, m.title)) {
+        leaks.push(`${t.where} names mission ${m.slug}`);
+      }
+    }
+    for (const o of data.optionalMissions) {
+      if (o.opensOrder > showsAt && namesTitle(t.text, o.title)) {
+        leaks.push(`${t.where} names optional ${o.slug}`);
+      }
+    }
+  }
+  return leaks;
+}
