@@ -7,6 +7,7 @@ import {
   SPOILER_MODES,
   STATS,
   THEMES,
+  collectibleCounts,
   itemChecks,
   progress,
   statLevels,
@@ -16,9 +17,9 @@ import {
   type Theme,
 } from "./schema";
 
-/** A mission or item slug that curated data doesn't contain. */
+/** A mission, item or collectible set id that curated data doesn't contain. */
 export class UnknownRefError extends Error {
-  constructor(kind: "mission" | "item", slug: string) {
+  constructor(kind: "mission" | "item" | "collectible set", slug: string) {
     super(`Unknown ${kind}: ${slug}`);
     this.name = "UnknownRefError";
   }
@@ -72,6 +73,8 @@ export function createRepository(db: Db, curated: CuratedData) {
     ...curated.training.challenges.map((c) => c.id),
     ...curated.trophies.map((t) => t.id),
   ]);
+
+  const setTotals = new Map(curated.collectibles.map((s) => [s.id, s.total]));
 
   function upsertProgress(
     patch: Partial<Progress>,
@@ -183,6 +186,49 @@ export function createRepository(db: Db, curated: CuratedData) {
         .onConflictDoUpdate({
           target: [statLevels.character, statLevels.stat],
           set: { level, updatedAt: now },
+        })
+        .run();
+    },
+
+    /** Stored counts by set id, hidden sets and orphans included: the caller gates and clamps. */
+    collectibleCounts(): Map<string, number> {
+      return new Map(
+        db
+          .select({
+            id: collectibleCounts.setId,
+            found: collectibleCounts.found,
+          })
+          .from(collectibleCounts)
+          .all()
+          .map((r) => [r.id, r.found]),
+      );
+    },
+
+    /**
+     * Sets a collectible set's found count to a target value, 0 included, so a
+     * repeat is idempotent. Whether the set is visible is the caller's check
+     * (isSetCountable); the upper bound is the set's total, checked here since
+     * the table only has found >= 0.
+     */
+    setCollectibleCount(
+      setId: string,
+      found: number,
+      now: Date = new Date(),
+    ): void {
+      const total = setTotals.get(setId);
+      if (total === undefined) {
+        throw new UnknownRefError("collectible set", setId);
+      }
+      if (!Number.isInteger(found) || found < 0 || found > total) {
+        throw new InvalidValueError(
+          `Invalid collectible count: ${found} (0-${total})`,
+        );
+      }
+      db.insert(collectibleCounts)
+        .values({ setId, found, updatedAt: now })
+        .onConflictDoUpdate({
+          target: collectibleCounts.setId,
+          set: { found, updatedAt: now },
         })
         .run();
     },
