@@ -33,7 +33,11 @@ export interface Handler {
   /** `null` means the worker does not answer: no `respondWith`. */
   handleFetch(req: RequestLike): Promise<Response | null>;
   handleMessage(msg: unknown): Promise<void>;
-  /** Resolves when every queued state change and background save is done. */
+  /**
+   * Resolves when every queued state change and background save is done,
+   * including a navigation's read, observation and save, which run after its
+   * response has been handed back. The worker passes it to `waitUntil`.
+   */
   settled(): Promise<void>;
 }
 
@@ -248,41 +252,56 @@ export function createHandler(options: HandlerOptions): Handler {
     }
   }
 
-  /** Observes a document response, saves it when allowed, hands it back. */
-  async function processDocument(
+  /**
+   * Starts observing a document response: reads a clone, checks it, applies
+   * the observation and saves when allowed. Returns null when the response is
+   * not a same-origin 200 HTML document, which is no observation at all. The
+   * caller hands the original response to the browser at once and keeps this
+   * work in the background; the clone is taken before anyone reads the body.
+   */
+  function observeDocument(
     req: RequestLike,
     res: Response,
     sentTick: number,
-  ): Promise<Response> {
+  ): Promise<void> | null {
     const type = (res.headers.get("content-type") ?? "").toLowerCase();
     const isHtml200 =
       res.status === 200 &&
       type.startsWith("text/html") &&
       urlOrigin(res.url) === origin;
-    if (!isHtml200) return res;
+    if (!isHtml200) return null;
 
-    let html: string;
+    let copy: Response;
     try {
-      html = await res.clone().text();
+      copy = res.clone();
     } catch {
-      return res;
+      return null;
     }
-    const saveable = isSavable(req, res, html, origin);
-    try {
-      await apply(
-        {
-          kind: "response",
-          stamp: parseStamp(html),
-          sentTick,
-          isHtml200: true,
-        },
-        saveable.ok ? () => savePage(req.url, html, saveable.stamp) : undefined,
-      );
-    } catch {
-      // The page still opens. D is already updated in memory, and the serve
-      // rule checks every entry's stamp against it.
-    }
-    return res;
+    return (async () => {
+      let html: string;
+      try {
+        html = await copy.text();
+      } catch {
+        return;
+      }
+      const saveable = isSavable(req, res, html, origin);
+      try {
+        await apply(
+          {
+            kind: "response",
+            stamp: parseStamp(html),
+            sentTick,
+            isHtml200: true,
+          },
+          saveable.ok
+            ? () => savePage(req.url, html, saveable.stamp)
+            : undefined,
+        );
+      } catch {
+        // The page still opens. D is already updated in memory, and the serve
+        // rule checks every entry's stamp against it.
+      }
+    })();
   }
 
   async function navigate(req: RequestLike): Promise<Response> {
@@ -293,7 +312,11 @@ export function createHandler(options: HandlerOptions): Handler {
     } catch {
       return serveSaved(req);
     }
-    return processDocument(req, res, sentTick);
+    // Headers are here: the browser gets the response now, and `settled()`
+    // (so `waitUntil`) covers the read, the observation and the save.
+    const work = observeDocument(req, res, sentTick);
+    if (work) inBackground(work);
+    return res;
   }
 
   async function postNavigate(req: RequestLike): Promise<Response> {
@@ -397,7 +420,7 @@ export function createHandler(options: HandlerOptions): Handler {
     const sentTick = bump();
     try {
       const res = await options.fetch(req);
-      await processDocument(req, res, sentTick);
+      await observeDocument(req, res, sentTick);
     } catch {
       // Offline or failed: nothing to save.
     }

@@ -128,6 +128,7 @@ describe("a navigation online", () => {
 
     expect(out).toBe(res);
     expect(await out!.text()).toBe(html);
+    await handler.settled();
     expect(pageKeys(caches)).toEqual(["/map"]);
     const entry = caches.stores.get(PAGES_CACHE)!.entries.get(`${ORIGIN}/map`)!;
     expect(entry.body).toBe(html);
@@ -135,10 +136,75 @@ describe("a navigation online", () => {
     expect(savedState(caches)).toEqual({ D: A.raw, lastRev: A.rev });
   });
 
+  it("hands the response back once headers arrive, however long the body takes", async () => {
+    const { handler, server, caches } = setup();
+    let finish!: () => void;
+    const encoder = new TextEncoder();
+    const html = doc(A);
+    const body = new ReadableStream<Uint8Array>({
+      start(controller) {
+        controller.enqueue(encoder.encode(html.slice(0, 40)));
+        finish = () => {
+          controller.enqueue(encoder.encode(html.slice(40)));
+          controller.close();
+        };
+      },
+    });
+    const res = response(body, "/map");
+    server.respond = () => res;
+
+    // Resolves while the body is still open: nothing waits for it.
+    expect(await handler.handleFetch(request("/map"))).toBe(res);
+    expect(pageKeys(caches)).toEqual([]);
+
+    finish();
+    expect(await res.text()).toBe(html);
+    await handler.settled();
+    expect(pageKeys(caches)).toEqual(["/map"]);
+    expect(savedState(caches)?.D).toBe(A.raw);
+  });
+
+  it("saves in the background: the save is there after settled()", async () => {
+    const { handler, server, caches } = setup();
+    server.respond = () => response(doc(A), "/map");
+    await handler.handleFetch(request("/map"));
+    await handler.settled();
+    expect(pageKeys(caches)).toEqual(["/map"]);
+  });
+
+  it("still orders the save by the request's send tick", async () => {
+    // A document sent before an action's response, delivered after it, is
+    // refused by rule 3 even though its response was handed back at once.
+    const { handler, server, caches } = await preloaded({
+      D: A,
+      lastRev: A.rev,
+    });
+    const early = deferred<Response>();
+    server.respond = (req) =>
+      req.method === "POST"
+        ? response("", "/", { headers: { "x-action-redirect": "/;push" } })
+        : early.promise;
+    const earlyNav = handler.handleFetch(request("/early"));
+    await flush();
+    await handler.handleFetch(
+      request("/", {
+        method: "POST",
+        mode: "cors",
+        headers: { "next-action": "x" },
+      }),
+    );
+    early.resolve(response(doc(B), "/early"));
+    await earlyNav;
+    await handler.settled();
+    expect(pageKeys(caches)).toEqual([]);
+    expect(savedState(caches)?.D).toBeNull();
+  });
+
   it("saves under the key without the hash", async () => {
     const { handler, server, caches } = setup();
     server.respond = () => response(doc(A), "/onboarding");
     await handler.handleFetch(request("/onboarding?chapter=2#y"));
+    await handler.settled();
     expect(pageKeys(caches)).toEqual(["/onboarding?chapter=2"]);
   });
 
@@ -150,6 +216,7 @@ describe("a navigation online", () => {
     });
     server.respond = () => response(doc(B), "/map");
     await handler.handleFetch(request("/map"));
+    await handler.settled();
     expect(pageKeys(caches)).toEqual(["/map"]);
     expect(savedState(caches)?.D).toBe(B.raw);
   });
@@ -162,6 +229,7 @@ describe("a navigation online", () => {
     });
     server.respond = () => response(doc(A), "/map");
     await handler.handleFetch(request("/map"));
+    await handler.settled();
     expect(pageKeys(caches)).toEqual(["/map", "/more"]);
   });
 
@@ -190,6 +258,7 @@ describe("a navigation online", () => {
     await statics.put(`${ORIGIN}/_next/static/old.js`, new Response("x"));
     server.respond = () => response("<html><body>edge</body></html>", "/map");
     await handler.handleFetch(request("/map"));
+    await handler.settled();
     expect(savedState(caches)).toEqual({ D: null, lastRev: A.rev });
     server.respond = () => response(doc(OTHER_BUILD), "/map");
     await handler.handleFetch(request("/map"));
@@ -219,6 +288,7 @@ describe("a navigation online", () => {
     const res = make();
     server.respond = () => res;
     expect(await handler.handleFetch(request("/map"))).toBe(res);
+    await handler.settled();
     expect(pageKeys(caches)).toEqual(["/more"]);
     expect(savedState(caches)).toEqual({ D: A.raw, lastRev: A.rev });
     expect(caches.stores.has(STATIC_CACHE)).toBe(false);
@@ -233,6 +303,7 @@ describe("a navigation online", () => {
     const res = response(doc(B), "/map", { redirected: true });
     server.respond = () => res;
     expect(await handler.handleFetch(request("/map"))).toBe(res);
+    await handler.settled();
     expect(pageKeys(caches)).toEqual([]);
     expect(savedState(caches)?.D).toBe(B.raw);
   });
@@ -249,6 +320,7 @@ describe("a navigation online", () => {
     );
     server.respond = () => login;
     expect(await handler.handleFetch(request("/map"))).toBe(login);
+    await handler.settled();
     expect(pageKeys(caches)).toEqual([]);
     expect(savedState(caches)?.D).toBeNull();
   });
@@ -270,6 +342,20 @@ describe("a navigation online", () => {
     expect(done).toBe(false);
     slow.resolve(response(doc(A, "<main>fresh</main>"), "/map"));
     expect(await (await pending)!.text()).toContain("fresh");
+  });
+
+  it("never swaps in the saved copy for a response whose body is slow", async () => {
+    const { handler, server } = await preloaded({
+      D: A,
+      lastRev: A.rev,
+      pages: { "/map": { stamp: A, html: doc(A, "<main>old</main>") } },
+    });
+    const res = response(
+      new ReadableStream<Uint8Array>({ start() {} }),
+      "/map",
+    );
+    server.respond = () => res;
+    expect(await handler.handleFetch(request("/map"))).toBe(res);
   });
 });
 
@@ -295,6 +381,7 @@ describe("a navigation offline", () => {
     const { handler, server } = setup();
     server.respond = () => response(doc(A, "<main>saved</main>"), "/map");
     await handler.handleFetch(request("/map"));
+    await handler.settled();
     server.respond = () => {
       throw new TypeError("offline");
     };
@@ -306,6 +393,7 @@ describe("a navigation offline", () => {
     const first = setup();
     first.server.respond = () => response(doc(A), "/map");
     await first.handler.handleFetch(request("/map"));
+    await first.handler.settled();
     const second = setup({ caches: first.caches });
     const res = (await second.handler.handleFetch(request("/map")))!;
     expect(res.status).toBe(200);

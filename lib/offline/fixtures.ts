@@ -47,7 +47,7 @@ export interface ResponseInit2 {
 
 /** A Response with the read-only fields a real fetch sets, which `new Response` cannot. */
 export function response(
-  body: string | null,
+  body: BodyInit | null,
   path: string,
   init: ResponseInit2 = {},
 ): Response {

@@ -60,6 +60,8 @@ interface Totals {
   steps: number;
   nonNullD: number;
   served: number;
+  probed: number;
+  restarts: number;
   deliveredDocs: number;
   droppedMessages: number;
   actions: number;
@@ -88,26 +90,28 @@ async function simulate(seed: number, totals: Totals) {
   let now = 1_000_000;
   const pending: Pending[] = [];
   const messages: { render: Render; path: string }[] = [];
-  const handler = createHandler({
-    fetch: async (req) => {
-      if (req.headers.has("x-sim-offline")) throw new TypeError("offline");
-      const d = deferred<Response>();
-      const url = new URL(req.url);
-      pending.push({
-        kind: req.method === "POST" ? "action" : "doc",
-        path: url.pathname + url.search,
-        gate: req.headers.has("x-sim-gate"),
-        handled: false,
-        render: null,
-        resolve: d.resolve,
-      });
-      return d.promise;
-    },
-    caches,
-    clock: { now: () => now, wait: async () => {} },
-    origin: ORIGIN,
-    fallbackHtml: "<html>offline</html>",
-  });
+  const makeHandler = () =>
+    createHandler({
+      fetch: async (req) => {
+        if (req.headers.has("x-sim-offline")) throw new TypeError("offline");
+        const d = deferred<Response>();
+        const url = new URL(req.url);
+        pending.push({
+          kind: req.method === "POST" ? "action" : "doc",
+          path: url.pathname + url.search,
+          gate: req.headers.has("x-sim-gate"),
+          handled: false,
+          render: null,
+          resolve: d.resolve,
+        });
+        return d.promise;
+      },
+      caches,
+      clock: { now: () => now, wait: async () => {} },
+      origin: ORIGIN,
+      fallbackHtml: "<html>offline</html>",
+    });
+  let handler = makeHandler();
 
   const track = (call: Promise<unknown>) => {
     call.catch((error) => failures.push(error));
@@ -125,7 +129,7 @@ async function simulate(seed: number, totals: Totals) {
     return raw ? (JSON.parse(raw) as { D: string | null }).D : null;
   };
 
-  const check = (where: string) => {
+  const check = async (where: string) => {
     const D = persistedD();
     if (D !== null) {
       expect(observed, `${where}: D set with nothing observed`).not.toBeNull();
@@ -142,6 +146,19 @@ async function simulate(seed: number, totals: Totals) {
         new Headers(entry.headers).get(STAMP_HEADER),
         `${where}: ${key} is labelled with another stamp than its body's`,
       ).toBe(parseStamp(entry.body)?.raw);
+    }
+    // What would actually be served: ask the worker, offline, for every
+    // page the phone could open. A 200 must carry the newest observed render.
+    for (const path of PATHS) {
+      const res = await handler.handleFetch(
+        request(path, { headers: { "x-sim-offline": "1" } }),
+      );
+      if (res!.status !== 200) continue;
+      expect(
+        parseStamp(await res!.text())?.raw,
+        `${where}: ${path} would be served, but is not the newest observed render`,
+      ).toBe(observed?.stamp?.raw);
+      totals.probed += 1;
     }
   };
 
@@ -232,6 +249,14 @@ async function simulate(seed: number, totals: Totals) {
       else messages.push({ render, path: pick(PATHS) });
     },
     deliverMessage,
+    async restart() {
+      // The worker is killed: requests it had in flight never answer, and a
+      // new one starts over the same caches with its counters at zero.
+      await quiesce();
+      pending.length = 0;
+      handler = makeHandler();
+      totals.restarts += 1;
+    },
     async offline() {
       const res = await handler.handleFetch(
         request(pick(PATHS), { headers: { "x-sim-offline": "1" } }),
@@ -256,7 +281,8 @@ async function simulate(seed: number, totals: Totals) {
     ["deliver", 0.28],
     ["rsc", 0.06],
     ["deliverMessage", 0.07],
-    ["offline", 0.19],
+    ["restart", 0.03],
+    ["offline", 0.16],
   ];
 
   for (let step = 0; step < STEPS; step++) {
@@ -270,7 +296,7 @@ async function simulate(seed: number, totals: Totals) {
     }
     await steps[name]();
     totals.steps += 1;
-    check(`seed ${seed} step ${step} (${name})`);
+    await check(`seed ${seed} step ${step} (${name})`);
   }
 
   // Drain: everything still in flight lands, in random order.
@@ -282,7 +308,7 @@ async function simulate(seed: number, totals: Totals) {
     await deliverMessage();
     for (const p of pending) if (!p.handled) handle(p);
     await deliver(true);
-    check(`seed ${seed} drain`);
+    await check(`seed ${seed} drain`);
   }
   expect(pending, `seed ${seed}: requests still in flight`).toEqual([]);
   expect(failures, `seed ${seed}: the handler rejected`).toEqual([]);
@@ -310,6 +336,8 @@ describe("simulation: no saved page is served ahead of the mission", () => {
       steps: 0,
       nonNullD: 0,
       served: 0,
+      probed: 0,
+      restarts: 0,
       deliveredDocs: 0,
       droppedMessages: 0,
       actions: 0,
@@ -323,5 +351,7 @@ describe("simulation: no saved page is served ahead of the mission", () => {
     expect(totals.deliveredDocs).toBeGreaterThan(SEEDS * 10);
     expect(totals.droppedMessages).toBeGreaterThan(SEEDS);
     expect(totals.actions).toBeGreaterThan(SEEDS * 5);
+    expect(totals.restarts).toBeGreaterThan(SEEDS);
+    expect(totals.probed).toBeGreaterThan(SEEDS * 10);
   }, 30_000);
 });
