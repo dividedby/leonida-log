@@ -7,6 +7,7 @@ import { itemDetail } from "@/lib/checklist";
 import { loadCurated } from "@/lib/curated-load";
 import { areaSheet } from "@/lib/map";
 import { parseStamp } from "@/lib/offline/stamp";
+import { trophyDetail } from "@/lib/trophies";
 
 const state = vi.hoisted(() => ({
   progress: {
@@ -54,12 +55,17 @@ const { default: Done } = await import("./done/page");
 const { default: MapScreen } = await import("./map/page");
 const { default: AreaScreen } = await import("./map/[area]/page");
 const { default: More } = await import("./more/page");
+const { default: Trophies } = await import("./more/trophies/page");
+const { default: TrophyDetail } = await import("./more/trophies/[id]/page");
 const { default: Onboarding } = await import("./onboarding/page");
 const { default: Stats } = await import("./stats/page");
 const { default: Components } = await import("./components/page");
 
 // A point of no return, so /done renders; an item and an area visible there.
 const MISSION = "tourist-trap";
+const TROPHY =
+  real.trophies.find((t) => trophyDetail(real, MISSION, new Set(), t.id))?.id ??
+  "";
 const ITEM = real.items.find((i) => itemDetail(real, i.id, MISSION))?.id ?? "";
 const AREA =
   real.areas.find((a) => areaSheet(real, MISSION, new Set(), a.slug))?.slug ??
@@ -81,6 +87,12 @@ const pages: [string, string, () => unknown][] = [
     () => AreaScreen({ params: Promise.resolve({ area: AREA }) }),
   ],
   ["app/more/page.tsx", "/more", () => More()],
+  ["app/more/trophies/page.tsx", "/more/trophies", () => Trophies()],
+  [
+    "app/more/trophies/[id]/page.tsx",
+    `/more/trophies/${TROPHY}`,
+    () => TrophyDetail({ params: Promise.resolve({ id: TROPHY }) }),
+  ],
   [
     "app/onboarding/page.tsx",
     "/onboarding",

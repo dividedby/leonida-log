@@ -1,10 +1,12 @@
 import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
 import { ChecklistRow } from "@/components/ChecklistRow/ChecklistRow";
+import { GateStamp } from "@/components/GateStamp/GateStamp";
 import { LockedRow } from "@/components/LockedRow/LockedRow";
 import { PostcardHeader } from "@/components/PostcardHeader/PostcardHeader";
 import { TabBar } from "@/components/TabBar/TabBar";
 import { getCurated, getRepository } from "@/lib/server/data";
+import { requestProgress } from "@/lib/server/request";
 import { trophyDetail } from "@/lib/trophies";
 import { setItemChecked } from "../../../actions";
 import { SectionRows } from "../../../SectionRows";
@@ -26,7 +28,7 @@ export default async function TrophyDetail({
 }) {
   const { id } = await params;
   const repo = getRepository();
-  const { currentMission } = repo.getProgress();
+  const { currentMission } = requestProgress();
   if (currentMission === null) redirect("/onboarding");
 
   const detail = trophyDetail(
@@ -39,6 +41,7 @@ export default async function TrophyDetail({
 
   return (
     <div className={styles.frame}>
+      <GateStamp />
       <PostcardHeader
         eyebrow="Trophies"
         title={detail.name}
