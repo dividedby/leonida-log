@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Anton, Work_Sans } from "next/font/google";
+import { OfflineBanner } from "@/components/OfflineBanner/OfflineBanner";
 import { themeAttribute } from "@/lib/settings";
 import { gateStamp } from "@/lib/offline/stamp-server";
 import { requestProgress } from "@/lib/server/request";
@@ -54,7 +55,10 @@ export default function RootLayout({
       data-theme={themeAttribute(progress.theme)}
       data-gate-stamp={gateStamp(progress)}
     >
-      <body>{children}</body>
+      <body>
+        <OfflineBanner />
+        {children}
+      </body>
     </html>
   );
 }

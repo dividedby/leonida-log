@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { ActionForm } from "@/components/ActionForm/ActionForm";
 import { GateStamp } from "@/components/GateStamp/GateStamp";
 import { PostcardHeader } from "@/components/PostcardHeader/PostcardHeader";
 import { PrimaryButton } from "@/components/PrimaryButton/PrimaryButton";
@@ -79,7 +80,7 @@ export default async function Onboarding({
               {view.missions.map((mission) => (
                 <li key={mission.order}>
                   {mission.selected && view.selected ? (
-                    <form
+                    <ActionForm
                       className={styles.selected}
                       action={saveStoryPosition}
                     >
@@ -97,7 +98,7 @@ export default async function Onboarding({
                       <PrimaryButton type="submit">
                         I&apos;m on this mission
                       </PrimaryButton>
-                    </form>
+                    </ActionForm>
                   ) : (
                     <Link
                       className={styles.row}

@@ -64,6 +64,7 @@ Small-text pairs (light / dark ratio):
 | `--on-pink` on `--pink-fill` | 4.51  | 6.31  |
 | `--on-teal` on `--teal-fill` | 4.50  | 8.95  |
 | `--teal-text` on `--on-teal` | 5.00  | 8.95  |
+| `--muted` on `--rule`        | 4.58  | 5.80  |
 
 Shapes (3:1): `--pink` on ground 4.18 / 6.31, on card 3.78 / 5.72; `--muted` checkbox border on ground 5.99 / 7.60; the check mark `--on-pink` on `--pink` 4.18 / 6.31.
 
