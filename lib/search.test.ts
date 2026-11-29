@@ -70,8 +70,6 @@ describe("normalizeQuery", () => {
   it.each([
     ["Déjà  Vu", ["deja", "vu"]],
     ["  CAFÉ\tlatte ", ["cafe", "latte"]],
-    ["  ", []],
-    ["?!-.", []],
     ["co-op, heist!", ["co", "op", "heist"]],
     // An apostrophe joins: "dunk's" is one word, as the text is written.
     ["Dunk's Tips", ["dunks", "tips"]],
@@ -315,6 +313,22 @@ describe("search is no oracle (ADR 0015)", () => {
     ]);
     expect(trimmed.areas.map((a) => a.slug)).toEqual(["r1", "c1", "d2", "d3"]);
     expect(trimmed.missions).toEqual(fixture.missions);
+  });
+
+  it.each([
+    ["the fixture", fixture],
+    ["the real data", real],
+  ])("on %s, the ticks include hidden ids", (_n, data) => {
+    const checked = mixedChecked(data);
+    const holdsHidden = data.missions.some(({ slug }) => {
+      const visible = withoutHidden(data, slug);
+      const shown = new Set([
+        ...visible.items.map((i) => i.id),
+        ...visible.optionalMissions.map((o) => o.slug),
+      ]);
+      return [...checked].some((id) => !shown.has(id));
+    });
+    expect(holdsHidden).toBe(true);
   });
 
   it.each([

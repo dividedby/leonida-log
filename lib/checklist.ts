@@ -108,6 +108,49 @@ export function filterSection(
   return section(s.key, s.title, s.rows.filter(keep));
 }
 
+/** An unticked row past its cutoff can't be done; a ticked one stays put so it can be unticked. */
+export function isGone(
+  row: ChecklistRowData,
+  checked: ReadonlySet<string>,
+): boolean {
+  return row.closes.state === "closed" && !checked.has(row.id);
+}
+
+export type RowGroup = Category | "optional";
+
+/**
+ * Rows in the checklist's section order: one section per category that has
+ * item rows (CATEGORIES order), then the optional missions; empty ones are
+ * left out. `keyOf` names each section's key, so a view keeps its own format.
+ */
+export function groupRows(
+  rows: ChecklistRowData[],
+  toView: (row: ChecklistRowData) => ChecklistRowView,
+  keyOf: (group: RowGroup) => string,
+): { group: RowGroup; section: ChecklistSection }[] {
+  const out: { group: RowGroup; section: ChecklistSection }[] = [];
+  const add = (group: RowGroup, title: string, inGroup: ChecklistRowData[]) => {
+    if (inGroup.length === 0) return;
+    out.push({
+      group,
+      section: section(keyOf(group), title, inGroup.map(toView)),
+    });
+  };
+  for (const category of CATEGORIES) {
+    add(
+      category,
+      category,
+      rows.filter((r) => r.kind === "item" && r.category === category),
+    );
+  }
+  add(
+    "optional",
+    "Optional missions",
+    rows.filter((r) => r.kind === "optional"),
+  );
+  return out;
+}
+
 export function checklistView(
   data: CuratedData,
   current: string,
@@ -133,40 +176,21 @@ export function checklistView(
       subtitle: `${done} of ${total} done`,
     };
 
-    // An unticked row past its cutoff can't be done; a ticked one stays put
-    // so it can be unticked.
-    const isGone = (r: ChecklistRowData) =>
-      r.closes.state === "closed" && !checked.has(r.id);
-    const live = rows.filter((r) => !isGone(r));
+    const live = rows.filter((r) => !isGone(r, checked));
     gone.push(
       ...rows
-        .filter(isGone)
+        .filter((r) => isGone(r, checked))
         .map((r) => rowView(data, current, r, checked, true)),
     );
 
-    for (const category of CATEGORIES) {
-      const inCategory = live.filter(
-        (r) => r.kind === "item" && r.category === category,
-      );
-      if (inCategory.length === 0) continue;
-      sections.push(
-        section(
-          `category-${category}`,
-          category,
-          inCategory.map((r) => rowView(data, current, r, checked)),
-        ),
-      );
-    }
-    const optionals = live.filter((r) => r.kind === "optional");
-    if (optionals.length > 0) {
-      sections.push(
-        section(
-          "optional",
-          "Optional missions",
-          optionals.map((r) => rowView(data, current, r, checked)),
-        ),
-      );
-    }
+    sections.push(
+      ...groupRows(
+        live,
+        (r) => rowView(data, current, r, checked),
+        (category) =>
+          category === "optional" ? "optional" : `category-${category}`,
+      ).map((g) => g.section),
+    );
 
     locked = lockedRow(data, lockedSummary(data, gate, current));
 
