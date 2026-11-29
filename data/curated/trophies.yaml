@@ -35,7 +35,7 @@ trophies:
     name: Just Like Paradise
     grade: Bronze
     kind: story
-    requirement: Finish the Gone Fishing story mission.
+    requirement: Play through the second story mission, Gone Fishing.
     visible_after_mission: gone-fishing
     links: []
     evidence:
@@ -52,7 +52,7 @@ trophies:
     name: Paradise Lost
     grade: Bronze
     kind: story
-    requirement: Reach the end of chapter 1.
+    requirement: Get through the story's first chapter.
     visible_after_mission: whats-in-the-bag
     links: []
     evidence:
@@ -72,7 +72,7 @@ trophies:
     name: Tits Ass Drug Money
     grade: Bronze
     kind: story
-    requirement: Reach the end of chapter 2.
+    requirement: Get through the story's second chapter.
     visible_after_mission: welcome-to-vice-city
     links: []
     evidence:
@@ -92,7 +92,7 @@ trophies:
     name: Vice City, Baby!
     grade: Bronze
     kind: story
-    requirement: Reach the end of chapter 3.
+    requirement: Get through the story's third chapter.
     visible_after_mission: ocean-beach
     links: []
     evidence:
@@ -112,7 +112,7 @@ trophies:
     name: Top of the World, Ma
     grade: Bronze
     kind: story
-    requirement: Reach the end of chapter 4.
+    requirement: Get through the story's fourth chapter.
     visible_after_mission: bird-in-the-hand
     links: []
     evidence:
@@ -132,7 +132,7 @@ trophies:
     name: You Gotta Know When to Get Off
     grade: Gold
     kind: story
-    requirement: Complete the final story mission, whichever ending you choose.
+    requirement: Play the last story mission through, whichever ending you pick.
     visible_after_mission: the-end-of-the-road
     links: []
     evidence:
@@ -152,7 +152,7 @@ trophies:
     name: Trust
     grade: Bronze
     kind: story
-    requirement: Complete the Breakfast Run story mission.
+    requirement: Play through Breakfast Run in the main story.
     visible_after_mission: breakfast-run
     links: []
     sources:
@@ -166,7 +166,7 @@ trophies:
     name: Break the Bank
     grade: Bronze
     kind: story
-    requirement: Complete The Cartel Heist.
+    requirement: Play through The Cartel Heist in the main story.
     visible_after_mission: the-cartel-heist
     links: []
     sources:
@@ -180,7 +180,7 @@ trophies:
     name: Family Matters
     grade: Bronze
     kind: story
-    requirement: Complete the Child's Play story mission.
+    requirement: Play through Child's Play in the main story.
     visible_after_mission: childs-play
     links: []
     sources:
@@ -194,7 +194,7 @@ trophies:
     name: DWNFALL
     grade: Bronze
     kind: story
-    requirement: Complete the Headliners story mission.
+    requirement: Play through Headliners in the main story.
     visible_after_mission: headliners
     links: []
     sources:
@@ -208,7 +208,7 @@ trophies:
     name: Hi-Jacked
     grade: Bronze
     kind: story
-    requirement: Complete the VCIA Takedown heist.
+    requirement: Play through VCIA Takedown in the main story.
     visible_after_mission: vcia-takedown
     links: []
     sources:
@@ -222,7 +222,7 @@ trophies:
     name: Snow Storm
     grade: Bronze
     kind: story
-    requirement: Complete the Operation Savage Glory mission.
+    requirement: Play through Operation Savage Glory in the main story.
     visible_after_mission: operation-savage-glory
     links: []
     sources:
@@ -300,7 +300,7 @@ trophies:
     name: Strangers & Freaks
     grade: Silver
     kind: side
-    requirement: Complete eight different stranger strands.
+    requirement: Wrap up eight of the strangers' storylines.
     visible_after_mission: prologue
     links:
       - help-kirk-find-mr-mangrove
@@ -328,7 +328,7 @@ trophies:
     name: Supply & Demand
     grade: Bronze
     kind: side
-    requirement: Finish all of Randy's jobs.
+    requirement: See Randy's string of jobs through to the end.
     visible_after_mission: steal-the-zorrusso-for-randy
     links:
       - randys-wish-list
@@ -404,7 +404,7 @@ trophies:
     name: Maximum Withdrawal
     grade: Silver
     kind: side
-    requirement: Loot five bank vaults and get away each time.
+    requirement: Clean out five vaults at banks, escaping after every job.
     visible_after_mission: prologue
     links: []
     evidence:
@@ -421,7 +421,7 @@ trophies:
     name: A Classic Blitz Play
     grade: Bronze
     kind: side
-    requirement: Escape after robbing an armored truck.
+    requirement: Get clear of the police after hitting an armored truck.
     visible_after_mission: prologue
     links: []
     evidence:
@@ -438,7 +438,7 @@ trophies:
     name: Retail Therapy
     grade: Bronze
     kind: side
-    requirement: With your partner, hold up three stores consecutively and stay wanted throughout.
+    requirement: Hold up three stores back to back alongside your partner, never losing your stars.
     visible_after_mission: prologue
     links: []
     evidence:
@@ -475,7 +475,7 @@ trophies:
     name: Let's Go Bowling
     grade: Bronze
     kind: side
-    requirement: Steal all three valuables from the Kingpin bowling alley job.
+    requirement: Leave the Kingpin bowling alley job carrying all three of its valuables.
     visible_after_mission: coffee-break
     links:
       - kingpin-bowling-job
@@ -496,7 +496,7 @@ trophies:
     name: Pest Control
     grade: Bronze
     kind: side
-    requirement: Rob an illegal operation run by each of the nine gangs.
+    requirement: Hit a different gang's illegal setup, nine gangs in all.
     visible_after_mission: prologue
     links: []
     evidence:
@@ -531,7 +531,7 @@ trophies:
     name: Cunning Stunts
     grade: Silver
     kind: activity
-    requirement: Pull off 250 stunts.
+    requirement: Land stunts until the tally hits 250.
     visible_after_mission: prologue
     links: []
     evidence:
@@ -548,7 +548,7 @@ trophies:
     name: Master of None
     grade: Bronze
     kind: activity
-    requirement: Try each of the nine kinds of activity.
+    requirement: Play at least one round of every activity the game offers.
     visible_after_mission: prologue
     links: []
     sources:
@@ -562,7 +562,7 @@ trophies:
     name: The Shootist
     grade: Silver
     kind: activity
-    requirement: Top every one of the 42 shooting range challenges with a gold.
+    requirement: Earn the best medal in every challenge at the shooting range, 42 in total.
     visible_after_mission: prologue
     links: []
     sources:
@@ -576,7 +576,7 @@ trophies:
     name: Top Fun
     grade: Bronze
     kind: activity
-    requirement: Win the drone race at each of the 14 locations.
+    requirement: Come first in the drone races held across 14 spots.
     visible_after_mission: prologue
     links: []
     sources:
@@ -593,7 +593,7 @@ trophies:
     name: Earn Cash, Not Kudos
     grade: Bronze
     kind: activity
-    requirement: Take first place in 20 different races.
+    requirement: Take the win in twenty races, no repeats.
     visible_after_mission: prologue
     links: []
     evidence:
@@ -610,7 +610,7 @@ trophies:
     name: Baited My Tackle
     grade: Bronze
     kind: activity
-    requirement: Land the big catch in the fishing challenge Cal sets for you.
+    requirement: Reel in the fish Cal dares you to catch.
     visible_after_mission: coming-home
     links:
       - catch-a-bigger-fish
@@ -663,7 +663,7 @@ trophies:
     name: One Last Thing
     grade: Bronze
     kind: activity
-    requirement: Complete 50 of the in-game challenges.
+    requirement: Get 50 of the game's challenges ticked off.
     visible_after_mission: prologue
     links: []
     evidence:
@@ -680,7 +680,7 @@ trophies:
     name: Hot Together
     grade: Bronze
     kind: activity
-    requirement: Clear a four-star wanted rating together with your partner.
+    requirement: Shake off four stars of police attention alongside your partner.
     visible_after_mission: prologue
     links: []
     evidence:
@@ -697,7 +697,7 @@ trophies:
     name: Gunslinger
     grade: Bronze
     kind: activity
-    requirement: Take down five enemies during a single Combat Focus activation.
+    requirement: Drop five foes in the course of a single Combat Focus.
     visible_after_mission: prologue
     links: []
     sources:
@@ -733,7 +733,7 @@ trophies:
     links: []
     evidence:
       basis: safe-bound
-      note: "Hidden flag disputed: PSNProfiles and gtabase list it as hidden (28 hidden); VI Field Guide and GamerGuides list it as visible (27). Treated as hidden, the latest plausible visibility (ADR 0008). No source names a mission, so the gate is the prologue. The requirement differs between guides (take a Mile Zero tank and fight soldiers; one AI-written guide says drive it about 25 seconds)."
+      note: "Hidden flag disputed: PSNProfiles and gtabase list it as hidden (28 hidden); VI Field Guide and GamerGuides list it as visible (27). Treated as hidden, the latest plausible visibility (ADR 0008). Latest plausible mission at which it is first earnable: chapter 1's free roam already reaches the Mile Zero tank and no source ties it to a later mission, so no later gate is supportable and the prologue holds. The requirement differs between guides (take a Mile Zero tank and fight soldiers; one AI-written guide says drive it about 25 seconds)."
     sources:
       - url: https://psnprofiles.com/trophies/43531-grand-theft-auto-vi
         title: "PSNProfiles: Grand Theft Auto VI trophies"
@@ -788,7 +788,7 @@ trophies:
     name: Personal Best
     grade: Bronze
     kind: activity
-    requirement: Raise Strength to the maximum for both characters.
+    requirement: Push Strength to its cap for Jason and for Lucia.
     visible_after_mission: coffee-break
     links:
       - partner-workouts
@@ -823,7 +823,7 @@ trophies:
     name: Ten Pin
     grade: Bronze
     kind: activity
-    requirement: Within a minute, boot ten pedestrians from your bike.
+    requirement: Knock ten people off your bike with kicks inside sixty seconds.
     visible_after_mission: prologue
     links: []
     evidence:
@@ -840,7 +840,7 @@ trophies:
     name: Dime on the Dollar
     grade: Bronze
     kind: activity
-    requirement: Launder a total of $250,000.
+    requirement: Clean $250,000 of dirty cash in total.
     visible_after_mission: prologue
     links: []
     sources:
@@ -868,7 +868,7 @@ trophies:
     name: A Long Road
     grade: Gold
     kind: collect
-    requirement: Finish the game's full completion checklist.
+    requirement: Tick off every entry on the game's own progress checklist.
     visible_after_mission: prologue
     links: []
     evidence:
@@ -885,7 +885,7 @@ trophies:
     name: Don't Touch My Deck
     grade: Silver
     kind: collect
-    requirement: Complete three of the card sets.
+    requirement: Finish a trio of the collectible card sets.
     visible_after_mission: prologue
     links:
       - collect-cards
@@ -921,7 +921,7 @@ trophies:
     name: Whip It Good
     grade: Bronze
     kind: collect
-    requirement: Discover 100 different vehicles.
+    requirement: Add 100 vehicles to your discovered list.
     visible_after_mission: prologue
     links: []
     sources:
@@ -935,7 +935,7 @@ trophies:
     name: The Goodtime State
     grade: Bronze
     kind: collect
-    requirement: Reveal all 52 sections of the map.
+    requirement: Clear the fog from all 52 pieces of the map.
     visible_after_mission: prologue
     links:
       - finish-exploring
@@ -956,7 +956,7 @@ trophies:
     name: Little Boxes
     grade: Bronze
     kind: collect
-    requirement: Buy each of the eight garages for sale.
+    requirement: Become the owner of the eight garages that are for sale.
     visible_after_mission: prologue
     links: []
     evidence:
@@ -973,7 +973,7 @@ trophies:
     name: On the Spot
     grade: Bronze
     kind: collect
-    requirement: Register ten vehicles through the Scooter Bros app.
+    requirement: Get ten of your vehicles registered in the Scooter Bros app.
     visible_after_mission: moses
     links: []
     evidence:
@@ -990,7 +990,7 @@ trophies:
     name: Vice Got a Price!
     grade: Platinum
     kind: collect
-    requirement: Earn all 54 other trophies.
+    requirement: Collect the rest of the list.
     visible_after_mission: prologue
     links: []
     evidence:

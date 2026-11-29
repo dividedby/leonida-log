@@ -119,7 +119,10 @@ describe("trophyChapterNameLeaks", () => {
 
 describe("longestSharedRun", () => {
   it.each([
-    ["Win a drone race", "Win a drone race at all 14 locations", 4],
+    ["Win a drone race", "Win a drone race at all 14 locations", 3],
+    ["Win the drone race at the spot", "Win a drone race at a spot", 5],
+    ["Register ten vehicles", "Register 10 vehicles with Scooter Bros", 3],
+    ["twenty different races", "Win 20 different races", 3],
     ["Kill 5 in ONE focus!", "five kills in one Focus use", 3],
     ["one two three", "three two one", 1],
     ["alpha beta", "gamma delta", 0],
@@ -144,11 +147,21 @@ describe("trophyNearCopies", () => {
   it.each([
     {
       name: "a run of four words",
-      requirement: "You must do the thing once more",
+      requirement: "You must do the thing once then",
     },
     {
-      name: "a run of four words, ignoring case and punctuation",
+      name: "a three-word requirement inside the line, ignoring case and punctuation",
       requirement: "DO the THING, once!",
+    },
+    {
+      name: "the same words with the articles swapped",
+      requirement: "Do a thing once, then the rest.",
+    },
+    {
+      name: "the same words with a number written as a numeral or as a word",
+      requirement: "Register ten vehicles with Scooter Bros",
+      lines: ["Register 10 vehicles with Scooter Bros", "x"],
+      copied: "Register 10 vehicles with Scooter Bros",
     },
     {
       name: "a whole three-word requirement taken from the text",

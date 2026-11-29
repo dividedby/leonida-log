@@ -65,9 +65,57 @@ export function trophyChapterNameLeaks(data: CuratedData): string[] {
 /** Words shared in a row at or above this length make a requirement a near copy. */
 export const NEAR_COPY_RUN = 4;
 
+const NUMBER_WORDS = [
+  "zero",
+  "one",
+  "two",
+  "three",
+  "four",
+  "five",
+  "six",
+  "seven",
+  "eight",
+  "nine",
+  "ten",
+  "eleven",
+  "twelve",
+  "thirteen",
+  "fourteen",
+  "fifteen",
+  "sixteen",
+  "seventeen",
+  "eighteen",
+  "nineteen",
+  "twenty",
+];
+const TENS_WORDS = [
+  "thirty",
+  "forty",
+  "fifty",
+  "sixty",
+  "seventy",
+  "eighty",
+  "ninety",
+];
+const NUMERAL = new Map<string, string>([
+  ...NUMBER_WORDS.map((w, i): [string, string] => [w, String(i)]),
+  ...TENS_WORDS.map((w, i): [string, string] => [w, String((i + 3) * 10)]),
+  ["hundred", "100"],
+]);
+const ARTICLES = new Set(["a", "an", "the"]);
+
+/**
+ * A text's words for matching: normalised like area names, number words (zero
+ * to twenty, the tens and hundred) turned into numerals, and articles dropped,
+ * so swapping "ten" for "10" or "the" for "a" cannot hide a copy.
+ */
 function words(text: string): string[] {
   const normalized = normalizeAreaName(text);
-  return normalized === "" ? [] : normalized.split(" ");
+  if (normalized === "") return [];
+  return normalized
+    .split(" ")
+    .filter((w) => !ARTICLES.has(w))
+    .map((w) => NUMERAL.get(w) ?? w);
 }
 
 /**
