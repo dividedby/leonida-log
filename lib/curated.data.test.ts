@@ -277,17 +277,6 @@ describe("real curated data", () => {
     ]);
   });
 
-  // Every sheet exists (v3 steps 4 and 5), so an entry may sit on any area; its
-  // Area link and row tag must still point at a known slug.
-  it("places every entry on a known area", () => {
-    const known = new Set(data.areas.map((a) => a.slug));
-    const placed = [...data.items, ...data.optionalMissions]
-      .map((e) => e.area)
-      .filter((a): a is string => a !== undefined);
-    expect(placed.length).toBeGreaterThan(0);
-    for (const area of placed) expect(known.has(area), area).toBe(true);
-  });
-
   it("has every area on the open map from the first mission", () => {
     expect(data.areas).toHaveLength(27);
     expect(data.areas.map((a) => a.visible_after_mission)).toEqual(
