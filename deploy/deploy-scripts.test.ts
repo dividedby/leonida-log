@@ -561,7 +561,9 @@ describe.skipIf(!haveTools)("leonida-log-deploy", { timeout: 30_000 }, () => {
     shaMain = git(work, "rev-parse", "HEAD");
     sb.env.REPO = clone;
     sb.env.APPLY = scriptPath("leonida-log-apply.sh");
-  });
+    // About a dozen git spawns; the describe timeout doesn't cover hooks, so
+    // under load the 10s hook default can trip.
+  }, 60_000);
 
   const deploy = (sha: string, extra: Record<string, string> = {}) =>
     run(sb, "leonida-log-deploy.sh", [], {
