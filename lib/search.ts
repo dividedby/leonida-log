@@ -65,7 +65,8 @@ export function normalizeQuery(q: string): string[] {
 }
 
 // The normalised text of an entry depends on the entry alone, so it is kept per
-// object: a search over the whole data set normalises it once.
+// object: a search over the whole data set normalises it once. Curated data is
+// never mutated after loading, so the cache can't go stale.
 const normalized = new WeakMap<object, string>();
 
 function haystack(entry: object, fields: (string | undefined)[]): string {

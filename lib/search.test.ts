@@ -1,3 +1,4 @@
+import { isDeepStrictEqual } from "node:util";
 import { describe, expect, it } from "vitest";
 import { loadCurated } from "./curated-load";
 import { parseCurated, type CuratedData } from "./curated";
@@ -288,7 +289,7 @@ function leaks(data: CuratedData, checked: Set<string>): string[] {
     for (const query of new Set(leakQueries(data, current))) {
       const full = searchView(data, current, checked, query);
       const bare = searchView(trimmed, current, checked, query);
-      if (JSON.stringify(full) !== JSON.stringify(bare)) {
+      if (!isDeepStrictEqual(full, bare)) {
         failures.push(`${current}: ${JSON.stringify(query)}`);
       }
     }
