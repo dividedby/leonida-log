@@ -19,6 +19,7 @@ All notable changes to this project are documented in this file. The format is b
 
 ### Fixed
 
+- Curated text no longer names an item title before the item is visible. New text rule `lib/item-text.ts` (`itemTitleLeaks`, beside the area rule, whole-word and case-insensitive) covers item `title`, `how_to` and `location`, optional `title` and `note`, main mission titles, chapter names and gate `lost` entries; an item may name itself. `lib/item-text.test.ts` covers each kind of text flagged, the allowed cases and a substring that isn't a whole word; `lib/curated.data.test.ts` runs it on the real data and requires item titles to be unique and at least 3 words or 8 characters. ADR 0002 and docs/design.md record it. Bad Driver!'s note no longer names Collect Felipe's Gift (it says sparing Felipe opens a follow-up reward, which the checklist shows when it's time), and Missing Persons' note says "save by hand" instead of "make a manual save", to stay clear of the item title Make a manual save before Sunset. No other data change.
 - A flaky test: the real-data `itemDetail` leak sweep in `lib/checklist.test.ts` (every entry at every main mission) could pass Vitest's 5s default under the parallel full suite and fail with a timeout. It now has a 30s timeout of its own; alone it takes about 1.4s.
 
 ## [0.2.0] - 2026-11-28

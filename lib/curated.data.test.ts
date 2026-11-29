@@ -1,7 +1,9 @@
 import { describe, expect, it } from "vitest";
+import { normalizeAreaName } from "./curated";
 import { loadCurated } from "./curated-load";
 import { gateOptionals, safeToLeave } from "./gates";
 import { areaTextLeaks } from "./area-text";
+import { itemTitleLeaks } from "./item-text";
 
 // Fails on any invalid edit to data/curated.
 describe("real curated data", () => {
@@ -291,6 +293,27 @@ describe("real curated data", () => {
   // area before the area is visible at the point the text can show.
   it("no item, optional, mission title, chapter name or gate lost entry names an area before it is visible", () => {
     expect(areaTextLeaks(data)).toEqual([]);
+  });
+
+  // Item titles are spoilers too (the checklist names them only once visible),
+  // so no renderable text names one before the item is visible.
+  it("no optional, item, mission title, chapter name or gate lost entry names an item before it is visible", () => {
+    expect(itemTitleLeaks(data)).toEqual([]);
+  });
+
+  // The rule matches whole-word titles, so a short or repeated one would
+  // match unrelated text or hide which item a leak names.
+  it("item titles are unique and specific enough for the text rule", () => {
+    const seen = new Set<string>();
+    for (const item of data.items) {
+      const title = normalizeAreaName(item.title);
+      expect(seen.has(title), `${item.id} repeats "${item.title}"`).toBe(false);
+      seen.add(title);
+      expect(
+        title.split(" ").length >= 3 || title.length >= 8,
+        `${item.id} title "${item.title}" is too generic`,
+      ).toBe(true);
+    }
   });
 
   it("no gate lost entry names a mission (the app shows it as a countdown)", () => {
