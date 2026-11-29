@@ -108,6 +108,13 @@ describe("item checks", () => {
     expect(repo.toggleItem("o1")).toBe(false);
   });
 
+  it("ticks a Fitness challenge's id", () => {
+    const { repo } = setup();
+    expect(repo.toggleItem("ch1")).toBe(true);
+    expect(repo.checkedItemIds()).toEqual(new Set(["ch1"]));
+    expect(repo.toggleItem("ch1")).toBe(false);
+  });
+
   it("rejects an unknown item without writing", () => {
     const { repo } = setup();
     expect(() => repo.toggleItem("nope")).toThrow(UnknownRefError);
@@ -143,9 +150,23 @@ describe("setItemChecked", () => {
     expect(repo.checkedItemIds()).toEqual(new Set(["o1"]));
   });
 
+  it("ticks a Fitness challenge's id", () => {
+    const { repo } = setup();
+    repo.setItemChecked("ch2", true);
+    expect(repo.checkedItemIds()).toEqual(new Set(["ch2"]));
+    repo.setItemChecked("ch2", false);
+    expect(repo.checkedItemIds().size).toBe(0);
+  });
+
   it.each([true, false])("rejects an unknown item (checked=%s)", (checked) => {
     const { repo } = setup();
     expect(() => repo.setItemChecked("nope", checked)).toThrow(UnknownRefError);
+    expect(repo.checkedItemIds().size).toBe(0);
+  });
+
+  it("rejects a training place id, which is never ticked", () => {
+    const { repo } = setup();
+    expect(() => repo.setItemChecked("p1", true)).toThrow(UnknownRefError);
     expect(repo.checkedItemIds().size).toBe(0);
   });
 });

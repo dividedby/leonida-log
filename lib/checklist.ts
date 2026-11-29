@@ -12,11 +12,13 @@ import {
   closesIn,
   countdownLabel,
   isTickable,
+  lockedRow,
   lockedSummary,
   missionTitle,
   nextGate,
   type AreaTag,
   type Countdown,
+  type LockedRow,
 } from "./gates";
 import {
   chipsFor,
@@ -58,7 +60,7 @@ export interface ChecklistSection {
 export interface ChecklistView {
   header: { eyebrow?: string; title: string; subtitle: string };
   sections: ChecklistSection[];
-  locked: { count: number; unlockTitle: string } | null;
+  locked: LockedRow | null;
   /** The next gate's lost entries, while it is still ahead. */
   lost: { label: string; entries: string[] } | null;
 }
@@ -166,13 +168,7 @@ export function checklistView(
       );
     }
 
-    const summary = lockedSummary(data, gate, current);
-    if (summary.count > 0 && summary.unlockMission !== null) {
-      locked = {
-        count: summary.count,
-        unlockTitle: missionTitle(data, summary.unlockMission),
-      };
-    }
+    locked = lockedRow(data, lockedSummary(data, gate, current));
 
     const closes = closesIn(data, current, gate.mission);
     const label = countdownLabel(closes);
