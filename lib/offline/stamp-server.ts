@@ -17,5 +17,7 @@ export function gateStamp({
     .update(`${revision}\n${currentMission ?? ""}\n${spoilerMode}`)
     .digest("hex")
     .slice(0, 32);
-  return `${revision.slice(0, 12)}.${hash}`;
+  // Characters parseStamp rejects become "-" so the stamp always parses.
+  const rev = revision.replace(/[^A-Za-z0-9._-]/g, "-").slice(0, 12);
+  return `${rev}.${hash}`;
 }

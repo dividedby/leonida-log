@@ -1,3 +1,4 @@
+import { createHash } from "node:crypto";
 import { afterEach, describe, expect, it, vi } from "vitest";
 
 vi.mock("server-only", () => ({}));
@@ -86,6 +87,38 @@ describe("gateStamp", () => {
     const stamp = gateStamp(base);
     expect(parseStamp(`<html data-gate-stamp="${stamp}">`)?.raw).toBe(stamp);
   });
+
+  it("replaces characters parseStamp rejects in the revision part", () => {
+    vi.stubEnv("APP_REVISION", "v1/2+x");
+    const stamp = gateStamp(base);
+    expect(stamp).toMatch(/^v1-2-x\./);
+    expect(parseStamp(`<html data-gate-stamp="${stamp}">`)?.raw).toBe(stamp);
+  });
+
+  it("hashes the unsanitised, untruncated revision", () => {
+    vi.stubEnv("APP_REVISION", "v1/2+x");
+    const one = gateStamp(base);
+    vi.stubEnv("APP_REVISION", "v1-2-x");
+    expect(gateStamp(base)).not.toBe(one);
+  });
+
+  it.each([
+    ["a mission", "abcdef0123456789", "tourist-trap", "safe"],
+    ["no mission", "abcdef0123456789", null, "open"],
+    ["no revision", undefined, "tourist-trap", "open"],
+  ] as const)(
+    "matches an independent SHA-256 (%s)",
+    (_n, rev, mission, mode) => {
+      vi.stubEnv("APP_REVISION", rev);
+      const full = rev ?? "dev";
+      const hex = createHash("sha256")
+        .update(`${full}\n${mission ?? ""}\n${mode}`)
+        .digest("hex");
+      expect(gateStamp({ currentMission: mission, spoilerMode: mode })).toBe(
+        `${full.slice(0, 12)}.${hex.slice(0, 32)}`,
+      );
+    },
+  );
 
   it("carries the mission only as a digest", () => {
     vi.stubEnv("APP_REVISION", "abcdef0123456789");

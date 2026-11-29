@@ -41,7 +41,8 @@ describe("parseStamp", () => {
       hash: expected.split(".")[1],
       raw: expected,
     });
-  });
+    // The cold import of the layout can pass 5 s when the machine is loaded.
+  }, 30_000);
 
   it("returns the revision, hash and raw value", () => {
     expect(

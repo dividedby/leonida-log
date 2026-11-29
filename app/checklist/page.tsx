@@ -1,7 +1,7 @@
 import { redirect } from "next/navigation";
+import { GateStamp } from "@/components/GateStamp/GateStamp";
 import { LockedRow } from "@/components/LockedRow/LockedRow";
 import { MarkDone } from "@/components/MarkDone/MarkDone";
-import { GateStamp } from "@/components/GateStamp/GateStamp";
 import { PostcardHeader } from "@/components/PostcardHeader/PostcardHeader";
 import { TabBar } from "@/components/TabBar/TabBar";
 import { checklistView } from "@/lib/checklist";
