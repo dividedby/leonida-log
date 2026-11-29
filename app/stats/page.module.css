@@ -95,11 +95,3 @@
   background: var(--pink-fill);
   color: var(--on-pink);
 }
-
-.tip {
-  display: flex;
-  align-items: flex-start;
-  gap: 9px;
-  margin: 0;
-  padding: 7px 0;
-}
