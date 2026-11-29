@@ -4,6 +4,7 @@ import { parse } from "node-html-parser";
 import { beforeEach, describe, expect, it, vi } from "vitest";
 import { setItemChecked } from "@/app/actions";
 import { ChecklistRow } from "@/components/ChecklistRow/ChecklistRow";
+import { CATEGORIES } from "@/lib/curated";
 import { loadCurated } from "@/lib/curated-load";
 import { isAreaVisible, isTickable, isVisible } from "@/lib/gates";
 import { searchView } from "@/lib/search";
@@ -254,6 +255,8 @@ describe("/search leaks nothing past the current mission", () => {
       const chapterOrder = new Map(real.chapters.map((c) => [c.slug, c.order]));
       const leaks: string[] = [];
       let renders = 0;
+      let noMatchPages = 0;
+      let matchedPages = 0;
 
       for (const mission of real.missions) {
         state.current = mission.slug;
@@ -290,37 +293,59 @@ describe("/search leaks nothing past the current mission", () => {
         ];
         const queries = new Set([...banned.map(([, text]) => text), "qzxjv"]);
 
+        // The text a page may carry at this mission, from the gates alone and
+        // not from searchView: a banned string inside one of these is visible.
+        const visibleText = [
+          ...real.items
+            .filter((i) => isVisible(real, i, mission.slug))
+            .flatMap((i) => [i.title, i.how_to, i.location ?? ""]),
+          ...real.optionalMissions
+            .filter((o) => isTickable(real, o.slug, mission.slug))
+            .map((o) => o.title),
+          ...real.areas
+            .filter((a) => isAreaVisible(real, a, mission.slug))
+            .flatMap((a) => [a.name, ...(a.aliases ?? [])]),
+          ...CATEGORIES,
+          "Optional missions",
+        ].filter((s) => s !== "");
+
         const nonsense = await render("qzxjv");
         const bareNonsense = nonsense.replaceAll("qzxjv", "Q");
         for (const query of queries) {
           const markup = await render(query);
           renders++;
-          const view = searchView(real, mission.slug, state.checked, query);
-          // Visible text the page may legitimately carry for this query.
-          const shown = [
-            ...view.areas.map((a) => a.name),
-            ...view.groups.flatMap((g) => g.rows.map((r) => r.title)),
-            ...view.groups.map((g) => g.label),
-          ];
-          // The echoed query is the one thing the page repeats from the visitor.
-          const body = markup.replaceAll(escaped(query), "");
+          // The echoed query is the one thing the page repeats from the visitor:
+          // the input's value and the no-match sentence. Only those two spots
+          // are cut, so a result row that names the query's own text still shows.
+          const echo = escaped(query);
+          const body = markup
+            .replace(`value="${echo}"`, "")
+            .replace(`matches “${echo}”.`, "");
           for (const [kind, text] of banned) {
-            if (shown.some((s) => s.includes(text))) continue;
+            if (visibleText.some((s) => s.includes(text))) continue;
             if (body.includes(escaped(text))) {
               leaks.push(`${mission.slug}: ${kind} "${text}" for "${query}"`);
             }
           }
-          if (view.count === 0) {
+          // Decided from the page itself: a no-match page must equal nonsense's.
+          if (markup.includes(NOTE)) {
+            noMatchPages++;
             const bare = markup.replaceAll(escaped(query), "Q");
             if (bare !== bareNonsense) {
               leaks.push(
                 `${mission.slug}: no-match page differs for "${query}"`,
               );
             }
+          } else {
+            matchedPages++;
           }
         }
       }
       expect(renders).toBeGreaterThan(1000);
+      // Neither check may go quiet: most hidden queries match nothing, and
+      // some legitimately match visible text and still face the banned list.
+      expect(noMatchPages).toBeGreaterThan(1000);
+      expect(matchedPages).toBeGreaterThan(0);
       expect(leaks).toEqual([]);
     },
   );

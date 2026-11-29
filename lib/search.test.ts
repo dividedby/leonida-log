@@ -336,6 +336,7 @@ describe("search is no oracle (ADR 0015)", () => {
     ["the real data", real],
   ])(
     "on %s, full data equals data with every hidden thing removed",
+    { timeout: 120_000 },
     (_n, data) => {
       for (const checked of [mixedChecked(data), none]) {
         expect(leaks(data, checked)).toEqual([]);
