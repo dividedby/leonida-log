@@ -323,22 +323,21 @@ describe("areaSheet", () => {
   });
 
   it("says nothing is here yet for an area with no rows", () => {
-    expect(sheetOf("m6", "d1").header.subtitle).toBe("Nothing here yet");
+    expect(sheetOf("m8", "r1").header.subtitle).toBe("Nothing here yet");
   });
 
-  it("includes a region's districts and a district only its own rows", () => {
+  it("includes a region's districts' rows", () => {
     expect(sheetIds(areaSheet(data, "m7", none, "r2")).sort()).toEqual([
       "d",
       "e",
       "o4",
     ]);
-    expect(sheetIds(areaSheet(data, "m7", none, "d1"))).toEqual(["e"]);
   });
 
   it("is empty but present for a reached area with no rows", () => {
-    expect(sheetOf("m6", "d1")).toEqual({
+    expect(sheetOf("m8", "r1")).toEqual({
       header: {
-        name: "District One",
+        name: "Region One",
         left: 0,
         done: 0,
         total: 0,
@@ -394,8 +393,21 @@ describe("areaSheet", () => {
     }
   });
 
-  it("is present for a visible district", () => {
-    expect(areaSheet(data, "m6", none, "d1")).not.toBeNull();
+  // No district sheet until v3 step 4: /map/<district> keeps the generic 404.
+  it("is null for a district at every mission, though its region is open", () => {
+    for (const curated of [data, real]) {
+      for (const district of curated.areas.filter(
+        (a) => a.kind === "district",
+      )) {
+        for (const mission of curated.missions) {
+          expect(
+            areaSheet(curated, mission.slug, none, district.slug),
+            `${district.slug} at ${mission.slug}`,
+          ).toBeNull();
+        }
+      }
+    }
+    expect(real.areas.some((a) => a.kind === "district")).toBe(true);
   });
 
   it("throws on an unknown or optional current mission", () => {
@@ -503,14 +515,13 @@ describe.each([
       for (const a of curated.areas) {
         const sheet = areaSheet(curated, mission.slug, none, a.slug);
         const open =
-          a.kind !== "county" &&
+          a.kind === "region" &&
           isAreaVisible(curated, a, mission.slug) &&
-          (a.parent === undefined ||
-            isAreaVisible(
-              curated,
-              curated.areas.find((p) => p.slug === a.parent)!,
-              mission.slug,
-            ));
+          isAreaVisible(
+            curated,
+            curated.areas.find((p) => p.slug === a.parent)!,
+            mission.slug,
+          );
         expect(sheet !== null, `${a.slug} at ${mission.slug}`).toBe(open);
       }
     }

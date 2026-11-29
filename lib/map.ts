@@ -135,9 +135,9 @@ export function mapView(
 }
 
 /**
- * The sheet for a region or district; null for an unknown slug, a county (no
- * county sheet yet), an area not yet visible, or a district whose region is
- * not visible, so the route can't tell them apart.
+ * The sheet for a region; null for an unknown slug, a county or a district (no
+ * sheets for those yet), or a region not yet visible, so the route can't tell
+ * them apart.
  */
 export function areaSheet(
   data: CuratedData,
@@ -147,7 +147,8 @@ export function areaSheet(
 ): AreaSheet | null {
   const sections = mapSections(data, current, checks);
   const area = data.areas.find((a) => a.slug === slug);
-  if (!area || area.kind === "county") return null;
+  // No county or district sheet until plan v3 step 4: those slugs stay a 404.
+  if (!area || area.kind !== "region") return null;
   if (!isAreaVisible(data, area, current)) return null;
   const parent =
     area.parent === undefined
