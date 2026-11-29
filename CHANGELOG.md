@@ -6,6 +6,10 @@ All notable changes to this project are documented in this file. The format is b
 
 ## [Unreleased]
 
+## [0.3.0] - 2026-11-29
+
+Map detail: five counties above the regions and districts below them, on a redrawn hand-made schematic with dashed county borders and county links, a Vice City district map, county, region and district sheets with NavRow lists, and the full area path on detail pages. Every entry is re-checked to its finest sourced level, with five new districts (Key Lento, Watson Bay, Grayson, Belville, Emerald Springs) and optional missions placed going from 10 to 51. Also: the VI Field Guide scraper source, the missables research, the Stats how-to decision, an item-title spoiler rule, and faster leak sweeps that no longer time out under load.
+
 ### Added
 
 - Docs: the Stats how-to decision (#61). ADR 0012 (one page on `/stats` with How stats rise, Where to train and Fitness challenges; a new curated `training.yaml` with `rules`, `places` and `challenges`; gated by mission and area with a LockedRow per section; challenge ticks reuse `item_checks`, no migration; not on the Map or Home; the higher fee where sources split) extends ADR 0002 and ADR 0009, whose Status lines point to it. New glossary terms in `CONTEXT.md` (Training place, Fitness challenge, Stat rule), the Stats section, v4 scope and `training.yaml` schema in `docs/design.md` ("Stats are not spoiler-gated" now reads: the levels aren't, the how-to is; the Tip chip is replaced by the Focus rule line), and the plan in `docs/plans/v4.md`. No code or data change.
