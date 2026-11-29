@@ -351,10 +351,10 @@ places:
     fee: Free
     visible_after_mission: prologue
     lost_at_mission: tourist-trap
-    area: leonida-keys
+    area: key-lento
     evidence:
       basis: safe-bound
-      note: Same entry as the checklist item jason-gym, shown here with its countdown; the area is Key Lento, inside Leonida Keys (the item sits on key-lento). Shacknews says a heavy bag in the shed trains Cardio, while PowerPyx and VI Field Guide say the house has no cardio kit, so only Strength is listed. Jason's Strength drop at the chapter change rests on one PS5 save.
+      note: Same entry as the checklist item jason-gym, shown here with its countdown; the area is Key Lento, as on the item. Shacknews says a heavy bag in the shed trains Cardio, while PowerPyx and VI Field Guide say the house has no cardio kit, so only Strength is listed. Jason's Strength drop at the chapter change rests on one PS5 save.
     sources:
       - url: https://howtovideogame.com/gta-6-workout-chapter-2/
         title: "How to Video Game: Chapter 2 workout spots"
