@@ -41,7 +41,7 @@ items:
       note: "IGN gives the sell value as $22,660; MetaForge saw about $20,600. The lower figure is shown."
     how_to: "In the Bayside apartment bedroom, log in to the laptop with the password Muffins, Queen, and 15, then use the code from the message at the garage. Drive the pink Pfister Growler out to register it for free; it sells for about $20,600. The laptop only works this chapter and the apartment is lost when the next one starts, so claim the car before the heist."
     location: Bayside Safehouse bedroom; Del Rio Boulevard Garage, La Perle.
-    area: vice-city
+    area: bayside
     sources:
       - url: https://beebom.com/gta-6-chapter-3-missables-items/
         title: "Beebom: GTA 6 Chapter 3 missables"
@@ -58,6 +58,12 @@ items:
       - url: https://gta.wiki/w/Vice_City
         title: "gta.wiki: Vice City"
         accessed: "2026-11-28"
+      - url: https://gta.wiki/w/Bricked_Up
+        title: "gta.wiki: Bricked Up"
+        accessed: "2026-11-29"
+      - url: https://gta.wiki/w/Bayside
+        title: "gta.wiki: Bayside"
+        accessed: "2026-11-29"
 
   - id: bayside-books
     title: Read the two magazines in the Bayside apartment
@@ -71,7 +77,7 @@ items:
       note: "gtabase says access ends when the next chapter starts; Game Rant says finishing the heist ends it. The earlier bound is kept."
     how_to: "These are the two Bayside magazines. Passion B.C. is beside the tub and Two Pricks In The Bush is on the table in front of the TV. Read them before the heist."
     location: Bayside Safehouse.
-    area: vice-city
+    area: bayside
     sources:
       - url: https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/
         title: "PowerPyx: GTA 6 all magazines, books and comics locations"
@@ -100,6 +106,9 @@ items:
       - url: https://gta.wiki/w/Vice_City
         title: "gta.wiki: Vice City"
         accessed: "2026-11-28"
+      - url: https://gta.wiki/w/Bayside
+        title: "gta.wiki: Bayside"
+        accessed: "2026-11-29"
 
   - id: halifax-callback
     title: Finish things with Halifax
@@ -197,7 +206,7 @@ items:
     verified: true
     how_to: After you beat the first enemy in the shootout, go back to the photo room and take the pistol from the floor. It's only there during this mission.
     location: The photo room.
-    area: grassrivers
+    area: watson-bay
     sources:
       - url: https://vicemissions.com/guides/missables
         title: "Vice Missions: missables"
@@ -214,6 +223,9 @@ items:
       - url: https://gta.wiki/w/Watson_Bay
         title: "gta.wiki: Watson Bay"
         accessed: "2026-11-28"
+      - url: https://gta.wiki/w/The_Missing_Link
+        title: "gta.wiki: The Missing Link"
+        accessed: "2026-11-29"
 
   - id: gils-kalinga
     title: Crack the practice safe for Gil's Kalinga .50
@@ -243,6 +255,9 @@ items:
       - url: https://gta.wiki/w/Stockyard
         title: "gta.wiki: Stockyard"
         accessed: "2026-11-28"
+      - url: https://gta.wiki/w/Safe_Word
+        title: "gta.wiki: Safe Word"
+        accessed: "2026-11-29"
 
   - id: boobies-red-bag
     title: Take Boobie's red bag in Bricked Up
@@ -253,7 +268,7 @@ items:
     verified: true
     how_to: Grab the red bag at the end of the table in the first room and bring it back. It holds $3,500.
     location: Boobie's apartment.
-    area: vice-city
+    area: rockridge
     sources:
       - url: https://thetab.com/2026/11/24/seven-things-you-need-to-do-before-chapter-3-ends-in-gta-6-as-theyll-be-gone-for-good
         title: "The Tab: seven things to do before Chapter 3 ends in GTA 6"
@@ -267,6 +282,9 @@ items:
       - url: https://gta.wiki/w/Vice_City
         title: "gta.wiki: Vice City"
         accessed: "2026-11-28"
+      - url: https://gta.wiki/w/Bricked_Up
+        title: "gta.wiki: Bricked Up"
+        accessed: "2026-11-29"
 
   - id: y-hotel-cars
     title: Take the Y Hotel driveway cars
@@ -280,7 +298,7 @@ items:
       note: "One origin: Game8 638531 with Beebom, MetaForge, Wanted State and Stealthy Gaming. Game8 638531 calls the lockout Chapter 4 only; Game8's own Ocean Beach, Chapter 4 and Chapter 5 pages don't back it."
     how_to: The cars on the Y Hotel driveway can only be taken before Chapter 4 starts, so take them before the gate while free roam lasts.
     location: Y Hotel driveway.
-    area: vice-city
+    area: vice-beach
     sources:
       - url: https://wantedstate.com/gta-6/how-to/missables/
         title: "Wanted State: GTA 6 missables"
@@ -302,7 +320,7 @@ items:
     visible_after_mission: credit-check
     verified: true
     how_to: "Karim gives you the Dye Pack Jammer during Credit Check, and it's permanent. Without it, the dye packs in bank and payday-loan cash can explode and ruin the money, so don't rob them before that mission."
-    area: vice-city
+    area: stockyard
     sources:
       - url: https://www.gamespot.com/articles/gta-6-how-to-rob-banks/
         title: "GameSpot: how to rob banks in GTA 6"
@@ -356,7 +374,7 @@ items:
     verified: true
     evidence:
       basis: first-hand
-      note: "Reward, code and locations: PowerPyx and KeenGamer agree (VI Field Guide matches, possible copy); KeenGamer does not cover the post. Appearance: players see the post right after Dealer's Choice (danny88232, WaschBaer__); one partner saw it after Tyrone at 46%. Cutoff: one player saw it gone after Dubious Provenance (43%), others by 46-54%, others still found it at 55-57%; VI Field Guide alone puts the cutoff at Sinfrontera National Bank. The loss is inferred from progress (the 43% report hedges, and Chapter 3 is played out of order); that player did Mami Knows Best before Dubious Provenance, and another ties the loss to Brian's mission (Port Gellhorn police scene cleared), possibly Meet the Heders. Earliest first-hand cutoff kept (ADR 0008). Open: is Meet the Heders the earlier cutoff? Without the post, photos don't register and the keypad rejects the code (No_Yak8063 only). Seeing it may be enough, but GeneralBlueberry saw it vanish after viewing it with the murals already unlocked. Workarounds, unconfirmed: save and reload (Tak_Riuto, 53%); a Liked-tab theory (Swordofsatan666) is speculation."
+      note: "Area: none (plan v3 step 6). The five murals are spread over Rockridge, Downtown, a beach-side street and Crosstown (PowerPyx, KeenGamer), so no single place fixes it. Reward, code and locations: PowerPyx and KeenGamer agree (VI Field Guide matches, possible copy); KeenGamer does not cover the post. Appearance: players see the post right after Dealer's Choice (danny88232, WaschBaer__); one partner saw it after Tyrone at 46%. Cutoff: one player saw it gone after Dubious Provenance (43%), others by 46-54%, others still found it at 55-57%; VI Field Guide alone puts the cutoff at Sinfrontera National Bank. The loss is inferred from progress (the 43% report hedges, and Chapter 3 is played out of order); that player did Mami Knows Best before Dubious Provenance, and another ties the loss to Brian's mission (Port Gellhorn police scene cleared), possibly Meet the Heders. Earliest first-hand cutoff kept (ADR 0008). Open: is Meet the Heders the earlier cutoff? Without the post, photos don't register and the keypad rejects the code (No_Yak8063 only). Seeing it may be enough, but GeneralBlueberry saw it vanish after viewing it with the murals already unlocked. Workarounds, unconfirmed: save and reload (Tak_Riuto, 53%); a Liked-tab theory (Swordofsatan666) is speculation."
     how_to: "Right after Dealer's Choice, check Snapmatic for a post from the artist 1010 about a Grotti collab and look at it (opening it is safest). That starts the 1010 Murals, and photos taken without it don't count. Check both Jason's and Lucia's phones, and both the Home and Discover tabs: the post can be on one character's phone only. Open it as soon as you see it, because it can vanish once you've viewed it without opening it, and it can drop out of the feed soon. If it's gone, open another 1010 post on the Home tab and find it on 1010's profile. Photograph all five murals before the heist. A clue then leads to a Southside Storage garage. Enter 1010 on the keypad to get a custom 1010 Grotti Cheetah and a one-car garage. Pay to register the car, or sell it. It isn't the Ultimate Edition Cheetah."
     location: "Murals: Parlor Apartments roof, Rockridge (shoot the round building to the west); southern antenna of Piker Financial Center, Downtown (shoot the roof below); northwest corner of the New Quay Plaza roof, Downtown (shoot the roof to the west); Barlow St sidewalk, near the beach (shoot the underside of the parking garage); sidewalk south of Crosstown Station (the painted train, once it stops). Garage: Southside Storage, south tip of Salton, just north of Slator Towing."
     sources:

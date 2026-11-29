@@ -81,9 +81,10 @@ items:
     verified: false
     evidence:
       basis: best-guess
-      note: "Gamers Heroes names Lost Heaven Cemetery instead of the Millport chapel."
+      note: "Gamers Heroes names Lost Heaven Cemetery instead of the Millport chapel. Area (owner ruling 2026-11-29, plan v3 step 6): millport. No source locates Lost Heaven Cemetery; Bad Driver!, which sets this up, is confirmed in Millport (gtabase)."
     how_to: "Only appears if you didn't get the full $10M at the Cartel Heist and then spare Felipe in Bad Driver!. It closes at the same point as that job, before Sunset, so collect it first. Felipe texts you where he left his Declasse '80 Impaler, by a chapel in Millport; it sells for about $2,450."
     location: By a chapel in Millport.
+    area: millport
     sources:
       - url: https://www.gtabase.com/gta-6/strangers/bad-driver
         title: "gtabase: Bad Driver! stranger mission"
@@ -106,6 +107,9 @@ items:
       - url: https://gamerant.com/gta-6-shoot-or-spare-felipe-choices-rewards-bad-driver/
         title: "Game Rant: shoot or spare Felipe in Bad Driver!"
         accessed: "2026-11-26"
+      - url: https://gta.wiki/w/Millport
+        title: "gta.wiki: Millport"
+        accessed: "2026-11-29"
 
   - id: relationship-before-sunset
     title: Get your relationship to level 3 before Sunset
@@ -153,7 +157,7 @@ items:
       note: "PowerPyx says it is only available during Chapter 4 (copied by Tech4Gamers, egamers, Consolyte and gtabase); GameSpot, GamesRadar+, VGC, Red Bull and Game8 EN give no expiry, and no source names a closing mission, so the chapter gate is used. Location and opening are settled."
     how_to: If you own the Ultimate Edition, claim the Shitzu Squalo from the canal dock just left of the Y Hotel on Washington Beach during this chapter, before the gate.
     location: Washington Beach canal, just left of the Y Hotel.
-    area: vice-city
+    area: vice-beach
     sources:
       - url: https://www.ign.com/wikis/gta-6/Chapter_4_Walkthrough_and_Guide
         title: "IGN: Chapter 4 walkthrough and guide"
@@ -170,6 +174,9 @@ items:
       - url: https://gta.wiki/w/Washington_Beach
         title: "gta.wiki: Washington Beach"
         accessed: "2026-11-28"
+      - url: https://gta.wiki/w/Y_Hotel
+        title: "gta.wiki: Y Hotel"
+        accessed: "2026-11-29"
 
   - id: franciscos-lmg-6
     title: Grab Francisco's LMG 6 in VCIA Takedown
@@ -180,9 +187,10 @@ items:
     verified: true
     evidence:
       basis: explicit-source
-      note: "Name and placement: VI Field Guide, PowerPyx and gtabase (gtabase likely paraphrases PowerPyx; VI Field Guide may mirror PowerPyx's objective list, possible copy). The gtabase weapons page gives the full name Goodwin Francisco's LMG 6 and that it can't be modded and lists no purchase route; VI Field Guide says it is yours to keep. Missable after the mission: VI Field Guide only (walkthrough page; its missables page says only 'only yours if you pick it up during the last fight'); PowerPyx and gtabase are silent. Real cutoff is the van step inside VCIA Takedown; sunset is the next main mission in missions.yaml (VI Field Guide numbers VCIA Takedown 84 and Sunset 85; the gtabase mission page also names Sunset next, PowerPyx names Tie Up Loose Ends)."
+      note: 'Area (plan v3 step 6): vice-city, from the VI Field Guide walkthrough line "Area Vice City". Name and placement: VI Field Guide, PowerPyx and gtabase (gtabase likely paraphrases PowerPyx; VI Field Guide may mirror PowerPyx''s objective list, possible copy). The gtabase weapons page gives the full name Goodwin Francisco''s LMG 6 and that it can''t be modded and lists no purchase route; VI Field Guide says it is yours to keep. Missable after the mission: VI Field Guide only (walkthrough page; its missables page says only ''only yours if you pick it up during the last fight''); PowerPyx and gtabase are silent. Real cutoff is the van step inside VCIA Takedown; sunset is the next main mission in missions.yaml (VI Field Guide numbers VCIA Takedown 84 and Sunset 85; the gtabase mission page also names Sunset next, PowerPyx names Tie Up Loose Ends).'
     how_to: "In the last shootout as Jason, while you hold off NOOSE so Andrea can load the bags, Francisco's own LMG 6 lies on the ground. Pick it up before you get in the van. It's a unique variant you keep, and you can't come back for it after the mission. The standard LMG 6 at Ammu-Nation is a different gun."
     location: On the ground where Jason defends Andrea.
+    area: vice-city
     sources:
       - url: https://vifieldguide.com/walkthrough/vcia-takedown/
         title: "VI Field Guide: VCIA Takedown walkthrough"

@@ -475,7 +475,7 @@ missions:
     opens_after: swamped
     closes_at: don-gone
     note: Cal's text sets it off at the Rusty Anchor. It unlocks a Rusty Anchor shirt and cap that can't be bought if you skip it; take Cal home at the end.
-    area: leonida-keys
+    area: key-lento
     evidence:
       basis: best-guess
       note: "GameStar confirms the hourglass mechanic but names no mission; GameWith says no map objective; no frame shows an icon. closes_at don-gone stays: IGN's Ring the Bell! page allows a late text, but the earliest cutoff is used."
@@ -492,6 +492,9 @@ missions:
       - url: https://www.gtabase.com/gta-6/missions/day-release
         title: "GTABase: Day Release"
         accessed: "2026-11-27"
+      - url: https://gta.wiki/w/Mariana_County
+        title: "gta.wiki: Mariana County"
+        accessed: "2026-11-29"
   - slug: get-lucias-clothes
     title: Get Lucia's Clothes
     chapter: just-like-paradise
@@ -500,7 +503,7 @@ missions:
     opens_after: coming-home
     closes_at: clean-up-after-donnie
     note: Andy calls soon after Lucia's morning call. Collect the clothes bag at Manatee's Rest and keep it in your car before you collect Lucia.
-    area: leonida-keys
+    area: key-lento
     sources:
       - url: https://www.powerpyx.com/gta-6-100-completion-checklist-guide/
         title: "PowerPyx: GTA 6 100% completion checklist and guide"
@@ -525,7 +528,7 @@ missions:
     opens_after: coming-home
     closes_at: clear-skies
     note: $475 Tomas necklace at The Siren's Chest, southwest Key Lento. Counts toward the relationship if bought before you pick up Lucia.
-    area: leonida-keys
+    area: key-lento
     evidence:
       basis: safe-bound
       note: "One guide says it lasts until Tourist Trap; the earlier cutoff is used."
@@ -539,6 +542,9 @@ missions:
       - url: https://game-checklists.com/gta6/guides/missables/
         title: "Game Checklists: GTA 6 missables"
         accessed: "2026-11-26"
+      - url: https://gta.wiki/w/Mariana_County
+        title: "gta.wiki: Mariana County"
+        accessed: "2026-11-29"
   - slug: veteran-hunted
     title: Veteran Hunted
     chapter: paradise-lost
@@ -547,6 +553,7 @@ missions:
     opens_after: afternoon-delight
     closes_at: never
     note: Jason only, near Mount Kalaga. Pays $500 and hands over a Killtelligence SM-69 sniper; it starts the hunting line, which stays available after the story.
+    area: mount-kalaga
     sources:
       - url: https://www.gtabase.com/gta-6/strangers/veteran-hunted
         title: "gtabase: Veteran Hunted stranger mission"
@@ -562,6 +569,7 @@ missions:
     opens_after: party-hard
     closes_at: power-play
     note: Only if Felipe didn't show at the Cartel Heist (you didn't get the full $10M). Killing Felipe pays $20,000; sparing him opens a follow-up reward, which the checklist shows when it's time. Look as soon as the previous job is done.
+    area: millport
     evidence:
       basis: two-sources
       note: "GameWith confirms the 4章パワープレイ開始で消滅 cutoff."
@@ -590,6 +598,7 @@ missions:
     opens_after: coming-home
     closes_at: clean-up-after-donnie
     note: Stock up the house before you collect Lucia.
+    area: key-lento
     evidence:
       basis: safe-bound
       note: "IGN says the groceries can wait until Clear Skies; the earlier cutoff is used."
@@ -606,6 +615,9 @@ missions:
       - url: https://game8.jp/gta6/843855
         title: "Game8 JP: Chapter 1 optional missions"
         accessed: "2026-11-26"
+      - url: https://www.gtabase.com/gta-6/missions/pick-up-groceries
+        title: "gtabase: Pick Up Groceries mission"
+        accessed: "2026-11-29"
   - slug: buy-flowers
     title: Buy Flowers
     chapter: just-like-paradise
@@ -614,6 +626,7 @@ missions:
     opens_after: coming-home
     closes_at: clean-up-after-donnie
     note: Pick up flowers for Lucia before you collect her.
+    area: key-lento
     sources:
       - url: https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/
         title: "KeenGamer: Chapter 1 missables"
@@ -627,6 +640,9 @@ missions:
       - url: https://game8.jp/gta6/843855
         title: "Game8 JP: Chapter 1 optional missions"
         accessed: "2026-11-26"
+      - url: https://www.gtabase.com/gta-6/missions/buy-flowers
+        title: "gtabase: Buy Flowers mission"
+        accessed: "2026-11-29"
   - slug: get-the-chop
     title: Get The Chop
     chapter: just-like-paradise
@@ -635,6 +651,7 @@ missions:
     opens_after: coming-home
     closes_at: clean-up-after-donnie
     note: A haircut before you collect Lucia. It won't appear if Jason already had one.
+    area: key-lento
     evidence:
       basis: safe-bound
       note: "One guide says it lasts longer; the earlier cutoff is used."
@@ -651,6 +668,9 @@ missions:
       - url: https://game8.jp/gta6/843855
         title: "Game8 JP: Chapter 1 optional missions"
         accessed: "2026-11-26"
+      - url: https://www.gtabase.com/gta-6/missions/get-the-chop
+        title: "gtabase: Get the Chop mission"
+        accessed: "2026-11-29"
   - slug: clock-out
     title: Clock Out
     chapter: just-like-paradise
@@ -659,7 +679,7 @@ missions:
     opens_after: swamped
     closes_at: don-gone
     note: Lucia calls during the day after Day Release and asks for a ride. Accept the call, because turning it down skips the job. Be there before 4 pm in-game, ideally by car, or it fails. There's no replay, so do it the same day.
-    area: leonida-keys
+    area: key-lento
     sources:
       - url: https://www.youtube.com/watch?v=VitS3_-HmBQ&t=1687s
         title: "GTA Series Videos: Chapter 1 optional missions (caption: unavailable after Swamped)"
@@ -702,6 +722,7 @@ missions:
     opens_after: coming-home
     closes_at: never
     note: Cal texts after Feng Shui. Catch a Stoplight Parrotfish over 2 lb in Gambit Bay; it unlocks Baited My Tackle. Stays open after the story.
+    area: mariana-county
     evidence:
       basis: best-guess
       note: "Cal texts after Feng Shui ends, so the anchor is the next main mission, Coming Home. Visibility only moves later."
@@ -756,6 +777,7 @@ missions:
     opens_after: prologue
     closes_at: never
     note: Break into Freddie's compound north of Lake Leonida once, then wait a few in-game days for his text. Finishing it unlocks hurricane weather.
+    area: leonard-county
     sources:
       - url: https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/
         title: "PowerPyx: all Strangers & Freaks side missions"
@@ -763,6 +785,9 @@ missions:
       - url: https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/
         title: "KeenGamer: GTA 6 all side missions and questlines walkthrough"
         accessed: "2026-11-26"
+      - url: https://www.gtabase.com/gta-6/strangers/retest-freddies-defenses
+        title: "gtabase: Retest Freddie's Defenses stranger mission"
+        accessed: "2026-11-29"
   # Chapter 2
   - slug: brets-target-decks
     title: Bret's Target Decks
@@ -787,6 +812,7 @@ missions:
     opens_after: afternoon-delight
     closes_at: never
     note: Billy's first job at the Mud Club. It's optional, but the game counts it toward Story Completion as well as optional tasks. Pays up to $2,500 depending on where you place. It stays available after the story. If you skip it, it can drop off the map early in Chapter 3; keep playing the story and it comes back.
+    area: ambrosia
     sources:
       - url: https://www.reddit.com/r/GTA6unmoderated/comments/1y674th/
         title: "Reddit r/GTA6unmoderated: first-hand, the missed mission reappeared after more story progress"
@@ -806,6 +832,12 @@ missions:
       - url: https://www.ign.com/wikis/gta-6/Thrillbillies_Walkthrough
         title: "IGN: Thrillbillies walkthrough"
         accessed: "2026-11-26"
+      - url: https://gta.wiki/w/Kelly_County
+        title: "gta.wiki: Kelly County"
+        accessed: "2026-11-29"
+      - url: https://gta.wiki/w/Mud_Club
+        title: "gta.wiki: Mud Club"
+        accessed: "2026-11-29"
   - slug: check-out-mckittrick-farm
     title: Check Out McKittrick Farm
     chapter: paradise-lost
@@ -814,6 +846,7 @@ missions:
     opens_after: whats-in-the-bag
     closes_at: never
     note: Read Kyle's Pilot Wanted flyer by the Starlet Motel office door to start it. Pays $400, and Kyle's strand stays available after the story.
+    area: kelly-county
     sources:
       - url: https://www.ign.com/wikis/gta-6/McKittrick_Farm_Walkthrough
         title: "IGN: McKittrick Farm walkthrough"
@@ -832,6 +865,7 @@ missions:
     opens_after: check-out-mckittrick-farm
     closes_at: never
     note: Kyle texts about a day later. The van can be had free by negotiating and offering the plane as collateral; pays $1,000 and mutated strawberries. The first strawberry permanently raises max Stamina; later ones give only a temporary buff.
+    area: leonard-county
     evidence:
       basis: explicit-source
       note: "IGN also lists $5,000 or $3,000 for the van. Game8 plus a HUD toast settle that the first berry is permanent; no source gives how long later berries last."
@@ -859,6 +893,7 @@ missions:
     opens_after: daily-driver
     closes_at: never
     note: Six cars in a fixed order for Moses in Port Gellhorn, ending with a bike in Ambrosia. Each delivery counts toward the optional-mission total, and Moses still takes them after the story.
+    area: port-gellhorn
     sources:
       - url: https://www.powerpyx.com/gta-6-steal-vehicles-for-moses-walkthrough/
         title: "PowerPyx: Steal Vehicles for Moses walkthrough"
@@ -869,6 +904,9 @@ missions:
       - url: https://www.keengamer.com/articles/guides/gta-6-chapter-2-guide-all-missables-and-things-to-do-before-checking-out/
         title: "KeenGamer: Chapter 2 missables before Checking Out"
         accessed: "2026-11-26"
+      - url: https://www.gtabase.com/gta-6/strangers/steal-vehicles-for-moses
+        title: "gtabase: Steal Vehicles for Moses stranger mission"
+        accessed: "2026-11-29"
   - slug: circles-of-hell
     title: Circles of Hell encounter
     chapter: paradise-lost
@@ -877,6 +915,7 @@ missions:
     opens_after: whats-in-the-bag
     closes_at: never
     note: Go alone, late at night, to the Circles of Hell House on Gellhorn Avenue, northern Port Gellhorn. Go between 10:30 PM and 4 AM; if the garage is shut, leave and come back another night. It pays out permanent max health and the Hellspawn Comshot 12, which you have to pick up by the throne. It stays open after the story.
+    area: port-gellhorn
     evidence:
       basis: best-guess
       note: "Reports put the opening anywhere from 10:30 PM to 4 AM. KeenGamer says Chapter 2 or later; no source says it closes."
@@ -899,6 +938,7 @@ missions:
     opens_after: dealers-choice
     closes_at: never
     note: Manuel texts shortly after you reach Vice City. Yago's line stays open after the story, but one later race in it runs on a timer.
+    area: salton
     sources:
       - url: https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/
         title: "PowerPyx: all Strangers & Freaks side missions"
@@ -914,6 +954,7 @@ missions:
     opens_after: join-a-street-race
     closes_at: never
     note: Jason only, a few in-game days after the first race. A lock icon means Yago isn't around yet; sleep and try again.
+    area: little-cuba
     evidence:
       basis: explicit-source
       note: "The PowerPyx index rule gives never. vAnother Level SFeGsOUCiwo is not cited: its 0:47 frame is a pre-finale story step under a STORY COMPLETE overlay (r7sf-video#3)."
@@ -924,6 +965,9 @@ missions:
       - url: https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/
         title: "PowerPyx: all Strangers & Freaks side missions"
         accessed: "2026-11-26"
+      - url: https://www.gtabase.com/gta-6/strangers/bumper-to-bumper
+        title: "gtabase: Bumper to Bumper stranger mission"
+        accessed: "2026-11-29"
   - slug: the-unknown-stuntman
     title: The Unknown Stuntman
     chapter: tits-ass-drug-money
@@ -968,6 +1012,7 @@ missions:
     opens_after: take-out-kitty-litter
     closes_at: never
     note: Tyrone calls once enough labs are down and it starts at a diner outside Grayson. It pays $10,000, and the remaining labs stay open afterwards.
+    area: grayson
     evidence:
       basis: explicit-source
       note: "IGN says 15 labs; other guides count 13 or 14 labs in all."
@@ -981,6 +1026,9 @@ missions:
       - url: https://www.ign.com/wikis/gta-6/Take_Out_Kitty_Litter_-_All_Lab_Locations
         title: "IGN: Take Out Kitty Litter, all lab locations"
         accessed: "2026-11-26"
+      - url: https://gta.wiki/w/Grayson
+        title: "gta.wiki: Grayson"
+        accessed: "2026-11-29"
   - slug: mall-rats
     title: Mall Rats
     chapter: tits-ass-drug-money
@@ -989,6 +1037,7 @@ missions:
     opens_after: credit-check
     closes_at: never
     note: Billy calls once his first two jobs are done; you play it solo. All of Billy's jobs stay open after the story.
+    area: vice-beach
     sources:
       - url: https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/
         title: "PowerPyx: GTA 6 trophy guide and roadmap (The Lone Rider)"
@@ -999,6 +1048,9 @@ missions:
       - url: https://www.gtabase.com/gta-6/strangers/mall-rats
         title: "gtabase: Mall Rats"
         accessed: "2026-11-26"
+      - url: https://gta.wiki/w/Vice_Beach
+        title: "gta.wiki: Vice Beach"
+        accessed: "2026-11-29"
   - slug: the-impaler
     title: The Impaler
     chapter: tits-ass-drug-money
@@ -1007,6 +1059,7 @@ missions:
     opens_after: mall-rats
     closes_at: never
     note: A few in-game days after the last job, Billy calls and Wyman texts. It starts at the Ambrosia Police Impound.
+    area: ambrosia
     sources:
       - url: https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/
         title: "PowerPyx: GTA 6 trophy guide and roadmap (The Lone Rider)"
@@ -1022,6 +1075,7 @@ missions:
     opens_after: the-impaler
     closes_at: never
     note: Billy's last job, marked at the Mud Club in Kelly County a few in-game days later. It earns The Lone Rider trophy.
+    area: ambrosia
     sources:
       - url: https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/
         title: "PowerPyx: GTA 6 trophy guide and roadmap (The Lone Rider)"
@@ -1032,6 +1086,12 @@ missions:
       - url: https://www.gtabase.com/gta-6/strangers/hometown-heroes
         title: "gtabase: Hometown Heroes"
         accessed: "2026-11-26"
+      - url: https://gta.wiki/w/Kelly_County
+        title: "gta.wiki: Kelly County"
+        accessed: "2026-11-29"
+      - url: https://gta.wiki/w/Mud_Club
+        title: "gta.wiki: Mud Club"
+        accessed: "2026-11-29"
   - slug: climbing-the-cellerichain
     title: Climbing the Cellerichain
     chapter: tits-ass-drug-money
@@ -1040,6 +1100,7 @@ missions:
     opens_after: car-service
     closes_at: never
     note: Lucia only; Andy calls while you play as her, then texts her address in Belville. All of Andy's jobs stay open after the story.
+    area: belville
     sources:
       - url: https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/
         title: "PowerPyx: GTA 6 trophy guide and roadmap (Road to Rehabilitation)"
@@ -1047,6 +1108,9 @@ missions:
       - url: https://www.gtabase.com/gta-6/strangers/climbing-the-cellerichain
         title: "gtabase: Climbing the Cellerichain"
         accessed: "2026-11-26"
+      - url: https://gta.wiki/w/Belville
+        title: "gta.wiki: Belville"
+        accessed: "2026-11-29"
   - slug: randys-wish-list
     title: Randy's Wish List
     chapter: tits-ass-drug-money
@@ -1076,6 +1140,7 @@ missions:
     opens_after: company-cars
     closes_at: never
     note: Eddie invites you at the hotel bar and texts you later; go alone. Paying him gets you nothing, and refusing costs nothing. It stays open after the story.
+    area: vice-city
     evidence:
       basis: explicit-source
       note: "The PowerPyx index rule gives never. vAnother Level SFeGsOUCiwo is not cited: its 0:47 frame is a pre-finale story step under a STORY COMPLETE overlay (r7sf-video#3). Eddie stops Jason at the Y Hotel bar after Pool Day ends, so the anchor is the next main mission, Company Cars (the same trigger as Pete's call)."
@@ -1086,6 +1151,9 @@ missions:
       - url: https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/
         title: "PowerPyx: all Strangers & Freaks side missions"
         accessed: "2026-11-26"
+      - url: https://www.gtabase.com/gta-6/strangers/attend-eddie-acostas-party
+        title: "gtabase: Attend Eddie Acosta's Party stranger mission"
+        accessed: "2026-11-29"
   # ---- Round 7 build: new optional missions ----
   # opens_after follows the reached rule: an activity that appears after mission X
   # ends opens after the next main mission; one that appears inside X opens after X.
@@ -1101,6 +1169,7 @@ missions:
     opens_after: prologue
     closes_at: never
     note: First step of Kirk's strand, started from a Skunk Ape poster. It has two endings, and the strand stays open after the story.
+    area: key-lento
     evidence:
       basis: best-guess
       note: "IGN plays the strand as Jason and files it under Chapter 1; PowerPyx's index tags the last step Lucia only. IGN puts the first poster at the Rusty Anchor bar in Key Lento; the earliest anchor is kept for an any-chapter trigger."
@@ -1122,6 +1191,7 @@ missions:
     opens_after: prologue
     closes_at: never
     note: Kirk texts after the first hunt. Find three of the nine tree effigies in Pelican Valley; there's no cash reward.
+    area: grassrivers
     evidence:
       basis: best-guess
       note: "Anchored on the strand's Chapter 1 opening, not on Search for the Skunk Ape, whose character is split. HarryNinetyFour's footage (1:30) has Jason playing this step."
@@ -1135,6 +1205,9 @@ missions:
       - url: https://www.youtube.com/watch?v=pd8HzDDcQc0
         title: "HarryNinetyFour (YouTube): Kirk's strand, Jason on the effigy step (1:30)"
         accessed: "2026-11-26"
+      - url: https://gta.wiki/w/Mariana_County
+        title: "gta.wiki: Mariana County"
+        accessed: "2026-11-29"
   - slug: help-kirk-find-mr-mangrove
     title: Help Kirk Find Mr. Mangrove
     chapter: paradise-lost
@@ -1204,6 +1277,7 @@ missions:
     opens_after: daily-driver
     closes_at: never
     note: Alvan's first case, started through the Kelly County tip line once you've met Moses. The follow-up case needs both Jason and Lucia playable.
+    area: port-gellhorn
     evidence:
       basis: best-guess
       note: "Output Lag says Chapter 2 once you have met Moses; PowerPyx lists it in Chapter 2 and GameSpot says it can be started in Chapter 3. Round 6 refuted an earlier Chapter 1 anchor."
@@ -1217,6 +1291,9 @@ missions:
       - url: https://gta.wiki/w/Missions_in_GTA_VI
         title: "gta.wiki: Missions in GTA VI"
         accessed: "2026-11-26"
+      - url: https://www.gtabase.com/gta-6/strangers/gellhorns-missing-tourists
+        title: "gtabase: Gellhorn's Missing Tourists stranger mission"
+        accessed: "2026-11-29"
   - slug: missing-persons
     title: Missing Persons
     chapter: paradise-lost
@@ -1225,6 +1302,7 @@ missions:
     opens_after: gellhorns-missing-tourists
     closes_at: never
     note: Alvan's second case; the tip line calls after all three bodies are found. Finish it in Chapter 2 if you can, because early in Chapter 3 a bug can leave Jason greyed out; save by hand before the final warehouse meeting.
+    area: port-gellhorn
     evidence:
       basis: best-guess
       note: "PowerPyx titles it 'Missing Person (Return to the Trophy Room)' and gta.wiki also uses the singular; Output Lag, Polygon, KeenGamer, GTA6Bugs and the gtabase heading say Missing Persons. No in-game title card exists."
@@ -1250,6 +1328,7 @@ missions:
     opens_after: steal-vehicles-for-moses
     closes_at: never
     note: Opens once every car Moses asks for has been delivered. His gift text follows a couple of in-game days later and a unique Sultan waits in the garage beside his shop; it stays available after the story.
+    area: port-gellhorn
     evidence:
       basis: explicit-source
       note: "PowerPyx and gtabase (a PowerPyx copy) give Daily Driver as the only requirement; one gtabase comment says a Delights robbery is also needed."
@@ -1297,6 +1376,7 @@ missions:
     opens_after: bumper-to-bumper
     closes_at: never
     note: Jason only. Yago texts a few in-game days after Bumper to Bumper, and the job starts at the back door of El Rincon Notorio. It still comes if you missed the timed race against him, though it can take a while.
+    area: little-cuba
     evidence:
       basis: first-hand
       note: "Two Reddit players who never ran Race Against Yago got this job later (one in Chapter 4), which settles RetroBroker over MetaForge. Trophygamers also plays it in Chapter 4."
@@ -1385,6 +1465,7 @@ missions:
     opens_after: sunset
     closes_at: never
     note: "Yasmani has new leads: meet him at Cafe Orchidea and tail the security van. It opens the bank vault jobs and stays open after the story."
+    area: vice-beach
     evidence:
       basis: best-guess
       note: "No guide says outright that it stays open. PowerPyx says nothing is missable for 100% and the vault jobs it unlocks are needed for Maximum Withdrawal; Game8 JP gives no lockout. 'Tail the Security Van' is this mission's first objective, not a mission of its own. Opens after VCIA Takedown."
@@ -1429,6 +1510,7 @@ missions:
     opens_after: company-cars
     closes_at: never
     note: Jason only. Pete calls early in the chapter about recovering his plane from Sundown Airfield, which pays $12,000, and his flying jobs follow. They stay open after the story.
+    area: leonard-county
     evidence:
       basis: explicit-source
       note: "Opens after Pool Day ends. Rests on PowerPyx's index rule; vAnother Level SFeGsOUCiwo is not cited (its 0:47 frame is a pre-finale story step, not post-credits). IGN says abandoning Pete in a Chapter 3 mission locks unnamed optional content; no strand page repeats it."
@@ -1526,6 +1608,7 @@ missions:
     opens_after: welcome-to-vice-city
     closes_at: never
     note: Rosebud at the Oceanarium starts the Dodos Rising protest strand. This and Bring Out the Chimp come first, in either order.
+    area: vice-city
     evidence:
       basis: best-guess
       note: "IGN and gtabase put the strand in Chapter 3; PowerPyx's index says Any Chapter, and a video of it was uploaded before the Chapter 3 move. The later start is kept. First-hand PSNProfiles reports count the strand for the S&F trophy."
@@ -1547,6 +1630,7 @@ missions:
     opens_after: welcome-to-vice-city
     closes_at: never
     note: Noah from the Dodos Rising protest group meets you by the river. It and Sisters of the Sea come first, in either order.
+    area: vice-city
     evidence:
       basis: best-guess
       note: "IGN and gtabase put the Dodos Rising strand in Chapter 3; PowerPyx says Any Chapter. The later start is kept."
@@ -1565,6 +1649,7 @@ missions:
     opens_after: sisters-of-the-sea
     closes_at: never
     note: Tyler texts once the first two jobs are done and Lucia starts it in Watson Bay.
+    area: watson-bay
     evidence:
       basis: best-guess
       note: "No Jason-side footage was found; PowerPyx and Gamerpillar (0:20-0:30) have Lucia meeting the contacts."
@@ -1583,6 +1668,7 @@ missions:
     opens_after: twin-flames
     closes_at: never
     note: Played as Lucia, with Jason joining, at the Emerald Springs zoo. Yvonne pays $5,000.
+    area: emerald-springs
     evidence:
       basis: best-guess
       note: "Follows Twin Flames (IGN, PowerPyx). IGN and gtabase put the strand in Chapter 3; PowerPyx says Any Chapter. The later start is kept."
@@ -1593,6 +1679,9 @@ missions:
       - url: https://www.ign.com/wikis/gta-6/Dodos_Rising
         title: "IGN: Dodos Rising"
         accessed: "2026-11-26"
+      - url: https://gta.wiki/w/Emerald_Springs
+        title: "gta.wiki: Emerald Springs"
+        accessed: "2026-11-29"
   # -- Kenton, Papa Audacity, Andy and Randy follow-ups --
   - slug: check-in-with-kenton
     title: Check in with Kenton
@@ -1602,6 +1691,7 @@ missions:
     opens_after: search-the-dive-sites
     closes_at: never
     note: Kenton asks you to his Key Lento shop after the first three dive sites, then marks three more. He goes quiet after Chapter 1 and returns later.
+    area: key-lento
     evidence:
       basis: best-guess
       note: "PowerPyx once says two dive sites; three is the safe reading. Round 6 proposal (6-uncatalogued-strangers-strands#7)."
@@ -1612,6 +1702,9 @@ missions:
       - url: https://www.keengamer.com/articles/guides/gta-6-all-7-kentons-treasure-set-locations-and-rewards/
         title: "KeenGamer: all 7 Kenton's Treasure set locations and rewards"
         accessed: "2026-11-26"
+      - url: https://www.powerpyx.com/gta-6-maritime-dispute-stop-by-kentons-shop-walkthrough/
+        title: "PowerPyx: Maritime Dispute, Stop by Kenton's Shop walkthrough"
+        accessed: "2026-11-29"
   - slug: maritime-dispute
     title: Maritime Dispute
     chapter: tits-ass-drug-money
@@ -1620,6 +1713,7 @@ missions:
     opens_after: welcome-to-vice-city
     closes_at: never
     note: Kenton's finale. It needs at least three dive sites and the visit to his shop first, and it earns the This Was No Boat Accident trophy.
+    area: key-lento
     evidence:
       basis: best-guess
       note: "PowerPyx titles it singular and says Chapter 3 without naming a trigger mission; gtabase says Maritime Disputes. The opening is late Chapter 2 to Chapter 3; the later one is kept."
@@ -1641,6 +1735,7 @@ missions:
     opens_after: the-unknown-stuntman
     closes_at: never
     note: The AudaCity crew gets in touch a few in-game days later. Play it with the same protagonist who met the stuntman.
+    area: la-perle
     evidence:
       basis: explicit-source
       note: "Round 6 proposal (6-uncatalogued-strangers-strands#6)."
@@ -1648,6 +1743,9 @@ missions:
       - url: https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/
         title: "PowerPyx: all Strangers & Freaks side missions"
         accessed: "2026-11-26"
+      - url: https://www.gtabase.com/gta-6/strangers/trial-by-tire
+        title: "gtabase: Trial by Tire stranger mission"
+        accessed: "2026-11-29"
   - slug: quit-your-job-sell-your-house
     title: "Quit Your Job, Sell Your House"
     chapter: tits-ass-drug-money
@@ -1782,6 +1880,7 @@ missions:
     opens_after: mansion-thrax
     closes_at: never
     note: Randy calls within a day once the Wish List is done. It pays $25,000 and unlocks a trophy.
+    area: vice-city
     evidence:
       basis: explicit-source
     sources:
@@ -1796,6 +1895,7 @@ missions:
     opens_after: delivery-day
     closes_at: never
     note: Pick up a reward car and a garage.
+    area: vice-city
     evidence:
       basis: explicit-source
     sources:
@@ -1855,6 +1955,7 @@ missions:
     opens_after: dealers-choice
     closes_at: the-cartel-heist
     note: Dre'Quan's wheels job, added to your map when you move to Bayside. Do it before the chapter ends.
+    area: vice-city
     evidence:
       basis: safe-bound
       note: "IGN, Game8 JP and PowerPyx flag other missions as timed or missable and leave this one out, but no source says it never closes; PowerPyx also says many optional missions disappear after a while. The chapter gate is used."
@@ -1876,7 +1977,7 @@ missions:
     opens_after: making-gainz
     closes_at: sunset
     note: A map objective for Dre'Quan's thank-you gift, KD's unique Nagasaki SFB 1000, which costs about $3,150 to register. Collect it before the chapter ends.
-    area: vice-city
+    area: la-perle
     evidence:
       basis: safe-bound
       note: "No source gives a deadline or says the gift stays open; PowerPyx says many optional missions disappear after a while. The chapter gate is used. Opens after Photo Shoot (PowerPyx, Game8)."
@@ -1901,7 +2002,7 @@ missions:
     opens_after: photo-shoot
     closes_at: making-gainz
     note: A date at the Courtyard Bar in Stockyard, $20 cover. Do it before your next story mission, because after that the couple can't be seen together in public for a while.
-    area: vice-city
+    area: stockyard
     evidence:
       basis: safe-bound
       note: "Zero1 says the public-contact block starts when Making Gainz starts, PowerPyx says when it ends; the start is used. HoneyBeeMC says do it before Making Gainz. Zero1 calls the block temporary; no guide says the date stays playable after it. Opens after Photo/Shoot (opens_after photo-shoot)."
@@ -1926,6 +2027,7 @@ missions:
     opens_after: party-hard
     closes_at: heavy-lifting
     note: Lucia only. Shayna, a friend from prison, messages for a ride near Hamlet. It's timed and missable, so go as soon as the call comes.
+    area: hamlet
     evidence:
       basis: safe-bound
       note: "PowerPyx tags it Time-Sensitive and Missable; Game8 JP says it vanishes with time (1 day) and GameWith calls it timed; none names a closing mission, so the next story mission after it opens is used. Game8 JP's Chapter 3 placement is an outlier. Opens after Lawyer Up."
@@ -1939,6 +2041,9 @@ missions:
       - url: https://gamewith.jp/gta6/583812
         title: "GameWith JP: sub-mission list (Japanese)"
         accessed: "2026-11-26"
+      - url: https://www.gtabase.com/gta-6/strangers/this-is-a-free-call-from
+        title: "gtabase: This is a Free Call From stranger mission"
+        accessed: "2026-11-29"
   - slug: ufo-abduction
     title: UFO Abduction
     chapter: paradise-lost
@@ -1968,6 +2073,7 @@ missions:
     opens_after: prologue
     closes_at: never
     note: Scarlet in Grayson, Lummox County. A second, solo meeting follows a few in-game days later, and it counts toward the Strangers & Freaks trophy.
+    area: grayson
     evidence:
       basis: best-guess
       note: "Single source (PowerPyx: any chapter, either character, unmarked); the earliest anchor is used for an any-chapter trigger. IGN, gtabase and Game8 have no entry."
@@ -1978,6 +2084,9 @@ missions:
       - url: https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/
         title: "PowerPyx: all Strangers & Freaks side missions"
         accessed: "2026-11-26"
+      - url: https://gta.wiki/w/Grayson
+        title: "gta.wiki: Grayson"
+        accessed: "2026-11-29"
   - slug: by-invitation-only
     title: Capri Cops (By Invitation Only)
     chapter: tits-ass-drug-money
@@ -1986,6 +2095,7 @@ missions:
     opens_after: welcome-to-vice-city
     closes_at: the-cartel-heist
     note: "A secret Chapter 3 job that starts when a crooked Capri cop arrests you near Beacon Circle, or when you surrender at one or two stars. Do it before the chapter ends."
+    area: capri
     evidence:
       basis: safe-bound
       note: "Only gtabase lists it (its hub copies PowerPyx, which has no page); Game8 EN, Game8 JP and IGN omit it and no save id matches. No missable or post-story statement, and it is outside the PowerPyx S&F index, so the chapter gate is used instead of never."
