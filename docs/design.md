@@ -185,7 +185,7 @@ Decided in [ADR 0013](adr/0013-offline-reading.md); plan in [plans/v5.md](plans/
 - **Not-saved page:** when the phone is offline and the page was never opened (or was wiped), a fixed page replaces it: the "Offline" banner, then "This page isn't saved on this phone." and a link to Home (44px). It has no tab bar and no data.
 - **Disabled write controls:**
   - **ActionForm** `{ action, className?, children }` (client) replaces every plain `<form action={serverAction}>` (MarkDone, `/done`, the stat picker, the theme buttons, onboarding's save). It renders `<form><fieldset disabled={offline}>…</fieldset></form>`: a disabled fieldset disables every button inside it and leaves links (Cancel, Details) working. A form's flex layout moves onto the fieldset, checked at 375px.
-  - **ChecklistRow:** the checkbox gets `disabled || offline`. The mock decides whether an offline row looks like a closed row or lighter.
+  - **ChecklistRow** and **TrophyRow:** the checkbox gets `disabled || offline`. The mock decides whether an offline row looks like a closed row or lighter.
   - **Before the page hydrates:** a saved page carries `data-offline` on `<html>`, and CSS turns off pointer events on submit buttons and checkboxes. A form submitted without JS is answered with a redirect back to the saved page.
 - **A write attempted as the signal drops:** the control reverts and the banner appears; no tick is shown that was not saved. If the Access session has expired the page reloads to the login.
 - **Back online** from a saved page: it reloads once for the fresh page and the controls enable.
