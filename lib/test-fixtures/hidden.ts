@@ -128,8 +128,14 @@ export function leakQueries(data: CuratedData, current: string): string[] {
       i.how_to,
       i.location ?? "",
       ...forms(i.id),
+      ...i.sources.map((src) => src.title),
     ]),
-    ...hiddenOptionals.flatMap((o) => [o.title, ...forms(o.slug)]),
+    ...hiddenOptionals.flatMap((o) => [
+      o.title,
+      o.note ?? "",
+      ...forms(o.slug),
+      ...o.sources.map((src) => src.title),
+    ]),
     ...hiddenAreas.flatMap((a) => [
       a.name,
       ...(a.aliases ?? []),
