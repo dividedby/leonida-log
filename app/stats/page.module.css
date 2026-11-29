@@ -96,10 +96,13 @@
   color: var(--on-pink);
 }
 
-.tip {
-  display: flex;
-  align-items: flex-start;
-  gap: 9px;
+/* A how-to rule: the stat in bold, then its line in muted text. */
+.rule {
   margin: 0;
-  padding: 7px 0;
+  padding: 6px 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.ruleText {
+  color: var(--muted);
 }

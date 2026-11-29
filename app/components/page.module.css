@@ -75,3 +75,14 @@
   flex-wrap: wrap;
   gap: 6px;
 }
+
+/* The Stats how-to rule line, as on /stats. */
+.rule {
+  margin: 0;
+  padding: 6px 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.ruleText {
+  color: var(--muted);
+}

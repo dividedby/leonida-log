@@ -1,0 +1,37 @@
+.row {
+  padding: 10px 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.name {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.35;
+}
+
+/* The row's area: inline text after the name, not a chip. */
+.tag {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+/* The dot stays with the name; the space before it is the only break. */
+.tagText {
+  white-space: nowrap;
+}
+
+/* The stat and fee, then any chips: nowrap items that wrap as a line of their own. */
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  align-items: center;
+  margin: 4px 0 0;
+  white-space: nowrap;
+}
+
+.detail {
+  margin-right: 4px;
+  color: var(--muted);
+  font-size: 11px;
+}
