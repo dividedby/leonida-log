@@ -1,21 +1,74 @@
-# Chapters and missions, in story order. Among the main missions (the 92 below)
+# Chapters and missions, in story order. Among the main missions (the 91 below)
 # list position is the canonical order (mission order is derived from it, never
 # stored here). Optional missions (any other kind) are listed after the mains,
 # in a separate block at the end of the file; they have no order of their own,
 # so adding or moving one never shifts a main mission or a gate.
 #
-# Source: a single guide, KeenGamer, "GTA 6 walkthrough: all chapters and story
-# missions in order" (Ali Amir, 2026-11-19), accessed 2026-11-25.
+# Base list: KeenGamer, "GTA 6 walkthrough: all chapters and story missions in
+# order" (Ali Amir, 2026-11-19), accessed 2026-11-25; re-read 2026-11-29.
 # https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/
 # Mission titles are facts; no guide text is copied. Order can vary a little in
-# play.
+# play. Every departure from KeenGamer's order is recorded just below.
 #
-# KeenGamer's 91 plus Pool Day (92) is canonical. KeenGamer omits Pool Day; IGN,
-# PowerPyx and gtabase list it between Another Life and Company Cars (round 7,
-# 2-late-chapter-missables#29). The count is in dispute (open question in
-# docs/design.md):
-#   - 91: KeenGamer, The Tab, Gamer Tweak (22/11/26/25/7 without Pool Day,
-#     22/11/26/26/7 with it; Caught Slipping kept).
+# Departures from KeenGamer's order (#55, accessed 2026-11-29; the loop's rulings
+# under ADR 0008, the owner can veto on the PR). VI Field Guide (tier A) says its
+# list follows the in-game Story Recap but shows no recap frame, and it may draw
+# on PowerPyx, so first-hand play or a third guide backs each swap. Sources: VI Field Guide
+# https://vifieldguide.com/walkthrough/, PowerPyx
+# https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/, GameWith
+# https://gamewith.jp/gta6/588325, Game8 JP https://game8.jp/gta6/843855.
+#   - Chapter 3, Hidden Charges before Bricked Up (KeenGamer: Bricked Up first).
+#     VI Field Guide; PowerPyx (Bricked Up requires Hidden Charges); Trophygamers
+#     Part 78 then 80 and StoryDriven #46 then #47 (first-hand play order).
+#     Against: KeenGamer, Dexerto and XCageGame (one chain), VGC (tier B, no
+#     frame), Gfinity. boobies-red-bag's cutoff moves to the-cartel-heist.
+#   - Chapter 4, Too Much Baggage before Dirty Work (KeenGamer: Dirty Work
+#     first). VI Field Guide; PowerPyx (Dirty Work requires Too Much Baggage);
+#     StoryDriven #60 then #64, Game Time Live #79 then #82, Trophygamers Part 95
+#     then 105. Only these two swap; where Too Much Baggage sits against
+#     Amateur Hour and Watch It is unresearched (PowerPyx and GameWith put it
+#     before both, VI Field Guide after Amateur Hour). No gate value changes.
+#   - Chapter 4, Child's Play before Power Play (KeenGamer: Power Play first).
+#     VI Field Guide; PowerPyx; GameWith; GameRiot Part 33 then 34 and
+#     StoryDriven #63 then #65. Against: KeenGamer, Dexerto (copies it), Gfinity.
+#     bad-driver and collect-felipes-gift keep power-play as the cutoff (GameWith:
+#     Bad Driver! disappears when Power Play starts); family-matters keeps
+#     childs-play.
+#   - Chapter 4, Headliners right before VCIA Takedown, after Fully Catered
+#     (KeenGamer: right after Child's Play). VI Field Guide; PowerPyx; GameWith;
+#     Trophygamers Part 113 then 114. Against: KeenGamer, Gfinity, Dexerto and
+#     gtabase's index (one shared list, no source given). Close Surveillance
+#     through Fully Catered each move up one place; dwnfall keeps headliners.
+#   - Pool Day leaves the mains (see the count paragraph below).
+#   - Chapter 1, Buck Me against Clean Up After Donnie: a departure kept as the
+#     ADR 0008 safe bound, because sources split.
+#     VI Field Guide and KeenGamer (re-read 2026-11-29; an earlier version of this
+#     header wrongly credited KeenGamer with the other order) put Buck Me first.
+#     PowerPyx, Game8 JP and GameWith put Clean Up After Donnie first, and Game8 JP
+#     says the two missions run in parallel after Coming Home and both are needed
+#     for Down to Earth. No Story Recap frame or ordered first-hand video found.
+#     Clean Up After Donnie stays first as the ADR 0008 safe bound: cutoffs anchor
+#     at the earlier mission (clean-up-after-donnie, 5 entries) and visibility at
+#     the later one (buck-me, 5 entries); each carries a safe-bound note.
+#   - Optional, not moved: Thrillbillies and Twist Wrist, Smash, Grab. VI Field
+#     Guide's own mission pages and KeenGamer both treat them as optional side
+#     jobs. Sources split on where Thrillbillies opens (PowerPyx: after Coffee
+#     Break; VI Field Guide's recap slot follows Afternoon Delight); afternoon-delight
+#     is kept as the latest plausible visibility.
+#
+# KeenGamer's 91 is canonical for the count and is the base list (22/11/26/25/7),
+# with the departures above. Pool Day is not a main mission (#55, 2026-11-29):
+# VI Field Guide calls it an unmarked scene at the hotel pool, KeenGamer omits it,
+# a first-hand r/Trophies report says it is not in the Story Recap
+# (https://www.reddit.com/comments/1y3phmc/_/19t52neknmo74/), and PowerPyx agrees
+# it is unmarked (its 77th-main label and gtabase's copy of it count once; IGN
+# lists it between Another Life and Company Cars). This reverses the round 7
+# "keep 92" decision (round 7, 2-late-chapter-missables#29; docs/design.md) on the
+# new Story Recap evidence. It is not an optional mission either: it gates nothing
+# and holds no item. The optionals that open after company-cars open once it ends.
+# The count is still in dispute (open question in docs/design.md):
+#   - 91: KeenGamer, The Tab, Gamer Tweak (Caught Slipping kept; with Pool Day it
+#     would be 22/11/26/26/7).
 #   - 92: Gfinity; Game Rant says 91 in its lede and 92 in its intro.
 #   - 93: Polygon (2026-11-20, "as they are listed in the game's Story Recap",
 #     https://www.polygon.com/gta-6-mission-chapter-list-how-many/) and TalkEsport
@@ -31,7 +84,7 @@
 # both are optional (round 7, 6-first-hand-video-priority-sweep#2); that does not
 # confirm Polygon's 93. Thrillbillies, Twist Wrist, Smash, Grab and Take Out Kitty
 # Litter (Polygon Recap: Kitty Litter Labs) are entered below as optional missions.
-# Game-text story titles outside the 92 (Overnight Charges, Play Nurse, Behind on
+# Game-text story titles outside the 91 (Overnight Charges, Play Nurse, Behind on
 # Payments, Blood Sweat and Gear; Save Garage owner labels, IGN lists all four as
 # mains) are not entered: likely sub-steps, and no Story Recap frame shows their
 # cards. Round 4 checks against a completed in-game Story Recap.
@@ -47,8 +100,8 @@
 #   - Ch3: South Leonida Real Estate comes far later (gtabase #70, KeenGamer Ch3 #6).
 #   - Ch5: nine missions, adding Honest Abe and Unfinished Business before
 #     Protective Custody and swapping VC Baby with Doggie Bag.
-# Gate mission numbers (Tourist Trap 20, Checking Out 33, The Cartel Heist 59)
-# follow KeenGamer's list; Sunset is mission 84 with Pool Day.
+# Gate mission numbers (Tourist Trap 20, Checking Out 33, The Cartel Heist 59,
+# Sunset 83) follow KeenGamer's list with the departures above.
 #
 # Off-list objective titles (deliberately not entered here; ADR 0002 keeps Honest
 # Abe, Pay Abe's Fee and Unfinished Business out of item text). Pay Abe's Fee
@@ -245,11 +298,11 @@ missions:
   - slug: cooties
     title: Cooties
     chapter: tits-ass-drug-money
-  - slug: bricked-up
-    title: Bricked Up
-    chapter: tits-ass-drug-money
   - slug: hidden-charges
     title: Hidden Charges
+    chapter: tits-ass-drug-money
+  - slug: bricked-up
+    title: Bricked Up
     chapter: tits-ass-drug-money
   - slug: the-cartel-heist
     title: The Cartel Heist
@@ -259,9 +312,6 @@ missions:
     chapter: vice-city-baby
   - slug: another-life
     title: Another Life
-    chapter: vice-city-baby
-  - slug: pool-day
-    title: Pool Day
     chapter: vice-city-baby
   - slug: company-cars
     title: Company Cars
@@ -290,11 +340,11 @@ missions:
   - slug: amateur-hour
     title: Amateur Hour
     chapter: vice-city-baby
-  - slug: dirty-work
-    title: Dirty Work
-    chapter: vice-city-baby
   - slug: too-much-baggage
     title: Too Much Baggage
+    chapter: vice-city-baby
+  - slug: dirty-work
+    title: Dirty Work
     chapter: vice-city-baby
   - slug: adventures-in-babysitting
     title: Adventures in Babysitting
@@ -302,14 +352,11 @@ missions:
   - slug: fresh-evidence
     title: Fresh Evidence
     chapter: vice-city-baby
-  - slug: power-play
-    title: Power Play
-    chapter: vice-city-baby
   - slug: childs-play
     title: Child's Play
     chapter: vice-city-baby
-  - slug: headliners
-    title: Headliners
+  - slug: power-play
+    title: Power Play
     chapter: vice-city-baby
   - slug: close-surveillance
     title: Close Surveillance
@@ -322,6 +369,9 @@ missions:
     chapter: vice-city-baby
   - slug: fully-catered
     title: Fully Catered
+    chapter: vice-city-baby
+  - slug: headliners
+    title: Headliners
     chapter: vice-city-baby
   - slug: vcia-takedown
     title: VCIA Takedown
@@ -354,7 +404,7 @@ missions:
     title: The End of the Road
     chapter: top-of-the-world-ma
 
-  # Optional missions, listed after the 92 mains and grouped by chapter. They have
+  # Optional missions, listed after the 91 mains and grouped by chapter. They have
   # no order of their own: each opens after a mission (opens_after, a main mission
   # or another optional) and closes when the story reaches closes_at (a main
   # mission) or never. "Reached" means the player is on that mission, so standing
@@ -504,6 +554,9 @@ missions:
     closes_at: clean-up-after-donnie
     note: Andy calls soon after Lucia's morning call. Collect the clothes bag at Manatee's Rest and keep it in your car before you collect Lucia.
     area: key-lento
+    evidence:
+      basis: safe-bound
+      note: "Buck Me and Clean Up After Donnie are split in order: VI Field Guide and KeenGamer (2026-11-29) put Buck Me first; PowerPyx, Game8 JP and GameWith put Clean Up After Donnie first, and Game8 JP says the two run in parallel (#55). The cutoff stays at the earlier slot, clean-up-after-donnie (ADR 0008 safe bound)."
     sources:
       - url: https://www.powerpyx.com/gta-6-100-completion-checklist-guide/
         title: "PowerPyx: GTA 6 100% completion checklist and guide"
@@ -601,7 +654,7 @@ missions:
     area: key-lento
     evidence:
       basis: safe-bound
-      note: "IGN says the groceries can wait until Clear Skies; the earlier cutoff is used."
+      note: "IGN says the groceries can wait until Clear Skies; the earlier cutoff is used. Buck Me and Clean Up After Donnie are split in order: VI Field Guide and KeenGamer (2026-11-29) put Buck Me first; PowerPyx, Game8 JP and GameWith put Clean Up After Donnie first, and Game8 JP says the two run in parallel (#55). The cutoff stays at the earlier slot, clean-up-after-donnie (ADR 0008 safe bound)."
     sources:
       - url: https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/
         title: "KeenGamer: Chapter 1 missables"
@@ -627,6 +680,9 @@ missions:
     closes_at: clean-up-after-donnie
     note: Pick up flowers for Lucia before you collect her.
     area: key-lento
+    evidence:
+      basis: safe-bound
+      note: "Buck Me and Clean Up After Donnie are split in order: VI Field Guide and KeenGamer (2026-11-29) put Buck Me first; PowerPyx, Game8 JP and GameWith put Clean Up After Donnie first, and Game8 JP says the two run in parallel (#55). The cutoff stays at the earlier slot, clean-up-after-donnie (ADR 0008 safe bound)."
     sources:
       - url: https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/
         title: "KeenGamer: Chapter 1 missables"
@@ -654,7 +710,7 @@ missions:
     area: key-lento
     evidence:
       basis: safe-bound
-      note: "One guide says it lasts longer; the earlier cutoff is used."
+      note: "One guide says it lasts longer; the earlier cutoff is used. Buck Me and Clean Up After Donnie are split in order: VI Field Guide and KeenGamer (2026-11-29) put Buck Me first; PowerPyx, Game8 JP and GameWith put Clean Up After Donnie first, and Game8 JP says the two run in parallel (#55). The cutoff stays at the earlier slot, clean-up-after-donnie (ADR 0008 safe bound)."
     sources:
       - url: https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/
         title: "KeenGamer: Chapter 1 missables"
@@ -813,6 +869,9 @@ missions:
     closes_at: never
     note: Billy's first job at the Mud Club. It's optional, but the game counts it toward Story Completion as well as optional tasks. Pays up to $2,500 depending on where you place. It stays available after the story. If you skip it, it can drop off the map early in Chapter 3; keep playing the story and it comes back.
     area: ambrosia
+    evidence:
+      basis: safe-bound
+      note: "Where it opens is split. PowerPyx says it is marked on the map after Coffee Break; VI Field Guide's recap slot (33) follows Afternoon Delight. The later anchor, afternoon-delight, is kept (ADR 0008 latest plausible visibility). VI Field Guide and KeenGamer (2026-11-29) both treat it as optional, outside the main list (#55)."
     sources:
       - url: https://www.reddit.com/r/GTA6unmoderated/comments/1y674th/
         title: "Reddit r/GTA6unmoderated: first-hand, the missed mission reappeared after more story progress"
@@ -1143,7 +1202,7 @@ missions:
     area: vice-city
     evidence:
       basis: explicit-source
-      note: "The PowerPyx index rule gives never. vAnother Level SFeGsOUCiwo is not cited: its 0:47 frame is a pre-finale story step under a STORY COMPLETE overlay (r7sf-video#3). Eddie stops Jason at the Y Hotel bar after Pool Day ends, so the anchor is the next main mission, Company Cars (the same trigger as Pete's call)."
+      note: "The PowerPyx index rule gives never. vAnother Level SFeGsOUCiwo is not cited: its 0:47 frame is a pre-finale story step under a STORY COMPLETE overlay (r7sf-video#3). Eddie stops Jason at the Y Hotel bar after Another Life (and the unmarked Pool Day scene) ends, so the anchor is the next main mission, Company Cars (the same trigger as Pete's call)."
     sources:
       - url: https://www.powerpyx.com/gta-6-pool-day-walkthrough/
         title: "PowerPyx: GTA 6 Pool Day walkthrough"
@@ -1513,7 +1572,7 @@ missions:
     area: leonard-county
     evidence:
       basis: explicit-source
-      note: "Opens after Pool Day ends. Rests on PowerPyx's index rule; vAnother Level SFeGsOUCiwo is not cited (its 0:47 frame is a pre-finale story step, not post-credits). IGN says abandoning Pete in a Chapter 3 mission locks unnamed optional content; no strand page repeats it."
+      note: "Opens after Another Life (and the unmarked Pool Day scene) ends. Rests on PowerPyx's index rule; vAnother Level SFeGsOUCiwo is not cited (its 0:47 frame is a pre-finale story step, not post-credits). IGN says abandoning Pete in a Chapter 3 mission locks unnamed optional content; no strand page repeats it."
     sources:
       - url: https://www.powerpyx.com/gta-6-the-last-mile-passing-the-torch-recover-petes-plane-walkthrough/
         title: "PowerPyx: The Last Mile: Passing the Torch walkthrough"

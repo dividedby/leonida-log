@@ -63,7 +63,7 @@ Everything else backs 4 items or fewer across both rounds and isn't ranked.
 
 ## VI Field Guide
 
-Tier A until proven otherwise (owner decision, 2026-11-28): one VI Field Guide fact can carry a curated value on its own, as `explicit-source`. Its evidence note says "VI Field Guide only" so those entries can be found later. If a fact that rests on it alone is shown wrong by a named A source or by first-hand play, it drops to tier B, and every entry that rests on it alone is re-checked. Its open contradictions with our data (#55 mission order; #56 the motel cards and Pay Abe's Fee) are the first test.
+Tier A until proven otherwise (owner decision, 2026-11-28): one VI Field Guide fact can carry a curated value on its own, as `explicit-source`. Its evidence note says "VI Field Guide only" so those entries can be found later. If a fact that rests on it alone is shown wrong by a named A source or by first-hand play, it drops to tier B, and every entry that rests on it alone is re-checked. Its open contradictions with our data (#55 mission order; #56 the motel cards and Pay Abe's Fee) are the first test. First result (#55, 2026-11-29): its Chapter 1 order for Buck Me and Clean Up After Donnie is contradicted by PowerPyx, Game8 JP and GameWith but backed by KeenGamer, so it stays tier A and the order is kept as the ADR 0008 safe bound.
 
 ## New candidates
 
