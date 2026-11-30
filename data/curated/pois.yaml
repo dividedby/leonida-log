@@ -2185,7 +2185,7 @@ pois:
     description: The retractable-roof home of the Vice City Manatees.
     evidence:
       basis: two-sources
-      note: A WAiNK landmark scan; gta.wiki puts the stadium in Rockridge. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+      note: VI Field Guide only at tier A; gta.wiki (tier B) agrees on the place. A WAiNK landmark scan; gta.wiki puts the stadium in Rockridge. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
     sources:
       - url: https://vifieldguide.com/collectibles/waink-locations/
         title: "VI Field Guide: WAiNK scan locations"
@@ -2200,7 +2200,7 @@ pois:
     area: downtown-vice-city
     evidence:
       basis: explicit-source
-      note: A WAiNK landmark scan, Downtown. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+      note: VI Field Guide only. A WAiNK landmark scan, Downtown. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
     sources:
       - url: https://vifieldguide.com/collectibles/waink-locations/
         title: "VI Field Guide: WAiNK scan locations"
@@ -2212,7 +2212,7 @@ pois:
     area: vice-dale-county
     evidence:
       basis: explicit-source
-      note: A WAiNK landmark scan on Catalan Key, which has no area of its own. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+      note: VI Field Guide only. A WAiNK landmark scan on Catalan Key, which has no area of its own. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
     sources:
       - url: https://vifieldguide.com/collectibles/waink-locations/
         title: "VI Field Guide: WAiNK scan locations"
@@ -2224,7 +2224,7 @@ pois:
     area: vice-dale-county
     evidence:
       basis: explicit-source
-      note: A WAiNK landmark scan on Gloriana Key, which has no area of its own. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+      note: VI Field Guide only. A WAiNK landmark scan on Gloriana Key, which has no area of its own. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
     sources:
       - url: https://vifieldguide.com/collectibles/waink-locations/
         title: "VI Field Guide: WAiNK scan locations"
@@ -2237,7 +2237,7 @@ pois:
     description: Giant letters at the end of the airport runways.
     evidence:
       basis: two-sources
-      note: A WAiNK landmark scan at Three Toe Lake; gta.wiki puts it at the end of the airport runways. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+      note: VI Field Guide only at tier A; gta.wiki (tier B) agrees on the place. A WAiNK landmark scan at Three Toe Lake; gta.wiki puts it at the end of the airport runways. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
     sources:
       - url: https://vifieldguide.com/collectibles/waink-locations/
         title: "VI Field Guide: WAiNK scan locations"
@@ -2265,7 +2265,7 @@ pois:
     description: A radio tower with an office at the top of its ladders.
     evidence:
       basis: two-sources
-      note: A WAiNK landmark scan in Key Lento; KeenGamer has ladders up to an office on top. No source ties it to a mission, so it takes Gear Up, the Key Lento shops' gate.
+      note: "A WAiNK landmark scan in Key Lento; KeenGamer has ladders up to an office on top. No source ties it to a mission. Gear Up, the Key Lento shops' gate, is taken as the latest plausible bound."
     sources:
       - url: https://vifieldguide.com/collectibles/waink-locations/
         title: "VI Field Guide: WAiNK scan locations"
@@ -2280,7 +2280,7 @@ pois:
     area: ambrosia
     evidence:
       basis: explicit-source
-      note: A WAiNK landmark scan in Ambrosia. No source ties it to a mission; Kelly County opens as the base in Chapter 2 with Ambulance Chaser, as for the Starlet Motel pool, so that is the latest plausible gate.
+      note: VI Field Guide only. A WAiNK landmark scan in Ambrosia. No source ties it to a mission; Kelly County opens as the base in Chapter 2 with Ambulance Chaser, as for the Starlet Motel pool, so that is the latest plausible gate.
     sources:
       - url: https://vifieldguide.com/collectibles/waink-locations/
         title: "VI Field Guide: WAiNK scan locations"
@@ -2292,7 +2292,7 @@ pois:
     area: port-gellhorn
     evidence:
       basis: explicit-source
-      note: A WAiNK landmark scan in Port Gellhorn. No source ties it to a mission; Kelly County opens as the base in Chapter 2 with Ambulance Chaser, as for the Starlet Motel pool, so that is the latest plausible gate.
+      note: VI Field Guide only. A WAiNK landmark scan in Port Gellhorn. No source ties it to a mission; Kelly County opens as the base in Chapter 2 with Ambulance Chaser, as for the Starlet Motel pool, so that is the latest plausible gate.
     sources:
       - url: https://vifieldguide.com/collectibles/waink-locations/
         title: "VI Field Guide: WAiNK scan locations"
@@ -2304,7 +2304,7 @@ pois:
     area: leonard-county
     evidence:
       basis: two-sources
-      note: Both put it on Little Hardin Island, Leonard County, which has no area of its own. No source ties it to a mission and no chapter is set in Leonard or Lummox County before Chapter 3, so it takes the first Vice City mission, the latest plausible gate.
+      note: VI Field Guide only at tier A; gta.wiki (tier B) agrees on the place. Both put it on Little Hardin Island, Leonard County, which has no area of its own. No source ties it to a mission and no chapter is set in Leonard or Lummox County before Chapter 3, so it takes the first Vice City mission, the latest plausible gate.
     sources:
       - url: https://vifieldguide.com/collectibles/waink-locations/
         title: "VI Field Guide: WAiNK scan locations"
@@ -2319,7 +2319,7 @@ pois:
     area: kelly-county
     evidence:
       basis: explicit-source
-      note: A WAiNK landmark scan in North Kelly County. No source ties it to a mission; Kelly County opens as the base in Chapter 2 with Ambulance Chaser, as for the Starlet Motel pool, so that is the latest plausible gate.
+      note: VI Field Guide only. A WAiNK landmark scan in North Kelly County. No source ties it to a mission; Kelly County opens as the base in Chapter 2 with Ambulance Chaser, as for the Starlet Motel pool, so that is the latest plausible gate.
     sources:
       - url: https://vifieldguide.com/collectibles/waink-locations/
         title: "VI Field Guide: WAiNK scan locations"
@@ -2331,7 +2331,7 @@ pois:
     area: mount-kalaga
     evidence:
       basis: explicit-source
-      note: A WAiNK landmark scan in Mount Kalaga National Park. No source ties it to a mission and no chapter is set in Leonard or Lummox County before Chapter 3, so it takes the first Vice City mission, the latest plausible gate.
+      note: VI Field Guide only. A WAiNK landmark scan in Mount Kalaga National Park. No source ties it to a mission and no chapter is set in Leonard or Lummox County before Chapter 3, so it takes the first Vice City mission, the latest plausible gate.
     sources:
       - url: https://vifieldguide.com/collectibles/waink-locations/
         title: "VI Field Guide: WAiNK scan locations"
@@ -2343,7 +2343,7 @@ pois:
     area: mount-kalaga
     evidence:
       basis: explicit-source
-      note: A WAiNK curiosity scan in Mount Kalaga National Park. No source ties it to a mission and no chapter is set in Leonard or Lummox County before Chapter 3, so it takes the first Vice City mission, the latest plausible gate.
+      note: VI Field Guide only. A WAiNK curiosity scan in Mount Kalaga National Park. No source ties it to a mission and no chapter is set in Leonard or Lummox County before Chapter 3, so it takes the first Vice City mission, the latest plausible gate.
     sources:
       - url: https://vifieldguide.com/collectibles/waink-locations/
         title: "VI Field Guide: WAiNK scan locations"
@@ -2355,7 +2355,7 @@ pois:
     area: grassrivers
     evidence:
       basis: explicit-source
-      note: A WAiNK landmark scan in Grassrivers. No source ties it to a mission; Chapter 1 is set in Mariana County and Gear Up is its first shopping trip, so that is the latest plausible gate.
+      note: "VI Field Guide only. A WAiNK landmark scan in Grassrivers. No source ties it to a mission. Gear Up, the Mariana County shops' gate, is taken as the latest plausible bound."
     sources:
       - url: https://vifieldguide.com/collectibles/waink-locations/
         title: "VI Field Guide: WAiNK scan locations"
@@ -2368,7 +2368,7 @@ pois:
     description: A house in Capri that keeps its Halloween decorations up all year.
     evidence:
       basis: explicit-source
-      note: A WAiNK curiosity scan in Capri. No source ties it to a mission; Chapter 1 is set in Mariana County and Gear Up is its first shopping trip, so that is the latest plausible gate.
+      note: "VI Field Guide only. A WAiNK curiosity scan in Capri. No source ties it to a mission. Gear Up, the Mariana County shops' gate, is taken as the latest plausible bound."
     sources:
       - url: https://vifieldguide.com/collectibles/waink-locations/
         title: "VI Field Guide: WAiNK scan locations"
@@ -2381,7 +2381,7 @@ pois:
     description: A house in Ambrosia built to look like a landed spaceship.
     evidence:
       basis: explicit-source
-      note: A WAiNK curiosity scan in Ambrosia. No source ties it to a mission; Kelly County opens as the base in Chapter 2 with Ambulance Chaser, as for the Starlet Motel pool, so that is the latest plausible gate.
+      note: VI Field Guide only. A WAiNK curiosity scan in Ambrosia. No source ties it to a mission; Kelly County opens as the base in Chapter 2 with Ambulance Chaser, as for the Starlet Motel pool, so that is the latest plausible gate.
     sources:
       - url: https://vifieldguide.com/collectibles/waink-locations/
         title: "VI Field Guide: WAiNK scan locations"
@@ -2447,7 +2447,7 @@ pois:
     description: "After 2 AM, alone, on the dirt roads north-west of the Starlet Motel: a car with open doors and a trail of clothes toward a blue light."
     evidence:
       basis: explicit-source
-      note: "VI Field Guide: part one of three, done in Chapter 2 with the motel as base. It needs the motel as base, which Chapter 2 gives from Ambulance Chaser."
+      note: "VI Field Guide only. VI Field Guide: part one of three, done in Chapter 2 with the motel as base. It needs the motel as base, which Chapter 2 gives from Ambulance Chaser."
     sources:
       - url: https://vifieldguide.com/guides/mysteries/
         title: "VI Field Guide: mysteries"

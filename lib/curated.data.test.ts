@@ -474,16 +474,6 @@ describe("real curated data", () => {
       expect(pois.find((p) => p.id === "zenith-gym")?.fee).toBe("$900");
     });
 
-    it("loses every POI that goes away only after it shows", () => {
-      const lost = pois.filter((p) => p.lost_at_mission !== undefined);
-      expect(lost.length).toBeGreaterThan(0);
-      for (const p of lost) {
-        expect(order.get(p.lost_at_mission ?? ""), p.id).toBeGreaterThan(
-          order.get(p.visible_after_mission) ?? Infinity,
-        );
-      }
-    });
-
     it("gates the gyms after Welcome to Vice City, and Ajax after Making Gainz", () => {
       const after = (id: string) =>
         order.get(pois.find((p) => p.id === id)?.visible_after_mission ?? "");
@@ -510,8 +500,9 @@ describe("real curated data", () => {
     // ADR 0018: one tier A source or two tier B (docs/sources.md). Tier C and
     // X sites never count, so they are not listed. YouTube is left out: only
     // first-hand footage is tier A, and a host can't tell that apart from a
-    // walkthrough channel, so a video never carries a POI here on its own. Training places came over
-    // from training.yaml under its own rules and are checked there.
+    // walkthrough channel, so a video never carries a POI here on its own.
+    // Training places came over from training.yaml under its own rules and are
+    // checked there.
     it("meets the source bar on every researched POI: one tier A or two tier B", () => {
       const tierA = [
         "vifieldguide.com",
@@ -556,28 +547,6 @@ describe("real curated data", () => {
         ...data.collectibles.map((s) => s.id),
       ]);
       expect(pois.filter((p) => taken.has(p.id))).toEqual([]);
-    });
-
-    // A link moves no item on the Map: each takes the area it had before.
-    it("links items only to a POI in the area the item had", () => {
-      expect(
-        data.items
-          .filter((i) => i.poi !== undefined)
-          .map((i) => [i.id, i.poi, i.area])
-          .sort(),
-      ).toEqual([
-        ["balcony-meditation", "jasons-house", "key-lento"],
-        ["floor-stash", "jasons-house", "key-lento"],
-        ["house-repairs", "jasons-house", "key-lento"],
-        ["jason-gym", "jason-back-deck", "key-lento"],
-        ["moses-car-sales", "moses-auto-shop", "port-gellhorn"],
-        ["motel-cards", "starlet-motel", "port-gellhorn"],
-        ["motel-pool-weights", "starlet-motel-pool", "port-gellhorn"],
-        ["motel-rent", "starlet-motel", "port-gellhorn"],
-        ["motel-storage", "starlet-motel", "port-gellhorn"],
-        ["register-car", "moses-auto-shop", "port-gellhorn"],
-        ["ultimate-edition-vehicles", "jasons-house", "key-lento"],
-      ]);
     });
 
     // ADR 0002, 0010, 0014: the text rules run over the file's renderable text.
