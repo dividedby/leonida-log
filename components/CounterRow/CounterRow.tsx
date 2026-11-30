@@ -1,4 +1,3 @@
-import { ActionForm } from "@/components/ActionForm/ActionForm";
 import type { CounterRowView } from "@/lib/collections";
 import styles from "./CounterRow.module.css";
 
@@ -33,8 +32,7 @@ export function targetsLine(
  * total" and the targets, a stepper and a bar. − and + are 44px forms posting
  * the new count (`found`, never a delta) with the set's `id`; the number
  * between them is the `<summary>` of a `<details>` holding a number field for
- * big jumps. No client JS: the forms go through ActionForm, so they disable
- * offline (ADR 0013). A save re-keys the `<details>`, which closes it. The bar
+ * big jumps. No client JS. A save re-keys the `<details>`, which closes it. The bar
  * has a pink tick at the completion target and a teal one at the trophy target,
  * each only where the view puts one (short of the total).
  */
@@ -57,7 +55,7 @@ export function CounterRow({
     glyph: string,
     disabled: boolean,
   ) => (
-    <ActionForm action={action}>
+    <form action={action}>
       <input type="hidden" name="id" value={id} />
       <input type="hidden" name="found" value={to} />
       <button
@@ -68,7 +66,7 @@ export function CounterRow({
       >
         {glyph}
       </button>
-    </ActionForm>
+    </form>
   );
   return (
     <div className={styles.row}>
@@ -89,7 +87,7 @@ export function CounterRow({
             >
               {found}
             </summary>
-            <ActionForm action={action} className={styles.panel}>
+            <form action={action} className={styles.panel}>
               <input type="hidden" name="id" value={id} />
               <input
                 className={styles.field}
@@ -110,7 +108,7 @@ export function CounterRow({
               >
                 Save
               </button>
-            </ActionForm>
+            </form>
           </details>
           {step("One more", Math.min(total, found + 1), "+", found >= total)}
         </div>

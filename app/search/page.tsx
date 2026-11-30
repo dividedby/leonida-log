@@ -1,14 +1,12 @@
 import Link from "next/link";
 import { redirect } from "next/navigation";
 import { CategoryHeader } from "@/components/CategoryHeader/CategoryHeader";
-import { GateStamp } from "@/components/GateStamp/GateStamp";
 import { NavRow } from "@/components/NavRow/NavRow";
 import { PostcardHeader } from "@/components/PostcardHeader/PostcardHeader";
 import { SearchField } from "@/components/SearchField/SearchField";
 import { TabBar } from "@/components/TabBar/TabBar";
 import { normalizeQuery, searchView } from "@/lib/search";
 import { getCurated, getRepository } from "@/lib/server/data";
-import { requestProgress } from "@/lib/server/request";
 import { SectionRows } from "../SectionRows";
 import styles from "./page.module.css";
 
@@ -38,7 +36,7 @@ export default async function Search({
 }) {
   const params = await searchParams;
   const repo = getRepository();
-  const { currentMission } = requestProgress();
+  const { currentMission } = repo.getProgress();
   if (currentMission === null) redirect("/onboarding");
 
   const view = searchView(
@@ -52,7 +50,6 @@ export default async function Search({
 
   return (
     <div className={styles.frame}>
-      <GateStamp />
       <PostcardHeader eyebrow="Map" title="Search" subtitle={subtitle} />
       <main className={styles.main}>
         <Link className={styles.back} href="/map">

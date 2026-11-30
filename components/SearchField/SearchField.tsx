@@ -3,8 +3,7 @@ import styles from "./SearchField.module.css";
 /**
  * The search field (ADR 0015): a plain GET form to `/search`, one `q` input
  * and a visually hidden Search button, with no client JS and no suggestions as
- * you type. `q` keeps the query on the results page. A GET form writes
- * nothing, so it is not an offline write control (ADR 0013).
+ * you type. `q` keeps the query on the results page.
  */
 export function SearchField({ q }: { q?: string }) {
   return (

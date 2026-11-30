@@ -5,8 +5,8 @@ import styles from "./TrophyRow.module.css";
 
 /**
  * A trophy on the Trophies screen: a ChecklistRow whose label is the name and
- * whose inline tag is the grade, so the row's checkbox, optimistic tick,
- * 44px targets and offline handling are ChecklistRow's own. The requirement is
+ * whose inline tag is the grade, so the row's checkbox, optimistic tick and
+ * 44px targets are ChecklistRow's own. The requirement is
  * muted on the line under the name; a trophy with visible links adds the
  * "D of N linked done" chip (the countdown chip's outline) there and a details
  * chevron to `href`. Takes a TrophyRowView's fields plus the tick `action`.

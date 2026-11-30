@@ -1,13 +1,10 @@
 import Link from "next/link";
 import { redirect } from "next/navigation";
-import { ActionForm } from "@/components/ActionForm/ActionForm";
-import { GateStamp } from "@/components/GateStamp/GateStamp";
 import { PostcardHeader } from "@/components/PostcardHeader/PostcardHeader";
 import { PrimaryButton } from "@/components/PrimaryButton/PrimaryButton";
 import { TabBar } from "@/components/TabBar/TabBar";
 import { doneControl, doneView, untickedCopy } from "@/lib/done";
 import { getCurated, getRepository } from "@/lib/server/data";
-import { requestProgress } from "@/lib/server/request";
 import { markMissionDone } from "../actions";
 import styles from "./page.module.css";
 
@@ -21,7 +18,7 @@ export const dynamic = "force-dynamic";
  */
 export default function Done() {
   const repo = getRepository();
-  const { currentMission } = requestProgress();
+  const { currentMission } = repo.getProgress();
   if (currentMission === null) redirect("/onboarding");
 
   const data = getCurated();
@@ -31,7 +28,6 @@ export default function Done() {
 
   return (
     <div className={styles.frame}>
-      <GateStamp />
       <PostcardHeader eyebrow="Point of no return" title={view.title} />
       <main className={styles.main}>
         <p className={styles.lead}>
@@ -49,14 +45,14 @@ export default function Done() {
           </ul>
         </section>
         <p className={styles.unticked}>{untickedCopy(view.unticked)}</p>
-        <ActionForm action={markMissionDone} className={styles.actions}>
+        <form action={markMissionDone} className={styles.actions}>
           <input type="hidden" name="from" value={control.from} />
           <input type="hidden" name="confirmed" value="true" />
           <PrimaryButton type="submit">Mark done and move on</PrimaryButton>
           <Link className={styles.cancel} href="/">
             Cancel
           </Link>
-        </ActionForm>
+        </form>
       </main>
       <TabBar active="story" />
     </div>

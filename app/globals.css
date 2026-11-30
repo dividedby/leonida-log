@@ -107,13 +107,3 @@ body {
     scroll-behavior: auto !important;
   }
 }
-
-/*
- * A saved page carries data-offline on <html> (added by the service worker).
- * Until it hydrates and the disabled fieldsets apply, write controls ignore
- * taps (ADR 0013).
- */
-html[data-offline] button[type="submit"],
-html[data-offline] input[type="checkbox"] {
-  pointer-events: none;
-}

@@ -6,8 +6,8 @@ const nextConfig: NextConfig = {
   async headers() {
     return [
       {
-        // The worker (ADR 0013): neither the browser nor Cloudflare's edge may
-        // keep an old copy. No Service-Worker-Allowed: scope stays "/".
+        // The cleanup stub (ADR 0017): neither the browser nor Cloudflare's edge
+        // may keep an old copy. No Service-Worker-Allowed: scope stays "/".
         source: "/sw.js",
         headers: [
           {

@@ -28,7 +28,6 @@ vi.mock("@/lib/server/data", () => ({
   getRepository: () => ({
     getProgress: () => ({
       currentMission: state.current,
-      spoilerMode: "safe",
     }),
     checkedItemIds: () => state.checked,
   }),

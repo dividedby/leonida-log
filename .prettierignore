@@ -5,7 +5,6 @@ build
 coverage
 *.tsbuildinfo
 next-env.d.ts
-public/sw.js
 pnpm-lock.yaml
 .claude/worktrees
 drizzle

@@ -21,14 +21,12 @@ function render(row: Partial<CounterRowView> = {}): HTMLElement {
   );
 }
 
-/** The hidden fields a button's form posts: the button sits in a fieldset with them. */
+/** The hidden fields a button's form posts: the button sits in a form with them. */
 function posted(button: HTMLElement | null | undefined) {
-  const fieldset = button?.parentNode;
+  const form = button?.parentNode;
   return {
-    id: fieldset?.querySelector('input[name="id"]')?.getAttribute("value"),
-    found: fieldset
-      ?.querySelector('input[name="found"]')
-      ?.getAttribute("value"),
+    id: form?.querySelector('input[name="id"]')?.getAttribute("value"),
+    found: form?.querySelector('input[name="found"]')?.getAttribute("value"),
   };
 }
 

@@ -22,7 +22,6 @@ vi.mock("@/lib/server/data", () => ({
   getRepository: () => ({
     getProgress: () => ({
       currentMission: state.current,
-      spoilerMode: "safe",
     }),
     collectibleCounts: () => state.counts,
   }),
@@ -219,13 +218,13 @@ describe("/more/collections", () => {
     const root = parse(render());
     const buttons = root.querySelectorAll("button");
     const post = (label: string) => {
-      const fieldset = buttons.find(
+      const form = buttons.find(
         (b) => b.getAttribute("aria-label") === label,
       )?.parentNode;
-      expect(fieldset, label).toBeTruthy();
+      expect(form, label).toBeTruthy();
       return [
-        fieldset?.querySelector('input[name="id"]')?.getAttribute("value"),
-        fieldset?.querySelector('input[name="found"]')?.getAttribute("value"),
+        form?.querySelector('input[name="id"]')?.getAttribute("value"),
+        form?.querySelector('input[name="found"]')?.getAttribute("value"),
       ];
     };
     expect(post(`One fewer ${rows[0].name}`)).toEqual([rows[0].id, "0"]);

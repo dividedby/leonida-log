@@ -14,7 +14,6 @@ export function ChecklistDemo({
     checked: boolean;
     chips?: ReactNode;
     tag?: string;
-    href?: string;
   }[];
 }) {
   const [checked, setChecked] = useState(
@@ -30,7 +29,6 @@ export function ChecklistDemo({
           checked={checked.get(row.id) ?? false}
           chips={row.chips}
           tag={row.tag}
-          href={row.href}
           onToggle={(id, next) =>
             setChecked((current) => new Map(current).set(id, next))
           }

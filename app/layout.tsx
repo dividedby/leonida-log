@@ -1,11 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Anton, Work_Sans } from "next/font/google";
-import { OfflineBanner } from "@/components/OfflineBanner/OfflineBanner";
-import { RegisterWorker } from "@/components/RegisterWorker/RegisterWorker";
-import { ReloadOnReconnect } from "@/components/ReloadOnReconnect/ReloadOnReconnect";
 import { themeAttribute } from "@/lib/settings";
-import { gateStamp } from "@/lib/offline/stamp-server";
-import { requestProgress } from "@/lib/server/request";
+import { getRepository } from "@/lib/server/data";
 import "./globals.css";
 
 const anton = Anton({
@@ -43,28 +39,20 @@ export const viewport: Viewport = {
   ],
 };
 
-// Reads the saved theme and gate stamp from the database per request; build has no DATABASE_PATH.
+// Reads the saved theme from the database per request; build has no DATABASE_PATH.
 export const dynamic = "force-dynamic";
 
 export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
-  const progress = requestProgress();
+  const theme = getRepository().getProgress().theme;
   return (
     <html
       lang="en"
       className={`${anton.variable} ${workSans.variable}`}
-      data-theme={themeAttribute(progress.theme)}
-      data-gate-stamp={gateStamp(progress)}
-      // A saved page gets data-offline in its HTML from the worker (ADR 0013).
-      suppressHydrationWarning
+      data-theme={themeAttribute(theme)}
     >
-      <body>
-        <OfflineBanner />
-        <ReloadOnReconnect />
-        <RegisterWorker />
-        {children}
-      </body>
+      <body>{children}</body>
     </html>
   );
 }

@@ -1,7 +1,7 @@
 # 5. Hosting: compose on the VPS behind Cloudflare
 
 Date: 2026-11-25
-Status: Accepted. Extended 2026-11-29 by [ADR 0013](0013-offline-reading.md): Access no longer fronts a saved page read offline.
+Status: Accepted.
 
 ## Context
 
@@ -14,7 +14,7 @@ Deploy with docker compose on the Hetzner VPS from this repo's own `compose.yaml
 ## Consequences
 
 - The deploy workflow re-gates on CI and skips non-runtime changes with `paths-ignore`, keeping `workflow_dispatch`.
-- Access sits in front of everything, so the app itself has no login in v1. (2026-11-29: not for a saved page read offline, which is served from the phone with no request to Access. The saved copies are the owner's own pages on the owner's phone, and an expired session cannot be noticed offline; see ADR 0013.)
+- Access sits in front of everything, so the app itself has no login in v1.
 - A staging environment, if one is ever added, brings the two-branch flow with it.
 
 ## Deploy shape (2026-11-27)
