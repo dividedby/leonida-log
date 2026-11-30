@@ -451,12 +451,12 @@ describe("real curated data", () => {
       ["jason-back-deck", "Free", "prologue", "key-lento"],
     ];
 
-    it("holds the twelve training places and no other kind yet, in file order", () => {
-      expect(pois.map((p) => [p.id, p.kind])).toEqual(
-        moved.map(([id]) => [id, "training"]),
-      );
+    const training = pois.filter((p) => p.kind === "training");
+
+    it("holds the twelve training places first, in file order", () => {
+      expect(pois.slice(0, 12)).toEqual(training);
       expect(
-        pois.map((p) => [p.id, p.fee, p.visible_after_mission, p.area]),
+        training.map((p) => [p.id, p.fee, p.visible_after_mission, p.area]),
       ).toEqual(moved);
     });
 
@@ -464,7 +464,7 @@ describe("real curated data", () => {
       const stats = (id: string) => pois.find((p) => p.id === id)?.stats;
       expect(stats("dynamix-fitness")).toEqual(["Strength", "Cardio"]);
       expect(stats("rodgers-ranch-focus-loop")).toEqual(["Focus"]);
-      for (const p of pois) {
+      for (const p of training) {
         expect(new Set(p.stats).size, p.id).toBe(p.stats?.length);
       }
     });
@@ -473,14 +473,18 @@ describe("real curated data", () => {
       expect(pois.find((p) => p.id === "zenith-gym")?.fee).toBe("$900");
     });
 
-    it("counts down the places that go away: Jason's deck and the motel pool weights", () => {
-      const lost = (id: string) =>
-        pois.find((p) => p.id === id)?.lost_at_mission;
-      expect(lost("jason-back-deck")).toBe("tourist-trap");
-      expect(lost("starlet-motel-pool")).toBe("checking-out");
-      expect(pois.filter((p) => p.lost_at_mission !== undefined)).toHaveLength(
-        2,
-      );
+    it("counts down the places that go away: Jason's house in Chapter 1, the motel in Chapter 2", () => {
+      expect(
+        pois
+          .filter((p) => p.lost_at_mission !== undefined)
+          .map((p) => [p.id, p.lost_at_mission]),
+      ).toEqual([
+        ["starlet-motel-pool", "checking-out"],
+        ["jason-back-deck", "tourist-trap"],
+        ["jasons-house", "tourist-trap"],
+        ["starlet-motel", "checking-out"],
+        ["michaels-boat", "tourist-trap"],
+      ]);
     });
 
     it("gates the gyms after Welcome to Vice City, and Ajax after Making Gainz", () => {
@@ -512,8 +516,27 @@ describe("real curated data", () => {
       expect(pois.filter((p) => taken.has(p.id))).toEqual([]);
     });
 
-    it("links no item to a POI yet (2b researches them)", () => {
-      expect(data.items.filter((i) => i.poi !== undefined)).toEqual([]);
+    // A link moves no item on the Map: each takes the area it had before.
+    it("links items only to a POI in the area the item had", () => {
+      expect(
+        data.items
+          .filter((i) => i.poi !== undefined)
+          .map((i) => [i.id, i.poi, i.area])
+          .sort(),
+      ).toEqual([
+        ["balcony-meditation", "jasons-house", "key-lento"],
+        ["floor-stash", "jasons-house", "key-lento"],
+        ["house-magazines", "jasons-house", "key-lento"],
+        ["house-repairs", "jasons-house", "key-lento"],
+        ["jason-gym", "jason-back-deck", "key-lento"],
+        ["moses-car-sales", "moses-auto-shop", "port-gellhorn"],
+        ["motel-cards", "starlet-motel", "port-gellhorn"],
+        ["motel-pool-weights", "starlet-motel-pool", "port-gellhorn"],
+        ["motel-rent", "starlet-motel", "port-gellhorn"],
+        ["motel-storage", "starlet-motel", "port-gellhorn"],
+        ["register-car", "moses-auto-shop", "port-gellhorn"],
+        ["ultimate-edition-vehicles", "jasons-house", "key-lento"],
+      ]);
     });
 
     // ADR 0002, 0010, 0014: the text rules run over the file's renderable text.

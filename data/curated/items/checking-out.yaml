@@ -93,7 +93,7 @@ items:
       note: "Bryson Powers: Vice and Beebom (same item order and wording, published a day apart, so not confirmed independent of each other), plus Jacob Fox's first-hand video description ('all five' = 3 cards + 2 magazines; footage not checked). VI Field Guide's missables FAQ counts two cards and PowerPyx and gtabase list two; this conflicts with the three-card count (pending VIFG demotion check; check Jacob Fox's footage to settle it). Victor Maravilla: Vice says 'in the fridge'; PowerPyx, Beebom, VI Field Guide and Leonida Streets put it on the fridge door."
     how_to: The Starlet Motel holds three collectible cards, Vicki, Victor Maravilla and Bryson Powers, plus two magazines, Help Me, Help You, Help Me and Children of Wizard Wang (the cover reads this on screen; some guides shorten it to Wizard Wang). The motel stops being your home at the gate. IGN lists an open-world copy of each card, so the motel cards aren't your only chance at the sets; take the magazines and cards while you can.
     location: Starlet Motel. Vicki is on the office bathroom floor by the toilet, Victor Maravilla is pinned to the communal kitchen fridge door, and Bryson Powers is on top of the laundry room washing machine. The magazines are at reception and on the cafeteria counter by the window.
-    area: port-gellhorn
+    poi: starlet-motel
     sources:
       - url: https://www.vice.com/en/article/gta-6-chapter-2-length-missions-missables/
         title: "Vice: GTA 6 Chapter 2 length, missions and missables"
@@ -150,7 +150,7 @@ items:
     verified: true
     how_to: Wear the outfits you want and take out anything you stored there. You lose the motel as a home at the gate.
     location: Starlet Motel.
-    area: port-gellhorn
+    poi: starlet-motel
     sources:
       - url: https://www.gtabase.com/gta-6/missions/checking-out
         title: "gtabase: Checking Out mission"
@@ -177,7 +177,7 @@ items:
       note: "No source says the weights can be used after Checking Out. MapGenie's gym markers leave out the motel and no Chapter 3 footage shows the pool. One guide says nothing is locked out there; lost_at checking-out is kept as the earliest plausible end."
     how_to: "The Starlet Motel stops being your home at the gate and its pool area may go with it, so use the free weight bench, kettlebells and squat rack there while you can. They train Strength at no cost, so you don't need a gym membership yet, and either character can use them."
     location: Starlet Motel, by the pool fence and loungers.
-    area: port-gellhorn
+    poi: starlet-motel-pool
     sources:
       - url: https://www.youtube.com/watch?v=TuuspTxxL0w
         title: "Accelerated Ideas (YouTube): Chapter 2 gym location, Strength Workout on screen 0:03 and 0:58"
@@ -227,7 +227,7 @@ items:
       note: "PowerPyx and gtabase say the cooldown between sales is about 1-2 minutes, GazzaMontana says a few seconds and HarmNone about 5 minutes; nobody timed it or said whether it is real or in-game time."
     how_to: "Steal cars with no tracker and sell them to Moses. Pay varies a lot with the car: the scan card shows the sell value, such as $1,150 for an Imponte '77 Phoenix and $7,645 for a Vapid Firebug Dominator (GazzaMontana's footage), while typical early cars are worth only around $400 (HarmNone) and GTABoom gives $1,000 to $3,000. Expect a cooldown of a minute or two between sales. Take them from the main road in Port Gellhorn rather than near his garage. It's slow for big money but fine for reaching $15,000."
     location: Moses' auto shop, Port Gellhorn.
-    area: port-gellhorn
+    poi: moses-auto-shop
     sources:
       - url: https://www.powerpyx.com/?p=370489
         title: "PowerPyx: GTA 6 money guide"
@@ -313,9 +313,9 @@ items:
     before_gate: checking-out
     visible_after_mission: daily-driver
     verified: true
-    how_to: "Moses only registers cars with no tracker. Get the car resprayed at his shop, then register it. The first registration is free; KeenGamer says later ones cost a fee based on the car's value. To keep more cars you need an empty garage slot: buy garages in the Real Estate app, the cheapest at about $4,000. Pay 'n' Spray takes cars with a standard tracker, but only later in the story. Registered cars stay yours after the gate, but they start the next chapter in the Port Gellhorn impound: collect them once the town's heat dies down, or have Scooter Bros Premium fetch one, which uses all three free daily drop-offs (GamesRadar team test; KeenGamer and Rare Thief say they carry over)."
+    how_to: "Moses only registers cars with no tracker. Get the car resprayed at his shop, then register it. The first registration is free; KeenGamer says later ones cost a fee based on the car's value. To keep more cars you need an empty garage slot: buy garages in the Real Estate app, the cheapest at about $4,000. Cars with a standard tracker can be cleaned elsewhere, but only later in the story. Registered cars stay yours after the gate, but they start the next chapter in the Port Gellhorn impound: collect them once the town's heat dies down, or have Scooter Bros Premium fetch one, which uses all three free daily drop-offs (GamesRadar team test; KeenGamer and Rare Thief say they carry over)."
     location: Moses' auto shop, Port Gellhorn.
-    area: port-gellhorn
+    poi: moses-auto-shop
     sources:
       - url: https://www.keengamer.com/articles/guides/gta-vi-how-to-register-personal-cars-and-vehicles/
         title: "KeenGamer: GTA VI how to register personal cars and vehicles"
@@ -463,7 +463,7 @@ items:
       note: "IGN's Behind on Payments page and GTABoom's first-hand run give $900 before the grocery run and $1,080 after; All Things How's in-game captures and gtabase's own run give $1,500 after the late fee. The trigger is not pinned (Linda 'eventually' texts; tying it to Slam Dunk is inference) and the amount when the escape ambulance was left is unknown. A '10%' claim traces to an AI-narrated short and an uncited wiki edit. lost_at slam-dunk marks a price rise, not a true loss."
     how_to: "When you settle in at the motel, go to the front desk before you do the grocery run: the rent is $900 that way and $1,080 if you shop first. Pay in cash (the lobby has an ATM) as soon as you can. If it goes unpaid Linda adds a late fee and the bill rises to $1,500, so paying early saves $600."
     location: Starlet Motel reception.
-    area: port-gellhorn
+    poi: starlet-motel
     sources:
       - url: https://www.ign.com/wikis/gta-6/Behind_on_Payments_Walkthrough
         title: "IGN: Behind on Payments walkthrough"

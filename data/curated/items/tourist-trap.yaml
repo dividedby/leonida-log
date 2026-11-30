@@ -276,7 +276,7 @@ items:
     verified: true
     how_to: "Before BuckMe exists you can hide cash under the floorboard in Jason's bedroom. If you did, take it back out: guides say cash you put there yourself is gone after the gate."
     location: Jason's bedroom.
-    area: key-lento
+    poi: jasons-house
     sources:
       - url: https://www.rockpapershotgun.com/gta-6-how-to-keep-your-money-at-end-of-chapter-1
         title: "Rock Paper Shotgun: how to keep your money at the end of Chapter 1"
@@ -306,7 +306,7 @@ items:
     verified: true
     how_to: Drive the Dinka Enduro and Crest Kayak at the safehouse while you still can; they are for Chapter 1 only, per the in-game text Output Lag quotes. VGC and KeenGamer say they are gone after the gate. Other Ultimate Edition vehicles unlock later and aren't affected.
     location: Jason's safehouse.
-    area: key-lento
+    poi: jasons-house
     sources:
       - url: https://www.keengamer.com/articles/guides/how-to-claim-gta-6-ultimate-edition-and-pre-order-rewards/
         title: "KeenGamer: how to claim GTA 6 Ultimate Edition and pre-order rewards"
@@ -410,7 +410,7 @@ items:
       note: "How to Video Game and GameSpot say the back-deck gym goes with the house. GameSight's PS5 save shows Strength dropping at the chapter change while Cardio and Focus stay; The Games Wiki (AI-drafted) says all his fitness levels drop, so the Strength note takes the cautious reading."
     how_to: "Jason's back-deck gym goes with the house at the gate (How to Video Game, GameSpot), so lift weights there while you can. Finish the workout or the gains don't count (Polygon). Don't count on Jason's Strength gains from this chapter lasting past the next chapter change."
     location: Jason's back deck.
-    area: key-lento
+    poi: jason-back-deck
     sources:
       - url: https://howtovideogame.com/gta-6-workout-chapter-2/
         title: "How to Video Game: Chapter 2 workout spots"
@@ -514,7 +514,7 @@ items:
       note: "IGN's map and gtaboss both put Body Copy at the Zenith gym (Downtown) and the Ajax Gym (Oldby Island); Cutscene Wire's Washington Beach copy is unsupported. Orca has a tiki or outdoor bar copy; Ashes of Glory spots are player reports; Lethal By Design's other copy is inside a later story mission."
     how_to: Five magazines sit inside the house and go with it, so read them while you're there. Each has a copy somewhere else. Body Copy is in a gym in Downtown and another on Oldby Island. Off the Hook is in a house on Surfside Dr in Key Lento and a mobile home in Port Gellhorn. Orca is at a tiki bar south of Southwind, and players report Ashes of Glory in several places. Lethal By Design's only other copy is on a warehouse table during a later story mission, so read it in the house. 100% needs 30 of the titles.
     location: Inside Jason's house. Ashes of Glory in the bedroom, Lethal By Design on the living-room table, Orca A Whole Different Animal by the east window, Off the Hook in the tool shed and Body Copy on the back deck.
-    area: key-lento
+    poi: jasons-house
     sources:
       - url: https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/
         title: "PowerPyx: GTA 6 all magazines, books and comics locations"
@@ -577,7 +577,7 @@ items:
     verified: true
     how_to: The morning after Down to Earth, at Jason's house, say yes when Lucia asks you to meditate on the balcony. She asks only once. If you decline or miss that morning she won't ask again, so take it right away. It's a nice-to-do you can miss. Positive Mental Attitude doesn't depend on it, and players have earned the trophy without it; if you skip it, Learn to Meditate Together turns up later in the story. Most spots take two sessions, one per character, and 15 of the 18 sessions give 100%. This one takes minutes.
     location: Jason's house.
-    area: key-lento
+    poi: jasons-house
     sources:
       - url: https://forum.psnprofiles.com/topic/202457-positive-mental-attitude-trophy-not-missable/
         title: "PSNProfiles forum: Positive Mental Attitude trophy not missable (player reports)"
@@ -613,7 +613,7 @@ items:
       note: "VGC, GIGA and KeenGamer give the deadline; IGN says repairs can still be made afterwards. Buck Me now comes before Clean Up After Donnie (owner ruling, #55). No source says in which of the pair Lucia is collected, so the cutoff takes the first mission after Coming Home, buck-me, the earliest plausible (ADR 0008); the entry still ends after Coming Home."
     how_to: Do the repairs around the house (steps, roof, railing and bedroom wall) before you collect Lucia. The relationship bonus only counts if they're done by then, and skipping them lowers her starting level.
     location: Jason's house.
-    area: key-lento
+    poi: jasons-house
     sources:
       - url: https://www.videogameschronicle.com/guide/gta-6-jasons-house-how-to-fix-all-projects-around-jasons-house/
         title: "VGC: how to fix all projects around Jason's house"
