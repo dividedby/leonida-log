@@ -26,6 +26,8 @@ const { OfflineBanner } =
   await import("@/components/OfflineBanner/OfflineBanner");
 const { ReloadOnReconnect } =
   await import("@/components/ReloadOnReconnect/ReloadOnReconnect");
+const { RegisterWorker } =
+  await import("@/components/RegisterWorker/RegisterWorker");
 
 const render = () => renderToStaticMarkup(RootLayout({ children: null }));
 
@@ -70,6 +72,19 @@ describe("root layout", () => {
   it("still sets the theme from the same progress", () => {
     state.progress = { ...state.progress, theme: "dark" };
     expect(render()).toContain('data-theme="dark"');
+  });
+
+  it("mounts the worker registration once, after the online reload", () => {
+    const body = (
+      RootLayout({ children: <main /> }).props as {
+        children: ReactElement<{ children: ReactElement[] }>;
+      }
+    ).children;
+    const kids = Children.toArray(body.props.children) as ReactElement[];
+    expect(kids.filter((kid) => kid.type === RegisterWorker)).toHaveLength(1);
+    expect(kids.findIndex((kid) => kid.type === RegisterWorker)).toBe(
+      kids.findIndex((kid) => kid.type === ReloadOnReconnect) + 1,
+    );
   });
 
   it("puts the offline banner first in the body and registers the online reload once", () => {
