@@ -4,7 +4,6 @@ out/
 coverage/
 *.tsbuildinfo
 next-env.d.ts
-public/sw.js
 .env
 .env.*
 !.env.example

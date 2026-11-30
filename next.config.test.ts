@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import nextConfig from "./next.config";
 
 describe("next.config headers", () => {
-  it("serves /sw.js as JavaScript that no cache keeps, with no wider scope", async () => {
+  it("serves the /sw.js cleanup stub as JavaScript that no cache keeps, with no wider scope", async () => {
     const rules = (await nextConfig.headers?.()) ?? [];
     const sw = rules.find((rule) => rule.source === "/sw.js");
     expect(sw).toBeDefined();
