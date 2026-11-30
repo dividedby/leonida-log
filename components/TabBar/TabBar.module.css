@@ -6,6 +6,7 @@
   padding: 6px 6px calc(10px + env(safe-area-inset-bottom));
   border-top: 1px solid var(--rule);
   background: var(--ground);
+  container-type: inline-size;
 }
 
 .tab,
@@ -16,7 +17,8 @@
   align-items: center;
   justify-content: center;
   gap: 3px;
-  min-width: 0;
+  /* No min-width: 0, so no tab gets narrower than its label: with zoomed text,
+     "Checklist" takes room from the short labels instead of being cut off. */
   min-height: 48px;
   color: var(--muted);
   font-size: 12px;
@@ -28,6 +30,17 @@
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
+}
+
+/* Narrower than the five labels side by side (172px of content: their measured
+   widths at 12px with Checklist bold; past 200% zoom on a 375px phone): let tabs
+   shrink again so labels ellipsise instead of the bar overflowing the page.
+   Re-measure if a label or the font size changes. */
+@container (max-width: 172px) {
+  .tab,
+  .active {
+    min-width: 0;
+  }
 }
 
 .active {
