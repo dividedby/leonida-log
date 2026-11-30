@@ -8,6 +8,7 @@ All notable changes to this project are documented in this file. The format is b
 
 ### Added
 
+- Docs: the Places design (ADR 0018, docs/plans/v6.md design reference step). The design reference (v19) records the chosen Places screen, the area sheet's Places section, the More row and PoiSpoiler. Found is the ChecklistRow checkbox (a Found pill was dropped), and an easter egg hides its name behind a spoiler bar (a blur was dropped). `docs/design.md` gains "Places (v6)". No code or data change.
 - Points of interest schema and the training move (docs/plans/v6.md step 2a, ADR 0018; the researched POIs and item links are step 2b). Data and validation only: no screen change, no migration.
   - New curated file `data/curated/pois.yaml` with `pois[]`: `id`, `name`, `kind` (`training`, `shop`, `safehouse`, `service`, `activity`, `landmark`, `easter-egg`, `viewpoint`), `subtype`, a required `area`, `visible_after_mission`, optional `lost_at_mission`, `description`, `stats[]`, `fee`, `sources[]` and `evidence` (stripped on load, enforced on the raw YAML). `lib/curated.ts` exports `POI_KINDS`, `DISCOVERY_KINDS`, `SHOP_SUBTYPES` and `poiTexts`, and `CuratedData.pois` holds every POI in file order. The file ships the twelve training places and nothing else.
   - Shop `subtype` is a fixed list (`clothing`, `weapons`, `vehicle-mods`, `other`), required on shops and forbidden on every other kind. Training POIs need non-empty `stats[]` without repeats and a `fee`.

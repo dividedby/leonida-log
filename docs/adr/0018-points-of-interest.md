@@ -18,7 +18,7 @@ The owner settled the design in a grilling round on 2026-11-29. A player wants t
 - **One file.** A new curated file `data/curated/pois.yaml`, `pois[]`, replaces `training.yaml`'s `places[]` (rules and challenges stay where they are). Each POI has:
   - `id` (a slug), `name`, `kind`, a `subtype` (shops only, required there: one of `clothing`, `weapons`, `vehicle-mods` or `other`, a fixed list), `area` (required, a known area slug), `visible_after_mission` (required), an optional `lost_at_mission`, `sources[]` (at least one) and `evidence` (background only, ADR 0008, stripped on load). Every POI carries an `evidence` note, enforced on the raw YAML, as for collectible sets.
   - `training` POIs keep their `stats[]` and `fee`. Other kinds may carry an optional `fee`.
-  - An optional `description` (one line, the app's own words). It is the text the tap-to-reveal blur covers on an easter egg.
+  - An optional `description` (one line, the app's own words). It is the text the tap-to-reveal spoiler bar covers on an easter egg.
   - No coordinates. No confidence labels (ADR 0008). Curated data only (ADR 0003).
 - **Placed by area only (ADR 0010 stands).** POIs have an `area` and no x/y and are never pins. A to-scale map with pins would supersede ADR 0010 and is an Idea Inbox row, not v6.
 - **Sources.** A POI ships on one tier A source or two tier B sources (`docs/sources.md`). MetaForge (C) gives leads only, and tier X never counts on its own. A place with less evidence stays out of the file until research confirms it.
@@ -31,7 +31,7 @@ The owner settled the design in a grilling round on 2026-11-29. A player wants t
   - On the Places screen a hidden POI is never named. Each kind section with hidden POIs ends in one LockedRow ("N more unlock after {mission}"), with that section's count and earliest unlock mission only.
   - On the Map, an area sheet lists the visible POIs in that area and shows no locked count (ADR 0010: a count by area would say where future content is). Region badges don't count POIs. They stay a to-do count of checklist rows.
   - Counts show visible POIs only. "N of M found" counts visible discovery POIs, so the total isn't shown early.
-- **Tap to reveal (easter eggs).** A visible easter egg's name and description render blurred until tapped. A plain `<details>`/`<summary>` does it, with no client JS, and the tap isn't stored. Marking the POI found unblurs it for good. With spoiler mode `open`, nothing is blurred. Spoiler mode has no control yet, so this can't happen today. The text is in the HTML once the POI's gate is reached, so the blur is a courtesy against an unwanted surprise, not a spoiler gate. The mission gate stays the only gate, and it is tested.
+- **Tap to reveal (easter eggs).** A visible, unfound easter egg's name and description are hidden behind a spoiler bar until tapped (design reference v19; a blur was mocked and dropped). A plain `<details>`/`<summary>` does it, with no client JS, and the tap isn't stored. Marking the POI found shows the name for good. With spoiler mode `open`, nothing is hidden. Spoiler mode has no control yet, so this can't happen today. The text is in the HTML once the POI's gate is reached, so the blur is a courtesy against an unwanted surprise, not a spoiler gate. The mission gate stays the only gate, and it is tested.
 - **Found (discovery POIs only).** A player can mark a visible discovery POI found. Service POIs store nothing. A purchase that matters (a safehouse) is a checklist item that points at the POI.
   - **Storage (a DB change, expand only):** table `poi_visits`, `poi_id` text primary key and `found_at` integer not null (the schema's `timestamp()` helper), with no user key, like `item_checks`. Migration `0004_poi_visits` is a single `CREATE TABLE`. The previous release never reads it, so a failed deploy that rolls back the image leaves an unused table and nothing else. There's nothing to contract later.
   - **Write path:** a server action `setPoiFound` takes an id and the target state (found or not, never a toggle), so a double tap can't flip it back. It checks, in order, that a story position exists and that the POI exists, is a discovery kind, and is visible. Any failure throws the same generic `Invalid request` before any write, as for ticks and counts. Unmarking deletes the row.
@@ -41,7 +41,7 @@ The owner settled the design in a grilling round on 2026-11-29. A player wants t
   - **Map area sheets** gain a Places section after the rows: visible POIs in that area and its districts. Discovery POIs can be marked found there too.
   - **Stats** Where to train becomes the `training` POIs, read from `pois.yaml`. It looks and behaves as it does today.
   - Not on Home. Not searchable in v6, as collectible sets aren't (ADR 0016). The search no-oracle fixture still removes hidden POIs, and the leak queries gain every hidden POI's name and id, so adding POIs to search later starts from tests that already cover them.
-- **Design first.** The Places screen, the area sheet's Places section, the discovery row with its found control and the easter-egg blur are mocked in the design reference and picked by the owner before any UI build. Component names follow the reference.
+- **Design first.** The Places screen, the area sheet's Places section, the discovery row with its found control and the easter-egg spoiler bar are mocked in the design reference and picked by the owner before any UI build. Component names follow the reference.
 - **Other ADRs:** ADR 0008 (no confidence labels, latest plausible visibility), ADR 0003 (curated text only), ADR 0014 and 0016 (a mark on a hidden id is kept and counts nowhere).
 
 ## Extends
@@ -56,6 +56,6 @@ The owner settled the design in a grilling round on 2026-11-29. A player wants t
 - Moving `places[]` into `pois.yaml` touches the Stats view model and its leak tests. It's a data move with no screen change, done in the data PR.
 - POI ids join the shared id space, so the existing training place ids are checked against every list when they move.
 - A new table and an expand-only migration. A rollback is safe.
-- Easter-egg text is readable in the page source after its gate. Accepted: the gate is the guarantee, and the blur is a courtesy.
+- Easter-egg text is readable in the page source after its gate. Accepted: the gate is the guarantee, and the spoiler bar is a courtesy.
 - Pins, a to-scale map, search over POIs and a found mark on service POIs are left for later.
 - Build PRs follow this one (plan in [plans/v6.md](../plans/v6.md)). Release 0.5.0 bundles them with the unreleased #115 and #116.
