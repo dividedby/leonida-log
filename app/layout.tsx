@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Anton, Work_Sans } from "next/font/google";
 import { OfflineBanner } from "@/components/OfflineBanner/OfflineBanner";
+import { RegisterWorker } from "@/components/RegisterWorker/RegisterWorker";
 import { ReloadOnReconnect } from "@/components/ReloadOnReconnect/ReloadOnReconnect";
 import { themeAttribute } from "@/lib/settings";
 import { gateStamp } from "@/lib/offline/stamp-server";
@@ -61,6 +62,7 @@ export default function RootLayout({
       <body>
         <OfflineBanner />
         <ReloadOnReconnect />
+        <RegisterWorker />
         {children}
       </body>
     </html>
