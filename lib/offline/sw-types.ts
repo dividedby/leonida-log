@@ -78,3 +78,50 @@ export interface CachesLike {
   delete(name: string): Promise<boolean>;
   keys(): Promise<string[]>;
 }
+
+/** The worker events the entry uses, declared here because `lib.webworker` conflicts with `lib.dom`. */
+export interface ExtendableEventLike {
+  waitUntil(promise: Promise<unknown>): void;
+}
+
+export interface FetchEventLike extends ExtendableEventLike {
+  request: Request;
+  respondWith(response: Response | Promise<Response>): void;
+}
+
+export interface ExtendableMessageEventLike extends ExtendableEventLike {
+  data: unknown;
+}
+
+export interface WorkerEventMap {
+  install: ExtendableEventLike;
+  activate: ExtendableEventLike;
+  fetch: FetchEventLike;
+  message: ExtendableMessageEventLike;
+}
+
+/** A window the worker can reload. */
+export interface ClientLike {
+  url: string;
+  navigate(url: string): Promise<unknown>;
+}
+
+/** The slice of `ServiceWorkerGlobalScope` that `wireWorker` uses. */
+export interface WorkerScope {
+  location: { origin: string };
+  caches: CachesLike;
+  registration: { unregister(): Promise<boolean> };
+  clients: {
+    claim(): Promise<void>;
+    matchAll(options?: {
+      type?: "window";
+      includeUncontrolled?: boolean;
+    }): Promise<ReadonlyArray<ClientLike>>;
+  };
+  skipWaiting(): Promise<void>;
+  fetch(request: Request): Promise<Response>;
+  addEventListener<K extends keyof WorkerEventMap>(
+    type: K,
+    listener: (event: WorkerEventMap[K]) => void,
+  ): void;
+}
