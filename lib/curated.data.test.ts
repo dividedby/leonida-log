@@ -6,6 +6,7 @@ import {
   COLLECTIBLE_GROUPS,
   collectibleTexts,
   normalizeAreaName,
+  POI_KINDS,
   poiTexts,
   trainingTexts,
   trophyCountIssues,
@@ -502,6 +503,59 @@ describe("real curated data", () => {
       for (const p of pois) {
         expect(p.sources.length, p.id).toBeGreaterThan(0);
       }
+    });
+
+    it("holds POIs of every kind", () => {
+      const count = (kind: string) =>
+        pois.filter((p) => p.kind === kind).length;
+      expect(Object.fromEntries(POI_KINDS.map((k) => [k, count(k)]))).toEqual({
+        training: 12,
+        shop: 117,
+        safehouse: 2,
+        service: 3,
+        activity: 17,
+        landmark: 11,
+        "easter-egg": 7,
+        viewpoint: 3,
+      });
+    });
+
+    // ADR 0018: one tier A source or two tier B (docs/sources.md). Tier C and
+    // X sites never count, so they are not listed. Training places came over
+    // from training.yaml under its own rules and are checked there.
+    it("meets the source bar on every researched POI: one tier A or two tier B", () => {
+      const tierA = [
+        "vifieldguide.com",
+        "powerpyx.com",
+        "ign.com",
+        "youtube.com",
+        "keengamer.com",
+        "game8.jp",
+        "game8.co",
+        "gamewith.jp",
+      ];
+      const tierB = [
+        "gta.wiki",
+        "beebom.com",
+        "polygon.com",
+        "videogameschronicle.com",
+        "outputlag.com",
+        "comicbook.com",
+        "gamespot.com",
+        "gamesradar.com",
+        "vice.com",
+      ];
+      const below = pois
+        .filter((p) => p.kind !== "training")
+        .filter((p) => {
+          const hosts = new Set(
+            p.sources.map((s) => new URL(s.url).hostname.replace(/^www\./, "")),
+          );
+          const b = [...hosts].filter((h) => tierB.includes(h)).length;
+          return !tierA.some((h) => hosts.has(h)) && b < 2;
+        })
+        .map((p) => p.id);
+      expect(below).toEqual([]);
     });
 
     it("has no POI id that is an item id, a mission slug, a challenge, a trophy or a set (one id space)", () => {
