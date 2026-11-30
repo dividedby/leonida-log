@@ -16,7 +16,9 @@
   align-items: center;
   justify-content: center;
   gap: 3px;
-  min-width: 0;
+  /* No min-width: 0. Tabs share the width equally, but none gets narrower than
+     its label, so with zoomed text "Checklist" takes the space the short labels
+     don't need instead of being cut off. */
   min-height: 48px;
   color: var(--muted);
   font-size: 12px;
