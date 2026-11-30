@@ -36,7 +36,8 @@
 # Below the bar and left out: the Bayside and Y Hotel safehouses, the Paradise
 # Garage, the Kingpin Bowling Alley and Avery Pawn (robbery targets, not shops),
 # hospitals and police stations (no named place sourced), barbers and tattoo
-# studios (county only), the Keys Sign and the Grassrivers Visitor Center.
+# studios (county only), the Keys Sign and the Grassrivers Visitor Center. The
+# skunk ape is Kirk's optional strand (Search for the Skunk Ape), not a place.
 #
 # Area: the finest sourced area. A neighbourhood with no area of its own
 # (Balsero, Southside, Tequesta, Ocean Beach and so on) puts the row on its
@@ -2094,11 +2095,11 @@ pois:
   - id: the-rusty-anchor
     name: The Rusty Anchor
     kind: activity
-    visible_after_mission: discharge-time
+    visible_after_mission: swamped
     area: key-lento
     evidence:
       basis: explicit-source
-      note: A pool opponent at the bar where Chapter 1's story pool game is played; PowerPyx names no mission, so it takes the last Chapter 1 mission.
+      note: A pool opponent at the bar where Chapter 1's story pool game is played. The optional mission Ring the Bell, open from Swamped, already sends the player there, so Swamped is the gate.
     sources:
       - url: https://www.powerpyx.com/gta-6-all-pool-opponent-locations/
         title: "PowerPyx: all pool opponent locations"
@@ -2436,19 +2437,6 @@ pois:
     sources:
       - url: https://www.keengamer.com/articles/guides/gta-6-fast-and-furious-secret-car-location/
         title: "KeenGamer: Fast and Furious secret car"
-        accessed: "2026-11-29"
-  - id: skunk-ape
-    name: Skunk ape sighting
-    kind: easter-egg
-    visible_after_mission: ambulance-chaser
-    area: grassrivers
-    description: On the dirt roads by Cottonmouth Lake, follow the creature to a tree effigy.
-    evidence:
-      basis: explicit-source
-      note: KeenGamer puts it by Cottonmouth Lake in Grassrivers. It is tied to Kirk's jobs, which run in Chapter 2. Kirk's jobs run in Chapter 2, so it takes the first Chapter 2 base mission.
-    sources:
-      - url: https://www.keengamer.com/articles/guides/11-biggest-gta-series-easter-eggs-in-gta-6-from-michaels-boat-to-vice-city/
-        title: "KeenGamer: 11 biggest GTA series easter eggs"
         accessed: "2026-11-29"
   - id: roadside-abduction
     name: Roadside abduction
