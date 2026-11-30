@@ -39,7 +39,7 @@ Built from the [idea page](https://github.com/dividedby/ideas/tree/main/projects
 
 ## v6 scope
 
-- **Points of interest:** a curated place file `pois.yaml` with service kinds (training, shop, safehouse, service, activity) and discovery kinds (landmark, easter egg, viewpoint), placed by area only. A Places screen under More, a Places section on each area sheet, discovery POIs marked found in a new table `poi_visits`, and a tap-to-reveal spoiler bar on easter eggs. Training places move into it, and Where to train on Stats is unchanged (ADR 0018, plan in [plans/v6.md](plans/v6.md)). Screens follow the design reference once the owner picks them.
+- **Points of interest:** a curated place file `pois.yaml` with service kinds (training, shop, safehouse, service, activity) and discovery kinds (landmark, easter egg, viewpoint), placed by area only. A Places screen under More, a Places section on each area sheet, discovery POIs marked found in a new table `poi_visits`, and a tap-to-reveal spoiler bar on easter eggs. Training places move into it, and Where to train on Stats is unchanged (ADR 0018, plan in [plans/v6.md](plans/v6.md)). Screens follow the design reference as picked (v19, "Places").
 - **Out of v6:** pins and a to-scale map (an Idea Inbox row), search over POIs, a found or owned mark on service POIs, and POIs on Home.
 
 ## Out of scope
