@@ -179,7 +179,7 @@ describe("setItemChecked", () => {
     expect(repo.checkedItemIds().size).toBe(0);
   });
 
-  it("rejects a training place id, which is never ticked", () => {
+  it("rejects a POI id: it is not an item_checks id", () => {
     const { repo } = setup();
     expect(() => repo.setItemChecked("p1", true)).toThrow(UnknownRefError);
     expect(repo.checkedItemIds().size).toBe(0);

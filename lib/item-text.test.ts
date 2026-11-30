@@ -61,14 +61,19 @@ describe("itemTitleLeaks", () => {
       leak: "training rule Strength names item d",
     },
     {
-      name: "training place name",
-      edit: (r) => (r.training.places[0].name = "Gym next to Item e"),
-      leak: "training place p1 names item e",
+      name: "POI name",
+      edit: (r) => (r.pois.pois[0].name = "Gym next to Item e"),
+      leak: "poi p1 names item e",
     },
     {
-      name: "training place fee",
-      edit: (r) => (r.training.places[0].fee = "Pay for Item d"),
-      leak: "training place p1 names item d",
+      name: "POI fee",
+      edit: (r) => (r.pois.pois[0].fee = "Pay for Item d"),
+      leak: "poi p1 names item d",
+    },
+    {
+      name: "POI description",
+      edit: (r) => (r.pois.pois[7].description = "Look past Item e."),
+      leak: "poi lm1 names item e",
     },
     {
       name: "training challenge title",
@@ -126,9 +131,9 @@ describe("itemTitleLeaks", () => {
       edit: (r: FixtureRaw) => (r.missions.missions[11].note = "See Item d."),
     },
     {
-      name: "a training place naming an item visible by then",
+      name: "a POI naming an item visible by then",
       edit: (r: FixtureRaw) =>
-        (r.training.places[1].name = "Gym by Item d and Item c"),
+        (r.pois.pois[1].name = "Gym by Item d and Item c"),
     },
     {
       name: "a trophy naming an item visible by then",

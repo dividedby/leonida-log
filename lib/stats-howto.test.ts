@@ -7,10 +7,12 @@ import { fixtureRaw } from "./test-fixtures/curated";
 type Entry = { visible_after_mission: string; area?: string };
 
 /**
- * The fixture with hidden rules, places and challenges at several missions.
- * Rules: Strength m1, Cardio m3, Focus m6. Places: p1 (m1, r1, $100), p2 (m5,
- * r2, lost m7), p3 (m2, Cardio, lost m4), p4 (m1, lost m2). Challenges: ch1
- * (m1), ch2 (m6, d1), ch3 (m3). Areas: r1 m1, r2 m5, d1 m6.
+ * The fixture with hidden rules, training places and challenges at several
+ * missions. Rules: Strength m1, Cardio m3, Focus m6. Training places: p1 (m1,
+ * r1, $100), p2 (m5, r2, lost m7), p3 (m2, r1, Cardio, lost m4), p4 (m1, r1,
+ * free, lost m2); the fixture's shops, safehouse, service, activity, landmark,
+ * viewpoint and easter egg sit among them and are not places to train.
+ * Challenges: ch1 (m1), ch2 (m6, d1), ch3 (m3). Areas: r1 m1, r2 m5, d1 m6.
  */
 function howToData(): CuratedData {
   const raw = fixtureRaw();
@@ -23,12 +25,15 @@ function howToData(): CuratedData {
   };
   visible("Cardio", "m3");
   visible("Focus", "m6");
-  const sources = base.places[0].sources;
-  base.places.push(
+  const sources = raw.pois.pois[0].sources;
+  raw.pois.pois.push(
     {
       id: "p3",
       name: "Place p3",
+      kind: "training",
       stats: ["Cardio"],
+      fee: "$30",
+      area: "r1",
       visible_after_mission: "m2",
       lost_at_mission: "m4",
       sources,
@@ -36,7 +41,10 @@ function howToData(): CuratedData {
     {
       id: "p4",
       name: "Place p4",
+      kind: "training",
       stats: ["Strength"],
+      fee: "Free",
+      area: "r1",
       visible_after_mission: "m1",
       lost_at_mission: "m2",
       sources,
@@ -89,6 +97,8 @@ describe("statsHowTo", () => {
         id: "p4",
         name: "Place p4",
         stats: ["Strength"],
+        fee: "Free",
+        area: { slug: "r1", name: "Region One" },
         countdownLabel: "Do this before your next story mission",
         closes: { state: "open", missions: 1 },
       },
@@ -129,7 +139,7 @@ describe("statsHowTo", () => {
   it("hides an entry whose area is hidden even when its mission is reached", () => {
     const placed = structuredClone(howTo);
     const ch1 = placed.training.challenges.find((c) => c.id === "ch1");
-    const p1 = placed.training.places.find((p) => p.id === "p1");
+    const p1 = placed.pois.find((p) => p.id === "p1");
     const strength = placed.training.rules.find((r) => r.stat === "Strength");
     if (!ch1 || !p1 || !strength) throw new Error("fixture changed");
     ch1.area = p1.area = strength.area = "d1";
@@ -140,6 +150,30 @@ describe("statsHowTo", () => {
     // The unlock is the area's mission (m6), not the entry's own (m1).
     expect(view.rules.locked).toEqual({ count: 2, unlockTitle: "Mission m6" });
     expect(statsHowTo(placed, "m6", none).challenges.rows).toHaveLength(3);
+  });
+
+  it("reads training POIs only: no other kind is listed, and none counts as locked", () => {
+    const others = howTo.pois.filter((p) => p.kind !== "training");
+    expect(others.length).toBeGreaterThan(3);
+    for (const current of howTo.missions) {
+      const json = JSON.stringify(statsHowTo(howTo, current.slug, none));
+      for (const poi of others) {
+        expect(json, `${current.slug}: ${poi.id}`).not.toContain(poi.name);
+        expect(json, `${current.slug}: ${poi.id}`).not.toContain(`"${poi.id}"`);
+      }
+    }
+    // The activity ac1 shows at m2 and the safehouse sf1 at m3, but only the
+    // training places p3 (m2) and p2 (m5) are counted at m1.
+    expect(statsHowTo(howTo, "m1", none).places.locked).toEqual({
+      count: 2,
+      unlockTitle: "Mission m2",
+    });
+    // Shop sh2 and the rest are still hidden at m4: p2 alone is the count.
+    expect(statsHowTo(howTo, "m4", none).places.locked).toEqual({
+      count: 1,
+      unlockTitle: "Mission m5",
+    });
+    expect(statsHowTo(howTo, "m5", none).places.locked).toBeNull();
   });
 
   it("carries each visible challenge's checked state and done/total", () => {
@@ -226,7 +260,8 @@ function sweep(data: CuratedData) {
     };
 
     const rules = shown(data.training.rules);
-    const places = shown(data.training.places).filter(
+    const trainingPois = data.pois.filter((p) => p.kind === "training");
+    const places = shown(trainingPois).filter(
       (p) =>
         p.lost_at_mission === undefined ||
         orderOf(p.lost_at_mission) > current.order,
@@ -251,9 +286,7 @@ function sweep(data: CuratedData) {
     expect(view.rules.locked, where).toEqual(
       lockedOf(hidden(data.training.rules)),
     );
-    expect(view.places.locked, where).toEqual(
-      lockedOf(hidden(data.training.places)),
-    );
+    expect(view.places.locked, where).toEqual(lockedOf(hidden(trainingPois)));
     expect(view.challenges.locked, where).toEqual(
       lockedOf(hidden(data.training.challenges)),
     );
@@ -297,7 +330,7 @@ function sweep(data: CuratedData) {
       ...data.training.rules
         .filter((r) => !rules.includes(r))
         .map((r) => ({ id: undefined, text: [r.line] })),
-      ...data.training.places
+      ...trainingPois
         .filter((p) => !places.includes(p))
         .map((p) => ({ id: p.id, text: [p.name, p.fee ?? ""] })),
       ...hidden(data.training.challenges).map((c) => ({
@@ -333,7 +366,7 @@ describe("statsHowTo leaks", { timeout: 120_000 }, () => {
     for (const data of [howTo, real]) {
       const first = data.missions[0].slug;
       const later = [
-        ...data.training.places,
+        ...data.pois.filter((p) => p.kind === "training"),
         ...data.training.challenges,
       ].filter((e) => e.visible_after_mission !== first);
       expect(later.length).toBeGreaterThan(0);

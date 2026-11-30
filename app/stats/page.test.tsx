@@ -162,7 +162,8 @@ describe("/stats", () => {
       timeout: 120_000,
     },
     () => {
-      const { rules, places, challenges } = real.training;
+      const { rules, challenges } = real.training;
+      const places = real.pois.filter((p) => p.kind === "training");
       const leaks: string[] = [];
       for (const mission of real.missions) {
         state.current = mission.slug;
@@ -217,7 +218,8 @@ describe("/stats", () => {
   it("has hidden entries to leak at the first mission", () => {
     // The sweep proves nothing if everything is visible from the start.
     const first = real.missions[0].slug;
-    const { places, challenges } = real.training;
+    const { challenges } = real.training;
+    const places = real.pois.filter((p) => p.kind === "training");
     expect(
       places.filter((p) => !isTrainingVisible(real, p, first)).length,
     ).toBeGreaterThan(3);

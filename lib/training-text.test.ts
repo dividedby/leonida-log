@@ -4,8 +4,8 @@ import { fixtureRaw, type FixtureRaw } from "./test-fixtures/curated";
 import { trainingMissionTitleLeaks } from "./training-text";
 
 // Missions m1..m8 are titled "Mission m1" ...; optionals "Optional o1" ...: o3
-// opens at order 2, o4 at 5. Training entries: the rules, p1 and ch1 at m1, p2
-// at m5, ch2 at m6.
+// opens at order 2, o4 at 5. Training entries: the rules and ch1 at m1, ch2 at
+// m6. (Places are POIs: lib/poi-text.test.ts.)
 describe("trainingMissionTitleLeaks", () => {
   it("is empty for the fixture", () => {
     expect(trainingMissionTitleLeaks(parseCurated(fixtureRaw()))).toEqual([]);
@@ -20,16 +20,6 @@ describe("trainingMissionTitleLeaks", () => {
       name: "a rule line naming a later mission",
       edit: (r) => (r.training.rules[0].line = "Lift after Mission m3."),
       leak: "training rule Strength names mission m3",
-    },
-    {
-      name: "a place name naming a later mission",
-      edit: (r) => (r.training.places[0].name = "Gym from Mission m5"),
-      leak: "training place p1 names mission m5",
-    },
-    {
-      name: "a place fee naming a later mission",
-      edit: (r) => (r.training.places[0].fee = "$5 after Mission m2"),
-      leak: "training place p1 names mission m2",
     },
     {
       name: "a challenge title naming a later mission",
@@ -61,7 +51,7 @@ describe("trainingMissionTitleLeaks", () => {
     {
       name: "the entry's own visibility mission",
       edit: (r: FixtureRaw) =>
-        (r.training.places[1].name = "Gym from Mission m5"),
+        (r.training.challenges[1].requirement = "Only after Mission m6."),
     },
     {
       name: "an earlier mission",

@@ -327,7 +327,25 @@ describe("search is no oracle (ADR 0015)", () => {
       }
     });
     expect(trimmed.trophies).toEqual([]);
-    expect(trimmed.training).toEqual({ rules: [], places: [], challenges: [] });
+    expect(trimmed.training).toEqual({ rules: [], challenges: [] });
+    expect(trimmed.pois).toEqual([]);
+  });
+
+  it("probes every hidden POI's name, description and id, and no visible POI's", () => {
+    // At m3: easter egg ee1 (m7, description) and shop sh2 (m5) are hidden;
+    // landmark lm1 (m1, description) is visible.
+    const queries = leakQueries(fixture, "m3");
+    for (const probe of [
+      "Place ee1",
+      "A hidden tune plays here.",
+      "ee1",
+      "Place sh2",
+      "sh2",
+    ]) {
+      expect(queries).toContain(probe);
+    }
+    expect(queries).not.toContain("Place lm1");
+    expect(queries).not.toContain("A quiet corner worth a look.");
   });
 
   it.each([

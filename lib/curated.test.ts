@@ -599,8 +599,8 @@ describe("parseCurated", () => {
     it("accepts an empty areas list", () => {
       const raw = fixtureRaw();
       raw.areas.areas = [];
+      raw.pois.pois = []; // a POI's area is required
       for (const entry of [
-        ...raw.training.places,
         ...raw.training.challenges,
         ...raw.collectibles.sets,
       ]) {
@@ -655,13 +655,12 @@ describe("parseCurated", () => {
     });
   });
   describe("training", () => {
-    it("keeps rules, places and challenges in file order, without evidence", () => {
+    it("keeps rules and challenges in file order, without evidence", () => {
       const raw = fixtureRaw();
       raw.training.rules[2].evidence = {
         basis: "two-sources",
         note: "Why.",
       };
-      raw.training.places[0].evidence = { basis: "best-guess" };
       raw.training.challenges[0].evidence = { basis: "first-hand" };
       const { training } = parseCurated(raw);
       expect(training.rules.map((r) => r.stat)).toEqual([
@@ -669,20 +668,18 @@ describe("parseCurated", () => {
         "Cardio",
         "Focus",
       ]);
-      expect(training.places.map((p) => p.id)).toEqual(["p1", "p2"]);
-      expect(training.places[0]).toMatchObject({
-        name: "Place p1",
-        stats: ["Strength"],
-        fee: "$100",
-        area: "r1",
-      });
-      expect(training.places[1]).toMatchObject({
-        stats: ["Strength", "Cardio"],
-        lost_at_mission: "m7",
-      });
-      expect(training.places[1]).not.toHaveProperty("fee");
       expect(training.challenges.map((c) => c.id)).toEqual(["ch1", "ch2"]);
       expect(JSON.stringify(training)).not.toContain('"evidence"');
+    });
+
+    it("rejects places left in training.yaml (they live in pois.yaml)", () => {
+      const raw = fixtureRaw() as unknown as {
+        training: Record<string, unknown>;
+      };
+      raw.training.places = [];
+      expect(() => parseCurated(raw as unknown as FixtureRaw)).toThrow(
+        "training.yaml",
+      );
     });
 
     const invalid: {
@@ -696,19 +693,9 @@ describe("parseCurated", () => {
         error: "training.yaml: rules.0.visible_after_mission",
       },
       {
-        name: "a place without visible_after_mission",
-        edit: (r) => delete r.training.places[0].visible_after_mission,
-        error: "training.yaml: places.0.visible_after_mission",
-      },
-      {
         name: "a challenge without visible_after_mission",
         edit: (r) => delete r.training.challenges[0].visible_after_mission,
         error: "training.yaml: challenges.0.visible_after_mission",
-      },
-      {
-        name: "a place without a source",
-        edit: (r) => (r.training.places[0].sources = []),
-        error: "training.yaml: places.0.sources",
       },
       {
         name: "a challenge without sources",
@@ -716,38 +703,9 @@ describe("parseCurated", () => {
         error: "training.yaml: challenges.0.sources",
       },
       {
-        name: "a place with a non-https source",
-        edit: (r) => {
-          r.training.places[0].sources = [
-            { url: "http://example.com", title: "t", accessed: "2026-11-29" },
-          ];
-        },
-        error: "training.yaml: places.0.sources.0.url",
-      },
-      {
         name: "a rule with an unknown stat",
         edit: (r) => (r.training.rules[0].stat = "Luck"),
         error: "training.yaml: rules.0.stat",
-      },
-      {
-        name: "a place with no stat",
-        edit: (r) => (r.training.places[0].stats = []),
-        error: "training.yaml: places.0.stats",
-      },
-      {
-        name: "a place with an unknown stat",
-        edit: (r) => (r.training.places[0].stats = ["Luck"]),
-        error: "training.yaml: places.0.stats.0",
-      },
-      {
-        name: "a place naming a stat twice",
-        edit: (r) => (r.training.places[0].stats = ["Cardio", "Cardio"]),
-        error: 'place "p1" lists stat "Cardio" twice',
-      },
-      {
-        name: "a place id that is not a slug",
-        edit: (r) => (r.training.places[0].id = "Place One"),
-        error: "training.yaml: places.0.id",
       },
       {
         name: "a challenge with a blank requirement",
@@ -755,34 +713,14 @@ describe("parseCurated", () => {
         error: "training.yaml: challenges.0.requirement",
       },
       {
-        name: "an unknown field (strict)",
-        edit: (r) => (r.training.places[0].confidence = "low"),
-        error: "training.yaml",
-      },
-      {
-        name: "an unknown evidence basis",
-        edit: (r) => (r.training.places[0].evidence = { basis: "unknown" }),
-        error: "training.yaml: places.0.evidence.basis",
-      },
-      {
         name: "a rule with an unknown visible_after_mission",
         edit: (r) => (r.training.rules[0].visible_after_mission = "nope"),
         error: 'rule "Strength" has unknown visible_after_mission "nope"',
       },
       {
-        name: "a place visible after an optional mission",
-        edit: (r) => (r.training.places[0].visible_after_mission = "o1"),
-        error: 'place "p1" has unknown visible_after_mission "o1"',
-      },
-      {
         name: "a challenge with an unknown visible_after_mission",
         edit: (r) => (r.training.challenges[0].visible_after_mission = "nope"),
         error: 'challenge "ch1" has unknown visible_after_mission "nope"',
-      },
-      {
-        name: "a place with an unknown area",
-        edit: (r) => (r.training.places[0].area = "nope"),
-        error: 'place "p1" has unknown area "nope"',
       },
       {
         name: "a rule with an unknown area",
@@ -796,34 +734,14 @@ describe("parseCurated", () => {
           'challenge "ch1" has area "r2" which becomes visible after the entry',
       },
       {
-        name: "a place whose area becomes visible after it",
-        edit: (r) => (r.training.places[0].area = "d1"),
-        error: 'place "p1" has area "d1" which becomes visible after the entry',
-      },
-      {
         name: "a rule whose area becomes visible after it",
         edit: (r) => (r.training.rules[0].area = "r2"),
         error: 'rule "Strength" has area "r2" which becomes visible after',
       },
       {
-        name: "a place with an unknown lost_at_mission",
-        edit: (r) => (r.training.places[0].lost_at_mission = "nope"),
-        error: 'place "p1" has unknown lost_at_mission "nope"',
-      },
-      {
-        name: "a place lost before it becomes visible",
-        edit: (r) => (r.training.places[1].lost_at_mission = "m4"),
-        error: 'place "p2" is lost before it becomes visible',
-      },
-      {
         name: "two rules for one stat",
         edit: (r) => (r.training.rules[1].stat = "Strength"),
         error: 'training.yaml: duplicate rule for stat "Strength"',
-      },
-      {
-        name: "two places with one id",
-        edit: (r) => (r.training.places[1].id = "p1"),
-        error: 'training.yaml: duplicate place id "p1"',
       },
       {
         name: "two challenges with one id",
@@ -861,18 +779,290 @@ describe("parseCurated", () => {
       expect(() => parseCurated(raw)).toThrow("training.yaml: challenges");
     });
 
-    it("allows a place id that is an item id: places are never ticked", () => {
+    it("accepts an area visible at the same mission as a challenge", () => {
       const raw = fixtureRaw();
-      raw.training.places[0].id = "a";
-      expect(() => parseCurated(raw)).not.toThrow();
-    });
-
-    it("accepts a place lost at the mission it becomes visible, and an area visible at the same mission", () => {
-      const raw = fixtureRaw();
-      raw.training.places[1].lost_at_mission = "m5";
       raw.training.challenges[1].area = "r2";
       raw.training.challenges[1].visible_after_mission = "m5";
       expect(() => parseCurated(raw)).not.toThrow();
+    });
+  });
+  describe("points of interest", () => {
+    it("keeps every kind in file order with its fields, and without evidence", () => {
+      const { pois } = parseCurated(fixtureRaw());
+      expect(pois.map((p) => [p.id, p.kind])).toEqual([
+        ["p1", "training"],
+        ["p2", "training"],
+        ["sh1", "shop"],
+        ["sh2", "shop"],
+        ["sf1", "safehouse"],
+        ["sv1", "service"],
+        ["ac1", "activity"],
+        ["lm1", "landmark"],
+        ["vp1", "viewpoint"],
+        ["ee1", "easter-egg"],
+      ]);
+      expect(pois[0]).toMatchObject({
+        name: "Place p1",
+        stats: ["Strength"],
+        fee: "$100",
+        area: "r1",
+        visible_after_mission: "m1",
+      });
+      expect(pois[1]).toMatchObject({
+        stats: ["Strength", "Cardio"],
+        lost_at_mission: "m7",
+      });
+      expect(pois[2]).toMatchObject({ subtype: "clothing" });
+      expect(pois[3]).toMatchObject({ subtype: "weapons", fee: "$50" });
+      expect(pois[7]).toMatchObject({
+        description: "A quiet corner worth a look.",
+      });
+      expect(pois[0]).not.toHaveProperty("description");
+      expect(pois[2]).not.toHaveProperty("lost_at_mission");
+      expect(JSON.stringify(pois)).not.toContain('"evidence"');
+    });
+
+    it("accepts every shop subtype, and an empty list", () => {
+      for (const subtype of ["clothing", "weapons", "vehicle-mods", "other"]) {
+        const raw = fixtureRaw();
+        raw.pois.pois[2].subtype = subtype;
+        expect(() => parseCurated(raw), subtype).not.toThrow();
+      }
+      const raw = fixtureRaw();
+      raw.pois.pois = [];
+      expect(parseCurated(raw).pois).toEqual([]);
+    });
+
+    it("accepts a POI lost at the mission it shows, and an area visible at the same mission", () => {
+      const raw = fixtureRaw();
+      raw.pois.pois[1].lost_at_mission = "m5"; // p2 shows at m5
+      raw.pois.pois[3].area = "r2"; // sh2 shows at m5, r2 shows at m5
+      expect(() => parseCurated(raw)).not.toThrow();
+    });
+
+    const invalid: {
+      name: string;
+      edit: (raw: FixtureRaw) => void;
+      error: string;
+    }[] = [
+      {
+        name: "a POI without visible_after_mission",
+        edit: (r) => delete r.pois.pois[0].visible_after_mission,
+        error: "pois.yaml: pois.0.visible_after_mission",
+      },
+      {
+        name: "a POI without an area",
+        edit: (r) => delete r.pois.pois[4].area,
+        error: "pois.yaml: pois.4.area",
+      },
+      {
+        name: "a POI without a source",
+        edit: (r) => (r.pois.pois[0].sources = []),
+        error: "pois.yaml: pois.0.sources",
+      },
+      {
+        name: "a POI with a non-https source",
+        edit: (r) => {
+          r.pois.pois[0].sources = [
+            { url: "http://example.com", title: "t", accessed: "2026-11-29" },
+          ];
+        },
+        error: "pois.yaml: pois.0.sources.0.url",
+      },
+      {
+        name: "a POI id that is not a slug",
+        edit: (r) => (r.pois.pois[0].id = "Place One"),
+        error: "pois.yaml: pois.0.id",
+      },
+      {
+        name: "an unknown kind",
+        edit: (r) => (r.pois.pois[4].kind = "gym"),
+        error: "pois.yaml: pois.4.kind",
+      },
+      {
+        name: "an unknown field (strict)",
+        edit: (r) => (r.pois.pois[0].confidence = "low"),
+        error: "pois.yaml",
+      },
+      {
+        name: "an unknown evidence basis",
+        edit: (r) => (r.pois.pois[0].evidence = { basis: "unknown" }),
+        error: "pois.yaml: pois.0.evidence.basis",
+      },
+      {
+        name: "a shop with a subtype outside the list",
+        edit: (r) => (r.pois.pois[2].subtype = "bakery"),
+        error: "pois.yaml: pois.2.subtype",
+      },
+      {
+        name: "a shop with no subtype",
+        edit: (r) => delete r.pois.pois[2].subtype,
+        error: 'poi "sh1" is a shop and needs a subtype',
+      },
+      {
+        name: "a subtype on a training POI",
+        edit: (r) => (r.pois.pois[0].subtype = "other"),
+        error: 'poi "p1" has a subtype but is not a shop',
+      },
+      {
+        name: "a subtype on a discovery POI",
+        edit: (r) => (r.pois.pois[9].subtype = "other"),
+        error: 'poi "ee1" has a subtype but is not a shop',
+      },
+      {
+        name: "a training POI with no stats",
+        edit: (r) => delete r.pois.pois[0].stats,
+        error: 'poi "p1" is a training place and needs stats',
+      },
+      {
+        name: "a training POI with an empty stats list",
+        edit: (r) => (r.pois.pois[0].stats = []),
+        error: 'poi "p1" is a training place and needs stats',
+      },
+      {
+        name: "a training POI with an unknown stat",
+        edit: (r) => (r.pois.pois[0].stats = ["Luck"]),
+        error: "pois.yaml: pois.0.stats.0",
+      },
+      {
+        name: "a training POI naming a stat twice",
+        edit: (r) => (r.pois.pois[0].stats = ["Cardio", "Cardio"]),
+        error: 'poi "p1" lists stat "Cardio" twice',
+      },
+      {
+        name: "a training POI with no fee",
+        edit: (r) => delete r.pois.pois[1].fee,
+        error: 'poi "p2" is a training place and needs a fee',
+      },
+      {
+        name: "a POI with an unknown area",
+        edit: (r) => (r.pois.pois[0].area = "nope"),
+        error: 'poi "p1" has unknown area "nope"',
+      },
+      {
+        name: "a POI whose area becomes visible after it",
+        edit: (r) => (r.pois.pois[0].area = "d1"),
+        error: 'poi "p1" has area "d1" which becomes visible after the POI',
+      },
+      {
+        name: "a POI visible after an optional mission",
+        edit: (r) => (r.pois.pois[0].visible_after_mission = "o1"),
+        error: 'poi "p1" has unknown visible_after_mission "o1"',
+      },
+      {
+        name: "a POI with an unknown lost_at_mission",
+        edit: (r) => (r.pois.pois[0].lost_at_mission = "nope"),
+        error: 'poi "p1" has unknown lost_at_mission "nope"',
+      },
+      {
+        name: "a POI lost before it becomes visible",
+        edit: (r) => (r.pois.pois[1].lost_at_mission = "m4"),
+        error: 'poi "p2" is lost before it becomes visible',
+      },
+      {
+        name: "two POIs with one id",
+        edit: (r) => (r.pois.pois[1].id = "p1"),
+        error: 'pois.yaml: duplicate poi id "p1"',
+      },
+      {
+        name: "a POI id that is an item id",
+        edit: (r) => (r.pois.pois[0].id = "a"),
+        error: 'pois.yaml: poi id "a" is also an item id',
+      },
+      {
+        name: "a POI id that is an optional mission slug",
+        edit: (r) => (r.pois.pois[0].id = "o3"),
+        error: 'pois.yaml: poi id "o3" is also a mission slug',
+      },
+      {
+        name: "a POI id that is a main mission slug",
+        edit: (r) => (r.pois.pois[0].id = "m4"),
+        error: 'pois.yaml: poi id "m4" is also a mission slug',
+      },
+      {
+        name: "a POI id that is a challenge id",
+        edit: (r) => (r.pois.pois[0].id = "ch1"),
+        error: 'pois.yaml: poi id "ch1" is also a challenge id',
+      },
+      {
+        name: "a POI id that is a trophy id",
+        edit: (r) => (r.pois.pois[0].id = "tr1"),
+        error: 'pois.yaml: poi id "tr1" is also a trophy id',
+      },
+      {
+        name: "a POI id that is a collectible set id",
+        edit: (r) => (r.pois.pois[0].id = "s1"),
+        error: 'pois.yaml: poi id "s1" is also a set id',
+      },
+    ];
+
+    it.each(invalid)("rejects $name", ({ edit, error }) => {
+      const raw = fixtureRaw();
+      edit(raw);
+      const run = () => parseCurated(raw);
+      expect(run).toThrow(CuratedValidationError);
+      expect(run).toThrow(error);
+    });
+
+    it("rejects a file missing the list", () => {
+      const raw = fixtureRaw();
+      delete (raw.pois as Partial<FixtureRaw["pois"]>).pois;
+      expect(() => parseCurated(raw)).toThrow("pois.yaml: pois");
+    });
+
+    describe("an item's poi", () => {
+      // Item e is visible at m7, after shop sh2 (m5, region r2).
+      const link = (raw: FixtureRaw, poi: string) => {
+        raw.itemFiles.m7.items[1].poi = poi;
+      };
+
+      it("is kept, and the item shows no earlier than the POI", () => {
+        const raw = fixtureRaw();
+        link(raw, "sh2");
+        raw.itemFiles.m7.items[0].poi = "sh2"; // item d, visible m5, the same mission
+        const { items } = parseCurated(raw);
+        expect(items.find((i) => i.id === "e")?.poi).toBe("sh2");
+        expect(items.find((i) => i.id === "d")?.poi).toBe("sh2");
+        expect(items.find((i) => i.id === "a")).not.toHaveProperty("poi");
+      });
+
+      const badLinks: {
+        name: string;
+        edit: (raw: FixtureRaw) => void;
+        error: string;
+      }[] = [
+        {
+          name: "an unknown POI",
+          edit: (r) => link(r, "nope"),
+          error: 'item "e" has unknown poi "nope"',
+        },
+        {
+          name: "a poi id that is not a slug",
+          edit: (r) => link(r, "Place Two"),
+          error: "items/m7.yaml: items.1.poi",
+        },
+        {
+          name: "both a poi and an area",
+          edit: (r) => {
+            link(r, "sh2");
+            r.itemFiles.m7.items[1].area = "r2";
+          },
+          error: 'item "e" has both poi and area',
+        },
+        {
+          name: "a poi that shows after the item",
+          edit: (r) => (r.itemFiles.m3.items[0].poi = "sh2"),
+          error: 'item "a" becomes visible before its poi "sh2"',
+        },
+      ];
+
+      it.each(badLinks)("rejects $name", ({ edit, error }) => {
+        const raw = fixtureRaw();
+        edit(raw);
+        const run = () => parseCurated(raw);
+        expect(run).toThrow(CuratedValidationError);
+        expect(run).toThrow(error);
+      });
     });
   });
   describe("trophies", () => {
@@ -1046,13 +1236,6 @@ describe("parseCurated", () => {
         edit: (r: FixtureRaw) => {
           r.trophies.trophies[0].name = "First Chapter";
           r.trophies.trophies[0].visible_after_mission = "m2";
-        },
-      },
-      {
-        name: "a trophy id that is a place id: places are never ticked",
-        edit: (r: FixtureRaw) => {
-          r.trophies.trophies[0].id = "p1";
-          r.collectibles.sets[0].trophy = "p1";
         },
       },
       {
@@ -1299,10 +1482,6 @@ describe("parseCurated", () => {
       {
         name: "an area that shows at the set's own mission",
         edit: (r: FixtureRaw) => (r.collectibles.sets[5].area = "r2"),
-      },
-      {
-        name: "a set id that is a place id: places are never ticked",
-        edit: (r: FixtureRaw) => (r.collectibles.sets[0].id = "p1"),
       },
       {
         name: "no sets",

@@ -1,6 +1,7 @@
 import {
   collectibleTexts,
   normalizeAreaName,
+  poiTexts,
   trainingTexts,
   trophyTexts,
   type CuratedData,
@@ -31,8 +32,9 @@ export function namesTitle(text: string, title: string): boolean {
  *  - optional mission title/note: its opens_after anchor,
  *  - chapter name: the chapter's first mission,
  *  - main mission title and gate `lost` entry: the first mission,
- *  - training rule line, place name and fee, challenge title and requirement:
- *    the entry's visible_after_mission (ADR 0012),
+ *  - training rule line, challenge title and requirement: the entry's
+ *    visible_after_mission (ADR 0012),
+ *  - POI name, description and fee: its visible_after_mission (ADR 0018),
  *  - trophy name and requirement: its visible_after_mission (ADR 0014),
  *  - collectible set name: its visible_after_mission (ADR 0016).
  * An item naming itself (same order) is fine.
@@ -75,6 +77,9 @@ export function itemTitleLeaks(data: CuratedData): string[] {
     }
   }
   for (const t of trainingTexts(data.training)) {
+    check(t.where, t.text, orderOf(t.visibleAfter));
+  }
+  for (const t of poiTexts(data.pois)) {
     check(t.where, t.text, orderOf(t.visibleAfter));
   }
   for (const t of trophyTexts(data.trophies)) {
