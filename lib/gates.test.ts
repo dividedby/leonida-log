@@ -8,6 +8,8 @@ import {
   gateAt as gateStoodOn,
   gateOptionals,
   isAreaVisible,
+  isPoiMarkable,
+  isPoiVisible,
   isTickable,
   isTrainingVisible,
   isTrophyVisible,
@@ -22,11 +24,13 @@ import {
   trainingLocked,
   trophiesLocked,
 } from "./gates";
-import { parseCurated } from "./curated";
+import { DISCOVERY_KINDS, parseCurated } from "./curated";
+import { loadCurated } from "./curated-load";
 import { fixtureData, fixtureRaw } from "./test-fixtures/curated";
 import { treeData } from "./test-fixtures/tree";
 
 const data = fixtureData();
+const realData = loadCurated();
 
 function itemById(id: string) {
   const found = data.items.find((i) => i.id === id);
@@ -674,4 +678,72 @@ describe("pickerChapters", () => {
   it("throws on an unknown current mission", () => {
     expect(() => pickerChapters(data, "nope")).toThrow(/nope/);
   });
+});
+
+describe("isPoiVisible and isPoiMarkable", () => {
+  const poi = (id: string) => {
+    const found = data.pois.find((p) => p.id === id);
+    if (!found) throw new Error(`no fixture POI ${id}`);
+    return found;
+  };
+
+  it("hides a POI whose area is hidden, though its mission is reached", () => {
+    const placed = structuredClone(data);
+    const lm1 = placed.pois.find((p) => p.id === "lm1")!;
+    lm1.area = "d1";
+    expect(isPoiVisible(placed, lm1, "m5")).toBe(false);
+    expect(isPoiVisible(placed, lm1, "m6")).toBe(true);
+  });
+
+  it("keeps a POI visible past its lost_at_mission: closed rows stay", () => {
+    // ac1 shows from m2 and is lost at m4
+    expect(isPoiVisible(data, poi("ac1"), "m3")).toBe(true);
+    expect(isPoiVisible(data, poi("ac1"), "m8")).toBe(true);
+  });
+
+  it.each([
+    ["fixture", data],
+    ["real data", realData],
+  ])(
+    "lets a mark be written iff the POI is a visible discovery POI, and never an item, trophy or unknown id, every mission (%s)",
+    (_name, d) => {
+      const order = new Map(d.missions.map((m) => [m.slug, m.order]));
+      // Written against orders directly, not the gate it checks.
+      const shows = (p: (typeof d.pois)[number], at: number) => {
+        const area = d.areas.find((a) => a.slug === p.area);
+        return (
+          order.get(p.visible_after_mission)! <= at &&
+          area !== undefined &&
+          order.get(area.visible_after_mission)! <= at
+        );
+      };
+      const others = [
+        ...d.items.map((i) => i.id),
+        ...d.optionalMissions.map((o) => o.slug),
+        ...d.trophies.map((t) => t.id),
+        ...d.training.challenges.map((c) => c.id),
+        ...d.collectibles.map((s) => s.id),
+        ...d.missions.map((m) => m.slug),
+        "orphan-poi",
+        "",
+      ];
+      for (const mission of d.missions) {
+        for (const p of d.pois) {
+          const where = `${mission.slug} ${p.id}`;
+          const visible = shows(p, mission.order);
+          expect(isPoiVisible(d, p, mission.slug), where).toBe(visible);
+          expect(isPoiMarkable(d, p.id, mission.slug), where).toBe(
+            visible && (DISCOVERY_KINDS as readonly string[]).includes(p.kind),
+          );
+          expect(isTickable(d, p.id, mission.slug), where).toBe(false);
+        }
+        for (const id of others) {
+          expect(
+            isPoiMarkable(d, id, mission.slug),
+            `${mission.slug} ${id}`,
+          ).toBe(false);
+        }
+      }
+    },
+  );
 });

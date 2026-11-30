@@ -101,6 +101,18 @@ export const collectibleCounts = sqliteTable(
   (t) => [check("collectible_counts_found", sql`${t.found} >= 0`)],
 );
 
+/**
+ * A found mark on a discovery POI (ADR 0018), keyed by a pois.yaml id. A row is
+ * the mark and unmarking deletes it. No user key, like item_checks, and no
+ * foreign key or CHECK: that the id is a discovery POI is the repository's, and
+ * whether it is visible is the caller's (isPoiMarkable). A row for a POI that is
+ * hidden again is kept and ignored.
+ */
+export const poiVisits = sqliteTable("poi_visits", {
+  poiId: text("poi_id").primaryKey(),
+  foundAt: timestamp("found_at").notNull(),
+});
+
 /** A page a scraper tracks. Server only; never committed or rendered. */
 export const sources = sqliteTable(
   "sources",

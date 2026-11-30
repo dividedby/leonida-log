@@ -1,5 +1,5 @@
 import { eq } from "drizzle-orm";
-import type { CuratedData } from "../curated";
+import { isDiscoveryKind, type CuratedData } from "../curated";
 import type { Db } from "./open";
 import {
   CHARACTERS,
@@ -9,6 +9,7 @@ import {
   THEMES,
   collectibleCounts,
   itemChecks,
+  poiVisits,
   progress,
   statLevels,
   type Character,
@@ -17,9 +18,15 @@ import {
   type Theme,
 } from "./schema";
 
-/** A mission, item or collectible set id that curated data doesn't contain. */
+/**
+ * A mission, item, collectible set or discovery point of interest id that
+ * curated data doesn't contain (a service POI can't be marked, so it counts).
+ */
 export class UnknownRefError extends Error {
-  constructor(kind: "mission" | "item" | "collectible set", slug: string) {
+  constructor(
+    kind: "mission" | "item" | "collectible set" | "point of interest",
+    slug: string,
+  ) {
     super(`Unknown ${kind}: ${slug}`);
     this.name = "UnknownRefError";
   }
@@ -75,6 +82,12 @@ export function createRepository(db: Db, curated: CuratedData) {
   ]);
 
   const setTotals = new Map(curated.collectibles.map((s) => [s.id, s.total]));
+
+  // Only discovery POIs are marked found (ADR 0018). Whether one is visible is
+  // the caller's check (isPoiMarkable).
+  const discoveryPoiIds = new Set(
+    curated.pois.filter((p) => isDiscoveryKind(p.kind)).map((p) => p.id),
+  );
 
   function upsertProgress(
     patch: Partial<Progress>,
@@ -231,6 +244,36 @@ export function createRepository(db: Db, curated: CuratedData) {
           set: { found, updatedAt: now },
         })
         .run();
+    },
+
+    /** Found POI ids, hidden POIs and orphan ids included: the caller gates. */
+    poiVisits(): Set<string> {
+      return new Set(
+        db
+          .select({ id: poiVisits.poiId })
+          .from(poiVisits)
+          .all()
+          .map((r) => r.id),
+      );
+    },
+
+    /**
+     * Sets a discovery POI's mark to a target state, so a repeat is idempotent
+     * and a re-mark keeps the first `found_at`. Unmarking deletes the row.
+     * Whether the POI is visible is the caller's check (isPoiMarkable).
+     */
+    setPoiFound(poiId: string, found: boolean, now: Date = new Date()): void {
+      if (!discoveryPoiIds.has(poiId)) {
+        throw new UnknownRefError("point of interest", poiId);
+      }
+      if (found) {
+        db.insert(poiVisits)
+          .values({ poiId, foundAt: now })
+          .onConflictDoNothing()
+          .run();
+      } else {
+        db.delete(poiVisits).where(eq(poiVisits.poiId, poiId)).run();
+      }
     },
   };
 }
