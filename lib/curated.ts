@@ -159,6 +159,9 @@ export const POI_KINDS = [
 ] as const;
 /** The kinds a player marks found; the rest are services. */
 export const DISCOVERY_KINDS = ["landmark", "easter-egg", "viewpoint"] as const;
+export function isDiscoveryKind(kind: string): boolean {
+  return (DISCOVERY_KINDS as readonly string[]).includes(kind);
+}
 /** The Places screen's sections in order: discovery kinds first (docs/design.md "Places (v6)"). */
 export const PLACES_KIND_ORDER = [
   "landmark",

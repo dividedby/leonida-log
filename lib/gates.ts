@@ -1,5 +1,5 @@
 import {
-  DISCOVERY_KINDS,
+  isDiscoveryKind,
   type Area,
   type CuratedData,
   type Gate,
@@ -454,7 +454,7 @@ export function isPoiMarkable(
   const poi = data.pois.find((p) => p.id === id);
   return (
     poi !== undefined &&
-    (DISCOVERY_KINDS as readonly string[]).includes(poi.kind) &&
+    isDiscoveryKind(poi.kind) &&
     isPoiVisible(data, poi, current)
   );
 }

@@ -1,5 +1,5 @@
 import { eq } from "drizzle-orm";
-import { DISCOVERY_KINDS, type CuratedData } from "../curated";
+import { isDiscoveryKind, type CuratedData } from "../curated";
 import type { Db } from "./open";
 import {
   CHARACTERS,
@@ -86,9 +86,7 @@ export function createRepository(db: Db, curated: CuratedData) {
   // Only discovery POIs are marked found (ADR 0018). Whether one is visible is
   // the caller's check (isPoiMarkable).
   const discoveryPoiIds = new Set(
-    curated.pois
-      .filter((p) => (DISCOVERY_KINDS as readonly string[]).includes(p.kind))
-      .map((p) => p.id),
+    curated.pois.filter((p) => isDiscoveryKind(p.kind)).map((p) => p.id),
   );
 
   function upsertProgress(

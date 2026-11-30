@@ -1,5 +1,5 @@
 import {
-  DISCOVERY_KINDS,
+  isDiscoveryKind,
   PLACES_KIND_ORDER,
   type CuratedData,
   type Poi,
@@ -48,9 +48,6 @@ const SUBTYPE_LABELS: Record<ShopSubtype, string> = {
 
 /** What an unfound easter egg is called to a screen reader until it is revealed or found. */
 const SPOILERED_NAME = "Easter egg";
-
-const isDiscovery = (kind: PoiKind): boolean =>
-  (DISCOVERY_KINDS as readonly string[]).includes(kind);
 
 export interface PlaceRowView {
   id: string;
@@ -130,7 +127,7 @@ function placeRow(
     ...(detail === "" ? {} : { detail }),
     chips: chipsFor(closesIn(data, current, poi.lost_at_mission ?? "never")),
   };
-  if (!isDiscovery(poi.kind)) return row;
+  if (!isDiscoveryKind(poi.kind)) return row;
   const found = visits.has(poi.id);
   const spoilered =
     poi.kind === "easter-egg" && !found && spoilerMode === "safe";
@@ -166,27 +163,19 @@ export function placesView(
     const locked = lockedRow(data, trainingLocked(data, ofKind, current));
     if (rows.length === 0 && locked === null) continue;
 
-    if (isDiscovery(kind)) {
-      const done = rows.filter((r) => r.found).length;
-      found += done;
+    const section: PlacesSection = {
+      kind,
+      title: SECTION_TITLES[kind],
+      rows,
+      visible: rows.length,
+      locked,
+    };
+    if (isDiscoveryKind(kind)) {
+      section.found = rows.filter((r) => r.found).length;
+      found += section.found;
       visible += rows.length;
-      sections.push({
-        kind,
-        title: SECTION_TITLES[kind],
-        rows,
-        found: done,
-        visible: rows.length,
-        locked,
-      });
-    } else {
-      sections.push({
-        kind,
-        title: SECTION_TITLES[kind],
-        rows,
-        visible: rows.length,
-        locked,
-      });
     }
+    sections.push(section);
   }
 
   return { header: { found, visible }, sections };
