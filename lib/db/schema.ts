@@ -85,6 +85,22 @@ export const statLevels = sqliteTable(
   ],
 );
 
+/**
+ * The found count of a collectible set (ADR 0016), keyed by a collectibles.yaml
+ * set id. No user key, like item_checks. The upper bound (found <= total) is the
+ * repository's, not a CHECK: totals live in the YAML, and tightening a CHECK is
+ * a table rebuild.
+ */
+export const collectibleCounts = sqliteTable(
+  "collectible_counts",
+  {
+    setId: text("set_id").primaryKey(),
+    found: integer("found").notNull(),
+    updatedAt: timestamp("updated_at").notNull(),
+  },
+  (t) => [check("collectible_counts_found", sql`${t.found} >= 0`)],
+);
+
 /** A page a scraper tracks. Server only; never committed or rendered. */
 export const sources = sqliteTable(
   "sources",

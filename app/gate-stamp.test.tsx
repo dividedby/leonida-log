@@ -29,12 +29,16 @@ vi.mock("@/app/actions", () => ({
 }));
 vi.mock("@/app/stats/actions", () => ({ setStatLevel: vi.fn() }));
 vi.mock("@/app/more/actions", () => ({ setTheme: vi.fn() }));
+vi.mock("@/app/more/collections/actions", () => ({
+  setCollectibleCount: vi.fn(),
+}));
 vi.mock("@/app/onboarding/actions", () => ({ saveStoryPosition: vi.fn() }));
 vi.mock("@/lib/server/data", () => ({
   getCurated: () => real,
   getRepository: () => ({
     getProgress: () => state.progress,
     checkedItemIds: () => new Set<string>(),
+    collectibleCounts: () => new Map<string, number>(),
     getStatLevels: () => [],
   }),
 }));
@@ -55,9 +59,11 @@ const { default: Done } = await import("./done/page");
 const { default: MapScreen } = await import("./map/page");
 const { default: AreaScreen } = await import("./map/[area]/page");
 const { default: More } = await import("./more/page");
+const { default: Collections } = await import("./more/collections/page");
 const { default: Trophies } = await import("./more/trophies/page");
 const { default: TrophyDetail } = await import("./more/trophies/[id]/page");
 const { default: Onboarding } = await import("./onboarding/page");
+const { default: Search } = await import("./search/page");
 const { default: Stats } = await import("./stats/page");
 const { default: Components } = await import("./components/page");
 
@@ -87,6 +93,7 @@ const pages: [string, string, () => unknown][] = [
     () => AreaScreen({ params: Promise.resolve({ area: AREA }) }),
   ],
   ["app/more/page.tsx", "/more", () => More()],
+  ["app/more/collections/page.tsx", "/more/collections", () => Collections()],
   ["app/more/trophies/page.tsx", "/more/trophies", () => Trophies()],
   [
     "app/more/trophies/[id]/page.tsx",
@@ -97,6 +104,11 @@ const pages: [string, string, () => unknown][] = [
     "app/onboarding/page.tsx",
     "/onboarding",
     () => Onboarding({ searchParams: Promise.resolve({}) }),
+  ],
+  [
+    "app/search/page.tsx",
+    "/search?q=keys",
+    () => Search({ searchParams: Promise.resolve({ q: "keys" }) }),
   ],
   ["app/stats/page.tsx", "/stats", () => Stats()],
   ["app/components/page.tsx", "/components", () => Components()],

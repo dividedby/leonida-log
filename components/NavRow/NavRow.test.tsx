@@ -23,4 +23,25 @@ describe("NavRow", () => {
     expect(markup).toContain('aria-label="Stockyard"');
     expect(markup).not.toContain(">0<");
   });
+
+  it("shows a muted subtitle and reads it after the name", () => {
+    const markup = renderToStaticMarkup(
+      <NavRow
+        href="/more/collections"
+        name="Collections"
+        badge={0}
+        subtitle="2 of 6 sets at 100%"
+      />,
+    );
+    expect(markup).toContain("<small");
+    expect(markup).toContain(">2 of 6 sets at 100%<");
+    expect(markup).toContain('aria-label="Collections, 2 of 6 sets at 100%"');
+  });
+
+  it("puts the subtitle between the name and the count in the label", () => {
+    const markup = renderToStaticMarkup(
+      <NavRow href="/x" name="Name" badge={3} subtitle="Note" />,
+    );
+    expect(markup).toContain('aria-label="Name, Note, 3 to do"');
+  });
 });

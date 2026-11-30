@@ -1,0 +1,144 @@
+import { ActionForm } from "@/components/ActionForm/ActionForm";
+import type { CounterRowView } from "@/lib/collections";
+import styles from "./CounterRow.module.css";
+
+/** A count's place along the bar, as a CSS percentage. */
+const at = (count: number, total: number) =>
+  `${Math.min(100, (count / total) * 100).toFixed(1)}%`;
+
+/**
+ * The targets under the name: "100% at 100 · Trophy at 100 · You WAiNKer!".
+ * A trophy whose target is the total reads "Trophy needs all". Null when the
+ * set has neither, so the row shows no line.
+ */
+export function targetsLine(
+  row: Pick<CounterRowView, "total" | "completionTarget" | "trophy">,
+): string | null {
+  const parts: string[] = [];
+  if (row.completionTarget !== null) {
+    parts.push(`100% at ${row.completionTarget}`);
+  }
+  if (row.trophy !== null) {
+    const figure =
+      row.trophy.target === row.total
+        ? "Trophy needs all"
+        : `Trophy at ${row.trophy.target}`;
+    parts.push(`${figure} · ${row.trophy.name}`);
+  }
+  return parts.length > 0 ? parts.join(" · ") : null;
+}
+
+/**
+ * A collectible set on the Collections screen (ADR 0016): the name, "found of
+ * total" and the targets, a stepper and a bar. − and + are 44px forms posting
+ * the new count (`found`, never a delta) with the set's `id`; the number
+ * between them is the `<summary>` of a `<details>` holding a number field for
+ * big jumps. No client JS: the forms go through ActionForm, so they disable
+ * offline (ADR 0013). A save re-keys the `<details>`, which closes it. The bar
+ * has a pink tick at the completion target and a teal one at the trophy target,
+ * each only where the view puts one (short of the total).
+ */
+export function CounterRow({
+  id,
+  name,
+  found,
+  total,
+  completionTarget,
+  trophy,
+  ticks,
+  action,
+}: CounterRowView & {
+  action: (formData: FormData) => void | Promise<void>;
+}) {
+  const targets = targetsLine({ total, completionTarget, trophy });
+  const step = (
+    label: string,
+    to: number,
+    glyph: string,
+    disabled: boolean,
+  ) => (
+    <ActionForm action={action}>
+      <input type="hidden" name="id" value={id} />
+      <input type="hidden" name="found" value={to} />
+      <button
+        type="submit"
+        className={styles.step}
+        disabled={disabled}
+        aria-label={`${label} ${name}`}
+      >
+        {glyph}
+      </button>
+    </ActionForm>
+  );
+  return (
+    <div className={styles.row}>
+      <div className={styles.top}>
+        <p className={styles.text}>
+          <span className={styles.name}>{name}</span>
+          <span className={styles.of}>
+            {found} of {total}
+          </span>
+          {targets ? <span className={styles.targets}>{targets}</span> : null}
+        </p>
+        <div className={styles.stepper}>
+          {step("One fewer", Math.max(0, found - 1), "−", found <= 0)}
+          <details key={`${id}-${found}`} name="counter-number">
+            <summary
+              className={styles.value}
+              aria-label={`${name}, ${found} of ${total}. Enter a number`}
+            >
+              {found}
+            </summary>
+            <ActionForm action={action} className={styles.panel}>
+              <input type="hidden" name="id" value={id} />
+              <input
+                className={styles.field}
+                type="number"
+                name="found"
+                inputMode="numeric"
+                min={0}
+                max={total}
+                step={1}
+                required
+                defaultValue={found}
+                aria-label={`${name}, number found`}
+              />
+              <button
+                type="submit"
+                className={styles.save}
+                aria-label={`Save ${name}`}
+              >
+                Save
+              </button>
+            </ActionForm>
+          </details>
+          {step("One more", Math.min(total, found + 1), "+", found >= total)}
+        </div>
+      </div>
+      <div
+        className={styles.bar}
+        role="progressbar"
+        aria-label={`${name}: ${found} of ${total}`}
+        aria-valuemin={0}
+        aria-valuemax={total}
+        aria-valuenow={found}
+      >
+        <div className={styles.fill} style={{ width: at(found, total) }} />
+        {ticks.completion !== null ? (
+          <i
+            className={`${styles.tick} ${styles.completion}`}
+            style={{ left: at(ticks.completion, total) }}
+            title="100%"
+          />
+        ) : null}
+        {ticks.trophy !== null ? (
+          <i
+            className={`${styles.tick} ${styles.trophy}`}
+            style={{ left: at(ticks.trophy, total) }}
+            title="Trophy"
+          />
+        ) : null}
+      </div>
+    </div>
+  );
+}

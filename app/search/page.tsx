@@ -1,0 +1,102 @@
+import Link from "next/link";
+import { redirect } from "next/navigation";
+import { CategoryHeader } from "@/components/CategoryHeader/CategoryHeader";
+import { GateStamp } from "@/components/GateStamp/GateStamp";
+import { NavRow } from "@/components/NavRow/NavRow";
+import { PostcardHeader } from "@/components/PostcardHeader/PostcardHeader";
+import { SearchField } from "@/components/SearchField/SearchField";
+import { TabBar } from "@/components/TabBar/TabBar";
+import { normalizeQuery, searchView } from "@/lib/search";
+import { getCurated, getRepository } from "@/lib/server/data";
+import { requestProgress } from "@/lib/server/request";
+import { SectionRows } from "../SectionRows";
+import styles from "./page.module.css";
+
+// Reads the database per request; build has no DATABASE_PATH.
+export const dynamic = "force-dynamic";
+
+/** The first `q` as typed, else "". */
+function queryParam(value: string | string[] | undefined): string {
+  const first = Array.isArray(value) ? value[0] : value;
+  return typeof first === "string" ? first : "";
+}
+
+function matchLabel(count: number): string {
+  if (count === 0) return "No matches";
+  return count === 1 ? "1 match" : `${count} matches`;
+}
+
+/**
+ * Search results (ADR 0015). The query is matched on the server against the
+ * visible sets only, so a hidden title gets the same page as a nonsense query.
+ * The query is echoed as text and never reaches the page title.
+ */
+export default async function Search({
+  searchParams,
+}: {
+  searchParams: Promise<Record<string, string | string[] | undefined>>;
+}) {
+  const params = await searchParams;
+  const repo = getRepository();
+  const { currentMission } = requestProgress();
+  if (currentMission === null) redirect("/onboarding");
+
+  const view = searchView(
+    getCurated(),
+    currentMission,
+    repo.checkedItemIds(),
+    queryParam(params.q),
+  );
+  const searched = normalizeQuery(view.query).length > 0;
+  const subtitle = searched ? matchLabel(view.count) : undefined;
+
+  return (
+    <div className={styles.frame}>
+      <GateStamp />
+      <PostcardHeader eyebrow="Map" title="Search" subtitle={subtitle} />
+      <main className={styles.main}>
+        <Link className={styles.back} href="/map">
+          Back to map
+        </Link>
+        <SearchField q={view.query} />
+        {searched && view.count === 0 ? (
+          <>
+            <p className={styles.none}>
+              Nothing you&apos;ve reached matches “{view.query}”.
+            </p>
+            <p className={styles.note}>
+              Search looks through the checklist, the optional missions
+              you&apos;ve opened and the areas you&apos;ve reached.
+            </p>
+          </>
+        ) : null}
+        {view.areas.length > 0 ? (
+          <section aria-label="Areas">
+            <CategoryHeader title="Areas" count={view.areas.length} />
+            {view.areas.map((area) => (
+              <NavRow
+                key={area.slug}
+                href={area.href}
+                name={area.name}
+                badge={area.badge}
+              />
+            ))}
+          </section>
+        ) : null}
+        {view.groups.map((group) => (
+          <SectionRows
+            key={group.category}
+            section={{
+              key: group.category,
+              title: group.label,
+              done: group.done,
+              total: group.total,
+              rows: group.rows,
+            }}
+          />
+        ))}
+      </main>
+      <TabBar active="map" />
+    </div>
+  );
+}

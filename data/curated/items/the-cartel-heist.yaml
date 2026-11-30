@@ -264,8 +264,11 @@ items:
     category: Money
     before_gate: the-cartel-heist
     visible_after_mission: bricked-up
-    lost_at_mission: hidden-charges
+    lost_at_mission: the-cartel-heist
     verified: true
+    evidence:
+      basis: safe-bound
+      note: "Bricked Up now follows Hidden Charges (VI Field Guide, PowerPyx, two first-hand play series; #55), so the old cutoff at hidden-charges fell before the bag was visible. Bricked Up is directly followed by The Cartel Heist, the earliest safe cutoff (ADR 0008)."
     how_to: Grab the red bag at the end of the table in the first room and bring it back. It holds $3,500.
     location: Boobie's apartment.
     area: rockridge

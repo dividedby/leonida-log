@@ -1,0 +1,173 @@
+.row {
+  /* An open number field's height: border + padding + a 44px control. */
+  --panel-space: calc(2 * 1px + 2 * 8px + 44px);
+
+  position: relative;
+  padding: 6px 0 12px;
+  border-bottom: 1px solid var(--rule);
+}
+
+/*
+ * The field is absolute at the row's foot, so the row makes room for it (6px
+ * above and below) instead of covering the bar or the next row.
+ */
+.row:has(details[open]) {
+  padding-bottom: calc(12px + var(--panel-space));
+}
+
+.top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.text {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+}
+
+.name {
+  margin-right: 8px;
+  font-weight: 600;
+}
+
+/* Inline-block: it drops to the next line whole, never splits or overlaps the stepper. */
+.of {
+  display: inline-block;
+  color: var(--muted);
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+/* The targets take a line of their own and wrap. */
+.targets {
+  display: block;
+  margin-top: 1px;
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.35;
+}
+
+.stepper {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: 4px;
+}
+
+.step,
+.save {
+  min-width: 44px;
+  height: 44px;
+  border: 1.5px solid var(--rule);
+  border-radius: 12px;
+  background: transparent;
+  color: var(--ink);
+  font-family: var(--font-text), system-ui, sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.save {
+  padding: 0 14px;
+  border-color: transparent;
+  background: var(--pink-fill);
+  color: var(--on-pink);
+  font-size: 15px;
+}
+
+/* At 0 or at the total: the same look as offline (ActionForm.module.css). */
+.step:disabled {
+  background: var(--rule);
+  color: var(--muted);
+  cursor: not-allowed;
+}
+
+/* The number: a 44px target that opens the field. */
+.value {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  height: 44px;
+  padding: 0 4px;
+  border-radius: 12px;
+  font-size: 16px;
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+  list-style: none;
+  text-decoration: underline dotted;
+  text-underline-offset: 4px;
+  cursor: pointer;
+}
+
+.value::-webkit-details-marker {
+  display: none;
+}
+
+.panel {
+  position: absolute;
+  z-index: 1;
+  right: 0;
+  bottom: 6px;
+  left: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px;
+  border: 1px solid var(--rule);
+  border-radius: 14px;
+  background: var(--ground);
+  box-shadow: 0 6px 18px rgb(0 0 0 / 0.18);
+}
+
+.field {
+  flex: 1;
+  min-width: 0;
+  height: 44px;
+  padding: 0 12px;
+  border: 1.5px solid var(--rule);
+  border-radius: 12px;
+  background: var(--ground);
+  color: var(--ink);
+  font-family: var(--font-text), system-ui, sans-serif;
+  font-size: 16px;
+}
+
+.bar {
+  position: relative;
+  height: 8px;
+  margin-top: 6px;
+  border-radius: 9px;
+  background: var(--rule);
+}
+
+.fill {
+  height: 100%;
+  border-radius: 9px;
+  background: var(--pink);
+}
+
+/* A tick stands taller than the bar, so it still shows over the fill. */
+.tick {
+  position: absolute;
+  top: -3px;
+  width: 3px;
+  height: 14px;
+  margin-left: -1.5px;
+  border-radius: 2px;
+  box-shadow: 0 0 0 1px var(--ground);
+}
+
+.completion {
+  background: var(--pink-fill);
+}
+
+.trophy {
+  background: var(--teal-fill);
+}

@@ -117,6 +117,11 @@ describe("areaTextLeaks", () => {
         (r.trophies.trophies[1].requirement = "Reach District One by bike."),
       leak: "trophy tr2 names District One",
     },
+    {
+      name: "collectible set name",
+      edit: (r) => (r.collectibles.sets[0].name = "Set near Region Two"),
+      leak: "set s1 names Region Two",
+    },
   ];
 
   it.each(leaking)("flags $name", ({ edit, leak }) => {
@@ -155,6 +160,11 @@ describe("areaTextLeaks", () => {
       name: "a trophy visible once the area is",
       edit: (r: FixtureRaw) =>
         (r.trophies.trophies[3].requirement = "Reach District One."),
+    },
+    {
+      name: "a collectible set visible once the area is",
+      edit: (r: FixtureRaw) =>
+        (r.collectibles.sets[3].name = "Sets of Region Two"),
     },
   ])("allows $name", ({ edit }) => {
     const raw = fixtureRaw();
