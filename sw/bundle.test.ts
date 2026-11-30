@@ -2,6 +2,7 @@ import { build } from "esbuild";
 import vm from "node:vm";
 import { describe, expect, it } from "vitest";
 import { swBuildOptions } from "../scripts/build-sw.mjs";
+import { SW_KILLED } from "../lib/offline/kill-switch";
 
 // The worker as shipped: bundled the way `pnpm build` does, in memory.
 async function bundle(): Promise<string> {
@@ -30,7 +31,7 @@ describe("the bundled worker", () => {
     expect(await bundle()).toBe(await bundle());
   });
 
-  it("registers install, activate, fetch and message when evaluated as a worker script", async () => {
+  it("registers its events when evaluated as a worker script", async () => {
     const code = await bundle();
     const registered: string[] = [];
     const self = {
@@ -49,11 +50,11 @@ describe("the bundled worker", () => {
       Promise,
     });
     vm.runInContext(code, context);
-    expect(registered.sort()).toEqual([
-      "activate",
-      "fetch",
-      "install",
-      "message",
-    ]);
+    // A killed worker only installs, then wipes and unregisters on activate.
+    expect(registered.sort()).toEqual(
+      SW_KILLED
+        ? ["activate", "install"]
+        : ["activate", "fetch", "install", "message"],
+    );
   });
 });
