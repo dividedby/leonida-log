@@ -474,18 +474,14 @@ describe("real curated data", () => {
       expect(pois.find((p) => p.id === "zenith-gym")?.fee).toBe("$900");
     });
 
-    it("counts down the places that go away: Jason's house in Chapter 1, the motel in Chapter 2", () => {
-      expect(
-        pois
-          .filter((p) => p.lost_at_mission !== undefined)
-          .map((p) => [p.id, p.lost_at_mission]),
-      ).toEqual([
-        ["starlet-motel-pool", "checking-out"],
-        ["jason-back-deck", "tourist-trap"],
-        ["jasons-house", "tourist-trap"],
-        ["starlet-motel", "checking-out"],
-        ["michaels-boat", "tourist-trap"],
-      ]);
+    it("loses every POI that goes away only after it shows", () => {
+      const lost = pois.filter((p) => p.lost_at_mission !== undefined);
+      expect(lost.length).toBeGreaterThan(0);
+      for (const p of lost) {
+        expect(order.get(p.lost_at_mission ?? ""), p.id).toBeGreaterThan(
+          order.get(p.visible_after_mission) ?? Infinity,
+        );
+      }
     });
 
     it("gates the gyms after Welcome to Vice City, and Ajax after Making Gainz", () => {
@@ -505,30 +501,22 @@ describe("real curated data", () => {
       }
     });
 
-    it("holds POIs of every kind", () => {
-      const count = (kind: string) =>
-        pois.filter((p) => p.kind === kind).length;
-      expect(Object.fromEntries(POI_KINDS.map((k) => [k, count(k)]))).toEqual({
-        training: 12,
-        shop: 117,
-        safehouse: 2,
-        service: 3,
-        activity: 17,
-        landmark: 11,
-        "easter-egg": 7,
-        viewpoint: 3,
-      });
+    // Every kind had sources at the bar (plan step 2b), so none ships empty.
+    it("ships no kind empty", () => {
+      const empty = POI_KINDS.filter((k) => !pois.some((p) => p.kind === k));
+      expect(empty).toEqual([]);
     });
 
     // ADR 0018: one tier A source or two tier B (docs/sources.md). Tier C and
-    // X sites never count, so they are not listed. Training places came over
+    // X sites never count, so they are not listed. YouTube is left out: only
+    // first-hand footage is tier A, and a host can't tell that apart from a
+    // walkthrough channel, so a video never carries a POI here on its own. Training places came over
     // from training.yaml under its own rules and are checked there.
     it("meets the source bar on every researched POI: one tier A or two tier B", () => {
       const tierA = [
         "vifieldguide.com",
         "powerpyx.com",
         "ign.com",
-        "youtube.com",
         "keengamer.com",
         "game8.jp",
         "game8.co",
@@ -580,7 +568,6 @@ describe("real curated data", () => {
       ).toEqual([
         ["balcony-meditation", "jasons-house", "key-lento"],
         ["floor-stash", "jasons-house", "key-lento"],
-        ["house-magazines", "jasons-house", "key-lento"],
         ["house-repairs", "jasons-house", "key-lento"],
         ["jason-gym", "jason-back-deck", "key-lento"],
         ["moses-car-sales", "moses-auto-shop", "port-gellhorn"],

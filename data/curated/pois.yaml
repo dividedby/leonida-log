@@ -45,9 +45,10 @@
 #
 # Gates: few sources tie a place to a mission, so each takes the latest
 # plausible one (ADR 0008), by where it is: Key Lento shops and the rest of
-# Mariana County at Gear Up (Chapter 1's first shopping trip); Key Lento
-# discovery spots at the prologue; Kelly County at Ambulance Chaser (the Chapter
-# 2 base, as for the motel pool); Vice-Dale, Leonard and Lummox County at Welcome
+# Mariana County at Gear Up (Chapter 1's first shopping trip), and its
+# discovery spots too; Jason's house and the boat by it at Gone Fishing
+# (gta.wiki); Kelly County at Ambulance Chaser (the Chapter 2 base, as for the
+# motel pool); Vice-Dale, Leonard and Lummox County at Welcome
 # to Vice City (no chapter is set in the north before Chapter 3). Every Pay 'n'
 # Spray takes Welcome to Vice City (VI Field Guide). Sourced mission ties
 # override this and are in each `evidence` note.
@@ -1882,14 +1883,14 @@ pois:
         title: "KeenGamer: all clothing and shoe store locations"
         accessed: "2026-11-29"
   - id: jasons-house
-    name: Jason's house
+    name: Jason's stilt house
     kind: safehouse
-    visible_after_mission: prologue
+    visible_after_mission: gone-fishing
     lost_at_mission: tourist-trap
     area: key-lento
     evidence:
       basis: two-sources
-      note: "KeenGamer: the stilt house on the Key Lento marina that Brian lends Jason; it can't be bought. gta.wiki gives Gone Fishing as the unlock, but the checklist already has the house in use from the prologue (jason-gym, house-magazines), so the POI matches it. Lost at the Tourist Trap gate, as the back-deck weights are."
+      note: "KeenGamer: the stilt house on the Key Lento marina that Brian lends Jason; it can't be bought. gta.wiki gives Gone Fishing as the unlock and no source gives an earlier one, so Gone Fishing is the gate. Lost at the Tourist Trap gate, as the back-deck weights are."
     sources:
       - url: https://www.keengamer.com/articles/guides/how-to-save-in-gta-6-manual-saves-autosave-and-safehouses/
         title: "KeenGamer: saves and safehouses"
@@ -2259,12 +2260,12 @@ pois:
   - id: badger-r-and-d-tower
     name: Badger R&D Tower
     kind: landmark
-    visible_after_mission: prologue
+    visible_after_mission: gear-up
     area: key-lento
     description: A radio tower with an office at the top of its ladders.
     evidence:
       basis: two-sources
-      note: A WAiNK landmark scan in Key Lento; KeenGamer has ladders up to an office on top. No source ties it to a mission; Key Lento is open from the start, so the gate is the prologue.
+      note: A WAiNK landmark scan in Key Lento; KeenGamer has ladders up to an office on top. No source ties it to a mission, so it takes Gear Up, the Key Lento shops' gate.
     sources:
       - url: https://vifieldguide.com/collectibles/waink-locations/
         title: "VI Field Guide: WAiNK scan locations"
@@ -2414,13 +2415,13 @@ pois:
   - id: michaels-boat
     name: Michael's boat
     kind: easter-egg
-    visible_after_mission: prologue
+    visible_after_mission: gone-fishing
     lost_at_mission: tourist-trap
     area: key-lento
     description: The boat moored outside Jason's house shows a Los Santos map on its GPS.
     evidence:
       basis: explicit-source
-      note: "KeenGamer: the boat outside Jason's house in Chapter 1. It goes with the house, so it is lost at the Tourist Trap gate. No source ties it to a mission; Key Lento is open from the start, so the gate is the prologue."
+      note: "KeenGamer: the boat outside Jason's house in Chapter 1. It goes with the house, so it takes the house's gate (Gone Fishing) and is lost at the Tourist Trap gate."
     sources:
       - url: https://www.keengamer.com/articles/guides/11-biggest-gta-series-easter-eggs-in-gta-6-from-michaels-boat-to-vice-city/
         title: "KeenGamer: 11 biggest GTA series easter eggs"
