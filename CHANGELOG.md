@@ -6,6 +6,22 @@ All notable changes to this project are documented in this file. The format is b
 
 ## [Unreleased]
 
+### Added
+
+- Docs: the points of interest decision. ADR 0018 records the owner's grilling round of 2026-11-29:
+  - A POI is a place and an item is a task. An item may point at a POI with `poi` and takes its area.
+  - Service kinds (training, shop, safehouse, service, activity) and discovery kinds (landmark, easter egg, viewpoint) share one curated file, `data/curated/pois.yaml`, which takes over `training.yaml`'s places.
+  - POIs are placed by area only. ADR 0010 stands: no pins.
+  - The source bar is one tier A or two tier B. POI ids join the shared id space.
+  - POIs are gated like training entries, with a LockedRow per kind on a new Places screen at `/more/places` and no count on the Map. Area sheets gain a Places section.
+  - Discovery POIs can be marked found in a new `poi_visits` table, added by an expand-only migration 0004. Service POIs store nothing.
+  - Easter eggs get a tap-to-reveal blur that isn't stored.
+  - POIs aren't searchable in v6, and `stats[]` and `fee` are required on training POIs. Both follow from existing precedent (ADR 0016, `training.yaml`) rather than from the grilling round.
+  - ADR 0002, 0010 and 0012 point to ADR 0018. New glossary terms in `CONTEXT.md` (Point of interest, POI kind, Found, Places, Tap to reveal), and Training place is redefined as a POI kind.
+  - `docs/design.md` gains the v6 scope, the More row and the data model entries. New `docs/plans/v6.md`: docs, data, the design reference, the found mark and Places screen, then the Map sheet section and release 0.5.0.
+  - `docs/plans/v5.md` "Later" strikes the offline follow-ups that ADR 0017 made obsolete.
+  - No code or data change.
+
 ### Removed
 
 - The `/sw.js` cleanup stub (ADR 0017 update, owner ruling 2026-11-29). The iPhone, the only device that used the site, has no worker left, so `public/sw.js`, its no-store header rule in `next.config.ts` and that rule's test, the image-smoke `/sw.js` check and the ESLint ignore are gone, and the Cloudflare Access bypass app for `/sw.js` is deleted after this deploys. `deploy/README.md` keeps a short note.
