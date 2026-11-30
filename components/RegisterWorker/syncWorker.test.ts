@@ -1,4 +1,9 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
+import {
+  CACHE_PREFIX,
+  PAGES_CACHE,
+  STATIC_CACHE,
+} from "@/lib/offline/sw-types";
 import { syncWorker } from "./syncWorker";
 
 function fakeContainer(
@@ -137,4 +142,9 @@ describe("syncWorker", () => {
     expect(unregister).toHaveBeenCalledOnce();
     expect(warn).toHaveBeenCalledOnce();
   });
+});
+
+// The kill path wipes by prefix, so every cache the worker owns must carry it.
+it.each([PAGES_CACHE, STATIC_CACHE])("%s is wiped by the kill path", (name) => {
+  expect(name.startsWith(CACHE_PREFIX)).toBe(true);
 });

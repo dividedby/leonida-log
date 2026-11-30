@@ -1,6 +1,9 @@
 // Shared by the service worker logic and its tests: no Node imports here (ADR 0013).
 import type { Stamp } from "./stamp";
 
+/** Every cache this app owns starts with it; the kill path wipes by prefix. */
+export const CACHE_PREFIX = "leonida-";
+// Plain literals: deploy/image-smoke.sh greps the built sw.js for them.
 export const PAGES_CACHE = "leonida-pages-v1";
 export const STATIC_CACHE = "leonida-static-v1";
 

@@ -1,3 +1,5 @@
+import { CACHE_PREFIX } from "@/lib/offline/sw-types";
+
 export interface WorkerContainer {
   register(
     url: string,
@@ -11,10 +13,7 @@ export interface CacheStorageLike {
   delete(name: string): Promise<boolean>;
 }
 
-/** Every cache the worker creates starts with this (lib/offline/sw-types.ts). */
-const CACHE_PREFIX = "leonida-";
-
-async function settle(tasks: Promise<unknown>[]): Promise<boolean> {
+async function allFulfilled(tasks: Promise<unknown>[]): Promise<boolean> {
   const results = await Promise.allSettled(tasks);
   return results.every((result) => result.status === "fulfilled");
 }
@@ -48,7 +47,7 @@ export async function syncWorker(
     // Independent steps: a failure in one must not skip the other.
     try {
       const registrations = await container.getRegistrations();
-      ok = await settle(
+      ok = await allFulfilled(
         registrations.map((registration) => registration.unregister()),
       );
     } catch {
@@ -59,7 +58,9 @@ export async function syncWorker(
       const names = (await cacheStorage.keys()).filter((name) =>
         name.startsWith(CACHE_PREFIX),
       );
-      ok = (await settle(names.map((name) => cacheStorage.delete(name)))) && ok;
+      ok =
+        (await allFulfilled(names.map((name) => cacheStorage.delete(name)))) &&
+        ok;
     } catch {
       ok = false;
     }
