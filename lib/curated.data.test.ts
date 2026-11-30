@@ -529,14 +529,8 @@ describe("real curated data", () => {
       expect(poiTrophyNameLeaks(data)).toEqual([]);
     });
 
-    // Open finding: house-magazines (visible from the prologue) names the Zenith
-    // and Ajax gyms, which show later. Items are outside this PR's scope; once
-    // the item's how_to is reworded, this must become toEqual([]).
-    it("no item text names a POI that is hidden at the item's gate, bar one known item", () => {
-      expect(itemPoiNameLeaks(data)).toEqual([
-        "item house-magazines names poi zenith-gym",
-        "item house-magazines names poi ajax-gym",
-      ]);
+    it("no item text names a POI that is hidden at the item's gate", () => {
+      expect(itemPoiNameLeaks(data)).toEqual([]);
     });
 
     // ADR 0008: no confidence labels; the doubt lives in evidence.
