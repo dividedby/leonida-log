@@ -100,8 +100,8 @@ items:
     visible_after_mission: buck-me
     verified: true
     evidence:
-      basis: safe-bound
-      note: "Buck Me and Clean Up After Donnie are split in order: VI Field Guide and KeenGamer (2026-11-29) put Buck Me first; PowerPyx, Game8 JP and GameWith put Clean Up After Donnie first, and Game8 JP says the two run in parallel (#55). Visibility stays at the later slot, buck-me (ADR 0008 safe bound)."
+      basis: best-guess
+      note: "The BuckMe app arrives with the Buck Me mission (IGN's Buck Me walkthrough, PowerPyx's BuckMe page), so the entry shows from buck-me. Buck Me now comes before Clean Up After Donnie (owner ruling, #55); the text names neither Clean Up After Donnie nor anything later."
     how_to: "Aim for $5,000, the first Family Savings goal and the Chapter 1 cap (Rock Paper Shotgun, KeenGamer). BuckMe won't let a deposit go past the current goal: in ABTW's footage the transfer's Maximum stops at exactly the amount that reaches $5,000. Family Savings can't be withdrawn or lost, and each savings level raises how much your checking account can hold (PowerPyx)."
     location: The BuckMe app, once the account is set up.
     sources:
@@ -132,8 +132,8 @@ items:
     lost_at_mission: tourist-trap
     verified: true
     evidence:
-      basis: safe-bound
-      note: "Buck Me and Clean Up After Donnie are split in order: VI Field Guide and KeenGamer (2026-11-29) put Buck Me first; PowerPyx, Game8 JP and GameWith put Clean Up After Donnie first, and Game8 JP says the two run in parallel (#55). Visibility stays at the later slot, buck-me (ADR 0008 safe bound)."
+      basis: best-guess
+      note: "The BuckMe app arrives with the Buck Me mission (IGN's Buck Me walkthrough, PowerPyx's BuckMe page), so the entry shows from buck-me. Buck Me now comes before Clean Up After Donnie (owner ruling, #55); the text names neither Clean Up After Donnie nor anything later."
     how_to: Cash in your pockets is lost at the gate. Spend it on things you'll keep or pay it into BuckMe, and keep your pockets at $0. Shops take pocket cash only up to about $1,000 (PowerPyx) and bill BuckMe for the rest, so there's no reason to carry any.
     location: Any ATM, or the ATM Finder in the BuckMe app.
     sources:
@@ -164,8 +164,8 @@ items:
     lost_at_mission: tourist-trap
     verified: true
     evidence:
-      basis: safe-bound
-      note: "Buck Me and Clean Up After Donnie are split in order: VI Field Guide and KeenGamer (2026-11-29) put Buck Me first; PowerPyx, Game8 JP and GameWith put Clean Up After Donnie first, and Game8 JP says the two run in parallel (#55). Visibility stays at the later slot, buck-me (ADR 0008 safe bound)."
+      basis: best-guess
+      note: "The BuckMe app arrives with the Buck Me mission (IGN's Buck Me walkthrough, PowerPyx's BuckMe page), so the entry shows from buck-me. Buck Me now comes before Clean Up After Donnie (owner ruling, #55); the text names neither Clean Up After Donnie nor anything later."
     how_to: Rock Paper Shotgun and allthings.how both say your BuckMe checking balance is lost and only Family Savings carries over. Playtheory's own save agrees, with the balance gone after the chapter change and only the Family Savings money left. Spend it on things you'll keep, such as weapons. Family Savings only takes $5,000 in Chapter 1 (Rock Paper Shotgun, KeenGamer; ABTW's footage shows the deposit stopping at the goal), so spend any excess rather than parking it there.
     location: The BuckMe app.
     sources:
@@ -199,7 +199,7 @@ items:
     verified: true
     evidence:
       basis: best-guess
-      note: "Nova Gaming (eISm7aTurTY) says weapons carry over at 3:04 and warns against leaving anything in the trunk at 3:12; bought ammo, armor and explosives sit in the car's trunk (Output Lag). No source links ammo to a gate. Buck Me and Clean Up After Donnie are split in order: VI Field Guide and KeenGamer (2026-11-29) put Buck Me first; PowerPyx, Game8 JP and GameWith put Clean Up After Donnie first, and Game8 JP says the two run in parallel (#55). Visibility stays at the later slot, buck-me (ADR 0008 safe bound)."
+      note: "Nova Gaming (eISm7aTurTY) says weapons carry over at 3:04 and warns against leaving anything in the trunk at 3:12; bought ammo, armor and explosives sit in the car's trunk (Output Lag). No source links ammo to a gate. Spare cash to spend comes with the BuckMe banking, so the entry shows from buck-me, as before. Buck Me now comes before Clean Up After Donnie (owner ruling, #55); no source ties weapons to Clean Up After Donnie, and the text names neither it nor anything later."
     how_to: "Bought weapons carry through Tourist Trap, per Playtheory's own save and Output Lag, and unique variants are kept for good, so spare pocket cash is best spent on guns. Weapons you pick up off enemies aren't owned and are lost if you die or get arrested. Attachments you buy carry over too (Playtheory's own save; Jay Dunna), but they're tracked separately for each character, so Lucia's copy of a gun doesn't get Jason's mods (Nova Gaming; gameta). Don't count on ammo or bought clothes coming with you: Playtheory lost its bought clothes."
     location: Chuck's Tackle & Shot in Key Lento, or any Ammu-Nation. Bought guns can be kept in the weapon locker inside the gun store (Rock Paper Shotgun).
     sources:
@@ -606,11 +606,11 @@ items:
     category: Romance
     before_gate: tourist-trap
     visible_after_mission: gear-up
-    lost_at_mission: clean-up-after-donnie
+    lost_at_mission: buck-me
     verified: true
     evidence:
       basis: safe-bound
-      note: "VGC, GIGA and KeenGamer give the deadline; IGN says repairs can still be made afterwards. Buck Me and Clean Up After Donnie are split in order: VI Field Guide and KeenGamer (2026-11-29) put Buck Me first; PowerPyx, Game8 JP and GameWith put Clean Up After Donnie first, and Game8 JP says the two run in parallel (#55). The cutoff stays at the earlier slot, clean-up-after-donnie (ADR 0008 safe bound)."
+      note: "VGC, GIGA and KeenGamer give the deadline; IGN says repairs can still be made afterwards. Buck Me now comes before Clean Up After Donnie (owner ruling, #55). No source says in which of the pair Lucia is collected, so the cutoff takes the first mission after Coming Home, buck-me, the earliest plausible (ADR 0008); the entry still ends after Coming Home."
     how_to: Do the repairs around the house (steps, roof, railing and bedroom wall) before you collect Lucia. The relationship bonus only counts if they're done by then, and skipping them lowers her starting level.
     location: Jason's house.
     area: key-lento
@@ -695,7 +695,7 @@ items:
     verified: false
     evidence:
       basis: safe-bound
-      note: "IGN says cosmetics carry over; gameta suggests hats and glasses saved to the wardrobe stay (ambiguous wording). Playtheory's save lost bought clothes, so the loss is kept. Buck Me and Clean Up After Donnie are split in order: VI Field Guide and KeenGamer (2026-11-29) put Buck Me first; PowerPyx, Game8 JP and GameWith put Clean Up After Donnie first, and Game8 JP says the two run in parallel (#55). Visibility stays at the later slot, buck-me (ADR 0008 safe bound)."
+      note: "IGN says cosmetics carry over; gameta suggests hats and glasses saved to the wardrobe stay (ambiguous wording). Playtheory's save lost bought clothes, so the loss is kept. The loss is a chapter-end rule, so no mission in the pair matters; the entry stays with the money items at buck-me. Buck Me now comes before Clean Up After Donnie (owner ruling, #55); the text names neither it nor anything later."
     how_to: "Don't count on keeping outfits you buy in this chapter: Playtheory's own save kept a few wardrobe items but not clothes bought in Chapter 1. Tattoos and haircuts do carry over (TheGamer, KeenGamer)."
     sources:
       - url: https://playtheorymedia.com/gta-6-before-you-finish-chapter-1/

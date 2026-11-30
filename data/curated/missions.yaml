@@ -40,16 +40,17 @@
 #     gtabase's index (one shared list, no source given). Close Surveillance
 #     through Fully Catered each move up one place; dwnfall keeps headliners.
 #   - Pool Day leaves the mains (see the count paragraph below).
-#   - Chapter 1, Buck Me against Clean Up After Donnie: a departure kept as the
-#     ADR 0008 safe bound, because sources split.
-#     VI Field Guide and KeenGamer (re-read 2026-11-29; an earlier version of this
-#     header wrongly credited KeenGamer with the other order) put Buck Me first.
-#     PowerPyx, Game8 JP and GameWith put Clean Up After Donnie first, and Game8 JP
-#     says the two missions run in parallel after Coming Home and both are needed
-#     for Down to Earth. No Story Recap frame or ordered first-hand video found.
-#     Clean Up After Donnie stays first as the ADR 0008 safe bound: cutoffs anchor
-#     at the earlier mission (clean-up-after-donnie, 5 entries) and visibility at
-#     the later one (buck-me, 5 entries); each carries a safe-bound note.
+#   - Chapter 1, Buck Me before Clean Up After Donnie (KeenGamer's own order, so
+#     no departure; recorded here because the sources split). The owner ruled for
+#     it (#55, 2026-11-29), over the loop's earlier "split, keep the safe bound"
+#     ruling. For: VI Field Guide and KeenGamer (re-read 2026-11-29; an earlier
+#     version of this header wrongly credited KeenGamer with the other order).
+#     Against: PowerPyx, Game8 JP and GameWith, and Game8 JP says the two missions
+#     run in parallel after Coming Home and both are needed for Down to Earth. No
+#     Story Recap frame or ordered first-hand video found. The five cutoffs on
+#     the pair now sit at buck-me, the first mission after Coming Home (the
+#     earliest plausible, since no source says in which of the pair Lucia is
+#     collected), and the five BuckMe-app visibility values stay at buck-me.
 #   - Optional, not moved: Thrillbillies and Twist Wrist, Smash, Grab. VI Field
 #     Guide's own mission pages and KeenGamer both treat them as optional side
 #     jobs. Sources split on where Thrillbillies opens (PowerPyx: after Coffee
@@ -162,11 +163,11 @@ missions:
   - slug: coming-home
     title: Coming Home
     chapter: just-like-paradise
-  - slug: clean-up-after-donnie
-    title: Clean Up After Donnie
-    chapter: just-like-paradise
   - slug: buck-me
     title: Buck Me
+    chapter: just-like-paradise
+  - slug: clean-up-after-donnie
+    title: Clean Up After Donnie
     chapter: just-like-paradise
   - slug: down-to-earth
     title: Down to Earth
@@ -551,12 +552,12 @@ missions:
     kind: optional
     character: jason
     opens_after: coming-home
-    closes_at: clean-up-after-donnie
+    closes_at: buck-me
     note: Andy calls soon after Lucia's morning call. Collect the clothes bag at Manatee's Rest and keep it in your car before you collect Lucia.
     area: key-lento
     evidence:
       basis: safe-bound
-      note: "Buck Me and Clean Up After Donnie are split in order: VI Field Guide and KeenGamer (2026-11-29) put Buck Me first; PowerPyx, Game8 JP and GameWith put Clean Up After Donnie first, and Game8 JP says the two run in parallel (#55). The cutoff stays at the earlier slot, clean-up-after-donnie (ADR 0008 safe bound)."
+      note: "Buck Me now comes before Clean Up After Donnie (owner ruling, #55). No source says in which of the pair Lucia is collected, so the cutoff takes the first mission after Coming Home, buck-me, the earliest plausible (ADR 0008); the entry shows only while Coming Home is current."
     sources:
       - url: https://www.powerpyx.com/gta-6-100-completion-checklist-guide/
         title: "PowerPyx: GTA 6 100% completion checklist and guide"
@@ -649,12 +650,12 @@ missions:
     kind: hourglass
     character: jason
     opens_after: coming-home
-    closes_at: clean-up-after-donnie
+    closes_at: buck-me
     note: Stock up the house before you collect Lucia.
     area: key-lento
     evidence:
       basis: safe-bound
-      note: "IGN says the groceries can wait until Clear Skies; the earlier cutoff is used. Buck Me and Clean Up After Donnie are split in order: VI Field Guide and KeenGamer (2026-11-29) put Buck Me first; PowerPyx, Game8 JP and GameWith put Clean Up After Donnie first, and Game8 JP says the two run in parallel (#55). The cutoff stays at the earlier slot, clean-up-after-donnie (ADR 0008 safe bound)."
+      note: "IGN says the groceries can wait until Clear Skies; the earlier cutoff is used. Buck Me now comes before Clean Up After Donnie (owner ruling, #55). No source says in which of the pair Lucia is collected, so the cutoff takes the first mission after Coming Home, buck-me, the earliest plausible (ADR 0008); the entry shows only while Coming Home is current."
     sources:
       - url: https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/
         title: "KeenGamer: Chapter 1 missables"
@@ -677,12 +678,12 @@ missions:
     kind: hourglass
     character: jason
     opens_after: coming-home
-    closes_at: clean-up-after-donnie
+    closes_at: buck-me
     note: Pick up flowers for Lucia before you collect her.
     area: key-lento
     evidence:
       basis: safe-bound
-      note: "Buck Me and Clean Up After Donnie are split in order: VI Field Guide and KeenGamer (2026-11-29) put Buck Me first; PowerPyx, Game8 JP and GameWith put Clean Up After Donnie first, and Game8 JP says the two run in parallel (#55). The cutoff stays at the earlier slot, clean-up-after-donnie (ADR 0008 safe bound)."
+      note: "Buck Me now comes before Clean Up After Donnie (owner ruling, #55). No source says in which of the pair Lucia is collected, so the cutoff takes the first mission after Coming Home, buck-me, the earliest plausible (ADR 0008); the entry shows only while Coming Home is current."
     sources:
       - url: https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/
         title: "KeenGamer: Chapter 1 missables"
@@ -705,12 +706,12 @@ missions:
     kind: hourglass
     character: jason
     opens_after: coming-home
-    closes_at: clean-up-after-donnie
+    closes_at: buck-me
     note: A haircut before you collect Lucia. It won't appear if Jason already had one.
     area: key-lento
     evidence:
       basis: safe-bound
-      note: "One guide says it lasts longer; the earlier cutoff is used. Buck Me and Clean Up After Donnie are split in order: VI Field Guide and KeenGamer (2026-11-29) put Buck Me first; PowerPyx, Game8 JP and GameWith put Clean Up After Donnie first, and Game8 JP says the two run in parallel (#55). The cutoff stays at the earlier slot, clean-up-after-donnie (ADR 0008 safe bound)."
+      note: "One guide says it lasts longer; the earlier cutoff is used. Buck Me now comes before Clean Up After Donnie (owner ruling, #55). No source says in which of the pair Lucia is collected, so the cutoff takes the first mission after Coming Home, buck-me, the earliest plausible (ADR 0008); the entry shows only while Coming Home is current."
     sources:
       - url: https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/
         title: "KeenGamer: Chapter 1 missables"

@@ -97,13 +97,9 @@ describe("real curated data", () => {
       expect.arrayContaining([...errands, "buy-lucia-a-necklace"]),
     );
     for (const errand of errands) {
-      expect(rows("tourist-trap", "clean-up-after-donnie")).not.toContain(
-        errand,
-      );
+      expect(rows("tourist-trap", "buck-me")).not.toContain(errand);
     }
-    expect(rows("tourist-trap", "clean-up-after-donnie")).toContain(
-      "buy-lucia-a-necklace",
-    );
+    expect(rows("tourist-trap", "buck-me")).toContain("buy-lucia-a-necklace");
     expect(rows("sunset", "party-hard")).toContain("bad-driver");
   });
 
