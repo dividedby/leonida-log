@@ -244,7 +244,9 @@ describe("/search leaks nothing past the current mission", () => {
   // no sampling.
   it(
     "renders the same on the full data as on data with no hidden text, and names no hidden text, at every mission",
-    { timeout: 120_000 },
+    // The researched POIs (v6 step 2b) add their hidden names and ids to the
+    // queries, so the full run takes minutes.
+    { timeout: 480_000 },
     async () => {
       const checked = mixedChecked(real);
       const leaks: string[] = [];
