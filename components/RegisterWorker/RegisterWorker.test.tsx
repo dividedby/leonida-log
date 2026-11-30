@@ -21,8 +21,16 @@ const container = {
   ),
 };
 
+const cacheStorage = {
+  keys: vi.fn(async () => ["leonida-pages-v1", "other"]),
+  delete: vi.fn(async () => true),
+};
+
 beforeEach(() => {
   effects.length = 0;
+  cacheStorage.keys.mockClear();
+  cacheStorage.delete.mockClear();
+  vi.stubGlobal("caches", cacheStorage);
   kill.SW_KILLED = false;
   container.register.mockClear();
   container.getRegistrations.mockClear();
@@ -51,11 +59,16 @@ describe("RegisterWorker", () => {
     });
   });
 
-  it("registers nothing and clears old registrations outside production", () => {
+  it("registers nothing and clears old registrations and caches outside production", async () => {
     vi.stubEnv("NODE_ENV", "development");
     mount();
     expect(container.register).not.toHaveBeenCalled();
     expect(container.getRegistrations).toHaveBeenCalledOnce();
+    await vi.waitFor(() =>
+      expect(cacheStorage.delete).toHaveBeenCalledExactlyOnceWith(
+        "leonida-pages-v1",
+      ),
+    );
   });
 
   it("registers nothing and clears registrations when the kill flag is set", () => {
