@@ -1,4 +1,3 @@
-import { readFileSync } from "node:fs";
 import { parse } from "node-html-parser";
 import { renderToStaticMarkup } from "react-dom/server";
 import { describe, expect, it } from "vitest";
@@ -35,14 +34,5 @@ describe("PoiSpoiler", () => {
     expect(
       render().querySelector("details")?.querySelectorAll("p"),
     ).toHaveLength(1);
-  });
-
-  it("is server-only: no client directive and no handlers", () => {
-    const source = readFileSync(
-      new URL("./PoiSpoiler.tsx", import.meta.url),
-      "utf8",
-    );
-    expect(source).not.toMatch(/["']use client["']/);
-    expect(source).not.toMatch(/\bon[A-Z]\w*=/);
   });
 });

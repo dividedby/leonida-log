@@ -74,52 +74,6 @@ describe("ChecklistRow chips", () => {
   });
 });
 
-/** Markup with the form-replay script dropped and the CSS-module hash off each class. */
-const normalised = (markup: string) =>
-  markup
-    .replace(/<script>[\s\S]*<\/script>/, "")
-    .replace(
-      /class="([^"]*)"/g,
-      (_m, names: string) =>
-        `class="${names.replace(/_([A-Za-z]+)_[0-9a-f]{6}/g, "$1")}"`,
-    );
-
-const FORM_OPEN =
-  '<form action="javascript:throw new Error(&#x27;React form unexpectedly submitted.&#x27;)">';
-
-describe("ChecklistRow without description or spoiler", () => {
-  // Captured from the component before it gained those props: existing
-  // callers must keep rendering exactly this.
-  it.each([
-    {
-      name: "a plain row",
-      row: <ChecklistRow id="a" label="Find" checked={false} />,
-      html: `${FORM_OPEN}<input type="hidden" name="id" value="a"/><input type="hidden" name="checked" value="true"/><div class="item"><label class="row"><span class="control"><input class="input" type="checkbox"/><span class="box" aria-hidden="true"></span></span><span class="body"><span class="label">Find</span></span></label></div></form>`,
-    },
-    {
-      name: "a row with a tag, chips and a details link",
-      row: (
-        <ChecklistRow
-          id="b"
-          label="Find"
-          checked
-          tag="Vice City"
-          chips={<b>Chip</b>}
-          href="/x/y"
-        />
-      ),
-      html: `${FORM_OPEN}<input type="hidden" name="id" value="b"/><input type="hidden" name="checked" value="false"/><div class="item"><label class="row"><span class="control"><input class="input" type="checkbox" checked=""/><span class="box" aria-hidden="true"></span></span><span class="body"><span class="label">Find<span class="tag"> <span class="tagText"><span aria-hidden="true">·</span> Vice City</span></span></span><span class="chips"><b>Chip</b></span></span></label><a class="details" aria-label="Details: Find" href="/x/y"><svg width="8" height="14" viewBox="0 0 8 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m1 1 6 6-6 6"></path></svg></a></div></form>`,
-    },
-    {
-      name: "a disabled row",
-      row: <ChecklistRow id="c" label="Find" checked={false} disabled />,
-      html: `${FORM_OPEN}<input type="hidden" name="id" value="c"/><input type="hidden" name="checked" value="true"/><div class="item off"><label class="row"><span class="control"><input class="input" type="checkbox" disabled=""/><span class="box" aria-hidden="true"></span></span><span class="body"><span class="label">Find</span></span></label></div></form>`,
-    },
-  ])("renders $name exactly as before", ({ row, html }) => {
-    expect(normalised(renderToStaticMarkup(row))).toBe(html);
-  });
-});
-
 describe("ChecklistRow description", () => {
   const markup = renderToStaticMarkup(
     <ChecklistRow

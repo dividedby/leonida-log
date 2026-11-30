@@ -74,7 +74,7 @@ export default function Places() {
                   key={row.id}
                   name={row.name}
                   tag={row.area?.name}
-                  detail={row.detail ?? ""}
+                  detail={row.detail}
                   chips={chipNodes(row.chips)}
                 />
               ) : (
