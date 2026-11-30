@@ -169,7 +169,11 @@ export function leakQueries(data: CuratedData, current: string): string[] {
     ...data.trophies
       .filter((t) => isLater(t.visible_after_mission))
       .flatMap((t) => [t.name, ...forms(t.id)]),
-    ...hiddenPois.flatMap((p) => [p.name, p.description ?? "", ...forms(p.id)]),
+    ...hiddenPois.flatMap((p) => [
+      p.name,
+      ...(p.description ? [p.description] : []),
+      ...forms(p.id),
+    ]),
     ...data.training.challenges
       .filter((c) => isLater(c.visible_after_mission))
       .flatMap((c) => [c.title, ...forms(c.id)]),
