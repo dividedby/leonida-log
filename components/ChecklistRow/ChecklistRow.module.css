@@ -118,14 +118,24 @@
   flex: none;
 }
 
+/*
+ * The closed bar sizes to its text and the area tag follows it on the same
+ * line, wrapping as a unit only when it doesn't fit (the tag's dot and name
+ * never split). The chips take their own line.
+ */
 .spoilerBody {
+  display: flex;
   flex: 1;
+  flex-wrap: wrap;
+  gap: 4px 8px;
+  align-items: center;
   min-width: 0;
   padding: 0 0 8px;
 }
 
-.below {
-  margin-top: 4px;
+.spoilerBody .chips {
+  flex-basis: 100%;
+  margin-top: 0;
 }
 
 /* Chips keep their text on one line and wrap as a row of their own. */

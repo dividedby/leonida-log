@@ -113,7 +113,7 @@ export function ChecklistRow({
             </label>
             <div className={styles.spoilerBody}>
               {spoiler}
-              {tagNode ? <div className={styles.below}>{tagNode}</div> : null}
+              {tagNode}
               {chips ? <span className={styles.chips}>{chips}</span> : null}
             </div>
           </>

@@ -2,6 +2,11 @@
   margin: 0;
 }
 
+/* In a flex row the closed bar is as wide as its text; opened, it takes the line. */
+.spoiler[open] {
+  flex: 1 0 100%;
+}
+
 /* The bar: rule colour, 44px at least, no default disclosure marker. */
 .bar {
   display: flex;
