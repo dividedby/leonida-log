@@ -5,8 +5,7 @@
 #
 # It runs the image the way compose.yaml does (non-root uid, read-only root, no capabilities, tmpfs for /tmp
 # and .next/cache) against a scratch /data: migrate, start the app and wait for /api/health to report the
-# revision, check that /sw.js answers 200 as no-store JavaScript holding the cleanup stub, then load the scraper entry
-# point with --help. Nothing here touches the network beyond localhost.
+# revision, then load the scraper entry point with --help. Nothing here touches the network beyond localhost.
 set -euo pipefail
 
 [[ $# -eq 2 ]] || {
@@ -59,25 +58,6 @@ if ((i == HEALTH_TRIES)); then
   "$DOCKER" logs "$name" >&2 || true
   exit 1
 fi
-
-echo "smoke: service worker cleanup stub"
-sw_body=$(curl -fsS --max-time 5 -D "$data/sw.headers" "http://127.0.0.1:$port/sw.js") || {
-  echo "smoke: ERROR: /sw.js did not answer 200" >&2
-  exit 1
-}
-sw_headers=$(tr -d '\r' <"$data/sw.headers" | tr '[:upper:]' '[:lower:]')
-grep -q '^cache-control:.*no-store' <<<"$sw_headers" || {
-  echo "smoke: ERROR: /sw.js has no Cache-Control: no-store" >&2
-  exit 1
-}
-grep -q '^content-type:.*javascript' <<<"$sw_headers" || {
-  echo "smoke: ERROR: /sw.js is not served as JavaScript" >&2
-  exit 1
-}
-[[ $sw_body == *caches.keys* ]] || {
-  echo "smoke: ERROR: /sw.js is not the cleanup stub (no caches.keys)" >&2
-  exit 1
-}
 
 echo "smoke: scraper entry point"
 "$DOCKER" run --rm "${run_args[@]}" "$image" node node_modules/tsx/dist/cli.mjs scrapers/cli.ts --help >/dev/null

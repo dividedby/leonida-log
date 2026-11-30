@@ -14,7 +14,6 @@ const eslintConfig = defineConfig([
     "next-env.d.ts",
     "coverage/**",
     ".claude/worktrees/**",
-    "public/sw.js", // static cleanup stub (ADR 0017)
   ]),
   // Must stay last: turns off stylistic rules that conflict with Prettier.
   prettier,

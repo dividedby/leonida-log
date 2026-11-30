@@ -81,14 +81,9 @@ Done with the owner's `onboard-app.sh` (the tunnel, its connector service, the i
 
 The app has no login of its own in v1 (ADR 0005). Verifying the Access token in the app, as the marketplace app does, and an alerting health timer are follow-ups.
 
-## Service worker cleanup stub
+## Service worker
 
-The app has no offline reading and registers no service worker (ADR 0017). `public/sw.js` is a committed, hand-written stub that stays for phones that registered the short-lived offline worker (ADR 0013) and have not updated yet: the browser re-fetches `/sw.js` on navigation, and the stub deletes every `leonida-*` cache, unregisters itself and reloads open windows. It has no fetch handler, so it never serves or intercepts anything. The app serves it at `/sw.js` with `Cache-Control: no-cache, no-store, must-revalidate` (`next.config.ts`), so neither a phone nor Cloudflare's edge keeps an old copy. `image-smoke.sh` checks that it answers 200 as no-store JavaScript holding the stub.
-
-- **Access bypass for `/sw.js` only (applied; keep it).** Behind Access a signed-out update check for `/sw.js` gets a 302 to the login on another origin and fails, so a phone whose session has lapsed could not receive the stub. The Access app `leonida-log-sw-bypass` covers `gta.dvdby.cc/sw.js`; it exposes only the stub, which holds no data and no secrets. Check from outside, signed out: `curl -sI https://gta.dvdby.cc/sw.js` answers 200 and `/` still answers 302.
-- **Removing it (a later PR, the contract step).** Delete `public/sw.js`, its `/sw.js` rule in `next.config.ts` and its test, the image-smoke check and the Cloudflare bypass, when both hold: at least 30 days have passed since the stub deployed, and the owner has confirmed no phone holds a registration (DevTools, Application, Service Workers, or one reinstall from the home screen). A missing `/sw.js` answers the update check with a 404, and browsers do not reliably unregister on a 404, which is why the owner confirms first. Ship the removal in a release after one that still has the stub, so a rollback (which restores the image, not later state) always has `/sw.js`.
-  - Never redeploy a SHA older than the release that added `/sw.js`, or one that removes it: that image has no `/sw.js`, and a phone with a registered worker keeps it.
-  - Last resort, on one phone: remove the home-screen app and clear the site's data in the browser's settings.
+The app has no offline reading and serves no `/sw.js` (ADR 0017). The cleanup stub that removed the short-lived offline worker from phones was deleted on 2026-11-29, with the Cloudflare Access app `leonida-log-sw-bypass` that exempted `/sw.js` from Access. If a device still holds the old worker, remove the home-screen app and clear the site's data in the browser's settings.
 
 ## Scraper timer
 

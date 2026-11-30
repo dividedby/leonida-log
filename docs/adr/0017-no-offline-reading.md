@@ -44,3 +44,7 @@ The contract ships in a release after one that still has the stub, so a rollback
 - The app is online only. Every page reads progress directly; there is no gate stamp and no worker logic to keep in step with the gating.
 - `/sw.js` is a temporary file with a recorded exit (the contract step). Until then `deploy/README.md` documents it, and the smoke check keeps it from being dropped by accident.
 - If offline reading is ever wanted again it needs a new decision. ADR 0013 records the gating argument (a saved page must never outrun the current mission) that any such design has to meet.
+
+## Update 2026-11-29: contract step done early
+
+The owner confirmed the iPhone was the only device that used the site, that it opened the stub in Safari and in the home-screen app, and that the home-screen app was then deleted. With no other registrations to wait for, the 30-day wait was waived: `public/sw.js`, its `next.config.ts` header rule and test, the image-smoke check and the Access app `leonida-log-sw-bypass` are removed. The previous release (0.4.0) still serves the stub, so a rollback has it.

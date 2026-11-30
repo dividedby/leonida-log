@@ -39,7 +39,7 @@ Built from the [idea page](https://github.com/dividedby/ideas/tree/main/projects
 
 ## Out of scope
 
-- **Offline reading:** the app is online only. It was tried and withdrawn on 2026-11-29 (ADR 0013, ADR 0017); `/sw.js` is a static cleanup stub.
+- **Offline reading:** the app is online only. It was tried and withdrawn on 2026-11-29 (ADR 0013, ADR 0017).
 
 ## Components
 
