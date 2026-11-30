@@ -277,3 +277,60 @@ describe("collectible counts", () => {
     },
   );
 });
+
+describe("poi visits", () => {
+  const found = (repo: ReturnType<typeof setup>["repo"]) =>
+    [...repo.poiVisits()].sort();
+
+  it("starts empty", () => {
+    expect(setup().repo.poiVisits()).toEqual(new Set());
+  });
+
+  it("marks and unmarks discovery POIs", () => {
+    const { repo } = setup();
+    repo.setPoiFound("lm1", true);
+    repo.setPoiFound("ee1", true);
+    expect(found(repo)).toEqual(["ee1", "lm1"]);
+    repo.setPoiFound("lm1", false);
+    expect(found(repo)).toEqual(["ee1"]);
+  });
+
+  it("is idempotent in both directions and keeps the first found time", () => {
+    const { repo, opened } = setup();
+    repo.setPoiFound("vp1", true, new Date(1000));
+    repo.setPoiFound("vp1", true, new Date(2000));
+    expect(found(repo)).toEqual(["vp1"]);
+    const row = opened.sqlite
+      .prepare("select found_at from poi_visits where poi_id = 'vp1'")
+      .get() as { found_at: number };
+    expect(row.found_at).toBe(1000);
+    repo.setPoiFound("vp1", false);
+    repo.setPoiFound("vp1", false);
+    expect(found(repo)).toEqual([]);
+  });
+
+  it("writes a hidden POI's mark: the current mission is the caller's gate", () => {
+    const { repo } = setup();
+    repo.setPoiFound("ee1", true);
+    expect(repo.poiVisits().has("ee1")).toBe(true);
+  });
+
+  it.each([
+    "nope",
+    "p1",
+    "sh1",
+    "sf1",
+    "sv1",
+    "ac1",
+    "a",
+    "tr1",
+    "m1",
+    "s1",
+    "",
+  ])("rejects %j as not a discovery POI, marking or unmarking", (id) => {
+    const { repo } = setup();
+    expect(() => repo.setPoiFound(id, true)).toThrow(UnknownRefError);
+    expect(() => repo.setPoiFound(id, false)).toThrow(UnknownRefError);
+    expect(repo.poiVisits().size).toBe(0);
+  });
+});

@@ -8,6 +8,8 @@ import {
   gateAt as gateStoodOn,
   gateOptionals,
   isAreaVisible,
+  isPoiMarkable,
+  isPoiVisible,
   isTickable,
   isTrainingVisible,
   isTrophyVisible,
@@ -673,5 +675,72 @@ describe("pickerChapters", () => {
 
   it("throws on an unknown current mission", () => {
     expect(() => pickerChapters(data, "nope")).toThrow(/nope/);
+  });
+});
+
+describe("isPoiVisible and isPoiMarkable", () => {
+  const poi = (id: string) => {
+    const found = data.pois.find((p) => p.id === id);
+    if (!found) throw new Error(`no fixture POI ${id}`);
+    return found;
+  };
+
+  // lm1 shows from m1, vp1 from m6 (area d1, also m6), ee1 from m7
+  it.each([
+    { id: "lm1", current: "m1", expected: true },
+    { id: "vp1", current: "m5", expected: false },
+    { id: "vp1", current: "m6", expected: true },
+    { id: "ee1", current: "m6", expected: false },
+    { id: "ee1", current: "m7", expected: true },
+    // service kinds are visible by the same rule
+    { id: "sh2", current: "m4", expected: false },
+    { id: "sh2", current: "m5", expected: true },
+  ])("$id at $current is visible: $expected", ({ id, current, expected }) => {
+    expect(isPoiVisible(data, poi(id), current)).toBe(expected);
+  });
+
+  it("hides a POI whose area is hidden, though its mission is reached", () => {
+    const placed = structuredClone(data);
+    const lm1 = placed.pois.find((p) => p.id === "lm1")!;
+    lm1.area = "d1";
+    expect(isPoiVisible(placed, lm1, "m5")).toBe(false);
+    expect(isPoiVisible(placed, lm1, "m6")).toBe(true);
+  });
+
+  it("keeps a POI visible past its lost_at_mission: closed rows stay", () => {
+    // ac1 shows from m2 and is lost at m4
+    expect(isPoiVisible(data, poi("ac1"), "m3")).toBe(true);
+    expect(isPoiVisible(data, poi("ac1"), "m8")).toBe(true);
+  });
+
+  it.each([
+    { id: "lm1", current: "m1", expected: true },
+    { id: "vp1", current: "m5", expected: false },
+    { id: "vp1", current: "m6", expected: true },
+    { id: "ee1", current: "m6", expected: false },
+    { id: "ee1", current: "m7", expected: true },
+    // visible, but not a discovery kind
+    { id: "p1", current: "m8", expected: false },
+    { id: "sh1", current: "m8", expected: false },
+    { id: "sf1", current: "m8", expected: false },
+    { id: "sv1", current: "m8", expected: false },
+    { id: "ac1", current: "m8", expected: false },
+    // not POIs at all
+    { id: "a", current: "m8", expected: false },
+    { id: "o3", current: "m8", expected: false },
+    { id: "ch1", current: "m8", expected: false },
+    { id: "tr1", current: "m8", expected: false },
+    { id: "s1", current: "m8", expected: false },
+    { id: "m1", current: "m8", expected: false },
+    { id: "nope", current: "m8", expected: false },
+    { id: "", current: "m8", expected: false },
+  ])("$id is markable at $current: $expected", ({ id, current, expected }) => {
+    expect(isPoiMarkable(data, id, current)).toBe(expected);
+  });
+
+  it("never makes a POI id tickable", () => {
+    for (const p of data.pois) {
+      expect(isTickable(data, p.id, "m8"), p.id).toBe(false);
+    }
   });
 });

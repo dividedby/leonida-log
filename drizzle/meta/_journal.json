@@ -29,6 +29,13 @@
       "when": 1795991689696,
       "tag": "0003_collectible_counts",
       "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "6",
+      "when": 1796050858639,
+      "tag": "0004_poi_visits",
+      "breakpoints": true
     }
   ]
 }

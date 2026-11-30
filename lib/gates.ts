@@ -1,10 +1,11 @@
-import type {
-  Area,
-  CuratedData,
-  Gate,
-  Item,
-  OptionalMission,
-  Trophy,
+import {
+  DISCOVERY_KINDS,
+  type Area,
+  type CuratedData,
+  type Gate,
+  type Item,
+  type OptionalMission,
+  type Trophy,
 } from "./curated";
 
 /**
@@ -424,6 +425,38 @@ export function isSetCountable(
 ): boolean {
   const set = data.collectibles.find((s) => s.id === id);
   return set !== undefined && isSetVisible(data, set, current);
+}
+
+/**
+ * A point of interest shows once the user has reached its visible_after_mission
+ * and its area is visible (ADR 0018): the TrainingGate rule. Its
+ * lost_at_mission never hides it; a closed POI keeps its row.
+ */
+export function isPoiVisible(
+  data: CuratedData,
+  poi: TrainingGate,
+  current: string,
+): boolean {
+  return isTrainingVisible(data, poi, current);
+}
+
+/**
+ * Whether the user may write a found mark for POI `id` at `current`: the POI is
+ * visible and a discovery kind. A hidden, unknown, service-kind, item, mission
+ * or trophy id is not, so a forged form can't reach a POI past the current
+ * mission. POIs are never tickable: isTickable stays false for their ids.
+ */
+export function isPoiMarkable(
+  data: CuratedData,
+  id: string,
+  current: string,
+): boolean {
+  const poi = data.pois.find((p) => p.id === id);
+  return (
+    poi !== undefined &&
+    (DISCOVERY_KINDS as readonly string[]).includes(poi.kind) &&
+    isPoiVisible(data, poi, current)
+  );
 }
 
 /**

@@ -146,7 +146,7 @@ const trainingFileSchema = z.strictObject({
 type RawRule = z.infer<typeof ruleSchema>;
 type RawChallenge = z.infer<typeof challengeSchema>;
 
-/** Kinds of POI (ADR 0018), in the order the Places screen lists them. */
+/** Kinds of POI (ADR 0018). Not the Places screen's order: that is `PLACES_KIND_ORDER`. */
 export const POI_KINDS = [
   "training",
   "shop",
@@ -159,6 +159,17 @@ export const POI_KINDS = [
 ] as const;
 /** The kinds a player marks found; the rest are services. */
 export const DISCOVERY_KINDS = ["landmark", "easter-egg", "viewpoint"] as const;
+/** The Places screen's sections in order: discovery kinds first (docs/design.md "Places (v6)"). */
+export const PLACES_KIND_ORDER = [
+  "landmark",
+  "easter-egg",
+  "viewpoint",
+  "training",
+  "shop",
+  "safehouse",
+  "service",
+  "activity",
+] as const satisfies readonly (typeof POI_KINDS)[number][];
 /** Shops carry one of these and no other kind may (ADR 0018). */
 export const SHOP_SUBTYPES = [
   "clothing",
