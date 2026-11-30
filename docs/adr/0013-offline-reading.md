@@ -1,7 +1,7 @@
 # 13. Read-only offline reading from a service worker
 
 Date: 2026-11-29
-Status: Accepted. Amends [ADR 0001](0001-phone-first-pwa.md) and supersedes a line of [ADR 0010](0010-map-by-area.md): see Amends.
+Status: Superseded 2026-11-29 by [ADR 0017](0017-no-offline-reading.md); withdrawn, never released in a tagged version. Accepted 2026-11-29 and amended [ADR 0001](0001-phone-first-pwa.md) and a line of [ADR 0010](0010-map-by-area.md); those amendments are reverted.
 
 ## Context
 

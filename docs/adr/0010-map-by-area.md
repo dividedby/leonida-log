@@ -1,7 +1,7 @@
 # 10. Map by area on a self-drawn schematic
 
 Date: 2026-11-27
-Status: Accepted. Partly superseded by [ADR 0011](0011-counties-and-districts.md): counties, districts and the detailed schematic. The "Online only" bullet is superseded 2026-11-29 by [ADR 0013](0013-offline-reading.md): opened pages can be read offline.
+Status: Accepted. Partly superseded by [ADR 0011](0011-counties-and-districts.md): counties, districts and the detailed schematic.
 
 ## Context
 
@@ -23,7 +23,7 @@ v2 adds the Map tab (docs/design.md listed it as out of v1). The repo bans Rocks
 - **Area sheet:** tapping a region opens `/map/[area]`, server-rendered: the area's rows as ChecklistRows (tickable, countdown and "Soon lost" chips, detail chevron). Unticked closed rows are left out; a ticked closed row stays so it can be unticked, as on the checklist.
 - **Cross-links:** a ChecklistRow with an area shows a muted area tag (on `/checklist` and Home's Up next alike), and detail pages show "Area: {name}" linking to that area on the map.
 - **TabBar:** five tabs: Story, Checklist, Map, Stats, More.
-- **Online only,** like v1 (ADR 0001). No service worker; offline stays a separate later decision.
+- **Online only,** like v1 (ADR 0001). No service worker. Offline reading was tried and withdrawn (ADR 0013, ADR 0017); this stands.
 - **Order of work:** the Map screen, area sheet, five-tab TabBar and row tag are mocked in the design reference and picked by the owner before any UI build. Regions and the schema land first; entries get areas as research finds them; the Map ships once Tourist Trap's entries are placed.
 
 ## Consequences

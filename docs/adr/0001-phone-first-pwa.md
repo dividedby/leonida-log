@@ -1,7 +1,7 @@
 # 1. Phone-first PWA in Next.js
 
 Date: 2026-11-25
-Status: Accepted. Amended 2026-11-29 by [ADR 0013](0013-offline-reading.md): read-only offline reading replaces "No offline mode in v1".
+Status: Accepted.
 
 ## Context
 
@@ -14,5 +14,5 @@ Build a web app with Next.js (App Router) and TypeScript, server components by d
 ## Consequences
 
 - One codebase, no app-store review, deploys through CD.
-- No offline mode in v1: the app needs the server for progress writes. (Replaced 2026-11-29 by [ADR 0013](0013-offline-reading.md): pages the user has opened can be read offline, read-only; every write still needs the server.)
+- No offline mode in v1: the app needs the server for progress writes. Read-only offline reading was tried and withdrawn on 2026-11-29 ([ADR 0013](0013-offline-reading.md), [ADR 0017](0017-no-offline-reading.md)); this line stands.
 - Push notifications would need web push later; v1 has none (ADR 0006).
