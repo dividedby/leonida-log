@@ -12,7 +12,7 @@ All notable changes to this project are documented in this file. The format is b
 
 ### Fixed
 
-- TabBar: with zoomed text, the "Checklist" label no longer gets cut off. Tabs still share the width equally, but none gets narrower than its label, so the short labels give up the room Checklist needs. At a 250px viewport (about 150% zoom on a 375px phone) every label shows in full, and the 375px layout is unchanged.
+- TabBar: with zoomed text, the "Checklist" label no longer gets cut off. Tabs still share the width equally, but none gets narrower than its label, so the short labels give up the room Checklist needs. At a 250px viewport (about 150% zoom on a 375px phone) every label shows in full, and the 375px layout is unchanged. Past about 200% zoom, when the five labels no longer fit, they get an ellipsis instead of the bar overflowing the page (a container query on the bar).
 
 ## [0.4.0] - 2026-11-29
 

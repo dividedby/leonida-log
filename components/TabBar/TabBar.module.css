@@ -32,9 +32,10 @@
   white-space: nowrap;
 }
 
-/* Narrower than the five labels side by side (172px of content, past 200% zoom
-   on a 375px phone): let tabs shrink again so labels ellipsise instead of the
-   bar overflowing the page. */
+/* Narrower than the five labels side by side (172px of content: their measured
+   widths at 12px with Checklist bold; past 200% zoom on a 375px phone): let tabs
+   shrink again so labels ellipsise instead of the bar overflowing the page.
+   Re-measure if a label or the font size changes. */
 @container (max-width: 172px) {
   .tab,
   .active {
