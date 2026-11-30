@@ -4,10 +4,15 @@ import {
   PLACES_KIND_ORDER,
   type CuratedData,
   type Poi,
+  type PoiKind,
 } from "./curated";
 import { loadCurated } from "./curated-load";
-import { isPoiMarkable, isPoiVisible, isTickable } from "./gates";
-import { parsePoiFoundInput, placesFoundLabel, placesView } from "./places";
+import {
+  parsePoiFoundInput,
+  placesFoundLabel,
+  placesView,
+  type PlacesView,
+} from "./places";
 import { fixtureData } from "./test-fixtures/curated";
 import { bannedAt } from "./test-fixtures/hidden";
 
@@ -291,6 +296,64 @@ const datasets: [string, CuratedData][] = [
   ["real data", real],
 ];
 
+/**
+ * What a view names that the gates hide at `mission`: hidden POIs' names,
+ * descriptions and ids, hidden areas and later missions. Empty when clean.
+ */
+function leaksIn(
+  data: CuratedData,
+  mission: string,
+  view: PlacesView,
+): string[] {
+  const at = orders(data).get(mission)!;
+  const order = orders(data);
+  const hidden = data.pois.filter((p) => !showsAt(data, p, at));
+  const visible = data.pois.filter((p) => showsAt(data, p, at));
+  // The only mission a LockedRow may name is its unlock title.
+  const json = JSON.stringify({
+    ...view,
+    sections: view.sections.map((s) => ({ ...s, locked: null })),
+  });
+  // Text the gates allow, from the data and not read back from the view:
+  // hidden text that repeats an allowed name is no leak.
+  const shownText = [
+    ...visible.flatMap((p) => [
+      p.name,
+      p.description ?? "",
+      p.fee ?? "",
+      ...(p.stats ?? []),
+    ]),
+    ...data.areas
+      .filter((a) => order.get(a.visible_after_mission)! <= at)
+      .map((a) => a.name),
+    "Easter egg",
+    "Clothing",
+    "Weapons",
+    "Vehicle mods",
+    "Other",
+  ].filter((t) => t !== "");
+  const hiddenIds = new Set(hidden.map((p) => p.id));
+  const leaks: string[] = [];
+  for (const [kind, text] of bannedAt(data, mission)) {
+    // slugs are checked quoted below: one can sit inside another
+    if (hiddenIds.has(text)) continue;
+    if (shownText.some((s) => s.includes(text))) continue;
+    if (json.includes(text)) leaks.push(`${kind} ${text}`);
+  }
+  for (const p of hidden) {
+    if (json.includes(`"${p.id}"`)) leaks.push(`id ${p.id}`);
+  }
+  for (const a of data.areas.filter(
+    (a) => order.get(a.visible_after_mission)! > at,
+  )) {
+    if (json.includes(`"${a.slug}"`)) leaks.push(`area ${a.slug}`);
+  }
+  for (const m of data.missions.filter((m) => m.order > at)) {
+    if (json.includes(`"${m.slug}"`)) leaks.push(`mission ${m.slug}`);
+  }
+  return leaks;
+}
+
 describe("placesView properties", { timeout: 120_000 }, () => {
   it("has POIs hidden at the first mission and shown at the last in both data sets", () => {
     // all-visible or all-hidden data would prove nothing on its own
@@ -493,64 +556,46 @@ describe("placesView properties", { timeout: 120_000 }, () => {
     "names no hidden POI, hidden area or later mission, with a mark on every POI, every mission (%s)",
     (_name, data) => {
       const every = regimes(data)[1][1];
-      const order = orders(data);
       for (const mission of data.missions) {
-        const hidden = data.pois.filter(
-          (p) => !showsAt(data, p, mission.order),
-        );
-        const visible = data.pois.filter((p) =>
-          showsAt(data, p, mission.order),
-        );
         const view = placesView(data, mission.slug, every);
-        // The only mission a LockedRow may name is its unlock title.
-        const json = JSON.stringify({
+        expect(leaksIn(data, mission.slug, view), mission.slug).toEqual([]);
+      }
+    },
+  );
+
+  // Canary: the leak check must fail on a view with hidden text in it, or the
+  // test above is vacuous.
+  it.each(datasets)(
+    "the leak check catches a hidden POI's name, id, area or later mission put into a view (%s)",
+    (_name, data) => {
+      const first = data.missions[0];
+      const hidden = data.pois.find((p) => !showsAt(data, p, first.order))!;
+      const hiddenArea = data.areas.find(
+        (a) => orders(data).get(a.visible_after_mission)! > first.order,
+      );
+      const later = data.missions.find((m) => m.order > first.order)!;
+      const view = placesView(data, first.slug, new Set());
+      expect(leaksIn(data, first.slug, view)).toEqual([]);
+      for (const injected of [
+        hidden.name,
+        hidden.id,
+        ...(hiddenArea ? [hiddenArea.name] : []),
+        later.title,
+      ]) {
+        const leaky: PlacesView = {
           ...view,
-          sections: view.sections.map((s) => ({ ...s, locked: null })),
-        });
-        // Text the gates allow, from the data and not read back from the view:
-        // hidden text that repeats an allowed name is no leak.
-        const shownText = [
-          ...visible.flatMap((p) => [
-            p.name,
-            p.description ?? "",
-            p.fee ?? "",
-            ...(p.stats ?? []),
-          ]),
-          ...data.areas
-            .filter((a) => order.get(a.visible_after_mission)! <= mission.order)
-            .map((a) => a.name),
-          "Easter egg",
-          "Clothing",
-          "Weapons",
-          "Vehicle mods",
-          "Other",
-        ].filter((t) => t !== "");
-        const hiddenIds = new Set(hidden.map((p) => p.id));
-        for (const [kind, text] of bannedAt(data, mission.slug)) {
-          // slugs are checked quoted below: one can sit inside another
-          if (hiddenIds.has(text)) continue;
-          if (shownText.some((s) => s.includes(text))) continue;
-          expect(json, `${mission.slug} leaks ${kind} ${text}`).not.toContain(
-            text,
-          );
-        }
-        for (const p of hidden) {
-          expect(json, `${mission.slug} leaks id ${p.id}`).not.toContain(
-            `"${p.id}"`,
-          );
-        }
-        for (const a of data.areas.filter(
-          (a) => order.get(a.visible_after_mission)! > mission.order,
-        )) {
-          expect(json, `${mission.slug} leaks area ${a.slug}`).not.toContain(
-            `"${a.slug}"`,
-          );
-        }
-        for (const m of data.missions.filter((m) => m.order > mission.order)) {
-          expect(json, `${mission.slug} leaks ${m.slug}`).not.toContain(
-            `"${m.slug}"`,
-          );
-        }
+          sections: [
+            ...view.sections,
+            {
+              kind: injected as PoiKind,
+              title: injected,
+              rows: [],
+              visible: 0,
+              locked: null,
+            },
+          ],
+        };
+        expect(leaksIn(data, first.slug, leaky), injected).not.toEqual([]);
       }
     },
   );
@@ -594,39 +639,6 @@ describe("placesView properties", { timeout: 120_000 }, () => {
             placesView(redacted, mission.slug, flipped),
             `${mission.slug} ${regime}`,
           ).toEqual(placesView(data, mission.slug, visits));
-        }
-      }
-    },
-  );
-
-  it.each(datasets)(
-    "lets a mark be written iff the POI is a visible discovery POI, and never an item, trophy or unknown id (%s)",
-    (_name, data) => {
-      const others = [
-        ...data.items.map((i) => i.id),
-        ...data.optionalMissions.map((o) => o.slug),
-        ...data.trophies.map((t) => t.id),
-        ...data.training.challenges.map((c) => c.id),
-        ...data.collectibles.map((s) => s.id),
-        ...data.missions.map((m) => m.slug),
-        "orphan-poi",
-        "",
-      ];
-      for (const mission of data.missions) {
-        for (const p of data.pois) {
-          const where = `${mission.slug} ${p.id}`;
-          const shows = showsAt(data, p, mission.order);
-          expect(isPoiVisible(data, p, mission.slug), where).toBe(shows);
-          expect(isPoiMarkable(data, p.id, mission.slug), where).toBe(
-            shows && isDiscovery(p),
-          );
-          expect(isTickable(data, p.id, mission.slug), where).toBe(false);
-        }
-        for (const id of others) {
-          expect(
-            isPoiMarkable(data, id, mission.slug),
-            `${mission.slug} ${id}`,
-          ).toBe(false);
         }
       }
     },

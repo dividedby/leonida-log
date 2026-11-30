@@ -24,11 +24,13 @@ import {
   trainingLocked,
   trophiesLocked,
 } from "./gates";
-import { parseCurated } from "./curated";
+import { DISCOVERY_KINDS, parseCurated } from "./curated";
+import { loadCurated } from "./curated-load";
 import { fixtureData, fixtureRaw } from "./test-fixtures/curated";
 import { treeData } from "./test-fixtures/tree";
 
 const data = fixtureData();
+const realData = loadCurated();
 
 function itemById(id: string) {
   const found = data.items.find((i) => i.id === id);
@@ -685,20 +687,6 @@ describe("isPoiVisible and isPoiMarkable", () => {
     return found;
   };
 
-  // lm1 shows from m1, vp1 from m6 (area d1, also m6), ee1 from m7
-  it.each([
-    { id: "lm1", current: "m1", expected: true },
-    { id: "vp1", current: "m5", expected: false },
-    { id: "vp1", current: "m6", expected: true },
-    { id: "ee1", current: "m6", expected: false },
-    { id: "ee1", current: "m7", expected: true },
-    // service kinds are visible by the same rule
-    { id: "sh2", current: "m4", expected: false },
-    { id: "sh2", current: "m5", expected: true },
-  ])("$id at $current is visible: $expected", ({ id, current, expected }) => {
-    expect(isPoiVisible(data, poi(id), current)).toBe(expected);
-  });
-
   it("hides a POI whose area is hidden, though its mission is reached", () => {
     const placed = structuredClone(data);
     const lm1 = placed.pois.find((p) => p.id === "lm1")!;
@@ -714,33 +702,48 @@ describe("isPoiVisible and isPoiMarkable", () => {
   });
 
   it.each([
-    { id: "lm1", current: "m1", expected: true },
-    { id: "vp1", current: "m5", expected: false },
-    { id: "vp1", current: "m6", expected: true },
-    { id: "ee1", current: "m6", expected: false },
-    { id: "ee1", current: "m7", expected: true },
-    // visible, but not a discovery kind
-    { id: "p1", current: "m8", expected: false },
-    { id: "sh1", current: "m8", expected: false },
-    { id: "sf1", current: "m8", expected: false },
-    { id: "sv1", current: "m8", expected: false },
-    { id: "ac1", current: "m8", expected: false },
-    // not POIs at all
-    { id: "a", current: "m8", expected: false },
-    { id: "o3", current: "m8", expected: false },
-    { id: "ch1", current: "m8", expected: false },
-    { id: "tr1", current: "m8", expected: false },
-    { id: "s1", current: "m8", expected: false },
-    { id: "m1", current: "m8", expected: false },
-    { id: "nope", current: "m8", expected: false },
-    { id: "", current: "m8", expected: false },
-  ])("$id is markable at $current: $expected", ({ id, current, expected }) => {
-    expect(isPoiMarkable(data, id, current)).toBe(expected);
-  });
-
-  it("never makes a POI id tickable", () => {
-    for (const p of data.pois) {
-      expect(isTickable(data, p.id, "m8"), p.id).toBe(false);
-    }
-  });
+    ["fixture", data],
+    ["real data", realData],
+  ])(
+    "lets a mark be written iff the POI is a visible discovery POI, and never an item, trophy or unknown id, every mission (%s)",
+    (_name, d) => {
+      const order = new Map(d.missions.map((m) => [m.slug, m.order]));
+      // Written against orders directly, not the gate it checks.
+      const shows = (p: (typeof d.pois)[number], at: number) => {
+        const area = d.areas.find((a) => a.slug === p.area);
+        return (
+          order.get(p.visible_after_mission)! <= at &&
+          area !== undefined &&
+          order.get(area.visible_after_mission)! <= at
+        );
+      };
+      const others = [
+        ...d.items.map((i) => i.id),
+        ...d.optionalMissions.map((o) => o.slug),
+        ...d.trophies.map((t) => t.id),
+        ...d.training.challenges.map((c) => c.id),
+        ...d.collectibles.map((s) => s.id),
+        ...d.missions.map((m) => m.slug),
+        "orphan-poi",
+        "",
+      ];
+      for (const mission of d.missions) {
+        for (const p of d.pois) {
+          const where = `${mission.slug} ${p.id}`;
+          const visible = shows(p, mission.order);
+          expect(isPoiVisible(d, p, mission.slug), where).toBe(visible);
+          expect(isPoiMarkable(d, p.id, mission.slug), where).toBe(
+            visible && (DISCOVERY_KINDS as readonly string[]).includes(p.kind),
+          );
+          expect(isTickable(d, p.id, mission.slug), where).toBe(false);
+        }
+        for (const id of others) {
+          expect(
+            isPoiMarkable(d, id, mission.slug),
+            `${mission.slug} ${id}`,
+          ).toBe(false);
+        }
+      }
+    },
+  );
 });
