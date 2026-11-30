@@ -8,7 +8,7 @@ Node 26 (CI and the production image).
 
 - `pnpm dev`: run the app locally
 - `pnpm build`: production build
-- `pnpm test`: Vitest
+- `pnpm test`: Vitest, capped at 2 workers locally (`maxWorkers` in `vitest.config.mts`; CI passes `--maxWorkers=4`). Don't raise the cap or run the full suite in parallel with another session; run single files (`pnpm test path/to/file.test.ts`) and let CI run the whole suite.
 - `pnpm lint`: ESLint
 - `pnpm typecheck`: `tsc --noEmit`
 - `pnpm db:generate`: write a Drizzle migration from `lib/db/schema.ts` into `drizzle/` (commit it)
