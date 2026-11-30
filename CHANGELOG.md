@@ -6,6 +6,10 @@ All notable changes to this project are documented in this file. The format is b
 
 ## [Unreleased]
 
+### Removed
+
+- The `/sw.js` cleanup stub (ADR 0017 update, owner ruling 2026-11-29). The iPhone, the only device that used the site, has no worker left, so `public/sw.js`, its no-store header rule in `next.config.ts` and that rule's test, the image-smoke `/sw.js` check and the ESLint ignore are gone, and the Cloudflare Access bypass app for `/sw.js` is deleted after this deploys. `deploy/README.md` keeps a short note.
+
 ## [0.4.0] - 2026-11-29
 
 Stats how-to, trophies, search and collectible counters. `/stats` gains How stats rise, Where to train and Fitness challenges under the stat cards. A Trophies screen under More lists the game's trophies with a detail page per trophy. A SearchField on the Map searches only what you have reached. A Collections screen under More holds one counter per collectible set. Every new screen is gated by the current mission. Offline reading was built and then dropped before this release (ADR 0017): `/sw.js` is a static cleanup stub that removes the short-lived worker from phones. Chapter 1 and the main-mission order were checked against the in-game Story Recap.
