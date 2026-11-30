@@ -6,6 +6,10 @@ All notable changes to this project are documented in this file. The format is b
 
 ## [Unreleased]
 
+## [0.4.0] - 2026-11-29
+
+Stats how-to, trophies, search and collectible counters. `/stats` gains How stats rise, Where to train and Fitness challenges under the stat cards. A Trophies screen under More lists the game's trophies with a detail page per trophy. A SearchField on the Map searches only what you have reached. A Collections screen under More holds one counter per collectible set. Every new screen is gated by the current mission. Offline reading was built and then dropped before this release (ADR 0017): `/sw.js` is a static cleanup stub that removes the short-lived worker from phones. Chapter 1 and the main-mission order were checked against the in-game Story Recap.
+
 ### Added
 
 - Docs: no offline reading (ADR 0017, superseding ADR 0013, which was never released). The owner dropped offline reading on 2026-11-29: ADR 0017 records the decision, the `/sw.js` cleanup stub and its contract conditions (at least 30 days after the stub deploys and the owner confirming no phone holds a registration). ADR 0013's Status is Superseded and the dated notes it added to ADR 0001, 0002, 0005, 0010 and 0015 are reverted. The offline terms leave `CONTEXT.md`, the Offline reading (v5) section leaves `docs/design.md` (Out of scope gains the line), `docs/plans/v5.md` is marked withdrawn, and `deploy/README.md` documents the stub.
