@@ -1,7 +1,7 @@
 # 12. Stats how-to on /stats: rules, training places and Fitness challenges
 
 Date: 2026-11-29
-Status: Accepted. Extends [ADR 0002](0002-spoiler-gating-by-current-mission.md) and [ADR 0009](0009-stats-set-by-hand.md): see Extends.
+Status: Accepted. Extends [ADR 0002](0002-spoiler-gating-by-current-mission.md) and [ADR 0009](0009-stats-set-by-hand.md): see Extends. Amended 2026-11-29 by [ADR 0018](0018-points-of-interest.md): Training places move from `training.yaml` to `pois.yaml` as `kind: training`, and Where to train is unchanged on screen.
 
 ## Context
 

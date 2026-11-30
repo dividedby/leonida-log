@@ -1,7 +1,7 @@
 # 10. Map by area on a self-drawn schematic
 
 Date: 2026-11-27
-Status: Accepted. Partly superseded by [ADR 0011](0011-counties-and-districts.md): counties, districts and the detailed schematic.
+Status: Accepted. Partly superseded by [ADR 0011](0011-counties-and-districts.md): counties, districts and the detailed schematic. Extended 2026-11-29 by [ADR 0018](0018-points-of-interest.md): area sheets list the area's visible points of interest. Points (x/y) and pins stay rejected.
 
 ## Context
 
