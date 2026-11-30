@@ -1,13 +1,11 @@
 import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
 import { Chip } from "@/components/Chip/Chip";
-import { GateStamp } from "@/components/GateStamp/GateStamp";
 import { PostcardHeader } from "@/components/PostcardHeader/PostcardHeader";
 import { TabBar } from "@/components/TabBar/TabBar";
 import { itemDetail } from "@/lib/checklist";
 import { chipsFor } from "@/lib/home";
-import { getCurated } from "@/lib/server/data";
-import { requestProgress } from "@/lib/server/request";
+import { getCurated, getRepository } from "@/lib/server/data";
 import styles from "./page.module.css";
 
 // Reads the database per request; build has no DATABASE_PATH.
@@ -31,7 +29,7 @@ export default async function ItemDetail({
   params: Promise<{ id: string }>;
 }) {
   const { id } = await params;
-  const { currentMission } = requestProgress();
+  const { currentMission } = getRepository().getProgress();
   if (currentMission === null) redirect("/onboarding");
 
   const detail = itemDetail(getCurated(), id, currentMission);
@@ -43,7 +41,6 @@ export default async function ItemDetail({
 
   return (
     <div className={styles.frame}>
-      <GateStamp />
       <PostcardHeader
         eyebrow={detail.kind === "item" ? detail.category : "Optional mission"}
         title={detail.title}

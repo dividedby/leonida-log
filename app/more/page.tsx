@@ -1,14 +1,11 @@
 import Link from "next/link";
 import { redirect } from "next/navigation";
-import { ActionForm } from "@/components/ActionForm/ActionForm";
-import { GateStamp } from "@/components/GateStamp/GateStamp";
 import { NavRow } from "@/components/NavRow/NavRow";
 import { PostcardHeader } from "@/components/PostcardHeader/PostcardHeader";
 import { TabBar } from "@/components/TabBar/TabBar";
 import { collectionsView, setsAt100Label } from "@/lib/collections";
 import { moreView } from "@/lib/more";
 import { getCurated, getRepository } from "@/lib/server/data";
-import { requestProgress } from "@/lib/server/request";
 import { setTheme } from "./actions";
 import styles from "./page.module.css";
 
@@ -16,7 +13,7 @@ import styles from "./page.module.css";
 export const dynamic = "force-dynamic";
 
 export default function More() {
-  const { currentMission, theme } = requestProgress();
+  const { currentMission, theme } = getRepository().getProgress();
   if (currentMission === null) redirect("/onboarding");
 
   const curated = getCurated();
@@ -30,7 +27,6 @@ export default function More() {
 
   return (
     <div className={styles.frame}>
-      <GateStamp />
       <PostcardHeader title="More" />
       <main className={styles.main}>
         <section aria-labelledby="story-heading">
@@ -64,7 +60,7 @@ export default function More() {
           <h2 id="settings-heading" className={styles.heading}>
             Settings
           </h2>
-          <ActionForm action={setTheme} className={styles.theme}>
+          <form action={setTheme} className={styles.theme}>
             <span id="theme-label" className={styles.themeLabel}>
               Theme
             </span>
@@ -90,7 +86,7 @@ export default function More() {
                 </button>
               ))}
             </div>
-          </ActionForm>
+          </form>
           <p className={styles.muted}>{view.spoilers}</p>
         </section>
       </main>

@@ -2,7 +2,6 @@ import { parse } from "node-html-parser";
 import type { HTMLElement } from "node-html-parser";
 import { renderToStaticMarkup } from "react-dom/server";
 import { describe, expect, it } from "vitest";
-import { OfflinePreview } from "@/lib/offline/store";
 import { ChecklistRow } from "./ChecklistRow";
 
 const render = (tag?: string) =>
@@ -72,37 +71,5 @@ describe("ChecklistRow chips", () => {
     expect(markup.indexOf("Closes in 3 missions")).toBeLessThan(
       markup.indexOf("</label>"),
     );
-  });
-});
-
-describe("ChecklistRow offline", () => {
-  const html = (offline: boolean) =>
-    renderToStaticMarkup(
-      <OfflinePreview offline={offline}>
-        <ChecklistRow
-          id="a"
-          label="Find the thing"
-          checked={false}
-          tag="Vice City"
-          href="/checklist/a"
-        />
-      </OfflinePreview>,
-    );
-  const box = (offline: boolean) =>
-    parse(html(offline)).querySelector('input[type="checkbox"]');
-
-  it.each([
-    [true, true],
-    [false, false],
-  ])("offline=%s: checkbox disabled=%s", (offline, disabled) => {
-    expect(box(offline)?.hasAttribute("disabled")).toBe(disabled);
-  });
-
-  it("keeps the row text and the details link", () => {
-    const root = parse(html(true));
-    expect(root.querySelector("label")?.text).toBe(
-      parse(html(false)).querySelector("label")?.text,
-    );
-    expect(root.querySelector("a")?.getAttribute("href")).toBe("/checklist/a");
   });
 });

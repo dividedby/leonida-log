@@ -1,7 +1,6 @@
 import { parse } from "node-html-parser";
 import { renderToStaticMarkup } from "react-dom/server";
 import { describe, expect, it } from "vitest";
-import { OfflinePreview } from "@/lib/offline/store";
 import { TrophyRow } from "./TrophyRow";
 
 const render = (props: Partial<Parameters<typeof TrophyRow>[0]> = {}) =>
@@ -64,37 +63,5 @@ describe("TrophyRow", () => {
       "Details: Don't Touch My Deck",
     );
     expect(root.querySelector("label")?.querySelector("a")).toBeNull();
-  });
-});
-
-describe("TrophyRow offline", () => {
-  const row = (offline: boolean) =>
-    parse(
-      renderToStaticMarkup(
-        <OfflinePreview offline={offline}>
-          <TrophyRow
-            id="dont-touch-my-deck"
-            name="Don't Touch My Deck"
-            grade="Silver"
-            requirement="Complete the card sets."
-            checked={false}
-            linked={{ done: 1, total: 2 }}
-            href="/more/trophies/dont-touch-my-deck"
-          />
-        </OfflinePreview>,
-      ),
-    );
-
-  it("disables the checkbox, keeps the text and the details link", () => {
-    const root = row(true);
-    expect(
-      root.querySelector('input[type="checkbox"]')?.hasAttribute("disabled"),
-    ).toBe(true);
-    expect(root.querySelector("label")?.text).toBe(
-      row(false).querySelector("label")?.text,
-    );
-    expect(root.querySelector("a")?.getAttribute("href")).toBe(
-      "/more/trophies/dont-touch-my-deck",
-    );
   });
 });

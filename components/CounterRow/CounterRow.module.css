@@ -81,7 +81,7 @@
   font-size: 15px;
 }
 
-/* At 0 or at the total: the same look as offline (ActionForm.module.css). */
+/* At 0 or at the total: rule fill with muted text, 4.5:1 (branding.md, Contrast). */
 .step:disabled {
   background: var(--rule);
   color: var(--muted);

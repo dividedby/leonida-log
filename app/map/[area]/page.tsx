@@ -2,13 +2,11 @@ import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
 import { CategoryHeader } from "@/components/CategoryHeader/CategoryHeader";
 import { DistrictMap } from "@/components/Schematic/DistrictMap";
-import { GateStamp } from "@/components/GateStamp/GateStamp";
 import { NavRow } from "@/components/NavRow/NavRow";
 import { PostcardHeader } from "@/components/PostcardHeader/PostcardHeader";
 import { TabBar } from "@/components/TabBar/TabBar";
 import { areaSheet, type SheetLink } from "@/lib/map";
 import { getCurated, getRepository } from "@/lib/server/data";
-import { requestProgress } from "@/lib/server/request";
 import { SectionRows } from "../../SectionRows";
 import styles from "../page.module.css";
 
@@ -40,7 +38,7 @@ export default async function AreaScreen({
 }) {
   const { area } = await params;
   const repo = getRepository();
-  const { currentMission } = requestProgress();
+  const { currentMission } = repo.getProgress();
   if (currentMission === null) redirect("/onboarding");
 
   const sheet = areaSheet(
@@ -53,7 +51,6 @@ export default async function AreaScreen({
 
   return (
     <div className={styles.frame}>
-      <GateStamp />
       <PostcardHeader
         eyebrow={sheet.parent ? `Map · ${sheet.parent}` : "Map"}
         title={sheet.header.name}

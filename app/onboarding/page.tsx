@@ -1,11 +1,8 @@
 import Link from "next/link";
-import { ActionForm } from "@/components/ActionForm/ActionForm";
-import { GateStamp } from "@/components/GateStamp/GateStamp";
 import { PostcardHeader } from "@/components/PostcardHeader/PostcardHeader";
 import { PrimaryButton } from "@/components/PrimaryButton/PrimaryButton";
 import { pickerView } from "@/lib/picker";
-import { getCurated } from "@/lib/server/data";
-import { requestProgress } from "@/lib/server/request";
+import { getCurated, getRepository } from "@/lib/server/data";
 import { saveStoryPosition } from "./actions";
 import styles from "./page.module.css";
 
@@ -31,7 +28,7 @@ export default async function Onboarding({
   searchParams: Promise<Record<string, string | string[] | undefined>>;
 }) {
   const params = await searchParams;
-  const { currentMission } = requestProgress();
+  const { currentMission } = getRepository().getProgress();
   const view = pickerView(getCurated(), currentMission, {
     chapter: numberParam(params.chapter),
     mission: numberParam(params.mission),
@@ -39,7 +36,6 @@ export default async function Onboarding({
 
   return (
     <div className={styles.frame}>
-      <GateStamp />
       {view.step === "chapter" ? (
         <>
           <PostcardHeader
@@ -80,7 +76,7 @@ export default async function Onboarding({
               {view.missions.map((mission) => (
                 <li key={mission.order}>
                   {mission.selected && view.selected ? (
-                    <ActionForm
+                    <form
                       className={styles.selected}
                       action={saveStoryPosition}
                     >
@@ -98,7 +94,7 @@ export default async function Onboarding({
                       <PrimaryButton type="submit">
                         I&apos;m on this mission
                       </PrimaryButton>
-                    </ActionForm>
+                    </form>
                   ) : (
                     <Link
                       className={styles.row}

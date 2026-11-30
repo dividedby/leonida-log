@@ -1,13 +1,11 @@
 import { redirect } from "next/navigation";
 import { CategoryHeader } from "@/components/CategoryHeader/CategoryHeader";
 import { CounterRow } from "@/components/CounterRow/CounterRow";
-import { GateStamp } from "@/components/GateStamp/GateStamp";
 import { LockedRow } from "@/components/LockedRow/LockedRow";
 import { PostcardHeader } from "@/components/PostcardHeader/PostcardHeader";
 import { TabBar } from "@/components/TabBar/TabBar";
 import { collectionsView, setsAt100Label } from "@/lib/collections";
 import { getCurated, getRepository } from "@/lib/server/data";
-import { requestProgress } from "@/lib/server/request";
 import { setCollectibleCount } from "./actions";
 import styles from "./page.module.css";
 
@@ -22,7 +20,7 @@ export const dynamic = "force-dynamic";
  */
 export default function Collections() {
   const repo = getRepository();
-  const { currentMission } = requestProgress();
+  const { currentMission } = repo.getProgress();
   if (currentMission === null) redirect("/onboarding");
 
   const { header, groups } = collectionsView(
@@ -33,7 +31,6 @@ export default function Collections() {
 
   return (
     <div className={styles.frame}>
-      <GateStamp />
       <PostcardHeader
         eyebrow="More"
         title="Collections"

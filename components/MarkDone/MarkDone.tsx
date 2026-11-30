@@ -1,6 +1,5 @@
 import Link from "next/link";
 import type { DoneControl, DonePage } from "@/lib/done";
-import { ActionForm } from "../ActionForm/ActionForm";
 import { PrimaryButton } from "../PrimaryButton/PrimaryButton";
 import styles from "./MarkDone.module.css";
 
@@ -29,10 +28,10 @@ export function MarkDone({
     );
   }
   return (
-    <ActionForm action={action}>
+    <form action={action}>
       <input type="hidden" name="from" value={control.from} />
       <input type="hidden" name="return" value={returnTo} />
       <PrimaryButton type="submit">Mark mission done</PrimaryButton>
-    </ActionForm>
+    </form>
   );
 }
