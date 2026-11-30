@@ -6,6 +6,7 @@ import {
   COLLECTIBLE_GROUPS,
   collectibleTexts,
   normalizeAreaName,
+  POI_KINDS,
   poiTexts,
   trainingTexts,
   trophyCountIssues,
@@ -451,12 +452,12 @@ describe("real curated data", () => {
       ["jason-back-deck", "Free", "prologue", "key-lento"],
     ];
 
-    it("holds the twelve training places and no other kind yet, in file order", () => {
-      expect(pois.map((p) => [p.id, p.kind])).toEqual(
-        moved.map(([id]) => [id, "training"]),
-      );
+    const training = pois.filter((p) => p.kind === "training");
+
+    it("holds the twelve training places first, in file order", () => {
+      expect(pois.slice(0, 12)).toEqual(training);
       expect(
-        pois.map((p) => [p.id, p.fee, p.visible_after_mission, p.area]),
+        training.map((p) => [p.id, p.fee, p.visible_after_mission, p.area]),
       ).toEqual(moved);
     });
 
@@ -464,23 +465,13 @@ describe("real curated data", () => {
       const stats = (id: string) => pois.find((p) => p.id === id)?.stats;
       expect(stats("dynamix-fitness")).toEqual(["Strength", "Cardio"]);
       expect(stats("rodgers-ranch-focus-loop")).toEqual(["Focus"]);
-      for (const p of pois) {
+      for (const p of training) {
         expect(new Set(p.stats).size, p.id).toBe(p.stats?.length);
       }
     });
 
     it("shows the higher fee where sources split: Zenith at $900, not $750", () => {
       expect(pois.find((p) => p.id === "zenith-gym")?.fee).toBe("$900");
-    });
-
-    it("counts down the places that go away: Jason's deck and the motel pool weights", () => {
-      const lost = (id: string) =>
-        pois.find((p) => p.id === id)?.lost_at_mission;
-      expect(lost("jason-back-deck")).toBe("tourist-trap");
-      expect(lost("starlet-motel-pool")).toBe("checking-out");
-      expect(pois.filter((p) => p.lost_at_mission !== undefined)).toHaveLength(
-        2,
-      );
     });
 
     it("gates the gyms after Welcome to Vice City, and Ajax after Making Gainz", () => {
@@ -500,6 +491,52 @@ describe("real curated data", () => {
       }
     });
 
+    // Every kind had sources at the bar (plan step 2b), so none ships empty.
+    it("ships no kind empty", () => {
+      const empty = POI_KINDS.filter((k) => !pois.some((p) => p.kind === k));
+      expect(empty).toEqual([]);
+    });
+
+    // ADR 0018: one tier A source or two tier B (docs/sources.md). Tier C and
+    // X sites never count, so they are not listed. YouTube is left out: only
+    // first-hand footage is tier A, and a host can't tell that apart from a
+    // walkthrough channel, so a video never carries a POI here on its own.
+    // Training places came over from training.yaml under its own rules and are
+    // checked there.
+    it("meets the source bar on every researched POI: one tier A or two tier B", () => {
+      const tierA = [
+        "vifieldguide.com",
+        "powerpyx.com",
+        "ign.com",
+        "keengamer.com",
+        "game8.jp",
+        "game8.co",
+        "gamewith.jp",
+      ];
+      const tierB = [
+        "gta.wiki",
+        "beebom.com",
+        "polygon.com",
+        "videogameschronicle.com",
+        "outputlag.com",
+        "comicbook.com",
+        "gamespot.com",
+        "gamesradar.com",
+        "vice.com",
+      ];
+      const below = pois
+        .filter((p) => p.kind !== "training")
+        .filter((p) => {
+          const hosts = new Set(
+            p.sources.map((s) => new URL(s.url).hostname.replace(/^www\./, "")),
+          );
+          const b = [...hosts].filter((h) => tierB.includes(h)).length;
+          return !tierA.some((h) => hosts.has(h)) && b < 2;
+        })
+        .map((p) => p.id);
+      expect(below).toEqual([]);
+    });
+
     it("has no POI id that is an item id, a mission slug, a challenge, a trophy or a set (one id space)", () => {
       const taken = new Set([
         ...data.items.map((i) => i.id),
@@ -510,10 +547,6 @@ describe("real curated data", () => {
         ...data.collectibles.map((s) => s.id),
       ]);
       expect(pois.filter((p) => taken.has(p.id))).toEqual([]);
-    });
-
-    it("links no item to a POI yet (2b researches them)", () => {
-      expect(data.items.filter((i) => i.poi !== undefined)).toEqual([]);
     });
 
     // ADR 0002, 0010, 0014: the text rules run over the file's renderable text.

@@ -1273,7 +1273,13 @@ export function parseCurated(raw: CuratedRaw): CuratedData {
     gates: gates
       .map((g) => ({ ...g, order: missionOrder.get(g.mission) as number }))
       .sort((a, b) => a.order - b.order),
-    items,
+    // A linked item takes its area from its POI (ADR 0018), so the Map and the
+    // item sheet place it with no lookup of their own.
+    items: items.map((item) =>
+      item.poi === undefined
+        ? item
+        : { ...item, area: poiById.get(item.poi)?.area },
+    ),
     areas,
     training,
     pois,

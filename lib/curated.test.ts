@@ -1026,6 +1026,14 @@ describe("parseCurated", () => {
         expect(items.find((i) => i.id === "a")).not.toHaveProperty("poi");
       });
 
+      it("gives the item the POI's area, so the Map places it there", () => {
+        const raw = fixtureRaw();
+        link(raw, "sh2");
+        delete raw.itemFiles.m7.items[1].area;
+        const { items } = parseCurated(raw);
+        expect(items.find((i) => i.id === "e")?.area).toBe("r2");
+      });
+
       const badLinks: {
         name: string;
         edit: (raw: FixtureRaw) => void;

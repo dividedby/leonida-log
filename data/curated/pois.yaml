@@ -1,7 +1,8 @@
 # Points of interest (ADR 0018, docs/plans/v6.md): the places the app lists, one
-# `kind` each. Today the file holds only the 12 training places Where to train
-# on /stats shows (ADR 0012), moved here from training.yaml as `kind: training`
-# with their text, gates and sources unchanged. Each carries its own
+# `kind` each. The 12 training places Where to train on /stats shows (ADR 0012)
+# come first, moved here from training.yaml as `kind: training` with their text,
+# gates and sources unchanged. The researched POIs of every other kind follow
+# (step 2b, below the training block). Each carries its own
 # visible_after_mission (ADR 0002) and a required `area`, which must be visible
 # no later than the POI (checked in lib/curated.ts).
 #
@@ -27,6 +28,34 @@
 # City gyms in Chapter 2, so each takes the latest plausible mission (ADR 0008).
 # A POI id shares one id space with items, missions, challenges, trophies and
 # collectible sets: it must be unique across all of them.
+#
+# Researched POIs (step 2b, sources accessed 2026-11-29). Evidence bar: one
+# tier A source or two tier B (docs/sources.md); MetaForge and tier X never
+# carry one. KeenGamer's shop lists, VI Field Guide's shops, races and WAiNK
+# pages and PowerPyx's golf, pool, race and range lists carry most of them.
+# Below the bar and left out: the Bayside and Y Hotel safehouses, the Paradise
+# Garage, the Kingpin Bowling Alley and Avery Pawn (robbery targets, not shops),
+# hospitals and police stations (no named place sourced), barbers and tattoo
+# studios (county only), the Keys Sign and the Grassrivers Visitor Center. The
+# skunk ape is Kirk's optional strand (Search for the Skunk Ape), not a place.
+#
+# Area: the finest sourced area. A neighbourhood with no area of its own
+# (Balsero, Southside, Tequesta, Ocean Beach and so on) puts the row on its
+# region or county. A chain with several branches in one such area is one row.
+#
+# Gates: few sources tie a place to a mission, so each takes the latest
+# plausible one (ADR 0008), by where it is: Key Lento shops and the rest of
+# Mariana County at Gear Up (Chapter 1's first shopping trip), and its
+# discovery spots too; Jason's house and the boat by it at Gone Fishing
+# (gta.wiki); Kelly County at Ambulance Chaser (the Chapter 2 base, as for the
+# motel pool); Vice-Dale, Leonard and Lummox County at Welcome
+# to Vice City (no chapter is set in the north before Chapter 3). Every Pay 'n'
+# Spray takes Welcome to Vice City (VI Field Guide). Sourced mission ties
+# override this and are in each `evidence` note.
+#
+# Item links (`poi` on an item): only where the POI shows at or before the
+# item and sits in the area the item had, so a link never moves a row on the
+# Map. parseCurated gives a linked item its POI's area.
 
 pois:
   - id: muscle-sands
@@ -322,4 +351,2104 @@ pois:
         accessed: "2026-11-29"
       - url: https://gta.wiki/w/Key_Lento
         title: "gta.wiki: Key Lento"
+        accessed: "2026-11-29"
+  - id: chucks-tackle-and-shot
+    name: Chuck's Tackle & Shot
+    kind: shop
+    subtype: weapons
+    visible_after_mission: gear-up
+    area: key-lento
+    evidence:
+      basis: two-sources
+      note: KeenGamer puts it in Key Lento; VI Field Guide lists it under Mariana County. Jason first buys here in Gear Up, so that is the gate.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/
+        title: "KeenGamer: all weapons and how to get them"
+        accessed: "2026-11-29"
+      - url: https://vifieldguide.com/guides/shops/
+        title: "VI Field Guide: shops"
+        accessed: "2026-11-29"
+  - id: woodhatch
+    name: Woodhatch
+    kind: shop
+    subtype: weapons
+    visible_after_mission: gear-up
+    area: capri
+    evidence:
+      basis: explicit-source
+      note: KeenGamer lists it in Capri. No source ties it to a mission; Chapter 1 is set in Mariana County and Gear Up is its first shopping trip, so that is the latest plausible gate.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/
+        title: "KeenGamer: all weapons and how to get them"
+        accessed: "2026-11-29"
+  - id: guns-aplenty
+    name: Guns Aplenty!
+    kind: shop
+    subtype: weapons
+    visible_after_mission: gear-up
+    area: watson-bay
+    evidence:
+      basis: explicit-source
+      note: KeenGamer lists it in Watson Bay. No source ties it to a mission; Chapter 1 is set in Mariana County and Gear Up is its first shopping trip, so that is the latest plausible gate.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/
+        title: "KeenGamer: all weapons and how to get them"
+        accessed: "2026-11-29"
+  - id: barrage-gun-supply
+    name: Barrage Gun Supply
+    kind: shop
+    subtype: weapons
+    visible_after_mission: gear-up
+    area: mariana-county
+    evidence:
+      basis: explicit-source
+      note: KeenGamer puts it in Southwind, which has no area of its own, so the row sits on Mariana County. No source ties it to a mission; Chapter 1 is set in Mariana County and Gear Up is its first shopping trip, so that is the latest plausible gate.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/
+        title: "KeenGamer: all weapons and how to get them"
+        accessed: "2026-11-29"
+  - id: richardson-hunting-supplies
+    name: Richardson Hunting Supplies
+    kind: shop
+    subtype: weapons
+    visible_after_mission: gear-up
+    area: mariana-county
+    evidence:
+      basis: explicit-source
+      note: VI Field Guide only, which gives Mariana County and no finer place. No source ties it to a mission; Chapter 1 is set in Mariana County and Gear Up is its first shopping trip, so that is the latest plausible gate.
+    sources:
+      - url: https://vifieldguide.com/guides/shops/
+        title: "VI Field Guide: shops"
+        accessed: "2026-11-29"
+  - id: big-shots
+    name: Big Shots
+    kind: shop
+    subtype: weapons
+    visible_after_mission: welcome-to-vice-city
+    area: hamlet
+    evidence:
+      basis: explicit-source
+      note: KeenGamer lists it in Hamlet. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/
+        title: "KeenGamer: all weapons and how to get them"
+        accessed: "2026-11-29"
+  - id: phils-ammu-nation
+    name: Phil's Ammu-Nation
+    kind: shop
+    subtype: weapons
+    visible_after_mission: welcome-to-vice-city
+    area: vice-city
+    evidence:
+      basis: explicit-source
+      note: KeenGamer puts it in Southside, which has no area of its own, so the row sits on Vice City. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/
+        title: "KeenGamer: all weapons and how to get them"
+        accessed: "2026-11-29"
+  - id: black-eagle
+    name: Black Eagle
+    kind: shop
+    subtype: weapons
+    visible_after_mission: welcome-to-vice-city
+    area: vice-city
+    evidence:
+      basis: explicit-source
+      note: KeenGamer puts it in Balsero, which has no area of its own, so the row sits on Vice City. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/
+        title: "KeenGamer: all weapons and how to get them"
+        accessed: "2026-11-29"
+  - id: iron-and-oak
+    name: Iron & Oak
+    kind: shop
+    subtype: weapons
+    visible_after_mission: welcome-to-vice-city
+    area: stockyard
+    evidence:
+      basis: explicit-source
+      note: KeenGamer lists it in Stockyard. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/
+        title: "KeenGamer: all weapons and how to get them"
+        accessed: "2026-11-29"
+  - id: prestige-firearms
+    name: Prestige Firearms
+    kind: shop
+    subtype: weapons
+    visible_after_mission: welcome-to-vice-city
+    area: vice-city
+    evidence:
+      basis: explicit-source
+      note: KeenGamer puts it in Ocean Beach; the row sits on Vice City, as KeenGamer gives no district for it. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/
+        title: "KeenGamer: all weapons and how to get them"
+        accessed: "2026-11-29"
+  - id: quickscope
+    name: Quickscope
+    kind: shop
+    subtype: weapons
+    visible_after_mission: welcome-to-vice-city
+    area: downtown-vice-city
+    evidence:
+      basis: explicit-source
+      note: KeenGamer lists it in Downtown Vice City. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/
+        title: "KeenGamer: all weapons and how to get them"
+        accessed: "2026-11-29"
+  - id: tequesta-guns-and-ammo
+    name: Tequesta Guns & Ammo
+    kind: shop
+    subtype: weapons
+    visible_after_mission: welcome-to-vice-city
+    area: vice-city
+    evidence:
+      basis: explicit-source
+      note: KeenGamer puts it in Tequesta, which has no area of its own, so the row sits on Vice City. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/
+        title: "KeenGamer: all weapons and how to get them"
+        accessed: "2026-11-29"
+  - id: vice-city-firearms
+    name: Vice City Firearms
+    kind: shop
+    subtype: weapons
+    visible_after_mission: welcome-to-vice-city
+    area: salton
+    evidence:
+      basis: explicit-source
+      note: KeenGamer lists it in Salton. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/
+        title: "KeenGamer: all weapons and how to get them"
+        accessed: "2026-11-29"
+  - id: jackson-firearms
+    name: Jackson Firearms
+    kind: shop
+    subtype: weapons
+    visible_after_mission: welcome-to-vice-city
+    area: vice-city
+    evidence:
+      basis: explicit-source
+      note: KeenGamer puts it in Balsero, which has no area of its own, so the row sits on Vice City. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/
+        title: "KeenGamer: all weapons and how to get them"
+        accessed: "2026-11-29"
+  - id: zenons-pawn-shop
+    name: Zenon's Pawn Shop
+    kind: shop
+    subtype: weapons
+    visible_after_mission: welcome-to-vice-city
+    area: la-perle
+    evidence:
+      basis: explicit-source
+      note: KeenGamer lists it in La Perle as a gun seller. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/
+        title: "KeenGamer: all weapons and how to get them"
+        accessed: "2026-11-29"
+  - id: vice-city-gun-and-pawn
+    name: Vice City Gun & Pawn
+    kind: shop
+    subtype: weapons
+    visible_after_mission: welcome-to-vice-city
+    area: rockridge
+    evidence:
+      basis: explicit-source
+      note: KeenGamer lists it in Rockridge. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/
+        title: "KeenGamer: all weapons and how to get them"
+        accessed: "2026-11-29"
+  - id: martez-empenos
+    name: Martez Empeños
+    kind: shop
+    subtype: weapons
+    visible_after_mission: welcome-to-vice-city
+    area: little-cuba
+    evidence:
+      basis: explicit-source
+      note: KeenGamer lists it in Little Cuba. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/
+        title: "KeenGamer: all weapons and how to get them"
+        accessed: "2026-11-29"
+  - id: biffs-gun-supply
+    name: Biff's Gun Supply
+    kind: shop
+    subtype: weapons
+    visible_after_mission: ambulance-chaser
+    area: ambrosia
+    evidence:
+      basis: explicit-source
+      note: KeenGamer lists it in Ambrosia. No source ties it to a mission; Kelly County opens as the base in Chapter 2 with Ambulance Chaser, as for the Starlet Motel pool, so that is the latest plausible gate.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/
+        title: "KeenGamer: all weapons and how to get them"
+        accessed: "2026-11-29"
+  - id: pawn-and-gun
+    name: Pawn & Gun
+    kind: shop
+    subtype: weapons
+    visible_after_mission: ambulance-chaser
+    area: port-gellhorn
+    evidence:
+      basis: two-sources
+      note: KeenGamer puts it in Port Gellhorn; VI Field Guide lists it under Kelly County. No source ties it to a mission; Kelly County opens as the base in Chapter 2 with Ambulance Chaser, as for the Starlet Motel pool, so that is the latest plausible gate.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/
+        title: "KeenGamer: all weapons and how to get them"
+        accessed: "2026-11-29"
+      - url: https://vifieldguide.com/guides/shops/
+        title: "VI Field Guide: shops"
+        accessed: "2026-11-29"
+  - id: gellhorn-outfitters
+    name: Gellhorn Outfitters
+    kind: shop
+    subtype: weapons
+    visible_after_mission: ambulance-chaser
+    area: port-gellhorn
+    evidence:
+      basis: explicit-source
+      note: KeenGamer lists it in Port Gellhorn. No source ties it to a mission; Kelly County opens as the base in Chapter 2 with Ambulance Chaser, as for the Starlet Motel pool, so that is the latest plausible gate.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/
+        title: "KeenGamer: all weapons and how to get them"
+        accessed: "2026-11-29"
+  - id: tactical-outlet-guns
+    name: Tactical Outlet Guns
+    kind: shop
+    subtype: weapons
+    visible_after_mission: welcome-to-vice-city
+    area: belville
+    evidence:
+      basis: explicit-source
+      note: KeenGamer lists it in Belville. No source ties it to a mission and no chapter is set in Leonard or Lummox County before Chapter 3, so it takes the first Vice City mission, the latest plausible gate.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/
+        title: "KeenGamer: all weapons and how to get them"
+        accessed: "2026-11-29"
+  - id: rusty-willis-jr-hunting-supplies
+    name: Rusty Willis Jr. Hunting Supplies
+    kind: shop
+    subtype: weapons
+    visible_after_mission: welcome-to-vice-city
+    area: lummox-county
+    evidence:
+      basis: explicit-source
+      note: KeenGamer gives Lummox County and no finer place. No source ties it to a mission and no chapter is set in Leonard or Lummox County before Chapter 3, so it takes the first Vice City mission, the latest plausible gate.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/
+        title: "KeenGamer: all weapons and how to get them"
+        accessed: "2026-11-29"
+  - id: coastal-auto-care
+    name: Coastal Auto Care
+    kind: shop
+    subtype: vehicle-mods
+    visible_after_mission: just-a-scratch
+    area: key-lento
+    evidence:
+      basis: two-sources
+      note: KeenGamer puts it south-west of Key Lento. The story first takes Jason there in Just a Scratch, so that is the gate.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-14-mod-shop-locations-and-vehicle-customization/
+        title: "KeenGamer: all 14 mod shop locations"
+        accessed: "2026-11-29"
+      - url: https://vifieldguide.com/guides/shops/
+        title: "VI Field Guide: shops"
+        accessed: "2026-11-29"
+  - id: capri-classic
+    name: Capri Classic
+    kind: shop
+    subtype: vehicle-mods
+    visible_after_mission: gear-up
+    area: capri
+    evidence:
+      basis: explicit-source
+      note: KeenGamer puts it in Capri, south of Tortoise Lake. No source ties it to a mission; Chapter 1 is set in Mariana County and Gear Up is its first shopping trip, so that is the latest plausible gate.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-14-mod-shop-locations-and-vehicle-customization/
+        title: "KeenGamer: all 14 mod shop locations"
+        accessed: "2026-11-29"
+  - id: two-wheel-fury-motorsport
+    name: Two Wheel Fury Motorsport
+    kind: shop
+    subtype: vehicle-mods
+    visible_after_mission: welcome-to-vice-city
+    area: vice-city
+    evidence:
+      basis: explicit-source
+      note: KeenGamer puts it west of Southside, which has no area of its own. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-14-mod-shop-locations-and-vehicle-customization/
+        title: "KeenGamer: all 14 mod shop locations"
+        accessed: "2026-11-29"
+  - id: euroform-automotive
+    name: Euroform Automotive
+    kind: shop
+    subtype: vehicle-mods
+    visible_after_mission: welcome-to-vice-city
+    area: little-cuba
+    evidence:
+      basis: explicit-source
+      note: KeenGamer lists it in Little Cuba. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-14-mod-shop-locations-and-vehicle-customization/
+        title: "KeenGamer: all 14 mod shop locations"
+        accessed: "2026-11-29"
+  - id: vice-auto-customs
+    name: Vice Auto Customs
+    kind: shop
+    subtype: vehicle-mods
+    visible_after_mission: welcome-to-vice-city
+    area: vice-city
+    evidence:
+      basis: explicit-source
+      note: KeenGamer puts it in south-east Balsero, which has no area of its own. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-14-mod-shop-locations-and-vehicle-customization/
+        title: "KeenGamer: all 14 mod shop locations"
+        accessed: "2026-11-29"
+  - id: lowballers-customs
+    name: Lowballers Customs
+    kind: shop
+    subtype: vehicle-mods
+    visible_after_mission: welcome-to-vice-city
+    area: vice-city
+    evidence:
+      basis: explicit-source
+      note: KeenGamer puts it near the Balsero and Salton border, so the row sits on Vice City rather than guess the side. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-14-mod-shop-locations-and-vehicle-customization/
+        title: "KeenGamer: all 14 mod shop locations"
+        accessed: "2026-11-29"
+  - id: rideout-customs
+    name: Rideout Customs
+    kind: shop
+    subtype: vehicle-mods
+    visible_after_mission: welcome-to-vice-city
+    area: vice-city
+    evidence:
+      basis: explicit-source
+      note: KeenGamer puts it in Crosstown, which has no area of its own; it says the shop comes with the Ultimate Edition. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-14-mod-shop-locations-and-vehicle-customization/
+        title: "KeenGamer: all 14 mod shop locations"
+        accessed: "2026-11-29"
+  - id: vice-vinyl
+    name: Vice Vinyl
+    kind: shop
+    subtype: vehicle-mods
+    visible_after_mission: welcome-to-vice-city
+    area: stockyard
+    evidence:
+      basis: explicit-source
+      note: KeenGamer puts it in southern Stockyard. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-14-mod-shop-locations-and-vehicle-customization/
+        title: "KeenGamer: all 14 mod shop locations"
+        accessed: "2026-11-29"
+  - id: stockyard-speedshop
+    name: Stockyard Speedshop
+    kind: shop
+    subtype: vehicle-mods
+    visible_after_mission: welcome-to-vice-city
+    area: stockyard
+    evidence:
+      basis: explicit-source
+      note: KeenGamer puts it in northern Stockyard. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-14-mod-shop-locations-and-vehicle-customization/
+        title: "KeenGamer: all 14 mod shop locations"
+        accessed: "2026-11-29"
+  - id: whisler-motorsport
+    name: Whisler Motorsport
+    kind: shop
+    subtype: vehicle-mods
+    visible_after_mission: ambulance-chaser
+    area: port-gellhorn
+    evidence:
+      basis: explicit-source
+      note: KeenGamer lists it in Port Gellhorn. No source ties it to a mission; Kelly County opens as the base in Chapter 2 with Ambulance Chaser, as for the Starlet Motel pool, so that is the latest plausible gate.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-14-mod-shop-locations-and-vehicle-customization/
+        title: "KeenGamer: all 14 mod shop locations"
+        accessed: "2026-11-29"
+  - id: dirt-merchants
+    name: Dirt Merchants
+    kind: shop
+    subtype: vehicle-mods
+    visible_after_mission: ambulance-chaser
+    area: port-gellhorn
+    evidence:
+      basis: explicit-source
+      note: KeenGamer puts it just south of Port Gellhorn. No source ties it to a mission; Kelly County opens as the base in Chapter 2 with Ambulance Chaser, as for the Starlet Motel pool, so that is the latest plausible gate.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-14-mod-shop-locations-and-vehicle-customization/
+        title: "KeenGamer: all 14 mod shop locations"
+        accessed: "2026-11-29"
+  - id: wasteland-off-road
+    name: Wasteland Off-Road
+    kind: shop
+    subtype: vehicle-mods
+    visible_after_mission: ambulance-chaser
+    area: port-gellhorn
+    evidence:
+      basis: explicit-source
+      note: KeenGamer puts it just north of Port Gellhorn. No source ties it to a mission; Kelly County opens as the base in Chapter 2 with Ambulance Chaser, as for the Starlet Motel pool, so that is the latest plausible gate.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-14-mod-shop-locations-and-vehicle-customization/
+        title: "KeenGamer: all 14 mod shop locations"
+        accessed: "2026-11-29"
+  - id: one-eyed-willies-auto-shop
+    name: One-Eyed Willie's Auto Shop
+    kind: shop
+    subtype: vehicle-mods
+    visible_after_mission: welcome-to-vice-city
+    area: leonard-county
+    evidence:
+      basis: explicit-source
+      note: KeenGamer puts it at the north of Lake Leonida, in Leonard County; it says the shop comes with the Ultimate Edition. No source ties it to a mission and no chapter is set in Leonard or Lummox County before Chapter 3, so it takes the first Vice City mission, the latest plausible gate.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-14-mod-shop-locations-and-vehicle-customization/
+        title: "KeenGamer: all 14 mod shop locations"
+        accessed: "2026-11-29"
+  - id: ledford-motorcycle-workshop
+    name: Ledford Motorcycle Workshop
+    kind: shop
+    subtype: vehicle-mods
+    visible_after_mission: welcome-to-vice-city
+    area: grayson
+    evidence:
+      basis: explicit-source
+      note: KeenGamer puts it by Grayson. No source ties it to a mission and no chapter is set in Leonard or Lummox County before Chapter 3, so it takes the first Vice City mission, the latest plausible gate.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-14-mod-shop-locations-and-vehicle-customization/
+        title: "KeenGamer: all 14 mod shop locations"
+        accessed: "2026-11-29"
+  - id: moses-auto-shop
+    name: Moses' auto shop
+    kind: shop
+    subtype: other
+    visible_after_mission: daily-driver
+    area: port-gellhorn
+    evidence:
+      basis: explicit-source
+      note: KeenGamer puts Moses' shop in Port Gellhorn, where cars are sold and registered. Same place as the checklist items moses-car-sales and register-car. The first drop-off there is in Daily Driver, so that is the gate.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-7-moses-vehicle-drop-off-locations/
+        title: "KeenGamer: all 7 Moses vehicle drop-off locations"
+        accessed: "2026-11-29"
+  - id: pay-n-spray-southwind
+    name: Pay 'n' Spray
+    kind: shop
+    subtype: other
+    visible_after_mission: welcome-to-vice-city
+    area: mariana-county
+    evidence:
+      basis: explicit-source
+      note: "VI Field Guide only: it lists a branch in Southwind, which has no area of its own. VI Field Guide says buying and registering cars opens after Welcome to Vice City, so every branch takes that gate."
+    sources:
+      - url: https://vifieldguide.com/guides/shops/
+        title: "VI Field Guide: shops"
+        accessed: "2026-11-29"
+  - id: pay-n-spray-key-lento
+    name: Pay 'n' Spray
+    kind: shop
+    subtype: other
+    visible_after_mission: welcome-to-vice-city
+    area: key-lento
+    evidence:
+      basis: explicit-source
+      note: "VI Field Guide only: it lists a branch in Key Lento. VI Field Guide says buying and registering cars opens after Welcome to Vice City, so every branch takes that gate."
+    sources:
+      - url: https://vifieldguide.com/guides/shops/
+        title: "VI Field Guide: shops"
+        accessed: "2026-11-29"
+  - id: pay-n-spray-watson-bay
+    name: Pay 'n' Spray
+    kind: shop
+    subtype: other
+    visible_after_mission: welcome-to-vice-city
+    area: watson-bay
+    evidence:
+      basis: explicit-source
+      note: "VI Field Guide only: it lists a branch in Watson Bay. VI Field Guide says buying and registering cars opens after Welcome to Vice City, so every branch takes that gate."
+    sources:
+      - url: https://vifieldguide.com/guides/shops/
+        title: "VI Field Guide: shops"
+        accessed: "2026-11-29"
+  - id: pay-n-spray-grassrivers
+    name: Pay 'n' Spray
+    kind: shop
+    subtype: other
+    visible_after_mission: welcome-to-vice-city
+    area: grassrivers
+    evidence:
+      basis: explicit-source
+      note: "VI Field Guide only: it lists a branch in Grassrivers. VI Field Guide says buying and registering cars opens after Welcome to Vice City, so every branch takes that gate."
+    sources:
+      - url: https://vifieldguide.com/guides/shops/
+        title: "VI Field Guide: shops"
+        accessed: "2026-11-29"
+  - id: pay-n-spray-hamlet
+    name: Pay 'n' Spray
+    kind: shop
+    subtype: other
+    visible_after_mission: welcome-to-vice-city
+    area: hamlet
+    evidence:
+      basis: explicit-source
+      note: "VI Field Guide only: it lists a branch in Hamlet. VI Field Guide says buying and registering cars opens after Welcome to Vice City, so every branch takes that gate."
+    sources:
+      - url: https://vifieldguide.com/guides/shops/
+        title: "VI Field Guide: shops"
+        accessed: "2026-11-29"
+  - id: pay-n-spray-salton
+    name: Pay 'n' Spray
+    kind: shop
+    subtype: other
+    visible_after_mission: welcome-to-vice-city
+    area: salton
+    evidence:
+      basis: explicit-source
+      note: "VI Field Guide only: it lists a branch in Salton. VI Field Guide says buying and registering cars opens after Welcome to Vice City, so every branch takes that gate."
+    sources:
+      - url: https://vifieldguide.com/guides/shops/
+        title: "VI Field Guide: shops"
+        accessed: "2026-11-29"
+  - id: pay-n-spray-west-vice-dale
+    name: Pay 'n' Spray
+    kind: shop
+    subtype: other
+    visible_after_mission: welcome-to-vice-city
+    area: vice-dale-county
+    evidence:
+      basis: explicit-source
+      note: "VI Field Guide only: it lists a branch in west Vice-Dale County. VI Field Guide says buying and registering cars opens after Welcome to Vice City, so every branch takes that gate."
+    sources:
+      - url: https://vifieldguide.com/guides/shops/
+        title: "VI Field Guide: shops"
+        accessed: "2026-11-29"
+  - id: pay-n-spray-downtown
+    name: Pay 'n' Spray
+    kind: shop
+    subtype: other
+    visible_after_mission: welcome-to-vice-city
+    area: downtown-vice-city
+    evidence:
+      basis: explicit-source
+      note: "VI Field Guide only: it lists a branch in Downtown. VI Field Guide says buying and registering cars opens after Welcome to Vice City, so every branch takes that gate."
+    sources:
+      - url: https://vifieldguide.com/guides/shops/
+        title: "VI Field Guide: shops"
+        accessed: "2026-11-29"
+  - id: pay-n-spray-balsero
+    name: Pay 'n' Spray
+    kind: shop
+    subtype: other
+    visible_after_mission: welcome-to-vice-city
+    area: vice-city
+    evidence:
+      basis: explicit-source
+      note: "VI Field Guide only: it lists a branch in Balsero, which has no area of its own. VI Field Guide says buying and registering cars opens after Welcome to Vice City, so every branch takes that gate."
+    sources:
+      - url: https://vifieldguide.com/guides/shops/
+        title: "VI Field Guide: shops"
+        accessed: "2026-11-29"
+  - id: pay-n-spray-la-perle
+    name: Pay 'n' Spray
+    kind: shop
+    subtype: other
+    visible_after_mission: welcome-to-vice-city
+    area: la-perle
+    evidence:
+      basis: explicit-source
+      note: "VI Field Guide only: it lists a branch in La Perle. VI Field Guide says buying and registering cars opens after Welcome to Vice City, so every branch takes that gate."
+    sources:
+      - url: https://vifieldguide.com/guides/shops/
+        title: "VI Field Guide: shops"
+        accessed: "2026-11-29"
+  - id: pay-n-spray-stockyard
+    name: Pay 'n' Spray
+    kind: shop
+    subtype: other
+    visible_after_mission: welcome-to-vice-city
+    area: stockyard
+    evidence:
+      basis: explicit-source
+      note: "VI Field Guide only: it lists a branch in Stockyard. VI Field Guide says buying and registering cars opens after Welcome to Vice City, so every branch takes that gate."
+    sources:
+      - url: https://vifieldguide.com/guides/shops/
+        title: "VI Field Guide: shops"
+        accessed: "2026-11-29"
+  - id: pay-n-spray-waxman-island
+    name: Pay 'n' Spray
+    kind: shop
+    subtype: other
+    visible_after_mission: welcome-to-vice-city
+    area: vice-city
+    evidence:
+      basis: explicit-source
+      note: "VI Field Guide only: it lists a branch in Waxman Island, which has no area of its own. VI Field Guide says buying and registering cars opens after Welcome to Vice City, so every branch takes that gate."
+    sources:
+      - url: https://vifieldguide.com/guides/shops/
+        title: "VI Field Guide: shops"
+        accessed: "2026-11-29"
+  - id: pay-n-spray-vice-beach-south
+    name: Pay 'n' Spray
+    kind: shop
+    subtype: other
+    visible_after_mission: welcome-to-vice-city
+    area: vice-city
+    evidence:
+      basis: explicit-source
+      note: "VI Field Guide only: it lists a branch in Ocean Beach; the row sits on Vice City, as the source gives no district. VI Field Guide says buying and registering cars opens after Welcome to Vice City, so every branch takes that gate."
+    sources:
+      - url: https://vifieldguide.com/guides/shops/
+        title: "VI Field Guide: shops"
+        accessed: "2026-11-29"
+  - id: pay-n-spray-washington-beach
+    name: Pay 'n' Spray
+    kind: shop
+    subtype: other
+    visible_after_mission: welcome-to-vice-city
+    area: vice-city
+    evidence:
+      basis: explicit-source
+      note: "VI Field Guide only: it lists a branch in Washington Beach; the row sits on Vice City, as only gta.wiki puts Washington Beach in Vice Beach. VI Field Guide says buying and registering cars opens after Welcome to Vice City, so every branch takes that gate."
+    sources:
+      - url: https://vifieldguide.com/guides/shops/
+        title: "VI Field Guide: shops"
+        accessed: "2026-11-29"
+  - id: pay-n-spray-waning-sands
+    name: Pay 'n' Spray
+    kind: shop
+    subtype: other
+    visible_after_mission: welcome-to-vice-city
+    area: leonard-county
+    evidence:
+      basis: explicit-source
+      note: "VI Field Guide only: it lists a branch in Waning Sands, Leonard County. VI Field Guide says buying and registering cars opens after Welcome to Vice City, so every branch takes that gate."
+    sources:
+      - url: https://vifieldguide.com/guides/shops/
+        title: "VI Field Guide: shops"
+        accessed: "2026-11-29"
+  - id: pay-n-spray-port-gellhorn
+    name: Pay 'n' Spray
+    kind: shop
+    subtype: other
+    visible_after_mission: welcome-to-vice-city
+    area: port-gellhorn
+    evidence:
+      basis: explicit-source
+      note: "VI Field Guide only: it lists a branch in Port Gellhorn. VI Field Guide says buying and registering cars opens after Welcome to Vice City, so every branch takes that gate."
+    sources:
+      - url: https://vifieldguide.com/guides/shops/
+        title: "VI Field Guide: shops"
+        accessed: "2026-11-29"
+  - id: pay-n-spray-ambrosia
+    name: Pay 'n' Spray
+    kind: shop
+    subtype: other
+    visible_after_mission: welcome-to-vice-city
+    area: ambrosia
+    evidence:
+      basis: explicit-source
+      note: "VI Field Guide only: it lists a branch in Ambrosia. VI Field Guide says buying and registering cars opens after Welcome to Vice City, so every branch takes that gate."
+    sources:
+      - url: https://vifieldguide.com/guides/shops/
+        title: "VI Field Guide: shops"
+        accessed: "2026-11-29"
+  - id: pay-n-spray-grayson
+    name: Pay 'n' Spray
+    kind: shop
+    subtype: other
+    visible_after_mission: welcome-to-vice-city
+    area: grayson
+    evidence:
+      basis: explicit-source
+      note: "VI Field Guide only: it lists a branch in Grayson. VI Field Guide says buying and registering cars opens after Welcome to Vice City, so every branch takes that gate."
+    sources:
+      - url: https://vifieldguide.com/guides/shops/
+        title: "VI Field Guide: shops"
+        accessed: "2026-11-29"
+  - id: pay-n-spray-millport
+    name: Pay 'n' Spray
+    kind: shop
+    subtype: other
+    visible_after_mission: welcome-to-vice-city
+    area: millport
+    evidence:
+      basis: explicit-source
+      note: "VI Field Guide only: it lists a branch in Millport. VI Field Guide says buying and registering cars opens after Welcome to Vice City, so every branch takes that gate."
+    sources:
+      - url: https://vifieldguide.com/guides/shops/
+        title: "VI Field Guide: shops"
+        accessed: "2026-11-29"
+  - id: leroys
+    name: Leroy's
+    kind: shop
+    subtype: clothing
+    visible_after_mission: gear-up
+    area: key-lento
+    evidence:
+      basis: explicit-source
+      note: KeenGamer's store list. Souvenirs and swimwear. Key Lento shops open with Gear Up, the first shopping trip (Chuck's), so that is the gate.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-clothing-and-shoe-store-locations/
+        title: "KeenGamer: all clothing and shoe store locations"
+        accessed: "2026-11-29"
+  - id: the-wonder-whale
+    name: The Wonder Whale
+    kind: shop
+    subtype: clothing
+    visible_after_mission: gear-up
+    area: key-lento
+    evidence:
+      basis: explicit-source
+      note: KeenGamer's store list. Key Lento shops open with Gear Up, the first shopping trip (Chuck's), so that is the gate.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-clothing-and-shoe-store-locations/
+        title: "KeenGamer: all clothing and shoe store locations"
+        accessed: "2026-11-29"
+  - id: billies-key-lento-gift-shop
+    name: Billie's Key Lento Gift Shop
+    kind: shop
+    subtype: other
+    visible_after_mission: gear-up
+    area: key-lento
+    evidence:
+      basis: explicit-source
+      note: KeenGamer's store list. A gift shop. Key Lento shops open with Gear Up, the first shopping trip (Chuck's), so that is the gate.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-clothing-and-shoe-store-locations/
+        title: "KeenGamer: all clothing and shoe store locations"
+        accessed: "2026-11-29"
+  - id: key-lento-kahuna
+    name: Key Lento Kahuna
+    kind: shop
+    subtype: clothing
+    visible_after_mission: gear-up
+    area: key-lento
+    evidence:
+      basis: explicit-source
+      note: KeenGamer's store list. Key Lento shops open with Gear Up, the first shopping trip (Chuck's), so that is the gate.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-clothing-and-shoe-store-locations/
+        title: "KeenGamer: all clothing and shoe store locations"
+        accessed: "2026-11-29"
+  - id: nifty-threads-island-wear
+    name: Nifty Threads Island Wear
+    kind: shop
+    subtype: clothing
+    visible_after_mission: gear-up
+    area: key-lento
+    evidence:
+      basis: explicit-source
+      note: KeenGamer's store list. A thrift store. Key Lento shops open with Gear Up, the first shopping trip (Chuck's), so that is the gate.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-clothing-and-shoe-store-locations/
+        title: "KeenGamer: all clothing and shoe store locations"
+        accessed: "2026-11-29"
+  - id: flip-flop-house
+    name: Flip Flop House
+    kind: shop
+    subtype: clothing
+    visible_after_mission: gear-up
+    area: key-lento
+    evidence:
+      basis: explicit-source
+      note: KeenGamer's store list. Shoes. Key Lento shops open with Gear Up, the first shopping trip (Chuck's), so that is the gate.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-clothing-and-shoe-store-locations/
+        title: "KeenGamer: all clothing and shoe store locations"
+        accessed: "2026-11-29"
+  - id: nola-capri
+    name: Nola
+    kind: shop
+    subtype: clothing
+    visible_after_mission: gear-up
+    area: capri
+    evidence:
+      basis: explicit-source
+      note: KeenGamer's store list. No source ties it to a mission; Chapter 1 is set in Mariana County and Gear Up is its first shopping trip, so that is the latest plausible gate.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-clothing-and-shoe-store-locations/
+        title: "KeenGamer: all clothing and shoe store locations"
+        accessed: "2026-11-29"
+  - id: ferruccio-tucci-capri
+    name: Ferruccio Tucci
+    kind: shop
+    subtype: clothing
+    visible_after_mission: gear-up
+    area: capri
+    evidence:
+      basis: explicit-source
+      note: KeenGamer's store list. No source ties it to a mission; Chapter 1 is set in Mariana County and Gear Up is its first shopping trip, so that is the latest plausible gate.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-clothing-and-shoe-store-locations/
+        title: "KeenGamer: all clothing and shoe store locations"
+        accessed: "2026-11-29"
+  - id: lost-mines-souvenirs
+    name: Lost Mines Souvenirs
+    kind: shop
+    subtype: clothing
+    visible_after_mission: gear-up
+    area: capri
+    evidence:
+      basis: explicit-source
+      note: KeenGamer's store list. No source ties it to a mission; Chapter 1 is set in Mariana County and Gear Up is its first shopping trip, so that is the latest plausible gate.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-clothing-and-shoe-store-locations/
+        title: "KeenGamer: all clothing and shoe store locations"
+        accessed: "2026-11-29"
+  - id: callus-capri
+    name: Callus
+    kind: shop
+    subtype: clothing
+    visible_after_mission: gear-up
+    area: capri
+    evidence:
+      basis: explicit-source
+      note: KeenGamer's store list. No source ties it to a mission; Chapter 1 is set in Mariana County and Gear Up is its first shopping trip, so that is the latest plausible gate.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-clothing-and-shoe-store-locations/
+        title: "KeenGamer: all clothing and shoe store locations"
+        accessed: "2026-11-29"
+  - id: drip-drops
+    name: Drip Drops
+    kind: shop
+    subtype: clothing
+    visible_after_mission: welcome-to-vice-city
+    area: la-perle
+    evidence:
+      basis: explicit-source
+      note: KeenGamer's store list. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-clothing-and-shoe-store-locations/
+        title: "KeenGamer: all clothing and shoe store locations"
+        accessed: "2026-11-29"
+  - id: alines-thrift-store
+    name: Aline's Thrift Store
+    kind: shop
+    subtype: clothing
+    visible_after_mission: welcome-to-vice-city
+    area: la-perle
+    evidence:
+      basis: explicit-source
+      note: KeenGamer's store list. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-clothing-and-shoe-store-locations/
+        title: "KeenGamer: all clothing and shoe store locations"
+        accessed: "2026-11-29"
+  - id: stock-305
+    name: Stock 305
+    kind: shop
+    subtype: clothing
+    visible_after_mission: welcome-to-vice-city
+    area: stockyard
+    evidence:
+      basis: explicit-source
+      note: KeenGamer's store list. KeenGamer says it comes with the Ultimate Edition. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-clothing-and-shoe-store-locations/
+        title: "KeenGamer: all clothing and shoe store locations"
+        accessed: "2026-11-29"
+  - id: dr-froogal
+    name: Dr Froogal
+    kind: shop
+    subtype: clothing
+    visible_after_mission: welcome-to-vice-city
+    area: stockyard
+    evidence:
+      basis: explicit-source
+      note: KeenGamer's store list. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-clothing-and-shoe-store-locations/
+        title: "KeenGamer: all clothing and shoe store locations"
+        accessed: "2026-11-29"
+  - id: hamlet-thrift
+    name: Hamlet Thrift
+    kind: shop
+    subtype: clothing
+    visible_after_mission: welcome-to-vice-city
+    area: hamlet
+    evidence:
+      basis: explicit-source
+      note: KeenGamer's store list. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-clothing-and-shoe-store-locations/
+        title: "KeenGamer: all clothing and shoe store locations"
+        accessed: "2026-11-29"
+  - id: little-cuba-souvenir-store
+    name: Little Cuba Souvenir Store
+    kind: shop
+    subtype: clothing
+    visible_after_mission: welcome-to-vice-city
+    area: little-cuba
+    evidence:
+      basis: explicit-source
+      note: KeenGamer's store list. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-clothing-and-shoe-store-locations/
+        title: "KeenGamer: all clothing and shoe store locations"
+        accessed: "2026-11-29"
+  - id: whs-little-cuba
+    name: WHS
+    kind: shop
+    subtype: clothing
+    visible_after_mission: welcome-to-vice-city
+    area: little-cuba
+    evidence:
+      basis: explicit-source
+      note: KeenGamer's store list. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-clothing-and-shoe-store-locations/
+        title: "KeenGamer: all clothing and shoe store locations"
+        accessed: "2026-11-29"
+  - id: slinger-downtown
+    name: Slinger
+    kind: shop
+    subtype: clothing
+    visible_after_mission: welcome-to-vice-city
+    area: downtown-vice-city
+    evidence:
+      basis: explicit-source
+      note: KeenGamer's store list. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-clothing-and-shoe-store-locations/
+        title: "KeenGamer: all clothing and shoe store locations"
+        accessed: "2026-11-29"
+  - id: suburban
+    name: Suburban
+    kind: shop
+    subtype: clothing
+    visible_after_mission: welcome-to-vice-city
+    area: downtown-vice-city
+    evidence:
+      basis: explicit-source
+      note: KeenGamer's store list. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-clothing-and-shoe-store-locations/
+        title: "KeenGamer: all clothing and shoe store locations"
+        accessed: "2026-11-29"
+  - id: alpha-sports-downtown
+    name: Alpha Sports
+    kind: shop
+    subtype: clothing
+    visible_after_mission: welcome-to-vice-city
+    area: downtown-vice-city
+    evidence:
+      basis: explicit-source
+      note: KeenGamer's store list. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-clothing-and-shoe-store-locations/
+        title: "KeenGamer: all clothing and shoe store locations"
+        accessed: "2026-11-29"
+  - id: endzone-downtown
+    name: Endzone
+    kind: shop
+    subtype: clothing
+    visible_after_mission: welcome-to-vice-city
+    area: downtown-vice-city
+    evidence:
+      basis: explicit-source
+      note: KeenGamer's store list. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-clothing-and-shoe-store-locations/
+        title: "KeenGamer: all clothing and shoe store locations"
+        accessed: "2026-11-29"
+  - id: podium-sports-downtown
+    name: Podium Sports
+    kind: shop
+    subtype: clothing
+    visible_after_mission: welcome-to-vice-city
+    area: downtown-vice-city
+    evidence:
+      basis: explicit-source
+      note: KeenGamer's store list. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-clothing-and-shoe-store-locations/
+        title: "KeenGamer: all clothing and shoe store locations"
+        accessed: "2026-11-29"
+  - id: whs-downtown
+    name: WHS
+    kind: shop
+    subtype: clothing
+    visible_after_mission: welcome-to-vice-city
+    area: downtown-vice-city
+    evidence:
+      basis: explicit-source
+      note: KeenGamer's store list. KeenGamer lists two Downtown branches. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-clothing-and-shoe-store-locations/
+        title: "KeenGamer: all clothing and shoe store locations"
+        accessed: "2026-11-29"
+  - id: telegraphe
+    name: Telegraphe
+    kind: shop
+    subtype: clothing
+    visible_after_mission: welcome-to-vice-city
+    area: downtown-vice-city
+    evidence:
+      basis: explicit-source
+      note: KeenGamer's store list. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-clothing-and-shoe-store-locations/
+        title: "KeenGamer: all clothing and shoe store locations"
+        accessed: "2026-11-29"
+  - id: sea-swell-gifts
+    name: Sea Swell Gifts
+    kind: shop
+    subtype: clothing
+    visible_after_mission: welcome-to-vice-city
+    area: downtown-vice-city
+    evidence:
+      basis: explicit-source
+      note: KeenGamer's store list. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-clothing-and-shoe-store-locations/
+        title: "KeenGamer: all clothing and shoe store locations"
+        accessed: "2026-11-29"
+  - id: starboard-souvenirs
+    name: Starboard Souvenirs
+    kind: shop
+    subtype: clothing
+    visible_after_mission: welcome-to-vice-city
+    area: downtown-vice-city
+    evidence:
+      basis: explicit-source
+      note: KeenGamer's store list. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-clothing-and-shoe-store-locations/
+        title: "KeenGamer: all clothing and shoe store locations"
+        accessed: "2026-11-29"
+  - id: vice-style
+    name: Vice Style
+    kind: shop
+    subtype: clothing
+    visible_after_mission: welcome-to-vice-city
+    area: downtown-vice-city
+    evidence:
+      basis: explicit-source
+      note: KeenGamer's store list. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-clothing-and-shoe-store-locations/
+        title: "KeenGamer: all clothing and shoe store locations"
+        accessed: "2026-11-29"
+  - id: sunshine-sallys
+    name: Sunshine Sally's
+    kind: shop
+    subtype: clothing
+    visible_after_mission: welcome-to-vice-city
+    area: downtown-vice-city
+    evidence:
+      basis: explicit-source
+      note: KeenGamer's store list. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-clothing-and-shoe-store-locations/
+        title: "KeenGamer: all clothing and shoe store locations"
+        accessed: "2026-11-29"
+  - id: dock-ring-souvenirs
+    name: Dock Ring Souvenirs
+    kind: shop
+    subtype: clothing
+    visible_after_mission: welcome-to-vice-city
+    area: downtown-vice-city
+    evidence:
+      basis: explicit-source
+      note: KeenGamer's store list. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-clothing-and-shoe-store-locations/
+        title: "KeenGamer: all clothing and shoe store locations"
+        accessed: "2026-11-29"
+  - id: coquina-box
+    name: Coquina Box
+    kind: shop
+    subtype: clothing
+    visible_after_mission: welcome-to-vice-city
+    area: downtown-vice-city
+    evidence:
+      basis: explicit-source
+      note: KeenGamer's store list. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-clothing-and-shoe-store-locations/
+        title: "KeenGamer: all clothing and shoe store locations"
+        accessed: "2026-11-29"
+  - id: knick-knack-paddle-shack
+    name: Knick Knack Paddle Shack
+    kind: shop
+    subtype: clothing
+    visible_after_mission: welcome-to-vice-city
+    area: downtown-vice-city
+    evidence:
+      basis: explicit-source
+      note: KeenGamer's store list. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-clothing-and-shoe-store-locations/
+        title: "KeenGamer: all clothing and shoe store locations"
+        accessed: "2026-11-29"
+  - id: island-gifts
+    name: Island Gifts
+    kind: shop
+    subtype: clothing
+    visible_after_mission: welcome-to-vice-city
+    area: downtown-vice-city
+    evidence:
+      basis: explicit-source
+      note: KeenGamer's store list. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-clothing-and-shoe-store-locations/
+        title: "KeenGamer: all clothing and shoe store locations"
+        accessed: "2026-11-29"
+  - id: washed-ashore-souvenirs
+    name: Washed Ashore Souvenirs
+    kind: shop
+    subtype: clothing
+    visible_after_mission: welcome-to-vice-city
+    area: downtown-vice-city
+    evidence:
+      basis: explicit-source
+      note: KeenGamer's store list. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-clothing-and-shoe-store-locations/
+        title: "KeenGamer: all clothing and shoe store locations"
+        accessed: "2026-11-29"
+  - id: larrys-lagoon
+    name: Larry's Lagoon
+    kind: shop
+    subtype: clothing
+    visible_after_mission: welcome-to-vice-city
+    area: vice-beach
+    evidence:
+      basis: explicit-source
+      note: KeenGamer's store list. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-clothing-and-shoe-store-locations/
+        title: "KeenGamer: all clothing and shoe store locations"
+        accessed: "2026-11-29"
+  - id: waves-vice-beach
+    name: Waves
+    kind: shop
+    subtype: clothing
+    visible_after_mission: welcome-to-vice-city
+    area: vice-beach
+    evidence:
+      basis: explicit-source
+      note: KeenGamer's store list. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-clothing-and-shoe-store-locations/
+        title: "KeenGamer: all clothing and shoe store locations"
+        accessed: "2026-11-29"
+  - id: gifts-a-gogo
+    name: Gifts A GoGo
+    kind: shop
+    subtype: clothing
+    visible_after_mission: welcome-to-vice-city
+    area: vice-beach
+    evidence:
+      basis: explicit-source
+      note: KeenGamer's store list. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-clothing-and-shoe-store-locations/
+        title: "KeenGamer: all clothing and shoe store locations"
+        accessed: "2026-11-29"
+  - id: beach-please
+    name: Beach Please
+    kind: shop
+    subtype: clothing
+    visible_after_mission: welcome-to-vice-city
+    area: vice-beach
+    evidence:
+      basis: explicit-source
+      note: KeenGamer's store list. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-clothing-and-shoe-store-locations/
+        title: "KeenGamer: all clothing and shoe store locations"
+        accessed: "2026-11-29"
+  - id: slinger-vice-city
+    name: Slinger
+    kind: shop
+    subtype: clothing
+    visible_after_mission: welcome-to-vice-city
+    area: vice-city
+    evidence:
+      basis: explicit-source
+      note: KeenGamer's store list. KeenGamer lists branches in Southside, Peacock Bay, Tequesta, the Decor District and Ocean Beach, none of which has an area of its own. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-clothing-and-shoe-store-locations/
+        title: "KeenGamer: all clothing and shoe store locations"
+        accessed: "2026-11-29"
+  - id: podium-sports-vice-city
+    name: Podium Sports
+    kind: shop
+    subtype: clothing
+    visible_after_mission: welcome-to-vice-city
+    area: vice-city
+    evidence:
+      basis: explicit-source
+      note: KeenGamer's store list. KeenGamer lists branches in Southside, Tequesta and Ocean Beach, none of which has an area of its own. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-clothing-and-shoe-store-locations/
+        title: "KeenGamer: all clothing and shoe store locations"
+        accessed: "2026-11-29"
+  - id: nola-vice-city
+    name: Nola
+    kind: shop
+    subtype: clothing
+    visible_after_mission: welcome-to-vice-city
+    area: vice-city
+    evidence:
+      basis: explicit-source
+      note: KeenGamer's store list. KeenGamer lists branches in Peacock Bay, the Decor District and Ocean Beach, none of which has an area of its own. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-clothing-and-shoe-store-locations/
+        title: "KeenGamer: all clothing and shoe store locations"
+        accessed: "2026-11-29"
+  - id: ferruccio-tucci-vice-city
+    name: Ferruccio Tucci
+    kind: shop
+    subtype: clothing
+    visible_after_mission: welcome-to-vice-city
+    area: vice-city
+    evidence:
+      basis: explicit-source
+      note: KeenGamer's store list. KeenGamer lists branches in the Decor District and Ocean Beach. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-clothing-and-shoe-store-locations/
+        title: "KeenGamer: all clothing and shoe store locations"
+        accessed: "2026-11-29"
+  - id: callus-vice-city
+    name: Callus
+    kind: shop
+    subtype: clothing
+    visible_after_mission: welcome-to-vice-city
+    area: vice-city
+    evidence:
+      basis: explicit-source
+      note: KeenGamer's store list. KeenGamer lists branches in the Decor District and Ocean Beach. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-clothing-and-shoe-store-locations/
+        title: "KeenGamer: all clothing and shoe store locations"
+        accessed: "2026-11-29"
+  - id: this-that-vice-city
+    name: This / That
+    kind: shop
+    subtype: clothing
+    visible_after_mission: welcome-to-vice-city
+    area: vice-city
+    evidence:
+      basis: explicit-source
+      note: KeenGamer's store list. KeenGamer lists branches in the Decor District and Ocean Beach. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-clothing-and-shoe-store-locations/
+        title: "KeenGamer: all clothing and shoe store locations"
+        accessed: "2026-11-29"
+  - id: mid-vice-city
+    name: Mid
+    kind: shop
+    subtype: clothing
+    visible_after_mission: welcome-to-vice-city
+    area: vice-city
+    evidence:
+      basis: explicit-source
+      note: KeenGamer's store list. KeenGamer lists two Ocean Beach branches. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-clothing-and-shoe-store-locations/
+        title: "KeenGamer: all clothing and shoe store locations"
+        accessed: "2026-11-29"
+  - id: alpha-sports-vice-city
+    name: Alpha Sports
+    kind: shop
+    subtype: clothing
+    visible_after_mission: welcome-to-vice-city
+    area: vice-city
+    evidence:
+      basis: explicit-source
+      note: KeenGamer's store list. KeenGamer lists four Ocean Beach branches. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-clothing-and-shoe-store-locations/
+        title: "KeenGamer: all clothing and shoe store locations"
+        accessed: "2026-11-29"
+  - id: endzone-vice-city
+    name: Endzone
+    kind: shop
+    subtype: clothing
+    visible_after_mission: welcome-to-vice-city
+    area: vice-city
+    evidence:
+      basis: explicit-source
+      note: KeenGamer's store list. KeenGamer lists branches in Ocean Beach and Washington Beach. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-clothing-and-shoe-store-locations/
+        title: "KeenGamer: all clothing and shoe store locations"
+        accessed: "2026-11-29"
+  - id: whs-vice-city
+    name: WHS
+    kind: shop
+    subtype: clothing
+    visible_after_mission: welcome-to-vice-city
+    area: vice-city
+    evidence:
+      basis: explicit-source
+      note: KeenGamer's store list. KeenGamer lists an Ocean Beach branch. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-clothing-and-shoe-store-locations/
+        title: "KeenGamer: all clothing and shoe store locations"
+        accessed: "2026-11-29"
+  - id: coastal-souvenirs
+    name: Coastal Souvenirs
+    kind: shop
+    subtype: clothing
+    visible_after_mission: welcome-to-vice-city
+    area: vice-city
+    evidence:
+      basis: explicit-source
+      note: KeenGamer's store list. KeenGamer lists it in Ocean Beach. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-clothing-and-shoe-store-locations/
+        title: "KeenGamer: all clothing and shoe store locations"
+        accessed: "2026-11-29"
+  - id: deluge-swimwear
+    name: De'luge Swimwear
+    kind: shop
+    subtype: clothing
+    visible_after_mission: welcome-to-vice-city
+    area: vice-city
+    evidence:
+      basis: explicit-source
+      note: KeenGamer's store list. KeenGamer lists it in Ocean Beach. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-clothing-and-shoe-store-locations/
+        title: "KeenGamer: all clothing and shoe store locations"
+        accessed: "2026-11-29"
+  - id: urban-legendz
+    name: Urban Legendz
+    kind: shop
+    subtype: clothing
+    visible_after_mission: welcome-to-vice-city
+    area: vice-city
+    evidence:
+      basis: explicit-source
+      note: KeenGamer's store list. KeenGamer lists it in Crosstown. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-clothing-and-shoe-store-locations/
+        title: "KeenGamer: all clothing and shoe store locations"
+        accessed: "2026-11-29"
+  - id: souvenir-shop-vice-city
+    name: Souvenir Shop
+    kind: shop
+    subtype: clothing
+    visible_after_mission: welcome-to-vice-city
+    area: vice-city
+    evidence:
+      basis: explicit-source
+      note: KeenGamer's store list. KeenGamer lists it in Balsero. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-clothing-and-shoe-store-locations/
+        title: "KeenGamer: all clothing and shoe store locations"
+        accessed: "2026-11-29"
+  - id: dollar-domain
+    name: Dollar Domain
+    kind: shop
+    subtype: clothing
+    visible_after_mission: welcome-to-vice-city
+    area: vice-city
+    evidence:
+      basis: explicit-source
+      note: KeenGamer's store list. KeenGamer lists it in Balsero. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-clothing-and-shoe-store-locations/
+        title: "KeenGamer: all clothing and shoe store locations"
+        accessed: "2026-11-29"
+  - id: eris-downtown
+    name: Eris
+    kind: shop
+    subtype: clothing
+    visible_after_mission: welcome-to-vice-city
+    area: downtown-vice-city
+    evidence:
+      basis: explicit-source
+      note: KeenGamer's store list. KeenGamer lists it by Sahara Arena, which VI Field Guide puts Downtown. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-clothing-and-shoe-store-locations/
+        title: "KeenGamer: all clothing and shoe store locations"
+        accessed: "2026-11-29"
+  - id: this-that-waning-sands
+    name: This / That
+    kind: shop
+    subtype: clothing
+    visible_after_mission: welcome-to-vice-city
+    area: leonard-county
+    evidence:
+      basis: explicit-source
+      note: KeenGamer's store list. KeenGamer lists it in Evergreen Mall, Waning Sands. No source ties it to a mission and no chapter is set in Leonard or Lummox County before Chapter 3, so it takes the first Vice City mission, the latest plausible gate.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-clothing-and-shoe-store-locations/
+        title: "KeenGamer: all clothing and shoe store locations"
+        accessed: "2026-11-29"
+  - id: mid-waning-sands
+    name: Mid
+    kind: shop
+    subtype: clothing
+    visible_after_mission: welcome-to-vice-city
+    area: leonard-county
+    evidence:
+      basis: explicit-source
+      note: KeenGamer's store list. KeenGamer lists it in Evergreen Mall, Waning Sands. No source ties it to a mission and no chapter is set in Leonard or Lummox County before Chapter 3, so it takes the first Vice City mission, the latest plausible gate.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-clothing-and-shoe-store-locations/
+        title: "KeenGamer: all clothing and shoe store locations"
+        accessed: "2026-11-29"
+  - id: alpha-sports-waning-sands
+    name: Alpha Sports
+    kind: shop
+    subtype: clothing
+    visible_after_mission: welcome-to-vice-city
+    area: leonard-county
+    evidence:
+      basis: explicit-source
+      note: KeenGamer's store list. KeenGamer lists it in Evergreen Mall, Waning Sands. No source ties it to a mission and no chapter is set in Leonard or Lummox County before Chapter 3, so it takes the first Vice City mission, the latest plausible gate.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-clothing-and-shoe-store-locations/
+        title: "KeenGamer: all clothing and shoe store locations"
+        accessed: "2026-11-29"
+  - id: ferruccio-tucci-waning-sands
+    name: Ferruccio Tucci
+    kind: shop
+    subtype: clothing
+    visible_after_mission: welcome-to-vice-city
+    area: leonard-county
+    evidence:
+      basis: explicit-source
+      note: KeenGamer's store list. KeenGamer lists it in Evergreen Mall, Waning Sands. No source ties it to a mission and no chapter is set in Leonard or Lummox County before Chapter 3, so it takes the first Vice City mission, the latest plausible gate.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-clothing-and-shoe-store-locations/
+        title: "KeenGamer: all clothing and shoe store locations"
+        accessed: "2026-11-29"
+  - id: podium-sports-waning-sands
+    name: Podium Sports
+    kind: shop
+    subtype: clothing
+    visible_after_mission: welcome-to-vice-city
+    area: leonard-county
+    evidence:
+      basis: explicit-source
+      note: KeenGamer's store list. KeenGamer lists it in Evergreen Mall, Waning Sands. No source ties it to a mission and no chapter is set in Leonard or Lummox County before Chapter 3, so it takes the first Vice City mission, the latest plausible gate.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-clothing-and-shoe-store-locations/
+        title: "KeenGamer: all clothing and shoe store locations"
+        accessed: "2026-11-29"
+  - id: callus-waning-sands
+    name: Callus
+    kind: shop
+    subtype: clothing
+    visible_after_mission: welcome-to-vice-city
+    area: leonard-county
+    evidence:
+      basis: explicit-source
+      note: KeenGamer's store list. KeenGamer lists it in Evergreen Mall, Waning Sands. No source ties it to a mission and no chapter is set in Leonard or Lummox County before Chapter 3, so it takes the first Vice City mission, the latest plausible gate.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-clothing-and-shoe-store-locations/
+        title: "KeenGamer: all clothing and shoe store locations"
+        accessed: "2026-11-29"
+  - id: bargain-world
+    name: Bargain World
+    kind: shop
+    subtype: clothing
+    visible_after_mission: ambulance-chaser
+    area: port-gellhorn
+    evidence:
+      basis: explicit-source
+      note: KeenGamer's store list. KeenGamer puts it in southern Port Gellhorn. No source ties it to a mission; Kelly County opens as the base in Chapter 2 with Ambulance Chaser, as for the Starlet Motel pool, so that is the latest plausible gate.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-clothing-and-shoe-store-locations/
+        title: "KeenGamer: all clothing and shoe store locations"
+        accessed: "2026-11-29"
+  - id: whs-port-gellhorn
+    name: WHS
+    kind: shop
+    subtype: clothing
+    visible_after_mission: ambulance-chaser
+    area: port-gellhorn
+    evidence:
+      basis: explicit-source
+      note: KeenGamer's store list. No source ties it to a mission; Kelly County opens as the base in Chapter 2 with Ambulance Chaser, as for the Starlet Motel pool, so that is the latest plausible gate.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-clothing-and-shoe-store-locations/
+        title: "KeenGamer: all clothing and shoe store locations"
+        accessed: "2026-11-29"
+  - id: jasons-house
+    name: Jason's stilt house
+    kind: safehouse
+    visible_after_mission: gone-fishing
+    lost_at_mission: tourist-trap
+    area: key-lento
+    evidence:
+      basis: two-sources
+      note: "KeenGamer: the stilt house on the Key Lento marina that Brian lends Jason; it can't be bought. gta.wiki gives Gone Fishing as the unlock and no source gives an earlier one, so Gone Fishing is the gate. Lost at the Tourist Trap gate, as the back-deck weights are."
+    sources:
+      - url: https://www.keengamer.com/articles/guides/how-to-save-in-gta-6-manual-saves-autosave-and-safehouses/
+        title: "KeenGamer: saves and safehouses"
+        accessed: "2026-11-29"
+      - url: https://gta.wiki/w/Jason%27s_Safehouse
+        title: "gta.wiki: Jason's Safehouse"
+        accessed: "2026-11-29"
+  - id: starlet-motel
+    name: Starlet Motel
+    kind: safehouse
+    visible_after_mission: whats-in-the-bag
+    lost_at_mission: checking-out
+    area: port-gellhorn
+    evidence:
+      basis: two-sources
+      note: KeenGamer has Jason recover at the motel on US-183 in Port Gellhorn and lose the room after Checking Out; gta.wiki agrees on both ends. The area is Port Gellhorn, as for the pool weights. gta.wiki says the room is had after Discharge Time; the motel-rent item is already open at What's in the Bag, so that is the gate.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-chapter-2-guide-all-missables-and-things-to-do-before-checking-out/
+        title: "KeenGamer: Chapter 2 missables"
+        accessed: "2026-11-29"
+      - url: https://gta.wiki/w/Starlet_Motel
+        title: "gta.wiki: Starlet Motel"
+        accessed: "2026-11-29"
+      - url: https://gta.wiki/w/Safehouses_in_GTA_VI
+        title: "gta.wiki: safehouses"
+        accessed: "2026-11-29"
+  - id: ron-car-wash-salton
+    name: RON Car Wash
+    kind: service
+    visible_after_mission: welcome-to-vice-city
+    area: salton
+    evidence:
+      basis: explicit-source
+      note: "VI Field Guide only: it lists this car wash in Salton. The wash is cosmetic. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do."
+    sources:
+      - url: https://vifieldguide.com/guides/shops/
+        title: "VI Field Guide: shops"
+        accessed: "2026-11-29"
+  - id: xero-car-wash-la-perle
+    name: Xero Car Wash
+    kind: service
+    visible_after_mission: welcome-to-vice-city
+    area: la-perle
+    evidence:
+      basis: explicit-source
+      note: "VI Field Guide only: it lists this car wash in La Perle. The wash is cosmetic. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do."
+    sources:
+      - url: https://vifieldguide.com/guides/shops/
+        title: "VI Field Guide: shops"
+        accessed: "2026-11-29"
+  - id: ron-car-wash-bayside
+    name: RON Car Wash
+    kind: service
+    visible_after_mission: welcome-to-vice-city
+    area: bayside
+    evidence:
+      basis: explicit-source
+      note: "VI Field Guide only: it lists this car wash in Bayside. The wash is cosmetic. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do."
+    sources:
+      - url: https://vifieldguide.com/guides/shops/
+        title: "VI Field Guide: shops"
+        accessed: "2026-11-29"
+  - id: thrillbilly-mud-club
+    name: Thrillbilly Mud Club
+    kind: activity
+    visible_after_mission: afternoon-delight
+    area: kelly-county
+    evidence:
+      basis: two-sources
+      note: Dirt-track and oval races. VI Field Guide and PowerPyx put it in North Kelly County; gta.wiki says Ambrosia, so the row sits on the county. Both A sources say Billy's Chapter 2 job Thrillbillies opens it, and the checklist's Mud Club item is open from Afternoon Delight.
+    sources:
+      - url: https://www.vifieldguide.com/guides/races-and-ranges/
+        title: "VI Field Guide: races and ranges"
+        accessed: "2026-11-29"
+      - url: https://www.powerpyx.com/gta-6-all-unique-race-locations-racing-activities/
+        title: "PowerPyx: all race locations"
+        accessed: "2026-11-29"
+      - url: https://gta.wiki/w/Thrillbilly_Mud_Club
+        title: "gta.wiki: Thrillbilly Mud Club"
+        accessed: "2026-11-29"
+  - id: gellhorn-international-raceway
+    name: Gellhorn International Raceway
+    kind: activity
+    fee: Entry fee and car rental
+    visible_after_mission: ambulance-chaser
+    area: port-gellhorn
+    evidence:
+      basis: two-sources
+      note: Both put the track just south of Port Gellhorn; an introduction race opens the series. Neither gives the fee amounts. No source ties it to a mission; Kelly County opens as the base in Chapter 2 with Ambulance Chaser, as for the Starlet Motel pool, so that is the latest plausible gate.
+    sources:
+      - url: https://www.vifieldguide.com/guides/races-and-ranges/
+        title: "VI Field Guide: races and ranges"
+        accessed: "2026-11-29"
+      - url: https://www.powerpyx.com/gta-6-all-unique-race-locations-racing-activities/
+        title: "PowerPyx: all race locations"
+        accessed: "2026-11-29"
+  - id: ambrosia-raceway
+    name: Ambrosia Raceway
+    kind: activity
+    visible_after_mission: ambulance-chaser
+    area: ambrosia
+    evidence:
+      basis: two-sources
+      note: A demolition track on the north side of Ambrosia. No source ties it to a mission; Kelly County opens as the base in Chapter 2 with Ambulance Chaser, as for the Starlet Motel pool, so that is the latest plausible gate.
+    sources:
+      - url: https://www.vifieldguide.com/guides/races-and-ranges/
+        title: "VI Field Guide: races and ranges"
+        accessed: "2026-11-29"
+      - url: https://www.powerpyx.com/gta-6-all-unique-race-locations-racing-activities/
+        title: "PowerPyx: all race locations"
+        accessed: "2026-11-29"
+  - id: boone-speedway
+    name: Boone Speedway
+    kind: activity
+    visible_after_mission: welcome-to-vice-city
+    area: hamlet
+    evidence:
+      basis: two-sources
+      note: An elimination track in the south-west corner of Hamlet. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+    sources:
+      - url: https://www.vifieldguide.com/guides/races-and-ranges/
+        title: "VI Field Guide: races and ranges"
+        accessed: "2026-11-29"
+      - url: https://www.powerpyx.com/gta-6-all-unique-race-locations-racing-activities/
+        title: "PowerPyx: all race locations"
+        accessed: "2026-11-29"
+  - id: griffin-shooting-range
+    name: Griffin Shooting Range
+    kind: activity
+    fee: $5 waiver, $10 gun rental
+    visible_after_mission: welcome-to-vice-city
+    area: vice-city
+    evidence:
+      basis: two-sources
+      note: Both put it in north-west Vice City with no district, and agree on the $5 waiver pass and $10 rental. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+    sources:
+      - url: https://www.vifieldguide.com/guides/races-and-ranges/
+        title: "VI Field Guide: races and ranges"
+        accessed: "2026-11-29"
+      - url: https://www.powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges/
+        title: "PowerPyx: shooting range challenges"
+        accessed: "2026-11-29"
+  - id: king-gator-adventure-golf
+    name: King Gator Adventure Golf
+    kind: activity
+    visible_after_mission: welcome-to-vice-city
+    area: vice-dale-county
+    evidence:
+      basis: explicit-source
+      note: Mini golf in Buckskin Swamp, which has no area of its own. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+    sources:
+      - url: https://www.powerpyx.com/gta-6-all-golf-course-locations/
+        title: "PowerPyx: all golf course locations"
+        accessed: "2026-11-29"
+  - id: frontier-adventure-golf
+    name: Frontier Adventure Golf
+    kind: activity
+    visible_after_mission: welcome-to-vice-city
+    area: leonard-county
+    evidence:
+      basis: explicit-source
+      note: Mini golf at Waning Sands, Leonard County. No source ties it to a mission and no chapter is set in Leonard or Lummox County before Chapter 3, so it takes the first Vice City mission, the latest plausible gate.
+    sources:
+      - url: https://www.powerpyx.com/gta-6-all-golf-course-locations/
+        title: "PowerPyx: all golf course locations"
+        accessed: "2026-11-29"
+  - id: dino-golf-challenge
+    name: Dino Golf Challenge
+    kind: activity
+    visible_after_mission: ambulance-chaser
+    area: kelly-county
+    evidence:
+      basis: explicit-source
+      note: Mini golf at Frogswater, which has no area of its own. No source ties it to a mission; Kelly County opens as the base in Chapter 2 with Ambulance Chaser, as for the Starlet Motel pool, so that is the latest plausible gate.
+    sources:
+      - url: https://www.powerpyx.com/gta-6-all-golf-course-locations/
+        title: "PowerPyx: all golf course locations"
+        accessed: "2026-11-29"
+  - id: leaf-links-golf
+    name: Leaf Links Golf Club
+    kind: activity
+    visible_after_mission: welcome-to-vice-city
+    area: vice-beach
+    evidence:
+      basis: explicit-source
+      note: A full golf course at Leaf Links, Vice Beach. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+    sources:
+      - url: https://www.powerpyx.com/gta-6-all-golf-course-locations/
+        title: "PowerPyx: all golf course locations"
+        accessed: "2026-11-29"
+  - id: mount-hailes-golf
+    name: Mount Hailes Club
+    kind: activity
+    visible_after_mission: welcome-to-vice-city
+    area: leonard-county
+    evidence:
+      basis: explicit-source
+      note: A full golf course at Waning Sands, Leonard County. No source ties it to a mission and no chapter is set in Leonard or Lummox County before Chapter 3, so it takes the first Vice City mission, the latest plausible gate.
+    sources:
+      - url: https://www.powerpyx.com/gta-6-all-golf-course-locations/
+        title: "PowerPyx: all golf course locations"
+        accessed: "2026-11-29"
+  - id: the-rusty-anchor
+    name: The Rusty Anchor
+    kind: activity
+    visible_after_mission: swamped
+    area: key-lento
+    evidence:
+      basis: explicit-source
+      note: A pool opponent at the bar where Chapter 1's story pool game is played. The optional mission Ring the Bell, open from Swamped, already sends the player there, so Swamped is the gate.
+    sources:
+      - url: https://www.powerpyx.com/gta-6-all-pool-opponent-locations/
+        title: "PowerPyx: all pool opponent locations"
+        accessed: "2026-11-29"
+  - id: skeeters
+    name: Skeeter's
+    kind: activity
+    visible_after_mission: welcome-to-vice-city
+    area: hamlet
+    evidence:
+      basis: explicit-source
+      note: A pool opponent on the south edge of Hamlet. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+    sources:
+      - url: https://www.powerpyx.com/gta-6-all-pool-opponent-locations/
+        title: "PowerPyx: all pool opponent locations"
+        accessed: "2026-11-29"
+  - id: zoticos
+    name: Zotico's
+    kind: activity
+    visible_after_mission: welcome-to-vice-city
+    area: vice-city
+    evidence:
+      basis: explicit-source
+      note: A pool opponent on the west edge of Balsero, which has no area of its own. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+    sources:
+      - url: https://www.powerpyx.com/gta-6-all-pool-opponent-locations/
+        title: "PowerPyx: all pool opponent locations"
+        accessed: "2026-11-29"
+  - id: the-thirsty-wolf
+    name: The Thirsty Wolf
+    kind: activity
+    visible_after_mission: welcome-to-vice-city
+    area: belville
+    evidence:
+      basis: explicit-source
+      note: A pool opponent on the north-west edge of Belville. No source ties it to a mission and no chapter is set in Leonard or Lummox County before Chapter 3, so it takes the first Vice City mission, the latest plausible gate.
+    sources:
+      - url: https://www.powerpyx.com/gta-6-all-pool-opponent-locations/
+        title: "PowerPyx: all pool opponent locations"
+        accessed: "2026-11-29"
+  - id: jacobs-tavern
+    name: Jacob's Tavern
+    kind: activity
+    visible_after_mission: welcome-to-vice-city
+    area: millport
+    evidence:
+      basis: explicit-source
+      note: A pool opponent on the east side of Millport. No source ties it to a mission and no chapter is set in Leonard or Lummox County before Chapter 3, so it takes the first Vice City mission, the latest plausible gate.
+    sources:
+      - url: https://www.powerpyx.com/gta-6-all-pool-opponent-locations/
+        title: "PowerPyx: all pool opponent locations"
+        accessed: "2026-11-29"
+  - id: delights-cabaret
+    name: Delights Cabaret
+    kind: activity
+    visible_after_mission: ambulance-chaser
+    area: port-gellhorn
+    evidence:
+      basis: explicit-source
+      note: A pool opponent in Port Gellhorn. No source ties it to a mission; Kelly County opens as the base in Chapter 2 with Ambulance Chaser, as for the Starlet Motel pool, so that is the latest plausible gate.
+    sources:
+      - url: https://www.powerpyx.com/gta-6-all-pool-opponent-locations/
+        title: "PowerPyx: all pool opponent locations"
+        accessed: "2026-11-29"
+  - id: kowaachobee-cafe-and-bar
+    name: Kowaachobee Cafe & Bar
+    kind: activity
+    visible_after_mission: ambulance-chaser
+    area: kelly-county
+    evidence:
+      basis: explicit-source
+      note: A pool opponent in Buckskin Swamp, Kelly County, which has no area of its own. No source ties it to a mission; Kelly County opens as the base in Chapter 2 with Ambulance Chaser, as for the Starlet Motel pool, so that is the latest plausible gate.
+    sources:
+      - url: https://www.powerpyx.com/gta-6-all-pool-opponent-locations/
+        title: "PowerPyx: all pool opponent locations"
+        accessed: "2026-11-29"
+  - id: fleeca-field
+    name: Fleeca Field
+    kind: landmark
+    visible_after_mission: welcome-to-vice-city
+    area: rockridge
+    description: The retractable-roof home of the Vice City Manatees.
+    evidence:
+      basis: two-sources
+      note: VI Field Guide only at tier A; gta.wiki (tier B) agrees on the place. A WAiNK landmark scan; gta.wiki puts the stadium in Rockridge. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+    sources:
+      - url: https://vifieldguide.com/collectibles/waink-locations/
+        title: "VI Field Guide: WAiNK scan locations"
+        accessed: "2026-11-29"
+      - url: https://gta.wiki/w/Fleeca_Field
+        title: "gta.wiki: Fleeca Field"
+        accessed: "2026-11-29"
+  - id: sahara-arena
+    name: Sahara Arena
+    kind: landmark
+    visible_after_mission: welcome-to-vice-city
+    area: downtown-vice-city
+    evidence:
+      basis: explicit-source
+      note: VI Field Guide only. A WAiNK landmark scan, Downtown. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+    sources:
+      - url: https://vifieldguide.com/collectibles/waink-locations/
+        title: "VI Field Guide: WAiNK scan locations"
+        accessed: "2026-11-29"
+  - id: courtland-park-stadium
+    name: Courtland Park Stadium
+    kind: landmark
+    visible_after_mission: welcome-to-vice-city
+    area: vice-dale-county
+    evidence:
+      basis: explicit-source
+      note: VI Field Guide only. A WAiNK landmark scan on Catalan Key, which has no area of its own. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+    sources:
+      - url: https://vifieldguide.com/collectibles/waink-locations/
+        title: "VI Field Guide: WAiNK scan locations"
+        accessed: "2026-11-29"
+  - id: aqua-stadium
+    name: Aqua Stadium
+    kind: landmark
+    visible_after_mission: welcome-to-vice-city
+    area: vice-dale-county
+    evidence:
+      basis: explicit-source
+      note: VI Field Guide only. A WAiNK landmark scan on Gloriana Key, which has no area of its own. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+    sources:
+      - url: https://vifieldguide.com/collectibles/waink-locations/
+        title: "VI Field Guide: WAiNK scan locations"
+        accessed: "2026-11-29"
+  - id: vice-city-sign
+    name: Vice City Sign
+    kind: landmark
+    visible_after_mission: welcome-to-vice-city
+    area: vice-dale-county
+    description: Giant letters at the end of the airport runways.
+    evidence:
+      basis: two-sources
+      note: VI Field Guide only at tier A; gta.wiki (tier B) agrees on the place. A WAiNK landmark scan at Three Toe Lake; gta.wiki puts it at the end of the airport runways. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+    sources:
+      - url: https://vifieldguide.com/collectibles/waink-locations/
+        title: "VI Field Guide: WAiNK scan locations"
+        accessed: "2026-11-29"
+      - url: https://gta.wiki/w/Vice_City_Sign
+        title: "gta.wiki: Vice City Sign"
+        accessed: "2026-11-29"
+  - id: ocean-view-hotel
+    name: Ocean View Hotel
+    kind: landmark
+    visible_after_mission: welcome-to-vice-city
+    area: vice-beach
+    evidence:
+      basis: explicit-source
+      note: "KeenGamer: a pink-neon hotel you can visit in Vice Beach. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do."
+    sources:
+      - url: https://www.keengamer.com/articles/guides/11-biggest-gta-series-easter-eggs-in-gta-6-from-michaels-boat-to-vice-city/
+        title: "KeenGamer: 11 biggest GTA series easter eggs"
+        accessed: "2026-11-29"
+  - id: badger-r-and-d-tower
+    name: Badger R&D Tower
+    kind: landmark
+    visible_after_mission: gear-up
+    area: key-lento
+    description: A radio tower with an office at the top of its ladders.
+    evidence:
+      basis: two-sources
+      note: "A WAiNK landmark scan in Key Lento; KeenGamer has ladders up to an office on top. No source ties it to a mission. Gear Up, the Key Lento shops' gate, is taken as the latest plausible bound."
+    sources:
+      - url: https://vifieldguide.com/collectibles/waink-locations/
+        title: "VI Field Guide: WAiNK scan locations"
+        accessed: "2026-11-29"
+      - url: https://www.keengamer.com/articles/guides/how-to-open-the-vice-city-portal-in-gta-6-and-get-tommy-vercettis-shirt/
+        title: "KeenGamer: how to open the Vice City portal"
+        accessed: "2026-11-29"
+  - id: old-goliath
+    name: Old Goliath
+    kind: landmark
+    visible_after_mission: ambulance-chaser
+    area: ambrosia
+    evidence:
+      basis: explicit-source
+      note: VI Field Guide only. A WAiNK landmark scan in Ambrosia. No source ties it to a mission; Kelly County opens as the base in Chapter 2 with Ambulance Chaser, as for the Starlet Motel pool, so that is the latest plausible gate.
+    sources:
+      - url: https://vifieldguide.com/collectibles/waink-locations/
+        title: "VI Field Guide: WAiNK scan locations"
+        accessed: "2026-11-29"
+  - id: gellhorn-fun-fair
+    name: Gellhorn Fun Fair
+    kind: landmark
+    visible_after_mission: ambulance-chaser
+    area: port-gellhorn
+    evidence:
+      basis: explicit-source
+      note: VI Field Guide only. A WAiNK landmark scan in Port Gellhorn. No source ties it to a mission; Kelly County opens as the base in Chapter 2 with Ambulance Chaser, as for the Starlet Motel pool, so that is the latest plausible gate.
+    sources:
+      - url: https://vifieldguide.com/collectibles/waink-locations/
+        title: "VI Field Guide: WAiNK scan locations"
+        accessed: "2026-11-29"
+  - id: st-lucia-lighthouse
+    name: St. Lucia Lighthouse
+    kind: landmark
+    visible_after_mission: welcome-to-vice-city
+    area: leonard-county
+    evidence:
+      basis: two-sources
+      note: VI Field Guide only at tier A; gta.wiki (tier B) agrees on the place. Both put it on Little Hardin Island, Leonard County, which has no area of its own. No source ties it to a mission and no chapter is set in Leonard or Lummox County before Chapter 3, so it takes the first Vice City mission, the latest plausible gate.
+    sources:
+      - url: https://vifieldguide.com/collectibles/waink-locations/
+        title: "VI Field Guide: WAiNK scan locations"
+        accessed: "2026-11-29"
+      - url: https://gta.wiki/w/St._Lucia_Lighthouse
+        title: "gta.wiki: St. Lucia Lighthouse"
+        accessed: "2026-11-29"
+  - id: hoffman-observatory
+    name: Hoffman Observatory
+    kind: landmark
+    visible_after_mission: ambulance-chaser
+    area: kelly-county
+    evidence:
+      basis: explicit-source
+      note: VI Field Guide only. A WAiNK landmark scan in North Kelly County. No source ties it to a mission; Kelly County opens as the base in Chapter 2 with Ambulance Chaser, as for the Starlet Motel pool, so that is the latest plausible gate.
+    sources:
+      - url: https://vifieldguide.com/collectibles/waink-locations/
+        title: "VI Field Guide: WAiNK scan locations"
+        accessed: "2026-11-29"
+  - id: kalaga-lookout
+    name: Kalaga Lookout
+    kind: viewpoint
+    visible_after_mission: welcome-to-vice-city
+    area: mount-kalaga
+    evidence:
+      basis: explicit-source
+      note: VI Field Guide only. A WAiNK landmark scan in Mount Kalaga National Park. No source ties it to a mission and no chapter is set in Leonard or Lummox County before Chapter 3, so it takes the first Vice City mission, the latest plausible gate.
+    sources:
+      - url: https://vifieldguide.com/collectibles/waink-locations/
+        title: "VI Field Guide: WAiNK scan locations"
+        accessed: "2026-11-29"
+  - id: lovers-lookout
+    name: Lovers Lookout
+    kind: viewpoint
+    visible_after_mission: welcome-to-vice-city
+    area: mount-kalaga
+    evidence:
+      basis: explicit-source
+      note: VI Field Guide only. A WAiNK curiosity scan in Mount Kalaga National Park. No source ties it to a mission and no chapter is set in Leonard or Lummox County before Chapter 3, so it takes the first Vice City mission, the latest plausible gate.
+    sources:
+      - url: https://vifieldguide.com/collectibles/waink-locations/
+        title: "VI Field Guide: WAiNK scan locations"
+        accessed: "2026-11-29"
+  - id: pelican-valley-observation-tower
+    name: Pelican Valley Observation Tower
+    kind: viewpoint
+    visible_after_mission: gear-up
+    area: grassrivers
+    evidence:
+      basis: explicit-source
+      note: "VI Field Guide only. A WAiNK landmark scan in Grassrivers. No source ties it to a mission. Gear Up, the Mariana County shops' gate, is taken as the latest plausible bound."
+    sources:
+      - url: https://vifieldguide.com/collectibles/waink-locations/
+        title: "VI Field Guide: WAiNK scan locations"
+        accessed: "2026-11-29"
+  - id: halloween-house
+    name: Halloween house
+    kind: easter-egg
+    visible_after_mission: gear-up
+    area: capri
+    description: A house in Capri that keeps its Halloween decorations up all year.
+    evidence:
+      basis: explicit-source
+      note: "VI Field Guide only. A WAiNK curiosity scan in Capri. No source ties it to a mission. Gear Up, the Mariana County shops' gate, is taken as the latest plausible bound."
+    sources:
+      - url: https://vifieldguide.com/collectibles/waink-locations/
+        title: "VI Field Guide: WAiNK scan locations"
+        accessed: "2026-11-29"
+  - id: spaceship-house
+    name: Spaceship house
+    kind: easter-egg
+    visible_after_mission: ambulance-chaser
+    area: ambrosia
+    description: A house in Ambrosia built to look like a landed spaceship.
+    evidence:
+      basis: explicit-source
+      note: VI Field Guide only. A WAiNK curiosity scan in Ambrosia. No source ties it to a mission; Kelly County opens as the base in Chapter 2 with Ambulance Chaser, as for the Starlet Motel pool, so that is the latest plausible gate.
+    sources:
+      - url: https://vifieldguide.com/collectibles/waink-locations/
+        title: "VI Field Guide: WAiNK scan locations"
+        accessed: "2026-11-29"
+  - id: tv-killers-apartment
+    name: The TV killer's apartment
+    kind: easter-egg
+    visible_after_mission: welcome-to-vice-city
+    area: vice-beach
+    description: The locked last door on the second-floor walkway of Trinity Apartments, Washington Island, with clues to a TV serial killer.
+    evidence:
+      basis: explicit-source
+      note: KeenGamer puts Trinity Apartments on Washington Island, Vice Beach; the door stays locked and there is no interior. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-dexter-easter-egg-apartment-location-and-clues/
+        title: "KeenGamer: Dexter easter egg apartment"
+        accessed: "2026-11-29"
+  - id: vice-city-portal
+    name: Vice City portal
+    kind: easter-egg
+    visible_after_mission: welcome-to-vice-city
+    area: hamlet
+    description: A chain of substation clues that starts at the Badger tower in Key Lento and ends at night at Reactor 2 of the power station east of Hamlet.
+    evidence:
+      basis: explicit-source
+      note: "KeenGamer: twelve substation stops, then a night window at the reactor; the row sits where it ends. A stop is in Downtown Vice City, so it takes the Vice City gate. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do."
+    sources:
+      - url: https://www.keengamer.com/articles/guides/how-to-open-the-vice-city-portal-in-gta-6-and-get-tommy-vercettis-shirt/
+        title: "KeenGamer: how to open the Vice City portal"
+        accessed: "2026-11-29"
+  - id: michaels-boat
+    name: Michael's boat
+    kind: easter-egg
+    visible_after_mission: gone-fishing
+    lost_at_mission: tourist-trap
+    area: key-lento
+    description: The boat moored outside Jason's house shows a Los Santos map on its GPS.
+    evidence:
+      basis: explicit-source
+      note: "KeenGamer: the boat outside Jason's house in Chapter 1. It goes with the house, so it takes the house's gate (Gone Fishing) and is lost at the Tourist Trap gate."
+    sources:
+      - url: https://www.keengamer.com/articles/guides/11-biggest-gta-series-easter-eggs-in-gta-6-from-michaels-boat-to-vice-city/
+        title: "KeenGamer: 11 biggest GTA series easter eggs"
+        accessed: "2026-11-29"
+  - id: street-racers-car
+    name: The street racer's car
+    kind: easter-egg
+    visible_after_mission: welcome-to-vice-city
+    area: vice-dale-county
+    description: A film car hidden in a mansion garage near Neptune Circle on Vespucci Island; cut the alarm before you take it.
+    evidence:
+      basis: explicit-source
+      note: KeenGamer puts it on Vespucci Island, which has no area of its own, and says it can be taken once Vice City is open. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-fast-and-furious-secret-car-location/
+        title: "KeenGamer: Fast and Furious secret car"
+        accessed: "2026-11-29"
+  - id: roadside-abduction
+    name: Roadside abduction
+    kind: easter-egg
+    visible_after_mission: ambulance-chaser
+    area: port-gellhorn
+    description: "After 2 AM, alone, on the dirt roads north-west of the Starlet Motel: a car with open doors and a trail of clothes toward a blue light."
+    evidence:
+      basis: explicit-source
+      note: "VI Field Guide only. VI Field Guide: part one of three, done in Chapter 2 with the motel as base. It needs the motel as base, which Chapter 2 gives from Ambulance Chaser."
+    sources:
+      - url: https://vifieldguide.com/guides/mysteries/
+        title: "VI Field Guide: mysteries"
         accessed: "2026-11-29"
