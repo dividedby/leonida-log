@@ -4,6 +4,7 @@ import { Chip } from "@/components/Chip/Chip";
 import { ExitSign } from "@/components/ExitSign/ExitSign";
 import { LockedRow } from "@/components/LockedRow/LockedRow";
 import { NavRow } from "@/components/NavRow/NavRow";
+import { PoiSpoiler } from "@/components/PoiSpoiler/PoiSpoiler";
 import { PostcardHeader } from "@/components/PostcardHeader/PostcardHeader";
 import { PrimaryButton } from "@/components/PrimaryButton/PrimaryButton";
 import { ProgressBar } from "@/components/ProgressBar/ProgressBar";
@@ -229,6 +230,68 @@ function Column({ theme }: { theme: "light" | "dark" }) {
             </>
           }
         />
+      </Specimen>
+
+      <Specimen name="PoiSpoiler">
+        <PoiSpoiler
+          name="The hidden radio"
+          description="Tune the dial in the shack to hear it."
+        />
+      </Specimen>
+
+      <Specimen name="Places">
+        <CategoryHeader title="Landmarks" done={1} total={2} />
+        <ChecklistDemo
+          rows={[
+            {
+              id: `${theme}-poi-landmark`,
+              label: "Vice Beach pier",
+              checked: true,
+              tag: "Vice City",
+              description: "A quiet corner worth a look.",
+            },
+            {
+              id: `${theme}-poi-viewpoint`,
+              label: "Lighthouse lookout",
+              checked: false,
+              tag: "Leonida Keys",
+              description: "The whole bay from the top.",
+            },
+          ]}
+        />
+        <CategoryHeader title="Easter eggs" done={1} total={2} />
+        <ChecklistDemo
+          rows={[
+            {
+              id: `${theme}-poi-egg`,
+              label: "The hidden radio",
+              checked: false,
+              tag: "Port Gellhorn",
+              ariaLabel: "Easter egg",
+              spoiler: (
+                <PoiSpoiler
+                  name="The hidden radio"
+                  description="Tune the dial in the shack to hear it."
+                />
+              ),
+            },
+            {
+              id: `${theme}-poi-egg-found`,
+              label: "The talking parrot",
+              checked: true,
+              tag: "Vice City",
+              description: "Feed it a cracker.",
+            },
+          ]}
+        />
+        <LockedRow count={5} unlockMission="Welcome to Vice City" />
+        <CategoryHeader title="Shops" count={2} />
+        <TrainingPlaceRow
+          name="Beach Threads"
+          tag="Vice Beach"
+          detail="Clothing"
+        />
+        <TrainingPlaceRow name="Gun Den" tag="Vice City" detail="Weapons" />
       </Specimen>
 
       <Specimen name="Stats how-to">

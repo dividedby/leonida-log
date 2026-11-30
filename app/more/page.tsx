@@ -5,6 +5,7 @@ import { PostcardHeader } from "@/components/PostcardHeader/PostcardHeader";
 import { TabBar } from "@/components/TabBar/TabBar";
 import { collectionsView, setsAt100Label } from "@/lib/collections";
 import { moreView } from "@/lib/more";
+import { placesFoundLabel, placesView } from "@/lib/places";
 import { getCurated, getRepository } from "@/lib/server/data";
 import { setTheme } from "./actions";
 import styles from "./page.module.css";
@@ -23,6 +24,12 @@ export default function More() {
     curated,
     currentMission,
     getRepository().collectibleCounts(),
+  ).header;
+  // Visible discovery POIs only, for the same reason (ADR 0018).
+  const places = placesView(
+    curated,
+    currentMission,
+    getRepository().poiVisits(),
   ).header;
 
   return (
@@ -49,6 +56,12 @@ export default function More() {
           name="Collections"
           badge={0}
           subtitle={setsAt100Label(collections)}
+        />
+        <NavRow
+          href="/more/places"
+          name="Places"
+          badge={0}
+          subtitle={placesFoundLabel(places)}
         />
         {view.research.map((section) => (
           <section key={section.title} className={styles.row}>
