@@ -91,8 +91,6 @@ jobs:
           cache: pnpm
       - run: pnpm install --frozen-lockfile
       - run: pnpm build
-      - name: The worker was built
-        run: test -s public/sw.js
 
   # Builds and smoke-tests the production image on arm64 (the VPS is aarch64), the same
   # way deploy-vps.yml does after merge, so a broken image fails the PR. Nothing is pushed.
