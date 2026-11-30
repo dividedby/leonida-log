@@ -83,17 +83,23 @@ describe("areaTextLeaks", () => {
       leak: "training rule Strength names Region Two",
     },
     {
-      name: "training place name",
-      edit: (r) => (r.training.places[0].name = "Gym in District One"),
-      leak: "training place p1 names District One",
+      name: "POI name",
+      edit: (r) => (r.pois.pois[0].name = "Gym in District One"),
+      leak: "poi p1 names District One",
     },
     {
-      name: "training place fee through an alias",
+      name: "POI fee through an alias",
       edit: (r) => {
         r.areas.areas[1].aliases = ["Twoland"];
-        r.training.places[0].fee = "$5, Twoland only";
+        r.pois.pois[0].fee = "$5, Twoland only";
       },
-      leak: "training place p1 names Region Two",
+      leak: "poi p1 names Region Two",
+    },
+    {
+      name: "POI description",
+      edit: (r) =>
+        (r.pois.pois[7].description = "Best seen from District One."),
+      leak: "poi lm1 names District One",
     },
     {
       name: "training challenge title",
@@ -147,9 +153,8 @@ describe("areaTextLeaks", () => {
         (r.missions.chapters[1].title = "Region Two Rising"),
     },
     {
-      name: "a training place visible once the area is",
-      edit: (r: FixtureRaw) =>
-        (r.training.places[1].name = "Gym in Region Two"),
+      name: "a POI visible once the area is",
+      edit: (r: FixtureRaw) => (r.pois.pois[1].name = "Gym in Region Two"),
     },
     {
       name: "a training challenge visible once the area is",

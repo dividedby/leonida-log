@@ -1,0 +1,325 @@
+# Points of interest (ADR 0018, docs/plans/v6.md): the places the app lists, one
+# `kind` each. Today the file holds only the 12 training places Where to train
+# on /stats shows (ADR 0012), moved here from training.yaml as `kind: training`
+# with their text, gates and sources unchanged. Each carries its own
+# visible_after_mission (ADR 0002) and a required `area`, which must be visible
+# no later than the POI (checked in lib/curated.ts).
+#
+# Kinds: training, shop, safehouse, service, activity, landmark, easter-egg and
+# viewpoint. Only a shop has a `subtype` (clothing, weapons, vehicle-mods or
+# other). A training place needs `stats` and `fee`. No coordinates (ADR 0010).
+#
+# Text is written in the app's voice, never copied from a guide. The renderable
+# text is name, description and fee; the item text rule, the area-name rule and
+# the mission title, chapter-name and trophy-name rules run over it
+# (lib/curated.data.test.ts). No confidence wording in any of it (ADR 0008):
+# soft values and the reason for a gate live in `evidence`, which parseCurated
+# drops, so the app can never render it. Every POI carries an `evidence` note.
+#
+# Training places cite sources. Fees: where sources split, the higher one
+# shows, so the player brings enough, and the split is in `evidence`.
+# Memberships are paid once and shared by Jason and Lucia; gains stay per
+# character. Game8's gym list is cited as an extra source only: it answered 403
+# when the fees were rechecked on 2026-11-29, so PowerPyx, gta.wiki and VI Field
+# Guide carry them.
+#
+# Gym gates: no source ties a gym to a mission and players report using Vice
+# City gyms in Chapter 2, so each takes the latest plausible mission (ADR 0008).
+# A POI id shares one id space with items, missions, challenges, trophies and
+# collectible sets: it must be unique across all of them.
+
+pois:
+  - id: muscle-sands
+    name: Muscle Sands
+    kind: training
+    stats: [Strength]
+    fee: Free
+    visible_after_mission: welcome-to-vice-city
+    area: vice-beach
+    evidence:
+      basis: two-sources
+      note: PowerPyx, gta.wiki and Game8 give it free. It is an outdoor spot on the sand at Ocean Beach, which gta.wiki lists as a neighbourhood of Vice Beach. No source shows cardio kit there, so only Strength is listed. Gate is the latest plausible (see the header).
+    sources:
+      - url: https://www.powerpyx.com/gta-6-all-gym-locations-fitness-centers/
+        title: "PowerPyx: all GTA 6 gym locations"
+        accessed: "2026-11-29"
+      - url: https://gta.wiki/w/Weightlifting
+        title: "gta.wiki: weightlifting and gyms"
+        accessed: "2026-11-29"
+      - url: https://gta.wiki/w/Ocean_Beach
+        title: "gta.wiki: Ocean Beach"
+        accessed: "2026-11-29"
+      - url: https://vifieldguide.com/guides/fitness/
+        title: "VI Field Guide: stats and fitness"
+        accessed: "2026-11-29"
+      - url: https://game8.co/games/GTA-6/archives/639273
+        title: "Game8: all gym locations"
+        accessed: "2026-11-29"
+  - id: grand-majestic-gym
+    name: Grand Majestic Gym
+    kind: training
+    stats: [Strength]
+    fee: $250
+    visible_after_mission: welcome-to-vice-city
+    area: vice-city
+    evidence:
+      basis: two-sources
+      note: PowerPyx and gta.wiki agree on $250, a one-time fee paid at the front desk (VI Field Guide and Game8 repeat it). In the Grand Majestic hotel in Tequesta, which has no area of its own, so the row sits on Vice City. Cardio kit is not sourced here. Polygon says a membership is a few hundred dollars at most, which fits this one and not the dearest gyms.
+    sources:
+      - url: https://www.powerpyx.com/gta-6-all-gym-locations-fitness-centers/
+        title: "PowerPyx: all GTA 6 gym locations"
+        accessed: "2026-11-29"
+      - url: https://gta.wiki/w/Weightlifting
+        title: "gta.wiki: weightlifting and gyms"
+        accessed: "2026-11-29"
+      - url: https://vifieldguide.com/guides/fitness/
+        title: "VI Field Guide: stats and fitness"
+        accessed: "2026-11-29"
+      - url: https://game8.co/games/GTA-6/archives/639273
+        title: "Game8: all gym locations"
+        accessed: "2026-11-29"
+  - id: vice-seven-gym
+    name: Vice Seven Condominiums Gym
+    kind: training
+    stats: [Strength]
+    fee: $450
+    visible_after_mission: welcome-to-vice-city
+    area: vice-city
+    evidence:
+      basis: two-sources
+      note: PowerPyx and gta.wiki agree on $450 (VI Field Guide and Game8 repeat it). In Tequesta, which has no area of its own, so the row sits on Vice City. Cardio kit is not sourced here.
+    sources:
+      - url: https://www.powerpyx.com/gta-6-all-gym-locations-fitness-centers/
+        title: "PowerPyx: all GTA 6 gym locations"
+        accessed: "2026-11-29"
+      - url: https://gta.wiki/w/Weightlifting
+        title: "gta.wiki: weightlifting and gyms"
+        accessed: "2026-11-29"
+      - url: https://vifieldguide.com/guides/fitness/
+        title: "VI Field Guide: stats and fitness"
+        accessed: "2026-11-29"
+      - url: https://game8.co/games/GTA-6/archives/639273
+        title: "Game8: all gym locations"
+        accessed: "2026-11-29"
+  - id: dynamix-fitness
+    name: Dynamix Fitness
+    kind: training
+    stats: [Strength, Cardio]
+    fee: $600
+    visible_after_mission: welcome-to-vice-city
+    area: bayside
+    evidence:
+      basis: two-sources
+      note: PowerPyx and How to Video Game (first-hand, played on PS5) give $600; VI Field Guide and Game8 repeat it. gta.wiki lists no Dynamix fee. How to Video Game's map card says strength and cardio equipment, and that Lucia trained free after Jason paid, which with Shacknews ("you only have to buy it once") is the shared membership. It reports no gym in Chapter 2 and one back in Chapter 3 at Dynamix, which fits the gate. Dynamix is the only gym with cardio kit sourced.
+    sources:
+      - url: https://www.powerpyx.com/gta-6-all-gym-locations-fitness-centers/
+        title: "PowerPyx: all GTA 6 gym locations"
+        accessed: "2026-11-29"
+      - url: https://howtovideogame.com/gta-6-workout-chapter-2/
+        title: "How to Video Game: Chapter 2 workout spots"
+        accessed: "2026-11-29"
+      - url: https://www.shacknews.com/article/151398/working-out-gta6
+        title: "Shacknews: how to work out in GTA 6"
+        accessed: "2026-11-29"
+      - url: https://vifieldguide.com/guides/fitness/
+        title: "VI Field Guide: stats and fitness"
+        accessed: "2026-11-29"
+      - url: https://game8.co/games/GTA-6/archives/639273
+        title: "Game8: all gym locations"
+        accessed: "2026-11-29"
+  - id: venus-fitness
+    name: Venus Fitness
+    kind: training
+    stats: [Strength]
+    fee: $600
+    visible_after_mission: welcome-to-vice-city
+    area: vice-beach
+    evidence:
+      basis: two-sources
+      note: PowerPyx and gta.wiki agree on $600 (VI Field Guide and Game8 repeat it). In Ocean Beach, which gta.wiki lists as a neighbourhood of Vice Beach. gta.wiki describes it as tailored for women but states no restriction. Cardio kit is not sourced here.
+    sources:
+      - url: https://www.powerpyx.com/gta-6-all-gym-locations-fitness-centers/
+        title: "PowerPyx: all GTA 6 gym locations"
+        accessed: "2026-11-29"
+      - url: https://gta.wiki/w/Weightlifting
+        title: "gta.wiki: weightlifting and gyms"
+        accessed: "2026-11-29"
+      - url: https://gta.wiki/w/Ocean_Beach
+        title: "gta.wiki: Ocean Beach"
+        accessed: "2026-11-29"
+      - url: https://vifieldguide.com/guides/fitness/
+        title: "VI Field Guide: stats and fitness"
+        accessed: "2026-11-29"
+      - url: https://game8.co/games/GTA-6/archives/639273
+        title: "Game8: all gym locations"
+        accessed: "2026-11-29"
+  - id: zenith-gym
+    name: Zenith
+    kind: training
+    stats: [Strength]
+    fee: $900
+    visible_after_mission: welcome-to-vice-city
+    area: downtown-vice-city
+    evidence:
+      basis: two-sources
+      note: The fee splits. PowerPyx gives $750 (rechecked 2026-11-29, and the earlier Game8 read matched) and gta.wiki gives $900, so the higher one shows. VI Field Guide states no Zenith fee. A Reddit player uses it as a public gym in south Downtown but shows no fee. Cardio kit is not sourced here.
+    sources:
+      - url: https://www.powerpyx.com/gta-6-all-gym-locations-fitness-centers/
+        title: "PowerPyx: all GTA 6 gym locations"
+        accessed: "2026-11-29"
+      - url: https://gta.wiki/w/Weightlifting
+        title: "gta.wiki: weightlifting and gyms"
+        accessed: "2026-11-29"
+      - url: https://vifieldguide.com/guides/fitness/
+        title: "VI Field Guide: stats and fitness"
+        accessed: "2026-11-29"
+      - url: https://game8.co/games/GTA-6/archives/639273
+        title: "Game8: all gym locations"
+        accessed: "2026-11-29"
+  - id: aichi-outdoor-gym
+    name: Aichi Condominiums Outdoor Gym
+    kind: training
+    stats: [Strength]
+    fee: $950
+    visible_after_mission: welcome-to-vice-city
+    area: vice-beach
+    evidence:
+      basis: explicit-source
+      note: PowerPyx gives $950; VI Field Guide and Game8 list the same and are possible copies, and gta.wiki lists no fee. On the Terrace level in Washington Beach, which gta.wiki's Washington Beach page puts inside Vice Beach; the areas.yaml ruling says Washington Beach is neither a district nor an alias, so this mapping to vice-beach is an inference. Polygon says memberships are a few hundred dollars at most, which conflicts with this fee; the listed one shows. Cardio kit is not sourced here.
+    sources:
+      - url: https://www.powerpyx.com/gta-6-all-gym-locations-fitness-centers/
+        title: "PowerPyx: all GTA 6 gym locations"
+        accessed: "2026-11-29"
+      - url: https://gta.wiki/w/Washington_Beach
+        title: "gta.wiki: Washington Beach"
+        accessed: "2026-11-29"
+      - url: https://vifieldguide.com/guides/fitness/
+        title: "VI Field Guide: stats and fitness"
+        accessed: "2026-11-29"
+      - url: https://game8.co/games/GTA-6/archives/639273
+        title: "Game8: all gym locations"
+        accessed: "2026-11-29"
+  - id: y-hotel-fitness-club
+    name: Y Hotel Fitness Club
+    kind: training
+    stats: [Strength]
+    fee: $1,200
+    visible_after_mission: welcome-to-vice-city
+    area: vice-beach
+    evidence:
+      basis: explicit-source
+      note: PowerPyx gives $1,200; VI Field Guide and Game8 list the same and are possible copies, and gta.wiki lists no fee. On the second floor of the Y Hotel in Washington Beach, mapped to vice-beach as an inference (see Aichi). Polygon says memberships are a few hundred dollars at most, which conflicts with this fee; the listed one shows. Cardio kit is not sourced here.
+    sources:
+      - url: https://www.powerpyx.com/gta-6-all-gym-locations-fitness-centers/
+        title: "PowerPyx: all GTA 6 gym locations"
+        accessed: "2026-11-29"
+      - url: https://gta.wiki/w/Washington_Beach
+        title: "gta.wiki: Washington Beach"
+        accessed: "2026-11-29"
+      - url: https://vifieldguide.com/guides/fitness/
+        title: "VI Field Guide: stats and fitness"
+        accessed: "2026-11-29"
+      - url: https://game8.co/games/GTA-6/archives/639273
+        title: "Game8: all gym locations"
+        accessed: "2026-11-29"
+  - id: ajax-gym
+    name: Ajax Gym
+    kind: training
+    stats: [Strength]
+    fee: $1,800
+    visible_after_mission: making-gainz
+    area: vice-city
+    evidence:
+      basis: two-sources
+      note: PowerPyx and gta.wiki agree on $1,800, one-time (a Reddit player reports paying it, and the post's author confirms "one time"). VI Field Guide ties the gym to Making Gainz, where Lucia trains there, and no source shows it buyable earlier, so that is the gate. Its location splits three ways (also called Lawton Theater) - Oldby Island (VI Field Guide), SW 4th St in Vice Beach (games.gg) and Washington Beach (gta.wiki) - so the row stays on Vice City. Cardio kit is not sourced here. Polygon says memberships are a few hundred dollars at most, which conflicts with this fee; the listed one shows.
+    sources:
+      - url: https://www.powerpyx.com/gta-6-all-gym-locations-fitness-centers/
+        title: "PowerPyx: all GTA 6 gym locations"
+        accessed: "2026-11-29"
+      - url: https://gta.wiki/w/Weightlifting
+        title: "gta.wiki: weightlifting and gyms"
+        accessed: "2026-11-29"
+      - url: https://vifieldguide.com/guides/fitness/
+        title: "VI Field Guide: stats and fitness"
+        accessed: "2026-11-29"
+      - url: https://www.reddit.com/comments/1y6g3or/
+        title: "r/GTA6: Paid $1,800 for the Ajax Gym membership"
+        accessed: "2026-11-29"
+      - url: https://game8.co/games/GTA-6/archives/639273
+        title: "Game8: all gym locations"
+        accessed: "2026-11-29"
+  - id: rodgers-ranch-focus-loop
+    name: "Rodgers Ranch: Market Range Beginner, then quit and restart"
+    kind: training
+    stats: [Focus]
+    fee: $5 waiver
+    visible_after_mission: girls-trip
+    area: kelly-county
+    evidence:
+      basis: explicit-source
+      note: >-
+        The loop (Market Range Beginner takes about five seconds, pick Quit, restart) and the $5 waiver are PowerPyx; VI Field Guide matches it fact for fact and is a possible copy. No source gives a Focus amount per run, so none is stated. Players on r/GTA6unmoderated report range Focus missing since patch 01.002.002 (23 November): in two of three reports Jason gets 0% and Lucia still gains, and the original poster gets 0% on both. One poster says the gain stalled at Focus 3 and others see no gain from other small acts either, so it may be a cap or a bug rather than a range rule. The loop stays listed until a patch note or more reports settle it. Market tiers need no rental. The gate is the earliest plausible, not the latest: the mission visits the gun range and ends at Dunk's trailer, and no source says when the waiver opens (ADR 0008 would take a later mission if one is sourced). The area is Kelly County, the level the sources agree on: PowerPyx says north-east Port Gellhorn, VI Field Guide says Kelly County north-east of Port Gellhorn and IGN says north-west Kelly County, so Port Gellhorn is not two-sourced.
+    sources:
+      - url: https://www.powerpyx.com/gta-6-how-to-increase-character-stats-health-cardio-focus/
+        title: "PowerPyx: GTA 6 stats guide"
+        accessed: "2026-11-29"
+      - url: https://www.powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges/
+        title: "PowerPyx: GTA 6 shooting range gold medal challenges"
+        accessed: "2026-11-29"
+      - url: https://vifieldguide.com/guides/races-and-ranges/
+        title: "VI Field Guide: races and ranges"
+        accessed: "2026-11-29"
+      - url: https://www.videogameschronicle.com/guide/gta-6-girls-trip-mission-walkthrough/
+        title: "VGC: Girls' Trip mission walkthrough"
+        accessed: "2026-11-29"
+      - url: https://www.reddit.com/comments/1y80dw2/
+        title: "r/GTA6unmoderated: range Focus gain missing since the patch"
+        accessed: "2026-11-29"
+  - id: starlet-motel-pool
+    name: Starlet Motel pool weights
+    kind: training
+    stats: [Strength]
+    fee: Free
+    visible_after_mission: ambulance-chaser
+    lost_at_mission: checking-out
+    area: port-gellhorn
+    evidence:
+      basis: best-guess
+      note: Same entry as the checklist item motel-pool-weights, shown here with its countdown. No source says whether the weights stay usable after Checking Out; checking-out is the earliest plausible end. One first-hand Reddit report has swimming in the pool training Cardio; a single report, so it is not listed. Either character can use the kit.
+    sources:
+      - url: https://www.youtube.com/watch?v=TuuspTxxL0w
+        title: "Accelerated Ideas (YouTube): Chapter 2 gym location, Strength Workout on screen 0:03 and 0:58"
+        accessed: "2026-11-26"
+      - url: https://www.youtube.com/watch?v=n4kwhHoDzcY
+        title: "Games & Apps Tutorials (YouTube): workout at the Starlet Motel, squat rack 0:26"
+        accessed: "2026-11-26"
+      - url: https://www.ign.com/wikis/gta-6/Chapter_2_Walkthrough_and_Guide
+        title: "IGN: Chapter 2 walkthrough and guide"
+        accessed: "2026-11-26"
+      - url: https://gta.wiki/w/Starlet_Motel
+        title: "gta.wiki: Starlet Motel"
+        accessed: "2026-11-28"
+  - id: jason-back-deck
+    name: Jason's back-deck weights
+    kind: training
+    stats: [Strength]
+    fee: Free
+    visible_after_mission: prologue
+    lost_at_mission: tourist-trap
+    area: key-lento
+    evidence:
+      basis: safe-bound
+      note: Same entry as the checklist item jason-gym, shown here with its countdown; the area is Key Lento, as on the item. Shacknews says a heavy bag in the shed trains Cardio, while PowerPyx and VI Field Guide say the house has no cardio kit, so only Strength is listed. Jason's Strength drop at the chapter change rests on one PS5 save.
+    sources:
+      - url: https://howtovideogame.com/gta-6-workout-chapter-2/
+        title: "How to Video Game: Chapter 2 workout spots"
+        accessed: "2026-11-26"
+      - url: https://www.gamespot.com/articles/all-gym-locations-in-gta-6/
+        title: "GameSpot: all gym locations in GTA 6"
+        accessed: "2026-11-25"
+      - url: https://www.powerpyx.com/gta-6-all-gym-locations-fitness-centers/
+        title: "PowerPyx: all GTA 6 gym locations"
+        accessed: "2026-11-29"
+      - url: https://gta.wiki/w/Key_Lento
+        title: "gta.wiki: Key Lento"
+        accessed: "2026-11-29"

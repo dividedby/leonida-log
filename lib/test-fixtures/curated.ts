@@ -8,7 +8,8 @@ export interface FixtureRaw {
   gates: { gates: Obj[] };
   areas: { areas: Obj[] };
   itemFiles: Record<string, { items: Obj[] }>;
-  training: { rules: Obj[]; places: Obj[]; challenges: Obj[] };
+  training: { rules: Obj[]; challenges: Obj[] };
+  pois: { pois: Obj[] };
   trophies: { trophies: Obj[] };
   collectibles: { sets: Obj[] };
 }
@@ -83,18 +84,21 @@ function rule(stat: string, visibleAfter: string, extra: Obj = {}): Obj {
   };
 }
 
-function place(
+function poi(
   id: string,
+  kind: string,
   visibleAfter: string,
-  stats: string[],
+  area: string,
   extra: Obj = {},
 ): Obj {
   return {
     id,
     name: `Place ${id}`,
-    stats,
+    kind,
+    area,
     visible_after_mission: visibleAfter,
     sources: [source],
+    evidence: { basis: "best-guess", note: "Latest plausible mission." },
     ...extra,
   };
 }
@@ -155,9 +159,14 @@ function set(
  * never closes). Areas: r1 "Region One" (region, visible m1, alias "the
  * Region"), r2 "Region Two" (region, m5), district d1 "District One" under r2
  * (m6), and county c1 "County One" (m1) last, parent of both regions; none is
- * placed on an item or optional. Training: one rule per stat (all m1), places
- * p1 "Place p1" (Strength, m1, r1, fee "$100") and p2 (Strength and Cardio, m5,
- * r2, lost at m7), challenges ch1 "Challenge ch1" (m1) and ch2 (m6, d1).
+ * placed on an item or optional. Training: one rule per stat (all m1), challenges
+ * ch1 "Challenge ch1" (m1) and ch2 (m6, d1). Points of interest (all "Place
+ * id", each with an evidence note): training p1 (Strength, m1, r1, fee "$100")
+ * and p2 (Strength and Cardio, m5, r2, fee "$200", lost at m7); shops sh1
+ * (clothing, m1, r1) and sh2 (weapons, m5, r2, fee "$50"); safehouse sf1 (m3,
+ * r1); service sv1 (m5, r2); activity ac1 (m2, r1, lost at m4); landmark lm1 (m1,
+ * r1, with a description); viewpoint vp1 (m6, d1); easter egg ee1 (m7, r2, with
+ * a description). No item points at one: tests set `poi` on an item themselves.
  * Trophies: tr1 "Trophy tr1" (collect, m1), tr2 (side, m3, links item a and
  * optional o3), tr3 "Second Chapter" (story, m5: a chapter trophy, named after
  * the chapter that starts at m5) and tr4 (activity, m7, links item d and
@@ -228,16 +237,31 @@ export function fixtureRaw(): FixtureRaw {
         rule("Cardio", "m1"),
         rule("Focus", "m1"),
       ],
-      places: [
-        place("p1", "m1", ["Strength"], { fee: "$100", area: "r1" }),
-        place("p2", "m5", ["Strength", "Cardio"], {
-          area: "r2",
-          lost_at_mission: "m7",
-        }),
-      ],
       challenges: [
         challenge("ch1", "m1"),
         challenge("ch2", "m6", { area: "d1" }),
+      ],
+    },
+    pois: {
+      pois: [
+        poi("p1", "training", "m1", "r1", { stats: ["Strength"], fee: "$100" }),
+        poi("p2", "training", "m5", "r2", {
+          stats: ["Strength", "Cardio"],
+          fee: "$200",
+          lost_at_mission: "m7",
+        }),
+        poi("sh1", "shop", "m1", "r1", { subtype: "clothing" }),
+        poi("sh2", "shop", "m5", "r2", { subtype: "weapons", fee: "$50" }),
+        poi("sf1", "safehouse", "m3", "r1"),
+        poi("sv1", "service", "m5", "r2"),
+        poi("ac1", "activity", "m2", "r1", { lost_at_mission: "m4" }),
+        poi("lm1", "landmark", "m1", "r1", {
+          description: "A quiet corner worth a look.",
+        }),
+        poi("vp1", "viewpoint", "m6", "d1"),
+        poi("ee1", "easter-egg", "m7", "r2", {
+          description: "A hidden tune plays here.",
+        }),
       ],
     },
     trophies: {

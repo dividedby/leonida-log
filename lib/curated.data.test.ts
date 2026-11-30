@@ -6,6 +6,7 @@ import {
   COLLECTIBLE_GROUPS,
   collectibleTexts,
   normalizeAreaName,
+  poiTexts,
   trainingTexts,
   trophyCountIssues,
   trophyTexts,
@@ -19,6 +20,12 @@ import {
 import { gateOptionals, safeToLeave } from "./gates";
 import { areaTextLeaks } from "./area-text";
 import { itemTitleLeaks } from "./item-text";
+import {
+  itemPoiNameLeaks,
+  poiChapterNameLeaks,
+  poiMissionTitleLeaks,
+  poiTrophyNameLeaks,
+} from "./poi-text";
 import { trainingMissionTitleLeaks } from "./training-text";
 import {
   trophyChapterNameLeaks,
@@ -346,9 +353,15 @@ describe("real curated data", () => {
     expect(leaks).toEqual([]);
   });
   describe("training.yaml (ADR 0012)", () => {
-    const { rules, places, challenges } = data.training;
-    const order = new Map(data.missions.map((m) => [m.slug, m.order]));
+    const { rules, challenges } = data.training;
     const texts = trainingTexts(data.training);
+    const raw = parse(
+      readFileSync(path.join(CURATED_DIR, "training.yaml"), "utf8"),
+    ) as Record<string, unknown>;
+
+    it("holds rules and challenges only: the places moved to pois.yaml", () => {
+      expect(Object.keys(raw).sort()).toEqual(["challenges", "rules"]);
+    });
 
     it("has one rule per stat, and the Focus rule says it never slips", () => {
       expect(rules.map((r) => r.stat)).toEqual(["Strength", "Cardio", "Focus"]);
@@ -373,43 +386,8 @@ describe("real curated data", () => {
       );
     });
 
-    it("shows the higher fee where sources split: Zenith at $900, not $750", () => {
-      expect(places.find((p) => p.id === "zenith-gym")?.fee).toBe("$900");
-    });
-
-    it("counts down the places that go away: Jason's deck and the motel pool weights", () => {
-      const lost = (id: string) =>
-        places.find((p) => p.id === id)?.lost_at_mission;
-      expect(lost("jason-back-deck")).toBe("tourist-trap");
-      expect(lost("starlet-motel-pool")).toBe("checking-out");
-      expect(
-        places.filter((p) => p.lost_at_mission !== undefined),
-      ).toHaveLength(2);
-    });
-
-    it("gates the gyms after Welcome to Vice City, and Ajax after Making Gainz", () => {
-      const after = (id: string) =>
-        order.get(
-          places.find((p) => p.id === id)?.visible_after_mission ?? "",
-        ) ?? 0;
-      const first = order.get("welcome-to-vice-city") as number;
-      for (const id of [
-        "muscle-sands",
-        "grand-majestic-gym",
-        "vice-seven-gym",
-        "dynamix-fitness",
-        "venus-fitness",
-        "zenith-gym",
-        "aichi-outdoor-gym",
-        "y-hotel-fitness-club",
-      ]) {
-        expect(after(id), id).toBe(first);
-      }
-      expect(after("ajax-gym")).toBe(order.get("making-gainz"));
-    });
-
-    it("cites at least one source on every place and challenge", () => {
-      for (const entry of [...places, ...challenges]) {
+    it("cites at least one source on every challenge", () => {
+      for (const entry of challenges) {
         expect(entry.sources.length, entry.id).toBeGreaterThan(0);
       }
     });
@@ -447,6 +425,139 @@ describe("real curated data", () => {
 
     it("keeps evidence out of the parsed data", () => {
       expect(JSON.stringify(data.training)).not.toContain('"evidence"');
+    });
+  });
+
+  describe("pois.yaml (ADR 0018)", () => {
+    const { pois } = data;
+    const order = new Map(data.missions.map((m) => [m.slug, m.order]));
+    const raw = parse(
+      readFileSync(path.join(CURATED_DIR, "pois.yaml"), "utf8"),
+    ) as { pois: { id: string; evidence?: { note?: string } }[] };
+
+    // The twelve places moved verbatim from training.yaml, in file order.
+    const moved: [id: string, fee: string, after: string, area: string][] = [
+      ["muscle-sands", "Free", "welcome-to-vice-city", "vice-beach"],
+      ["grand-majestic-gym", "$250", "welcome-to-vice-city", "vice-city"],
+      ["vice-seven-gym", "$450", "welcome-to-vice-city", "vice-city"],
+      ["dynamix-fitness", "$600", "welcome-to-vice-city", "bayside"],
+      ["venus-fitness", "$600", "welcome-to-vice-city", "vice-beach"],
+      ["zenith-gym", "$900", "welcome-to-vice-city", "downtown-vice-city"],
+      ["aichi-outdoor-gym", "$950", "welcome-to-vice-city", "vice-beach"],
+      ["y-hotel-fitness-club", "$1,200", "welcome-to-vice-city", "vice-beach"],
+      ["ajax-gym", "$1,800", "making-gainz", "vice-city"],
+      ["rodgers-ranch-focus-loop", "$5 waiver", "girls-trip", "kelly-county"],
+      ["starlet-motel-pool", "Free", "ambulance-chaser", "port-gellhorn"],
+      ["jason-back-deck", "Free", "prologue", "key-lento"],
+    ];
+
+    it("holds the twelve training places and no other kind yet, in file order", () => {
+      expect(pois.map((p) => [p.id, p.kind])).toEqual(
+        moved.map(([id]) => [id, "training"]),
+      );
+      expect(
+        pois.map((p) => [p.id, p.fee, p.visible_after_mission, p.area]),
+      ).toEqual(moved);
+    });
+
+    it("keeps each place's stats, and lists none twice", () => {
+      const stats = (id: string) => pois.find((p) => p.id === id)?.stats;
+      expect(stats("dynamix-fitness")).toEqual(["Strength", "Cardio"]);
+      expect(stats("rodgers-ranch-focus-loop")).toEqual(["Focus"]);
+      for (const p of pois) {
+        expect(new Set(p.stats).size, p.id).toBe(p.stats?.length);
+      }
+    });
+
+    it("shows the higher fee where sources split: Zenith at $900, not $750", () => {
+      expect(pois.find((p) => p.id === "zenith-gym")?.fee).toBe("$900");
+    });
+
+    it("counts down the places that go away: Jason's deck and the motel pool weights", () => {
+      const lost = (id: string) =>
+        pois.find((p) => p.id === id)?.lost_at_mission;
+      expect(lost("jason-back-deck")).toBe("tourist-trap");
+      expect(lost("starlet-motel-pool")).toBe("checking-out");
+      expect(pois.filter((p) => p.lost_at_mission !== undefined)).toHaveLength(
+        2,
+      );
+    });
+
+    it("gates the gyms after Welcome to Vice City, and Ajax after Making Gainz", () => {
+      const after = (id: string) =>
+        order.get(pois.find((p) => p.id === id)?.visible_after_mission ?? "");
+      const first = order.get("welcome-to-vice-city");
+      for (const [id, , gate] of moved.slice(0, 8)) {
+        expect(after(id), id).toBe(order.get(gate));
+        expect(after(id), id).toBe(first);
+      }
+      expect(after("ajax-gym")).toBe(order.get("making-gainz"));
+    });
+
+    it("cites at least one source on every POI", () => {
+      for (const p of pois) {
+        expect(p.sources.length, p.id).toBeGreaterThan(0);
+      }
+    });
+
+    it("has no POI id that is an item id, a mission slug, a challenge, a trophy or a set (one id space)", () => {
+      const taken = new Set([
+        ...data.items.map((i) => i.id),
+        ...data.missions.map((m) => m.slug),
+        ...data.optionalMissions.map((o) => o.slug),
+        ...data.training.challenges.map((c) => c.id),
+        ...data.trophies.map((t) => t.id),
+        ...data.collectibles.map((s) => s.id),
+      ]);
+      expect(pois.filter((p) => taken.has(p.id))).toEqual([]);
+    });
+
+    it("links no item to a POI yet (2b researches them)", () => {
+      expect(data.items.filter((i) => i.poi !== undefined)).toEqual([]);
+    });
+
+    // ADR 0002, 0010, 0014: the text rules run over the file's renderable text.
+    it("no POI text names an area, an item title, a mission, a chapter or a trophy before it is visible", () => {
+      expect(areaTextLeaks(data).filter((l) => l.startsWith("poi "))).toEqual(
+        [],
+      );
+      expect(itemTitleLeaks(data).filter((l) => l.startsWith("poi "))).toEqual(
+        [],
+      );
+      expect(poiMissionTitleLeaks(data)).toEqual([]);
+      expect(poiChapterNameLeaks(data)).toEqual([]);
+      expect(poiTrophyNameLeaks(data)).toEqual([]);
+    });
+
+    // Open finding: house-magazines (visible from the prologue) names the Zenith
+    // and Ajax gyms, which show later. Items are outside this PR's scope; once
+    // the item's how_to is reworded, this must become toEqual([]).
+    it("no item text names a POI that is hidden at the item's gate, bar one known item", () => {
+      expect(itemPoiNameLeaks(data)).toEqual([
+        "item house-magazines names poi zenith-gym",
+        "item house-magazines names poi ajax-gym",
+      ]);
+    });
+
+    // ADR 0008: no confidence labels; the doubt lives in evidence.
+    it("has no confidence wording and no percentage in any text", () => {
+      const doubt =
+        /\b(unconfirmed|unverified|disputed|probably|possibly|reportedly|allegedly|likely|maybe|rumou?red?|confidence|best[- ]guess|sources? differ)\b/i;
+      for (const t of poiTexts(pois)) {
+        expect(t.text, t.where).not.toMatch(doubt);
+        expect(t.text, t.where).not.toMatch(/%/);
+      }
+    });
+
+    it("keeps evidence out of the parsed data", () => {
+      expect(JSON.stringify(pois)).not.toContain('"evidence"');
+    });
+
+    it("carries an evidence note on every POI in the file", () => {
+      expect(raw.pois.map((p) => p.id)).toEqual(pois.map((p) => p.id));
+      for (const p of raw.pois) {
+        expect(p.evidence?.note?.trim().length ?? 0, p.id).toBeGreaterThan(0);
+      }
     });
   });
 

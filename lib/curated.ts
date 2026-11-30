@@ -9,9 +9,13 @@ import { z } from "zod";
  * missions (any other kind) are listed after the mains and carry no order of
  * their own: they open and close relative to main missions.
  *
- * training.yaml (ADR 0012) holds the Stats how-to: rules, training places and
- * Fitness challenges. Entries have no gate; each carries its own
- * visible_after_mission.
+ * training.yaml (ADR 0012) holds the Stats how-to: rules and Fitness
+ * challenges. Entries have no gate; each carries its own visible_after_mission.
+ *
+ * pois.yaml (ADR 0018) holds the points of interest, among them the training
+ * places Where to train shows (`kind: training`). Each carries its own
+ * visible_after_mission and a required area. A POI id shares one id space with
+ * items, missions, challenges, trophies and collectible sets.
  *
  * trophies.yaml (ADR 0014) holds the game's 55 trophies. Each carries its own
  * visible_after_mission, and a trophy id is ticked in item_checks like an item
@@ -100,6 +104,8 @@ const itemSchema = z.strictObject({
   how_to: text,
   location: text.optional(),
   area: slug.optional(),
+  /** A POI id (ADR 0018); the item takes its area from it, so `area` must be unset. */
+  poi: slug.optional(),
   sources: z.array(sourceSchema).min(1),
 });
 
@@ -124,16 +130,6 @@ const ruleSchema = z.strictObject({
   ...trainingEntryShape,
 });
 
-const placeSchema = z.strictObject({
-  id: slug,
-  name: text,
-  stats: z.array(z.enum(STATS)).min(1),
-  fee: text.optional(),
-  lost_at_mission: slug.optional(),
-  sources: requiredSources,
-  ...trainingEntryShape,
-});
-
 const challengeSchema = z.strictObject({
   id: slug,
   title: text,
@@ -144,13 +140,55 @@ const challengeSchema = z.strictObject({
 
 const trainingFileSchema = z.strictObject({
   rules: z.array(ruleSchema),
-  places: z.array(placeSchema),
   challenges: z.array(challengeSchema),
 });
 
 type RawRule = z.infer<typeof ruleSchema>;
-type RawPlace = z.infer<typeof placeSchema>;
 type RawChallenge = z.infer<typeof challengeSchema>;
+
+/** Kinds of POI (ADR 0018), in the order the Places screen lists them. */
+export const POI_KINDS = [
+  "training",
+  "shop",
+  "safehouse",
+  "service",
+  "activity",
+  "landmark",
+  "easter-egg",
+  "viewpoint",
+] as const;
+/** The kinds a player marks found; the rest are services. */
+export const DISCOVERY_KINDS = ["landmark", "easter-egg", "viewpoint"] as const;
+/** Shops carry one of these and no other kind may (ADR 0018). */
+export const SHOP_SUBTYPES = [
+  "clothing",
+  "weapons",
+  "vehicle-mods",
+  "other",
+] as const;
+
+const poiSchema = z.strictObject({
+  id: slug,
+  name: text,
+  kind: z.enum(POI_KINDS),
+  /** Shops only; parseCurated checks it. */
+  subtype: z.enum(SHOP_SUBTYPES).optional(),
+  area: slug,
+  visible_after_mission: slug,
+  lost_at_mission: slug.optional(),
+  /** One line in the app's own words; the blurred text on an easter egg. */
+  description: text.optional(),
+  /** Required on `training` (parseCurated checks it). */
+  stats: z.array(z.enum(STATS)).optional(),
+  /** Required on `training`, optional on any other kind. */
+  fee: text.optional(),
+  sources: requiredSources,
+  evidence: evidenceSchema.optional(),
+});
+
+const poisFileSchema = z.strictObject({ pois: z.array(poiSchema) });
+
+type RawPoi = z.infer<typeof poiSchema>;
 
 export const TROPHY_GRADES = ["Platinum", "Gold", "Silver", "Bronze"] as const;
 /** The four sections of the Trophies screen, in order (ADR 0014). */
@@ -301,14 +339,16 @@ export type Category = (typeof CATEGORIES)[number];
 export type Stat = (typeof STATS)[number];
 /** The training entries as the app sees them: research background (`evidence`) removed. */
 export type TrainingRule = Omit<RawRule, "evidence">;
-export type TrainingPlace = Omit<RawPlace, "evidence">;
 export type FitnessChallenge = Omit<RawChallenge, "evidence">;
 export interface Training {
   /** In file order. */
   rules: TrainingRule[];
-  places: TrainingPlace[];
   challenges: FitnessChallenge[];
 }
+/** A point of interest as the app sees it: research background (`evidence`) removed. */
+export type Poi = Omit<RawPoi, "evidence">;
+export type PoiKind = (typeof POI_KINDS)[number];
+export type ShopSubtype = (typeof SHOP_SUBTYPES)[number];
 /** A trophy as the app sees it: research background (`evidence`) removed. */
 export type Trophy = Omit<RawTrophy, "evidence">;
 export type TrophyGrade = (typeof TROPHY_GRADES)[number];
@@ -383,6 +423,8 @@ export interface CuratedData {
   /** In file order. */
   areas: Area[];
   training: Training;
+  /** In file order; every kind, the training places included. */
+  pois: Poi[];
   /** In file order, which is section order. */
   trophies: Trophy[];
   /** In file order; the screen groups them by `group`. */
@@ -395,6 +437,7 @@ export interface CuratedRaw {
   gates: unknown;
   areas: unknown;
   training: unknown;
+  pois: unknown;
   trophies: unknown;
   collectibles: unknown;
   /** Keyed by file name without extension (`items/<key>.yaml`). */
@@ -461,7 +504,7 @@ export interface TrainingText {
 
 /**
  * The renderable text of every training entry, for the text rules: a rule's
- * line, a place's name and fee, a challenge's title and requirement. Each shows
+ * line, a challenge's title and requirement. Each shows
  * no earlier than the entry's own visible_after_mission. Source titles and
  * evidence are never rendered.
  */
@@ -472,17 +515,33 @@ export function trainingTexts(training: Training): TrainingText[] {
       text: r.line,
       visibleAfter: r.visible_after_mission,
     })),
-    ...training.places.map((p) => ({
-      where: `training place ${p.id}`,
-      text: `${p.name} ${p.fee ?? ""}`,
-      visibleAfter: p.visible_after_mission,
-    })),
     ...training.challenges.map((c) => ({
       where: `training challenge ${c.id}`,
       text: `${c.title} ${c.requirement}`,
       visibleAfter: c.visible_after_mission,
     })),
   ];
+}
+
+/** One piece of POI text the app can render, and the mission it can first show at. */
+export interface PoiText {
+  where: string;
+  text: string;
+  visibleAfter: string;
+}
+
+/**
+ * The renderable text of every POI, for the text rules: its name, description
+ * and fee, no earlier than its own visible_after_mission (its area shows no
+ * later, which parseCurated checks). Source titles and evidence are never
+ * rendered.
+ */
+export function poiTexts(pois: Poi[]): PoiText[] {
+  return pois.map((p) => ({
+    where: `poi ${p.id}`,
+    text: `${p.name} ${p.description ?? ""} ${p.fee ?? ""}`,
+    visibleAfter: p.visible_after_mission,
+  }));
 }
 
 /** One piece of trophy text the app can render, and the mission it can first show at. */
@@ -575,6 +634,10 @@ export function parseCurated(raw: CuratedRaw): CuratedData {
   if (!trainingFile.success) {
     issues.push(...schemaIssues("training.yaml", trainingFile.error));
   }
+  const poisFile = poisFileSchema.safeParse(raw.pois);
+  if (!poisFile.success) {
+    issues.push(...schemaIssues("pois.yaml", poisFile.error));
+  }
   const trophiesFile = trophiesFileSchema.safeParse(raw.trophies);
   if (!trophiesFile.success) {
     issues.push(...schemaIssues("trophies.yaml", trophiesFile.error));
@@ -597,6 +660,7 @@ export function parseCurated(raw: CuratedRaw): CuratedData {
     !gatesFile.success ||
     !areasFile.success ||
     !trainingFile.success ||
+    !poisFile.success ||
     !trophiesFile.success ||
     !collectiblesFile.success ||
     issues.length > 0
@@ -613,9 +677,9 @@ export function parseCurated(raw: CuratedRaw): CuratedData {
   const items = itemFiles.flatMap(([, list]) => list.map(withoutBackground));
   const training: Training = {
     rules: trainingFile.data.rules.map(withoutEvidence),
-    places: trainingFile.data.places.map(withoutEvidence),
     challenges: trainingFile.data.challenges.map(withoutEvidence),
   };
+  const pois: Poi[] = poisFile.data.pois.map(withoutEvidence);
   const rawTrophies = trophiesFile.data.trophies;
   const trophies: Trophy[] = rawTrophies.map(withoutEvidence);
   const collectibles: CollectibleSet[] =
@@ -654,14 +718,11 @@ export function parseCurated(raw: CuratedRaw): CuratedData {
   for (const d of duplicates(training.rules.map((r) => r.stat))) {
     issues.push(`training.yaml: duplicate rule for stat "${d}"`);
   }
-  for (const d of duplicates(training.places.map((p) => p.id))) {
-    issues.push(`training.yaml: duplicate place id "${d}"`);
-  }
   for (const d of duplicates(training.challenges.map((c) => c.id))) {
     issues.push(`training.yaml: duplicate challenge id "${d}"`);
   }
   // A challenge tick is stored in item_checks under the challenge id, the same
-  // key space as item ids and optional mission slugs. Places are never ticked.
+  // key space as item ids and optional mission slugs.
   const itemIds = new Set(items.map((i) => i.id));
   for (const c of training.challenges) {
     if (itemIds.has(c.id)) {
@@ -710,6 +771,30 @@ export function parseCurated(raw: CuratedRaw): CuratedData {
     }
     if (trophyIds.has(s.id)) {
       issues.push(`collectibles.yaml: set id "${s.id}" is also a trophy id`);
+    }
+  }
+
+  for (const d of duplicates(pois.map((p) => p.id))) {
+    issues.push(`pois.yaml: duplicate poi id "${d}"`);
+  }
+  // A discovery POI is marked found by id (ADR 0018), so a POI id shares one id
+  // space with items, missions, challenges, trophies and collectible sets.
+  const setIds = new Set(collectibles.map((s) => s.id));
+  for (const p of pois) {
+    if (itemIds.has(p.id)) {
+      issues.push(`pois.yaml: poi id "${p.id}" is also an item id`);
+    }
+    if (missionSlugs.has(p.id)) {
+      issues.push(`pois.yaml: poi id "${p.id}" is also a mission slug`);
+    }
+    if (challengeIds.has(p.id)) {
+      issues.push(`pois.yaml: poi id "${p.id}" is also a challenge id`);
+    }
+    if (trophyIds.has(p.id)) {
+      issues.push(`pois.yaml: poi id "${p.id}" is also a trophy id`);
+    }
+    if (setIds.has(p.id)) {
+      issues.push(`pois.yaml: poi id "${p.id}" is also a set id`);
     }
   }
 
@@ -900,6 +985,7 @@ export function parseCurated(raw: CuratedRaw): CuratedData {
     }
   }
 
+  const poiById = new Map(pois.map((p) => [p.id, p]));
   for (const [name, list] of itemFiles) {
     for (const item of list) {
       const where = `items/${name}.yaml: item "${item.id}"`;
@@ -942,6 +1028,28 @@ export function parseCurated(raw: CuratedRaw): CuratedData {
           );
         }
       }
+      if (item.poi !== undefined) {
+        const target = poiById.get(item.poi);
+        if (target === undefined) {
+          issues.push(`${where} has unknown poi "${item.poi}"`);
+        } else {
+          if (item.area !== undefined) {
+            issues.push(
+              `${where} has both poi and area; the area comes from the poi`,
+            );
+          }
+          const poiVisible = missionOrder.get(target.visible_after_mission);
+          if (
+            visible !== undefined &&
+            poiVisible !== undefined &&
+            visible < poiVisible
+          ) {
+            issues.push(
+              `${where} becomes visible before its poi "${item.poi}" (item visible_after_mission < poi visible_after_mission)`,
+            );
+          }
+        }
+      }
       const gate = gateOrder.get(item.before_gate);
       if (visible !== undefined && lost !== undefined && lost < visible) {
         issues.push(
@@ -959,9 +1067,8 @@ export function parseCurated(raw: CuratedRaw): CuratedData {
     }
   }
 
-  const trainingEntries: [string, RawRule | RawPlace | RawChallenge][] = [
+  const trainingEntries: [string, RawRule | RawChallenge][] = [
     ...training.rules.map((r): [string, RawRule] => [`rule "${r.stat}"`, r]),
-    ...training.places.map((p): [string, RawPlace] => [`place "${p.id}"`, p]),
     ...training.challenges.map((c): [string, RawChallenge] => [
       `challenge "${c.id}"`,
       c,
@@ -990,21 +1097,50 @@ export function parseCurated(raw: CuratedRaw): CuratedData {
       }
     }
   }
-  for (const place of training.places) {
-    const where = `training.yaml: place "${place.id}"`;
-    for (const d of duplicates(place.stats)) {
+  for (const p of pois) {
+    const where = `pois.yaml: poi "${p.id}"`;
+    if (p.kind === "shop" && p.subtype === undefined) {
+      issues.push(`${where} is a shop and needs a subtype`);
+    }
+    if (p.kind !== "shop" && p.subtype !== undefined) {
+      issues.push(`${where} has a subtype but is not a shop`);
+    }
+    if (p.kind === "training") {
+      if (p.stats === undefined || p.stats.length === 0) {
+        issues.push(`${where} is a training place and needs stats`);
+      }
+      if (p.fee === undefined) {
+        issues.push(`${where} is a training place and needs a fee`);
+      }
+    }
+    for (const d of duplicates(p.stats ?? [])) {
       issues.push(`${where} lists stat "${d}" twice`);
     }
-    if (place.lost_at_mission === undefined) continue;
-    const lost = missionOrder.get(place.lost_at_mission);
+    const visible = missionOrder.get(p.visible_after_mission);
+    if (visible === undefined) {
+      issues.push(
+        `${where} has unknown visible_after_mission "${p.visible_after_mission}"`,
+      );
+    }
+    const areaVisible = areaOrder.get(p.area);
+    if (!areaBySlug.has(p.area)) {
+      issues.push(`${where} has unknown area "${p.area}"`);
+    } else if (
+      visible !== undefined &&
+      areaVisible !== undefined &&
+      areaVisible > visible
+    ) {
+      issues.push(
+        `${where} has area "${p.area}" which becomes visible after the POI (area visible_after_mission > POI visible_after_mission)`,
+      );
+    }
+    if (p.lost_at_mission === undefined) continue;
+    const lost = missionOrder.get(p.lost_at_mission);
     if (lost === undefined) {
       issues.push(
-        `${where} has unknown lost_at_mission "${place.lost_at_mission}"`,
+        `${where} has unknown lost_at_mission "${p.lost_at_mission}"`,
       );
-      continue;
-    }
-    const visible = missionOrder.get(place.visible_after_mission);
-    if (visible !== undefined && lost < visible) {
+    } else if (visible !== undefined && lost < visible) {
       issues.push(
         `${where} is lost before it becomes visible (lost_at_mission < visible_after_mission)`,
       );
@@ -1140,6 +1276,7 @@ export function parseCurated(raw: CuratedRaw): CuratedData {
     items,
     areas,
     training,
+    pois,
     trophies,
     collectibles,
   };

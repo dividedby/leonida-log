@@ -71,7 +71,7 @@ export interface HowToPlace {
   name: string;
   stats: TrainingStat[];
   fee?: string;
-  /** Present only when the place has an area and it is visible. */
+  /** Present only when the place's area is visible. */
   area?: AreaTag;
   /** "Closes in N missions" and the like; null when it never goes away. */
   countdownLabel: string | null;
@@ -101,7 +101,7 @@ export interface StatsHowTo {
 }
 
 /**
- * The Stats how-to (ADR 0012) at `current`: rules, places and Fitness
+ * The Stats how-to (ADR 0012) at `current`: rules, training POIs and Fitness
  * challenges that are visible (their mission reached and their area visible),
  * each section with a locked count and the earliest unlock mission. A hidden
  * entry shows nowhere else. `checked` may hold any ids; only visible
@@ -117,18 +117,19 @@ export function statsHowTo(
   const shown = <T extends TrainingGate>(entries: T[]) =>
     entries.filter((e) => isTrainingVisible(data, e, current));
 
-  const { rules, places, challenges } = data.training;
+  const { rules, challenges } = data.training;
+  // Where to train is the training POIs only; the locked count ignores the rest.
+  const places = data.pois.filter((p) => p.kind === "training");
 
   const placeRows: HowToPlace[] = [];
   for (const place of shown(places)) {
     const closes = closesIn(data, current, place.lost_at_mission ?? "never");
     if (closes.state === "closed") continue;
-    const area =
-      place.area === undefined ? undefined : areaTag(data, current, place.area);
+    const area = areaTag(data, current, place.area);
     placeRows.push({
       id: place.id,
       name: place.name,
-      stats: place.stats,
+      stats: place.stats ?? [],
       ...(place.fee === undefined ? {} : { fee: place.fee }),
       ...(area === undefined ? {} : { area }),
       countdownLabel: countdownLabel(closes),

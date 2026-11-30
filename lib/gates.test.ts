@@ -137,7 +137,7 @@ describe("isTrainingVisible", () => {
     { name: "at its mission", current: "m5", expected: true },
     { name: "after its mission", current: "m8", expected: true },
   ])("place p2 (m5, area r2) $name", ({ current, expected }) => {
-    const p2 = data.training.places.find((p) => p.id === "p2");
+    const p2 = data.pois.find((p) => p.id === "p2");
     if (!p2) throw new Error("no fixture place p2");
     expect(isTrainingVisible(data, p2, current)).toBe(expected);
   });

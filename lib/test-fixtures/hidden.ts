@@ -18,8 +18,8 @@ import {
  * shown. The slugs of later missions and unreached chapters are renamed too
  * (`mission-12`, `chapter-3`), everywhere they appear, because the real slugs
  * are the titles in kebab case. Trophies and training, which search does not
- * read, are emptied, and so are the collectible sets (ADR 0016), which search does
- * not read either.
+ * read, are emptied, and so are the collectible sets (ADR 0016) and the points
+ * of interest (ADR 0018), which search does not read either.
  * Written against orders directly, not the gates it checks.
  *
  * Keep this a redaction and not a filter: a page that reads a later mission's
@@ -92,7 +92,8 @@ export function withoutHidden(data: CuratedData, current: string): CuratedData {
           },
     ),
     trophies: [],
-    training: { rules: [], places: [], challenges: [] },
+    training: { rules: [], challenges: [] },
+    pois: [],
     collectibles: [],
   };
 }
@@ -127,6 +128,10 @@ export function leakQueries(data: CuratedData, current: string): string[] {
   const hiddenSets = data.collectibles.filter(
     (s) =>
       data.missions.find((m) => m.slug === s.visible_after_mission)!.order > at,
+  );
+  const hiddenPois = data.pois.filter(
+    (p) =>
+      data.missions.find((m) => m.slug === p.visible_after_mission)!.order > at,
   );
   const later = data.missions.filter((m) => m.order > at);
   const isLater = (mission: string) =>
@@ -164,9 +169,7 @@ export function leakQueries(data: CuratedData, current: string): string[] {
     ...data.trophies
       .filter((t) => isLater(t.visible_after_mission))
       .flatMap((t) => [t.name, ...forms(t.id)]),
-    ...data.training.places
-      .filter((p) => isLater(p.visible_after_mission))
-      .flatMap((p) => [p.name, ...forms(p.id)]),
+    ...hiddenPois.flatMap((p) => [p.name, p.description ?? "", ...forms(p.id)]),
     ...data.training.challenges
       .filter((c) => isLater(c.visible_after_mission))
       .flatMap((c) => [c.title, ...forms(c.id)]),
@@ -187,8 +190,9 @@ export function mixedChecked(data: CuratedData): Set<string> {
 /**
  * The titles and names a page must not carry at `mission`, as [kind, text]
  * pairs: later missions, hidden items, unopened optional missions, unreached
- * areas (name and aliases), unreached chapters and hidden collectible sets (name
- * and id, hyphenated and spaced). Unlike `withoutHidden`, this
+ * areas (name and aliases), unreached chapters, hidden collectible sets (name
+ * and id, hyphenated and spaced) and hidden POIs (name, description, id
+ * hyphenated and spaced). Unlike `withoutHidden`, this
  * reads the app's own gates: a page that shows banned text the gates hide is a
  * leak, whatever the reference says.
  */
@@ -225,6 +229,13 @@ export function bannedAt(
       .filter((s) => !isTrainingVisible(data, s, mission))
       .flatMap((s) =>
         [s.name, ...forms(s.id)].map((t): [string, string] => ["set", t]),
+      ),
+    ...data.pois
+      .filter((p) => !isTrainingVisible(data, p, mission))
+      .flatMap((p) =>
+        [p.name, p.description ?? "", ...forms(p.id)]
+          .filter((t) => t !== "")
+          .map((t): [string, string] => ["poi", t]),
       ),
   ];
 }

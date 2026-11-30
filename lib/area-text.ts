@@ -1,6 +1,7 @@
 import {
   collectibleTexts,
   normalizeAreaName,
+  poiTexts,
   trainingTexts,
   trophyTexts,
   type Area,
@@ -34,8 +35,9 @@ export function namesArea(text: string, area: Area): boolean {
  *  - main mission title and gate `lost` entry: the first mission (a title can
  *    show as the unlock mission or next gate before it is reached, and the
  *    first gate shows from the start),
- *  - training rule line, place name and fee, challenge title and requirement:
- *    the entry's visible_after_mission (ADR 0012),
+ *  - training rule line, challenge title and requirement: the entry's
+ *    visible_after_mission (ADR 0012),
+ *  - POI name, description and fee: its visible_after_mission (ADR 0018),
  *  - trophy name and requirement: its visible_after_mission (ADR 0014),
  *  - collectible set name: its visible_after_mission (ADR 0016).
  */
@@ -77,6 +79,9 @@ export function areaTextLeaks(data: CuratedData): string[] {
     }
   }
   for (const t of trainingTexts(data.training)) {
+    check(t.where, t.text, orderOf(t.visibleAfter));
+  }
+  for (const t of poiTexts(data.pois)) {
     check(t.where, t.text, orderOf(t.visibleAfter));
   }
   for (const t of trophyTexts(data.trophies)) {
