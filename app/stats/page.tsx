@@ -1,7 +1,7 @@
 import { redirect } from "next/navigation";
 import { CategoryHeader } from "@/components/CategoryHeader/CategoryHeader";
 import { ChecklistRow } from "@/components/ChecklistRow/ChecklistRow";
-import { Chip } from "@/components/Chip/Chip";
+import { chipNodes } from "@/components/Chip/Chip";
 import { LockedRow } from "@/components/LockedRow/LockedRow";
 import { PostcardHeader } from "@/components/PostcardHeader/PostcardHeader";
 import { StatRing } from "@/components/StatRing/StatRing";
@@ -122,11 +122,7 @@ export default function Stats() {
               detail={[place.stats.join(", "), place.fee]
                 .filter(Boolean)
                 .join(" · ")}
-              chips={chipsFor(place.closes).map((chip) => (
-                <Chip key={chip.variant} variant={chip.variant}>
-                  {chip.text}
-                </Chip>
-              ))}
+              chips={chipNodes(chipsFor(place.closes))}
             />
           ))}
           <Locked locked={howTo.places.locked} />

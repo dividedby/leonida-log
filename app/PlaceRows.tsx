@@ -1,22 +1,9 @@
 import { ChecklistRow } from "@/components/ChecklistRow/ChecklistRow";
-import { Chip } from "@/components/Chip/Chip";
+import { chipNodes } from "@/components/Chip/Chip";
 import { PoiSpoiler } from "@/components/PoiSpoiler/PoiSpoiler";
 import { TrainingPlaceRow } from "@/components/TrainingPlaceRow/TrainingPlaceRow";
-import type { ChipSpec } from "@/lib/home";
 import type { PlaceRowView } from "@/lib/places";
 import { setPoiFound } from "./more/places/actions";
-
-function chipNodes(chips: ChipSpec[]) {
-  return chips.length === 0 ? undefined : (
-    <>
-      {chips.map((chip) => (
-        <Chip key={chip.variant} variant={chip.variant}>
-          {chip.text}
-        </Chip>
-      ))}
-    </>
-  );
-}
 
 /**
  * One POI row, shared by the Places screen and the area sheets: a found
@@ -43,23 +30,27 @@ export function PlaceRow({
       />
     );
   }
+  const shared = {
+    id: row.id,
+    label: row.name,
+    checked: row.found,
+    tag: row.area?.name,
+    chips: chipNodes(row.chips),
+    action: setPoiFound,
+  };
+  if (row.spoilered) {
+    return (
+      <ChecklistRow
+        {...shared}
+        ariaLabel={row.accessibleName ?? row.name}
+        spoiler={<PoiSpoiler name={row.name} description={row.description} />}
+      />
+    );
+  }
   return (
     <ChecklistRow
-      id={row.id}
-      label={row.name}
-      checked={row.found}
-      tag={row.area?.name}
-      chips={chipNodes(row.chips)}
-      action={setPoiFound}
-      ariaLabel={row.spoilered ? row.accessibleName : undefined}
-      description={
-        row.spoilered ? undefined : sheet ? row.detail : row.description
-      }
-      spoiler={
-        row.spoilered ? (
-          <PoiSpoiler name={row.name} description={row.description} />
-        ) : undefined
-      }
+      {...shared}
+      description={sheet ? row.detail : row.description}
     />
   );
 }

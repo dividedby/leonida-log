@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { redirect } from "next/navigation";
-import { Chip } from "@/components/Chip/Chip";
+import { chipNodes } from "@/components/Chip/Chip";
 import { ChecklistRow } from "@/components/ChecklistRow/ChecklistRow";
 import { ExitSign } from "@/components/ExitSign/ExitSign";
 import { MarkDone } from "@/components/MarkDone/MarkDone";
@@ -61,15 +61,7 @@ export default function Home() {
                 checked={checked.has(row.id)}
                 action={setItemChecked}
                 tag={row.area?.name}
-                chips={
-                  row.chips.length > 0
-                    ? row.chips.map((chip) => (
-                        <Chip key={chip.variant} variant={chip.variant}>
-                          {chip.text}
-                        </Chip>
-                      ))
-                    : undefined
-                }
+                chips={chipNodes(row.chips)}
               />
             ))}
           </div>

@@ -6,6 +6,10 @@ All notable changes to this project are documented in this file. The format is b
 
 ## [Unreleased]
 
+### Changed
+
+- One shared `chipNodes` in `components/Chip/Chip.tsx` replaces five copies of the chip map (home, stats, checklist sections, item detail, place rows), and `ChecklistRow`'s props are typed so `spoiler` requires `ariaLabel` and excludes `description`. Rendered HTML is unchanged.
+
 ## [0.5.0] - 2026-11-30
 
 Points of interest. A new curated file lists the game's places (training, shops, safehouses, services, activities, landmarks, easter eggs and viewpoints), and a Places screen under More shows the ones you have reached, with a found checkbox on landmarks, easter eggs and viewpoints and a tap-to-reveal bar over an unfound easter egg's name. Each area sheet gains a Places section for its area and districts. Everything is gated by the current mission, and a place past it shows only as a count in its section's locked row on the Places screen. The service worker cleanup stub is gone, and the TabBar keeps the Checklist label whole at large text sizes.

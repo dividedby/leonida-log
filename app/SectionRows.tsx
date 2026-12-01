@@ -1,6 +1,6 @@
 import { CategoryHeader } from "@/components/CategoryHeader/CategoryHeader";
 import { ChecklistRow } from "@/components/ChecklistRow/ChecklistRow";
-import { Chip } from "@/components/Chip/Chip";
+import { chipNodes } from "@/components/Chip/Chip";
 import type { ChecklistSection } from "@/lib/checklist";
 import { setItemChecked } from "./actions";
 
@@ -36,15 +36,7 @@ export function SectionRows({
           tag={
             row.area && row.area.slug !== hideTagFor ? row.area.name : undefined
           }
-          chips={
-            row.chips.length > 0
-              ? row.chips.map((chip) => (
-                  <Chip key={chip.variant} variant={chip.variant}>
-                    {chip.text}
-                  </Chip>
-                ))
-              : undefined
-          }
+          chips={chipNodes(row.chips)}
         />
       ))}
     </section>
