@@ -3,10 +3,12 @@ import { renderToStaticMarkup } from "react-dom/server";
 import { beforeEach, describe, expect, it, vi } from "vitest";
 import { collectionsView } from "@/lib/collections";
 import { loadCurated } from "@/lib/curated-load";
+import { placesView } from "@/lib/places";
 
 const state = vi.hoisted(() => ({
   current: null as string | null,
   counts: new Map<string, number>(),
+  visits: new Set<string>(),
 }));
 const real = loadCurated();
 
@@ -17,6 +19,7 @@ vi.mock("@/lib/server/data", () => ({
   getRepository: () => ({
     getProgress: () => ({ currentMission: state.current, theme: "system" }),
     collectibleCounts: () => state.counts,
+    poiVisits: () => state.visits,
   }),
 }));
 
@@ -25,6 +28,7 @@ const { default: More } = await import("./page");
 beforeEach(() => {
   state.current = real.missions[0].slug;
   state.counts = new Map();
+  state.visits = new Set();
 });
 
 describe("/more", () => {
@@ -76,5 +80,39 @@ describe("/more", () => {
     );
     expect(link?.text.trim()).toBe("Collections");
     expect(link?.getAttribute("aria-label")).toBe("Collections");
+  });
+
+  it("links a Places row under Collections with N of M found over the visible discovery POIs", () => {
+    const mid = real.missions[Math.floor(real.missions.length / 2)].slug;
+    state.current = mid;
+    const view = placesView(real, mid, new Set());
+    expect(view.header.visible).toBeGreaterThan(0);
+    const found = view.sections
+      .flatMap((s) => s.rows)
+      .filter((r) => r.found !== undefined)
+      .slice(0, 2);
+    state.visits = new Set([...found.map((r) => r.id), "orphan-poi"]);
+    const root = parse(renderToStaticMarkup(More()));
+    const hrefs = root.querySelectorAll("a").map((a) => a.getAttribute("href"));
+    expect(hrefs.indexOf("/more/places")).toBe(
+      hrefs.indexOf("/more/collections") + 1,
+    );
+    const link = root.querySelector('a[href="/more/places"]');
+    const subtitle = `${found.length} of ${view.header.visible} found`;
+    expect(link?.text).toContain(subtitle);
+    expect(link?.getAttribute("aria-label")).toBe(`Places, ${subtitle}`);
+  });
+
+  it("gives the Places row no subtitle while no discovery POI is visible", () => {
+    state.current = real.missions[0].slug;
+    state.visits = new Set(real.pois.map((p) => p.id));
+    expect(placesView(real, state.current, state.visits).header.visible).toBe(
+      0,
+    );
+    const link = parse(renderToStaticMarkup(More())).querySelector(
+      'a[href="/more/places"]',
+    );
+    expect(link?.text.trim()).toBe("Places");
+    expect(link?.getAttribute("aria-label")).toBe("Places");
   });
 });

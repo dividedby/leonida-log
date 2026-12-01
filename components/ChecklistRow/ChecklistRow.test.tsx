@@ -73,3 +73,78 @@ describe("ChecklistRow chips", () => {
     );
   });
 });
+
+describe("ChecklistRow description", () => {
+  const markup = renderToStaticMarkup(
+    <ChecklistRow
+      id="a"
+      label="Find the thing"
+      checked={false}
+      tag="Vice City"
+      description="A quiet corner."
+      chips={<b>Closes in 3 missions</b>}
+    />,
+  );
+
+  it("sits under the title and its tag, above the chips, inside the label", () => {
+    expect(markup.indexOf("Vice City")).toBeLessThan(
+      markup.indexOf("A quiet corner."),
+    );
+    expect(markup.indexOf("A quiet corner.")).toBeLessThan(
+      markup.indexOf("Closes in 3 missions"),
+    );
+    expect(markup.indexOf("Closes in 3 missions")).toBeLessThan(
+      markup.indexOf("</label>"),
+    );
+  });
+
+  it("is not part of the title's own element", () => {
+    const title = parse(markup)
+      .querySelectorAll("span")
+      .filter((el) => el.text.includes("Find the thing"))
+      .at(-1);
+    expect(title?.text).not.toContain("A quiet corner.");
+  });
+});
+
+describe("ChecklistRow spoiler", () => {
+  const markup = renderToStaticMarkup(
+    <ChecklistRow
+      id="ee"
+      label="Secret name"
+      checked={false}
+      tag="Vice City"
+      ariaLabel="Easter egg"
+      spoiler={<details data-spoiler>bar</details>}
+    />,
+  );
+  const root = parse(markup);
+
+  it("names the checkbox by ariaLabel and keeps the label text out of the row", () => {
+    expect(
+      root.querySelector('input[type="checkbox"]')?.getAttribute("aria-label"),
+    ).toBe("Easter egg");
+    expect(markup).not.toContain("Secret name");
+  });
+
+  it("puts the spoiler beside the label, not inside it, and the tag after it", () => {
+    expect(
+      root.querySelector("label")?.querySelector("[data-spoiler]"),
+    ).toBeNull();
+    expect(markup.indexOf("</label>")).toBeLessThan(
+      markup.indexOf("data-spoiler"),
+    );
+    expect(markup.indexOf("data-spoiler")).toBeLessThan(
+      markup.indexOf("Vice City"),
+    );
+  });
+
+  it("still posts id and checked", () => {
+    expect(root.querySelector('input[name="id"]')?.getAttribute("value")).toBe(
+      "ee",
+    );
+    expect(
+      root.querySelector('input[name="checked"]')?.getAttribute("value"),
+    ).toBe("true");
+  });
+});

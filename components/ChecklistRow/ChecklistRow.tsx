@@ -18,6 +18,13 @@ import styles from "./ChecklistRow.module.css";
  *
  * With `href` the row gets a details link beside the label, not inside it: a
  * link in the label would toggle the box.
+ *
+ * `description` is a muted line under the title and its tag, above the chips.
+ * `ariaLabel` names the checkbox itself. `spoiler` (a PoiSpoiler) takes the
+ * title's place: it can't sit inside the label (a `<details>` there would
+ * toggle the box), so the label holds only the box, named by `ariaLabel`, and
+ * the spoiler, the tag and the chips sit beside it; `label` is then not
+ * rendered, and `description` belongs in the spoiler.
  */
 export function ChecklistRow({
   id,
@@ -29,6 +36,9 @@ export function ChecklistRow({
   disabled,
   href,
   tag,
+  description,
+  ariaLabel,
+  spoiler,
 }: {
   id: string;
   label: string;
@@ -39,6 +49,9 @@ export function ChecklistRow({
   disabled?: boolean;
   href?: string;
   tag?: string;
+  description?: string;
+  ariaLabel?: string;
+  spoiler?: ReactNode;
 }) {
   const [optimistic, setOptimistic] = useOptimistic(
     checked,
@@ -61,6 +74,28 @@ export function ChecklistRow({
     formRef.current?.requestSubmit();
   }
 
+  const tagNode = tag ? (
+    <span className={styles.tag}>
+      {" "}
+      <span className={styles.tagText}>
+        <span aria-hidden="true">·</span> {tag}
+      </span>
+    </span>
+  ) : null;
+  const checkbox = (
+    <span className={styles.control}>
+      <input
+        className={styles.input}
+        type="checkbox"
+        checked={optimistic}
+        disabled={disabled}
+        aria-label={ariaLabel}
+        onChange={handleChange}
+      />
+      <span className={styles.box} aria-hidden="true" />
+    </span>
+  );
+
   return (
     <form ref={formRef} action={submit}>
       <input type="hidden" name="id" value={id} />
@@ -71,32 +106,32 @@ export function ChecklistRow({
         defaultValue={String(!checked)}
       />
       <div className={disabled ? `${styles.item} ${styles.off}` : styles.item}>
-        <label className={styles.row}>
-          <span className={styles.control}>
-            <input
-              className={styles.input}
-              type="checkbox"
-              checked={optimistic}
-              disabled={disabled}
-              onChange={handleChange}
-            />
-            <span className={styles.box} aria-hidden="true" />
-          </span>
-          <span className={styles.body}>
-            <span className={styles.label}>
-              {label}
-              {tag ? (
-                <span className={styles.tag}>
-                  {" "}
-                  <span className={styles.tagText}>
-                    <span aria-hidden="true">·</span> {tag}
-                  </span>
-                </span>
+        {spoiler ? (
+          <>
+            <label className={`${styles.row} ${styles.boxOnly}`}>
+              {checkbox}
+            </label>
+            <div className={styles.spoilerBody}>
+              {spoiler}
+              {tagNode}
+              {chips ? <span className={styles.chips}>{chips}</span> : null}
+            </div>
+          </>
+        ) : (
+          <label className={styles.row}>
+            {checkbox}
+            <span className={styles.body}>
+              <span className={styles.label}>
+                {label}
+                {tagNode}
+              </span>
+              {description ? (
+                <span className={styles.description}>{description}</span>
               ) : null}
+              {chips ? <span className={styles.chips}>{chips}</span> : null}
             </span>
-            {chips ? <span className={styles.chips}>{chips}</span> : null}
-          </span>
-        </label>
+          </label>
+        )}
         {href ? (
           <Link
             className={styles.details}

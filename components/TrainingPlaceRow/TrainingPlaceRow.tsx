@@ -5,7 +5,8 @@ import styles from "./TrainingPlaceRow.module.css";
  * A place to train: plain text, no checkbox and no chevron (a place is never
  * ticked and has no detail page). The name, then `tag`, its area, inline as
  * muted text as on a ChecklistRow. `detail` ("Strength · Free") and `chips`
- * sit on the line under it, where a ChecklistRow keeps its chips.
+ * sit on the line under it, where a ChecklistRow keeps its chips; with
+ * neither, there is no such line (a safehouse has no detail).
  */
 export function TrainingPlaceRow({
   name,
@@ -15,7 +16,7 @@ export function TrainingPlaceRow({
 }: {
   name: string;
   tag?: string;
-  detail: string;
+  detail?: string;
   chips?: ReactNode;
 }) {
   return (
@@ -31,10 +32,12 @@ export function TrainingPlaceRow({
           </span>
         ) : null}
       </p>
-      <p className={styles.meta}>
-        <span className={styles.detail}>{detail}</span>
-        {chips}
-      </p>
+      {detail || chips ? (
+        <p className={styles.meta}>
+          {detail ? <span className={styles.detail}>{detail}</span> : null}
+          {chips}
+        </p>
+      ) : null}
     </div>
   );
 }

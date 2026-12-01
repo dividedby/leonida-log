@@ -104,6 +104,40 @@
   line-height: 1.35;
 }
 
+/* A muted line under the title and its tag, above the chips. */
+.description {
+  display: block;
+  margin-top: 2px;
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.4;
+}
+
+/* With a spoiler the label holds only the 44px box; the spoiler sits beside it. */
+.boxOnly {
+  flex: none;
+}
+
+/*
+ * The closed bar sizes to its text and the area tag follows it on the same
+ * line, wrapping as a unit only when it doesn't fit (the tag's dot and name
+ * never split). The chips take their own line.
+ */
+.spoilerBody {
+  display: flex;
+  flex: 1;
+  flex-wrap: wrap;
+  gap: 4px 8px;
+  align-items: center;
+  min-width: 0;
+  padding: 0 0 8px;
+}
+
+.spoilerBody .chips {
+  flex-basis: 100%;
+  margin-top: 0;
+}
+
 /* Chips keep their text on one line and wrap as a row of their own. */
 .chips {
   display: flex;
