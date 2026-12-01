@@ -1096,7 +1096,9 @@ describe("parseCurated", () => {
       expect(romance.lowers.map((e) => e.text)).toEqual(["Ignore her texts."]);
       expect(romance.stakes).toMatchObject({
         id: "romance-stakes",
+        before_gate: "m7",
         visible_after_mission: "m5",
+        lost_at_mission: "m7",
         lines: [
           "Reach level three before the talk.",
           "Neglect costs one ending.",
@@ -1200,9 +1202,9 @@ describe("parseCurated", () => {
         error: 'romance.yaml: raises.0: Unrecognized key: "confidence"',
       },
       {
-        name: "lost_at_mission on the stakes (it never closes)",
-        edit: (r) => (r.romance.stakes.lost_at_mission = "m7"),
-        error: 'romance.yaml: stakes: Unrecognized key: "lost_at_mission"',
+        name: "the stakes without before_gate",
+        edit: (r) => delete r.romance.stakes.before_gate,
+        error: "romance.yaml: stakes.before_gate",
       },
       {
         name: "an unknown field at the top of the file (strict)",
@@ -1297,6 +1299,51 @@ describe("parseCurated", () => {
           'romance.yaml: stakes "romance-stakes" has unknown visible_after_mission "nope"',
       },
       {
+        name: "the stakes with a before_gate that is not a gate",
+        edit: (r) => (r.romance.stakes.before_gate = "m6"),
+        error:
+          'romance.yaml: stakes "romance-stakes" has before_gate "m6" which is not a gate',
+      },
+      {
+        name: "the stakes with an unknown before_gate",
+        edit: (r) => (r.romance.stakes.before_gate = "nope"),
+        error:
+          'romance.yaml: stakes "romance-stakes" has before_gate "nope" which is not a gate',
+      },
+      {
+        name: "the stakes before a gate that is not the first at or after them",
+        edit: (r) => {
+          r.romance.stakes.visible_after_mission = "m2"; // the m3 gate comes first
+          r.romance.stakes.lost_at_mission = "m3";
+        },
+        error:
+          'romance.yaml: stakes "romance-stakes" has before_gate "m7" but the first gate at or after "m2" is "m3"',
+      },
+      {
+        name: "the stakes visible after their before_gate",
+        edit: (r) => (r.romance.stakes.before_gate = "m3"),
+        error:
+          'romance.yaml: stakes "romance-stakes" has before_gate "m3" but the first gate at or after "m5" is "m7"',
+      },
+      {
+        name: "the stakes with an unknown lost_at_mission",
+        edit: (r) => (r.romance.stakes.lost_at_mission = "nope"),
+        error:
+          'romance.yaml: stakes "romance-stakes" has unknown lost_at_mission "nope"',
+      },
+      {
+        name: "the stakes lost before they become visible",
+        edit: (r) => (r.romance.stakes.lost_at_mission = "m4"),
+        error:
+          'romance.yaml: stakes "romance-stakes" is lost before it becomes visible',
+      },
+      {
+        name: "the stakes lost after their before_gate",
+        edit: (r) => (r.romance.stakes.lost_at_mission = "m8"),
+        error:
+          'romance.yaml: stakes "romance-stakes" is lost after its before_gate',
+      },
+      {
         name: "two raises with one id",
         edit: (r) => (r.romance.raises[1].id = "romance-raise-1"),
         error: 'romance.yaml: duplicate id "romance-raise-1"',
@@ -1339,9 +1386,23 @@ describe("parseCurated", () => {
       raw.romance.raises = [];
       raw.romance.lowers = [];
       raw.romance.stakes.visible_after_mission = "m1";
+      raw.romance.stakes.before_gate = "m3";
+      raw.romance.stakes.lost_at_mission = "m3";
       const { romance } = parseCurated(raw);
       expect(romance.raises).toEqual([]);
       expect(romance.lowers).toEqual([]);
+    });
+
+    it("accepts a stakes block with no lost_at_mission, and one standing on its gate", () => {
+      const raw = fixtureRaw();
+      delete raw.romance.stakes.lost_at_mission;
+      expect(parseCurated(raw).romance.stakes).not.toHaveProperty(
+        "lost_at_mission",
+      );
+      const standing = fixtureRaw();
+      standing.romance.stakes.visible_after_mission = "m7";
+      standing.romance.stakes.lost_at_mission = "m7";
+      expect(parseCurated(standing).romance.stakes.before_gate).toBe("m7");
     });
   });
 

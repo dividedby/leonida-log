@@ -63,11 +63,15 @@ export default function More() {
           badge={0}
           subtitle={placesFoundLabel(places)}
         />
-        {view.research.map((section) => (
-          <section key={section.title} className={styles.row}>
-            <h2 className={styles.heading}>{section.title}</h2>
-            <p className={styles.muted}>{section.status}</p>
-          </section>
+        {/* Only once the screen has something to show; nothing is stored, so the subtitles are fixed. */}
+        {view.guidance.map((row) => (
+          <NavRow
+            key={row.href}
+            href={row.href}
+            name={row.title}
+            badge={0}
+            subtitle={row.subtitle}
+          />
         ))}
         <section aria-labelledby="settings-heading">
           <h2 id="settings-heading" className={styles.heading}>

@@ -115,4 +115,36 @@ describe("/more", () => {
     expect(link?.text.trim()).toBe("Places");
     expect(link?.getAttribute("aria-label")).toBe("Places");
   });
+
+  it("links Romance and Criminal profile NavRows under Places with fixed subtitles, from Coming Home", () => {
+    state.current = "coming-home";
+    const root = parse(renderToStaticMarkup(More()));
+    const hrefs = root.querySelectorAll("a").map((a) => a.getAttribute("href"));
+    expect(hrefs.indexOf("/more/romance")).toBe(
+      hrefs.indexOf("/more/places") + 1,
+    );
+    expect(hrefs.indexOf("/more/criminal-profile")).toBe(
+      hrefs.indexOf("/more/romance") + 1,
+    );
+    const romance = root.querySelector('a[href="/more/romance"]');
+    expect(romance?.text).toContain("Romance");
+    expect(romance?.text).toContain("Four levels");
+    expect(romance?.getAttribute("aria-label")).toBe("Romance, Four levels");
+    const profile = root.querySelector('a[href="/more/criminal-profile"]');
+    expect(profile?.getAttribute("aria-label")).toBe(
+      "Criminal profile, Five tiers",
+    );
+  });
+
+  it("shows neither row before Coming Home, and no Research in progress placeholder ever", () => {
+    for (const m of real.missions) {
+      state.current = m.slug;
+      const markup = renderToStaticMarkup(More());
+      expect(markup, m.slug).not.toContain("Research in progress");
+      const before =
+        m.order < real.missions.find((x) => x.slug === "coming-home")!.order;
+      expect(markup.includes("/more/romance"), m.slug).toBe(!before);
+      expect(markup.includes("/more/criminal-profile"), m.slug).toBe(!before);
+    }
+  });
 });

@@ -67,6 +67,9 @@ const SHAPE_PAIRS = [
   ["--pink", "--card"],
   ["--muted", "--ground"],
   ["--on-pink", "--pink"],
+  // MeterStrip's top segment on the page and on a card.
+  ["--pink-fill", "--ground"],
+  ["--pink-fill", "--card"],
 ] as const;
 
 describe.each([

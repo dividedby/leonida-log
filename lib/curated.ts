@@ -32,7 +32,10 @@ import { z } from "zod";
  * the late stakes block; and the five criminal profile tiers. Every entry
  * carries its own visible_after_mission, sources and a required `evidence`
  * note (stripped on load, ADR 0008). Their ids share one id space with items,
- * missions, challenges, trophies, collectible sets and POIs. The optional
+ * missions, challenges, trophies, collectible sets and POIs. The stakes block
+ * also carries a required `before_gate` (the first gate at or after its
+ * visible_after_mission, the one later mission its text may name) and an
+ * optional `lost_at_mission`, like an item. The optional
  * `romance: true` flag on an item or an optional mission marks a checklist row
  * that moves the relationship meter.
  *
@@ -305,9 +308,15 @@ const romanceListEntrySchema = z.strictObject({
   ...guidanceEntryShape,
 });
 
-/** No `lost_at_mission`: the block never closes. */
+/**
+ * The late stakes block. `before_gate` is the point of no return the warning
+ * is for (it may be named while the block shows, as an item's own gate may,
+ * ADR 0002); `lost_at_mission` closes the block, as an item's does.
+ */
 const romanceStakesSchema = z.strictObject({
   id: slug,
+  before_gate: slug,
+  lost_at_mission: slug.optional(),
   lines: z.array(text).min(1),
   ...guidanceEntryShape,
 });
@@ -717,6 +726,8 @@ export interface GuidanceText {
   where: string;
   text: string;
   visibleAfter: string;
+  /** A later main mission this text may name: the stakes block's own before_gate (ADR 0002, as an item's gate). */
+  ownGate?: string;
 }
 
 /**
@@ -741,6 +752,7 @@ export function romanceTexts(romance: Romance): GuidanceText[] {
       where: `romance ${romance.stakes.id}`,
       text: romance.stakes.lines.join(" "),
       visibleAfter: romance.stakes.visible_after_mission,
+      ownGate: romance.stakes.before_gate,
     },
   ];
 }
@@ -1101,6 +1113,50 @@ export function parseCurated(raw: CuratedRaw): CuratedData {
   for (const [where, mission] of guidanceEntries) {
     if (!missionOrder.has(mission)) {
       issues.push(`${where} has unknown visible_after_mission "${mission}"`);
+    }
+  }
+
+  {
+    const { stakes } = romance;
+    const where = `romance.yaml: stakes "${stakes.id}"`;
+    const visible = missionOrder.get(stakes.visible_after_mission);
+    const gate = gateOrder.get(stakes.before_gate);
+    if (gate === undefined) {
+      issues.push(
+        `${where} has before_gate "${stakes.before_gate}" which is not a gate`,
+      );
+    } else if (visible !== undefined) {
+      const first = gates
+        .map((g) => g.mission)
+        .filter((m) => (missionOrder.get(m) as number) >= visible)
+        .sort(
+          (a, b) =>
+            (missionOrder.get(a) as number) - (missionOrder.get(b) as number),
+        )[0];
+      if (first !== stakes.before_gate) {
+        issues.push(
+          `${where} has before_gate "${stakes.before_gate}" but the first gate at or after "${stakes.visible_after_mission}" is ${first === undefined ? "none" : `"${first}"`}`,
+        );
+      }
+    }
+    if (stakes.lost_at_mission !== undefined) {
+      const lost = missionOrder.get(stakes.lost_at_mission);
+      if (lost === undefined) {
+        issues.push(
+          `${where} has unknown lost_at_mission "${stakes.lost_at_mission}"`,
+        );
+      } else {
+        if (visible !== undefined && lost < visible) {
+          issues.push(
+            `${where} is lost before it becomes visible (lost_at_mission < visible_after_mission)`,
+          );
+        }
+        if (gate !== undefined && lost > gate) {
+          issues.push(
+            `${where} is lost after its before_gate (lost_at_mission > before_gate)`,
+          );
+        }
+      }
     }
   }
 
