@@ -6,6 +6,7 @@ import {
   type ChecklistRowProps,
 } from "@/components/ChecklistRow/ChecklistRow";
 
+// Omit applied to each member of the props union, so the spoiler/plain split survives.
 type DemoRow = ChecklistRowProps extends infer P
   ? P extends unknown
     ? Omit<P, "action" | "onToggle" | "disabled" | "href">
