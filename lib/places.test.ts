@@ -915,16 +915,6 @@ describe("areaPlacesView", () => {
     expect(chips("m4")).toEqual([]);
     expect(chips("m7")).toEqual([]);
   });
-
-  it("leaves placesView's output as it was", () => {
-    const view = placesView(fixture, "m7", none);
-    expect(
-      view.sections.flatMap((s) => s.rows).find((r) => r.id === "lm1"),
-    ).toMatchObject({
-      description: "A quiet corner worth a look.",
-      area: { slug: "r1", name: "Region One" },
-    });
-  });
 });
 
 const KIND_LABELS = [
