@@ -3,6 +3,7 @@ import { CategoryHeader } from "@/components/CategoryHeader/CategoryHeader";
 import { Chip } from "@/components/Chip/Chip";
 import { ExitSign } from "@/components/ExitSign/ExitSign";
 import { LockedRow } from "@/components/LockedRow/LockedRow";
+import { MeterStrip } from "@/components/MeterStrip/MeterStrip";
 import { NavRow } from "@/components/NavRow/NavRow";
 import { PoiSpoiler } from "@/components/PoiSpoiler/PoiSpoiler";
 import { PostcardHeader } from "@/components/PostcardHeader/PostcardHeader";
@@ -12,9 +13,11 @@ import { DistrictMap } from "@/components/Schematic/DistrictMap";
 import { Schematic } from "@/components/Schematic/Schematic";
 import { SearchField } from "@/components/SearchField/SearchField";
 import { StatRing } from "@/components/StatRing/StatRing";
+import { StakesBlock } from "@/components/StakesBlock/StakesBlock";
 import { StatStrip } from "@/components/StatStrip/StatStrip";
 import { StatRule } from "@/components/StatRule/StatRule";
 import { TabBar } from "@/components/TabBar/TabBar";
+import { TierIcon } from "@/components/TierIcon/TierIcon";
 import { TrainingPlaceRow } from "@/components/TrainingPlaceRow/TrainingPlaceRow";
 import { countdownLabel } from "@/lib/gates";
 import type { DistrictShape, MapCounty, MapRegion } from "@/lib/map";
@@ -46,6 +49,26 @@ const LUCIA = {
 };
 
 // Two regions reached, one with nothing left; the other four unreached.
+const METER_LEVELS = [
+  { level: 1, label: "Running on Empty" },
+  { level: 2, label: "Level 2" },
+  { level: 3, label: "Crazy in Love" },
+  { level: 4, label: "Hot Together" },
+];
+
+const TIERS = [
+  { tier: 1, name: "Professional" },
+  { tier: 2, name: "Hardened" },
+  { tier: 3, name: "Violent" },
+  { tier: 4, name: "Psycho" },
+  { tier: 5, name: "Irredeemable" },
+] as const;
+
+const STAKES_LINES = [
+  "Right after Sunset, Jason and Lucia talk about staying together. Be at level 3 of 4 or higher when it comes.",
+  "At level 3 or 4 no breakup option comes up. At level 2 you can refuse it. At level 1 Lucia raises it and a timeout agrees.",
+];
+
 const SCHEMATIC_REGIONS: MapRegion[] = [
   {
     reached: true,
@@ -507,6 +530,55 @@ function Column({ theme }: { theme: "light" | "dark" }) {
           badge={0}
           subtitle="2 of 6 sets at 100%"
         />
+      </Specimen>
+
+      <Specimen name="StakesBlock">
+        <StakesBlock
+          badge="Before Sunset"
+          heading="Reach level 3 first"
+          lines={STAKES_LINES}
+        />
+      </Specimen>
+
+      <Specimen name="MeterStrip">
+        <MeterStrip levels={METER_LEVELS} />
+      </Specimen>
+
+      <Specimen name="TierIcon">
+        <div className={styles.tiers}>
+          {TIERS.map(({ tier, name }) => (
+            <span key={tier} className={styles.tier}>
+              <TierIcon tier={tier} />
+              {name}
+            </span>
+          ))}
+        </div>
+      </Specimen>
+
+      <Specimen name="Romance">
+        <StakesBlock
+          badge="Before Sunset"
+          heading="Reach level 3 first"
+          lines={STAKES_LINES.slice(0, 1)}
+        />
+        <MeterStrip levels={METER_LEVELS} />
+        <CategoryHeader title="Relationship rows" done={1} total={2} />
+        <ChecklistDemo
+          rows={[
+            {
+              id: `${theme}-romance-before-sunset`,
+              label: "Get your relationship to level 3 before Sunset",
+              checked: false,
+              chips: <Chip variant="soon-lost">Soon lost</Chip>,
+            },
+            {
+              id: `${theme}-romance-building`,
+              label: "Build your relationship with Lucia",
+              checked: true,
+            },
+          ]}
+        />
+        <LockedRow count={1} unlockMission="Ocean Beach" />
       </Specimen>
 
       <Specimen name="SearchField">

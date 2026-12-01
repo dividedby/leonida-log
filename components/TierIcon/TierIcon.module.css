@@ -1,0 +1,46 @@
+.icon {
+  position: relative;
+  display: inline-block;
+  flex: none;
+  font-family:
+    "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif;
+  font-size: 17px;
+  line-height: 1;
+}
+
+.t1 {
+  filter: grayscale(1) sepia(1) saturate(2.4) brightness(1.25);
+}
+
+.t2 {
+  filter: grayscale(1) sepia(1) saturate(4.5) hue-rotate(-18deg);
+}
+
+.t3 {
+  filter: grayscale(1) sepia(1) saturate(7) hue-rotate(-42deg) brightness(0.92);
+}
+
+/* The plain purple emoji, with a crack across it. */
+.t4::after {
+  content: "";
+  position: absolute;
+  top: -1px;
+  left: 46%;
+  width: 3px;
+  height: 19px;
+  background: var(--ground);
+  clip-path: polygon(
+    40% 0,
+    100% 30%,
+    20% 55%,
+    90% 80%,
+    50% 100%,
+    0 75%,
+    60% 52%,
+    0 28%
+  );
+}
+
+.t5 {
+  filter: grayscale(1) brightness(0.42);
+}
