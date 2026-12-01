@@ -6,6 +6,10 @@ All notable changes to this project are documented in this file. The format is b
 
 ## [Unreleased]
 
+## [0.6.0] - 2026-12-01
+
+Romance and Criminal profile. Two guidance screens under More replace the "Research in progress" rows, both shown from Coming Home. Romance has the four relationship levels (level 2 by number only, since its name is disputed), the checklist rows that move the meter, what raises and lowers it, and, from Ocean Beach until Sunset, a warning to reach level 3 before the talk right after Sunset. Criminal profile lists the five tiers each character moves through, with what moves you there and what each tier does in play, and no ending requirements. Both come from two new curated files gated like everything else, and nothing is stored. ChecklistRow's chip code is also shared now, with no visible change.
+
 ### Added
 
 - Romance and Criminal profile data (docs/plans/v7.md step 2, ADR 0019). No screen, no migration and no DB change: the screens are step 3.
@@ -27,7 +31,6 @@ All notable changes to this project are documented in this file. The format is b
 
 ### Changed
 
-- The stakes block now reads "Right after Sunset, Jason and Lucia talk about staying together." (it named no mission before), shows from Ocean Beach until Sunset and not after, and its badge reads "Before Sunset". Step 2's "no `lost_at_mission`" is reversed by owner ruling (2026-12-01).
 - More: the two "Research in progress" rows become NavRows to Romance ("Four levels") and Criminal profile ("Five tiers"), shown from Coming Home.
 - One shared `chipNodes` in `components/Chip/Chip.tsx` replaces five copies of the chip map (home, stats, checklist sections, item detail, place rows), and `ChecklistRow`'s props are typed so `spoiler` requires `ariaLabel` and excludes `description`. Rendered HTML is unchanged.
 
