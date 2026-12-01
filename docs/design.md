@@ -15,7 +15,7 @@ Built from the [idea page](https://github.com/dividedby/ideas/tree/main/projects
 - **Story position:** set the current mission. It drives every spoiler gate.
 - **Before-you-move-on checklists:** one for each point of no return, starting with Tourist Trap in Chapter 1, grouped by category.
 - **Stats:** Strength, Cardio and Focus (levels 0-4) for Jason and Lucia, set by hand. No workout log (ADR 0009).
-- **Romance / relationships** and **criminal profile** sections. Both were research-first and start thin; they became guidance screens in v7 (ADR 0019, see v7 scope).
+- **Romance / relationships** and **criminal profile** sections. Both were research-first and start thin; they become guidance screens in v7 (ADR 0019, see v7 scope).
 - **Data pipeline:** curated data in the repo, scrapers enriching a server database.
 - **Out of v1:** the map (v2) and push notifications for stat decay.
 
