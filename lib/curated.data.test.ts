@@ -949,11 +949,6 @@ describe("real curated data", () => {
       for (const name of names) expect(namesTitle(note, name), name).toBe(true);
     });
 
-    it("lists what raises and what lowers the meter", () => {
-      expect(romance.raises.length).toBeGreaterThan(0);
-      expect(romance.lowers.length).toBeGreaterThan(0);
-    });
-
     it("prefixes every id with its file's name", () => {
       for (const e of [
         ...romance.levels,

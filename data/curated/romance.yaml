@@ -117,11 +117,11 @@ raises:
         title: "VGC: Jason and Lucia relationship levels explained"
         accessed: "2026-11-30"
   - id: romance-raise-calls-texts
-    text: "Answer her calls and texts."
+    text: "Stay in touch: answer her calls and texts."
     visible_after_mission: coming-home
     evidence:
       basis: two-sources
-      note: "KeenGamer, VGC and gtabase all list answering calls and texts; VGC also lists replying promptly, which is VGC only and left out. Gate: Coming Home, by owner ruling (ADR 0019); no source says when the meter first shows."
+      note: "KeenGamer lists staying in touch (and ignoring texts or calls as a lowerer); VGC lists texts and check-ins; gtabase lists answering calls and messages. VGC's 'reply promptly' rests on VGC alone and is left out. Gate: Coming Home, by owner ruling (ADR 0019); no source says when the meter first shows."
     sources:
       - url: https://www.keengamer.com/articles/guides/gta-6-relationship-guide-how-to-raise-jason-and-lucias-bond/
         title: "KeenGamer: how to raise Jason and Lucia's bond"
@@ -132,41 +132,22 @@ raises:
       - url: https://www.gtabase.com/articles/gta-6/gta-6-jason-and-lucia-s-relationship-system-explained
         title: "gtabase: Jason and Lucia's relationship system explained"
         accessed: "2026-11-30"
-  - id: romance-raise-check-in-gifts
-    text: "Check in often, and buy her food, drinks, clothes or gifts."
+  - id: romance-raise-gifts
+    text: "Buy her food, drinks, clothes or gifts."
     visible_after_mission: coming-home
     evidence:
-      basis: two-sources
-      note: "KeenGamer lists staying in touch and buying food, drinks, clothes or gifts; gtabase lists buying a drink; VGC lists quick check-ins. This is the in-game gesture, not the Coming Home errands, which are flagged separately only where a source ties them to the meter. Gate: Coming Home, by owner ruling (ADR 0019); no source says when the meter first shows."
+      basis: explicit-source
+      note: "KeenGamer only (tier A): buying food, drinks, clothes or gifts (gtabase adds only a drink). This is the in-game gesture, not the Coming Home errands, which are flagged separately only where a source ties them to the meter. Gate: Coming Home, by owner ruling (ADR 0019); no source says when the meter first shows."
     sources:
       - url: https://www.keengamer.com/articles/guides/gta-6-relationship-guide-how-to-raise-jason-and-lucias-bond/
         title: "KeenGamer: how to raise Jason and Lucia's bond"
-        accessed: "2026-11-30"
-      - url: https://www.videogameschronicle.com/guide/gta-6-jason-lucia-relationship-levels-explained-how-to-improve-jason-and-lucias-relationship/
-        title: "VGC: Jason and Lucia relationship levels explained"
-        accessed: "2026-11-30"
-      - url: https://www.gtabase.com/articles/gta-6/gta-6-jason-and-lucia-s-relationship-system-explained
-        title: "gtabase: Jason and Lucia's relationship system explained"
-        accessed: "2026-11-30"
-  - id: romance-raise-missions-together
-    text: "Do missions together."
-    visible_after_mission: coming-home
-    evidence:
-      basis: two-sources
-      note: "gtabase lists certain tasks and VGC lists main missions done together; VGC alone calls main story missions the biggest boost, so that is left out. Gate: Coming Home, by owner ruling (ADR 0019); no source says when the meter first shows."
-    sources:
-      - url: https://www.videogameschronicle.com/guide/gta-6-jason-lucia-relationship-levels-explained-how-to-improve-jason-and-lucias-relationship/
-        title: "VGC: Jason and Lucia relationship levels explained"
-        accessed: "2026-11-30"
-      - url: https://www.gtabase.com/articles/gta-6/gta-6-jason-and-lucia-s-relationship-system-explained
-        title: "gtabase: Jason and Lucia's relationship system explained"
         accessed: "2026-11-30"
   - id: romance-raise-robberies
-    text: "Pull off robberies together and get away from the police."
+    text: "Pull off robberies together."
     visible_after_mission: coming-home
     evidence:
       basis: two-sources
-      note: "KeenGamer calls robberies the best raiser; VGC lists successful robberies and evading cops; gtabase lists robberies together. Gate: Coming Home, by owner ruling (ADR 0019); no source says when the meter first shows."
+      note: "KeenGamer calls robberies the best raiser; VGC lists successful robberies; gtabase lists robberies together. VGC's 'evading cops' rests on VGC alone and is left out. Gate: Coming Home, by owner ruling (ADR 0019); no source says when the meter first shows."
     sources:
       - url: https://www.keengamer.com/articles/guides/gta-6-relationship-guide-how-to-raise-jason-and-lucias-bond/
         title: "KeenGamer: how to raise Jason and Lucia's bond"
@@ -178,31 +159,22 @@ raises:
         title: "gtabase: Jason and Lucia's relationship system explained"
         accessed: "2026-11-30"
   - id: romance-raise-activities
-    text: "Do activities together, such as the gym, basketball, pool, minigolf, scuba, parachuting, kayaking, a beach walk or the zoo."
+    text: "Do activities together, such as the gym, minigolf, scuba, parachuting, kayaking, a beach walk or the zoo."
     visible_after_mission: coming-home
     evidence:
-      basis: two-sources
-      note: "KeenGamer lists minigolf, scuba, parachuting, kayaking, the gym, beach walks, the zoo and shopping; VGC lists the gym, basketball and the pool; gtabase lists sports and leisure. Both characters have to put in effort (KeenGamer). Gate: Coming Home, by owner ruling (ADR 0019); no source says when the meter first shows."
+      basis: explicit-source
+      note: "KeenGamer only (tier A) names minigolf, scuba, parachuting, kayaking, the gym, beach walks, the zoo and shopping. VGC's basketball and pool, and gtabase's general sports and leisure, are left out: no second source names them. Both characters have to put in effort (KeenGamer). Gate: Coming Home, by owner ruling (ADR 0019); no source says when the meter first shows."
     sources:
       - url: https://www.keengamer.com/articles/guides/gta-6-relationship-guide-how-to-raise-jason-and-lucias-bond/
         title: "KeenGamer: how to raise Jason and Lucia's bond"
         accessed: "2026-11-30"
-      - url: https://www.videogameschronicle.com/guide/gta-6-jason-lucia-relationship-levels-explained-how-to-improve-jason-and-lucias-relationship/
-        title: "VGC: Jason and Lucia relationship levels explained"
-        accessed: "2026-11-30"
-      - url: https://www.gtabase.com/articles/gta-6/gta-6-jason-and-lucia-s-relationship-system-explained
-        title: "gtabase: Jason and Lucia's relationship system explained"
-        accessed: "2026-11-30"
-  - id: romance-raise-safehouse-sleep
-    text: "Sleep next to each other at the safe house."
+  - id: romance-raise-bed-together
+    text: "Share a bed."
     visible_after_mission: coming-home
     evidence:
-      basis: two-sources
-      note: "VGC lists sleeping next to each other at the safe house; KeenGamer lists the two sharing a bed. Gate: Coming Home, by owner ruling (ADR 0019); no source says when the meter first shows."
+      basis: explicit-source
+      note: "KeenGamer only (tier A): the two sharing a bed. VGC's 'at the safe house' rests on VGC alone and is left out. Gate: Coming Home, by owner ruling (ADR 0019); no source says when the meter first shows."
     sources:
-      - url: https://www.videogameschronicle.com/guide/gta-6-jason-lucia-relationship-levels-explained-how-to-improve-jason-and-lucias-relationship/
-        title: "VGC: Jason and Lucia relationship levels explained"
-        accessed: "2026-11-30"
       - url: https://www.keengamer.com/articles/guides/gta-6-relationship-guide-how-to-raise-jason-and-lucias-bond/
         title: "KeenGamer: how to raise Jason and Lucia's bond"
         accessed: "2026-11-30"
@@ -239,29 +211,26 @@ lowers:
     visible_after_mission: coming-home
     evidence:
       basis: two-sources
-      note: "VGC says neglect, a long time apart, lowers it; KeenGamer lists long gaps and gtabase much time apart. VGC alone also says the game warns but doesn't stop you, and that one scripted story point drops it a level and is easy to recover; left out. Gate: Coming Home, by owner ruling (ADR 0019); no source says when the meter first shows."
+      note: "KeenGamer lists long gaps, gtabase much time apart and VGC neglect, a long time apart. VGC alone also says the game warns but doesn't stop you, and that one scripted story point drops it a level and is easy to recover; left out. Gate: Coming Home, by owner ruling (ADR 0019); no source says when the meter first shows."
     sources:
-      - url: https://www.videogameschronicle.com/guide/gta-6-jason-lucia-relationship-levels-explained-how-to-improve-jason-and-lucias-relationship/
-        title: "VGC: Jason and Lucia relationship levels explained"
-        accessed: "2026-11-30"
       - url: https://www.keengamer.com/articles/guides/gta-6-relationship-guide-how-to-raise-jason-and-lucias-bond/
         title: "KeenGamer: how to raise Jason and Lucia's bond"
+        accessed: "2026-11-30"
+      - url: https://www.videogameschronicle.com/guide/gta-6-jason-lucia-relationship-levels-explained-how-to-improve-jason-and-lucias-relationship/
+        title: "VGC: Jason and Lucia relationship levels explained"
         accessed: "2026-11-30"
       - url: https://www.gtabase.com/articles/gta-6/gta-6-jason-and-lucia-s-relationship-system-explained
         title: "gtabase: Jason and Lucia's relationship system explained"
         accessed: "2026-11-30"
   - id: romance-lower-left-behind
-    text: "Leave her behind on an outing or while travelling."
+    text: "Leave her behind on an outing."
     visible_after_mission: coming-home
     evidence:
-      basis: two-sources
-      note: "KeenGamer lists abandoning her on outings; gtabase lists abandoning the partner while travelling. Gate: Coming Home, by owner ruling (ADR 0019); no source says when the meter first shows."
+      basis: explicit-source
+      note: "KeenGamer only (tier A): abandoning her on outings. gtabase's 'while travelling' rests on gtabase alone and is left out. Gate: Coming Home, by owner ruling (ADR 0019); no source says when the meter first shows."
     sources:
       - url: https://www.keengamer.com/articles/guides/gta-6-relationship-guide-how-to-raise-jason-and-lucias-bond/
         title: "KeenGamer: how to raise Jason and Lucia's bond"
-        accessed: "2026-11-30"
-      - url: https://www.gtabase.com/articles/gta-6/gta-6-jason-and-lucia-s-relationship-system-explained
-        title: "gtabase: Jason and Lucia's relationship system explained"
         accessed: "2026-11-30"
   - id: romance-lower-hit-by-car
     text: "Hit her with the car."
