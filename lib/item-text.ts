@@ -2,6 +2,8 @@ import {
   collectibleTexts,
   normalizeAreaName,
   poiTexts,
+  profileTexts,
+  romanceTexts,
   trainingTexts,
   trophyTexts,
   type CuratedData,
@@ -36,7 +38,10 @@ export function namesTitle(text: string, title: string): boolean {
  *    visible_after_mission (ADR 0012),
  *  - POI name, description and fee: its visible_after_mission (ADR 0018),
  *  - trophy name and requirement: its visible_after_mission (ADR 0014),
- *  - collectible set name: its visible_after_mission (ADR 0016).
+ *  - collectible set name: its visible_after_mission (ADR 0016),
+ *  - Romance level name/summary, raise and lower text and stakes lines, and
+ *    Criminal profile tier moves/effects: the entry's visible_after_mission
+ *    (ADR 0019).
  * An item naming itself (same order) is fine.
  */
 export function itemTitleLeaks(data: CuratedData): string[] {
@@ -88,6 +93,12 @@ export function itemTitleLeaks(data: CuratedData): string[] {
   for (const t of collectibleTexts(data.collectibles)) {
     check(t.where, t.text, orderOf(t.visibleAfter));
   }
+  for (const t of romanceTexts(data.romance)) {
+    check(t.where, t.text, orderOf(t.visibleAfter));
+  }
+  for (const t of profileTexts(data.criminalProfile)) {
+    check(t.where, t.text, orderOf(t.visibleAfter));
+  }
   return leaks;
 }
 
@@ -113,6 +124,31 @@ export function chapterNameLeaks(
       const first = data.missions.find((m) => m.chapter === c.slug);
       if (first && first.order > showsAt && namesTitle(t.text, c.title)) {
         leaks.push(`${t.where} names chapter ${c.slug}`);
+      }
+    }
+  }
+  return leaks;
+}
+
+/**
+ * Every place where gated text names a trophy that is hidden at the text's
+ * gate (ADR 0014: a trophy's name shows only once it is visible). A trophy the
+ * player can already see may be named.
+ */
+export function trophyNameLeaks(
+  texts: { where: string; text: string; visibleAfter: string }[],
+  data: CuratedData,
+): string[] {
+  const orderOf = missionOrderOf(data);
+  const leaks: string[] = [];
+  for (const t of texts) {
+    const showsAt = orderOf(t.visibleAfter);
+    for (const trophy of data.trophies) {
+      if (
+        orderOf(trophy.visible_after_mission) > showsAt &&
+        namesTitle(t.text, trophy.name)
+      ) {
+        leaks.push(`${t.where} names trophy ${trophy.id}`);
       }
     }
   }

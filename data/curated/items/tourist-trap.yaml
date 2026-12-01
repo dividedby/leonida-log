@@ -608,9 +608,10 @@ items:
     visible_after_mission: gear-up
     lost_at_mission: buck-me
     verified: true
+    romance: true
     evidence:
       basis: safe-bound
-      note: "VGC, GIGA and KeenGamer give the deadline; IGN says repairs can still be made afterwards. Buck Me now comes before Clean Up After Donnie (owner ruling, #55). No source says in which of the pair Lucia is collected, so the cutoff takes the first mission after Coming Home, buck-me, the earliest plausible (ADR 0008); the entry still ends after Coming Home."
+      note: "romance: true (ADR 0019; read 2026-11-30): Game Checklists' missables guide says each repair raises Lucia's relationship level, gtabase's relationship guide lists repairing Jason's house early as a raiser (flagged missable), and KeenGamer's Chapter 1 guide says the repairs raise her level. VGC, GIGA and KeenGamer give the deadline; IGN says repairs can still be made afterwards. Buck Me now comes before Clean Up After Donnie (owner ruling, #55). No source says in which of the pair Lucia is collected, so the cutoff takes the first mission after Coming Home, buck-me, the earliest plausible (ADR 0008); the entry still ends after Coming Home."
     how_to: Do the repairs around the house (steps, roof, railing and bedroom wall) before you collect Lucia. The relationship bonus only counts if they're done by then, and skipping them lowers her starting level.
     location: Jason's house.
     poi: jasons-house
@@ -636,6 +637,15 @@ items:
       - url: https://gta.wiki/w/Key_Lento
         title: "gta.wiki: Key Lento"
         accessed: "2026-11-29"
+      - url: https://game-checklists.com/gta6/guides/missables/
+        title: "Game Checklists: GTA 6 missables"
+        accessed: "2026-11-30"
+      - url: https://www.gtabase.com/articles/gta-6/gta-6-jason-and-lucia-s-relationship-system-explained
+        title: "gtabase: Jason and Lucia's relationship system explained"
+        accessed: "2026-11-30"
+      - url: https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/
+        title: "KeenGamer: Chapter 1 missables guide"
+        accessed: "2026-11-30"
 
   - id: relationship-building
     title: Build your relationship with Lucia
@@ -643,6 +653,10 @@ items:
     before_gate: tourist-trap
     visible_after_mission: coming-home
     verified: true
+    romance: true
+    evidence:
+      basis: two-sources
+      note: "romance: true (ADR 0019; read 2026-11-30): this is the meter's own how-to. KeenGamer, VGC and gtabase describe the four-level meter and what raises and lowers it; the 3-of-4 advice is IGN's. The Romance screen lists this row."
     how_to: Answer her calls and texts, buy her food, drinks and clothes, do activities together and never leave her behind. Check the level in the Jason & Lucia menu. The meter can't drop below Running on Empty, but one story choice can end the romance for good, so keep it at level 3 of 4 or higher (IGN); VGC also says neglect locks you out of one ending.
     sources:
       - url: https://www.gtabase.com/articles/gta-6/gta-6-jason-and-lucia-s-relationship-system-explained
@@ -663,6 +677,9 @@ items:
       - url: https://www.ign.com/wikis/gta-6/Starting_From_Zero_Walkthrough
         title: "IGN: Starting From Zero walkthrough"
         accessed: "2026-11-26"
+      - url: https://www.keengamer.com/articles/guides/gta-6-relationship-guide-how-to-raise-jason-and-lucias-bond/
+        title: "KeenGamer: GTA 6 relationship guide"
+        accessed: "2026-11-30"
 
   - id: donnies-drop-off
     title: Sell found narcotics to Donnie

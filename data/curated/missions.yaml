@@ -583,9 +583,10 @@ missions:
     closes_at: clear-skies
     note: $475 Tomas necklace at The Siren's Chest, southwest Key Lento. Counts toward the relationship if bought before you pick up Lucia.
     area: key-lento
+    romance: true
     evidence:
       basis: safe-bound
-      note: "One guide says it lasts until Tourist Trap; the earlier cutoff is used."
+      note: "One guide says it lasts until Tourist Trap; the earlier cutoff is used. romance: true (ADR 0019; read 2026-11-30): PowerPyx's necklace page lists a rise in Lucia's love as the mission reward, and the entry's own note (counts toward the relationship if bought before Lucia is picked up) rests on IGN's Feng Shui page and PowerPyx's necklace walkthrough; the IGN page was blocked on 2026-11-30 and not re-read."
     sources:
       - url: https://www.ign.com/wikis/gta-6/Feng_Shui_Walkthrough
         title: "IGN: Feng Shui walkthrough"

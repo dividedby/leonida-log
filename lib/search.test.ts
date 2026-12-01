@@ -6,6 +6,7 @@ import { mapView } from "./map";
 import { normalizeQuery, searchView, type SearchView } from "./search";
 import { type FixtureRaw } from "./test-fixtures/curated";
 import {
+  bannedAt,
   leakQueries,
   mixedChecked,
   withoutHidden,
@@ -346,6 +347,83 @@ describe("search is no oracle (ADR 0015)", () => {
     }
     expect(queries).not.toContain("Place lm1");
     expect(queries).not.toContain("A quiet corner worth a look.");
+  });
+
+  it("empties romance and the criminal profile in the reference, which search never reads", () => {
+    const trimmed = withoutHidden(fixture, "m3");
+    expect(trimmed.romance).toEqual({
+      levels: [],
+      raises: [],
+      lowers: [],
+      stakes: { id: "", lines: [], visible_after_mission: "", sources: [] },
+    });
+    expect(trimmed.criminalProfile).toEqual({ tiers: [] });
+    // The stakes gate is a later mission's slug at m3: it must not survive.
+    expect(JSON.stringify(trimmed)).not.toContain('"romance-stakes"');
+  });
+
+  it("probes every hidden romance and profile entry's text and id, and no visible entry's", () => {
+    // At m3: raise 2 (m5), the stakes block (m5, two lines) and the Irredeemable
+    // tier (m7) are hidden; the levels, raise 1, the lower and the other four
+    // tiers (m1, m3) are visible.
+    const queries = leakQueries(fixture, "m3");
+    for (const probe of [
+      "Rob a bank together.",
+      "romance-raise-2",
+      "romance raise 2",
+      "Reach level three before the talk.",
+      "Neglect costs one ending.",
+      "romance-stakes",
+      "romance stakes",
+      "What moves you to Irredeemable.",
+      "What Irredeemable does in play.",
+      "profile-irredeemable",
+      "profile irredeemable",
+    ]) {
+      expect(queries).toContain(probe);
+    }
+    for (const visible of [
+      "Hold hands often.",
+      "Ignore her texts.",
+      "Summary of level 1.",
+      "Meter three",
+      "What moves you to Violent.",
+      "profile-psycho",
+      "romance-raise-1",
+    ]) {
+      expect(queries).not.toContain(visible);
+    }
+  });
+
+  it("bans every hidden romance and profile entry's text and id on a page, and no visible entry's", () => {
+    const at = (mission: string) => bannedAt(fixture, mission);
+    expect(at("m3")).toEqual(
+      expect.arrayContaining([
+        ["romance", "Rob a bank together."],
+        ["romance", "Reach level three before the talk."],
+        ["romance", "Neglect costs one ending."],
+        ["romance", "romance-stakes"],
+        ["romance", "romance stakes"],
+        ["profile", "What moves you to Irredeemable."],
+        ["profile", "What Irredeemable does in play."],
+        ["profile", "profile-irredeemable"],
+      ]),
+    );
+    const visible = at("m3").filter(([kind]) =>
+      ["romance", "profile"].includes(kind),
+    );
+    for (const text of [
+      "Hold hands often.",
+      "Ignore her texts.",
+      "What moves you to Violent.",
+      "Summary of level 1.",
+    ]) {
+      expect(visible.map(([, t]) => t)).not.toContain(text);
+    }
+    // Reached entries drop out: the stakes at m5, every tier at m7.
+    expect(at("m5")).not.toContainEqual(["romance", "romance-stakes"]);
+    expect(at("m5")).toContainEqual(["profile", "profile-irredeemable"]);
+    expect(at("m7").filter(([kind]) => kind === "profile")).toEqual([]);
   });
 
   it.each([

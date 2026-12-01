@@ -1073,6 +1073,567 @@ describe("parseCurated", () => {
       });
     });
   });
+  describe("romance.yaml (ADR 0019)", () => {
+    it("keeps the levels, lists and stakes in file order, without evidence", () => {
+      const { romance } = parseCurated(fixtureRaw());
+      expect(romance.levels.map((l) => [l.id, l.level, l.name])).toEqual([
+        ["romance-level-1", 1, "Meter one"],
+        ["romance-level-2", 2, undefined],
+        ["romance-level-3", 3, "Meter three"],
+        ["romance-level-4", 4, "Meter four"],
+      ]);
+      expect(romance.levels[1]).not.toHaveProperty("name");
+      expect(romance.levels[0]).toMatchObject({
+        summary: "Summary of level 1.",
+        visible_after_mission: "m1",
+      });
+      expect(
+        romance.raises.map((e) => [e.id, e.visible_after_mission]),
+      ).toEqual([
+        ["romance-raise-1", "m1"],
+        ["romance-raise-2", "m5"],
+      ]);
+      expect(romance.lowers.map((e) => e.text)).toEqual(["Ignore her texts."]);
+      expect(romance.stakes).toMatchObject({
+        id: "romance-stakes",
+        visible_after_mission: "m5",
+        lines: [
+          "Reach level three before the talk.",
+          "Neglect costs one ending.",
+        ],
+      });
+      expect(JSON.stringify(romance)).not.toContain('"evidence"');
+    });
+
+    const invalid: {
+      name: string;
+      edit: (raw: FixtureRaw) => void;
+      error: string;
+    }[] = [
+      {
+        name: "a level without visible_after_mission",
+        edit: (r) => delete r.romance.levels[0].visible_after_mission,
+        error: "romance.yaml: levels.0.visible_after_mission",
+      },
+      {
+        name: "a raise without visible_after_mission",
+        edit: (r) => delete r.romance.raises[1].visible_after_mission,
+        error: "romance.yaml: raises.1.visible_after_mission",
+      },
+      {
+        name: "a lower without visible_after_mission",
+        edit: (r) => delete r.romance.lowers[0].visible_after_mission,
+        error: "romance.yaml: lowers.0.visible_after_mission",
+      },
+      {
+        name: "the stakes without visible_after_mission",
+        edit: (r) => delete r.romance.stakes.visible_after_mission,
+        error: "romance.yaml: stakes.visible_after_mission",
+      },
+      {
+        name: "a level without a source",
+        edit: (r) => (r.romance.levels[0].sources = []),
+        error: "romance.yaml: levels.0.sources",
+      },
+      {
+        name: "a raise without a source",
+        edit: (r) => (r.romance.raises[0].sources = []),
+        error: "romance.yaml: raises.0.sources",
+      },
+      {
+        name: "the stakes without a source",
+        edit: (r) => (r.romance.stakes.sources = []),
+        error: "romance.yaml: stakes.sources",
+      },
+      {
+        name: "a non-https source",
+        edit: (r) => {
+          r.romance.lowers[0].sources = [
+            { url: "http://example.com", title: "t", accessed: "2026-11-30" },
+          ];
+        },
+        error: "romance.yaml: lowers.0.sources.0.url",
+      },
+      {
+        name: "a level without evidence",
+        edit: (r) => delete r.romance.levels[2].evidence,
+        error: "romance.yaml: levels.2.evidence",
+      },
+      {
+        name: "a raise without evidence",
+        edit: (r) => delete r.romance.raises[0].evidence,
+        error: "romance.yaml: raises.0.evidence",
+      },
+      {
+        name: "the stakes without evidence",
+        edit: (r) => delete r.romance.stakes.evidence,
+        error: "romance.yaml: stakes.evidence",
+      },
+      {
+        name: "evidence with no note",
+        edit: (r) => (r.romance.levels[0].evidence = { basis: "two-sources" }),
+        error: "romance.yaml: levels.0.evidence.note",
+      },
+      {
+        name: "evidence with a blank note",
+        edit: (r) =>
+          (r.romance.lowers[0].evidence = {
+            basis: "two-sources",
+            note: "   ",
+          }),
+        error: "romance.yaml: lowers.0.evidence.note",
+      },
+      {
+        name: "an unknown evidence basis",
+        edit: (r) =>
+          (r.romance.raises[0].evidence = { basis: "hunch", note: "Why." }),
+        error: "romance.yaml: raises.0.evidence.basis",
+      },
+      {
+        name: "an unknown field on a level (strict)",
+        edit: (r) => (r.romance.levels[0].confidence = "low"),
+        error: 'romance.yaml: levels.0: Unrecognized key: "confidence"',
+      },
+      {
+        name: "an unknown field on a raise (strict)",
+        edit: (r) => (r.romance.raises[0].confidence = "low"),
+        error: 'romance.yaml: raises.0: Unrecognized key: "confidence"',
+      },
+      {
+        name: "lost_at_mission on the stakes (it never closes)",
+        edit: (r) => (r.romance.stakes.lost_at_mission = "m7"),
+        error: 'romance.yaml: stakes: Unrecognized key: "lost_at_mission"',
+      },
+      {
+        name: "an unknown field at the top of the file (strict)",
+        edit: (r) => ((r.romance as Record<string, unknown>).ending = []),
+        error: 'romance.yaml: Unrecognized key: "ending"',
+      },
+      {
+        name: "stakes with no lines",
+        edit: (r) => (r.romance.stakes.lines = []),
+        error: "romance.yaml: stakes.lines",
+      },
+      {
+        name: "stakes with a blank line",
+        edit: (r) => (r.romance.stakes.lines = ["Fine.", "  "]),
+        error: "romance.yaml: stakes.lines.1",
+      },
+      {
+        name: "a raise with no text",
+        edit: (r) => delete r.romance.raises[0].text,
+        error: "romance.yaml: raises.0.text",
+      },
+      {
+        name: "a level with no summary",
+        edit: (r) => delete r.romance.levels[0].summary,
+        error: "romance.yaml: levels.0.summary",
+      },
+      {
+        name: "an id that is not a slug",
+        edit: (r) => (r.romance.raises[0].id = "Raise One"),
+        error: "romance.yaml: raises.0.id",
+      },
+      {
+        name: "a level number outside 1 to 4",
+        edit: (r) => (r.romance.levels[3].level = 5),
+        error: "romance.yaml: levels.3.level",
+      },
+      {
+        name: "a level list that is not 1 to 4 in order",
+        edit: (r) => r.romance.levels.reverse(),
+        error:
+          "romance.yaml: levels: must be levels 1 to 4 once each, in order",
+      },
+      {
+        name: "a level repeated",
+        edit: (r) => (r.romance.levels[3].level = 3),
+        error:
+          "romance.yaml: levels: must be levels 1 to 4 once each, in order",
+      },
+      {
+        name: "a missing level",
+        edit: (r) => r.romance.levels.pop(),
+        error:
+          "romance.yaml: levels: must be levels 1 to 4 once each, in order",
+      },
+      {
+        name: "a name on level 2 (its name is disputed, so the app prints none)",
+        edit: (r) => (r.romance.levels[1].name = "Some Name"),
+        error: "romance.yaml: levels.1.name: must not be set on level 2",
+      },
+      {
+        name: "level 1 without a name",
+        edit: (r) => delete r.romance.levels[0].name,
+        error: "romance.yaml: levels.0.name: is required on level 1",
+      },
+      {
+        name: "level 4 without a name",
+        edit: (r) => delete r.romance.levels[3].name,
+        error: "romance.yaml: levels.3.name: is required on level 4",
+      },
+      {
+        name: "a level visible after an unknown mission",
+        edit: (r) => (r.romance.levels[0].visible_after_mission = "nope"),
+        error:
+          'romance.yaml: level "romance-level-1" has unknown visible_after_mission "nope"',
+      },
+      {
+        name: "a raise visible after an optional mission",
+        edit: (r) => (r.romance.raises[0].visible_after_mission = "o1"),
+        error:
+          'romance.yaml: raise "romance-raise-1" has unknown visible_after_mission "o1"',
+      },
+      {
+        name: "a lower visible after an unknown mission",
+        edit: (r) => (r.romance.lowers[0].visible_after_mission = "nope"),
+        error:
+          'romance.yaml: lower "romance-lower-1" has unknown visible_after_mission "nope"',
+      },
+      {
+        name: "the stakes visible after an unknown mission",
+        edit: (r) => (r.romance.stakes.visible_after_mission = "nope"),
+        error:
+          'romance.yaml: stakes "romance-stakes" has unknown visible_after_mission "nope"',
+      },
+      {
+        name: "two raises with one id",
+        edit: (r) => (r.romance.raises[1].id = "romance-raise-1"),
+        error: 'romance.yaml: duplicate id "romance-raise-1"',
+      },
+      {
+        name: "a lower with a raise's id",
+        edit: (r) => (r.romance.lowers[0].id = "romance-raise-2"),
+        error: 'romance.yaml: duplicate id "romance-raise-2"',
+      },
+      {
+        name: "the stakes with a level's id",
+        edit: (r) => (r.romance.stakes.id = "romance-level-1"),
+        error: 'romance.yaml: duplicate id "romance-level-1"',
+      },
+      {
+        name: "a romance id that is a profile tier id",
+        edit: (r) => (r.romance.raises[0].id = "profile-violent"),
+        error: 'romance.yaml: id "profile-violent" is also a profile id',
+      },
+    ];
+
+    it.each(invalid)("rejects $name", ({ edit, error }) => {
+      const raw = fixtureRaw();
+      edit(raw);
+      const run = () => parseCurated(raw);
+      expect(run).toThrow(CuratedValidationError);
+      expect(run).toThrow(error);
+    });
+
+    it("rejects a file missing a list or the stakes", () => {
+      for (const key of ["levels", "raises", "lowers", "stakes"] as const) {
+        const raw = fixtureRaw();
+        delete (raw.romance as Partial<FixtureRaw["romance"]>)[key];
+        expect(() => parseCurated(raw), key).toThrow(`romance.yaml: ${key}`);
+      }
+    });
+
+    it("accepts empty raise and lower lists, and a stakes block on the first mission", () => {
+      const raw = fixtureRaw();
+      raw.romance.raises = [];
+      raw.romance.lowers = [];
+      raw.romance.stakes.visible_after_mission = "m1";
+      const { romance } = parseCurated(raw);
+      expect(romance.raises).toEqual([]);
+      expect(romance.lowers).toEqual([]);
+    });
+  });
+
+  describe("criminal-profile.yaml (ADR 0019)", () => {
+    it("keeps the five tiers in order, without evidence", () => {
+      const { criminalProfile } = parseCurated(fixtureRaw());
+      expect(
+        criminalProfile.tiers.map((t) => [
+          t.id,
+          t.tier,
+          t.visible_after_mission,
+        ]),
+      ).toEqual([
+        ["profile-professional", "Professional", "m1"],
+        ["profile-hardened", "Hardened", "m1"],
+        ["profile-violent", "Violent", "m3"],
+        ["profile-psycho", "Psycho", "m3"],
+        ["profile-irredeemable", "Irredeemable", "m7"],
+      ]);
+      expect(criminalProfile.tiers[0]).toMatchObject({
+        moves: "What moves you to Professional.",
+        effects: "What Professional does in play.",
+      });
+      expect(JSON.stringify(criminalProfile)).not.toContain('"evidence"');
+    });
+
+    const invalid: {
+      name: string;
+      edit: (raw: FixtureRaw) => void;
+      error: string;
+    }[] = [
+      {
+        name: "a tier without visible_after_mission",
+        edit: (r) => delete r.criminalProfile.tiers[0].visible_after_mission,
+        error: "criminal-profile.yaml: tiers.0.visible_after_mission",
+      },
+      {
+        name: "a tier without a source",
+        edit: (r) => (r.criminalProfile.tiers[1].sources = []),
+        error: "criminal-profile.yaml: tiers.1.sources",
+      },
+      {
+        name: "a tier with a non-https source",
+        edit: (r) => {
+          r.criminalProfile.tiers[0].sources = [
+            { url: "http://example.com", title: "t", accessed: "2026-11-30" },
+          ];
+        },
+        error: "criminal-profile.yaml: tiers.0.sources.0.url",
+      },
+      {
+        name: "a tier without evidence",
+        edit: (r) => delete r.criminalProfile.tiers[2].evidence,
+        error: "criminal-profile.yaml: tiers.2.evidence",
+      },
+      {
+        name: "evidence with a blank note",
+        edit: (r) =>
+          (r.criminalProfile.tiers[2].evidence = {
+            basis: "explicit-source",
+            note: " ",
+          }),
+        error: "criminal-profile.yaml: tiers.2.evidence.note",
+      },
+      {
+        name: "an unknown field (an ending, say)",
+        edit: (r) => (r.criminalProfile.tiers[4].ending = "none"),
+        error: 'criminal-profile.yaml: tiers.4: Unrecognized key: "ending"',
+      },
+      {
+        name: "a tier outside the five",
+        edit: (r) => (r.criminalProfile.tiers[3].tier = "Saint"),
+        error: "criminal-profile.yaml: tiers.3.tier",
+      },
+      {
+        name: "a tier with no moves",
+        edit: (r) => delete r.criminalProfile.tiers[0].moves,
+        error: "criminal-profile.yaml: tiers.0.moves",
+      },
+      {
+        name: "a tier with no effects",
+        edit: (r) => delete r.criminalProfile.tiers[0].effects,
+        error: "criminal-profile.yaml: tiers.0.effects",
+      },
+      {
+        name: "a tier id that is not a slug",
+        edit: (r) => (r.criminalProfile.tiers[0].id = "Profile One"),
+        error: "criminal-profile.yaml: tiers.0.id",
+      },
+      {
+        name: "a tier listed twice",
+        edit: (r) => (r.criminalProfile.tiers[4].tier = "Psycho"),
+        error:
+          "criminal-profile.yaml: tiers: must be Professional, Hardened, Violent, Psycho and Irredeemable once each, in order",
+      },
+      {
+        name: "tiers out of order",
+        edit: (r) => r.criminalProfile.tiers.reverse(),
+        error:
+          "criminal-profile.yaml: tiers: must be Professional, Hardened, Violent, Psycho and Irredeemable once each, in order",
+      },
+      {
+        name: "a missing tier",
+        edit: (r) => r.criminalProfile.tiers.splice(1, 1),
+        error:
+          "criminal-profile.yaml: tiers: must be Professional, Hardened, Violent, Psycho and Irredeemable once each, in order",
+      },
+      {
+        name: "a tier visible after an unknown mission",
+        edit: (r) => (r.criminalProfile.tiers[0].visible_after_mission = "x"),
+        error:
+          'criminal-profile.yaml: tier "profile-professional" has unknown visible_after_mission "x"',
+      },
+      {
+        name: "a tier visible after an optional mission",
+        edit: (r) => (r.criminalProfile.tiers[1].visible_after_mission = "o2"),
+        error:
+          'criminal-profile.yaml: tier "profile-hardened" has unknown visible_after_mission "o2"',
+      },
+      {
+        name: "two tiers with one id",
+        edit: (r) => (r.criminalProfile.tiers[1].id = "profile-professional"),
+        error: 'criminal-profile.yaml: duplicate id "profile-professional"',
+      },
+      {
+        name: "a tier id that is a romance id",
+        edit: (r) => (r.criminalProfile.tiers[0].id = "romance-raise-1"),
+        error:
+          'criminal-profile.yaml: id "romance-raise-1" is also a romance id',
+      },
+    ];
+
+    it.each(invalid)("rejects $name", ({ edit, error }) => {
+      const raw = fixtureRaw();
+      edit(raw);
+      const run = () => parseCurated(raw);
+      expect(run).toThrow(CuratedValidationError);
+      expect(run).toThrow(error);
+    });
+
+    it("rejects a file missing the list", () => {
+      const raw = fixtureRaw();
+      delete (raw.criminalProfile as Partial<FixtureRaw["criminalProfile"]>)
+        .tiers;
+      expect(() => parseCurated(raw)).toThrow("criminal-profile.yaml: tiers");
+    });
+  });
+
+  describe("one id space across the two new files", () => {
+    // Every id the new files carry shares item_checks' key space (items,
+    // missions, challenges, trophies, sets) and the POI ids.
+    const targets: [id: string, what: string][] = [
+      ["a", "an item id"],
+      ["m4", "a mission slug"],
+      ["o3", "a mission slug"],
+      ["ch1", "a challenge id"],
+      ["tr1", "a trophy id"],
+      ["s1", "a set id"],
+      ["p1", "a poi id"],
+    ];
+    const files: [file: string, set: (raw: FixtureRaw, id: string) => void][] =
+      [
+        ["romance.yaml", (r, id) => (r.romance.raises[0].id = id)],
+        ["romance.yaml", (r, id) => (r.romance.levels[0].id = id)],
+        ["romance.yaml", (r, id) => (r.romance.lowers[0].id = id)],
+        ["romance.yaml", (r, id) => (r.romance.stakes.id = id)],
+        [
+          "criminal-profile.yaml",
+          (r, id) => (r.criminalProfile.tiers[0].id = id),
+        ],
+      ];
+
+    it.each(
+      files.flatMap(([file, set], i) =>
+        targets.map(([id, what]) => ({ file, set, id, what, i })),
+      ),
+    )(
+      "rejects entry $i of $file with id $id ($what)",
+      ({ file, set, id, what }) => {
+        const raw = fixtureRaw();
+        set(raw, id);
+        const run = () => parseCurated(raw);
+        expect(run).toThrow(CuratedValidationError);
+        expect(run).toThrow(`${file}: id "${id}" is also ${what}`);
+      },
+    );
+  });
+
+  describe("the romance flag", () => {
+    // The fixture flags item a (items/m3.yaml index 0) and optional o3.
+    it("is accepted on an item and on an optional mission, and kept", () => {
+      const data = parseCurated(fixtureRaw());
+      expect(data.items.find((i) => i.id === "a")?.romance).toBe(true);
+      expect(data.items.find((i) => i.id === "b")).not.toHaveProperty(
+        "romance",
+      );
+      expect(data.optionalMissions.find((o) => o.slug === "o3")?.romance).toBe(
+        true,
+      );
+      expect(
+        data.optionalMissions.find((o) => o.slug === "o1"),
+      ).not.toHaveProperty("romance");
+    });
+
+    it("is rejected on a main mission", () => {
+      const raw = fixtureRaw();
+      raw.missions.missions[0].romance = true;
+      expect(() => parseCurated(raw)).toThrow(
+        "missions.yaml: missions.0.romance: must not be set on a main mission",
+      );
+    });
+
+    it.each([
+      {
+        name: "an item",
+        edit: (r: FixtureRaw) => (r.itemFiles.m3.items[0].romance = false),
+        error: "items/m3.yaml: items.0.romance",
+      },
+      {
+        name: "an item (a string)",
+        edit: (r: FixtureRaw) => (r.itemFiles.m3.items[0].romance = "yes"),
+        error: "items/m3.yaml: items.0.romance",
+      },
+      {
+        name: "an optional mission",
+        edit: (r: FixtureRaw) => (r.missions.missions[8].romance = false),
+        error: "missions.yaml: missions.8.romance",
+      },
+      {
+        name: "an optional mission (a number)",
+        edit: (r: FixtureRaw) => (r.missions.missions[8].romance = 1),
+        error: "missions.yaml: missions.8.romance",
+      },
+    ])("rejects any value but true on $name", ({ edit, error }) => {
+      const raw = fixtureRaw();
+      edit(raw);
+      expect(() => parseCurated(raw)).toThrow(error);
+    });
+
+    // Every other schema is strict, so the flag is an unknown key there.
+    it.each([
+      {
+        name: "a POI",
+        edit: (r: FixtureRaw) => (r.pois.pois[0].romance = true),
+        error: 'pois.yaml: pois.0: Unrecognized key: "romance"',
+      },
+      {
+        name: "a trophy",
+        edit: (r: FixtureRaw) => (r.trophies.trophies[0].romance = true),
+        error: 'trophies.yaml: trophies.0: Unrecognized key: "romance"',
+      },
+      {
+        name: "a collectible set",
+        edit: (r: FixtureRaw) => (r.collectibles.sets[0].romance = true),
+        error: 'collectibles.yaml: sets.0: Unrecognized key: "romance"',
+      },
+      {
+        name: "an area",
+        edit: (r: FixtureRaw) => (r.areas.areas[0].romance = true),
+        error: 'areas.yaml: areas.0: Unrecognized key: "romance"',
+      },
+      {
+        name: "a training rule",
+        edit: (r: FixtureRaw) => (r.training.rules[0].romance = true),
+        error: 'training.yaml: rules.0: Unrecognized key: "romance"',
+      },
+      {
+        name: "a training challenge",
+        edit: (r: FixtureRaw) => (r.training.challenges[0].romance = true),
+        error: 'training.yaml: challenges.0: Unrecognized key: "romance"',
+      },
+      {
+        name: "a romance level",
+        edit: (r: FixtureRaw) => (r.romance.levels[0].romance = true),
+        error: 'romance.yaml: levels.0: Unrecognized key: "romance"',
+      },
+      {
+        name: "the romance stakes",
+        edit: (r: FixtureRaw) => (r.romance.stakes.romance = true),
+        error: 'romance.yaml: stakes: Unrecognized key: "romance"',
+      },
+      {
+        name: "a profile tier",
+        edit: (r: FixtureRaw) => (r.criminalProfile.tiers[0].romance = true),
+        error: 'criminal-profile.yaml: tiers.0: Unrecognized key: "romance"',
+      },
+    ])("is rejected on $name", ({ edit, error }) => {
+      const raw = fixtureRaw();
+      edit(raw);
+      expect(() => parseCurated(raw)).toThrow(error);
+    });
+  });
   describe("trophies", () => {
     it("keeps trophies in file order, without evidence", () => {
       const raw = fixtureRaw();

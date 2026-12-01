@@ -1,0 +1,85 @@
+# Criminal profile (ADR 0019, docs/plans/v7.md step 2): the text of the
+# Criminal profile screen under More. The game keeps five tiers per character,
+# Professional, Hardened, Violent, Psycho and Irredeemable (Jason and Lucia
+# each have their own); each entry says what moves a character there and what
+# the tier does in play. The tiers are in fixed order (checked in
+# lib/curated.ts). Each entry carries its own visible_after_mission (ADR 0002),
+# at least one source and a required `evidence` note, stripped on load (ADR
+# 0008). Ids are prefixed `profile-` and share one id space with items,
+# missions, challenges, trophies, collectible sets and POIs.
+#
+# No ending requirements: which ending needs which tier is a spoiler and
+# unconfirmed, so no entry mentions an ending.
+#
+# Text is written in the app's voice, never copied from PowerPyx. No
+# confidence wording (ADR 0008). The item text rule, the area-name rule and the
+# mission title, chapter-name and trophy-name rules run over `moves` and
+# `effects` (lib/curated.data.test.ts).
+#
+# Gate: Coming Home for every tier (owner ruling); which mission first shows the
+# profile in play is unconfirmed. Source: PowerPyx's criminal profile page, one
+# tier A source, which meets the bar (accessed 2026-11-30). The police wording
+# follows PowerPyx: Psycho "may" shoot on sight, Irredeemable "will", and
+# neither allows surrender. PowerPyx gives no numeric Focus values.
+
+tiers:
+  - id: profile-professional
+    tier: Professional
+    moves: "Stay quiet and non-violent: set off no alarms, don't hurt staff, and get away before the police arrive."
+    effects: "Stealth takedowns raise your max Focus."
+    visible_after_mission: coming-home
+    evidence:
+      basis: explicit-source
+      note: "PowerPyx lists quiet, non-violent crime (no alarms, no harming staff, escaping before the police) and says stealth takedowns raise max Focus at this tier. Gate: Coming Home, by owner ruling (ADR 0019); no source says when the profile first shows."
+    sources:
+      - url: https://www.powerpyx.com/gta-6-criminal-profile-explained/
+        title: "PowerPyx: GTA 6 criminal profile explained"
+        accessed: "2026-11-30"
+  - id: profile-hardened
+    tier: Hardened
+    moves: "Take enemies down without killing them, for example by shooting their limbs to incapacitate them."
+    effects: "Stealth takedowns raise your Focus."
+    visible_after_mission: coming-home
+    evidence:
+      basis: explicit-source
+      note: "PowerPyx lists incapacitating through limb shots instead of killing. Its summary says stealth takedowns raise Focus at this tier, without the word max that it uses for Professional; the text follows that wording. Gate: Coming Home, by owner ruling (ADR 0019); no source says when the profile first shows."
+    sources:
+      - url: https://www.powerpyx.com/gta-6-criminal-profile-explained/
+        title: "PowerPyx: GTA 6 criminal profile explained"
+        accessed: "2026-11-30"
+  - id: profile-violent
+    tier: Violent
+    moves: "Kill enemies, police or civilians, or finish off downed enemies."
+    effects: "Headshots raise your Focus."
+    visible_after_mission: coming-home
+    evidence:
+      basis: explicit-source
+      note: "PowerPyx lists killing enemies, police and civilians and finishing downed enemies, and says headshots raise Focus at this tier. Gate: Coming Home, by owner ruling (ADR 0019); no source says when the profile first shows."
+    sources:
+      - url: https://www.powerpyx.com/gta-6-criminal-profile-explained/
+        title: "PowerPyx: GTA 6 criminal profile explained"
+        accessed: "2026-11-30"
+  - id: profile-psycho
+    tier: Psycho
+    moves: "Keep up extreme violence: mass killing, harming pets, driving over gravestones and some brutal kills."
+    effects: "Headshots raise your Focus. The police may shoot you on sight, and surrender is no longer an option."
+    visible_after_mission: coming-home
+    evidence:
+      basis: explicit-source
+      note: "PowerPyx lists constant extreme violence, harming pets, mass killing, driving over gravestones and some brutal kills; headshots raise Focus. Its wording is 'Cops may shoot at you on sight' (hedged) and surrender is no longer an option, so the text says may; ADR 0019's earlier 'shoot on sight at both' overstated Psycho and was corrected. Gate: Coming Home, by owner ruling (ADR 0019); no source says when the profile first shows."
+    sources:
+      - url: https://www.powerpyx.com/gta-6-criminal-profile-explained/
+        title: "PowerPyx: GTA 6 criminal profile explained"
+        accessed: "2026-11-30"
+  - id: profile-irredeemable
+    tier: Irredeemable
+    moves: "Keep stacking Psycho-level violence for long enough without moving back toward Professional."
+    effects: "It is permanent. You get no passive Focus raise. The police will shoot you on sight, and surrender is no longer possible."
+    visible_after_mission: coming-home
+    evidence:
+      basis: explicit-source
+      note: "PowerPyx says Irredeemable comes from stacking Psycho-level violence long enough without moving back toward Professional, is permanent, gives no passive Focus raise, and that cops will shoot on sight with no surrender (stated flatly, unlike Psycho). Gate: Coming Home, by owner ruling (ADR 0019); no source says when the profile first shows."
+    sources:
+      - url: https://www.powerpyx.com/gta-6-criminal-profile-explained/
+        title: "PowerPyx: GTA 6 criminal profile explained"
+        accessed: "2026-11-30"
