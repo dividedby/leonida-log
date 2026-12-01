@@ -2,7 +2,7 @@ import { ChecklistRow } from "@/components/ChecklistRow/ChecklistRow";
 import { chipNodes } from "@/components/Chip/Chip";
 import { PoiSpoiler } from "@/components/PoiSpoiler/PoiSpoiler";
 import { TrainingPlaceRow } from "@/components/TrainingPlaceRow/TrainingPlaceRow";
-import type { PlaceRowView } from "@/lib/places";
+import { SPOILERED_NAME, type PlaceRowView } from "@/lib/places";
 import { setPoiFound } from "./more/places/actions";
 
 /**
@@ -42,7 +42,7 @@ export function PlaceRow({
     return (
       <ChecklistRow
         {...shared}
-        ariaLabel={row.accessibleName ?? row.name}
+        ariaLabel={row.accessibleName ?? SPOILERED_NAME}
         spoiler={<PoiSpoiler name={row.name} description={row.description} />}
       />
     );
