@@ -10,7 +10,7 @@ All notable changes to this project are documented in this file. The format is b
 
 - Docs: ADR 0019 and the v7 plan, Romance and Criminal profile (docs/plans/v7.md step 1). Two guidance screens under More replace the "Research in progress" rows, gated from Coming Home, with nothing stored (no table, no migration). Romance has the four-level ladder, what raises and lowers the meter, the existing relationship rows that move it (a new `romance: true` flag on items and optional missions, set on `relationship-building` and `relationship-before-sunset` among others) and a late stakes block from Ocean Beach; Criminal profile has five tiers per character. docs/design.md "Relationship" keeps the breakup account and adds the criminal-partners reconciliation. `CONTEXT.md` gains the terms (Relationship meter, Relationship level, Romance row, Stakes block, Criminal profile, Profile tier) and docs/design.md gains "v7 scope". No code or data change.
 
-- Docs: the v7 design picks (design reference v21, docs/plans/v7.md design step). Romance uses a MeterStrip with the rows first and a teal StakesBlock; the Criminal profile is a tier list with a TierIcon per tier, a tinted emoji stand-in for the game's icons. docs/design.md gains "Romance and Criminal profile (v7)" and the three components.
+- Docs: the v7 design picks (design reference v21, docs/plans/v7.md design step). Romance uses a MeterStrip with the rows before the guidance lists and a teal StakesBlock; the Criminal profile is a tier list with a TierIcon per tier, a tinted emoji stand-in for the game's icons. docs/design.md gains "Romance and Criminal profile (v7)" and the three components.
 
 ### Changed
 
