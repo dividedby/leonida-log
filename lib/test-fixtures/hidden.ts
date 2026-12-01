@@ -1,5 +1,6 @@
 import { CATEGORIES, type CuratedData } from "../curated";
 import {
+  closesIn,
   isAreaVisible,
   isTickable,
   isTrainingVisible,
@@ -21,8 +22,8 @@ import {
  * read, are emptied, and so are the collectible sets (ADR 0016), the points
  * of interest (ADR 0018), Romance and the Criminal profile (ADR 0019), which
  * search does not read either. The stakes block must stay an object, so it
- * becomes an empty one: its id and gate (a later mission's slug) would
- * otherwise survive.
+ * becomes an empty one: its id, before_gate and lost_at_mission (later
+ * missions' slugs) would otherwise survive.
  * Written against orders directly, not the gates it checks.
  *
  * Keep this a redaction and not a filter: a page that reads a later mission's
@@ -102,7 +103,13 @@ export function withoutHidden(data: CuratedData, current: string): CuratedData {
       levels: [],
       raises: [],
       lowers: [],
-      stakes: { id: "", lines: [], visible_after_mission: "", sources: [] },
+      stakes: {
+        id: "",
+        before_gate: "",
+        lines: [],
+        visible_after_mission: "",
+        sources: [],
+      },
     },
     criminalProfile: { tiers: [] },
   };
@@ -112,9 +119,12 @@ export function withoutHidden(data: CuratedData, current: string): CuratedData {
  * Every Romance and Criminal profile entry (ADR 0019) with the strings it can
  * render, one per field, its id, and the mission it shows after.
  */
-function guidanceEntries(
-  data: CuratedData,
-): { id: string; visible_after_mission: string; pieces: string[] }[] {
+function guidanceEntries(data: CuratedData): {
+  id: string;
+  visible_after_mission: string;
+  lost_at_mission?: string;
+  pieces: string[];
+}[] {
   const { levels, raises, lowers, stakes } = data.romance;
   return [
     ...levels.map((l) => ({ ...l, pieces: [l.name ?? "", l.summary] })),
@@ -125,6 +135,20 @@ function guidanceEntries(
       pieces: [t.moves, t.effects],
     })),
   ];
+}
+
+/** A guidance entry past its lost_at_mission is hidden again, like a closed stakes block. */
+function guidanceHiddenAt(
+  data: CuratedData,
+  e: { visible_after_mission: string; lost_at_mission?: string },
+  at: number,
+): boolean {
+  const orderOf = (slug: string) =>
+    data.missions.find((m) => m.slug === slug)!.order;
+  return (
+    orderOf(e.visible_after_mission) > at ||
+    (e.lost_at_mission !== undefined && orderOf(e.lost_at_mission) <= at)
+  );
 }
 
 /** Order of the next gate (the first at or after `at`), or Infinity after the last. */
@@ -207,7 +231,7 @@ export function leakQueries(data: CuratedData, current: string): string[] {
       .filter((c) => isLater(c.visible_after_mission))
       .flatMap((c) => [c.title, ...forms(c.id)]),
     ...guidanceEntries(data)
-      .filter((e) => isLater(e.visible_after_mission))
+      .filter((e) => guidanceHiddenAt(data, e, at))
       .flatMap((e) => [...e.pieces, ...forms(e.id)]),
     ...NONSENSE,
     ...COMMON,
@@ -230,7 +254,8 @@ export function mixedChecked(data: CuratedData): Set<string> {
  * and id, hyphenated and spaced), hidden POIs (name, description, id
  * hyphenated and spaced) and hidden Romance and Criminal profile entries (level
  * names and summaries, raise and lower text, stakes lines, tier moves and
- * effects, and each id hyphenated and spaced). Unlike `withoutHidden`, this
+ * effects, and each id hyphenated and spaced); a stakes block past its
+ * lost_at_mission is hidden again. Unlike `withoutHidden`, this
  * reads the app's own gates: a page that shows banned text the gates hide is a
  * leak, whatever the reference says.
  */
@@ -276,7 +301,12 @@ export function bannedAt(
           .map((t): [string, string] => ["poi", t]),
       ),
     ...guidanceEntries(data)
-      .filter((e) => !isTrainingVisible(data, e, mission))
+      .filter(
+        (e) =>
+          !isTrainingVisible(data, e, mission) ||
+          (e.lost_at_mission !== undefined &&
+            closesIn(data, mission, e.lost_at_mission).state === "closed"),
+      )
       .flatMap((e) =>
         [...e.pieces, ...forms(e.id)]
           .filter((t) => t !== "")

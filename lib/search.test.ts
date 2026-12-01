@@ -355,7 +355,13 @@ describe("search is no oracle (ADR 0015)", () => {
       levels: [],
       raises: [],
       lowers: [],
-      stakes: { id: "", lines: [], visible_after_mission: "", sources: [] },
+      stakes: {
+        id: "",
+        before_gate: "",
+        lines: [],
+        visible_after_mission: "",
+        sources: [],
+      },
     });
     expect(trimmed.criminalProfile).toEqual({ tiers: [] });
     // The stakes gate is a later mission's slug at m3: it must not survive.
@@ -424,6 +430,25 @@ describe("search is no oracle (ADR 0015)", () => {
     expect(at("m5")).not.toContainEqual(["romance", "romance-stakes"]);
     expect(at("m5")).toContainEqual(["profile", "profile-irredeemable"]);
     expect(at("m7").filter(([kind]) => kind === "profile")).toEqual([]);
+  });
+
+  it("hides the stakes again once lost_at_mission is reached, in the bans and the probes", () => {
+    const lines = ["Reach level three before the talk.", "romance-stakes"];
+    for (const mission of ["m5", "m6"]) {
+      const banned = bannedAt(fixture, mission).map(([, t]) => t);
+      for (const text of lines) expect(banned, mission).not.toContain(text);
+      expect(leakQueries(fixture, mission)).not.toEqual(
+        expect.arrayContaining(lines),
+      );
+    }
+    // The fixture's stakes are lost at m7.
+    for (const mission of ["m7", "m8"]) {
+      const banned = bannedAt(fixture, mission).map(([, t]) => t);
+      for (const text of lines) expect(banned, mission).toContain(text);
+      expect(leakQueries(fixture, mission)).toEqual(
+        expect.arrayContaining(lines),
+      );
+    }
   });
 
   it.each([

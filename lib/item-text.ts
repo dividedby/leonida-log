@@ -158,10 +158,17 @@ export function trophyNameLeaks(
 /**
  * Every place where gated text names a main mission later than the text's
  * visible_after_mission, or an optional mission that opens later (its
- * `opens_after` anchor). Shared by the training and trophy text rules.
+ * `opens_after` anchor). A text's `ownGate` is exempt, as an item may name its
+ * own gate (ADR 0002). Shared by the training, trophy and romance text rules.
  */
 export function missionTitleLeaks(
-  texts: { where: string; text: string; visibleAfter: string }[],
+  texts: {
+    where: string;
+    text: string;
+    visibleAfter: string;
+    /** A main mission the text may name whatever its order: the entry's own gate. */
+    ownGate?: string;
+  }[],
   data: CuratedData,
 ): string[] {
   const orderOf = missionOrderOf(data);
@@ -169,7 +176,11 @@ export function missionTitleLeaks(
   for (const t of texts) {
     const showsAt = orderOf(t.visibleAfter);
     for (const m of data.missions) {
-      if (m.order > showsAt && namesTitle(t.text, m.title)) {
+      if (
+        m.order > showsAt &&
+        m.slug !== t.ownGate &&
+        namesTitle(t.text, m.title)
+      ) {
         leaks.push(`${t.where} names mission ${m.slug}`);
       }
     }

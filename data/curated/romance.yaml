@@ -12,8 +12,9 @@
 # reason for a gate live in `evidence`, which parseCurated drops, so the app can
 # never render it. The item text rule, the area-name rule and the mission title,
 # chapter-name and trophy-name rules run over every string
-# (lib/curated.data.test.ts). The stakes block shows from Ocean Beach, so it
-# names no mission that is hidden there.
+# (lib/curated.data.test.ts). The stakes block shows from Ocean Beach and names
+# no mission that is hidden there except its own before_gate, Sunset (the same
+# exemption an item has, ADR 0002).
 #
 # Level 2 carries no `name`: its name is disputed (Partners In Crime or Not So
 # Hot), so the app prints "Level 2" and both names live only in that entry's
@@ -21,8 +22,10 @@
 # one ending line is VGC's, attributed, and names none.
 #
 # Gate: Coming Home for every entry but the stakes block (owner ruling). The
-# stakes block takes Ocean Beach, matching relationship-before-sunset, and has
-# no lost_at_mission: it never closes.
+# stakes block matches relationship-before-sunset: visible from Ocean Beach,
+# before_gate sunset (required, the first gate at or after its
+# visible_after_mission) and lost_at_mission sunset, so it goes once Sunset is
+# reached, like the row.
 #
 # Evidence bar: one tier A source or two tier B (docs/sources.md). gtabase is a
 # PowerPyx chain member, so it never counts as a second source beside PowerPyx.
@@ -265,15 +268,17 @@ lowers:
 
 stakes:
   id: romance-stakes
+  before_gate: sunset
   lines:
-    - "Jason and Lucia have a talk about staying together later in the story. Be at level 3 of 4 or higher when it comes."
+    - "Right after Sunset, Jason and Lucia talk about staying together. Be at level 3 of 4 or higher when it comes."
     - "At level 3 or 4 no breakup option comes up. At level 2 you can refuse it. At level 1 Lucia raises it and a timeout agrees."
     - "A breakup is permanent. Jason and Lucia stay criminal partners either way."
     - "VGC also says neglect locks you out of one ending."
   visible_after_mission: ocean-beach
+  lost_at_mission: sunset
   evidence:
     basis: two-sources
-    note: "IGN's and PowerPyx's Starting From Zero pages give the talk and its branches (as relationship-before-sunset does): at level 3 or 4 no breakup option comes up, at level 2 you can refuse it, at level 1 Lucia raises it and a timeout agrees; a breakup is permanent. KeenGamer, gta.wiki and VGC say the couple can't split for good; they mean Jason and Lucia stay criminal partners, which doesn't conflict with a permanent romantic breakup (ADR 0019). The ending line rests on VGC alone (B), which says neglect makes you miss dialogue and mission options and makes one ending inaccessible; it is kept as an attributed line with no confidence word, names no ending, and the split is here: gtabase (B) says Hot Together is needed for the best ending, KeenGamer does not mention a lost ending, and PowerPyx's hub says relationship status doesn't matter for trophies. The talk's mission is not named: the stakes show from Ocean Beach and the mission is hidden there. Gate: Ocean Beach, matching relationship-before-sunset (the late guess, ADR 0008); no lost_at_mission, the block never closes."
+    note: "IGN's and PowerPyx's Starting From Zero pages give the talk and its branches (as relationship-before-sunset does): at level 3 or 4 no breakup option comes up, at level 2 you can refuse it, at level 1 Lucia raises it and a timeout agrees; a breakup is permanent. KeenGamer, gta.wiki and VGC say the couple can't split for good; they mean Jason and Lucia stay criminal partners, which doesn't conflict with a permanent romantic breakup (ADR 0019). The ending line rests on VGC alone (B), which says neglect makes you miss dialogue and mission options and makes one ending inaccessible; it is kept as an attributed line with no confidence word, names no ending, and the split is here: gtabase (B) says Hot Together is needed for the best ending, KeenGamer does not mention a lost ending, and PowerPyx's hub says relationship status doesn't matter for trophies. The text names Sunset, the block's own before_gate (ADR 0002: a gate may be named, as an item names its own). Gate: Ocean Beach, before Sunset, lost at Sunset, all matching relationship-before-sunset (the late guess, ADR 0008): the warning goes with the row it echoes."
   sources:
     - url: https://www.ign.com/wikis/gta-6/Starting_From_Zero_Walkthrough
       title: "IGN: Starting From Zero walkthrough"

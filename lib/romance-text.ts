@@ -10,7 +10,8 @@ import {
  * a level's name and summary, a raise's or lower's text and the stakes lines
  * must not name a main or optional mission, a chapter or a trophy before the
  * entry is visible. The stakes block shows from Ocean Beach, so it may name
- * nothing that is hidden there. The item text rule and the area-name rule cover
+ * nothing that is hidden there except its own before_gate (ADR 0002, as an
+ * item names its own gate). The item text rule and the area-name rule cover
  * the text too (lib/item-text.ts, lib/area-text.ts). Same whole-word matching.
  * Pure; the app never calls it.
  */

@@ -963,18 +963,35 @@ describe("real curated data", () => {
       }
     });
 
-    it("gates every entry at Coming Home, except the stakes block at Ocean Beach, which never closes", () => {
-      const lateGate = data.items.find(
+    it("gates every entry at Coming Home, except the stakes block, which matches relationship-before-sunset: from Ocean Beach, before Sunset, lost at Sunset", () => {
+      const twin = data.items.find(
         (i) => i.id === "relationship-before-sunset",
-      )?.visible_after_mission;
-      expect(lateGate).toBe("ocean-beach");
-      expect(romance.stakes.visible_after_mission).toBe(lateGate);
-      expect(romance.stakes).not.toHaveProperty("lost_at_mission");
+      );
+      expect(twin?.visible_after_mission).toBe("ocean-beach");
+      expect(twin?.before_gate).toBe("sunset");
+      expect(romance.stakes.visible_after_mission).toBe(
+        twin?.visible_after_mission,
+      );
+      expect(romance.stakes.before_gate).toBe(twin?.before_gate);
+      expect(romance.stakes.lost_at_mission).toBe("sunset");
+      expect(romance.stakes.lost_at_mission).toBe(twin?.lost_at_mission);
       const early = entries.filter((e) => e !== romance.stakes);
       expect(early.length).toBeGreaterThan(0);
       for (const e of early) {
         expect(e.visible_after_mission, e.id).toBe("coming-home");
       }
+    });
+
+    it("names Sunset, its own gate, as the talk's mission and no other mission", () => {
+      const first = romance.stakes.lines[0];
+      expect(first).toMatch(
+        /^Right after Sunset, Jason and Lucia talk about staying together\./,
+      );
+      const all = romance.stakes.lines.join(" ");
+      const named = data.missions
+        .filter((m) => namesTitle(all, m.title))
+        .map((m) => m.slug);
+      expect(named).toEqual(["sunset"]);
     });
 
     it("states the breakup risk as relationship-before-sunset does, and names no mission or ending", () => {

@@ -10,7 +10,8 @@ import {
 import { fixtureRaw, type FixtureRaw } from "./test-fixtures/curated";
 
 // Romance entries (fixture): levels 1 to 4 (index 0 to 3, level 2 has no name)
-// all at m1; raises 0 at m1 and 1 at m5; lower 0 at m1; the stakes block at m5.
+// all at m1; raises 0 at m1 and 1 at m5; lower 0 at m1; the stakes block at m5
+// before the m7 gate (its own title is the one later mission it may name).
 // Missions are "Mission m1" ...; o3 opens at order 2, o4 at 5. Chapters "First
 // Chapter" (m1) and "Second Chapter" (m5). Trophies: tr1 m1, tr2 m3, tr3
 // "Second Chapter" m5, tr4 m7. Items: a m1, b m2, c m3, d m5, e m7. Regions:
@@ -53,6 +54,18 @@ describe("romanceMissionTitleLeaks", () => {
       leak: "romance romance-stakes names mission m6",
     },
     {
+      name: "the stakes naming a later mission than their own before_gate",
+      edit: (r: FixtureRaw) =>
+        (r.romance.stakes.lines = ["Mission m7 comes before Mission m8."]),
+      leak: "romance romance-stakes names mission m8",
+    },
+    {
+      name: "a level naming the stakes' before_gate (the exemption is the stakes' own)",
+      edit: (r: FixtureRaw) =>
+        (r.romance.levels[0].summary = "Before Mission m7."),
+      leak: "romance romance-level-1 names mission m7",
+    },
+    {
       name: "a stakes line naming an optional mission that opens after the stakes gate",
       edit: (r: FixtureRaw) => {
         r.romance.stakes.visible_after_mission = "m4"; // o4 opens at m5
@@ -76,6 +89,11 @@ describe("romanceMissionTitleLeaks", () => {
       name: "an optional mission that opens by then",
       edit: (r: FixtureRaw) =>
         (r.romance.stakes.lines = ["Optional o4 is open."]),
+    },
+    {
+      name: "the stakes naming their own before_gate",
+      edit: (r: FixtureRaw) =>
+        (r.romance.stakes.lines = ["Right after Mission m7, they talk."]),
     },
     {
       name: "a title only as part of a longer word",
