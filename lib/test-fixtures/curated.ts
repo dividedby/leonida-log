@@ -235,9 +235,9 @@ function set(
  * evidence note): levels 1 "Meter one", 2 (no name), 3 "Meter three" and 4
  * "Meter four", all m1, ids `romance-level-N`; raises romance-raise-1 (m1) and
  * romance-raise-2 (m5); lower romance-lower-1 (m1); the stakes block at m5, two
- * lines. Item a and optional o3 carry `romance: true`. Criminal profile tiers `profile-<tier>`: Professional and Hardened
- * (m1), Violent and Psycho (m3), Irredeemable (m7). A fresh copy per call so
- * tests can mutate it freely.
+ * lines. Item a and optional o3 carry `romance: true`. Criminal profile tiers
+ * `profile-<tier>`: Professional and Hardened (m1), Violent and Psycho (m3),
+ * Irredeemable (m7). A fresh copy per call so tests can mutate it freely.
  */
 export function fixtureRaw(): FixtureRaw {
   return {

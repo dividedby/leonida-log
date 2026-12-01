@@ -117,11 +117,11 @@ raises:
         title: "VGC: Jason and Lucia relationship levels explained"
         accessed: "2026-11-30"
   - id: romance-raise-calls-texts
-    text: "Answer her calls and texts, and reply promptly."
+    text: "Answer her calls and texts."
     visible_after_mission: coming-home
     evidence:
       basis: two-sources
-      note: "KeenGamer, VGC and gtabase all list answering calls and texts; VGC adds replying promptly. Gate: Coming Home, by owner ruling (ADR 0019); no source says when the meter first shows."
+      note: "KeenGamer, VGC and gtabase all list answering calls and texts; VGC also lists replying promptly, which is VGC only and left out. Gate: Coming Home, by owner ruling (ADR 0019); no source says when the meter first shows."
     sources:
       - url: https://www.keengamer.com/articles/guides/gta-6-relationship-guide-how-to-raise-jason-and-lucias-bond/
         title: "KeenGamer: how to raise Jason and Lucia's bond"
@@ -149,11 +149,11 @@ raises:
         title: "gtabase: Jason and Lucia's relationship system explained"
         accessed: "2026-11-30"
   - id: romance-raise-missions-together
-    text: "Do missions together, especially main story ones."
+    text: "Do missions together."
     visible_after_mission: coming-home
     evidence:
       basis: two-sources
-      note: "VGC says main missions done together give the biggest boost; gtabase lists certain tasks. Gate: Coming Home, by owner ruling (ADR 0019); no source says when the meter first shows."
+      note: "gtabase lists certain tasks and VGC lists main missions done together; VGC alone calls main story missions the biggest boost, so that is left out. Gate: Coming Home, by owner ruling (ADR 0019); no source says when the meter first shows."
     sources:
       - url: https://www.videogameschronicle.com/guide/gta-6-jason-lucia-relationship-levels-explained-how-to-improve-jason-and-lucias-relationship/
         title: "VGC: Jason and Lucia relationship levels explained"
@@ -235,11 +235,11 @@ lowers:
         title: "gtabase: Jason and Lucia's relationship system explained"
         accessed: "2026-11-30"
   - id: romance-lower-long-apart
-    text: "Spend long stretches apart; the game warns you but doesn't stop you."
+    text: "Spend long stretches apart."
     visible_after_mission: coming-home
     evidence:
       basis: two-sources
-      note: "VGC says neglect, a long time apart, lowers it and that the game warns but doesn't stop you; KeenGamer lists long gaps and gtabase much time apart. VGC also says one scripted story point drops it a level and it is easy to recover; not shown. Gate: Coming Home, by owner ruling (ADR 0019); no source says when the meter first shows."
+      note: "VGC says neglect, a long time apart, lowers it; KeenGamer lists long gaps and gtabase much time apart. VGC alone also says the game warns but doesn't stop you, and that one scripted story point drops it a level and is easy to recover; left out. Gate: Coming Home, by owner ruling (ADR 0019); no source says when the meter first shows."
     sources:
       - url: https://www.videogameschronicle.com/guide/gta-6-jason-lucia-relationship-levels-explained-how-to-improve-jason-and-lucias-relationship/
         title: "VGC: Jason and Lucia relationship levels explained"

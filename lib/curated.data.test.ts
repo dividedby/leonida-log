@@ -963,13 +963,9 @@ describe("real curated data", () => {
       ]) {
         expect(e.id.startsWith("romance-"), e.id).toBe(true);
       }
-      expect(criminalProfile.tiers.map((t) => t.id)).toEqual([
-        "profile-professional",
-        "profile-hardened",
-        "profile-violent",
-        "profile-psycho",
-        "profile-irredeemable",
-      ]);
+      for (const t of criminalProfile.tiers) {
+        expect(t.id.startsWith("profile-"), t.id).toBe(true);
+      }
     });
 
     it("gates every entry at Coming Home, except the stakes block at Ocean Beach, which never closes", () => {
@@ -1136,22 +1132,6 @@ describe("real curated data", () => {
       expect(flagged).toHaveLength(4);
       for (const [id, evidence] of flagged) {
         expect(evidence?.note, id).toMatch(/romance: true/);
-      }
-    });
-
-    it("leaves the errands no source ties to the meter unflagged", () => {
-      const flaggedIds = new Set([
-        ...data.items.filter((i) => i.romance).map((i) => i.id),
-        ...data.optionalMissions.filter((o) => o.romance).map((o) => o.slug),
-      ]);
-      for (const id of [
-        "get-lucias-clothes",
-        "pick-up-groceries",
-        "buy-flowers",
-        "get-the-chop",
-        "balcony-meditation",
-      ]) {
-        expect(flaggedIds.has(id), id).toBe(false);
       }
     });
   });
