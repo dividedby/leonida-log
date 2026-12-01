@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { startTransition, useOptimistic, useRef } from "react";
+import { useOptimistic, useRef, useTransition } from "react";
 import type { ChangeEvent, ReactNode } from "react";
 import styles from "./ChecklistRow.module.css";
 
@@ -58,6 +58,7 @@ export function ChecklistRow({
     checked,
     (_current, next: boolean) => next,
   );
+  const [, startTransition] = useTransition();
   const formRef = useRef<HTMLFormElement>(null);
   const checkedField = useRef<HTMLInputElement>(null);
 

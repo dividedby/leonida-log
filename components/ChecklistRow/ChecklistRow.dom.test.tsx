@@ -1,7 +1,7 @@
 // @vitest-environment jsdom
-import { act, useState } from "react";
+import { act, Component, useState, type ReactNode } from "react";
 import { createRoot, type Root } from "react-dom/client";
-import { afterEach, describe, expect, it } from "vitest";
+import { afterEach, describe, expect, it, vi } from "vitest";
 import { ChecklistRow } from "./ChecklistRow";
 
 // React's act() needs to be told it is in a test environment.
@@ -81,5 +81,53 @@ describe("ChecklistRow toggle", () => {
     await act(async () => box.click());
     expect(posted).toEqual(["true", "false"]);
     expect(box.checked).toBe(false);
+  });
+
+  // A server action that throws ("Invalid request") must reach the nearest
+  // error boundary (app/error.tsx), as it did through the form action.
+  it("sends a rejected action to the error boundary", async () => {
+    const consoleError = vi
+      .spyOn(console, "error")
+      .mockImplementation(() => {});
+    class Boundary extends Component<
+      { children: ReactNode },
+      { error: Error | null }
+    > {
+      state = { error: null as Error | null };
+      static getDerivedStateFromError(error: Error) {
+        return { error };
+      }
+      render() {
+        return this.state.error ? (
+          <p data-fallback>{this.state.error.message}</p>
+        ) : (
+          this.props.children
+        );
+      }
+    }
+    const action = async () => {
+      throw new Error("Invalid request");
+    };
+    container = document.createElement("div");
+    document.body.append(container);
+    root = createRoot(container);
+    await act(async () =>
+      root!.render(
+        <Boundary>
+          <ChecklistRow id="a" label="Find" checked={false} action={action} />
+        </Boundary>,
+      ),
+    );
+
+    await act(async () =>
+      container!
+        .querySelector<HTMLInputElement>('input[type="checkbox"]')!
+        .click(),
+    );
+
+    expect(container.querySelector("[data-fallback]")?.textContent).toBe(
+      "Invalid request",
+    );
+    consoleError.mockRestore();
   });
 });
