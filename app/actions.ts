@@ -28,6 +28,8 @@ export async function setItemChecked(formData: FormData): Promise<void> {
   // A trophy's tick, and the linked rows on its detail page.
   revalidatePath("/more/trophies");
   revalidatePath("/more/trophies/[id]", "page");
+  // The Romance screen's relationship rows.
+  revalidatePath("/more/romance");
   // The map's badges and every area sheet count the same rows.
   revalidatePath("/map", "layout");
   // A result row ticks from the search page (ADR 0015).
