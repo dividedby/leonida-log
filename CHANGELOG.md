@@ -10,6 +10,10 @@ All notable changes to this project are documented in this file. The format is b
 
 - One shared `chipNodes` in `components/Chip/Chip.tsx` replaces five copies of the chip map (home, stats, checklist sections, item detail, place rows), and `ChecklistRow`'s props are typed so `spoiler` requires `ariaLabel` and excludes `description`. Rendered HTML is unchanged.
 
+### Added
+
+- Docs: ADR 0019 and the v7 plan, Romance and Criminal profile (docs/plans/v7.md step 1). Two guidance screens under More replace the "Research in progress" rows, gated from Coming Home, with nothing stored (no table, no migration). Romance has the four-level ladder, what raises and lowers the meter, the existing relationship rows that move it (a new `romance: true` flag on items and optional missions, set on `relationship-building` and `relationship-before-sunset` among others) and a late stakes block from Ocean Beach; Criminal profile has five tiers per character. docs/design.md "Relationship" keeps the breakup account and adds the criminal-partners reconciliation. `CONTEXT.md` gains the terms (Relationship meter, Relationship level, Romance row, Stakes block, Criminal profile, Profile tier) and docs/design.md gains "v7 scope". No code or data change.
+
 ## [0.5.0] - 2026-11-30
 
 Points of interest. A new curated file lists the game's places (training, shops, safehouses, services, activities, landmarks, easter eggs and viewpoints), and a Places screen under More shows the ones you have reached, with a found checkbox on landmarks, easter eggs and viewpoints and a tap-to-reveal bar over an unfound easter egg's name. Each area sheet gains a Places section for its area and districts. Everything is gated by the current mission, and a place past it shows only as a count in its section's locked row on the Places screen. The service worker cleanup stub is gone, and the TabBar keeps the Checklist label whole at large text sizes.

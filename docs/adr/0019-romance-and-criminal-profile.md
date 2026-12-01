@@ -1,0 +1,62 @@
+# 19. Romance and Criminal profile: two guidance screens under More, nothing stored
+
+Date: 2026-11-30
+Status: Accepted. Extends [ADR 0002](0002-spoiler-gating-by-current-mission.md) and [ADR 0003](0003-curated-in-repo-scraped-on-server.md): see Extends. Replaces the "Research in progress" rows and the research-first note in docs/design.md.
+
+## Context
+
+More has carried two rows since v1, Romance and Criminal profile, that read "Research in progress". `data/curated` held nothing for either, and the relationship facts under docs/design.md Open questions were later-story spoilers, so nothing rendered. The research-first rule stayed: a screen shows nothing until a curated file with `visible_after_mission` on every entry, zod validation and leak tests backs it.
+
+Research now covers both. The owner settled the design in a grilling round on 2026-11-30.
+
+- **Relationship meter.** KeenGamer (A), VGC (B), gtabase (B) and gta.wiki (B) describe a four-level meter between Jason and Lucia, what raises it and what lowers it. PowerPyx (A) describes a talk in Starting From Zero.
+- **Criminal profile.** PowerPyx (A) describes five tiers per character, what moves each and what each does in play.
+
+The sources disagree on the old docs' strongest claim. docs/design.md said the romance could end for good through one story choice ("Breakdown", a permanent breakup, from IGN's walkthrough). KeenGamer (A), gta.wiki (B) and VGC (B) say the couple can't split for good. PowerPyx (A) says the Starting From Zero talk offers "stay together or split up for good"; VGC (B) says neglect costs one ending; gtabase (B) says Hot Together is needed for the best ending. gtabase is a PowerPyx chain member (docs/sources.md row 1a), so it never counts as a second source beside PowerPyx.
+
+## Decision
+
+- **Two screens, both guidance only.** Romance is a full screen under More. Criminal profile is a thin one. Each replaces its "Research in progress" row with a NavRow. The app stores nothing for either: no table, no migration, no counter. The level and the tier live in the game's own menus, and the player reads them there.
+- **Gate.** Both screens' entries carry `visible_after_mission`, and the gate is Coming Home, the first main mission, by owner ruling. Which mission first shows the meter or the profile in play is unconfirmed (an open question, plans/v7.md). What each screen shows before Coming Home is a design reference decision.
+- **Romance screen content:**
+  - **Level ladder:** 1 Running on Empty, 2 shown as "Level 2", 3 Crazy in Love, 4 Hot Together. Level 2's name is disputed: Not So Hot (KeenGamer A, gtabase B) against Partners In Crime (VGC B, gta.wiki B). The app prints "Level 2", and both names go in the entry's `evidence`, which is background only (ADR 0008).
+  - **What raises it:** hand-holding, kisses, gifts, texts and calls, shared robberies, and activities such as the gym, minigolf and parachuting. **What lowers it:** ignoring calls or texts, long separations, abandoning or hitting the partner, and choices the partner dislikes. Sources: KeenGamer (A), VGC (B), gtabase (B). The neglect rate is unsettled, so the app states none.
+  - **Relationship items:** existing checklist rows that move the meter show as gated ChecklistRows. They are selected by a new optional `romance: true` flag on the entry, not by category or id lists. The five Coming Home errands (`get-lucias-clothes`, `pick-up-groceries`, `buy-flowers`, `get-the-chop` and `house-repairs` if it fits), `buy-lucia-a-necklace` and `balcony-meditation` are the candidates. Step 2 sets the flag only where the sources and each entry's evidence show it moves the meter. The errands and the necklace are optional missions, so the flag also exists on optional missions; they render as derived rows.
+  - **Stakes block:** visible only from the mission before Starting From Zero. It says a low meter at the next story talk between them may cost an ending. It is an unverified risk (ADR 0008) and names no mission and no specific ending. The sources split on the risk: PowerPyx (A) says the talk is "stay together or split up for good", VGC (B) says neglect costs one ending, gtabase (B) says Hot Together is needed for the best ending, and KeenGamer (A), gta.wiki (B) and VGC (B) say the couple can't split for good. Which ending and which level it takes stay open, so the block says only that a low meter may cost one.
+- **New item.** "Keep the relationship at 3 of 4 or above": `visible_after_mission` coming-home, `lost_at_mission` starting-from-zero (ADR 0008's earliest cutoff), unverified. The title and text are about the meter only: no breakup, no ending, no mission name. gtabase places the talk at the start of Protective Custody, which is the later alternative; it goes in `evidence`. It sits on the checklist like any item. See Consequences for the existing relationship items.
+- **Criminal profile screen content:**
+  - **Five tiers, separate per character:** Professional, Hardened, Violent, Psycho and Irredeemable. Jason and Lucia each have their own.
+  - **What moves each:** stealth, no kills and destroying evidence lead to Professional. Incapacitating without killing leads to Hardened. Killing leads to Violent. Mass killing and killing animals lead to Psycho. Irredeemable is said to be permanent.
+  - **Gameplay effects:** which actions raise max Focus, by tier. At Psycho and Irredeemable the police shoot on sight and there is no surrender.
+  - **No ending requirements.** Which ending needs which tier is a spoiler and unconfirmed, so the screen carries none.
+  - Source: PowerPyx (A), https://www.powerpyx.com/gta-6-criminal-profile-explained/. One tier A source meets the bar (below).
+- **Data.** Curated YAML, one file per screen (`romance.yaml` and `criminal-profile.yaml`; file names are fixed in step 2). Every entry has `visible_after_mission`, `sources[]` (at least one; each fact on one tier A or two tier B sources, as ADR 0018) and a required `evidence` note, stripped on load (ADR 0008), as `pois.yaml` has. Zod `strictObject` schemas. Cross-file validation: known missions in order, and ids unique across the existing id space where an entry has an id. The text rules (no later mission title, chapter name, area name or hidden trophy name, and no hidden item title) cover every renderable string at the entry's gate. Leak tests run every mission as the current one on the real data and a fixture, as for POIs.
+- **Not searchable in v7.** Search stays over items, opened optional missions and reached areas (ADR 0015). The no-oracle fixture gains these entries' text as leak queries, so adding them to search later starts from tests that already cover them.
+- **Release.** v7 ships as release 0.6.0 with PR #124 (the ChecklistRow cleanup).
+- **Design first.** Both screens, the late stakes block, the profile tiers per character and the More rows are mocked in the design reference (light and dark at 375px) and picked by the owner before any UI build, as in v6. Component names follow the reference.
+- **Other ADRs:** ADR 0008 (best evidence: the earliest cutoff for the new item, no confidence labels, the unverified stakes block), ADR 0003 (curated text only).
+
+### Considered and rejected
+
+- **A stored level or tier.** A counter or stepper for the meter or the profile, as Stats and Collections have. Rejected: the game shows both in its own menus, the meter moves with every call and text so a hand-kept number would go stale, and nothing here needs a table or a migration.
+- **Breakup framing.** Keeping the old "Breakdown" state and the permanent-breakup claim. Rejected: KeenGamer (A), gta.wiki (B) and VGC (B) say the couple can't split for good, and one A source (PowerPyx) is not enough to teach it as fact. The app states the risk as unverified in the stakes block and never uses the word.
+- **Ending requirements on the profile.** Showing which tier an ending needs. Rejected: a spoiler, and unconfirmed.
+- **Search over either screen.** Rejected for v7 (ADR 0015 is unchanged). Later.
+- **A hand-kept id list for the relationship items.** Rejected for the `romance: true` flag, which sits on the data and is checked by validation.
+- **Picking a name for level 2.** Not So Hot (KeenGamer A, gtabase B) or Partners In Crime (VGC B, gta.wiki B). Rejected: each has an A or B source and neither has two independent ones, so the app says "Level 2".
+
+## Extends
+
+- **ADR 0002:** gating now covers two more curated files on `visible_after_mission`, with a stakes block that has its own later gate, the text rules extended to their text, and leak tests on every mission.
+- **ADR 0003:** the Relationship and Criminal profile facts move from docs/design.md Open questions to curated YAML, under the same rule that curated data is the source of truth and scraped text is never shown raw.
+
+## Consequences
+
+- Two more curated files to research and keep current. Both are thin by design. The weekly research task refreshes them.
+- No DB change. A rollback is safe.
+- A new optional `romance` flag on items and optional missions. A schema change to `lib/curated.ts`, `strictObject` and the loader, so the data PR is test-first.
+- The stakes block is the one place the app says an unverified thing about an ending. It names no mission and no specific ending, and its gate is the mission before the talk. A wrong gate here would be a leak, so a leak test pins it on every mission.
+- The old relationship text in docs/design.md Open questions is replaced by the findings above. Three existing checklist items carry the old framing: `relationship-building` (Tourist Trap, "one story choice can end the romance for good"), `relationship-before-sunset` (Sunset, "A breakup is permanent") and the new item overlap each other. The data PR reconciles them (plans/v7.md, Open questions).
+- Which ending a low meter costs, whether the stakes block is right at all, the post-credits lock and which endings need which tier stay open. Research may change the block or drop it.
+- Pins, search and any stored level are left for later.
+- Build PRs follow this one (plan in [plans/v7.md](../plans/v7.md)).
