@@ -6,13 +6,13 @@ All notable changes to this project are documented in this file. The format is b
 
 ## [Unreleased]
 
-### Changed
-
-- One shared `chipNodes` in `components/Chip/Chip.tsx` replaces five copies of the chip map (home, stats, checklist sections, item detail, place rows), and `ChecklistRow`'s props are typed so `spoiler` requires `ariaLabel` and excludes `description`. Rendered HTML is unchanged.
-
 ### Added
 
 - Docs: ADR 0019 and the v7 plan, Romance and Criminal profile (docs/plans/v7.md step 1). Two guidance screens under More replace the "Research in progress" rows, gated from Coming Home, with nothing stored (no table, no migration). Romance has the four-level ladder, what raises and lowers the meter, the existing relationship rows that move it (a new `romance: true` flag on items and optional missions, set on `relationship-building` and `relationship-before-sunset` among others) and a late stakes block from Ocean Beach; Criminal profile has five tiers per character. docs/design.md "Relationship" keeps the breakup account and adds the criminal-partners reconciliation. `CONTEXT.md` gains the terms (Relationship meter, Relationship level, Romance row, Stakes block, Criminal profile, Profile tier) and docs/design.md gains "v7 scope". No code or data change.
+
+### Changed
+
+- One shared `chipNodes` in `components/Chip/Chip.tsx` replaces five copies of the chip map (home, stats, checklist sections, item detail, place rows), and `ChecklistRow`'s props are typed so `spoiler` requires `ariaLabel` and excludes `description`. Rendered HTML is unchanged.
 
 ## [0.5.0] - 2026-11-30
 
