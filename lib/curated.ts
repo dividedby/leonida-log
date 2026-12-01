@@ -27,6 +27,15 @@ import { z } from "zod";
  * collectible_counts, not item_checks, but it still shares one id space with
  * items, missions, challenges and trophies so an id never names two things.
  *
+ * romance.yaml and criminal-profile.yaml (ADR 0019) hold the two v7 guidance
+ * screens' text: the relationship level ladder, what raises and lowers it and
+ * the late stakes block; and the five criminal profile tiers. Every entry
+ * carries its own visible_after_mission, sources and a required `evidence`
+ * note (stripped on load, ADR 0008). Their ids share one id space with items,
+ * missions, challenges, trophies, collectible sets and POIs. The optional
+ * `romance: true` flag on an item or an optional mission marks a checklist row
+ * that moves the relationship meter.
+ *
  * Areas (ADR 0010) are map regions and districts named in areas.yaml. They are
  * a separate namespace from missions and items: only their own slugs and names
  * must be unique.
@@ -106,6 +115,8 @@ const itemSchema = z.strictObject({
   area: slug.optional(),
   /** A POI id (ADR 0018); the item takes its area from it, so `area` must be unset. */
   poi: slug.optional(),
+  /** Moves the relationship meter: the Romance screen lists the row (ADR 0019). */
+  romance: z.literal(true).optional(),
   sources: z.array(sourceSchema).min(1),
 });
 
@@ -264,6 +275,121 @@ const collectiblesFileSchema = z.strictObject({
 
 type RawCollectibleSet = z.infer<typeof collectibleSetSchema>;
 
+/** The evidence a romance.yaml or criminal-profile.yaml entry must carry: a note says why. */
+const requiredEvidenceSchema = z.strictObject({
+  basis: z.enum(EVIDENCE_BASES),
+  note: text,
+});
+
+/** Fields every romance.yaml and criminal-profile.yaml entry carries. */
+const guidanceEntryShape = {
+  visible_after_mission: slug,
+  sources: requiredSources,
+  evidence: requiredEvidenceSchema,
+};
+
+export const ROMANCE_LEVELS = [1, 2, 3, 4] as const;
+
+const romanceLevelSchema = z.strictObject({
+  id: slug,
+  level: z.union([z.literal(1), z.literal(2), z.literal(3), z.literal(4)]),
+  /** Absent on level 2, whose name the sources dispute: the app prints "Level 2". */
+  name: text.optional(),
+  summary: text,
+  ...guidanceEntryShape,
+});
+
+const romanceListEntrySchema = z.strictObject({
+  id: slug,
+  text,
+  ...guidanceEntryShape,
+});
+
+/** No `lost_at_mission`: the block never closes. */
+const romanceStakesSchema = z.strictObject({
+  id: slug,
+  lines: z.array(text).min(1),
+  ...guidanceEntryShape,
+});
+
+const romanceFileSchema = z
+  .strictObject({
+    levels: z.array(romanceLevelSchema),
+    raises: z.array(romanceListEntrySchema),
+    lowers: z.array(romanceListEntrySchema),
+    stakes: romanceStakesSchema,
+  })
+  .superRefine((file, ctx) => {
+    const inOrder =
+      file.levels.length === ROMANCE_LEVELS.length &&
+      file.levels.every((l, i) => l.level === ROMANCE_LEVELS[i]);
+    if (!inOrder) {
+      ctx.addIssue({
+        code: "custom",
+        path: ["levels"],
+        message: "must be levels 1 to 4 once each, in order",
+      });
+      return;
+    }
+    file.levels.forEach((l, i) => {
+      if (l.level === 2 && l.name !== undefined) {
+        ctx.addIssue({
+          code: "custom",
+          path: ["levels", i, "name"],
+          message: "must not be set on level 2",
+        });
+      }
+      if (l.level !== 2 && l.name === undefined) {
+        ctx.addIssue({
+          code: "custom",
+          path: ["levels", i, "name"],
+          message: `is required on level ${l.level}`,
+        });
+      }
+    });
+  });
+
+type RawRomanceLevel = z.infer<typeof romanceLevelSchema>;
+type RawRomanceListEntry = z.infer<typeof romanceListEntrySchema>;
+type RawRomanceStakes = z.infer<typeof romanceStakesSchema>;
+
+/** The five criminal profile tiers, lowest to highest. */
+export const PROFILE_TIERS = [
+  "Professional",
+  "Hardened",
+  "Violent",
+  "Psycho",
+  "Irredeemable",
+] as const;
+
+const profileTierSchema = z.strictObject({
+  id: slug,
+  tier: z.enum(PROFILE_TIERS),
+  /** What moves a character to this tier. */
+  moves: text,
+  /** What the tier does in play. */
+  effects: text,
+  ...guidanceEntryShape,
+});
+
+const criminalProfileFileSchema = z
+  .strictObject({ tiers: z.array(profileTierSchema) })
+  .superRefine((file, ctx) => {
+    const inOrder =
+      file.tiers.length === PROFILE_TIERS.length &&
+      file.tiers.every((t, i) => t.tier === PROFILE_TIERS[i]);
+    if (!inOrder) {
+      ctx.addIssue({
+        code: "custom",
+        path: ["tiers"],
+        message:
+          "must be Professional, Hardened, Violent, Psycho and Irredeemable once each, in order",
+      });
+    }
+  });
+
+type RawProfileTier = z.infer<typeof profileTierSchema>;
+
 export const MISSION_KINDS = [
   "main",
   "optional",
@@ -281,6 +407,7 @@ const OPTIONAL_ONLY_FIELDS = [
   "sources",
   "note",
   "area",
+  "romance",
 ] as const;
 /** Of those, the ones a non-main mission must set. */
 const OPTIONAL_REQUIRED_FIELDS = [
@@ -302,6 +429,8 @@ const missionSchema = z
     sources: z.array(sourceSchema).min(1).optional(),
     note: text.optional(),
     area: slug.optional(),
+    /** Moves the relationship meter (ADR 0019); optional missions only. */
+    romance: z.literal(true).optional(),
     evidence: evidenceSchema.optional(),
   })
   .superRefine((m, ctx) => {
@@ -370,6 +499,25 @@ export type TrophyKind = (typeof TROPHY_KINDS)[number];
 /** A collectible set as the app sees it: research background (`evidence`) removed. */
 export type CollectibleSet = Omit<RawCollectibleSet, "evidence">;
 export type CollectibleGroup = (typeof COLLECTIBLE_GROUPS)[number];
+/** A romance.yaml entry as the app sees it: research background (`evidence`) removed. */
+export type RomanceLevel = Omit<RawRomanceLevel, "evidence">;
+export type RomanceListEntry = Omit<RawRomanceListEntry, "evidence">;
+export type RomanceStakes = Omit<RawRomanceStakes, "evidence">;
+export interface Romance {
+  /** Levels 1 to 4 in order. */
+  levels: RomanceLevel[];
+  /** In file order. */
+  raises: RomanceListEntry[];
+  lowers: RomanceListEntry[];
+  stakes: RomanceStakes;
+}
+/** A criminal profile tier as the app sees it: research background (`evidence`) removed. */
+export type ProfileTier = Omit<RawProfileTier, "evidence">;
+export type ProfileTierName = (typeof PROFILE_TIERS)[number];
+export interface CriminalProfile {
+  /** The five tiers in order. */
+  tiers: ProfileTier[];
+}
 export type MissionKind = (typeof MISSION_KINDS)[number];
 export type Character = (typeof CHARACTERS)[number];
 
@@ -405,6 +553,8 @@ export interface OptionalMission {
   note?: string;
   /** Slug of the area it starts in; unset means Anywhere. */
   area?: string;
+  /** Moves the relationship meter (ADR 0019). */
+  romance?: true;
   sources: Source[];
   /** The main mission the opens_after chain ends at. */
   opensAnchor: string;
@@ -443,6 +593,8 @@ export interface CuratedData {
   trophies: Trophy[];
   /** In file order; the screen groups them by `group`. */
   collectibles: CollectibleSet[];
+  romance: Romance;
+  criminalProfile: CriminalProfile;
 }
 
 /** Parsed-but-unvalidated file contents, keyed the way the loader reads them. */
@@ -454,6 +606,8 @@ export interface CuratedRaw {
   pois: unknown;
   trophies: unknown;
   collectibles: unknown;
+  romance: unknown;
+  criminalProfile: unknown;
   /** Keyed by file name without extension (`items/<key>.yaml`). */
   itemFiles: Record<string, unknown>;
 }
@@ -555,6 +709,52 @@ export function poiTexts(pois: Poi[]): PoiText[] {
     where: `poi ${p.id}`,
     text: `${p.name} ${p.description ?? ""} ${p.fee ?? ""}`,
     visibleAfter: p.visible_after_mission,
+  }));
+}
+
+/** One piece of Romance or Criminal profile text the app can render, and the mission it can first show at. */
+export interface GuidanceText {
+  where: string;
+  text: string;
+  visibleAfter: string;
+}
+
+/**
+ * The renderable text of romance.yaml, for the text rules: a level's name and
+ * summary, a raise's or lower's text and every stakes line, each no earlier
+ * than its own visible_after_mission. Source titles and evidence are never
+ * rendered.
+ */
+export function romanceTexts(romance: Romance): GuidanceText[] {
+  return [
+    ...romance.levels.map((l) => ({
+      where: `romance ${l.id}`,
+      text: `${l.name ?? ""} ${l.summary}`,
+      visibleAfter: l.visible_after_mission,
+    })),
+    ...[...romance.raises, ...romance.lowers].map((e) => ({
+      where: `romance ${e.id}`,
+      text: e.text,
+      visibleAfter: e.visible_after_mission,
+    })),
+    {
+      where: `romance ${romance.stakes.id}`,
+      text: romance.stakes.lines.join(" "),
+      visibleAfter: romance.stakes.visible_after_mission,
+    },
+  ];
+}
+
+/**
+ * The renderable text of criminal-profile.yaml, for the text rules: each tier's
+ * name (a fixed word), what moves it and what it does, no earlier than the
+ * tier's own visible_after_mission.
+ */
+export function profileTexts(profile: CriminalProfile): GuidanceText[] {
+  return profile.tiers.map((t) => ({
+    where: `profile ${t.id}`,
+    text: `${t.tier} ${t.moves} ${t.effects}`,
+    visibleAfter: t.visible_after_mission,
   }));
 }
 
@@ -660,6 +860,14 @@ export function parseCurated(raw: CuratedRaw): CuratedData {
   if (!collectiblesFile.success) {
     issues.push(...schemaIssues("collectibles.yaml", collectiblesFile.error));
   }
+  const romanceFile = romanceFileSchema.safeParse(raw.romance);
+  if (!romanceFile.success) {
+    issues.push(...schemaIssues("romance.yaml", romanceFile.error));
+  }
+  const profileFile = criminalProfileFileSchema.safeParse(raw.criminalProfile);
+  if (!profileFile.success) {
+    issues.push(...schemaIssues("criminal-profile.yaml", profileFile.error));
+  }
   const itemFiles: [string, RawItem[]][] = [];
   for (const [name, content] of Object.entries(raw.itemFiles).sort(([a], [b]) =>
     a.localeCompare(b),
@@ -677,6 +885,8 @@ export function parseCurated(raw: CuratedRaw): CuratedData {
     !poisFile.success ||
     !trophiesFile.success ||
     !collectiblesFile.success ||
+    !romanceFile.success ||
+    !profileFile.success ||
     issues.length > 0
   ) {
     throw new CuratedValidationError(issues);
@@ -698,6 +908,15 @@ export function parseCurated(raw: CuratedRaw): CuratedData {
   const trophies: Trophy[] = rawTrophies.map(withoutEvidence);
   const collectibles: CollectibleSet[] =
     collectiblesFile.data.sets.map(withoutEvidence);
+  const romance: Romance = {
+    levels: romanceFile.data.levels.map(withoutEvidence),
+    raises: romanceFile.data.raises.map(withoutEvidence),
+    lowers: romanceFile.data.lowers.map(withoutEvidence),
+    stakes: withoutEvidence(romanceFile.data.stakes),
+  };
+  const criminalProfile: CriminalProfile = {
+    tiers: profileFile.data.tiers.map(withoutEvidence),
+  };
 
   const chapterIndex = new Map(chapters.map((c, i) => [c.slug, i]));
   const missionOrder = new Map(missions.map((m, i) => [m.slug, i + 1]));
@@ -809,6 +1028,79 @@ export function parseCurated(raw: CuratedRaw): CuratedData {
     }
     if (setIds.has(p.id)) {
       issues.push(`pois.yaml: poi id "${p.id}" is also a set id`);
+    }
+  }
+
+  // Every romance.yaml and criminal-profile.yaml id shares the same id space
+  // (ADR 0019): within its file, across the two files and against everything
+  // above. Their entries are not ticked or marked, but an id never names two
+  // things.
+  const poiIds = new Set(pois.map((p) => p.id));
+  const guidanceIds: [file: string, id: string][] = [
+    ...[
+      ...romance.levels,
+      ...romance.raises,
+      ...romance.lowers,
+      romance.stakes,
+    ].map((e): [string, string] => ["romance.yaml", e.id]),
+    ...criminalProfile.tiers.map((t): [string, string] => [
+      "criminal-profile.yaml",
+      t.id,
+    ]),
+  ];
+  for (const file of ["romance.yaml", "criminal-profile.yaml"]) {
+    const own = guidanceIds.filter(([f]) => f === file).map(([, id]) => id);
+    for (const d of duplicates(own)) {
+      issues.push(`${file}: duplicate id "${d}"`);
+    }
+  }
+  const romanceIds = new Set(
+    guidanceIds.filter(([f]) => f === "romance.yaml").map(([, id]) => id),
+  );
+  const profileIds = new Set(
+    guidanceIds.filter(([f]) => f !== "romance.yaml").map(([, id]) => id),
+  );
+  for (const [file, id] of guidanceIds) {
+    const clashes: [boolean, string][] = [
+      [itemIds.has(id), "an item id"],
+      [missionSlugs.has(id), "a mission slug"],
+      [challengeIds.has(id), "a challenge id"],
+      [trophyIds.has(id), "a trophy id"],
+      [setIds.has(id), "a set id"],
+      [poiIds.has(id), "a poi id"],
+      [file !== "romance.yaml" && romanceIds.has(id), "a romance id"],
+      [file === "romance.yaml" && profileIds.has(id), "a profile id"],
+    ];
+    for (const [clash, what] of clashes) {
+      if (clash) issues.push(`${file}: id "${id}" is also ${what}`);
+    }
+  }
+
+  const guidanceEntries: [where: string, mission: string][] = [
+    ...romance.levels.map((e): [string, string] => [
+      `romance.yaml: level "${e.id}"`,
+      e.visible_after_mission,
+    ]),
+    ...romance.raises.map((e): [string, string] => [
+      `romance.yaml: raise "${e.id}"`,
+      e.visible_after_mission,
+    ]),
+    ...romance.lowers.map((e): [string, string] => [
+      `romance.yaml: lower "${e.id}"`,
+      e.visible_after_mission,
+    ]),
+    [
+      `romance.yaml: stakes "${romance.stakes.id}"`,
+      romance.stakes.visible_after_mission,
+    ],
+    ...criminalProfile.tiers.map((t): [string, string] => [
+      `criminal-profile.yaml: tier "${t.id}"`,
+      t.visible_after_mission,
+    ]),
+  ];
+  for (const [where, mission] of guidanceEntries) {
+    if (!missionOrder.has(mission)) {
+      issues.push(`${where} has unknown visible_after_mission "${mission}"`);
     }
   }
 
@@ -1268,6 +1560,7 @@ export function parseCurated(raw: CuratedRaw): CuratedData {
         character: o.character as Character,
         ...(o.note === undefined ? {} : { note: o.note }),
         ...(o.area === undefined ? {} : { area: o.area }),
+        ...(o.romance === undefined ? {} : { romance: o.romance }),
         sources: o.sources as Source[],
         opensAnchor: anchor,
         opensOrder: missionOrder.get(anchor) as number,
@@ -1299,5 +1592,7 @@ export function parseCurated(raw: CuratedRaw): CuratedData {
     pois,
     trophies,
     collectibles,
+    romance,
+    criminalProfile,
   };
 }

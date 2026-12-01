@@ -2,6 +2,8 @@ import {
   collectibleTexts,
   normalizeAreaName,
   poiTexts,
+  profileTexts,
+  romanceTexts,
   trainingTexts,
   trophyTexts,
   type Area,
@@ -39,7 +41,10 @@ export function namesArea(text: string, area: Area): boolean {
  *    visible_after_mission (ADR 0012),
  *  - POI name, description and fee: its visible_after_mission (ADR 0018),
  *  - trophy name and requirement: its visible_after_mission (ADR 0014),
- *  - collectible set name: its visible_after_mission (ADR 0016).
+ *  - collectible set name: its visible_after_mission (ADR 0016),
+ *  - Romance level name/summary, raise and lower text and stakes lines, and
+ *    Criminal profile tier moves/effects: the entry's visible_after_mission
+ *    (ADR 0019).
  */
 export function areaTextLeaks(data: CuratedData): string[] {
   const order = new Map(data.missions.map((m) => [m.slug, m.order]));
@@ -88,6 +93,12 @@ export function areaTextLeaks(data: CuratedData): string[] {
     check(t.where, t.text, orderOf(t.visibleAfter));
   }
   for (const t of collectibleTexts(data.collectibles)) {
+    check(t.where, t.text, orderOf(t.visibleAfter));
+  }
+  for (const t of romanceTexts(data.romance)) {
+    check(t.where, t.text, orderOf(t.visibleAfter));
+  }
+  for (const t of profileTexts(data.criminalProfile)) {
     check(t.where, t.text, orderOf(t.visibleAfter));
   }
   return leaks;

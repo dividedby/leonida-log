@@ -1,4 +1,4 @@
-import { readFileSync } from "node:fs";
+import { readdirSync, readFileSync } from "node:fs";
 import path from "node:path";
 import { parse } from "yaml";
 import { describe, expect, it } from "vitest";
@@ -8,6 +8,8 @@ import {
   normalizeAreaName,
   POI_KINDS,
   poiTexts,
+  profileTexts,
+  romanceTexts,
   trainingTexts,
   trophyCountIssues,
   trophyTexts,
@@ -20,13 +22,23 @@ import {
 } from "./collectible-text";
 import { gateOptionals, safeToLeave } from "./gates";
 import { areaTextLeaks } from "./area-text";
-import { itemTitleLeaks } from "./item-text";
+import { itemTitleLeaks, namesTitle } from "./item-text";
 import {
   itemPoiNameLeaks,
   poiChapterNameLeaks,
   poiMissionTitleLeaks,
   poiTrophyNameLeaks,
 } from "./poi-text";
+import {
+  profileChapterNameLeaks,
+  profileMissionTitleLeaks,
+  profileTrophyNameLeaks,
+} from "./profile-text";
+import {
+  romanceChapterNameLeaks,
+  romanceMissionTitleLeaks,
+  romanceTrophyNameLeaks,
+} from "./romance-text";
 import { trainingMissionTitleLeaks } from "./training-text";
 import {
   trophyChapterNameLeaks,
@@ -884,6 +896,263 @@ describe("real curated data", () => {
         "discovered-styles",
         "basketball-hoops",
       ]);
+    });
+  });
+
+  describe("romance.yaml and criminal-profile.yaml (ADR 0019)", () => {
+    const { romance, criminalProfile } = data;
+    type RawEntry = { id: string; evidence?: { note?: string } };
+    const rawRomance = parse(
+      readFileSync(path.join(CURATED_DIR, "romance.yaml"), "utf8"),
+    ) as {
+      levels: RawEntry[];
+      raises: RawEntry[];
+      lowers: RawEntry[];
+      stakes: RawEntry;
+    };
+    const rawProfile = parse(
+      readFileSync(path.join(CURATED_DIR, "criminal-profile.yaml"), "utf8"),
+    ) as { tiers: RawEntry[] };
+    const rawEntries = [
+      ...rawRomance.levels,
+      ...rawRomance.raises,
+      ...rawRomance.lowers,
+      rawRomance.stakes,
+      ...rawProfile.tiers,
+    ];
+    const entries = [
+      ...romance.levels,
+      ...romance.raises,
+      ...romance.lowers,
+      romance.stakes,
+      ...criminalProfile.tiers,
+    ];
+    const texts = [...romanceTexts(romance), ...profileTexts(criminalProfile)];
+
+    it("holds the four levels, level 2 without a name", () => {
+      expect(romance.levels.map((l) => [l.level, l.name])).toEqual([
+        [1, "Running on Empty"],
+        [2, undefined],
+        [3, "Crazy in Love"],
+        [4, "Hot Together"],
+      ]);
+    });
+
+    it("keeps both disputed level-2 names in the entry's evidence and out of every rendered string", () => {
+      const names = ["Partners In Crime", "Not So Hot"];
+      for (const t of texts) {
+        for (const name of names) {
+          expect(namesTitle(t.text, name), `${t.where}: ${name}`).toBe(false);
+        }
+      }
+      const note = rawRomance.levels[1].evidence?.note ?? "";
+      for (const name of names) expect(namesTitle(note, name), name).toBe(true);
+    });
+
+    it("lists what raises and what lowers the meter", () => {
+      expect(romance.raises.length).toBeGreaterThan(0);
+      expect(romance.lowers.length).toBeGreaterThan(0);
+    });
+
+    it("prefixes every id with its file's name", () => {
+      for (const e of [
+        ...romance.levels,
+        ...romance.raises,
+        ...romance.lowers,
+        romance.stakes,
+      ]) {
+        expect(e.id.startsWith("romance-"), e.id).toBe(true);
+      }
+      expect(criminalProfile.tiers.map((t) => t.id)).toEqual([
+        "profile-professional",
+        "profile-hardened",
+        "profile-violent",
+        "profile-psycho",
+        "profile-irredeemable",
+      ]);
+    });
+
+    it("gates every entry at Coming Home, except the stakes block at Ocean Beach, which never closes", () => {
+      const lateGate = data.items.find(
+        (i) => i.id === "relationship-before-sunset",
+      )?.visible_after_mission;
+      expect(lateGate).toBe("ocean-beach");
+      expect(romance.stakes.visible_after_mission).toBe(lateGate);
+      expect(romance.stakes).not.toHaveProperty("lost_at_mission");
+      const early = entries.filter((e) => e !== romance.stakes);
+      expect(early.length).toBeGreaterThan(0);
+      for (const e of early) {
+        expect(e.visible_after_mission, e.id).toBe("coming-home");
+      }
+    });
+
+    it("states the breakup risk as relationship-before-sunset does, and names no mission or ending", () => {
+      const lines = romance.stakes.lines;
+      const all = lines.join(" ");
+      expect(all).toMatch(/level 3/i);
+      expect(all).toMatch(/permanent/i);
+      expect(all).toMatch(/criminal partners/i);
+      // The one ending line is VGC's, attributed, and names none.
+      const ending = lines.filter((l) => /ending/i.test(l));
+      expect(ending).toHaveLength(1);
+      expect(ending[0]).toMatch(/^VGC also says /);
+      expect(ending[0]).toMatch(/\bone ending\b/);
+    });
+
+    it("names no ending anywhere else in either file", () => {
+      for (const t of texts) {
+        if (t.where === `romance ${romance.stakes.id}`) continue;
+        expect(t.text, t.where).not.toMatch(/ending/i);
+      }
+    });
+
+    it("has no confidence wording and no percentage in any text (ADR 0008)", () => {
+      const doubt =
+        /\b(unconfirmed|unverified|disputed|probably|possibly|reportedly|allegedly|likely|maybe|rumou?red?|confidence|best[- ]guess|sources? differ)\b/i;
+      for (const t of texts) {
+        expect(t.text, t.where).not.toMatch(doubt);
+        expect(t.text, t.where).not.toMatch(/%/);
+      }
+    });
+
+    // ADR 0019: one tier A source or two tier B (docs/sources.md); gtabase is
+    // a PowerPyx chain member, so it counts as a B source but never as a
+    // second source beside PowerPyx.
+    it("meets the source bar on every entry: one tier A or two tier B", () => {
+      const tierA = [
+        "powerpyx.com",
+        "ign.com",
+        "keengamer.com",
+        "vifieldguide.com",
+      ];
+      const tierB = [
+        "videogameschronicle.com",
+        "gtabase.com",
+        "gta.wiki",
+        "polygon.com",
+        "gamesradar.com",
+      ];
+      const below = entries
+        .filter((e) => {
+          const hosts = new Set(
+            e.sources.map((s) => new URL(s.url).hostname.replace(/^www\./, "")),
+          );
+          const b = [...hosts].filter((h) => tierB.includes(h)).length;
+          return !tierA.some((h) => hosts.has(h)) && b < 2;
+        })
+        .map((e) => e.id);
+      expect(below).toEqual([]);
+    });
+
+    // ADR 0002, 0010, 0014: the text rules run over the files' renderable text.
+    it("no text names an area, an item title, a mission, a chapter or a hidden trophy before it is visible", () => {
+      const own = (leaks: string[]) =>
+        leaks.filter(
+          (l) => l.startsWith("romance ") || l.startsWith("profile "),
+        );
+      expect(own(areaTextLeaks(data))).toEqual([]);
+      expect(own(itemTitleLeaks(data))).toEqual([]);
+      expect(romanceMissionTitleLeaks(data)).toEqual([]);
+      expect(romanceChapterNameLeaks(data)).toEqual([]);
+      expect(romanceTrophyNameLeaks(data)).toEqual([]);
+      expect(profileMissionTitleLeaks(data)).toEqual([]);
+      expect(profileChapterNameLeaks(data)).toEqual([]);
+      expect(profileTrophyNameLeaks(data)).toEqual([]);
+    });
+
+    it("keeps evidence out of the parsed data", () => {
+      expect(JSON.stringify(romance)).not.toContain('"evidence"');
+      expect(JSON.stringify(criminalProfile)).not.toContain('"evidence"');
+    });
+
+    it("carries an evidence note on every entry in both files", () => {
+      expect(rawEntries.map((e) => e.id)).toEqual(entries.map((e) => e.id));
+      for (const e of rawEntries) {
+        expect(e.evidence?.note?.trim().length ?? 0, e.id).toBeGreaterThan(0);
+      }
+    });
+
+    it("follows PowerPyx on the police: Psycho may shoot on sight, Irredeemable will, neither lets you surrender", () => {
+      const tier = (name: string) =>
+        criminalProfile.tiers.find((t) => t.tier === name)?.effects ?? "";
+      expect(tier("Psycho")).toMatch(/may shoot you on sight/);
+      expect(tier("Irredeemable")).toMatch(/will shoot you on sight/);
+      expect(tier("Psycho")).toMatch(/surrender/);
+      expect(tier("Irredeemable")).toMatch(/surrender/);
+      expect(tier("Irredeemable")).toMatch(/permanent/);
+      for (const name of ["Professional", "Hardened", "Violent"]) {
+        expect(tier(name), name).not.toMatch(/shoot/);
+      }
+    });
+
+    // Flag creep: a row on the Romance screen needs a source that says it moves
+    // the meter and an evidence line saying where (ADR 0019).
+    it("flags exactly the researched rows, each with an evidence line", () => {
+      const itemsDir = path.join(CURATED_DIR, "items");
+      const rawItems = readdirSync(itemsDir)
+        .filter((f) => f.endsWith(".yaml"))
+        .flatMap(
+          (file) =>
+            (
+              parse(readFileSync(path.join(itemsDir, file), "utf8")) as {
+                items: {
+                  id: string;
+                  romance?: boolean;
+                  evidence?: { note?: string };
+                }[];
+              }
+            ).items,
+        );
+      const rawMissions = (
+        parse(
+          readFileSync(path.join(CURATED_DIR, "missions.yaml"), "utf8"),
+        ) as {
+          missions: {
+            slug: string;
+            romance?: boolean;
+            evidence?: { note?: string };
+          }[];
+        }
+      ).missions;
+      expect(
+        data.items
+          .filter((i) => i.romance)
+          .map((i) => i.id)
+          .sort(),
+      ).toEqual([
+        "house-repairs",
+        "relationship-before-sunset",
+        "relationship-building",
+      ]);
+      expect(
+        data.optionalMissions.filter((o) => o.romance).map((o) => o.slug),
+      ).toEqual(["buy-lucia-a-necklace"]);
+      const flagged = [
+        ...rawItems.filter((i) => i.romance).map((i) => [i.id, i.evidence]),
+        ...rawMissions
+          .filter((m) => m.romance)
+          .map((m) => [m.slug, m.evidence]),
+      ] as [string, { note?: string } | undefined][];
+      expect(flagged).toHaveLength(4);
+      for (const [id, evidence] of flagged) {
+        expect(evidence?.note, id).toMatch(/romance: true/);
+      }
+    });
+
+    it("leaves the errands no source ties to the meter unflagged", () => {
+      const flaggedIds = new Set([
+        ...data.items.filter((i) => i.romance).map((i) => i.id),
+        ...data.optionalMissions.filter((o) => o.romance).map((o) => o.slug),
+      ]);
+      for (const id of [
+        "get-lucias-clothes",
+        "pick-up-groceries",
+        "buy-flowers",
+        "get-the-chop",
+        "balcony-meditation",
+      ]) {
+        expect(flaggedIds.has(id), id).toBe(false);
+      }
     });
   });
 });

@@ -18,8 +18,11 @@ import {
  * shown. The slugs of later missions and unreached chapters are renamed too
  * (`mission-12`, `chapter-3`), everywhere they appear, because the real slugs
  * are the titles in kebab case. Trophies and training, which search does not
- * read, are emptied, and so are the collectible sets (ADR 0016) and the points
- * of interest (ADR 0018), which search does not read either.
+ * read, are emptied, and so are the collectible sets (ADR 0016), the points
+ * of interest (ADR 0018), Romance and the Criminal profile (ADR 0019), which
+ * search does not read either. The stakes block must stay an object, so it
+ * becomes an empty one: its id and gate (a later mission's slug) would
+ * otherwise survive.
  * Written against orders directly, not the gates it checks.
  *
  * Keep this a redaction and not a filter: a page that reads a later mission's
@@ -95,7 +98,33 @@ export function withoutHidden(data: CuratedData, current: string): CuratedData {
     training: { rules: [], challenges: [] },
     pois: [],
     collectibles: [],
+    romance: {
+      levels: [],
+      raises: [],
+      lowers: [],
+      stakes: { id: "", lines: [], visible_after_mission: "", sources: [] },
+    },
+    criminalProfile: { tiers: [] },
   };
+}
+
+/**
+ * Every Romance and Criminal profile entry (ADR 0019) with the strings it can
+ * render, one per field, its id, and the mission it shows after.
+ */
+function guidanceEntries(
+  data: CuratedData,
+): { id: string; visible_after_mission: string; pieces: string[] }[] {
+  const { levels, raises, lowers, stakes } = data.romance;
+  return [
+    ...levels.map((l) => ({ ...l, pieces: [l.name ?? "", l.summary] })),
+    ...[...raises, ...lowers].map((e) => ({ ...e, pieces: [e.text] })),
+    { ...stakes, pieces: stakes.lines },
+    ...data.criminalProfile.tiers.map((t) => ({
+      ...t,
+      pieces: [t.moves, t.effects],
+    })),
+  ];
 }
 
 /** Order of the next gate (the first at or after `at`), or Infinity after the last. */
@@ -177,6 +206,9 @@ export function leakQueries(data: CuratedData, current: string): string[] {
     ...data.training.challenges
       .filter((c) => isLater(c.visible_after_mission))
       .flatMap((c) => [c.title, ...forms(c.id)]),
+    ...guidanceEntries(data)
+      .filter((e) => isLater(e.visible_after_mission))
+      .flatMap((e) => [...e.pieces, ...forms(e.id)]),
     ...NONSENSE,
     ...COMMON,
   ].filter((q) => q.trim() !== "");
@@ -195,8 +227,10 @@ export function mixedChecked(data: CuratedData): Set<string> {
  * The titles and names a page must not carry at `mission`, as [kind, text]
  * pairs: later missions, hidden items, unopened optional missions, unreached
  * areas (name and aliases), unreached chapters, hidden collectible sets (name
- * and id, hyphenated and spaced) and hidden POIs (name, description, id
- * hyphenated and spaced). Unlike `withoutHidden`, this
+ * and id, hyphenated and spaced), hidden POIs (name, description, id
+ * hyphenated and spaced) and hidden Romance and Criminal profile entries (level
+ * names and summaries, raise and lower text, stakes lines, tier moves and
+ * effects, and each id hyphenated and spaced). Unlike `withoutHidden`, this
  * reads the app's own gates: a page that shows banned text the gates hide is a
  * leak, whatever the reference says.
  */
@@ -240,6 +274,16 @@ export function bannedAt(
         [p.name, p.description ?? "", ...forms(p.id)]
           .filter((t) => t !== "")
           .map((t): [string, string] => ["poi", t]),
+      ),
+    ...guidanceEntries(data)
+      .filter((e) => !isTrainingVisible(data, e, mission))
+      .flatMap((e) =>
+        [...e.pieces, ...forms(e.id)]
+          .filter((t) => t !== "")
+          .map((t): [string, string] => [
+            e.id.startsWith("profile-") ? "profile" : "romance",
+            t,
+          ]),
       ),
   ];
 }

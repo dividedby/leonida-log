@@ -12,6 +12,13 @@ export interface FixtureRaw {
   pois: { pois: Obj[] };
   trophies: { trophies: Obj[] };
   collectibles: { sets: Obj[] };
+  romance: {
+    levels: Obj[];
+    raises: Obj[];
+    lowers: Obj[];
+    stakes: Obj;
+  };
+  criminalProfile: { tiers: Obj[] };
 }
 
 const source = {
@@ -103,6 +110,56 @@ function poi(
   };
 }
 
+const romanceEvidence = {
+  basis: "best-guess",
+  note: "Latest plausible mission.",
+};
+
+function romanceLevel(
+  level: number,
+  visibleAfter: string,
+  extra: Obj = {},
+): Obj {
+  return {
+    id: `romance-level-${level}`,
+    level,
+    summary: `Summary of level ${level}.`,
+    visible_after_mission: visibleAfter,
+    sources: [source],
+    evidence: romanceEvidence,
+    ...extra,
+  };
+}
+
+function romanceEntry(
+  id: string,
+  text: string,
+  visibleAfter: string,
+  extra: Obj = {},
+): Obj {
+  return {
+    id,
+    text,
+    visible_after_mission: visibleAfter,
+    sources: [source],
+    evidence: romanceEvidence,
+    ...extra,
+  };
+}
+
+function profileTier(tier: string, visibleAfter: string, extra: Obj = {}): Obj {
+  return {
+    id: `profile-${tier.toLowerCase()}`,
+    tier,
+    moves: `What moves you to ${tier}.`,
+    effects: `What ${tier} does in play.`,
+    visible_after_mission: visibleAfter,
+    sources: [source],
+    evidence: romanceEvidence,
+    ...extra,
+  };
+}
+
 function challenge(id: string, visibleAfter: string, extra: Obj = {}): Obj {
   return {
     id,
@@ -174,7 +231,12 @@ function set(
  * 15, trophy tr1 at 5; m1), s2 (exploration, 10; m1), s3 (activities, 50,
  * target 40, trophy tr2 at 25, so its trophy is hidden when the set shows; m2),
  * s4 (discovery, 30; m5, area r2), s5 (collections, 8, target 6, trophy tr4 at
- * 8; m7) and s6 (exploration, 12; m6, area d1). A fresh copy per call so
+ * 8; m7) and s6 (exploration, 12; m6, area d1). Romance (every entry has an
+ * evidence note): levels 1 "Meter one", 2 (no name), 3 "Meter three" and 4
+ * "Meter four", all m1, ids `romance-level-N`; raises romance-raise-1 (m1) and
+ * romance-raise-2 (m5); lower romance-lower-1 (m1); the stakes block at m5, two
+ * lines. Item a and optional o3 carry `romance: true`. Criminal profile tiers `profile-<tier>`: Professional and Hardened
+ * (m1), Violent and Psycho (m3), Irredeemable (m7). A fresh copy per call so
  * tests can mutate it freely.
  */
 export function fixtureRaw(): FixtureRaw {
@@ -197,7 +259,7 @@ export function fixtureRaw(): FixtureRaw {
         })),
         optional("o1", "first-chapter", "m1", "m3"),
         optional("o2", "first-chapter", "o1", "m3"),
-        optional("o3", "first-chapter", "m2", "m7"),
+        optional("o3", "first-chapter", "m2", "m7", { romance: true }),
         optional("o4", "second-chapter", "m5", "never"),
       ],
     },
@@ -222,7 +284,7 @@ export function fixtureRaw(): FixtureRaw {
     itemFiles: {
       m3: {
         items: [
-          item("a", "m3", "m1"),
+          item("a", "m3", "m1", { romance: true }),
           item("b", "m3", "m2", { lost_at_mission: "m3" }),
           item("c", "m3", "m3"),
         ],
@@ -292,6 +354,38 @@ export function fixtureRaw(): FixtureRaw {
           trophy_target: 8,
         }),
         set("s6", "exploration", 12, "m6", { area: "d1" }),
+      ],
+    },
+    romance: {
+      levels: [
+        romanceLevel(1, "m1", { name: "Meter one" }),
+        romanceLevel(2, "m1"),
+        romanceLevel(3, "m1", { name: "Meter three" }),
+        romanceLevel(4, "m1", { name: "Meter four" }),
+      ],
+      raises: [
+        romanceEntry("romance-raise-1", "Hold hands often.", "m1"),
+        romanceEntry("romance-raise-2", "Rob a bank together.", "m5"),
+      ],
+      lowers: [romanceEntry("romance-lower-1", "Ignore her texts.", "m1")],
+      stakes: {
+        id: "romance-stakes",
+        lines: [
+          "Reach level three before the talk.",
+          "Neglect costs one ending.",
+        ],
+        visible_after_mission: "m5",
+        sources: [source],
+        evidence: romanceEvidence,
+      },
+    },
+    criminalProfile: {
+      tiers: [
+        profileTier("Professional", "m1"),
+        profileTier("Hardened", "m1"),
+        profileTier("Violent", "m3"),
+        profileTier("Psycho", "m3"),
+        profileTier("Irredeemable", "m7"),
       ],
     },
   };

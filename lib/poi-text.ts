@@ -4,6 +4,7 @@ import {
   missionOrderOf,
   missionTitleLeaks,
   namesTitle,
+  trophyNameLeaks,
 } from "./item-text";
 
 /**
@@ -35,20 +36,7 @@ export function poiChapterNameLeaks(data: CuratedData): string[] {
  * trophy the player can already see may be named.
  */
 export function poiTrophyNameLeaks(data: CuratedData): string[] {
-  const orderOf = missionOrderOf(data);
-  const leaks: string[] = [];
-  for (const t of poiTexts(data.pois)) {
-    const showsAt = orderOf(t.visibleAfter);
-    for (const trophy of data.trophies) {
-      if (
-        orderOf(trophy.visible_after_mission) > showsAt &&
-        namesTitle(t.text, trophy.name)
-      ) {
-        leaks.push(`${t.where} names trophy ${trophy.id}`);
-      }
-    }
-  }
-  return leaks;
+  return trophyNameLeaks(poiTexts(data.pois), data);
 }
 
 /**
