@@ -339,3 +339,39 @@ export function visibleTextAt(data: CuratedData, mission: string): string[] {
     "Optional missions",
   ].filter((s) => s !== "");
 }
+
+/**
+ * The Romance and Criminal profile text a page may carry at `mission`, from
+ * the raw entries and their orders alone, never from `romanceView` or
+ * `profileView`: each visible level (a nameless one as "Level N"), raise,
+ * lower and tier, and the stakes lines while the block shows (visible and not
+ * past its lost_at_mission). Fixed page strings are the caller's.
+ */
+export function guidanceVisibleTextAt(
+  data: CuratedData,
+  mission: string,
+): string[] {
+  const at = data.missions.find((m) => m.slug === mission)!.order;
+  const shown = (e: {
+    visible_after_mission: string;
+    lost_at_mission?: string;
+  }) => !guidanceHiddenAt(data, e, at);
+  return [
+    ...data.romance.levels
+      .filter(shown)
+      .flatMap((l) => [l.name ?? `Level ${l.level}`, l.summary]),
+    ...[...data.romance.raises, ...data.romance.lowers]
+      .filter(shown)
+      .map((e) => e.text),
+    ...(shown(data.romance.stakes) ? data.romance.stakes.lines : []),
+    ...data.criminalProfile.tiers
+      .filter(shown)
+      .flatMap((t) => [t.tier, t.moves, t.effects]),
+  ];
+}
+
+/** Whether the stakes block shows at `mission`: reached and not yet lost, from the orders alone. */
+export function stakesShownAt(data: CuratedData, mission: string): boolean {
+  const at = data.missions.find((m) => m.slug === mission)!.order;
+  return !guidanceHiddenAt(data, data.romance.stakes, at);
+}

@@ -7,7 +7,12 @@ import { loadCurated } from "@/lib/curated-load";
 import { isTickable } from "@/lib/gates";
 import { romanceView } from "@/lib/romance";
 import { fixtureData } from "@/lib/test-fixtures/curated";
-import { bannedAt, visibleTextAt } from "@/lib/test-fixtures/hidden";
+import {
+  bannedAt,
+  guidanceVisibleTextAt,
+  stakesShownAt,
+  visibleTextAt,
+} from "@/lib/test-fixtures/hidden";
 import { thrownDigest } from "@/lib/test-fixtures/next";
 
 const real = loadCurated();
@@ -239,96 +244,127 @@ describe("/more/romance on the fixture", () => {
   });
 });
 
-/** Every mission on both data sets: names no hidden text, ids or later mission. */
+/**
+ * The page's fixed strings, by hand. The rest of what a page may carry comes
+ * from the raw data alone (`visibleTextAt`, `guidanceVisibleTextAt`), never
+ * from `romanceView`.
+ */
+const FIXED = [
+  "Romance",
+  "Jason and Lucia",
+  "Four levels",
+  "Check yours in the Jason & Lucia menu.",
+  "Reach level 3 first",
+  "Relationship rows",
+  "Raises it",
+  "Lowers it",
+];
+
+/** The one mission title the LockedRow may name: where the earliest still-hidden flagged row unlocks. */
+const unlockTitleAt = (data: CuratedData, mission: string) => {
+  const at = missionAt(data, mission).order;
+  const unlocks = [
+    ...data.items
+      .filter((i) => i.romance)
+      .map((i) => missionAt(data, i.visible_after_mission)),
+    ...data.optionalMissions
+      .filter((o) => o.romance)
+      .map((o) => missionAt(data, o.opensAnchor)),
+  ].filter((m) => m.order > at);
+  return unlocks.sort((a, b) => a.order - b.order)[0]?.title;
+};
+
+/**
+ * Every leak in `markup` (a page rendered at some mission) judged against the
+ * bans and the allowed text of `at`. Rendered at `at` itself it is the sweep;
+ * rendered later and judged at an earlier mission it is the canary.
+ */
+function leaksIn(data: CuratedData, markup: string, at: string): string[] {
+  const leaks: string[] = [];
+  const stakes = stakesShownAt(data, at);
+  const gateTitle = missionAt(data, data.romance.stakes.before_gate).title;
+  const unlock = unlockTitleAt(data, at);
+  const allowed = [
+    ...visibleTextAt(data, at),
+    ...guidanceVisibleTextAt(data, at),
+    ...FIXED,
+    ...(stakes ? [`Before ${gateTitle}`] : []),
+    ...(unlock ? [unlock] : []),
+  ]
+    .filter((t) => t !== "")
+    .join("\n");
+
+  for (const [kind, text] of bannedAt(data, at)) {
+    if (text === "" || allowed.includes(text)) continue;
+    if (markup.includes(escaped(text))) leaks.push(`${at}: ${kind} ${text}`);
+  }
+
+  // Hidden items and optional missions are never linked.
+  for (const [, id] of markup.matchAll(/\/checklist\/item\/([^"]+)"/g)) {
+    if (!isTickable(data, id, at)) leaks.push(`${at}: hidden row link ${id}`);
+  }
+
+  // No later main mission is named except the unlock mission and, while the
+  // stakes show, the stakes' own before_gate (ADR 0002, ADR 0019).
+  const atOrder = missionAt(data, at).order;
+  for (const later of data.missions.filter((m) => m.order > atOrder)) {
+    if (later.title === unlock) continue;
+    if (stakes && later.title === gateTitle) continue;
+    if (allowed.includes(later.title)) continue;
+    if (markup.includes(escaped(later.title))) {
+      leaks.push(`${at}: later mission ${later.title}`);
+    }
+  }
+  return leaks;
+}
+
 describe("/more/romance leak sweep", () => {
   const sweep = (data: CuratedData) => {
     const leaks: string[] = [];
-    const checkedAll = new Set([
+    state.data = data;
+    state.checked = new Set([
       ...data.items.map((i) => i.id),
       ...data.optionalMissions.map((o) => o.slug),
       "orphan-id",
     ]);
-    const comingHome = data.missions.find((m) => m.slug === "coming-home");
     for (const mission of data.missions) {
-      state.data = data;
       state.current = mission.slug;
-      state.checked = checkedAll;
-      const view = romanceView(data, mission.slug, checkedAll);
-      if (view === null) continue;
+      // The levels show from their own mission; before it the page redirects.
+      const hasLevels = data.romance.levels.some(
+        (l) => missionAt(data, l.visible_after_mission).order <= mission.order,
+      );
+      if (!hasLevels) continue;
       const markup = render();
-      const shownText = [
-        ...visibleTextAt(data, mission.slug),
-        ...view.levels.map((l) => l.label),
-        ...view.raises,
-        ...view.lowers,
-        ...(view.stakes
-          ? [view.stakes.badge, view.stakes.heading, ...view.stakes.lines]
-          : []),
-        ...(view.locked ? [view.locked.unlockTitle] : []),
-        ...(view.rows?.rows.map((r) => r.title) ?? []),
-      ]
-        .filter((t) => t !== "")
-        .join("\n");
-
-      for (const [kind, text] of bannedAt(data, mission.slug)) {
-        if (text === "" || shownText.includes(text)) continue;
-        if (markup.includes(escaped(text))) {
-          leaks.push(`${mission.slug}: ${kind} ${text}`);
-        }
-      }
-
-      // Hidden items and optional missions are never linked or posted.
-      const linked = [...markup.matchAll(/\/checklist\/item\/([^"]+)"/g)].map(
-        (m) => m[1],
-      );
-      for (const id of linked) {
-        if (!isTickable(data, id, mission.slug)) {
-          leaks.push(`${mission.slug}: hidden row link ${id}`);
-        }
-      }
-      expect(linked.sort(), mission.slug).toEqual(
-        (view.rows?.rows.map((r) => r.id) ?? []).sort(),
-      );
-
-      // No later main mission is named except the unlock mission and, while the
-      // stakes show, the stakes' own before_gate (ADR 0002, ADR 0019).
-      for (const later of data.missions.filter(
-        (m) => m.order > mission.order,
-      )) {
-        if (later.title === view.locked?.unlockTitle) continue;
-        if (
-          view.stakes &&
-          later.title === view.stakes.badge.replace("Before ", "")
-        )
-          continue;
-        if (shownText.includes(later.title)) continue;
-        if (markup.includes(escaped(later.title))) {
-          leaks.push(`${mission.slug}: later mission ${later.title}`);
-        }
-      }
-
-      // The stakes are there exactly when the view says so, and say so in the markup.
+      leaks.push(...leaksIn(data, markup, mission.slug));
+      // The stakes block is there exactly when the raw dates say so.
       expect(markup.includes(">Reach level 3 first<"), mission.slug).toBe(
-        view.stakes !== null,
+        stakesShownAt(data, mission.slug),
       );
-      if (comingHome && mission.order < comingHome.order) {
-        expect(view).toBeNull();
-      }
     }
     return leaks;
   };
 
-  it("trips on a leak: the first mission bans text the last mission's page shows", () => {
-    const first = real.missions[0].slug;
-    const last = real.missions[real.missions.length - 1].slug;
-    state.data = real;
-    state.current = last;
+  it("trips on a leak: a later mission's page judged against an earlier mission's bans and allowed text", () => {
     state.checked = new Set();
-    const markup = render();
-    const banned = bannedAt(real, first).filter(
-      ([, text]) => text !== "" && markup.includes(escaped(text)),
-    );
-    expect(banned.length).toBeGreaterThan(0);
+    for (const [data, early, late] of [
+      [
+        real,
+        real.missions[0].slug,
+        real.missions[real.missions.length - 1].slug,
+      ],
+      [fixture, "m1", "m8"],
+      [fixture, "m4", "m5"],
+    ] as const) {
+      state.data = data;
+      state.current = late;
+      const markup = render();
+      expect(
+        leaksIn(data, markup, early).length,
+        `${early} vs ${late}`,
+      ).toBeGreaterThan(0);
+      // Judged at its own mission, the same page is clean.
+      expect(leaksIn(data, markup, late), late).toEqual([]);
+    }
   });
 
   it.each([

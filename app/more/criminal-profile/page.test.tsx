@@ -5,7 +5,11 @@ import type { CuratedData } from "@/lib/curated";
 import { loadCurated } from "@/lib/curated-load";
 import { profileView } from "@/lib/criminal-profile";
 import { fixtureData } from "@/lib/test-fixtures/curated";
-import { bannedAt, visibleTextAt } from "@/lib/test-fixtures/hidden";
+import {
+  bannedAt,
+  guidanceVisibleTextAt,
+  visibleTextAt,
+} from "@/lib/test-fixtures/hidden";
 import { thrownDigest } from "@/lib/test-fixtures/next";
 
 const real = loadCurated();
@@ -114,47 +118,87 @@ describe("/more/criminal-profile", () => {
   });
 });
 
+/**
+ * The page's fixed strings, by hand. The rest of what a page may carry comes
+ * from the raw data alone (`visibleTextAt`, `guidanceVisibleTextAt`), never
+ * from `profileView`.
+ */
+const FIXED = [
+  "Criminal profile",
+  "Jason and Lucia each have one",
+  "Your actions move each character's profile on their own. Check it in the pause menu.",
+];
+
+const missionAt = (data: CuratedData, slug: string) =>
+  data.missions.find((m) => m.slug === slug)!;
+
+/**
+ * Every leak in `markup` (a page rendered at some mission) judged against the
+ * bans and the allowed text of `at`. Rendered at `at` itself it is the sweep;
+ * rendered later and judged at an earlier mission it is the canary.
+ */
+function leaksIn(data: CuratedData, markup: string, at: string): string[] {
+  const leaks: string[] = [];
+  const allowed = [
+    ...visibleTextAt(data, at),
+    ...guidanceVisibleTextAt(data, at),
+    ...FIXED,
+  ]
+    .filter((t) => t !== "")
+    .join("\n");
+  for (const [kind, text] of bannedAt(data, at)) {
+    if (text === "" || allowed.includes(text)) continue;
+    if (markup.includes(escaped(text))) leaks.push(`${at}: ${kind} ${text}`);
+  }
+  // A page names no mission it was not allowed to.
+  for (const m of data.missions) {
+    if (markup.includes(escaped(m.title)) && !allowed.includes(m.title)) {
+      leaks.push(`${at}: mission ${m.title}`);
+    }
+  }
+  return leaks;
+}
+
 describe("/more/criminal-profile leak sweep", () => {
   const sweep = (data: CuratedData) => {
     const leaks: string[] = [];
+    state.data = data;
     for (const mission of data.missions) {
-      state.data = data;
       state.current = mission.slug;
-      const view = profileView(data, mission.slug);
-      if (view === null) continue;
+      // The tiers show from their own mission; before it the page redirects.
+      const visible = data.criminalProfile.tiers.filter(
+        (t) => missionAt(data, t.visible_after_mission).order <= mission.order,
+      );
+      if (visible.length === 0) continue;
       const markup = render();
-      const shownText = [
-        ...visibleTextAt(data, mission.slug),
-        ...view.tiers.flatMap((t) => [t.tier, t.moves, t.effects]),
-      ].join("\n");
-      for (const [kind, text] of bannedAt(data, mission.slug)) {
-        if (text === "" || shownText.includes(text)) continue;
-        if (markup.includes(escaped(text))) {
-          leaks.push(`${mission.slug}: ${kind} ${text}`);
-        }
-      }
-      // A page names no mission at all.
-      for (const m of data.missions) {
-        if (markup.includes(escaped(m.title)) && !shownText.includes(m.title)) {
-          leaks.push(`${mission.slug}: mission ${m.title}`);
-        }
-      }
+      leaks.push(...leaksIn(data, markup, mission.slug));
       expect(markup.match(/\d of 5/g)?.length ?? 0, mission.slug).toBe(
-        view.tiers.length,
+        visible.length,
       );
     }
     return leaks;
   };
 
-  it("trips on a leak: the first mission bans text the last mission's page shows", () => {
-    const first = fixture.missions[0].slug;
-    state.data = fixture;
-    state.current = "m7";
-    const markup = render();
-    const banned = bannedAt(fixture, first).filter(
-      ([, text]) => text !== "" && markup.includes(escaped(text)),
-    );
-    expect(banned.length).toBeGreaterThan(0);
+  it("trips on a leak: a later mission's page judged against an earlier mission's bans and allowed text", () => {
+    for (const [data, early, late] of [
+      [
+        real,
+        real.missions[0].slug,
+        real.missions[real.missions.length - 1].slug,
+      ],
+      [fixture, "m1", "m7"],
+      [fixture, "m2", "m3"],
+    ] as const) {
+      state.data = data;
+      state.current = late;
+      const markup = render();
+      expect(
+        leaksIn(data, markup, early).length,
+        `${early} vs ${late}`,
+      ).toBeGreaterThan(0);
+      // Judged at its own mission, the same page is clean.
+      expect(leaksIn(data, markup, late), late).toEqual([]);
+    }
   });
 
   it("shows a tier from its own mission and not before, on the fixture", () => {

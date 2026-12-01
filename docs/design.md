@@ -259,7 +259,7 @@ Decided in [ADR 0011](adr/0011-counties-and-districts.md); plan in [plans/v3.md]
 ### More
 
 - **Story position:** the current chapter, mission and "Mission N of M" (chapter-relative, as on Home), with "Change story position" linking to `/onboarding`. Nothing past the current mission is named (`lib/more.ts` leak tests run every mission as the current one).
-- **Trophies:** a NavRow (name and chevron, badge 0 so no count) linking to `/more/trophies`, between Story position and the research rows (ADR 0014). No count: a count of earned or total trophies could reveal the 55 early.
+- **Trophies:** a NavRow (name and chevron, badge 0 so no count) linking to `/more/trophies`, between Story position and the Collections row (ADR 0014). No count: a count of earned or total trophies could reveal the 55 early.
 - **Collections:** a NavRow linking to `/more/collections`, under Trophies, with "N of M sets at 100%" over visible sets only (ADR 0016, see Collections above).
 - **Places (v6):** a NavRow linking to `/more/places`, under Collections, with "N of M found" over visible discovery POIs only (ADR 0018), from the same `placesView(...).header` as the screen; no subtitle while none is visible.
 - **Romance** and **Criminal profile (v7):** were non-link rows reading "Research in progress", because `data/curated` had nothing for either. ADR 0019 replaced each with a NavRow to its own screen (`/more/romance`, `/more/criminal-profile`), built in plans/v7.md step 3 and shown from Coming Home. Every curated entry carries `visible_after_mission`, with zod validation and leak tests, before a screen shows any of it.
