@@ -39,7 +39,7 @@ export default function CriminalProfile() {
           {view.tiers.map((tier) => (
             <li key={tier.tier} className={styles.tier}>
               <h2 className={styles.name}>
-                <TierIcon tier={tier.number as 1 | 2 | 3 | 4 | 5} />
+                <TierIcon tier={tier.number} />
                 {tier.tier}
                 <small className={styles.number}>{tier.number} of 5</small>
               </h2>

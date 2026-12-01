@@ -123,10 +123,10 @@ describe("/more/romance", () => {
     const lists = root.querySelectorAll("main ul");
     expect(lists).toHaveLength(2);
     expect(lists[0].querySelectorAll("li").map((li) => li.text)).toEqual(
-      view.raises.map((t) => t),
+      view.moves!.raises,
     );
     expect(lists[1].querySelectorAll("li").map((li) => li.text)).toEqual(
-      view.lowers.map((t) => t),
+      view.moves!.lowers,
     );
     const markup = render();
     expect(markup).toContain(">Raises it<");

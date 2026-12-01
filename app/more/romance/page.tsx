@@ -57,10 +57,10 @@ export default function Romance() {
             />
           ) : null}
         </div>
-        {view.raises.length > 0 || view.lowers.length > 0 ? (
+        {view.moves ? (
           <div className={styles.two}>
-            <MoveList title="Raises it" items={view.raises} />
-            <MoveList title="Lowers it" items={view.lowers} />
+            <MoveList title="Raises it" items={view.moves.raises} />
+            <MoveList title="Lowers it" items={view.moves.lowers} />
           </div>
         ) : null}
       </main>

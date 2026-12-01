@@ -68,13 +68,31 @@ describe("romanceView", () => {
   describe("raises and lowers", () => {
     it("lists the visible ones in file order, as text", () => {
       const view = romanceView(data, "m1", none);
-      expect(view?.raises).toEqual(["Hold hands often."]);
-      expect(view?.lowers).toEqual(["Ignore her texts."]);
+      expect(view?.moves).toEqual({
+        raises: ["Hold hands often."],
+        lowers: ["Ignore her texts."],
+      });
+    });
+
+    it("has no moves while neither list has a visible entry", () => {
+      const raw = fixtureRaw();
+      raw.romance.raises = [];
+      raw.romance.lowers = [];
+      expect(romanceView(parseCurated(raw), "m1", none)?.moves).toBeNull();
+    });
+
+    it("keeps one list when only the other is empty", () => {
+      const raw = fixtureRaw();
+      raw.romance.lowers = [];
+      expect(romanceView(parseCurated(raw), "m1", none)?.moves).toEqual({
+        raises: ["Hold hands often."],
+        lowers: [],
+      });
     });
 
     it("adds a raise once its mission is reached", () => {
-      expect(romanceView(data, "m4", none)?.raises).toHaveLength(1);
-      expect(romanceView(data, "m5", none)?.raises).toEqual([
+      expect(romanceView(data, "m4", none)?.moves?.raises).toHaveLength(1);
+      expect(romanceView(data, "m5", none)?.moves?.raises).toEqual([
         "Hold hands often.",
         "Rob a bank together.",
       ]);

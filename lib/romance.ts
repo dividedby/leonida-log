@@ -45,8 +45,8 @@ export interface RomanceView {
   rows: ChecklistSection | null;
   /** Flagged rows still hidden: a count and the earliest unlock mission's title. */
   locked: LockedRow | null;
-  raises: string[];
-  lowers: string[];
+  /** What raises and lowers the meter, as text; null while neither list has a visible entry. */
+  moves: { raises: string[]; lowers: string[] } | null;
 }
 
 /** The fixed stakes heading: the one instruction the block gives. */
@@ -66,6 +66,9 @@ export function romanceView(
     // Still validates `current`: isTrainingVisible throws on an unknown slug.
     return null;
   }
+
+  const raises = data.romance.raises.filter(shows).map((e) => e.text);
+  const lowers = data.romance.lowers.filter(shows).map((e) => e.text);
 
   const { stakes } = data.romance;
   const showStakes =
@@ -116,7 +119,7 @@ export function romanceView(
         current,
       ),
     ),
-    raises: data.romance.raises.filter(shows).map((e) => e.text),
-    lowers: data.romance.lowers.filter(shows).map((e) => e.text),
+    moves:
+      raises.length === 0 && lowers.length === 0 ? null : { raises, lowers },
   };
 }

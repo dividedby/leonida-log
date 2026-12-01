@@ -11,10 +11,13 @@ import { isTrainingVisible } from "./gates";
  * visible_after_mission; the screen has no view (null) before the first one.
  */
 
+/** A tier's place among the five. */
+export type TierNumber = 1 | 2 | 3 | 4 | 5;
+
 export interface ProfileTierView {
   tier: ProfileTierName;
   /** Place among all five tiers (1 to 5), whichever are visible: "N of 5". */
-  number: number;
+  number: TierNumber;
   /** What moves a character to this tier. */
   moves: string;
   /** What the tier does in play. */
@@ -33,7 +36,7 @@ export function profileView(
     .filter((t) => isTrainingVisible(data, t, current))
     .map((t) => ({
       tier: t.tier,
-      number: PROFILE_TIERS.indexOf(t.tier) + 1,
+      number: (PROFILE_TIERS.indexOf(t.tier) + 1) as TierNumber,
       moves: t.moves,
       effects: t.effects,
     }));
