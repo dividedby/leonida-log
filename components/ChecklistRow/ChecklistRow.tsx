@@ -1,13 +1,14 @@
 "use client";
 
 import Link from "next/link";
-import { useOptimistic, useRef } from "react";
+import { startTransition, useOptimistic, useRef } from "react";
 import type { ChangeEvent, ReactNode } from "react";
 import styles from "./ChecklistRow.module.css";
 
 /**
- * A real checkbox in a label. Toggling submits the form: `action` receives
- * FormData with `id` and `checked` ("true" or "false", the new state), so a
+ * A real checkbox in a label. Toggling calls `action` (in a transition, not
+ * through the form's own submit) with FormData holding `id` and `checked`
+ * ("true" or "false", the new state), so a
  * server action can be bound without changing this component. The box flips
  * at once and settles on the `checked` prop when the action finishes.
  *
@@ -68,10 +69,16 @@ export function ChecklistRow({
   }
 
   function handleChange(event: ChangeEvent<HTMLInputElement>) {
+    if (!formRef.current) return;
     if (checkedField.current) {
       checkedField.current.value = String(event.currentTarget.checked);
     }
-    formRef.current?.requestSubmit();
+    // Not requestSubmit(): a form with a function action is reset by React when
+    // the action's transition ends, and a controlled checkbox only has its
+    // mount-time defaultChecked to go back to, so the box would show the old
+    // state while React believes it is in sync.
+    const formData = new FormData(formRef.current);
+    startTransition(() => submit(formData));
   }
 
   const tagNode = tag ? (
@@ -97,7 +104,7 @@ export function ChecklistRow({
   );
 
   return (
-    <form ref={formRef} action={submit}>
+    <form ref={formRef} onSubmit={(event) => event.preventDefault()}>
       <input type="hidden" name="id" value={id} />
       <input
         ref={checkedField}
