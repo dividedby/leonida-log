@@ -294,6 +294,40 @@ function Column({ theme }: { theme: "light" | "dark" }) {
         <TrainingPlaceRow name="Gun Den" tag="Vice City" detail="Weapons" />
       </Specimen>
 
+      <Specimen name="Area sheet Places">
+        <CategoryHeader title="Places" done={1} total={4} />
+        <TrainingPlaceRow
+          name="Starlet Motel pool weights"
+          detail="Training · Strength · Free"
+        />
+        <TrainingPlaceRow
+          name="Thrift store on the boardwalk"
+          detail="Shop · Clothing"
+        />
+        <ChecklistDemo
+          rows={[
+            {
+              id: `${theme}-sheet-landmark`,
+              label: "The giant crab sign",
+              checked: true,
+              description: "Landmark",
+            },
+            {
+              id: `${theme}-sheet-egg`,
+              label: "The hidden radio",
+              checked: false,
+              ariaLabel: "Easter egg",
+              spoiler: (
+                <PoiSpoiler
+                  name="The hidden radio"
+                  description="Tune the dial in the shack to hear it."
+                />
+              ),
+            },
+          ]}
+        />
+      </Specimen>
+
       <Specimen name="Stats how-to">
         <CategoryHeader title="How stats rise" />
         <StatRule

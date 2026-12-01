@@ -17,6 +17,7 @@ import {
   type LockedRow,
 } from "./gates";
 import { chipsFor, type ChipSpec } from "./home";
+import { placedSet } from "./map";
 
 /**
  * View model for the Places screen (ADR 0018). Pages only render it. A POI
@@ -179,6 +180,88 @@ export function placesView(
   }
 
   return { header: { found, visible }, sections };
+}
+
+const KIND_LABELS: Record<PoiKind, string> = {
+  landmark: "Landmark",
+  "easter-egg": "Easter egg",
+  viewpoint: "Viewpoint",
+  training: "Training",
+  shop: "Shop",
+  safehouse: "Safehouse",
+  service: "Service",
+  activity: "Activity",
+};
+
+/** The area sheet's row order: service kinds, then discovery kinds. */
+const AREA_SHEET_KIND_ORDER: readonly PoiKind[] = [
+  ...PLACES_KIND_ORDER.filter((k) => !isDiscoveryKind(k)),
+  ...PLACES_KIND_ORDER.filter(isDiscoveryKind),
+];
+
+export interface AreaPlacesView {
+  /** Found discovery POIs among the visible rows. */
+  found: number;
+  /** Every visible POI in scope, services included. */
+  total: number;
+  /**
+   * The section's rows: no description but an unfound easter egg's (the spoiler
+   * bar's contents), "Kind · detail", and no area tag for the sheet's own area.
+   */
+  rows: PlaceRowView[];
+}
+
+/**
+ * The Places section of one area's sheet (ADR 0018): the visible POIs in the
+ * sheet's placed set (the area and its districts, as for its checklist rows),
+ * services before discovery kinds. Null when none is visible, so the section is
+ * left out and says nothing of hidden POIs; there is no LockedRow or hidden
+ * count here. `visits` may hold any ids; only visible discovery POIs read it.
+ */
+export function areaPlacesView(
+  data: CuratedData,
+  current: string,
+  areaSlug: string,
+  visits: ReadonlySet<string>,
+  spoilerMode: SpoilerMode = "safe",
+): AreaPlacesView | null {
+  const area = data.areas.find((a) => a.slug === areaSlug);
+  if (!area) return null;
+  const placed = placedSet(data, area);
+
+  const rows = AREA_SHEET_KIND_ORDER.flatMap((kind) =>
+    data.pois
+      .filter(
+        (p) =>
+          p.kind === kind &&
+          placed.has(p.area) &&
+          isPoiVisible(data, p, current),
+      )
+      .map((p): PlaceRowView => {
+        const {
+          area: tag,
+          description,
+          detail,
+          ...row
+        } = placeRow(data, current, p, visits, spoilerMode);
+        return {
+          ...row,
+          ...(tag === undefined || tag.slug === areaSlug ? {} : { area: tag }),
+          ...(row.spoilered && description !== undefined
+            ? { description }
+            : {}),
+          detail: [KIND_LABELS[kind], detail ?? ""]
+            .filter((part) => part !== "")
+            .join(" · "),
+        };
+      }),
+  );
+  if (rows.length === 0) return null;
+  return {
+    found: rows.filter((r) => r.found).length,
+    total: rows.length,
+    rows,
+  };
 }
 
 /** An id is a slug; the cap only keeps a forged field from being absurd. */

@@ -6,7 +6,9 @@ import { NavRow } from "@/components/NavRow/NavRow";
 import { PostcardHeader } from "@/components/PostcardHeader/PostcardHeader";
 import { TabBar } from "@/components/TabBar/TabBar";
 import { areaSheet, type SheetLink } from "@/lib/map";
+import { areaPlacesView } from "@/lib/places";
 import { getCurated, getRepository } from "@/lib/server/data";
+import { PlaceRow } from "../../PlaceRows";
 import { SectionRows } from "../../SectionRows";
 import styles from "../page.module.css";
 
@@ -38,16 +40,19 @@ export default async function AreaScreen({
 }) {
   const { area } = await params;
   const repo = getRepository();
-  const { currentMission } = repo.getProgress();
+  const { currentMission, spoilerMode } = repo.getProgress();
   if (currentMission === null) redirect("/onboarding");
 
-  const sheet = areaSheet(
-    getCurated(),
-    currentMission,
-    repo.checkedItemIds(),
-    area,
-  );
+  const curated = getCurated();
+  const sheet = areaSheet(curated, currentMission, repo.checkedItemIds(), area);
   if (sheet === null) notFound();
+  const places = areaPlacesView(
+    curated,
+    currentMission,
+    area,
+    repo.poiVisits(),
+    spoilerMode,
+  );
 
   return (
     <div className={styles.frame}>
@@ -74,6 +79,18 @@ export default async function AreaScreen({
         {sheet.sections.map((section) => (
           <SectionRows key={section.key} section={section} hideTagFor={area} />
         ))}
+        {places ? (
+          <section aria-label="Places">
+            <CategoryHeader
+              title="Places"
+              done={places.found}
+              total={places.total}
+            />
+            {places.rows.map((row) => (
+              <PlaceRow key={row.id} row={row} sheet />
+            ))}
+          </section>
+        ) : null}
         {sheet.kind === "county" ? (
           <LinkGroup title="Towns" links={sheet.towns} />
         ) : null}

@@ -1,32 +1,15 @@
 import { redirect } from "next/navigation";
 import { CategoryHeader } from "@/components/CategoryHeader/CategoryHeader";
-import { ChecklistRow } from "@/components/ChecklistRow/ChecklistRow";
-import { Chip } from "@/components/Chip/Chip";
 import { LockedRow } from "@/components/LockedRow/LockedRow";
-import { PoiSpoiler } from "@/components/PoiSpoiler/PoiSpoiler";
 import { PostcardHeader } from "@/components/PostcardHeader/PostcardHeader";
 import { TabBar } from "@/components/TabBar/TabBar";
-import { TrainingPlaceRow } from "@/components/TrainingPlaceRow/TrainingPlaceRow";
-import type { ChipSpec } from "@/lib/home";
 import { placesFoundLabel, placesView } from "@/lib/places";
 import { getCurated, getRepository } from "@/lib/server/data";
-import { setPoiFound } from "./actions";
+import { PlaceRow } from "../../PlaceRows";
 import styles from "./page.module.css";
 
 // Reads the database per request; build has no DATABASE_PATH.
 export const dynamic = "force-dynamic";
-
-function chipNodes(chips: ChipSpec[]) {
-  return chips.length === 0 ? undefined : (
-    <>
-      {chips.map((chip) => (
-        <Chip key={chip.variant} variant={chip.variant}>
-          {chip.text}
-        </Chip>
-      ))}
-    </>
-  );
-}
 
 /**
  * The Places screen (ADR 0018). A POI past the current mission is only a
@@ -68,37 +51,9 @@ export default function Places() {
                 total={section.visible}
               />
             )}
-            {section.rows.map((row) =>
-              row.found === undefined ? (
-                <TrainingPlaceRow
-                  key={row.id}
-                  name={row.name}
-                  tag={row.area?.name}
-                  detail={row.detail}
-                  chips={chipNodes(row.chips)}
-                />
-              ) : (
-                <ChecklistRow
-                  key={row.id}
-                  id={row.id}
-                  label={row.name}
-                  checked={row.found}
-                  tag={row.area?.name}
-                  chips={chipNodes(row.chips)}
-                  action={setPoiFound}
-                  ariaLabel={row.spoilered ? row.accessibleName : undefined}
-                  description={row.spoilered ? undefined : row.description}
-                  spoiler={
-                    row.spoilered ? (
-                      <PoiSpoiler
-                        name={row.name}
-                        description={row.description}
-                      />
-                    ) : undefined
-                  }
-                />
-              ),
-            )}
+            {section.rows.map((row) => (
+              <PlaceRow key={row.id} row={row} />
+            ))}
             {section.locked ? (
               <LockedRow
                 count={section.locked.count}

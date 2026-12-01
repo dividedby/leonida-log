@@ -8,9 +8,11 @@ import {
 } from "./curated";
 import { loadCurated } from "./curated-load";
 import {
+  areaPlacesView,
   parsePoiFoundInput,
   placesFoundLabel,
   placesView,
+  type AreaPlacesView,
   type PlacesView,
 } from "./places";
 import { fixtureData } from "./test-fixtures/curated";
@@ -278,6 +280,47 @@ function unlockOrder(data: CuratedData, poi: Poi): number {
 const isDiscovery = (poi: Poi) =>
   (DISCOVERY_KINDS as readonly string[]).includes(poi.kind);
 
+/**
+ * `data` with every POI hidden at `mission` replaced by a stand-in of the same
+ * kind and area, and `visits` with each hidden POI's mark (and its stand-in's)
+ * flipped. A view that reads nothing hidden is unchanged by either.
+ */
+function redactHidden(
+  data: CuratedData,
+  mission: { slug: string; order: number },
+  visits: Set<string>,
+): { redacted: CuratedData; flipped: Set<string> } {
+  const hiddenIds = new Set(
+    data.pois.filter((p) => !showsAt(data, p, mission.order)).map((p) => p.id),
+  );
+  const redacted: CuratedData = {
+    ...data,
+    pois: data.pois.map((p, i) =>
+      hiddenIds.has(p.id)
+        ? {
+            id: `redacted-${i}`,
+            name: `Redacted ${i}`,
+            kind: p.kind,
+            area: p.area,
+            visible_after_mission: p.visible_after_mission,
+            sources: p.sources,
+          }
+        : p,
+    ),
+  };
+  // a hidden POI's mark, and its stand-in's, is the opposite of the original's
+  const flipped = new Set(visits);
+  for (const [i, p] of data.pois.entries()) {
+    if (!hiddenIds.has(p.id)) continue;
+    const on = !visits.has(p.id);
+    for (const id of [p.id, `redacted-${i}`]) {
+      if (on) flipped.add(id);
+      else flipped.delete(id);
+    }
+  }
+  return { redacted, flipped };
+}
+
 /** Mark regimes, each with an orphan id and, but for the first, marks on service POIs too. */
 function regimes(data: CuratedData): [string, Set<string>][] {
   const ids = data.pois.map((p) => p.id);
@@ -297,23 +340,20 @@ const datasets: [string, CuratedData][] = [
 ];
 
 /**
- * What a view names that the gates hide at `mission`: hidden POIs' names,
- * descriptions and ids, hidden areas and later missions. Empty when clean.
+ * What serialised view text names that the gates hide at `mission`: hidden
+ * POIs' names, descriptions and ids, hidden areas and later missions. Empty
+ * when clean. `allowed` is extra fixed text the view may carry.
  */
-function leaksIn(
+function leaksInJson(
   data: CuratedData,
   mission: string,
-  view: PlacesView,
+  json: string,
+  allowed: string[] = [],
 ): string[] {
   const at = orders(data).get(mission)!;
   const order = orders(data);
   const hidden = data.pois.filter((p) => !showsAt(data, p, at));
   const visible = data.pois.filter((p) => showsAt(data, p, at));
-  // The only mission a LockedRow may name is its unlock title.
-  const json = JSON.stringify({
-    ...view,
-    sections: view.sections.map((s) => ({ ...s, locked: null })),
-  });
   // Text the gates allow, from the data and not read back from the view:
   // hidden text that repeats an allowed name is no leak.
   const shownText = [
@@ -331,6 +371,7 @@ function leaksIn(
     "Weapons",
     "Vehicle mods",
     "Other",
+    ...allowed,
   ].filter((t) => t !== "");
   const hiddenIds = new Set(hidden.map((p) => p.id));
   const leaks: string[] = [];
@@ -352,6 +393,22 @@ function leaksIn(
     if (json.includes(`"${m.slug}"`)) leaks.push(`mission ${m.slug}`);
   }
   return leaks;
+}
+
+function leaksIn(
+  data: CuratedData,
+  mission: string,
+  view: PlacesView,
+): string[] {
+  // The only mission a LockedRow may name is its unlock title.
+  return leaksInJson(
+    data,
+    mission,
+    JSON.stringify({
+      ...view,
+      sections: view.sections.map((s) => ({ ...s, locked: null })),
+    }),
+  );
 }
 
 describe("placesView properties", { timeout: 120_000 }, () => {
@@ -605,40 +662,378 @@ describe("placesView properties", { timeout: 120_000 }, () => {
     (_name, data) => {
       for (const mission of data.missions) {
         for (const [regime, visits] of regimes(data)) {
-          const hiddenIds = new Set(
-            data.pois
-              .filter((p) => !showsAt(data, p, mission.order))
-              .map((p) => p.id),
-          );
-          const redacted: CuratedData = {
-            ...data,
-            pois: data.pois.map((p, i) =>
-              hiddenIds.has(p.id)
-                ? {
-                    id: `redacted-${i}`,
-                    name: `Redacted ${i}`,
-                    kind: p.kind,
-                    area: p.area,
-                    visible_after_mission: p.visible_after_mission,
-                    sources: p.sources,
-                  }
-                : p,
-            ),
-          };
-          // a hidden POI's mark, and its stand-in's, is the opposite of the original's
-          const flipped = new Set(visits);
-          for (const [i, p] of data.pois.entries()) {
-            if (!hiddenIds.has(p.id)) continue;
-            const on = !visits.has(p.id);
-            for (const id of [p.id, `redacted-${i}`]) {
-              if (on) flipped.add(id);
-              else flipped.delete(id);
-            }
-          }
+          const { redacted, flipped } = redactHidden(data, mission, visits);
           expect(
             placesView(redacted, mission.slug, flipped),
             `${mission.slug} ${regime}`,
           ).toEqual(placesView(data, mission.slug, visits));
+        }
+      }
+    },
+  );
+});
+
+/**
+ * `fixture` with a county-parented district "t1" (Town T, m1) and a landmark
+ * "cp1" on the county c1 and a shop "tp1" in the town, for the county scope.
+ */
+function withTown(): CuratedData {
+  const data = structuredClone(fixture);
+  data.areas.push({
+    ...data.areas.find((a) => a.slug === "d1")!,
+    slug: "t1",
+    name: "Town T",
+    parent: "c1",
+    visible_after_mission: "m1",
+  });
+  const base = data.pois.find((p) => p.id === "sh1")!;
+  data.pois.push(
+    {
+      ...data.pois.find((p) => p.id === "lm1")!,
+      id: "cp1",
+      name: "Place cp1",
+      area: "c1",
+    },
+    { ...base, id: "tp1", name: "Place tp1", area: "t1" },
+  );
+  return data;
+}
+
+const ids = (view: AreaPlacesView | null) => view?.rows.map((r) => r.id);
+
+describe("areaPlacesView", () => {
+  it.each([
+    {
+      name: "a region holds its own and its districts' POIs",
+      area: "r2",
+      mission: "m7",
+      rows: ["p2", "sh2", "sv1", "ee1", "vp1"],
+    },
+    {
+      name: "a region without districts holds only its own",
+      area: "r1",
+      mission: "m7",
+      rows: ["p1", "sh1", "sf1", "ac1", "lm1"],
+    },
+    {
+      name: "a district holds only itself",
+      area: "d1",
+      mission: "m7",
+      rows: ["vp1"],
+    },
+  ])("scopes to the sheet's placed set: $name", ({ area, mission, rows }) => {
+    expect(ids(areaPlacesView(fixture, mission, area, none))).toEqual(rows);
+  });
+
+  it("scopes a county to itself and its county-parented districts, never its regions", () => {
+    const view = areaPlacesView(withTown(), "m7", "c1", none);
+    expect(ids(view)).toEqual(["tp1", "cp1"]);
+  });
+
+  it("leaves out POIs not yet visible, and the section while none is", () => {
+    expect(ids(areaPlacesView(fixture, "m1", "r1", none))).toEqual([
+      "p1",
+      "sh1",
+      "lm1",
+    ]);
+    // r2 is hidden at m1, and d1 at m5: nothing to show, nothing to say
+    expect(areaPlacesView(fixture, "m1", "r2", none)).toBeNull();
+    expect(areaPlacesView(fixture, "m5", "d1", none)).toBeNull();
+    // d1 is reached at m6 with vp1 in it
+    expect(ids(areaPlacesView(fixture, "m6", "d1", none))).toEqual(["vp1"]);
+  });
+
+  it("is null for an unknown area and for data with no POIs", () => {
+    expect(areaPlacesView(fixture, "m7", "nope", none)).toBeNull();
+    const bare = { ...fixture, pois: [] };
+    expect(areaPlacesView(bare, "m7", "r1", none)).toBeNull();
+  });
+
+  it("orders service kinds first, then discovery kinds, each in file order", () => {
+    const data = withTown();
+    // a second landmark in r1, after the viewpoint-free kinds, to see file order
+    data.pois.push({
+      ...data.pois.find((p) => p.id === "lm1")!,
+      id: "lm2",
+      name: "Place lm2",
+    });
+    expect(
+      areaPlacesView(data, "m7", "r1", none)?.rows.map((r) => r.kind),
+    ).toEqual([
+      "training",
+      "shop",
+      "safehouse",
+      "activity",
+      "landmark",
+      "landmark",
+    ]);
+    expect(ids(areaPlacesView(data, "m7", "r1", none))).toEqual([
+      "p1",
+      "sh1",
+      "sf1",
+      "ac1",
+      "lm1",
+      "lm2",
+    ]);
+    expect(
+      areaPlacesView(fixture, "m7", "r2", none)?.rows.map((r) => r.kind),
+    ).toEqual(["training", "shop", "service", "easter-egg", "viewpoint"]);
+  });
+
+  it.each([
+    { id: "p2", detail: "Training · Strength, Cardio · $200" },
+    { id: "p1", detail: "Training · Strength · $100" },
+    { id: "sh1", detail: "Shop · Clothing" },
+    { id: "sh2", detail: "Shop · Weapons · $50" },
+    { id: "sf1", detail: "Safehouse" },
+    { id: "sv1", detail: "Service" },
+    { id: "ac1", detail: "Activity" },
+    // a discovery row's detail is its kind alone: no description on the sheet
+    { id: "lm1", detail: "Landmark" },
+    { id: "vp1", detail: "Viewpoint" },
+  ])("reads $id's detail as '$detail'", ({ id, detail }) => {
+    const rows = ["r1", "r2"].flatMap(
+      (a) => areaPlacesView(fixture, "m7", a, none)?.rows ?? [],
+    );
+    const row = rows.find((r) => r.id === id)!;
+    expect(row.detail).toBe(detail);
+    if (row.kind === "landmark" || row.kind === "viewpoint") {
+      expect(row).not.toHaveProperty("description");
+    }
+  });
+
+  it("hides the area tag of the sheet's own area and keeps a district's", () => {
+    const rows = areaPlacesView(fixture, "m7", "r2", none)!.rows;
+    expect(rows.filter((r) => r.id !== "vp1").map((r) => r.area)).toEqual([
+      undefined,
+      undefined,
+      undefined,
+      undefined,
+    ]);
+    expect(rows.find((r) => r.id === "vp1")!.area).toEqual({
+      slug: "d1",
+      name: "District One",
+    });
+    // on the district's own sheet its tag goes too
+    expect(areaPlacesView(fixture, "m7", "d1", none)!.rows[0].area).toBe(
+      undefined,
+    );
+    // a town's POI keeps its tag on the county sheet, the county's own has none
+    const county = areaPlacesView(withTown(), "m7", "c1", none)!.rows;
+    expect(county.map((r) => r.area?.name)).toEqual(["Town T", undefined]);
+  });
+
+  it("counts found discovery POIs over all visible POIs, ignoring marks on hidden, service and orphan ids", () => {
+    // r2 at m6: p2 sh2 sv1 vp1 are visible, ee1 (m7) is not
+    const marks = new Set(["ee1", "sh2", "sv1", "lm1", "orphan"]);
+    expect(areaPlacesView(fixture, "m6", "r2", marks)).toMatchObject({
+      found: 0,
+      total: 4,
+    });
+    expect(
+      areaPlacesView(fixture, "m6", "r2", new Set([...marks, "vp1"])),
+    ).toMatchObject({ found: 1, total: 4 });
+    // at m7 the egg shows and counts
+    expect(areaPlacesView(fixture, "m7", "r2", marks)).toMatchObject({
+      found: 1,
+      total: 5,
+    });
+  });
+
+  it("gives discovery rows a found state and service rows none", () => {
+    const rows = areaPlacesView(fixture, "m7", "r2", new Set(["vp1"]))!.rows;
+    for (const row of rows) {
+      const discovery = (DISCOVERY_KINDS as readonly string[]).includes(
+        row.kind,
+      );
+      expect("found" in row, row.id).toBe(discovery);
+    }
+    expect(rows.find((r) => r.id === "vp1")).toMatchObject({
+      found: true,
+      accessibleName: "Place vp1",
+    });
+  });
+
+  it.each([
+    {
+      name: "an unfound egg in safe mode",
+      visits: none,
+      mode: "safe" as const,
+      expected: {
+        found: false,
+        spoilered: true,
+        accessibleName: "Easter egg",
+        // the spoiler bar's contents
+        name: "Place ee1",
+        description: "A hidden tune plays here.",
+        detail: "Easter egg",
+      },
+    },
+    {
+      name: "a found egg",
+      visits: new Set(["ee1"]),
+      mode: "safe" as const,
+      expected: {
+        found: true,
+        spoilered: false,
+        accessibleName: "Place ee1",
+        name: "Place ee1",
+        detail: "Easter egg",
+      },
+    },
+    {
+      name: "an unfound egg in open mode",
+      visits: none,
+      mode: "open" as const,
+      expected: {
+        found: false,
+        spoilered: false,
+        accessibleName: "Place ee1",
+        name: "Place ee1",
+        detail: "Easter egg",
+      },
+    },
+  ])("handles $name", ({ visits, mode, expected }) => {
+    const row = areaPlacesView(fixture, "m7", "r2", visits, mode)!.rows.find(
+      (r) => r.id === "ee1",
+    )!;
+    expect(row).toMatchObject(expected);
+    // only the spoiler bar carries the description on the sheet
+    expect("description" in row).toBe(expected.spoilered);
+  });
+
+  it("keeps a closed POI's row and drops its chips", () => {
+    // ac1 shows from m2 and is lost at m4
+    const chips = (mission: string) =>
+      areaPlacesView(fixture, mission, "r1", none)!.rows.find(
+        (r) => r.id === "ac1",
+      )!.chips;
+    expect(chips("m2")).toEqual([
+      { variant: "soon-lost", text: "Soon lost" },
+      { variant: "countdown", text: "Closes in 2 missions" },
+    ]);
+    expect(chips("m4")).toEqual([]);
+    expect(chips("m7")).toEqual([]);
+  });
+});
+
+const KIND_LABELS = [
+  "Training",
+  "Shop",
+  "Safehouse",
+  "Service",
+  "Activity",
+  "Landmark",
+  "Easter egg",
+  "Viewpoint",
+];
+
+describe("areaPlacesView properties", { timeout: 120_000 }, () => {
+  /** The POIs a sheet may show at `at`, written against the area tree directly. */
+  function expectedIds(data: CuratedData, area: string, at: number): string[] {
+    const own = data.areas.find((a) => a.slug === area)!;
+    const scope = new Set([
+      area,
+      ...(own.kind === "district"
+        ? []
+        : data.areas
+            .filter((a) => a.kind === "district" && a.parent === area)
+            .map((a) => a.slug)),
+    ]);
+    const visible = data.pois.filter(
+      (p) => scope.has(p.area) && showsAt(data, p, at),
+    );
+    // service kinds before discovery kinds, then PLACES_KIND_ORDER; sort is stable
+    const rank = (p: Poi) =>
+      (isDiscovery(p) ? 100 : 0) + PLACES_KIND_ORDER.indexOf(p.kind);
+    return visible.sort((a, b) => rank(a) - rank(b)).map((p) => p.id);
+  }
+
+  it.each(datasets)(
+    "shows exactly the visible POIs of the sheet's scope, with its counts, for every area at every mission (%s)",
+    (_name, data) => {
+      for (const mission of data.missions) {
+        for (const [regime, visits] of regimes(data)) {
+          for (const area of data.areas) {
+            const where = `${mission.slug} ${regime} ${area.slug}`;
+            const view = areaPlacesView(data, mission.slug, area.slug, visits);
+            const want = expectedIds(data, area.slug, mission.order);
+            expect(ids(view) ?? [], where).toEqual(want);
+            expect(view === null, where).toBe(want.length === 0);
+            if (view === null) continue;
+            expect(view.total, where).toBe(want.length);
+            expect(view.found, where).toBe(
+              want.filter(
+                (id) =>
+                  isDiscovery(data.pois.find((p) => p.id === id)!) &&
+                  visits.has(id),
+              ).length,
+            );
+            for (const row of view.rows) {
+              const poi = data.pois.find((p) => p.id === row.id)!;
+              expect(row.found === true, `${where} ${row.id}`).toBe(
+                isDiscovery(poi) && visits.has(poi.id),
+              );
+              expect(row.area?.slug === area.slug, where).toBe(false);
+            }
+          }
+        }
+      }
+    },
+  );
+
+  it.each(datasets)(
+    "names no hidden POI, hidden area or later mission, with a mark on every POI, every area at every mission (%s)",
+    (_name, data) => {
+      const every = regimes(data)[1][1];
+      for (const mission of data.missions) {
+        for (const area of data.areas) {
+          const view = areaPlacesView(data, mission.slug, area.slug, every);
+          expect(
+            leaksInJson(data, mission.slug, JSON.stringify(view), KIND_LABELS),
+            `${mission.slug} ${area.slug}`,
+          ).toEqual([]);
+        }
+      }
+    },
+  );
+
+  // Canary: the leak check must fail on a view with hidden text in it, or the
+  // test above is vacuous.
+  it.each(datasets)(
+    "the leak check catches a hidden POI's name, id or later mission put into a sheet view (%s)",
+    (_name, data) => {
+      const first = data.missions[0];
+      const hidden = data.pois.find((p) => !showsAt(data, p, first.order))!;
+      const later = data.missions.find((m) => m.order > first.order)!;
+      const view = {
+        found: 0,
+        total: 0,
+        rows: [] as AreaPlacesView["rows"],
+      };
+      const check = (v: unknown) =>
+        leaksInJson(data, first.slug, JSON.stringify(v), KIND_LABELS);
+      expect(check(view)).toEqual([]);
+      for (const injected of [hidden.name, hidden.id, later.title]) {
+        expect(
+          check({ ...view, rows: [{ name: injected }] }),
+          injected,
+        ).not.toEqual([]);
+      }
+    },
+  );
+
+  it.each(datasets)(
+    "gives the same view when every hidden POI is replaced and its mark flipped, every area at every mission (%s)",
+    (_name, data) => {
+      for (const mission of data.missions) {
+        const [, visits] = regimes(data)[2];
+        const { redacted, flipped } = redactHidden(data, mission, visits);
+        for (const area of data.areas) {
+          expect(
+            areaPlacesView(redacted, mission.slug, area.slug, flipped),
+            `${mission.slug} ${area.slug}`,
+          ).toEqual(areaPlacesView(data, mission.slug, area.slug, visits));
         }
       }
     },
