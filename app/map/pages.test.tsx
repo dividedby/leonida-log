@@ -1,8 +1,9 @@
+import { parse } from "node-html-parser";
 import { renderToStaticMarkup } from "react-dom/server";
 import { beforeEach, describe, expect, it, vi } from "vitest";
 import type { CuratedData } from "@/lib/curated";
 import { loadCurated } from "@/lib/curated-load";
-import { isAreaVisible, nextGate } from "@/lib/gates";
+import { isAreaVisible, isPoiVisible, nextGate } from "@/lib/gates";
 import { thrownDigest } from "@/lib/test-fixtures/next";
 import { placedData } from "@/lib/test-fixtures/placed";
 import { treeData } from "@/lib/test-fixtures/tree";
@@ -10,6 +11,8 @@ import { treeData } from "@/lib/test-fixtures/tree";
 const state = vi.hoisted(() => ({
   current: null as string | null,
   checked: new Set<string>(),
+  visits: new Set<string>(),
+  spoilerMode: "safe" as "safe" | "open",
   data: null as unknown as CuratedData,
 }));
 const placed = placedData();
@@ -23,11 +26,16 @@ vi.mock("@/app/actions", () => ({
   setItemChecked: vi.fn(),
   markMissionDone: vi.fn(),
 }));
+vi.mock("@/app/more/places/actions", () => ({ setPoiFound: vi.fn() }));
 vi.mock("@/lib/server/data", () => ({
   getCurated: () => state.data,
   getRepository: () => ({
-    getProgress: () => ({ currentMission: state.current }),
+    getProgress: () => ({
+      currentMission: state.current,
+      spoilerMode: state.spoilerMode,
+    }),
     checkedItemIds: () => state.checked,
+    poiVisits: () => state.visits,
   }),
 }));
 
@@ -43,6 +51,8 @@ const renderArea = async (slug: string) =>
 beforeEach(() => {
   state.current = "m1";
   state.checked = new Set();
+  state.visits = new Set();
+  state.spoilerMode = "safe";
   state.data = placed;
 });
 
@@ -287,6 +297,162 @@ describe("/map/[area] on the tree fixture", () => {
   });
 });
 
+/** The markup of the sheet's Places section, or "" without one. */
+const placesSection = (markup: string) => {
+  const start = markup.indexOf('aria-label="Places"');
+  return start === -1
+    ? ""
+    : markup.slice(start, markup.indexOf("</section>", start));
+};
+
+describe("/map/[area] Places section", () => {
+  const at = (markup: string, text: string) => {
+    const index = markup.indexOf(text);
+    expect(index, text).toBeGreaterThan(-1);
+    return index;
+  };
+
+  it("lists the sheet's POIs after its checklist rows, headed by found over all visible", async () => {
+    state.current = "m7";
+    state.visits = new Set(["vp1", "sh2", "orphan"]);
+    const markup = await renderArea("r2");
+    const places = placesSection(markup);
+    expect(places).toContain("Places");
+    expect(parse(places).querySelector("h2 + span")?.text ?? "").toBe("1/5");
+    expect(at(markup, "Item e")).toBeLessThan(
+      at(markup, 'aria-label="Places"'),
+    );
+    // service kinds first, then discovery kinds, each in file order
+    const order = [
+      "Place p2",
+      "Place sh2",
+      "Place sv1",
+      "Tap to reveal",
+      "Place vp1",
+    ].map((text) => at(places, text));
+    expect(order).toEqual([...order].sort((a, b) => a - b));
+  });
+
+  it("reads each row's kind first and then its detail", async () => {
+    state.current = "m7";
+    const text = parse(placesSection(await renderArea("r2"))).text;
+    for (const line of [
+      "Training · Strength, Cardio · $200",
+      "Shop · Weapons · $50",
+      "Service",
+      "Viewpoint",
+    ]) {
+      expect(text, line).toContain(line);
+    }
+  });
+
+  it("tags a district's POI on its region's sheet and no POI of the sheet's own area", async () => {
+    state.current = "m7";
+    const places = parse(placesSection(await renderArea("r2")));
+    expect(places.text).toContain("District One");
+    expect(places.text).not.toContain("Region Two");
+    // on the district's own sheet its tag goes too
+    expect(placesSection(await renderArea("d1"))).not.toContain("District One");
+  });
+
+  it("closes an unfound egg's bar, names its checkbox Easter egg and opens it to the name", async () => {
+    state.current = "m7";
+    const root = parse(await renderArea("r2"));
+    const form = root
+      .querySelectorAll("form")
+      .find((f) => f.querySelector("details"));
+    expect(form?.querySelector("details")?.hasAttribute("open")).toBe(false);
+    expect(form?.querySelector("summary")?.text).toContain("Tap to reveal");
+    expect(
+      form?.querySelector('input[type="checkbox"]')?.getAttribute("aria-label"),
+    ).toBe("Easter egg");
+    expect(form?.querySelector("details")?.text).toContain("Place ee1");
+    expect(form?.querySelector("summary")?.text).not.toContain("Place ee1");
+  });
+
+  it("shows a found egg by name with no bar", async () => {
+    state.current = "m7";
+    state.visits = new Set(["ee1"]);
+    const places = placesSection(await renderArea("r2"));
+    expect(places).not.toContain("<details");
+    expect(places).toContain("Place ee1");
+    expect(places).toContain("Easter egg");
+  });
+
+  it("posts the POI's id and the target state from the found checkbox", async () => {
+    state.current = "m7";
+    state.visits = new Set(["vp1"]);
+    const forms = parse(placesSection(await renderArea("r2"))).querySelectorAll(
+      "form",
+    );
+    // discovery rows only: the egg and the viewpoint
+    expect(forms).toHaveLength(2);
+    const fields = (id: string) => {
+      const form = forms.find(
+        (f) =>
+          f.querySelector('input[name="id"]')?.getAttribute("value") === id,
+      )!;
+      return [
+        form.querySelector('input[name="id"]')?.getAttribute("value"),
+        form.querySelector('input[name="checked"]')?.getAttribute("value"),
+        form.querySelector('input[type="checkbox"]')?.hasAttribute("checked"),
+      ];
+    };
+    // a found POI posts false next, an unfound one true
+    expect(fields("vp1")).toEqual(["vp1", "false", true]);
+    expect(fields("ee1")).toEqual(["ee1", "true", false]);
+  });
+
+  it("puts a county's Places before its Towns", async () => {
+    const data = structuredClone(tree);
+    const lm = data.pois.find((p) => p.id === "lm1")!;
+    data.pois.push(
+      { ...lm, id: "cp1", name: "Place cp1", area: "c1" },
+      { ...lm, id: "tp1", name: "Place tp1", area: "d3" },
+    );
+    state.data = data;
+    state.current = "m3";
+    const markup = await renderArea("c1");
+    expect(at(markup, "Item f")).toBeLessThan(
+      at(markup, 'aria-label="Places"'),
+    );
+    expect(at(markup, 'aria-label="Places"')).toBeLessThan(
+      at(markup, ">Towns<"),
+    );
+    // the town's POI keeps its tag on the county sheet, the county's own has none
+    const places = parse(placesSection(markup)).text;
+    expect(places).toContain("Place tp1");
+    expect(places).toContain("Town Three");
+    expect(places).not.toContain("County One");
+    // not in the regions: r1's POIs stay on r1's sheet
+    expect(places).not.toContain("Place lm1");
+  });
+
+  it("leaves the section out where no POI is visible", async () => {
+    state.data = tree;
+    state.current = "m3";
+    expect(await renderArea("c1")).not.toContain('aria-label="Places"');
+    state.data = placed;
+    state.current = "m6";
+    // d1 is reached with its viewpoint; r1 shows from m1
+    expect(await renderArea("d1")).toContain('aria-label="Places"');
+  });
+
+  it("changes neither the sheet's to-do count nor its region badges", async () => {
+    state.current = "m7";
+    const withPlaces = smalls(await renderArea("r2"));
+    state.data = { ...placed, pois: [] };
+    expect(smalls(await renderArea("r2"))).toEqual(withPlaces);
+  });
+
+  it("names no locked count, LockedRow or unlock text", async () => {
+    state.current = "m2";
+    const markup = await renderArea("r1");
+    expect(placesSection(markup)).not.toBe("");
+    expect(markup).not.toMatch(/unlock|locked|more unlock/i);
+  });
+});
+
 describe("/map/[area] draws the Vice City district map", () => {
   beforeEach(() => {
     state.data = real;
@@ -310,6 +476,34 @@ describe("/map/[area] draws the Vice City district map", () => {
   });
 });
 
+/**
+ * What no sheet may carry at `mission` about a POI the gates hide: its name,
+ * its description and its id as a form field. Text a visible POI or area also
+ * carries is no leak.
+ */
+function hiddenPoiTexts(curated: CuratedData, mission: string): string[] {
+  const hidden = curated.pois.filter((p) => !isPoiVisible(curated, p, mission));
+  const allowed = [
+    ...curated.pois
+      .filter((p) => isPoiVisible(curated, p, mission))
+      .flatMap((p) => [
+        p.name,
+        p.description ?? "",
+        p.fee ?? "",
+        ...(p.stats ?? []),
+      ]),
+    ...curated.areas
+      .filter((a) => isAreaVisible(curated, a, mission))
+      .map((a) => a.name),
+  ];
+  return hidden.flatMap((p) => [
+    ...[p.name, p.description ?? ""].filter(
+      (t) => t !== "" && !allowed.some((a) => a.includes(t)),
+    ),
+    `value="${p.id}"`,
+  ]);
+}
+
 describe("/map/[area] names nothing past the current mission", () => {
   it.each([
     ["the placed fixture", placed],
@@ -317,12 +511,15 @@ describe("/map/[area] names nothing past the current mission", () => {
     ["the real data", real],
   ])("on %s, at every mission", { timeout: 120_000 }, async (_, curated) => {
     state.data = curated;
+    // A mark on every POI, hidden and service ones too, and an orphan.
+    state.visits = new Set([...curated.pois.map((p) => p.id), "orphan-poi"]);
     const leaks: string[] = [];
     for (const mission of curated.missions) {
       state.current = mission.slug;
       const gate = nextGate(curated, mission.slug);
       // What no page may name is the same for every page at this mission.
       const banned = [
+        ...hiddenPoiTexts(curated, mission.slug),
         ...curated.areas
           .filter((hidden) => !isAreaVisible(curated, hidden, mission.slug))
           .flatMap((hidden) => [
@@ -350,6 +547,33 @@ describe("/map/[area] names nothing past the current mission", () => {
     }
     expect(leaks).toEqual([]);
   });
+
+  it.each([
+    ["the placed fixture", placed],
+    ["the tree fixture", tree],
+    ["the real data", real],
+  ])(
+    "has hidden POIs to leak on %s, and the check sees one",
+    async (_, curated) => {
+      // The sweep proves nothing if no POI is hidden where a sheet shows others.
+      const first = curated.missions[0].slug;
+      const last = curated.missions[curated.missions.length - 1].slug;
+      expect(hiddenPoiTexts(curated, first).length).toBeGreaterThan(0);
+      // Canary: a sheet at the last mission, held to the first mission's bans,
+      // must trip the check, or the sweep's check is blind.
+      state.data = curated;
+      state.current = last;
+      state.visits = new Set();
+      let tripped = false;
+      for (const area of curated.areas) {
+        const markup = await renderArea(area.slug);
+        tripped ||= hiddenPoiTexts(curated, first).some((t) =>
+          markup.includes(t),
+        );
+      }
+      expect(tripped).toBe(true);
+    },
+  );
 
   it("has hidden areas to leak on the tree fixture", () => {
     // The sweep proves nothing if every area is visible from the start.

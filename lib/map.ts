@@ -164,8 +164,8 @@ function shownChildren(
   );
 }
 
-/** The slugs whose rows the area's sheet holds. */
-function placedSet(data: CuratedData, area: Area): Set<string> {
+/** The slugs whose rows (and Places) the area's sheet holds. */
+export function placedSet(data: CuratedData, area: Area): Set<string> {
   if (area.kind === "district") return new Set([area.slug]);
   return new Set([
     area.slug,
