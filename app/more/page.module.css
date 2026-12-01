@@ -49,21 +49,6 @@
   font-weight: 600;
 }
 
-/* A section with no screen of its own yet: not a link, nothing to tap. */
-.row {
-  padding: 10px 12px;
-  border-radius: 14px;
-  background: var(--card);
-}
-
-.row .heading {
-  margin-bottom: 2px;
-}
-
-.row .muted {
-  margin: 0;
-}
-
 .theme {
   display: flex;
   flex-direction: column;
