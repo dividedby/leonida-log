@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
-import { Chip } from "@/components/Chip/Chip";
+import { chipNodes } from "@/components/Chip/Chip";
 import { PostcardHeader } from "@/components/PostcardHeader/PostcardHeader";
 import { TabBar } from "@/components/TabBar/TabBar";
 import { itemDetail } from "@/lib/checklist";
@@ -63,13 +63,7 @@ export default async function ItemDetail({
           </p>
         ) : null}
         {chips.length > 0 ? (
-          <div className={styles.chips}>
-            {chips.map((chip) => (
-              <Chip key={chip.variant} variant={chip.variant}>
-                {chip.text}
-              </Chip>
-            ))}
-          </div>
+          <div className={styles.chips}>{chipNodes(chips)}</div>
         ) : null}
         {detail.closes.state === "closed" ? (
           <p className={styles.closed}>No longer available.</p>

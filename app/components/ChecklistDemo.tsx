@@ -1,24 +1,20 @@
 "use client";
 
 import { useState } from "react";
-import type { ReactNode } from "react";
-import { ChecklistRow } from "@/components/ChecklistRow/ChecklistRow";
+import {
+  ChecklistRow,
+  type ChecklistRowProps,
+} from "@/components/ChecklistRow/ChecklistRow";
+
+// Omit applied to each member of the props union, so the spoiler/plain split survives.
+type DemoRow = ChecklistRowProps extends infer P
+  ? P extends unknown
+    ? Omit<P, "action" | "onToggle" | "disabled" | "href">
+    : never
+  : never;
 
 /** Showcase only: keeps toggled state locally so the rows stay toggled. */
-export function ChecklistDemo({
-  rows,
-}: {
-  rows: {
-    id: string;
-    label: string;
-    checked: boolean;
-    chips?: ReactNode;
-    tag?: string;
-    description?: string;
-    ariaLabel?: string;
-    spoiler?: ReactNode;
-  }[];
-}) {
+export function ChecklistDemo({ rows }: { rows: DemoRow[] }) {
   const [checked, setChecked] = useState(
     () => new Map(rows.map((row) => [row.id, row.checked])),
   );
@@ -26,15 +22,9 @@ export function ChecklistDemo({
     <>
       {rows.map((row) => (
         <ChecklistRow
+          {...row}
           key={row.id}
-          id={row.id}
-          label={row.label}
           checked={checked.get(row.id) ?? false}
-          chips={row.chips}
-          tag={row.tag}
-          description={row.description}
-          ariaLabel={row.ariaLabel}
-          spoiler={row.spoiler}
           onToggle={(id, next) =>
             setChecked((current) => new Map(current).set(id, next))
           }

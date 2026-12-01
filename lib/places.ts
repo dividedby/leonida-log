@@ -48,7 +48,7 @@ const SUBTYPE_LABELS: Record<ShopSubtype, string> = {
 };
 
 /** What an unfound easter egg is called to a screen reader until it is revealed or found. */
-const SPOILERED_NAME = "Easter egg";
+export const SPOILERED_NAME = "Easter egg";
 
 export interface PlaceRowView {
   id: string;

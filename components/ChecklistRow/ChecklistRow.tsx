@@ -5,6 +5,21 @@ import { useOptimistic, useRef, useTransition } from "react";
 import type { ChangeEvent, ReactNode } from "react";
 import styles from "./ChecklistRow.module.css";
 
+export type ChecklistRowProps = {
+  id: string;
+  label: string;
+  checked: boolean;
+  action?: (formData: FormData) => void | Promise<void>;
+  onToggle?: (id: string, next: boolean) => void;
+  chips?: ReactNode;
+  disabled?: boolean;
+  href?: string;
+  tag?: string;
+} & (
+  | { spoiler?: undefined; ariaLabel?: string; description?: string }
+  | { spoiler: ReactNode; ariaLabel: string; description?: never }
+);
+
 /**
  * A real checkbox in a label. Toggling calls `action` (in a transition, not
  * through the form's own submit) with FormData holding `id` and `checked`
@@ -25,7 +40,8 @@ import styles from "./ChecklistRow.module.css";
  * title's place: it can't sit inside the label (a `<details>` there would
  * toggle the box), so the label holds only the box, named by `ariaLabel`, and
  * the spoiler, the tag and the chips sit beside it; `label` is then not
- * rendered, and `description` belongs in the spoiler.
+ * rendered, and `description` belongs in the spoiler. The types enforce this:
+ * `spoiler` requires `ariaLabel` and forbids `description`.
  */
 export function ChecklistRow({
   id,
@@ -40,20 +56,7 @@ export function ChecklistRow({
   description,
   ariaLabel,
   spoiler,
-}: {
-  id: string;
-  label: string;
-  checked: boolean;
-  action?: (formData: FormData) => void | Promise<void>;
-  onToggle?: (id: string, next: boolean) => void;
-  chips?: ReactNode;
-  disabled?: boolean;
-  href?: string;
-  tag?: string;
-  description?: string;
-  ariaLabel?: string;
-  spoiler?: ReactNode;
-}) {
+}: ChecklistRowProps) {
   const [optimistic, setOptimistic] = useOptimistic(
     checked,
     (_current, next: boolean) => next,
