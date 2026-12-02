@@ -22,23 +22,19 @@
 # corrupt file is read as 0. The script always exits 0 so the unit never fails (no OnFailure= storm). Problems go
 # to stderr (the journal).
 #
-# STATE_DIR, SYSTEMCTL, CURL, ENV_FILE, HEALTH_URL and ALERT_AT exist so tests can point the script at stubs.
+# STATE_DIR, SYSTEMCTL, CURL and ENV_FILE exist so tests can point the script at stubs.
 set -euo pipefail
 
 STATE_DIR=${STATE_DIR:-/var/lib/leonida-log-deploy}
 SYSTEMCTL=${SYSTEMCTL:-systemctl}
 CURL=${CURL:-curl}
 ENV_FILE=${ENV_FILE:-/etc/leonida-log/compose.env}
-ALERT_AT=${ALERT_AT:-3}
+ALERT_AT=3
 UNIT=leonida-log-health.service
 COUNT_FILE=$STATE_DIR/health-failures
 
 # Same lookup as leonida-log-apply.sh; a bad value falls back to the default rather than ending the check.
 health_url() {
-  [[ -z ${HEALTH_URL:-} ]] || {
-    echo "$HEALTH_URL"
-    return 0
-  }
   local port
   port=$(sed -n 's/^LEONIDA_PORT=//p' "$ENV_FILE" 2>/dev/null | tail -n1 || true)
   port=${port//[\"\']/}
