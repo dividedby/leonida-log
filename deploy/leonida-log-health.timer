@@ -1,0 +1,13 @@
+# Starts leonida-log-health.service 5 minutes after boot (the app and docker need a moment) and then every 2
+# minutes after the previous run started, so a 3-failure outage is noticed in about 6 minutes. No random delay:
+# one local request is cheap and the point is a steady cadence. Installed and enabled by deploy/install-host.sh.
+[Unit]
+Description=Leonida Log health check every 2 minutes
+
+[Timer]
+OnBootSec=5min
+OnUnitActiveSec=2min
+AccuracySec=15s
+
+[Install]
+WantedBy=timers.target

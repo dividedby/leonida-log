@@ -23,6 +23,8 @@ The privileged host files (everything in this folder except the tests and `image
 | `leonida-log-feed-result.sh`               | `/usr/local/sbin/leonida-log-feed-result` | root, from the feed unit's `ExecStopPost=` |
 | `leonida-log-scrape.service`, `.timer`     | `/etc/systemd/system/`                    | root (systemd)                             |
 | `leonida-log-feed.service`, `.timer`       | `/etc/systemd/system/`                    | root (systemd)                             |
+| `leonida-log-health.sh`                    | `/usr/local/sbin/leonida-log-health`      | root, from the health unit                 |
+| `leonida-log-health.service`, `.timer`     | `/etc/systemd/system/`                    | root (systemd)                             |
 | `../compose.yaml`                          | `/etc/leonida-log/compose.yaml`           | read by docker compose as root             |
 | `install-host.sh`                          | not installed: run once from `/root`      | root, by the owner                         |
 | `image-smoke.sh`, `deploy-scripts.test.ts` | not installed: CI and `pnpm test`         |                                            |
@@ -33,7 +35,7 @@ Settings in `/etc/leonida-log/compose.env` (root-owned, no secrets, created once
 
 - Linux with systemd, Docker Engine and the compose plugin, `sqlite3`, `flock`, `curl` and `git`. `install-host.sh` installs none of them and stops if one is missing. Check the compose plugin and that Docker starts at boot before the first install.
 - A free port 5100 (`ss -ltn`), enough memory next to the other services (the app is capped at 384 MB, a scrape run at 256 MB) and disk for the images.
-- The infra repo's `host-alert@.service` template, so scrape failures and the feed poll's second-failure alert reach Discord. The installer warns when it is missing.
+- The infra repo's `host-alert@.service` template, so scrape failures, the feed poll's second-failure alert and the health check's alert reach Discord. The installer warns when it is missing.
 - A Cloudflare tunnel and Access app for gta.dvdby.cc (below).
 
 ## Automatic deploys
@@ -63,7 +65,7 @@ The root scripts are run by the owner by hand: agent sessions cannot run privile
 
 1. On your computer, make a key with no passphrase: `ssh-keygen -t ed25519 -N '' -C leonida-log-ci -f <path>`.
 2. Merge the pull request that adds this folder. Its push runs `image` successfully and `deploy` fails at the secrets check until step 6 is done; re-run it then. After the first push, set the `leonida-log` package public (GitHub, Packages, Package settings) so the host can pull without a token.
-3. In your own checkout of the merged `main`, read `deploy/install-host.sh`, the four `deploy/leonida-log-*.sh` scripts, the four scrape and feed units and `compose.yaml`, then copy them to the host: `scp deploy/install-host.sh deploy/leonida-log-deploy.sh deploy/leonida-log-apply.sh deploy/leonida-log-scrape.sh deploy/leonida-log-feed-result.sh deploy/leonida-log-scrape.service deploy/leonida-log-scrape.timer deploy/leonida-log-feed.service deploy/leonida-log-feed.timer compose.yaml root@<host>:/root/`.
+3. In your own checkout of the merged `main`, read `deploy/install-host.sh`, the five `deploy/leonida-log-*.sh` scripts, the six scrape, feed and health units and `compose.yaml`, then copy them to the host: `scp deploy/install-host.sh deploy/leonida-log-deploy.sh deploy/leonida-log-apply.sh deploy/leonida-log-scrape.sh deploy/leonida-log-feed-result.sh deploy/leonida-log-health.sh deploy/leonida-log-scrape.service deploy/leonida-log-scrape.timer deploy/leonida-log-feed.service deploy/leonida-log-feed.timer deploy/leonida-log-health.service deploy/leonida-log-health.timer compose.yaml root@<host>:/root/`.
 4. Keep a second root SSH session open. As root: `bash /root/install-host.sh '<the .pub line>'`. It creates the `leonida-log` user (not in the docker group; it stops if it is), the folders and the clone of the public repo (HTTPS, no deploy key), installs the files, the sudoers rule (checked with `visudo`), the restricted key and an sshd drop-in for that user only. It runs `sshd -t` and checks root's authorized-keys setting does not point at the new file before reloading sshd, and restores the previous drop-in if either fails. It prints the sha256 of each file it installs; compare them with `shasum -a 256` on your computer.
 5. From your computer, check: `ssh -i <path> -o IdentitiesOnly=yes leonida-log@<host> 0000000000000000000000000000000000000000` prints a refusal; the same with `id` as the command does not run `id`; a fresh root login still works.
 6. Create the GitHub environment `production` (deployment branches: `main` only, no required reviewers) and add these environment secrets: `VPS_SSH_KEY` (the private key file's contents), `VPS_USER` (`leonida-log`), `VPS_HOST` (the host's name or address), `VPS_SSH_KNOWN_HOSTS` (the output of `ssh-keyscan <host>`, with the fingerprint cross-checked on the host).
@@ -79,7 +81,7 @@ Done with the owner's `onboard-app.sh` (the tunnel, its connector service, the i
 - Add `gta.dvdby.cc` to the shared "dockyard security headers" rule (four headers) and to the rate-limit rule's host list.
 - From outside, signed out, `/` and `/api/health` must answer 302 to Access, the four headers must be present and HTTP must redirect to HTTPS. Only then sign in on the phone.
 
-The app has no login of its own in v1 (ADR 0005). Verifying the Access token in the app, as the marketplace app does, and an alerting health timer are follow-ups.
+The app has no login of its own in v1 (ADR 0005). Verifying the Access token in the app, as the marketplace app does, is a follow-up.
 
 ## Service worker
 
@@ -110,6 +112,21 @@ KeenGamer's article pages sit behind a Cloudflare challenge that the scrapers ne
 - **Alert on the second failure in a row.** The unit has no `OnFailure=`: one failed poll (a 5xx, a timeout) is routine and would page up to six times a day. Its `ExecStopPost=-/usr/local/sbin/leonida-log-feed-result` runs after every poll with systemd's `$SERVICE_RESULT`, `$EXIT_CODE` and `$EXIT_STATUS` and keeps a count in `/var/lib/leonida-log-deploy/feed-failures` (the root-owned state folder, not the data folder the scraper container mounts). A failure (non-zero exit other than 75, a timeout, a signal) adds one; on exactly the second in a row it starts `host-alert@attention:leonida-log-feed.service.service` (the same instance form the weekly unit's `OnFailure=` produces) once, and stays quiet at 3, 4, ... until a successful poll resets the count to 0. Two polls in a row is where articles start to drop out of the feed. **Exit 75 leaves the count alone**: `SuccessExitStatus=75` makes systemd report it as `SERVICE_RESULT=success`, so the hook tells it apart by `EXIT_STATUS=75`; the poll never ran, which says nothing about the feed, so it neither counts as a failure nor resets one. The hook always exits 0, so it cannot change the unit's own result, and the `-` keeps a missing script from failing the unit (the alert is then silently absent: `leonida-log-apply` warns when the installed script lags the clone). Check polls with `systemctl list-timers leonida-log-feed.timer`, `systemctl status leonida-log-feed.service` and `journalctl -u leonida-log-feed`; `cat /var/lib/leonida-log-deploy/feed-failures` shows the current count (absent means 0). A feed that stays unreadable also fails the weekly scrape's KeenGamer listing, which exits 2 and alerts.
 - **Gaps.** A feed that grows past 20 items in under 4 hours (a news burst) drops the oldest items before the next poll; they are not recovered.
 - **Install.** `install-host.sh` installs and enables the timer in the same run as everything else (it needs an image that has `--feed-only`, so run it after the deploy that ships it). The alert hook is a root-installed file like the rest: after pulling a change that adds or edits `leonida-log-feed-result.sh` or the feed unit, copy those files to `/root/` and rerun `bash /root/install-host.sh` (see the end of One-time setup); until then the feed unit has no alert. To check it: `systemctl start leonida-log-feed.service`, then `journalctl -u leonida-log-feed -n 20`.
+
+## Health timer
+
+`leonida-log-health.timer` starts `leonida-log-health.service` 5 minutes after boot and then every 2 minutes (`OnBootSec=5min`, `OnUnitActiveSec=2min`, no random delay). The unit runs `leonida-log-health`, which does one `curl -fsS --max-time 10` of `http://127.0.0.1:<LEONIDA_PORT>/api/health` (the port from `/etc/leonida-log/compose.env`, default 5100). Anything but a 2xx fails the check, including the route's own 503; the body is not read. The unit has no `Requires=docker.service`, so a stopped docker counts as an outage. The installer enables the timer in the same run as everything else; it only reads.
+
+- **Alert on the third failure in a row.** Each failed check adds one to the count in `/var/lib/leonida-log-deploy/health-failures` (root-owned state folder; absent means 0). On exactly the third (about 6 minutes down) it starts `host-alert@attention:leonida-log-health.service.service` once (the same instance form the feed poll uses), and stays quiet at 4, 5, ... until a successful check resets the count, so the next outage alerts again. The count survives a reboot, so an outage that spans one is still a single alert.
+- **Deploy lock.** A failed check does not count while a deploy or the weekly scrape holds `apply.lock`: no increment, no reset, no alert. The script only tries the lock (`flock -n`) and lets it go at once; it never waits. A successful check resets the count whether or not the lock is held.
+- **Recovery** is written to the journal only (`recovered after N failed checks`).
+- **The unit never fails.** The script always exits 0, so there is no `OnFailure=` loop; problems go to stderr (the journal).
+- **Known limits.**
+  - Scrape-lock blind spot: the weekly scrape holds the lock for up to 45 minutes (Monday, 06:15 America/Chicago plus up to 10 minutes of delay), and a crash in that window is not counted until the lock is free.
+  - Open question: no recovery note goes to Discord. The `host-alert@` template lives in the infra repo, and its message format is unknown here and would likely read as another failure. Whether to add one is undecided.
+  - The alert instance name ends in `.service.service`, as the feed poll's does; confirm it renders in Discord the first time it fires.
+- **Install.** The script and units are root-installed files like the rest: after pulling a change to them, copy them to `/root/` and rerun `bash /root/install-host.sh` (see the end of One-time setup); until then `leonida-log-apply` warns that the installed copy lags the clone and there is no alert.
+- **Checks.** `systemctl list-timers leonida-log-health.timer`, `systemctl start leonida-log-health.service` then `journalctl -u leonida-log-health -n 5`, and `cat /var/lib/leonida-log-deploy/health-failures` for the current count. To test the alert, stop the app (`docker compose -f /etc/leonida-log/compose.yaml --env-file /etc/leonida-log/compose.env stop app`) for about 7 minutes, expect one #attention alert, then start it again or redeploy.
 
 ## Backups
 

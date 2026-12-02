@@ -1,0 +1,17 @@
+# Health check for Leonida Log: runs /usr/local/sbin/leonida-log-health, which fetches the app's /api/health once
+# (10 s limit) and counts consecutive failures. leonida-log-health.timer starts it every 2 minutes. The 3rd failure
+# in a row starts one host-alert@ alert, and a success resets the count; a failure while a deploy or the weekly
+# scrape holds the deploy lock is not counted (see the script's header).
+#
+# No Requires=docker.service: a stopped docker is itself an outage this check should see. The script always exits
+# 0, so the unit never fails and there is no OnFailure=. TimeoutStartSec is a backstop over the 10 s curl limit.
+# See checks with `journalctl -u leonida-log-health`.
+# Installed as it is by deploy/install-host.sh; nothing in it is per-host.
+[Unit]
+Description=Leonida Log health check
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/leonida-log-health
+TimeoutStartSec=30s
+Nice=10
