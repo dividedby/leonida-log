@@ -7,8 +7,9 @@
 #
 # Run it from a copy that does NOT live in the service user's clone (the `leonida-log` user can rewrite
 # /srv/leonida-log, and this script runs as root): copy deploy/install-host.sh, deploy/leonida-log-deploy.sh,
-# deploy/leonida-log-apply.sh, deploy/leonida-log-scrape.sh, deploy/leonida-log-feed-result.sh,
-# deploy/leonida-log-scrape.service, deploy/leonida-log-scrape.timer, deploy/leonida-log-feed.service, deploy/leonida-log-feed.timer and compose.yaml
+# deploy/leonida-log-apply.sh, deploy/leonida-log-scrape.sh, deploy/leonida-log-feed-result.sh, deploy/leonida-log-health.sh,
+# deploy/leonida-log-scrape.service, deploy/leonida-log-scrape.timer, deploy/leonida-log-feed.service, deploy/leonida-log-feed.timer,
+# deploy/leonida-log-health.service, deploy/leonida-log-health.timer and compose.yaml
 # from the owner's own checkout to /root/ (scp). It installs the files sitting next to itself, refuses files or a folder not owned by root, and never runs git as root.
 #
 # Docker, the compose plugin, sqlite3, flock, curl and git must already be installed; this script installs
@@ -18,16 +19,17 @@
 #   1. creates the `leonida-log` user (no password, login shell for the forced command, a root-owned home outside the clone, not in docker) and the
 #      folders: /etc/leonida-log, /var/lib/leonida-log (data, 0700), /var/lib/leonida-log-deploy (state), and a
 #      clone of the public repo at /srv/leonida-log;
-#   2. installs the four scripts in /usr/local/sbin and the root-owned compose.yaml in /etc/leonida-log, and
+#   2. installs the five scripts in /usr/local/sbin and the root-owned compose.yaml in /etc/leonida-log, and
 #      creates /etc/leonida-log/compose.env if it is missing (never overwrites it);
 #   3. allows the user exactly one privileged command, the apply script (validated with visudo);
 #   4. keeps the CI key in /etc/leonida-log/authorized_keys (root:leonida-log 0640), restricted to the deploy
 #      script as a forced command with no pty, forwarding or agent;
 #   5. adds an sshd drop-in that points ONLY the `leonida-log` user at that file, turns off passwords for it, and
 #      checks root's settings are untouched before reloading sshd. It never edits root's config;
-#   6. installs the scrape and feed units; enables the scrape timer only with --enable-scrape, and always enables
-#      the feed timer (the KeenGamer feed poll, every 4 hours; run `systemctl start leonida-log-feed.service`
-#      once by hand to check it).
+#   6. installs the scrape, feed and health units; enables the scrape timer only with --enable-scrape, and always
+#      enables the feed timer (the KeenGamer feed poll, every 4 hours; run `systemctl start leonida-log-feed.service`
+#      once by hand to check it) and the health timer (a local /api/health check every 2 minutes that alerts once
+#      on the 3rd failure in a row; run `systemctl start leonida-log-health.service` once to check it).
 #
 # Before running it: keep a second root SSH session open.
 set -euo pipefail
@@ -73,10 +75,13 @@ FILES=(
   leonida-log-apply.sh
   leonida-log-scrape.sh
   leonida-log-feed-result.sh
+  leonida-log-health.sh
   leonida-log-scrape.service
   leonida-log-scrape.timer
   leonida-log-feed.service
   leonida-log-feed.timer
+  leonida-log-health.service
+  leonida-log-health.timer
   compose.yaml
 )
 for name in "${FILES[@]}"; do
@@ -161,6 +166,7 @@ install_file "deploy script" "$SRC_DIR/leonida-log-deploy.sh" "$DEPLOY_DEST" 075
 install_file "apply script" "$SRC_DIR/leonida-log-apply.sh" "$APPLY_DEST" 0755
 install_file "scrape script" "$SRC_DIR/leonida-log-scrape.sh" "$SBIN_DIR/leonida-log-scrape" 0755
 install_file "feed result script" "$SRC_DIR/leonida-log-feed-result.sh" "$SBIN_DIR/leonida-log-feed-result" 0755
+install_file "health script" "$SRC_DIR/leonida-log-health.sh" "$SBIN_DIR/leonida-log-health" 0755
 install_file "compose.yaml" "$SRC_DIR/compose.yaml" "$ETC_DIR/compose.yaml" 0644
 echo "installed the scripts in $SBIN_DIR and $ETC_DIR/compose.yaml"
 
@@ -286,8 +292,13 @@ install_file "feed service" "$SRC_DIR/leonida-log-feed.service" "$UNIT_DIR/leoni
 feed_changed=$((feed_changed | file_changed))
 install_file "feed timer" "$SRC_DIR/leonida-log-feed.timer" "$UNIT_DIR/leonida-log-feed.timer" 0644
 feed_changed=$((feed_changed | file_changed))
+health_changed=0
+install_file "health service" "$SRC_DIR/leonida-log-health.service" "$UNIT_DIR/leonida-log-health.service" 0644
+health_changed=$((health_changed | file_changed))
+install_file "health timer" "$SRC_DIR/leonida-log-health.timer" "$UNIT_DIR/leonida-log-health.timer" 0644
+health_changed=$((health_changed | file_changed))
 systemctl daemon-reload
-echo "installed the leonida-log-scrape and leonida-log-feed units in $UNIT_DIR"
+echo "installed the leonida-log-scrape, leonida-log-feed and leonida-log-health units in $UNIT_DIR"
 if ((enable_scrape)); then
   systemctl enable --now leonida-log-scrape.timer
   if ((units_changed)); then
@@ -299,19 +310,25 @@ systemctl enable --now leonida-log-feed.timer
 if ((feed_changed)); then
   systemctl restart leonida-log-feed.timer
 fi
+# The health check is one local request every 2 minutes and changes nothing, so it is on from the first install.
+systemctl enable --now leonida-log-health.timer
+if ((health_changed)); then
+  systemctl restart leonida-log-health.timer
+fi
 if ! systemctl cat host-alert@.service >/dev/null 2>&1; then
-  echo "WARNING: host-alert@.service is not installed on this host; scrape failures and the feed poll's second-failure alert will not be delivered" >&2
+  echo "WARNING: host-alert@.service is not installed on this host; scrape failures, the feed poll's second-failure alert and the health alert will not be delivered" >&2
 fi
 
 echo
 echo "summary"
-echo "  scripts:       $DEPLOY_DEST, $APPLY_DEST, $SBIN_DIR/leonida-log-scrape, $SBIN_DIR/leonida-log-feed-result"
+echo "  scripts:       $DEPLOY_DEST, $APPLY_DEST, $SBIN_DIR/leonida-log-scrape, $SBIN_DIR/leonida-log-feed-result, $SBIN_DIR/leonida-log-health"
 echo "  compose:       $ETC_DIR/compose.yaml, $ETC_DIR/compose.env"
 echo "  privilege:     $PRIV_DROPIN"
 echo "  authorized:    $AK ($(grep -c . "$AK" || true) key line(s))"
 echo "  sshd drop-in:  $SSHD_DROPIN"
 echo "  scrape timer:  $(systemctl is-enabled leonida-log-scrape.timer 2>/dev/null || true) / $(systemctl is-active leonida-log-scrape.timer || true)"
 echo "  feed timer:    $(systemctl is-enabled leonida-log-feed.timer 2>/dev/null || true) / $(systemctl is-active leonida-log-feed.timer || true)"
+echo "  health timer:  $(systemctl is-enabled leonida-log-health.timer 2>/dev/null || true) / $(systemctl is-active leonida-log-health.timer || true)"
 echo "Check from another machine before closing your root session:"
 echo "  a fresh root login still works;"
 echo "  the CI key with a command of 0000000000000000000000000000000000000000 prints a refusal;"

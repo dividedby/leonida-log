@@ -6,6 +6,10 @@ All notable changes to this project are documented in this file. The format is b
 
 ## [Unreleased]
 
+### Added
+
+- An alerting health timer for the host (deploy/README.md, Health timer). `leonida-log-health.timer` runs `leonida-log-health.service` 5 minutes after boot and then every 2 minutes; the script does one `curl -fsS --max-time 10` of the local `/api/health` (port from `LEONIDA_PORT` in `compose.env`) and keeps a count of failures in `/var/lib/leonida-log-deploy/health-failures`. Exactly the 3rd failure in a row (about 6 minutes down) starts one `host-alert@attention:leonida-log-health.service.service` alert; later failures stay quiet until a success resets the count, so the next outage alerts again. A failed check while a deploy or the weekly scrape holds `apply.lock` is not counted (a success still resets). Recovery is logged to the journal only. Known limits: a crash during the weekly scrape (up to 45 minutes) is not counted until the lock is free, and there is no recovery message in Discord. No app change. Root-installed files: the owner copies `leonida-log-health.sh`, `.service` and `.timer` plus the changed `install-host.sh` and `leonida-log-apply.sh` to `/root/` and reruns `install-host.sh`, which installs and enables the timer; `leonida-log-apply` warns until then.
+
 ## [0.6.0] - 2026-12-01
 
 Romance and Criminal profile. Two guidance screens under More replace the "Research in progress" rows, both shown from Coming Home. Romance has the four relationship levels (level 2 by number only, since its name is disputed), the checklist rows that move the meter, what raises and lowers it, and, from Ocean Beach until Sunset, a warning to reach level 3 before the talk right after Sunset. Criminal profile lists the five tiers each character moves through, with what moves you there and what each tier does in play, and no ending requirements. Both come from two new curated files gated like everything else, and nothing is stored. ChecklistRow's chip code is also shared now, with no visible change.

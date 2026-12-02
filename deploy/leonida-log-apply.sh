@@ -190,9 +190,12 @@ if [[ -d $REPO/deploy ]]; then
   warn_drift "$REPO/deploy/leonida-log-apply.sh" "$SBIN_DIR/leonida-log-apply"
   warn_drift "$REPO/deploy/leonida-log-scrape.sh" "$SBIN_DIR/leonida-log-scrape"
   warn_drift "$REPO/deploy/leonida-log-feed-result.sh" "$SBIN_DIR/leonida-log-feed-result"
+  warn_drift "$REPO/deploy/leonida-log-health.sh" "$SBIN_DIR/leonida-log-health"
   warn_drift "$REPO/compose.yaml" "$COMPOSE_FILE"
   warn_drift "$REPO/deploy/leonida-log-scrape.service" "$UNIT_DIR/leonida-log-scrape.service"
   warn_drift "$REPO/deploy/leonida-log-scrape.timer" "$UNIT_DIR/leonida-log-scrape.timer"
   warn_drift "$REPO/deploy/leonida-log-feed.service" "$UNIT_DIR/leonida-log-feed.service"
   warn_drift "$REPO/deploy/leonida-log-feed.timer" "$UNIT_DIR/leonida-log-feed.timer"
+  warn_drift "$REPO/deploy/leonida-log-health.service" "$UNIT_DIR/leonida-log-health.service"
+  warn_drift "$REPO/deploy/leonida-log-health.timer" "$UNIT_DIR/leonida-log-health.timer"
 fi

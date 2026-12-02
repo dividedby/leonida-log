@@ -517,6 +517,171 @@ describe.skipIf(!haveTools)(
   },
 );
 
+// One health check. The curl stub answers 200 while the `running` file exists and fails otherwise; `locked-*` run
+// the check while another process holds apply.lock, as a deploy or the weekly scrape would.
+type HealthStep = "ok" | "fail" | "locked-ok" | "locked-fail";
+
+describe.skipIf(!haveTools)("leonida-log-health", { timeout: 30_000 }, () => {
+  let sb: Sandbox;
+  beforeEach(() => {
+    sb = makeSandbox();
+  });
+
+  const check = (extraEnv: Record<string, string> = {}) =>
+    run(sb, "leonida-log-health.sh", [], extraEnv);
+  const alerts = () =>
+    calls(sb)
+      .split("\n")
+      .filter((line) => line.includes("host-alert@"));
+  const countFile = () => join(sb.state, "health-failures");
+
+  /** Runs one check, with another process holding apply.lock for the `locked-*` steps. */
+  async function step(name: HealthStep) {
+    const up = name.endsWith("ok");
+    if (up) writeFileSync(join(sb.stub, "running"), SHA_A);
+    else rmSync(join(sb.stub, "running"), { force: true });
+    if (!name.startsWith("locked")) return check();
+
+    const holder = spawn(
+      "bash",
+      [
+        "-c",
+        'exec 9>"$1"; flock -x 9; echo held; exec sleep 30',
+        "holder",
+      ].concat(join(sb.state, "apply.lock")),
+      { stdio: ["ignore", "pipe", "ignore"] },
+    );
+    try {
+      await new Promise((resolve) => holder.stdout.once("data", resolve));
+      return check();
+    } finally {
+      const closed = new Promise((resolve) => holder.once("close", resolve));
+      holder.kill();
+      await closed;
+    }
+  }
+
+  it.each<[string, HealthStep[], number]>([
+    ["no alert on the first failed check", ["fail"], 0],
+    ["no alert on the second", ["fail", "fail"], 0],
+    ["one alert on the third consecutive failure", ["fail", "fail", "fail"], 1],
+    [
+      "no repeat alert on the fourth and fifth",
+      ["fail", "fail", "fail", "fail", "fail"],
+      1,
+    ],
+    [
+      "a success in between resets the count",
+      ["fail", "fail", "ok", "fail"],
+      0,
+    ],
+    [
+      "three failures after a reset alert again",
+      ["fail", "fail", "ok", "fail", "fail", "fail"],
+      1,
+    ],
+    [
+      "a new outage after a recovery alerts again",
+      ["fail", "fail", "fail", "ok", "fail", "fail", "fail"],
+      2,
+    ],
+    [
+      "failures while the lock is held neither count nor reset",
+      ["fail", "locked-fail", "fail", "locked-fail", "fail"],
+      1,
+    ],
+    [
+      "locked failures alone never alert",
+      ["locked-fail", "locked-fail", "locked-fail", "locked-fail"],
+      0,
+    ],
+    [
+      "a success while the lock is held still resets the count",
+      ["fail", "fail", "locked-ok", "fail"],
+      0,
+    ],
+  ])("%s", async (_name, sequence, expected) => {
+    for (const name of sequence) expect((await step(name)).status).toBe(0);
+
+    expect(alerts()).toHaveLength(expected);
+  });
+
+  it("starts the alert instance in the feed poll's form, without blocking", async () => {
+    for (const name of ["fail", "fail", "fail"] as const) await step(name);
+
+    expect(alerts()).toEqual([
+      "systemctl start --no-block host-alert@attention:leonida-log-health.service.service",
+    ]);
+  });
+
+  it("logs a recovery to the journal without alerting", async () => {
+    await step("fail");
+    await step("fail");
+    await step("fail");
+    const { output } = await step("ok");
+
+    expect(output).toContain("recovered after 3 failed checks");
+    expect(alerts()).toHaveLength(1);
+    expect(existsSync(countFile())).toBe(false);
+  });
+
+  it("checks the port from compose.env with a 10 second limit", async () => {
+    await step("ok");
+
+    expect(calls(sb)).toContain(
+      "curl -fsS --max-time 10 -o /dev/null http://127.0.0.1:5187/api/health",
+    );
+  });
+
+  it("falls back to port 5100 when compose.env has no usable port", async () => {
+    writeFileSync(join(sb.root, "compose.env"), "LEONIDA_PORT=abc\n");
+    writeFileSync(join(sb.stub, "running"), SHA_A);
+
+    const { status, output } = check();
+
+    expect(status).toBe(0);
+    expect(output).toContain("not a port number");
+    expect(calls(sb)).toContain("http://127.0.0.1:5100/api/health");
+  });
+
+  it("treats a corrupt state file as zero failures", async () => {
+    writeFileSync(countFile(), "not a number");
+
+    await step("fail");
+    expect(alerts()).toEqual([]);
+    await step("fail");
+    await step("fail");
+    expect(alerts()).toHaveLength(1);
+  });
+
+  it("never fails the unit, even when the state folder is missing or the alert cannot start", async () => {
+    rmSync(sb.state, { recursive: true });
+    expect((await step("fail")).status).toBe(0);
+    expect((await step("ok")).status).toBe(0);
+
+    mkdirSync(sb.state);
+    writeFileSync(join(sb.stub, "fail-systemctl"), "");
+    await step("fail");
+    await step("fail");
+    const { status, output } = await step("fail");
+
+    expect(status).toBe(0);
+    expect(output).toContain("could not start the alert");
+  });
+
+  it("leaves no temporary files behind", async () => {
+    for (const name of ["fail", "fail", "ok", "fail"] as const) {
+      await step(name);
+    }
+
+    // apply.lock is the script's own probe file; no .health-failures.* temp file may remain.
+    expect(readdirSync(sb.state).sort()).toEqual([
+      "apply.lock",
+      "health-failures",
+    ]);
+  });
+});
+
 describe.skipIf(!haveTools)("leonida-log-deploy", { timeout: 30_000 }, () => {
   let sb: Sandbox;
   let clone: string;
