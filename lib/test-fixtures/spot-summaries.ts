@@ -183,8 +183,8 @@ export const SPOT_SUMMARY_LINES: Record<string, string[]> = {
   ],
   "underwater-29": [
     "Giant animal remains on the seabed in Mariana County, named for Capri Sound.",
-    "About 5 m deep, shallow, between Capri and Belpoint (Gfinity: southwest of Capri.",
-    "GTA6 Ops: east of Belpoint's southern end, sandy seabed).",
+    "About 5 m deep, shallow, between Capri and Belpoint (Gfinity: southwest of Capri).",
+    "GTA6 Ops: east of Belpoint's southern end, sandy seabed.",
   ],
   "underwater-30": [
     "Seabed research facility deep in the sea off the Kelly County coast, west of Wild Hog Point.",

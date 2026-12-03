@@ -789,7 +789,7 @@ sets:
         visible_after_mission: island-dreams
         evidence:
           basis: two-sources
-          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). The VI Field Guide lists it on its map with no landmark and PowerPyx gives no location text. The guides disagree on the landmark (GTA6 Ops: the bay between Key Lento and Mile Zero; allthings.how: Maroon Key; Gfinity: off Vice-Dale), so it goes in Elsewhere around the Keys (ADR 0023). The line states only the streetcar reef (GTA6 Ops). Findable once diving opens; the set's gate is kept."
+          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). The VI Field Guide lists it on its map with no landmark and PowerPyx gives no location text. The guides disagree on the landmark (GTA6 Ops: the bay between Key Lento and Mile Zero; allthings.how: Maroon Key; Gfinity: off Vice-Dale), so it goes in Elsewhere around the Keys (ADR 0023). The streetcar count is GTA6 Ops'. The surface detail rests on the tier-A name plus GTA6 Ops, at the spot bar (ADR 0008 note, 2026-12-03). Findable once diving opens; the set's gate is kept."
         sources:
           - url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
             title: "PowerPyx: all underwater discoveries locations"
@@ -812,8 +812,8 @@ sets:
         location: "Downed Private Jet: a private plane on the seabed, its broken fuselage showing bare ribs."
         visible_after_mission: island-dreams
         evidence:
-          basis: best-guess
-          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). The VI Field Guide lists it under Around the Keys with no landmark and PowerPyx gives no location text, so no tier-A source places it. Landmark by the owner's ruling (ADR 0023): allthings.how and gta6map.io say Abismo Key, while GTA6 Ops (southeast) and Gfinity (southwest) say Mile Zero: a 2-2 split, so no landmark is agreed and it sits under Elsewhere around the Keys; the fuselage detail is GTA6 Ops'. Findable once diving opens; the set's gate is kept."
+          basis: two-sources
+          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). The VI Field Guide lists it under Around the Keys with no landmark and PowerPyx gives no location text, so no tier-A source places it. No landmark is agreed: allthings.how and gta6map.io say Abismo Key, while GTA6 Ops (southeast) and Gfinity (southwest) say Mile Zero: a 2-2 split, so no landmark is agreed and it sits under Elsewhere around the Keys; the fuselage detail is GTA6 Ops'. The surface detail rests on the tier-A name plus GTA6 Ops, at the spot bar (ADR 0008 note, 2026-12-03). Findable once diving opens; the set's gate is kept."
         sources:
           - url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
             title: "PowerPyx: all underwater discoveries locations"
@@ -842,8 +842,8 @@ sets:
         location: "Coral Farm: rows of frames on the seabed, carrying branching coral."
         visible_after_mission: island-dreams
         evidence:
-          basis: best-guess
-          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). The VI Field Guide lists it under Around the Keys with no landmark and PowerPyx gives no location text, so no tier-A source places it. Landmark by the owner's ruling (ADR 0023): allthings.how and gta6map.io say Abismo Key, while GTA6 Ops (south of the narrow island east of Mile Zero) and Gfinity (south of Mile Zero) say Mile Zero: a 2-2 split, so no landmark is agreed and it sits under Elsewhere around the Keys; the coral frames are GTA6 Ops'. Findable once diving opens; the set's gate is kept."
+          basis: two-sources
+          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). The VI Field Guide lists it under Around the Keys with no landmark and PowerPyx gives no location text, so no tier-A source places it. No landmark is agreed: allthings.how and gta6map.io say Abismo Key, while GTA6 Ops (south of the narrow island east of Mile Zero) and Gfinity (south of Mile Zero) say Mile Zero: a 2-2 split, so no landmark is agreed and it sits under Elsewhere around the Keys; the coral frames are GTA6 Ops'. The surface detail rests on the tier-A name plus GTA6 Ops, at the spot bar (ADR 0008 note, 2026-12-03). Findable once diving opens; the set's gate is kept."
         sources:
           - url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
             title: "PowerPyx: all underwater discoveries locations"
