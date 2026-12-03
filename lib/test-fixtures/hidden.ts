@@ -175,7 +175,11 @@ const forms = (slug: string) => [slug, slug.replace(/-/g, " ")];
 const NONSENSE = ["qzxjv", "zzzz zzzz", "xyzzy plugh"];
 const COMMON = ["the", "car", "a", "e", "to do", "o"];
 
-/** Every query ADR 0015 lists for one current mission, plus the hidden text's own words. */
+/**
+ * Every query ADR 0015 and ADR 0020 list for one current mission, plus the
+ * hidden text's own words: the titles, names, aliases (of items, optional
+ * missions, areas and POIs), descriptions and ids of everything hidden.
+ */
 export function leakQueries(data: CuratedData, current: string): string[] {
   const at = data.missions.find((m) => m.slug === current)!.order;
   const chapterSlug = data.missions.find((m) => m.slug === current)!.chapter;
@@ -214,6 +218,7 @@ export function leakQueries(data: CuratedData, current: string): string[] {
     // each is probed hyphenated and spaced.
     ...hiddenItems.flatMap((i) => [
       i.title,
+      ...(i.aliases ?? []),
       i.how_to,
       i.location ?? "",
       ...forms(i.id),
@@ -221,6 +226,7 @@ export function leakQueries(data: CuratedData, current: string): string[] {
     ]),
     ...hiddenOptionals.flatMap((o) => [
       o.title,
+      ...(o.aliases ?? []),
       o.note ?? "",
       ...forms(o.slug),
       ...o.sources.map((src) => src.title),
@@ -244,6 +250,7 @@ export function leakQueries(data: CuratedData, current: string): string[] {
       .flatMap((t) => [t.name, ...forms(t.id)]),
     ...hiddenPois.flatMap((p) => [
       p.name,
+      ...(p.aliases ?? []),
       ...(p.description ? [p.description] : []),
       ...forms(p.id),
     ]),
@@ -268,10 +275,21 @@ export function mixedChecked(data: CuratedData): Set<string> {
 }
 
 /**
+ * Stored found marks (poi_visits) from a mix of hidden and visible POIs, as
+ * marks left from an earlier story position: every id, services included,
+ * since the view must ignore the ones it can't use.
+ */
+export function mixedFound(data: CuratedData): Set<string> {
+  return new Set(
+    data.pois.filter((_, index) => index % 3 !== 1).map((p) => p.id),
+  );
+}
+
+/**
  * The titles and names a page must not carry at `mission`, as [kind, text]
- * pairs: later missions, hidden items, unopened optional missions, unreached
- * areas (name and aliases), unreached chapters, hidden collectible sets (name
- * and id, hyphenated and spaced), hidden POIs (name, description, id
+ * pairs: later missions, hidden items and unopened optional missions (title
+ * and aliases), unreached areas (name and aliases), unreached chapters, hidden collectible sets (name
+ * and id, hyphenated and spaced), hidden POIs (name, aliases, description, id
  * hyphenated and spaced) and hidden Romance and Criminal profile entries (level
  * names and summaries, raise and lower text, stakes lines, tier moves and
  * effects, and each id hyphenated and spaced); a stakes block past its
@@ -293,10 +311,20 @@ export function bannedAt(
       .map((m): [string, string] => ["mission", m.title]),
     ...data.items
       .filter((i) => !isVisible(data, i, mission))
-      .map((i): [string, string] => ["item", i.title]),
+      .flatMap((i) =>
+        [i.title, ...(i.aliases ?? [])].map((t): [string, string] => [
+          "item",
+          t,
+        ]),
+      ),
     ...data.optionalMissions
       .filter((o) => !isTickable(data, o.slug, mission))
-      .map((o): [string, string] => ["optional", o.title]),
+      .flatMap((o) =>
+        [o.title, ...(o.aliases ?? [])].map((t): [string, string] => [
+          "optional",
+          t,
+        ]),
+      ),
     ...data.areas
       .filter((a) => !isAreaVisible(data, a, mission))
       .flatMap((a) =>
@@ -316,7 +344,7 @@ export function bannedAt(
     ...data.pois
       .filter((p) => !isTrainingVisible(data, p, mission))
       .flatMap((p) =>
-        [p.name, p.description ?? "", ...forms(p.id)]
+        [p.name, ...(p.aliases ?? []), p.description ?? "", ...forms(p.id)]
           .filter((t) => t !== "")
           .map((t): [string, string] => ["poi", t]),
       ),
@@ -342,8 +370,9 @@ export function bannedAt(
  * The text a page may carry at `mission`, from the gates alone and not from
  * `searchView`: visible items' title, how-to and location, opened optional
  * missions, reached areas and their aliases, visible POIs' name and description,
- * and the fixed headings. A banned
- * string inside one of these is visible, not a leak.
+ * and the fixed headings. A banned string inside one of these is visible, not
+ * a leak. Item, optional mission and POI aliases are not listed: the results
+ * page never shows one (ADR 0020).
  */
 export function visibleTextAt(data: CuratedData, mission: string): string[] {
   return [

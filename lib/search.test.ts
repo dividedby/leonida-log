@@ -60,6 +60,16 @@ function searchRaw(): FixtureRaw {
   const areas = raw.areas.areas;
   entries(areas, "r1").aliases = ["Sunset Strip"];
   entries(areas, "r2").aliases = ["Crimson Bay"];
+  // Aliases (ADR 0020): visible and hidden, on items, optionals and POIs.
+  edit("a", { aliases: ["Two Wheeler"] });
+  edit("d", { aliases: ["Moonlit Dig"] });
+  edit("e", { aliases: ["Dental Plan"] });
+  entries(raw.missions.missions, "o1").aliases = ["Vows Party"];
+  entries(raw.missions.missions, "o4").aliases = ["Midnight Dip"];
+  const pois = raw.pois.pois;
+  entries(pois, "lm1").aliases = ["Quiet Spot"];
+  entries(pois, "p2").aliases = ["Sweat Cave"];
+  entries(pois, "ee1").aliases = ["Secret Tune Spot"];
   return raw;
 }
 
@@ -385,6 +395,69 @@ describe("search is no oracle (ADR 0015)", () => {
     inLaterArea.pois.find((p) => p.id === "lm1")!.area = "r2";
     expect(leakQueries(inLaterArea, "m3")).toContain("Place lm1");
     expect(bannedAt(inLaterArea, "m3")).toContainEqual(["poi", "Place lm1"]);
+  });
+
+  it("withoutHidden keeps the aliases of what it keeps and drops those of what it removes", () => {
+    // At m3: item a, optional o1 and POI lm1 show; items d (m5) and e (m7),
+    // optional o4 (opens m5) and POIs p2 (m5) and ee1 (m7) are hidden.
+    const trimmed = withoutHidden(fixture, "m3");
+    expect(trimmed.items.find((i) => i.id === "a")?.aliases).toEqual([
+      "Two Wheeler",
+    ]);
+    expect(
+      trimmed.optionalMissions.find((o) => o.slug === "o1")?.aliases,
+    ).toEqual(["Vows Party"]);
+    expect(trimmed.pois.find((p) => p.id === "lm1")?.aliases).toEqual([
+      "Quiet Spot",
+    ]);
+    const text = JSON.stringify(trimmed);
+    for (const hidden of [
+      "Moonlit Dig",
+      "Dental Plan",
+      "Midnight Dip",
+      "Sweat Cave",
+      "Secret Tune Spot",
+    ]) {
+      expect(text).not.toContain(hidden);
+    }
+  });
+
+  it("probes every hidden alias of an item, optional mission, area and POI, and no visible one", () => {
+    const queries = leakQueries(fixture, "m3");
+    for (const probe of [
+      "Moonlit Dig",
+      "Dental Plan",
+      "Midnight Dip",
+      "Sweat Cave",
+      "Secret Tune Spot",
+      "Crimson Bay",
+    ]) {
+      expect(queries).toContain(probe);
+    }
+    for (const visible of ["Two Wheeler", "Vows Party", "Quiet Spot"]) {
+      expect(queries).not.toContain(visible);
+    }
+  });
+
+  it("bans every hidden alias on a page, and no visible one", () => {
+    const banned = bannedAt(fixture, "m3");
+    expect(banned).toEqual(
+      expect.arrayContaining([
+        ["item", "Moonlit Dig"],
+        ["item", "Dental Plan"],
+        ["optional", "Midnight Dip"],
+        ["poi", "Sweat Cave"],
+        ["poi", "Secret Tune Spot"],
+        ["area", "Crimson Bay"],
+      ]),
+    );
+    const texts = banned.map(([, t]) => t);
+    for (const visible of ["Two Wheeler", "Vows Party", "Quiet Spot"]) {
+      expect(texts).not.toContain(visible);
+    }
+    // Reached, an alias drops out of the bans.
+    expect(bannedAt(fixture, "m5")).not.toContainEqual(["item", "Moonlit Dig"]);
+    expect(bannedAt(fixture, "m5")).toContainEqual(["item", "Dental Plan"]);
   });
 
   it("empties romance and the criminal profile in the reference, which search never reads", () => {
