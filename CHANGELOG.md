@@ -26,6 +26,10 @@ All notable changes to this project are documented in this file. The format is b
 - The empty search page's note now reads "Search looks through the checklist, the optional missions you've opened, the places and areas you've reached." for every query (ADR 0020; it still never says whether anything hidden matched).
 - `vanessas-laptop` names the garage "Auntie's place" in its location, the name guides use, so search finds it.
 
+### Security
+
+- cross-spawn 7.0.6 → 7.1.2 in `pnpm-lock.yaml` (Dependabot alert 2, GHSA-ghv9-86vm-4v8m: command injection when spawning batch files on Windows). ESLint pulls it in, and its `^7.0.6` range already allows the fix, so no override and no `package.json` change. Dev dependency only, and the app runs on Linux.
+
 ## [0.6.0] - 2026-12-01
 
 Romance and Criminal profile. Two guidance screens under More replace the "Research in progress" rows, both shown from Coming Home. Romance has the four relationship levels (level 2 by number only, since its name is disputed), the checklist rows that move the meter, what raises and lowers it, and, from Ocean Beach until Sunset, a warning to reach level 3 before the talk right after Sunset. Criminal profile lists the five tiers each character moves through, with what moves you there and what each tier does in play, and no ending requirements. Both come from two new curated files gated like everything else, and nothing is stored. ChecklistRow's chip code is also shared now, with no visible change.
