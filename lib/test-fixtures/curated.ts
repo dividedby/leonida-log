@@ -209,9 +209,31 @@ function set(
   };
 }
 
+/** Fields of the main missions that carry a description. */
+const mainExtra: Record<string, Obj> = {
+  m2: { description: "An opening job." },
+  m6: { description: "A job in Region One." },
+};
+
+/**
+ * Puts the main missions `slugs` (consecutive, in one chapter, no gate) in
+ * parallel group `group` (ADR 0022). The fixture has none by default, so a
+ * test that needs one asks for it.
+ */
+export function groupMissions(
+  raw: FixtureRaw,
+  group: string,
+  slugs: string[],
+): void {
+  for (const m of raw.missions.missions) {
+    if (slugs.includes(m.slug as string)) m.parallel_group = group;
+  }
+}
+
 /**
  * Valid raw curated input: 2 chapters, 8 main missions (m1-m4, m5-m8), gates
- * at m3 and m7, and 4 optionals listed after the mains: o1 (opens m1, closes
+ * at m3 and m7, a description on m2 ("An opening job.") and m6 ("A job in
+ * Region One."), no parallel group (see `groupMissions`), and 4 optionals listed after the mains: o1 (opens m1, closes
  * m3), o2 (opens o1, closes m3), o3 (opens m2, closes m7), o4 (opens m5,
  * never closes). Areas: r1 "Region One" (region, visible m1, alias "the
  * Region"), r2 "Region Two" (region, m5), district d1 "District One" under r2
@@ -251,11 +273,13 @@ export function fixtureRaw(): FixtureRaw {
           slug,
           title: `Mission ${slug}`,
           chapter: "first-chapter",
+          ...mainExtra[slug],
         })),
         ...["m5", "m6", "m7", "m8"].map((slug) => ({
           slug,
           title: `Mission ${slug}`,
           chapter: "second-chapter",
+          ...mainExtra[slug],
         })),
         optional("o1", "first-chapter", "m1", "m3"),
         optional("o2", "first-chapter", "o1", "m3"),

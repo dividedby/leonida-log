@@ -34,7 +34,7 @@ export function trophyChapterNameLeaks(data: CuratedData): string[] {
   return chapterNameLeaks(trophyTexts(data.trophies), data);
 }
 
-/** Words shared in a row at or above this length make a requirement a near copy. */
+/** Words shared in a row at or above this length make a text a near copy. */
 const NEAR_COPY_RUN = 4;
 
 const NUMBER_WORDS = [
@@ -149,7 +149,7 @@ const FUNCTION_WORDS = new Set([
   "into",
 ]);
 
-/** Share of a requirement's content words found in one line that makes it a copy. */
+/** Share of a text's content words found in one line that makes it a copy. */
 const NEAR_COPY_OVERLAP = 0.6;
 /** ...provided they share at least this many content words. */
 const NEAR_COPY_OVERLAP_MIN = 3;
@@ -188,33 +188,44 @@ export function contentOverlap(
 }
 
 /**
- * The near-copy rule (the one #75 applied by hand): a requirement is a near
- * copy of a description line when they share a run of NEAR_COPY_RUN words,
- * when a requirement of three or more words lies wholly inside the line, or
- * when at least NEAR_COPY_OVERLAP of its content words (and at least
- * NEAR_COPY_OVERLAP_MIN) are in the line in any order, which catches reorders
- * and one-word swaps.
- * `lines` maps a trophy id to the description lines to compare it with.
+ * The near-copy rule (the one #75 applied by hand): a text is a near copy of a
+ * description line when they share a run of NEAR_COPY_RUN words, when a text of
+ * three or more words lies wholly inside the line, or when at least
+ * NEAR_COPY_OVERLAP of its content words (and at least NEAR_COPY_OVERLAP_MIN)
+ * are in the line in any order, which catches reorders and one-word swaps.
+ * `lines` maps a text's id to the description lines to compare it with. Shared
+ * by trophy requirements and mission descriptions (lib/description-text.ts).
  */
-export function trophyNearCopies(
-  trophies: Trophy[],
+export function nearCopies(
+  texts: { id: string; text: string }[],
   lines: Record<string, string[]>,
-): string[] {
-  const copies: string[] = [];
-  for (const t of trophies) {
-    const own = words(t.requirement).length;
-    for (const line of lines[t.id] ?? []) {
-      const run = longestSharedRun(t.requirement, line);
-      const overlap = contentOverlap(t.requirement, line);
+): { id: string; line: string }[] {
+  const copies: { id: string; line: string }[] = [];
+  for (const { id, text } of texts) {
+    const own = words(text).length;
+    for (const line of lines[id] ?? []) {
+      const run = longestSharedRun(text, line);
+      const overlap = contentOverlap(text, line);
       if (
         run >= NEAR_COPY_RUN ||
         (run === own && run >= 3) ||
         (overlap.shared >= NEAR_COPY_OVERLAP_MIN &&
           overlap.ratio >= NEAR_COPY_OVERLAP)
       ) {
-        copies.push(`trophy ${t.id} requirement copies "${line}"`);
+        copies.push({ id, line });
       }
     }
   }
   return copies;
+}
+
+/** Every trophy requirement that is a near copy of one of its `lines` (keyed by trophy id). */
+export function trophyNearCopies(
+  trophies: Trophy[],
+  lines: Record<string, string[]>,
+): string[] {
+  return nearCopies(
+    trophies.map((t) => ({ id: t.id, text: t.requirement })),
+    lines,
+  ).map((c) => `trophy ${c.id} requirement copies "${c.line}"`);
 }

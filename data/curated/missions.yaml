@@ -117,6 +117,18 @@
 # Like Deposit Cash Into BuckMe, both are phone objectives rather than missions
 # (PowerPyx and gtabase number them as main missions; KeenGamer, Gfinity and
 # Polygon leave both out).
+#
+# Main missions may carry two optional fields (ADR 0022). `description` is the
+# line the picker's confirm card shows for the selected mission: setup and goal
+# in our own words, at most 20 words, no ending, death, twist or later mission,
+# and only names that are safe from the first mission (a data test checks the
+# names and the near-copy rule). `parallel_group` is a slug shared by
+# consecutive missions of one chapter that can be played in either order (at
+# least two, none a gate); the picker lists them under "Any order" and the
+# player picks the first one they haven't finished. The slug is never rendered.
+# A cutoff (closes_at, lost_at_mission) on a group's later member is rejected
+# unless that member is the mission right after the entry's own
+# visible_after_mission or opens-after anchor. Optional missions take neither.
 
 chapters:
   - slug: just-like-paradise
@@ -133,69 +145,100 @@ missions:
   - slug: prologue
     title: Prologue
     chapter: just-like-paradise
+    description: "Lucia, in a cell at Hamlet Correctional, looks back on the store hold-up that put her there."
   - slug: gone-fishing
     title: Gone Fishing
     chapter: just-like-paradise
+    description: "Cal brings Jason a job in the Keys: shadow Donnie's plane from a boat and pick up what it drops."
   - slug: gear-up
     title: Gear Up
     chapter: just-like-paradise
+    description: "Jason heads to an Ammu-Nation in the Keys to buy himself a long gun."
+    parallel_group: keys-odd-jobs
   - slug: just-a-scratch
     title: Just a Scratch
     chapter: just-like-paradise
+    description: "Jason takes his Ganado to a body shop to get the bodywork fixed."
+    parallel_group: keys-odd-jobs
   - slug: lab-fees
     title: Lab Fees
     chapter: just-like-paradise
+    description: "Brian sends Jason to one of his shop tenants to collect the rent they owe."
+    parallel_group: keys-odd-jobs
   - slug: unwanted-attention
     title: Unwanted Attention
     chapter: just-like-paradise
+    description: "Cal drives Jason to Hamlet, where Brian wants a car taken out of the police impound unnoticed."
+    parallel_group: keys-odd-jobs
   - slug: pipework
     title: Pipework
     chapter: just-like-paradise
+    description: "Brian sends Jason to Key Lento to unblock a tenant's sink so she will pay up."
+    parallel_group: keys-odd-jobs
   - slug: hey-arnold
     title: Hey Arnold!
     chapter: just-like-paradise
+    description: "Arnold, Brian's go-between, has stopped answering, so Brian and Jason go looking for him."
   - slug: island-dreams
     title: Island Dreams
     chapter: just-like-paradise
+    description: "Kenton hires Jason to lead a bachelor party on a dive for sunken treasure."
   - slug: feng-shui
     title: Feng Shui
     chapter: just-like-paradise
+    description: "Jason spends an evening at home with Cal, rearranging furniture and playing games."
   - slug: coming-home
     title: Coming Home
     chapter: just-like-paradise
+    description: "Jason gets the house ready, then picks Lucia up from Hamlet Correctional for a night out."
   - slug: buck-me
     title: Buck Me
     chapter: just-like-paradise
+    description: "Jason and Lucia go to a bank in the Keys to open an account."
+    parallel_group: after-coming-home
   - slug: clean-up-after-donnie
     title: Clean Up After Donnie
     chapter: just-like-paradise
+    description: "A package Donnie is waiting on has gone missing by the river, and Jason has to track it down."
+    parallel_group: after-coming-home
   - slug: down-to-earth
     title: Down to Earth
     chapter: just-like-paradise
+    description: "Brian sends Jason up in a seaplane to get a package and leave it at three spots."
   - slug: clear-skies
     title: Clear Skies
     chapter: just-like-paradise
+    description: "Jason takes a seaplane up to escort Pete's plane and then goes on to the meet."
+    parallel_group: after-down-to-earth
   - slug: day-release
     title: Day Release
     chapter: just-like-paradise
+    description: "Jason and Lucia head out by boat to a yacht to spend the day alongside Mattia and Kat."
+    parallel_group: after-down-to-earth
   - slug: swamped
     title: Swamped
     chapter: just-like-paradise
+    description: "Brian and Jason head out to the swamp for a sit-down with the Kingfishers, to patch things up."
   - slug: don-gone
     title: Don Gone
     chapter: just-like-paradise
+    description: "Jason has a trailer in Key Lento to empty and a car to get rid of."
   - slug: recalibration
     title: Recalibration
     chapter: just-like-paradise
+    description: "Jason sits down with Cal to plan for the next job Mattia has lined up."
   - slug: tourist-trap
     title: Tourist Trap
     chapter: just-like-paradise
+    description: "Mattia needs a bag picked up, so Jason and Lucia head to a visitor center locker to get it."
   - slug: home-sweet-home
     title: Home Sweet Home
     chapter: just-like-paradise
+    description: "Lucia goes back to the house in Key Lento to collect the stash."
   - slug: discharge-time
     title: Discharge Time
     chapter: just-like-paradise
+    description: "Lucia makes her way to Vice City."
   - slug: whats-in-the-bag
     title: What's in the Bag?
     chapter: paradise-lost

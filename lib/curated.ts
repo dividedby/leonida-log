@@ -40,6 +40,11 @@ import { normalize } from "./normalize";
  * `romance: true` flag on an item or an optional mission marks a checklist row
  * that moves the relationship meter.
  *
+ * Main missions may carry a `description` (the picker's confirm card) and a
+ * `parallel_group` (consecutive missions that can be played in either order;
+ * the picker labels them "Any order"), both ADR 0022. The group slug is
+ * background data and never leaves the server.
+ *
  * Areas (ADR 0010) are map regions and districts named in areas.yaml. They are
  * a separate namespace from missions and items: only their own slugs and names
  * must be unique.
@@ -424,6 +429,11 @@ export const MISSION_KINDS = [
 ] as const;
 export const CHARACTERS = ["jason", "lucia", "both"] as const;
 
+/** Fields only a main mission carries (ADR 0022); an optional mission must not set them. */
+const MAIN_ONLY_FIELDS = ["description", "parallel_group"] as const;
+/** The longest a main mission's description may be (ADR 0022). */
+const DESCRIPTION_MAX_WORDS = 20;
+
 /** Fields only a non-main mission carries; a main mission must not set them. */
 const OPTIONAL_ONLY_FIELDS = [
   "character",
@@ -454,6 +464,10 @@ const missionSchema = z
     closes_at: slug.optional(),
     sources: z.array(sourceSchema).min(1).optional(),
     note: text.optional(),
+    /** Setup and goal in our own words, shown on the picker's confirm card; main missions only (ADR 0022). */
+    description: text.optional(),
+    /** Slug shared by consecutive main missions playable in either order; main missions only (ADR 0022). */
+    parallel_group: slug.optional(),
     /** Other names, found by search and shown on the detail page; optional missions only (ADR 0020). */
     aliases: aliasList.optional(),
     area: slug.optional(),
@@ -473,6 +487,15 @@ const missionSchema = z
       }
     }
     if (m.kind !== "main") {
+      for (const field of MAIN_ONLY_FIELDS) {
+        if (m[field] !== undefined) {
+          ctx.addIssue({
+            code: "custom",
+            path: [field],
+            message: `must not be set on an optional mission`,
+          });
+        }
+      }
       for (const field of OPTIONAL_REQUIRED_FIELDS) {
         if (m[field] === undefined) {
           ctx.addIssue({
@@ -565,6 +588,10 @@ export interface Mission {
   order: number;
   /** 1-based position inside its chapter. */
   chapterOrder: number;
+  /** The picker's confirm-card line (ADR 0022). */
+  description: string | null;
+  /** Slug of the group of missions playable in either order (ADR 0022). Server only: never rendered or sent to the client. */
+  parallelGroup: string | null;
 }
 
 /**
@@ -1677,6 +1704,101 @@ export function parseCurated(raw: CuratedRaw): CuratedData {
     }
   }
 
+  for (const m of missions) {
+    const count = (m.description ?? "").split(/\s+/).filter(Boolean).length;
+    if (count > DESCRIPTION_MAX_WORDS) {
+      issues.push(
+        `missions.yaml: mission "${m.slug}" has a description of ${count} words (at most ${DESCRIPTION_MAX_WORDS})`,
+      );
+    }
+  }
+
+  // Parallel groups (ADR 0022): consecutive, one chapter, 2 or more, no gate.
+  const groupMembers = new Map<string, number[]>();
+  missions.forEach((m, i) => {
+    if (m.parallel_group === undefined) return;
+    groupMembers.set(m.parallel_group, [
+      ...(groupMembers.get(m.parallel_group) ?? []),
+      i,
+    ]);
+  });
+  const laterMembers = new Map<string, string>();
+  for (const [group, indexes] of groupMembers) {
+    const where = `missions.yaml: parallel group "${group}"`;
+    if (indexes.length < 2) {
+      issues.push(`${where} has 1 mission; it needs at least 2`);
+    }
+    if (indexes.some((at, k) => k > 0 && at !== indexes[k - 1] + 1)) {
+      issues.push(`${where} is not consecutive in list order`);
+    }
+    if (new Set(indexes.map((at) => missions[at].chapter)).size > 1) {
+      issues.push(`${where} spans more than one chapter`);
+    }
+    for (const at of indexes) {
+      if (gateOrder.has(missions[at].slug)) {
+        issues.push(`${where} holds gate "${missions[at].slug}"`);
+      }
+    }
+    for (const at of indexes.slice(1))
+      laterMembers.set(missions[at].slug, group);
+  }
+  // A cutoff on a later member would count down on a mission the player may
+  // already have played. It may sit there only when that member is the mission
+  // right after the entry's own anchor: "before your next story mission" holds
+  // in any order.
+  const groupCutoffIssues = (
+    where: string,
+    field: string,
+    target: string | undefined,
+    anchor: string | undefined,
+    anchorName: string,
+  ) => {
+    const group = target === undefined ? undefined : laterMembers.get(target);
+    const anchorOrder =
+      anchor === undefined ? undefined : missionOrder.get(anchor);
+    if (group === undefined || anchorOrder === undefined) return;
+    if (missionOrder.get(target as string) === anchorOrder + 1) return;
+    issues.push(
+      `${where} has ${field} "${target}", a later mission of parallel group "${group}"; use the group's first mission, or the mission right after its ${anchorName}`,
+    );
+  };
+  for (const [name, list] of itemFiles) {
+    for (const item of list) {
+      groupCutoffIssues(
+        `items/${name}.yaml: item "${item.id}"`,
+        "lost_at_mission",
+        item.lost_at_mission,
+        item.visible_after_mission,
+        "visible_after_mission",
+      );
+    }
+  }
+  for (const p of pois) {
+    groupCutoffIssues(
+      `pois.yaml: poi "${p.id}"`,
+      "lost_at_mission",
+      p.lost_at_mission,
+      p.visible_after_mission,
+      "visible_after_mission",
+    );
+  }
+  groupCutoffIssues(
+    `romance.yaml: stakes "${romance.stakes.id}"`,
+    "lost_at_mission",
+    romance.stakes.lost_at_mission,
+    romance.stakes.visible_after_mission,
+    "visible_after_mission",
+  );
+  for (const o of optionals) {
+    groupCutoffIssues(
+      `missions.yaml: optional mission "${o.slug}"`,
+      "closes_at",
+      o.closes_at,
+      resolved.get(o.slug)?.anchor,
+      "opens_after anchor",
+    );
+  }
+
   if (issues.length > 0) throw new CuratedValidationError(issues);
 
   const chapterOrders = new Map<string, number>();
@@ -1689,6 +1811,8 @@ export function parseCurated(raw: CuratedRaw): CuratedData {
       chapter: m.chapter,
       order: i + 1,
       chapterOrder,
+      description: m.description ?? null,
+      parallelGroup: m.parallel_group ?? null,
     };
   });
   const derivedOptionals: OptionalMission[] = optionals

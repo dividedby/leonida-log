@@ -1,9 +1,19 @@
 import { describe, expect, it } from "vitest";
 import { loadCurated } from "./curated-load";
 import { missionFromOrder, pickerView } from "./picker";
-import { fixtureData } from "./test-fixtures/curated";
+import { parseCurated } from "./curated";
+import {
+  fixtureData,
+  fixtureRaw,
+  groupMissions,
+} from "./test-fixtures/curated";
 
 const data = fixtureData();
+const grouped = (() => {
+  const raw = fixtureRaw();
+  groupMissions(raw, "g1", ["m5", "m6"]);
+  return parseCurated(raw);
+})();
 const real = loadCurated();
 
 describe("pickerView, chapter step", () => {
@@ -44,13 +54,77 @@ describe("pickerView, mission step", () => {
       step: "mission",
       chapter: { order: 2, label: "Chapter 2" },
       missions: [
-        { order: 5, number: 1, title: "Mission m5", selected: false },
-        { order: 6, number: 2, title: "Mission m6", selected: false },
-        { order: 7, number: 3, title: "Mission m7", selected: false },
-        { order: 8, number: 4, title: "Mission m8", selected: false },
+        {
+          order: 5,
+          number: 1,
+          title: "Mission m5",
+          selected: false,
+          group: null,
+        },
+        {
+          order: 6,
+          number: 2,
+          title: "Mission m6",
+          selected: false,
+          group: null,
+        },
+        {
+          order: 7,
+          number: 3,
+          title: "Mission m7",
+          selected: false,
+          group: null,
+        },
+        {
+          order: 8,
+          number: 4,
+          title: "Mission m8",
+          selected: false,
+          group: null,
+        },
       ],
       selected: null,
     });
+  });
+
+  it("marks where a parallel group's rows start and end, and shows no slug for it", () => {
+    const view = pickerView(grouped, null, { chapter: 2 });
+    expect(
+      view.step === "mission" && view.missions.map((m) => m.group),
+    ).toEqual([
+      { first: true, last: false },
+      { first: false, last: true },
+      null,
+      null,
+    ]);
+    const json = JSON.stringify(view);
+    expect(json).not.toContain("g1");
+    expect(json).not.toContain("parallel");
+  });
+
+  it("gives the selected mission's description, or null, and no row a description", () => {
+    const described = pickerView(data, null, { chapter: 2, mission: 6 });
+    expect(described).toMatchObject({
+      selected: {
+        order: 6,
+        number: 2,
+        title: "Mission m6",
+        description: "A job in Region One.",
+      },
+    });
+    const plain = pickerView(data, null, { chapter: 2, mission: 7 });
+    expect(plain).toMatchObject({ selected: { order: 7, description: null } });
+    for (const view of [described, plain]) {
+      for (const row of view.step === "mission" ? view.missions : []) {
+        expect(row).not.toHaveProperty("description");
+      }
+    }
+  });
+
+  it("shows no description until a mission is selected", () => {
+    const json = JSON.stringify(pickerView(data, null, { chapter: 2 }));
+    expect(json).not.toContain("A job in Region One.");
+    expect(json).not.toContain("description");
   });
 
   it("marks the selected mission and lists no other chapter's titles", () => {
@@ -121,6 +195,53 @@ describe("pickerView leaks (real data)", () => {
         for (const o of real.optionalMissions) {
           expect(json).not.toContain(o.title);
         }
+      }
+    }
+  });
+
+  const descriptions = real.missions.flatMap((m) =>
+    m.description === null ? [] : [m.description],
+  );
+  const groupSlugs = real.missions.flatMap((m) =>
+    m.parallelGroup === null ? [] : [m.parallelGroup],
+  );
+
+  it("shows a description only for the selected mission of the opened chapter, once, and no group slug, whoever is current", () => {
+    expect(descriptions.length).toBeGreaterThan(0);
+    for (const current of [null, ...real.missions.map((m) => m.slug)]) {
+      for (const chapter of real.chapters) {
+        const inChapter = real.missions.filter(
+          (m) => m.chapter === chapter.slug,
+        );
+        for (const picked of [undefined, ...inChapter]) {
+          const json = JSON.stringify(
+            pickerView(real, current, {
+              chapter: chapter.order,
+              mission: picked?.order,
+            }),
+          );
+          for (const group of groupSlugs) expect(json).not.toContain(group);
+          for (const d of descriptions) {
+            const shown = json.split(JSON.stringify(d).slice(1, -1)).length - 1;
+            expect(shown, d).toBe(d === picked?.description ? 1 : 0);
+          }
+        }
+      }
+    }
+  });
+
+  it("shows no description for a mission outside the opened chapter", () => {
+    for (const chapter of real.chapters) {
+      for (const outside of real.missions.filter(
+        (m) => m.chapter !== chapter.slug && m.description !== null,
+      )) {
+        const json = JSON.stringify(
+          pickerView(real, null, {
+            chapter: chapter.order,
+            mission: outside.order,
+          }),
+        );
+        expect(json).not.toContain(outside.description);
       }
     }
   });
