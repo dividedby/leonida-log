@@ -1,11 +1,13 @@
+import { headers } from "next/headers";
 import Link from "next/link";
 import { redirect } from "next/navigation";
+import { after } from "next/server";
 import { CategoryHeader } from "@/components/CategoryHeader/CategoryHeader";
 import { NavRow } from "@/components/NavRow/NavRow";
 import { PostcardHeader } from "@/components/PostcardHeader/PostcardHeader";
 import { SearchField } from "@/components/SearchField/SearchField";
 import { TabBar } from "@/components/TabBar/TabBar";
-import { normalizeQuery, searchView } from "@/lib/search";
+import { missKey, normalizeQuery, searchView } from "@/lib/search";
 import { getCurated, getRepository } from "@/lib/server/data";
 import { PlaceRow } from "../PlaceRows";
 import { SectionRows } from "../SectionRows";
@@ -25,12 +27,23 @@ function matchLabel(count: number): string {
   return count === 1 ? "1 match" : `${count} matches`;
 }
 
+/** A router prefetch, which isn't a search: skipped by the zero-result log. */
+function isPrefetch(h: Headers): boolean {
+  return (
+    h.has("next-router-prefetch") ||
+    h.get("purpose")?.toLowerCase() === "prefetch"
+  );
+}
+
 /**
  * Search results (ADR 0015, ADR 0020). The query is matched on the server
  * against the visible sets only (items, opened optional missions, visible POIs
  * and reached areas, with their aliases), so a hidden title gets the same page
  * as a nonsense query.
  * The query is echoed as text and never reaches the page title.
+ * A query with no matches is counted after the response (ADR 0020): a hidden
+ * title and nonsense both count, nothing reads the count back, and a failed
+ * write changes nothing on the page.
  */
 export default async function Search({
   searchParams,
@@ -51,6 +64,17 @@ export default async function Search({
     spoilerMode,
   );
   const searched = normalizeQuery(view.query).length > 0;
+  const key = view.count === 0 ? missKey(view.query) : null;
+  if (key !== null && !isPrefetch(await headers())) {
+    const today = new Date().toISOString().slice(0, 10);
+    after(() => {
+      try {
+        repo.recordSearchMiss(key, today);
+      } catch (error) {
+        console.error("search miss not recorded", error);
+      }
+    });
+  }
   const subtitle = searched ? matchLabel(view.count) : undefined;
 
   return (

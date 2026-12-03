@@ -121,6 +121,19 @@ export const poiVisits = sqliteTable("poi_visits", {
   foundAt: timestamp("found_at").notNull(),
 });
 
+/**
+ * A query that found nothing (ADR 0020), keyed by its normalised words joined
+ * by one space. `last_seen` is a UTC `YYYY-MM-DD`. No user key, IP, user agent
+ * or per-search time, like poi_visits. The app only writes it (the repository
+ * has no read); the scraper's report reads and prunes it. No CHECKs: the row
+ * cap is the repository's, and tightening a CHECK is a table rebuild.
+ */
+export const searchMisses = sqliteTable("search_misses", {
+  query: text("query").primaryKey(),
+  count: integer("count").notNull().default(1),
+  lastSeen: text("last_seen").notNull(),
+});
+
 /** A page a scraper tracks. Server only; never committed or rendered. */
 export const sources = sqliteTable(
   "sources",

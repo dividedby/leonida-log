@@ -1,6 +1,17 @@
-import { existsSync, mkdtempSync, readFileSync, rmSync } from "node:fs";
+import Database from "better-sqlite3";
+import { drizzle } from "drizzle-orm/better-sqlite3";
+import { migrate } from "drizzle-orm/better-sqlite3/migrator";
+import {
+  cpSync,
+  existsSync,
+  mkdtempSync,
+  readFileSync,
+  rmSync,
+  writeFileSync,
+} from "node:fs";
 import { tmpdir } from "node:os";
 import path from "node:path";
+import { fileURLToPath } from "node:url";
 import { afterEach, describe, expect, it } from "vitest";
 import { fixtureData } from "../lib/test-fixtures/curated";
 import { openDatabase } from "../lib/db/open";
@@ -11,7 +22,7 @@ import { renderReport } from "./report";
 import { runScrape } from "./run";
 import { createPoliteFetcher } from "./fetch/politeFetch";
 import { fakeNetwork } from "./test-helpers";
-import type { ReportRow } from "./store";
+import { pruneMisses, topMisses, type ReportRow } from "./store";
 import type { SourceModule } from "./types";
 
 const dbs = tempDbs();
@@ -295,5 +306,230 @@ describe("--purge", () => {
     ).toEqual(["kept"]);
     expect(after.db.select().from(candidates).all()).toHaveLength(1);
     after.close();
+  });
+});
+
+describe("search misses (ADR 0020)", () => {
+  const base = { rows: [], curated, since: "2026-11-25" };
+  const generatedAt = new Date("2026-12-02T12:00:00Z");
+
+  /** Writes rows straight into search_misses, as the app's upsert would have. */
+  function seed(file: string, misses: [string, number, string][]) {
+    const opened = openDatabase(file);
+    const insert = opened.sqlite.prepare(
+      "insert into search_misses (query, count, last_seen) values (?, ?, ?)",
+    );
+    for (const m of misses) insert.run(...m);
+    opened.close();
+  }
+  const stored = (file: string) => {
+    const opened = openDatabase(file);
+    const all = opened.sqlite
+      .prepare("select query from search_misses order by query")
+      .all() as { query: string }[];
+    opened.close();
+    return all.map((r) => r.query);
+  };
+  const reportDir = () => {
+    const dir = mkdtempSync(path.join(tmpdir(), "leonida-report-"));
+    dirs.push(dir);
+    return dir;
+  };
+  const NOW = new Date("2026-12-02T12:00:00Z");
+  // 90 days before 2026-12-02.
+  const CUTOFF = "2026-09-03";
+
+  /** A database one release behind: migrated up to 0004, so no search_misses. */
+  function dbAt0004(): string {
+    const folder = mkdtempSync(path.join(tmpdir(), "leonida-migrations-"));
+    dirs.push(folder);
+    cpSync(fileURLToPath(new URL("../drizzle", import.meta.url)), folder, {
+      recursive: true,
+    });
+    const journalPath = path.join(folder, "meta", "_journal.json");
+    const journal = JSON.parse(readFileSync(journalPath, "utf8"));
+    journal.entries = journal.entries.filter(
+      (e: { tag: string }) => e.tag <= "0004_poi_visits",
+    );
+    writeFileSync(journalPath, JSON.stringify(journal));
+    const file = dbs.empty();
+    const old = new Database(file);
+    migrate(drizzle(old), { migrationsFolder: folder });
+    old.close();
+    return file;
+  }
+
+  describe("renderReport", () => {
+    it("lists queries with total searches and last seen, under a line saying what the total is", () => {
+      const md = renderReport({
+        ...base,
+        generatedAt,
+        misses: [
+          { query: "flying car", count: 7, lastSeen: "2026-12-01" },
+          { query: "zzzz", count: 2, lastSeen: "2026-11-26" },
+        ],
+      });
+      expect(md).toContain("## Top search misses");
+      expect(md).toContain(
+        "Total searches since first seen, for queries seen in this window.",
+      );
+      expect(md).toContain(
+        [
+          "| Query | Total searches | Last seen |",
+          "| --- | --- | --- |",
+          "| flying car | 7 | 2026-12-01 |",
+          "| zzzz | 2 | 2026-11-26 |",
+        ].join("\n"),
+      );
+      // After the candidate sections.
+      expect(md.indexOf("## Top search misses")).toBeGreaterThan(
+        md.indexOf("changed page"),
+      );
+    });
+
+    it("says None for an empty window", () => {
+      const md = renderReport({ ...base, generatedAt, misses: [] });
+      expect(md).toMatch(/## Top search misses\n[\s\S]*\nNone\n$/);
+    });
+
+    it("has no section when the misses weren't read", () => {
+      expect(renderReport({ ...base, generatedAt })).not.toContain(
+        "search misses",
+      );
+    });
+  });
+
+  describe("topMisses and pruneMisses", () => {
+    it("orders by count then query, keeps the window and caps the list", () => {
+      const file = dbs.fresh();
+      seed(file, [
+        ["b", 3, "2026-11-30"],
+        ["a", 3, "2026-11-26"],
+        ["c", 9, "2026-11-25"],
+        ["old", 50, "2026-11-24"],
+        ["d", 1, "2026-12-01"],
+      ]);
+      const opened = openDatabase(file);
+      expect(topMisses(opened.db, "2026-11-25").map((m) => m.query)).toEqual([
+        "c",
+        "a",
+        "b",
+        "d",
+      ]);
+      expect(topMisses(opened.db, "2026-11-25", 2).map((m) => m.query)).toEqual(
+        ["c", "a"],
+      );
+      expect(topMisses(opened.db, "2026-11-25")[0]).toEqual({
+        query: "c",
+        count: 9,
+        lastSeen: "2026-11-25",
+      });
+      opened.close();
+    });
+
+    it("deletes rows last seen before the cutoff and keeps the cutoff day", () => {
+      const file = dbs.fresh();
+      seed(file, [
+        ["before", 1, "2026-09-02"],
+        ["on", 1, "2026-09-03"],
+        ["after", 1, "2026-12-01"],
+      ]);
+      const opened = openDatabase(file);
+      expect(pruneMisses(opened.db, CUTOFF)).toBe(1);
+      opened.close();
+      expect(stored(file)).toEqual(["after", "on"]);
+    });
+  });
+
+  describe("runCli", () => {
+    const run = (file: string, argv: string[], dir: string) =>
+      runCli(
+        argv,
+        { DATABASE_PATH: file, SCRAPE_REPORT_DIR: dir },
+        {
+          curated,
+          modules: [],
+          now: () => NOW,
+          fetchDeps: fakeNetwork({}).deps,
+          log: () => {},
+        },
+      );
+    const rowsAround = (): [string, number, string][] => [
+      ["recent", 4, "2026-11-30"],
+      ["stale in window", 1, "2026-09-02"],
+      ["on the cutoff", 1, "2026-09-03"],
+    ];
+
+    it("reports the misses seen in the window, and a full run then prunes at 90 days", async () => {
+      const file = dbs.fresh();
+      const dir = reportDir();
+      seed(file, rowsAround());
+
+      expect(await run(file, ["--since", "2026-09-01"], dir)).toBe(0);
+
+      const md = readFileSync(
+        path.join(dir, "changed-since-2026-09-01.md"),
+        "utf8",
+      );
+      // The report is written before the prune, so it still lists the stale row.
+      expect(md).toContain("| stale in window | 1 | 2026-09-02 |");
+      expect(md).toContain("| recent | 4 | 2026-11-30 |");
+      expect(stored(file)).toEqual(["on the cutoff", "recent"]);
+    });
+
+    it("prunes nothing on --report-only", async () => {
+      const file = dbs.fresh();
+      const dir = reportDir();
+      seed(file, rowsAround());
+      expect(await run(file, ["--report-only"], dir)).toBe(0);
+      expect(readFileSync(path.join(dir, "latest.md"), "utf8")).toContain(
+        "| recent | 4 | 2026-11-30 |",
+      );
+      expect(stored(file)).toHaveLength(3);
+    });
+
+    it("prunes nothing and writes no report on --dry-run", async () => {
+      const file = dbs.fresh();
+      const dir = reportDir();
+      seed(file, rowsAround());
+      expect(await run(file, ["--dry-run"], dir)).toBe(0);
+      expect(existsSync(path.join(dir, "latest.md"))).toBe(false);
+      expect(stored(file)).toHaveLength(3);
+    });
+
+    it("prunes nothing on --feed-only", async () => {
+      const file = dbs.fresh();
+      seed(file, rowsAround());
+      const feed: SourceModule = {
+        id: "quick",
+        name: "quick",
+        enabled: true,
+        hosts: ["guide.test"],
+        method: "sitemap",
+        hasFeed: true,
+        discover: async () => [],
+      };
+      const code = await runCli(
+        ["--feed-only"],
+        { DATABASE_PATH: file, SCRAPE_REPORT_DIR: reportDir() },
+        {
+          curated,
+          modules: [feed],
+          now: () => NOW,
+          fetchDeps: fakeNetwork({}).deps,
+          log: () => {},
+        },
+      );
+      expect(code).toBe(0);
+      expect(stored(file)).toHaveLength(3);
+    });
+
+    it("still reports, with no misses section, on a database that has no search_misses yet", async () => {
+      const dir = reportDir();
+      expect(await run(dbAt0004(), [], dir)).toBe(0);
+      const md = readFileSync(path.join(dir, "latest.md"), "utf8");
+      expect(md).toContain("# Changed since");
+      expect(md).not.toContain("search misses");
+    });
   });
 });

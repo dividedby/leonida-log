@@ -2,7 +2,7 @@ import { copyFileSync, mkdirSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import type { CuratedData } from "../lib/curated";
 import type { SourceStats } from "./run";
-import type { ReportRow } from "./store";
+import type { MissRow, ReportRow } from "./store";
 
 export const DEFAULT_REPORT_DIR = path.join("data", "scraped", "reports");
 
@@ -26,6 +26,8 @@ export interface ReportInput {
   stats?: SourceStats[];
   /** Source id -> line printed under its heading (a reliability tier). */
   notes?: Record<string, string>;
+  /** Search misses seen in the window (ADR 0020). Absent: no section (a database not yet migrated). */
+  misses?: MissRow[];
 }
 
 function table(header: string[], rows: (string | number)[][]): string {
@@ -161,6 +163,23 @@ export function renderReport(input: ReportInput): string {
           out.push(`  - > ${s.replace(/\s+/g, " ")}`);
       }
     }
+  }
+  if (input.misses) {
+    out.push(
+      "",
+      "## Top search misses",
+      "",
+      "Total searches since first seen, for queries seen in this window.",
+      "",
+    );
+    out.push(
+      input.misses.length === 0
+        ? "None"
+        : table(
+            ["Query", "Total searches", "Last seen"],
+            input.misses.map((m) => [m.query, m.count, m.lastSeen]),
+          ),
+    );
   }
   return `${out.join("\n")}\n`;
 }

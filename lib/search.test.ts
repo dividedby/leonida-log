@@ -4,7 +4,13 @@ import { loadCurated } from "./curated-load";
 import { parseCurated, PLACES_KIND_ORDER, type CuratedData } from "./curated";
 import type { SpoilerMode } from "./db/schema";
 import { mapView } from "./map";
-import { normalizeQuery, searchView, type SearchView } from "./search";
+import {
+  MAX_QUERY_LENGTH,
+  missKey,
+  normalizeQuery,
+  searchView,
+  type SearchView,
+} from "./search";
 import { type FixtureRaw } from "./test-fixtures/curated";
 import {
   bannedAt,
@@ -95,6 +101,31 @@ describe("normalizeQuery", () => {
     ["Dunk’s", ["dunks"]],
   ])("%j gives %j", (query, words) => {
     expect(normalizeQuery(query)).toEqual(words);
+  });
+});
+
+describe("missKey", () => {
+  it.each([
+    ["Déjà  Vu", "deja vu"],
+    ["  Dunk's\tTips!! ", "dunks tips"],
+    ["co-op, heist", "co op heist"],
+  ])("%j is %j: the normalised words joined by one space", (query, key) => {
+    expect(missKey(query)).toBe(key);
+  });
+
+  it.each(["", "   ", "?!"])("gives null for %j", (query) => {
+    expect(missKey(query)).toBeNull();
+  });
+
+  it("keys the first 100 characters only", () => {
+    const head = "a".repeat(MAX_QUERY_LENGTH - 3);
+    expect(missKey(`${head} bb cc dd`)).toBe(`${head} bb`);
+    expect(missKey("x".repeat(500))).toBe("x".repeat(MAX_QUERY_LENGTH));
+  });
+
+  it("is the same shape for a hidden title and for nonsense", () => {
+    expect(missKey("Hidden Title")).toBe("hidden title");
+    expect(missKey("zzzz qqqq")).toBe("zzzz qqqq");
   });
 });
 
