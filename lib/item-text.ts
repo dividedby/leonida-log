@@ -195,6 +195,29 @@ export function optionalMissionTitleLeaks(
   return leaks;
 }
 
+/**
+ * Every optional mission text (title, note and each alias, ADR 0020) that
+ * contains the title of another optional mission that opens after its own
+ * `opens_after` anchor, as the item rule above does for items.
+ */
+export function optionalMissionOptionalNameLeaks(data: CuratedData): string[] {
+  const leaks: string[] = [];
+  for (const o of data.optionalMissions) {
+    for (const text of optionalTexts(o)) {
+      const norm = normalizeAreaName(text);
+      for (const other of data.optionalMissions) {
+        if (
+          other.opensOrder > o.opensOrder &&
+          norm.includes(normalizeAreaName(other.title))
+        ) {
+          leaks.push(`${o.slug} names ${other.title}`);
+        }
+      }
+    }
+  }
+  return leaks;
+}
+
 /** A main mission's global order by slug (0 when unknown). */
 export function missionOrderOf(data: CuratedData): (slug: string) => number {
   const order = new Map(data.missions.map((m) => [m.slug, m.order]));

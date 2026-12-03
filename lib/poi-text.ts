@@ -1,4 +1,9 @@
-import { itemTexts, poiTexts, type CuratedData } from "./curated";
+import {
+  itemTexts,
+  optionalTexts,
+  poiTexts,
+  type CuratedData,
+} from "./curated";
 import {
   chapterNameLeaks,
   missionOrderOf,
@@ -60,4 +65,59 @@ export function itemPoiNameLeaks(data: CuratedData): string[] {
     }
   }
   return leaks;
+}
+
+/** Every text of `texts` that names a POI that becomes visible after the text can show. */
+function hiddenPoiNames(
+  texts: { where: string; text: string; visibleAfter: string }[],
+  data: CuratedData,
+): string[] {
+  const orderOf = missionOrderOf(data);
+  const leaks: string[] = [];
+  for (const t of texts) {
+    const showsAt = orderOf(t.visibleAfter);
+    for (const poi of data.pois) {
+      if (
+        orderOf(poi.visible_after_mission) > showsAt &&
+        namesTitle(t.text, poi.name)
+      ) {
+        leaks.push(`${t.where} names poi ${poi.id}`);
+      }
+    }
+  }
+  return leaks;
+}
+
+/**
+ * Every optional mission whose title, note or an alias (ADR 0020) names a POI
+ * that is hidden at the mission's `opens_after` anchor.
+ */
+export function optionalPoiNameLeaks(data: CuratedData): string[] {
+  return hiddenPoiNames(
+    data.optionalMissions.flatMap((o) =>
+      optionalTexts(o).map((text) => ({
+        where: `optional ${o.slug}`,
+        text,
+        visibleAfter: o.opensAnchor,
+      })),
+    ),
+    data,
+  );
+}
+
+/**
+ * Every POI alias (ADR 0020) that names a POI hidden at the aliased POI's own
+ * gate. A POI's name and description are not read: they may name neighbours.
+ */
+export function poiAliasPoiNameLeaks(data: CuratedData): string[] {
+  return hiddenPoiNames(
+    data.pois.flatMap((p) =>
+      (p.aliases ?? []).map((text) => ({
+        where: `poi ${p.id}`,
+        text,
+        visibleAfter: p.visible_after_mission,
+      })),
+    ),
+    data,
+  );
 }

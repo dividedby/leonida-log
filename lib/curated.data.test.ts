@@ -30,11 +30,14 @@ import {
   itemTrophyNameLeaks,
   namesTitle,
   optionalChapterNameLeaks,
+  optionalMissionOptionalNameLeaks,
   optionalMissionTitleLeaks,
   optionalTrophyNameLeaks,
 } from "./item-text";
 import {
   itemPoiNameLeaks,
+  optionalPoiNameLeaks,
+  poiAliasPoiNameLeaks,
   poiChapterNameLeaks,
   poiMissionTitleLeaks,
   poiTrophyNameLeaks,
@@ -231,6 +234,10 @@ describe("real curated data", () => {
 
   it("no optional mission's title, note or alias names a main mission after its opens_after, except its gate", () => {
     expect(optionalMissionTitleLeaks(data, offListLate)).toEqual([]);
+  });
+
+  it("no optional mission's title, note or alias names an optional mission that opens later", () => {
+    expect(optionalMissionOptionalNameLeaks(data)).toEqual([]);
   });
 
   it("no item or optional mission text or alias names a chapter before it starts, or a trophy before it is visible", () => {
@@ -547,8 +554,10 @@ describe("real curated data", () => {
       expect(poiTrophyNameLeaks(data)).toEqual([]);
     });
 
-    it("no item text names a POI that is hidden at the item's gate", () => {
+    it("no item text, optional mission text or POI alias names a POI that is hidden at its gate", () => {
       expect(itemPoiNameLeaks(data)).toEqual([]);
+      expect(optionalPoiNameLeaks(data)).toEqual([]);
+      expect(poiAliasPoiNameLeaks(data)).toEqual([]);
     });
 
     // ADR 0008: no confidence labels; the doubt lives in evidence.

@@ -342,7 +342,7 @@ export function bannedAt(
         [s.name, ...forms(s.id)].map((t): [string, string] => ["set", t]),
       ),
     ...data.pois
-      .filter((p) => !isTrainingVisible(data, p, mission))
+      .filter((p) => !isPoiVisible(data, p, mission))
       .flatMap((p) =>
         [p.name, ...(p.aliases ?? []), p.description ?? "", ...forms(p.id)]
           .filter((t) => t !== "")
