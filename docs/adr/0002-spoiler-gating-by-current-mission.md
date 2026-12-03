@@ -34,7 +34,7 @@ Optional missions (second amendment, 2026-11-26):
 
 Picker addressing (third amendment, 2026-11-27):
 
-- The picker addresses chapters and missions by number only: the chapter's `order` and the mission's global `order`. Mission and chapter slugs are kebab-cased titles, so a slug in a URL, hidden field or client payload would name the mission. The server action maps the submitted order to a slug (`missionFromOrder`). The original rule showed a title only for the selected mission; the fifth amendment (2026-12-02) replaces that with every title in the opened chapter.
+- The picker addresses chapters and missions by number only: the chapter's `order` and the mission's global `order`. Mission and chapter slugs are kebab-cased titles, so a slug in a URL, hidden field or client payload would name the mission. The server action maps the submitted order to a slug (`missionFromOrder`). The confirm card's two buttons both post that order: "I'm on this mission" saves it, "Completed" saves the next main mission, mapped server-side (`missionAfterOrder`), so the next mission's slug and title never reach the client. The original rule showed a title only for the selected mission; the fifth amendment (2026-12-02) replaces that with every title in the opened chapter.
 - Home's "Mission N of M" is chapter-relative (the mission's number in its chapter, the chapter's mission count). The current mission's chapter and title are reached, so they show.
 - Enforced by `lib/picker.test.ts` and `lib/home.test.ts`, which run every mission as the current one against the real curated data and fail if any main mission title outside the opened chapter, any slug, an unopened optional or an unreached chapter name appears.
 

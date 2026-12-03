@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { loadCurated } from "./curated-load";
-import { missionFromOrder, pickerView } from "./picker";
+import { missionAfterOrder, missionFromOrder, pickerView } from "./picker";
 import { parseCurated } from "./curated";
 import {
   fixtureData,
@@ -127,6 +127,18 @@ describe("pickerView, mission step", () => {
     expect(json).not.toContain("description");
   });
 
+  it("says whether a main mission follows the selected one, and only the last has none", () => {
+    for (const m of data.missions) {
+      const view = pickerView(data, null, {
+        chapter: data.chapters.findIndex((c) => c.slug === m.chapter) + 1,
+        mission: m.order,
+      });
+      expect(view).toMatchObject({
+        selected: { order: m.order, hasNext: m.order !== data.missions.length },
+      });
+    }
+  });
+
   it("marks the selected mission and lists no other chapter's titles", () => {
     const view = pickerView(data, null, { chapter: 2, mission: 6 });
     expect(view).toMatchObject({
@@ -230,6 +242,26 @@ describe("pickerView leaks (real data)", () => {
     }
   });
 
+  it("carries no slug or title of the next mission, even on a chapter's last mission", () => {
+    expect(real.chapters.length).toBeGreaterThan(1);
+    for (const chapter of real.chapters) {
+      const inChapter = real.missions.filter((m) => m.chapter === chapter.slug);
+      const last = inChapter[inChapter.length - 1];
+      const next = real.missions.find((m) => m.order === last.order + 1);
+      const view = pickerView(real, null, {
+        chapter: chapter.order,
+        mission: last.order,
+      });
+      expect(view).toMatchObject({ selected: { hasNext: next !== undefined } });
+      if (!next) continue;
+      const json = JSON.stringify(view);
+      expect(json).not.toContain(next.title);
+      expect(json).not.toContain(next.slug);
+      if (next.description !== null)
+        expect(json).not.toContain(next.description);
+    }
+  });
+
   it("shows no description for a mission outside the opened chapter", () => {
     for (const chapter of real.chapters) {
       for (const outside of real.missions.filter(
@@ -324,5 +356,49 @@ describe("missionFromOrder", () => {
     expect(() => missionFromOrder(data, "tourist-trap")).toThrow(
       /^(?!.*tourist-trap)/,
     );
+  });
+});
+
+describe("missionAfterOrder", () => {
+  it.each([
+    { name: "within a chapter", raw: "1", slug: "m2" },
+    { name: "across a chapter boundary", raw: "4", slug: "m5" },
+    { name: "to the last mission", raw: "7", slug: "m8" },
+  ])("maps order $raw to the next mission, $name", ({ raw, slug }) => {
+    expect(missionAfterOrder(data, raw)).toBe(slug);
+  });
+
+  it.each([
+    { name: "the last mission", raw: "8" },
+    { name: "letters", raw: "abc" },
+    { name: "zero", raw: "0" },
+    { name: "past the end", raw: "9" },
+    { name: "negative", raw: "-1" },
+    { name: "empty", raw: "" },
+    { name: "missing", raw: null },
+    { name: "fractional", raw: "3.5" },
+    { name: "padded", raw: " 3" },
+    { name: "an exponent", raw: "1e1" },
+  ])("rejects $name", ({ raw }) => {
+    expect(() => missionAfterOrder(data, raw)).toThrow();
+  });
+
+  it("does not echo the input in its error", () => {
+    expect(() => missionAfterOrder(data, "tourist-trap")).toThrow(
+      /^(?!.*tourist-trap)/,
+    );
+  });
+
+  it("maps every real mission but the last to the one after it", () => {
+    const last = real.missions[real.missions.length - 1];
+    for (const m of real.missions) {
+      if (m === last) {
+        expect(() => missionAfterOrder(real, String(m.order))).toThrow();
+      } else {
+        expect(missionAfterOrder(real, String(m.order))).toBe(
+          real.missions.find((n) => n.order === m.order + 1)?.slug,
+        );
+      }
+    }
   });
 });

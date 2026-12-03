@@ -39,6 +39,8 @@ export type PickerView =
         number: number;
         title: string;
         description: string | null;
+        /** Whether a main mission follows, so "Completed" can show; the next mission itself never leaves the server. */
+        hasNext: boolean;
       } | null;
     };
 
@@ -85,9 +87,16 @@ export function pickerView(
           number: picked.number,
           title: picked.title,
           description: picked.description,
+          hasNext: data.missions.some((m) => m.order > picked.order),
         }
       : null,
   };
+}
+
+function missionAtOrder(data: CuratedData, raw: string | null) {
+  return raw !== null && /^[0-9]+$/.test(raw)
+    ? data.missions.find((m) => m.order === Number(raw))
+    : undefined;
 }
 
 /**
@@ -98,10 +107,23 @@ export function missionFromOrder(
   data: CuratedData,
   raw: string | null,
 ): string {
-  const mission =
-    raw !== null && /^[0-9]+$/.test(raw)
-      ? data.missions.find((m) => m.order === Number(raw))
-      : undefined;
+  const mission = missionAtOrder(data, raw);
   if (!mission) throw new Error("Invalid mission");
   return mission.slug;
+}
+
+/**
+ * Maps a submitted global mission order to the slug of the main mission after
+ * it, which may open the next chapter ("Completed"). As strict as
+ * `missionFromOrder`, and it also throws on the last mission. The error never
+ * echoes the input.
+ */
+export function missionAfterOrder(
+  data: CuratedData,
+  raw: string | null,
+): string {
+  const mission = missionAtOrder(data, raw);
+  const next = mission && data.missions[data.missions.indexOf(mission) + 1];
+  if (!next) throw new Error("Invalid mission");
+  return next.slug;
 }
