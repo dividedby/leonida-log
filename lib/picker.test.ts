@@ -39,21 +39,21 @@ describe("pickerView, chapter step", () => {
 });
 
 describe("pickerView, mission step", () => {
-  it("lists the chapter's missions by number and global order", () => {
+  it("lists the chapter's missions with number, global order and title", () => {
     expect(pickerView(data, null, { chapter: 2 })).toEqual({
       step: "mission",
       chapter: { order: 2, label: "Chapter 2" },
       missions: [
-        { order: 5, number: 1, selected: false },
-        { order: 6, number: 2, selected: false },
-        { order: 7, number: 3, selected: false },
-        { order: 8, number: 4, selected: false },
+        { order: 5, number: 1, title: "Mission m5", selected: false },
+        { order: 6, number: 2, title: "Mission m6", selected: false },
+        { order: 7, number: 3, title: "Mission m7", selected: false },
+        { order: 8, number: 4, title: "Mission m8", selected: false },
       ],
       selected: null,
     });
   });
 
-  it("shows the title of the selected mission only", () => {
+  it("marks the selected mission and lists no other chapter's titles", () => {
     const view = pickerView(data, null, { chapter: 2, mission: 6 });
     expect(view).toMatchObject({
       step: "mission",
@@ -61,7 +61,9 @@ describe("pickerView, mission step", () => {
     });
     expect(view.step === "mission" && view.missions[1].selected).toBe(true);
     const json = JSON.stringify(view);
-    for (const m of data.missions.filter((m) => m.order !== 6)) {
+    for (const m of data.missions.filter(
+      (m) => m.chapter !== "second-chapter",
+    )) {
       expect(json).not.toContain(m.title);
     }
   });
@@ -84,7 +86,12 @@ describe("pickerView, mission step", () => {
   ])("selects nothing for a mission number $name", ({ mission }) => {
     const view = pickerView(data, null, { chapter: 2, mission });
     expect(view).toMatchObject({ step: "mission", selected: null });
-    expect(JSON.stringify(view)).not.toMatch(/Mission m/);
+    const json = JSON.stringify(view);
+    for (const m of data.missions.filter(
+      (m) => m.chapter !== "second-chapter",
+    )) {
+      expect(json).not.toContain(m.title);
+    }
   });
 });
 
@@ -95,26 +102,66 @@ describe("pickerView leaks (real data)", () => {
     ...real.chapters.map((c) => c.slug),
   ];
 
-  it("names nothing but the selected mission, whichever one is selected", () => {
-    for (const picked of real.missions) {
-      const chapter = real.chapters.find((c) => c.slug === picked.chapter);
-      const json = JSON.stringify(
-        pickerView(real, null, {
-          chapter: chapter?.order,
-          mission: picked.order,
-        }),
-      );
-      for (const title of titles) {
-        if (title !== picked.title) expect(json).not.toContain(title);
+  it("names only the opened chapter's missions, whichever mission is selected", () => {
+    for (const chapter of real.chapters) {
+      const inChapter = real.missions.filter((m) => m.chapter === chapter.slug);
+      for (const picked of [undefined, ...inChapter]) {
+        const json = JSON.stringify(
+          pickerView(real, null, {
+            chapter: chapter.order,
+            mission: picked?.order,
+          }),
+        );
+        for (const m of real.missions) {
+          if (m.chapter === chapter.slug) expect(json).toContain(m.title);
+          else expect(json).not.toContain(m.title);
+        }
+        for (const slug of slugs) expect(json).not.toContain(slug);
+        for (const c of real.chapters) expect(json).not.toContain(c.title);
+        for (const o of real.optionalMissions) {
+          expect(json).not.toContain(o.title);
+        }
       }
-      for (const slug of slugs) expect(json).not.toContain(slug);
-      for (const c of real.chapters) expect(json).not.toContain(c.title);
+    }
+  });
+
+  it("selects nothing and names nothing for a mission outside the opened chapter", () => {
+    for (const chapter of real.chapters) {
+      for (const outside of real.missions.filter(
+        (m) => m.chapter !== chapter.slug,
+      )) {
+        const view = pickerView(real, null, {
+          chapter: chapter.order,
+          mission: outside.order,
+        });
+        expect(view).toMatchObject({ step: "mission", selected: null });
+        expect(JSON.stringify(view)).not.toContain(outside.title);
+      }
+    }
+  });
+
+  it("names a chapter only when reached, whichever chapter is opened", () => {
+    for (const current of real.missions) {
+      const reached = real.chapters.find((c) => c.slug === current.chapter);
+      for (const chapter of real.chapters) {
+        const json = JSON.stringify(
+          pickerView(real, current.slug, { chapter: chapter.order }),
+        );
+        for (const c of real.chapters) {
+          if (c.order <= (reached?.order ?? 0)) continue;
+          expect(json).not.toContain(c.title);
+        }
+        for (const o of real.optionalMissions) {
+          expect(json).not.toContain(o.title);
+        }
+      }
     }
   });
 
   it("names no chapter on first run, and no slug at the chapter step", () => {
     const json = JSON.stringify(pickerView(real, null, {}));
     for (const c of real.chapters) expect(json).not.toContain(c.title);
+    for (const title of titles) expect(json).not.toContain(title);
     for (const slug of slugs) expect(json).not.toContain(slug);
   });
 

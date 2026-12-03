@@ -24,6 +24,7 @@ All notable changes to this project are documented in this file. The format is b
 
 ### Changed
 
+- The onboarding and change-mission picker lists every mission's number and title in the chapter the user opens, instead of "Mission 1, Mission 2…" (owner ruling 2026-12-02, ADR 0002 fifth amendment): users don't know their mission number. The subtitle now reads "Every mission in this chapter, in order." Chapter names are unchanged ("Chapter N" until reached), no other chapter's titles, no optional mission and no slug reach the page, and URLs, hidden fields and the action stay order-only.
 - Every install, new and existing, starts as the standard edition (both editions unowned), so the four Ultimate Edition items and three shops above are hidden until Own is chosen on More > Settings.
 - 26 aliases on 20 entries from the source-title sweep (docs/plans/v8.md step 2b): optional missions, two items and three POIs, such as "Alien Dreams" for UFO Abduction and "Los Santos Corkers" for the motel cards. Reviewed by the owner; no gate or other text changed, and the text rules pass.
 - The empty search page's note now reads "Search looks through the checklist, the optional missions you've opened, the places and areas you've reached." for every query (ADR 0020; it still never says whether anything hidden matched).

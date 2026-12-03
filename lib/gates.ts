@@ -15,12 +15,13 @@ import {
  * The current mission is always a main mission; optional missions never enter
  * the picker or the order.
  *
- * Naming rules (ADR 0002): nothing here returns a mission title. Callers look
- * titles up with missionTitle() and may show only
+ * Naming rules (ADR 0002): nothing here returns a mission title, except
+ * missionsInChapter (the picker's opened chapter). Callers look titles up with
+ * missionTitle() and may show only
  *  - the current mission and earlier ones,
  *  - the next gate's mission (ExitSign),
  *  - a locked summary's unlockMission (LockedRow, always a main mission),
- *  - the one mission the user picks in the picker,
+ *  - every mission in the chapter the user opens in the picker,
  *  - an optional mission's own title, from its opens_after anchor on
  *    (gateOptionals and safeToLeave only return opened ones).
  * Cutoffs are shown as a countdown (closesIn, countdownLabel), never by name.
@@ -203,9 +204,11 @@ export interface PickerMission {
   order: number;
   /** 1-based number inside the chapter. */
   number: number;
+  /** Shown in the picker once the user opens the chapter (ADR 0002, 2026-12-02). */
+  title: string;
 }
 
-/** A chapter's missions by number only. Titles are looked up for the one the user picks. */
+/** A chapter's missions with number and title, for the picker's opened chapter only. */
 export function missionsInChapter(
   data: CuratedData,
   chapter: string,
@@ -215,7 +218,12 @@ export function missionsInChapter(
   }
   return data.missions
     .filter((m) => m.chapter === chapter)
-    .map((m) => ({ slug: m.slug, order: m.order, number: m.chapterOrder }));
+    .map((m) => ({
+      slug: m.slug,
+      order: m.order,
+      number: m.chapterOrder,
+      title: m.title,
+    }));
 }
 
 export function missionTitle(data: CuratedData, mission: string): string {

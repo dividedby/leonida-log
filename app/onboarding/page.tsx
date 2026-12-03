@@ -19,8 +19,9 @@ function numberParam(value: string | string[] | undefined): number | undefined {
 /**
  * Story position picker: chapter, then mission. Plain GET links, no client
  * JS. Chapters and missions are addressed by number only (slugs spell
- * titles), and a title shows only for the selected mission (ADR 0002). Also
- * serves as the "Change story position" screen once a mission is saved.
+ * titles); the opened chapter lists every mission's number and title, and no
+ * other chapter's titles show (ADR 0002). Also serves as the "Change story
+ * position" screen once a mission is saved.
  */
 export default async function Onboarding({
   searchParams,
@@ -69,7 +70,7 @@ export default async function Onboarding({
           <PostcardHeader
             eyebrow={view.chapter.label}
             title="Which mission?"
-            subtitle="Missions are listed by number."
+            subtitle="Every mission in this chapter, in order."
           />
           <main className={styles.main}>
             <ul className={styles.list}>
@@ -100,7 +101,8 @@ export default async function Onboarding({
                       className={styles.row}
                       href={`/onboarding?chapter=${view.chapter.order}&mission=${mission.order}`}
                     >
-                      Mission {mission.number}
+                      <span className={styles.number}>{mission.number}</span>
+                      {mission.title}
                     </Link>
                   )}
                 </li>
