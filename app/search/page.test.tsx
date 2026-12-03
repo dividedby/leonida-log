@@ -553,8 +553,12 @@ describe("/search leaks nothing past the current mission", () => {
         state.checked = checked;
         state.visits = visits;
         const ref = withoutHidden(real, mission.slug);
-        const banned = bannedAt(real, mission.slug);
         const visibleText = visibleTextAt(real, mission.slug);
+        // Hidden text that no visible text contains, escaped once per mission
+        // rather than once per render.
+        const banned = bannedAt(real, mission.slug)
+          .filter(([, text]) => !visibleText.some((s) => s.includes(text)))
+          .map(([kind, text]) => [kind, text, escaped(text)] as const);
 
         for (const query of new Set(leakQueries(real, mission.slug))) {
           state.data = real;
@@ -574,9 +578,8 @@ describe("/search leaks nothing past the current mission", () => {
           const body = markup
             .replace(`value="${echo}"`, "")
             .replace(`matches “${echo}”.`, "");
-          for (const [kind, text] of banned) {
-            if (visibleText.some((s) => s.includes(text))) continue;
-            if (body.includes(escaped(text))) {
+          for (const [kind, text, html] of banned) {
+            if (body.includes(html)) {
               leaks.push(`${mission.slug}: ${kind} "${text}" for "${query}"`);
             }
           }
