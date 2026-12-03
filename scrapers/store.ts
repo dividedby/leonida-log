@@ -1,6 +1,11 @@
-import { desc, eq, gte, sql } from "drizzle-orm";
+import { asc, desc, eq, gte, lt, sql } from "drizzle-orm";
 import type { Db } from "../lib/db/open";
-import { candidates, sources, type ChangeKind } from "../lib/db/schema";
+import {
+  candidates,
+  searchMisses,
+  sources,
+  type ChangeKind,
+} from "../lib/db/schema";
 
 /** Never-fetched baseline rows carry this fetched_at (the column is not null). */
 export const NEVER_FETCHED = new Date(0);
@@ -177,4 +182,39 @@ export function candidatesSince(db: Conn, since: Date): ReportRow[] {
     .where(gte(candidates.createdAt, since))
     .orderBy(desc(candidates.createdAt), desc(candidates.id))
     .all();
+}
+
+export interface MissRow {
+  query: string;
+  /** Total searches since the row was created, kept alive by later hits. */
+  count: number;
+  /** UTC `YYYY-MM-DD`. */
+  lastSeen: string;
+}
+
+/**
+ * Queries seen on or after `since` (`YYYY-MM-DD`, compared as text), most
+ * searched first. The app only writes this table (ADR 0020); this is its one reader.
+ */
+export function topMisses(db: Conn, since: string, limit = 20): MissRow[] {
+  return db
+    .select({
+      query: searchMisses.query,
+      count: searchMisses.count,
+      lastSeen: searchMisses.lastSeen,
+    })
+    .from(searchMisses)
+    .where(gte(searchMisses.lastSeen, since))
+    .orderBy(desc(searchMisses.count), asc(searchMisses.query))
+    .limit(limit)
+    .all();
+}
+
+/** Deletes rows last seen before `cutoff` (`YYYY-MM-DD`); a row on the cutoff day stays. Returns the count deleted. */
+export function pruneMisses(db: Conn, cutoff: string): number {
+  return db
+    .delete(searchMisses)
+    .where(lt(searchMisses.lastSeen, cutoff))
+    .returning({ query: searchMisses.query })
+    .all().length;
 }

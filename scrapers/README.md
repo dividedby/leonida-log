@@ -98,6 +98,10 @@ What it watches is in `scrapers/config/github.yaml` (validated with zod on load)
 
 Each run writes `changed-since-<YYYY-MM-DD>.md` and `latest.md` to the report directory (`--since`, default 7 days back). It opens with per-source counts (discovered, fetched, unchanged, changed, new, baselined, deferred, robots-blocked, errors), then lists changed pages grouped by gate hint (story order, then "No gate hint") and source: title, URL, change kind, remote modified, mission hints with order numbers, headings added or removed, paragraph counts and up to three short snippets. Read it, open the sources worth a look, and promote facts into `data/curated/` by hand with a source link. The file holds scraped snippets: it stays on the server and is never committed.
 
+After the candidates the report has a "Top search misses" section (ADR 0020): the queries players searched that matched nothing they had reached, last seen inside the report window, top 20 by count, with total searches and last seen. The count is the total since the row was created, not that week's, so read it as a hint; the line under the heading says so. "None" means no miss was seen in the window. The queries are typed text and stay in the report on the server, never in git.
+
+The table behind it, `search_misses`, is written by the app and read here. A full run prunes it after writing the report: rows last seen more than 90 days before the run are deleted. `--report-only`, `--dry-run` and `--feed-only` prune nothing. A database that has no `search_misses` yet (the migration not run) still gets its report, without the section.
+
 ## On the server
 
 A second timer polls the KeenGamer feed every 4 hours (`deploy/leonida-log-feed.timer`, which starts `leonida-log-feed.service`: `leonida-log-scrape --feed-only`, same image and container, no report, no `OnFailure`; see [../deploy/README.md](../deploy/README.md)). The weekly report picks up what those polls stored.
