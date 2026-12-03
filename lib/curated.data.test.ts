@@ -153,7 +153,7 @@ describe("real curated data", () => {
       });
     });
 
-    it("describes all 22 Chapter 1 missions", () => {
+    it("describes every Chapter 1 main mission", () => {
       expect(
         described
           .filter((m) => m.chapter === "just-like-paradise")
