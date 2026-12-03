@@ -1,7 +1,8 @@
 import Link from "next/link";
+import { Chip } from "@/components/Chip/Chip";
 import { PostcardHeader } from "@/components/PostcardHeader/PostcardHeader";
 import { PrimaryButton } from "@/components/PrimaryButton/PrimaryButton";
-import { pickerView, type PickerView } from "@/lib/picker";
+import { pickerView, type PickerStatus, type PickerView } from "@/lib/picker";
 import { getCurated, getRepository } from "@/lib/server/data";
 import { saveCompletedPosition, saveStoryPosition } from "./actions";
 import styles from "./page.module.css";
@@ -11,6 +12,44 @@ export const dynamic = "force-dynamic";
 
 type MissionView = Extract<PickerView, { step: "mission" }>;
 type MissionRow = MissionView["missions"][number];
+
+/** Whether anything is marked; if so every row keeps a tick-wide slot so titles line up. */
+function anyMarked(rows: { status: PickerStatus }[]): boolean {
+  return rows.some((r) => r.status !== "ahead");
+}
+
+/**
+ * A filled pink tick for a completed row, with "Completed" for screen readers.
+ * With `reserve`, other rows get an empty slot of the same width.
+ */
+function DoneTick({
+  status,
+  reserve,
+}: {
+  status: PickerStatus;
+  reserve: boolean;
+}) {
+  if (status === "done") {
+    return (
+      <>
+        <span className={styles.tick} aria-hidden="true" />
+        <span className={styles.srOnly}>Completed</span>
+      </>
+    );
+  }
+  return reserve ? (
+    <span className={styles.tickSlot} aria-hidden="true" />
+  ) : null;
+}
+
+/** The teal chip on the row that holds the saved current mission. */
+function HereChip({ status }: { status: PickerStatus }) {
+  return status === "current" ? (
+    <span className={styles.here}>
+      <Chip variant="tip">You&apos;re here</Chip>
+    </span>
+  ) : null;
+}
 
 /** A parallel group's rows sit together under one "Any order" label (ADR 0022). */
 function rowBlocks(missions: MissionRow[]): (MissionRow | MissionRow[])[] {
@@ -38,8 +77,13 @@ function MissionItem({
         <form className={styles.selected} action={saveStoryPosition}>
           <input type="hidden" name="mission" value={view.selected.order} />
           <p className={styles.selectedTitle}>
+            <DoneTick
+              status={view.selected.status}
+              reserve={anyMarked(view.missions)}
+            />
             <span className={styles.number}>{view.selected.number}</span>
             {view.selected.title}
+            <HereChip status={view.selected.status} />
           </p>
           {view.selected.description !== null ? (
             <p className={styles.description}>{view.selected.description}</p>
@@ -60,8 +104,13 @@ function MissionItem({
           className={styles.row}
           href={`/onboarding?chapter=${view.chapter.order}&mission=${mission.order}`}
         >
+          <DoneTick
+            status={mission.status}
+            reserve={anyMarked(view.missions)}
+          />
           <span className={styles.number}>{mission.number}</span>
           {mission.title}
+          <HereChip status={mission.status} />
         </Link>
       )}
     </li>
@@ -84,6 +133,8 @@ function numberParam(value: string | string[] | undefined): number | undefined {
  * shows its description; missions that can be played in either order are
  * grouped under "Any order" (ADR 0022). "Completed" saves the next main mission
  * (the server maps the same posted order); it is absent on the last mission.
+ * Against the saved mission, completed chapters and missions show a pink tick
+ * and the one holding it a "You're here" chip; nothing is marked on first run.
  */
 export default async function Onboarding({
   searchParams,
@@ -114,7 +165,12 @@ export default async function Onboarding({
                       className={styles.row}
                       href={`/onboarding?chapter=${chapter.order}`}
                     >
+                      <DoneTick
+                        status={chapter.status}
+                        reserve={anyMarked(view.chapters)}
+                      />
                       {chapter.label}
+                      <HereChip status={chapter.status} />
                     </Link>
                   </li>
                 ))}
