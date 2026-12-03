@@ -68,7 +68,7 @@ export function itemPoiNameLeaks(data: CuratedData): string[] {
 }
 
 /** Every text of `texts` that names a POI that becomes visible after the text can show. */
-function hiddenPoiNames(
+export function hiddenPoiNames(
   texts: { where: string; text: string; visibleAfter: string }[],
   data: CuratedData,
 ): string[] {

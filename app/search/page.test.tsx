@@ -77,7 +77,7 @@ const headings = (markup: string) =>
   [...markup.matchAll(/<h2 class="[^"]*">([^<]*)<\/h2>/g)].map((m) => m[1]);
 
 const NOTE =
-  "Search looks through the checklist, the optional missions you&#x27;ve opened, the places and areas you&#x27;ve reached.";
+  "Search looks through the checklist, the optional missions you&#x27;ve opened, the places, collectible spots and areas you&#x27;ve reached.";
 
 // Early enough that few areas are reached, late enough that the Keys are.
 const MISSION = "ambulance-chaser";

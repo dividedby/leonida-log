@@ -4,6 +4,7 @@ import styles from "./LockedRow.module.css";
 /**
  * `kind` "counts" words it for a trophy's hidden links ("N more count toward it
  * after ..."), "sets" for a Collections group's hidden sets ("N more sets
+ * unlock after ...") and "spots" for a set page's hidden spots ("N more spots
  * unlock after ...").
  */
 export function LockedRow({

@@ -7,10 +7,13 @@ import {
   type Trophy,
 } from "./curated";
 import {
+  addSpots,
   fixtureRaw,
   groupMissions,
   type FixtureRaw,
 } from "./test-fixtures/curated";
+
+type Obj = Record<string, unknown>;
 
 describe("parseCurated", () => {
   it("derives order, chapter order and counts", () => {
@@ -2510,6 +2513,222 @@ describe("parseCurated", () => {
     ])("accepts $name", ({ edit }) => {
       const raw = fixtureRaw();
       edit(raw);
+      expect(() => parseCurated(raw)).not.toThrow();
+    });
+  });
+
+  describe("collectible spots (ADR 0023)", () => {
+    // addSpots: sp1 (m1, total 4) lists sp1-01 (m1, r1), sp1-02 (m3, r1),
+    // sp1-03 (m5, r2) and sp1-04 (m6, d1); sp2 (m2, total 6) lists two spots;
+    // sp3 (m5, total 2) lists two. Areas: r1 m1, r2 m5, d1 m6.
+    const withSpots = () => addSpots(fixtureRaw());
+    type RawSet = { id: string; spots: Obj[] };
+    const setOf = (raw: FixtureRaw, id: string) =>
+      raw.collectibles.sets.find((s) => s.id === id) as unknown as RawSet;
+
+    it("parses spots onto their set, with the evidence note stripped", () => {
+      const { collectibles } = parseCurated(withSpots());
+      const sp1 = collectibles.find((s) => s.id === "sp1")!;
+      expect(
+        sp1.spots?.map((p) => [p.id, p.area, p.visible_after_mission]),
+      ).toEqual([
+        ["sp1-01", "r1", "m1"],
+        ["sp1-02", "r1", "m3"],
+        ["sp1-03", "r2", "m5"],
+        ["sp1-04", "d1", "m6"],
+      ]);
+      expect(sp1.spots?.[0]).toMatchObject({
+        location: "Behind the old cannery, beneath a pier crane.",
+        sources: [{ url: "https://example.com/guide" }],
+      });
+      expect(JSON.stringify(collectibles)).not.toContain('"evidence"');
+      expect(collectibles.find((s) => s.id === "s1")).not.toHaveProperty(
+        "spots",
+      );
+    });
+
+    it("accepts a spot at the same mission as its set, and a set listing exactly its total", () => {
+      const raw = withSpots();
+      setOf(raw, "sp1").spots[0].visible_after_mission = "m1";
+      expect(() => parseCurated(raw)).not.toThrow();
+      const exact = withSpots();
+      setOf(exact, "sp2").spots.push(
+        ...setOf(exact, "sp1").spots.map((p, i) => ({
+          ...p,
+          id: `sp2-x${i}`,
+          visible_after_mission: "m6",
+        })),
+      );
+      // 2 + 4 spots in a set of 6.
+      expect(() => parseCurated(exact)).not.toThrow();
+    });
+
+    const invalid: {
+      name: string;
+      edit: (raw: FixtureRaw) => void;
+      error: string;
+    }[] = [
+      {
+        name: "a spot visible before its set",
+        edit: (r) => (setOf(r, "sp3").spots[0].visible_after_mission = "m4"),
+        error:
+          'collectibles.yaml: set "sp3" spot "sp3-01" becomes visible before its set (spot visible_after_mission < set visible_after_mission)',
+      },
+      {
+        name: "a spot whose area shows after the spot",
+        edit: (r) => (setOf(r, "sp1").spots[0].area = "r2"),
+        error:
+          'collectibles.yaml: set "sp1" spot "sp1-01" has area "r2" which becomes visible after the spot (area visible_after_mission > spot visible_after_mission)',
+      },
+      {
+        name: "a spot in an unknown area",
+        edit: (r) => (setOf(r, "sp1").spots[0].area = "nowhere"),
+        error:
+          'collectibles.yaml: set "sp1" spot "sp1-01" has unknown area "nowhere"',
+      },
+      {
+        name: "a spot with an unknown visible_after_mission",
+        edit: (r) => (setOf(r, "sp1").spots[0].visible_after_mission = "nope"),
+        error:
+          'collectibles.yaml: set "sp1" spot "sp1-01" has unknown visible_after_mission "nope"',
+      },
+      {
+        name: "a spot gated to an optional mission",
+        edit: (r) => (setOf(r, "sp1").spots[0].visible_after_mission = "o1"),
+        error:
+          'collectibles.yaml: set "sp1" spot "sp1-01" has unknown visible_after_mission "o1"',
+      },
+      {
+        name: "more spots than the set's total",
+        edit: (r) =>
+          setOf(r, "sp3").spots.push({
+            ...setOf(r, "sp3").spots[0],
+            id: "sp3-03",
+          }),
+        error:
+          'collectibles.yaml: set "sp3" lists 3 spots, more than its total 2',
+      },
+      {
+        name: "a spot id used twice in a set",
+        edit: (r) => (setOf(r, "sp1").spots[1].id = "sp1-01"),
+        error: 'collectibles.yaml: duplicate spot id "sp1-01"',
+      },
+      {
+        name: "a spot id used in two sets",
+        edit: (r) => (setOf(r, "sp2").spots[0].id = "sp1-01"),
+        error: 'collectibles.yaml: duplicate spot id "sp1-01"',
+      },
+      {
+        name: "a spot id that is an item id",
+        edit: (r) => (setOf(r, "sp1").spots[0].id = "a"),
+        error: 'collectibles.yaml: spot id "a" is also an item id',
+      },
+      {
+        name: "a spot id that is a mission slug",
+        edit: (r) => (setOf(r, "sp1").spots[0].id = "m4"),
+        error: 'collectibles.yaml: spot id "m4" is also a mission slug',
+      },
+      {
+        name: "a spot id that is an optional mission slug",
+        edit: (r) => (setOf(r, "sp1").spots[0].id = "o3"),
+        error: 'collectibles.yaml: spot id "o3" is also a mission slug',
+      },
+      {
+        name: "a spot id that is a challenge id",
+        edit: (r) => (setOf(r, "sp1").spots[0].id = "ch1"),
+        error: 'collectibles.yaml: spot id "ch1" is also a challenge id',
+      },
+      {
+        name: "a spot id that is a trophy id",
+        edit: (r) => (setOf(r, "sp1").spots[0].id = "tr2"),
+        error: 'collectibles.yaml: spot id "tr2" is also a trophy id',
+      },
+      {
+        name: "a spot id that is a set id",
+        edit: (r) => (setOf(r, "sp1").spots[0].id = "s1"),
+        error: 'collectibles.yaml: spot id "s1" is also a set id',
+      },
+      {
+        name: "a spot id that is a POI id",
+        edit: (r) => (setOf(r, "sp1").spots[0].id = "p1"),
+        error: 'collectibles.yaml: spot id "p1" is also a poi id',
+      },
+      {
+        name: "a romance id that is a spot id",
+        edit: (r) => (r.romance.raises[0].id = "sp1-01"),
+        error: 'romance.yaml: id "sp1-01" is also a spot id',
+      },
+      {
+        name: "a criminal profile id that is a spot id",
+        edit: (r) => (r.criminalProfile.tiers[0].id = "sp1-01"),
+        error: 'criminal-profile.yaml: id "sp1-01" is also a spot id',
+      },
+      {
+        name: "a spot location of 21 words",
+        edit: (r) =>
+          (setOf(r, "sp1").spots[0].location = Array(21)
+            .fill("word")
+            .join(" ")),
+        error:
+          'collectibles.yaml: set "sp1" spot "sp1-01" has a location of 21 words (at most 20)',
+      },
+      {
+        name: "a blank location",
+        edit: (r) => (setOf(r, "sp1").spots[0].location = "  "),
+        error: "collectibles.yaml: sets.6.spots.0.location",
+      },
+      {
+        name: "a spot without a location",
+        edit: (r) => delete setOf(r, "sp1").spots[0].location,
+        error: "collectibles.yaml: sets.6.spots.0.location",
+      },
+      {
+        name: "a spot without an area",
+        edit: (r) => delete setOf(r, "sp1").spots[0].area,
+        error: "collectibles.yaml: sets.6.spots.0.area",
+      },
+      {
+        name: "a spot without visible_after_mission",
+        edit: (r) => delete setOf(r, "sp1").spots[0].visible_after_mission,
+        error: "collectibles.yaml: sets.6.spots.0.visible_after_mission",
+      },
+      {
+        name: "a spot without a source",
+        edit: (r) => (setOf(r, "sp1").spots[0].sources = []),
+        error: "collectibles.yaml: sets.6.spots.0.sources",
+      },
+      {
+        name: "a spot source over http",
+        edit: (r) =>
+          (setOf(r, "sp1").spots[0].sources = [
+            { url: "http://example.com", title: "x", accessed: "2026-11-25" },
+          ]),
+        error: "collectibles.yaml: sets.6.spots.0.sources.0.url",
+      },
+      {
+        name: "an unknown spot field (a position is not added yet)",
+        edit: (r) => (setOf(r, "sp1").spots[0].x = 10),
+        error: 'collectibles.yaml: sets.6.spots.0: Unrecognized key: "x"',
+      },
+      {
+        name: "an invalid spot evidence basis",
+        edit: (r) => (setOf(r, "sp1").spots[0].evidence = { basis: "unknown" }),
+        error: "collectibles.yaml: sets.6.spots.0.evidence.basis",
+      },
+    ];
+
+    it.each(invalid)("rejects $name", ({ edit, error }) => {
+      const raw = withSpots();
+      edit(raw);
+      const run = () => parseCurated(raw);
+      expect(run).toThrow(CuratedValidationError);
+      expect(run).toThrow(error);
+    });
+
+    it("accepts a location of exactly 20 words and a spot with no evidence", () => {
+      const raw = withSpots();
+      setOf(raw, "sp1").spots[0].location = Array(20).fill("word").join(" ");
+      delete setOf(raw, "sp1").spots[1].evidence;
       expect(() => parseCurated(raw)).not.toThrow();
     });
   });

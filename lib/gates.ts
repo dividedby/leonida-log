@@ -1,6 +1,8 @@
 import {
   isDiscoveryKind,
   type Area,
+  type CollectibleSet,
+  type CollectibleSpot,
   type CuratedData,
   type Gate,
   type Item,
@@ -440,7 +442,8 @@ export function isSetVisible(
  * Whether the user may write a count for set `id` at `current`: the set is
  * visible. A hidden, unknown, item, trophy or mission id is not, so a forged
  * form can't reach a set past the current mission. Sets are never tickable:
- * isTickable stays false for their ids.
+ * isTickable stays false for their ids. A complete set (ADR 0023) is counted
+ * from its spots; the action rejects it.
  */
 export function isSetCountable(
   data: CuratedData,
@@ -449,6 +452,65 @@ export function isSetCountable(
 ): boolean {
   const set = data.collectibles.find((s) => s.id === id);
   return set !== undefined && isSetVisible(data, set, current);
+}
+
+/**
+ * A collectible spot's gate (ADR 0023): visible when its set is visible, its
+ * own visible_after_mission is reached and its area is visible. The set's
+ * rule is the TrainingGate one, the spot's own is the same rule over the
+ * spot's mission and area, so a spot is never visible before either.
+ */
+function isSpotShown(
+  data: CuratedData,
+  set: CollectibleSet,
+  spot: CollectibleSpot,
+  current: string,
+): boolean {
+  return (
+    isSetVisible(data, set, current) && isTrainingVisible(data, spot, current)
+  );
+}
+
+/** A set's visible spots in file order; none while the set itself is hidden. */
+export function visibleSpots(
+  data: CuratedData,
+  set: CollectibleSet,
+  current: string,
+): CollectibleSpot[] {
+  if (!isSetVisible(data, set, current)) return [];
+  return (set.spots ?? []).filter((p) => isTrainingVisible(data, p, current));
+}
+
+/**
+ * Whether spot `spotId` shows at `current`: its set is visible, its
+ * visible_after_mission is reached and its area is visible. An unknown id, or
+ * the id of anything but a spot, is not.
+ */
+export function isSpotVisible(
+  data: CuratedData,
+  current: string,
+  spotId: string,
+): boolean {
+  for (const set of data.collectibles) {
+    const spot = set.spots?.find((p) => p.id === spotId);
+    if (spot) return isSpotShown(data, set, spot, current);
+  }
+  return false;
+}
+
+/**
+ * The hidden spots of a visible set, for its page's LockedRow: only the count
+ * and the earliest unlock mission's title show, never a hidden spot's text or
+ * area. Null while the set is hidden (its group's LockedRow counts it, not its
+ * spots) or when no spot is hidden.
+ */
+export function lockedSpots(
+  data: CuratedData,
+  set: CollectibleSet,
+  current: string,
+): LockedRow | null {
+  if (!isSetVisible(data, set, current)) return null;
+  return lockedRow(data, trainingLocked(data, set.spots ?? [], current));
 }
 
 /**
@@ -485,9 +547,9 @@ export function isPoiMarkable(
 
 /**
  * Whether the user may tick `id` at `current`: a visible item, an opened
- * optional mission, a visible Fitness challenge or a visible trophy. Anything
- * hidden or unknown is not, so a forged form can't reach content past the
- * current mission.
+ * optional mission, a visible Fitness challenge, a visible trophy or a visible
+ * collectible spot (ADR 0023). Anything hidden or unknown is not, so a forged
+ * form can't reach content past the current mission.
  */
 export function isTickable(
   data: CuratedData,
@@ -501,5 +563,6 @@ export function isTickable(
   const challenge = data.training.challenges.find((c) => c.id === id);
   if (challenge) return isTrainingVisible(data, challenge, current);
   const trophy = data.trophies.find((t) => t.id === id);
-  return trophy !== undefined && isTrophyVisible(data, trophy, current);
+  if (trophy) return isTrophyVisible(data, trophy, current);
+  return isSpotVisible(data, current, id);
 }

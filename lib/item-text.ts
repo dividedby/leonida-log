@@ -6,6 +6,7 @@ import {
   poiTexts,
   profileTexts,
   romanceTexts,
+  spotTexts,
   trainingTexts,
   trophyTexts,
   type CuratedData,
@@ -42,6 +43,7 @@ export function namesTitle(text: string, title: string): boolean {
  *    (ADR 0018, ADR 0020),
  *  - trophy name and requirement: its visible_after_mission (ADR 0014),
  *  - collectible set name: its visible_after_mission (ADR 0016),
+ *  - collectible spot location: the spot's own visible_after_mission (ADR 0023),
  *  - Romance level name/summary, raise and lower text and stakes lines, and
  *    Criminal profile tier moves/effects: the entry's visible_after_mission
  *    (ADR 0019).
@@ -94,6 +96,9 @@ export function itemTitleLeaks(data: CuratedData): string[] {
     check(t.where, t.text, orderOf(t.visibleAfter));
   }
   for (const t of collectibleTexts(data.collectibles)) {
+    check(t.where, t.text, orderOf(t.visibleAfter));
+  }
+  for (const t of spotTexts(data.collectibles)) {
     check(t.where, t.text, orderOf(t.visibleAfter));
   }
   for (const t of romanceTexts(data.romance)) {

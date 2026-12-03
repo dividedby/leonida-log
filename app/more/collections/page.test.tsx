@@ -4,7 +4,8 @@ import { beforeEach, describe, expect, it, vi } from "vitest";
 import { collectionsView } from "@/lib/collections";
 import type { CuratedData } from "@/lib/curated";
 import { loadCurated } from "@/lib/curated-load";
-import { fixtureData } from "@/lib/test-fixtures/curated";
+import { fixtureData, spotData } from "@/lib/test-fixtures/curated";
+import { bannedAt, mixedChecked } from "@/lib/test-fixtures/hidden";
 import { thrownDigest } from "@/lib/test-fixtures/next";
 
 const real = loadCurated();
@@ -13,6 +14,7 @@ const state = vi.hoisted(() => ({
   data: null as unknown as CuratedData,
   current: null as string | null,
   counts: new Map<string, number>(),
+  checked: new Set<string>(),
 }));
 
 vi.mock("server-only", () => ({}));
@@ -24,6 +26,7 @@ vi.mock("@/lib/server/data", () => ({
       currentMission: state.current,
     }),
     collectibleCounts: () => state.counts,
+    checkedItemIds: () => state.checked,
   }),
 }));
 
@@ -67,6 +70,7 @@ beforeEach(() => {
   state.data = real;
   state.current = "ambulance-chaser";
   state.counts = new Map();
+  state.checked = new Set();
 });
 
 describe("/more/collections", () => {
@@ -345,4 +349,78 @@ describe("/more/collections", () => {
       expect(leaks).toEqual([]);
     },
   );
+});
+
+describe("/more/collections with spots (ADR 0023)", () => {
+  const spots = spotData();
+  beforeEach(() => {
+    state.data = spots;
+    state.current = "m6";
+  });
+
+  it("links a set that lists spots to its page, and a set that lists none to nothing", () => {
+    const markup = render();
+    expect(markup).toContain('href="/more/collections/sp1"');
+    expect(markup).toContain('href="/more/collections/sp2"');
+    expect(markup).not.toContain('href="/more/collections/s1"');
+    expect(markup.match(/href="\/more\/collections\//g)).toHaveLength(3);
+  });
+
+  it("shows a complete set read-only from its ticks, and keeps the stepper on a partial set and a set with no spots", () => {
+    state.checked = new Set(["sp1-01", "sp1-02"]);
+    state.counts = new Map([["sp1", 4]]);
+    const root = parse(render());
+    const labels = root
+      .querySelectorAll("button")
+      .map((b) => b.getAttribute("aria-label"));
+    expect(labels).not.toContain("One more Set sp1");
+    expect(labels).toContain("One more Set sp2");
+    expect(labels).toContain("One more Set s1");
+    const bar = root.querySelector('[aria-label="Set sp1: 2 of 4"]');
+    expect(bar?.getAttribute("aria-valuenow")).toBe("2");
+    expect(root.text).toContain("2 of 4 found");
+  });
+
+  it("counts a complete set at 100% only from its ticks, in its group and the header", () => {
+    const base = collectionsView(spots, "m6", new Map(), new Set());
+    state.counts = new Map([["sp1", 4]]);
+    expect(render()).toContain(
+      `${base.header.at100} of ${base.header.visible} sets at 100%`,
+    );
+    state.checked = new Set(["sp1-01", "sp1-02", "sp1-03", "sp1-04"]);
+    expect(render()).toContain(
+      `${base.header.at100 + 1} of ${base.header.visible} sets at 100%`,
+    );
+  });
+
+  it("ignores a complete set's stored count: the bar follows the ticks", () => {
+    state.counts = new Map([["sp1", 4]]);
+    const markup = render();
+    expect(markup).toContain('aria-label="Set sp1: 0 of 4"');
+    expect(markup).not.toContain("Set sp1: 4 of 4");
+  });
+
+  it("names no hidden spot, set or area at any mission, whatever is ticked or stored", () => {
+    state.checked = mixedChecked(spots);
+    state.counts = new Map(spots.collectibles.map((s) => [s.id, 2]));
+    const leaks: string[] = [];
+    for (const mission of spots.missions) {
+      state.current = mission.slug;
+      const markup = render();
+      for (const [kind, text] of bannedAt(spots, mission.slug)) {
+        if (kind === "spot" && markup.includes(escaped(text))) {
+          leaks.push(`${mission.slug}: ${text}`);
+        }
+      }
+      // A spot's text is never on this screen, visible or not.
+      for (const set of spots.collectibles) {
+        for (const spot of set.spots ?? []) {
+          if (markup.includes(escaped(spot.location))) {
+            leaks.push(`${mission.slug}: location ${spot.id}`);
+          }
+        }
+      }
+    }
+    expect(leaks).toEqual([]);
+  });
 });

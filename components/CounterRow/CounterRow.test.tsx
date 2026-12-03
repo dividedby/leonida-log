@@ -13,6 +13,9 @@ const base: CounterRowView = {
   completionTarget: null,
   trophy: null,
   ticks: { completion: null, trophy: null },
+  complete: false,
+  oldCount: null,
+  href: null,
 };
 
 function render(row: Partial<CounterRowView> = {}): HTMLElement {
@@ -180,5 +183,51 @@ describe("CounterRow", () => {
     expect(bar?.querySelector("div")?.getAttribute("style")).toBe(
       "width:50.0%",
     );
+  });
+
+  describe("a complete set (ADR 0023)", () => {
+    it("shows a read-only count with the same bar and ticks, and no stepper or number field", () => {
+      const root = render({
+        complete: true,
+        found: 9,
+        ticks: { completion: 9, trophy: null },
+      });
+      expect(root.text).toContain("9 of 18 found");
+      expect(root.querySelectorAll("button")).toHaveLength(0);
+      expect(root.querySelectorAll("form")).toHaveLength(0);
+      expect(root.querySelectorAll("details")).toHaveLength(0);
+      expect(root.querySelectorAll("input")).toHaveLength(0);
+      const bar = root.querySelector('[role="progressbar"]');
+      expect(bar?.getAttribute("aria-valuenow")).toBe("9");
+      expect(bar?.querySelectorAll("i")).toHaveLength(1);
+    });
+
+    it("keeps the targets line", () => {
+      expect(render({ complete: true, completionTarget: 15 }).text).toContain(
+        "100% at 15",
+      );
+    });
+  });
+
+  describe("a set with a page", () => {
+    it("links the name to the page, for a partial and a complete set alike, and keeps the stepper on a partial one", () => {
+      const partial = render({ href: "/more/collections/card-sets" });
+      expect(partial.querySelector("a")?.getAttribute("href")).toBe(
+        "/more/collections/card-sets",
+      );
+      expect(partial.querySelector("a")?.text).toBe("Card sets");
+      expect(byLabel(partial, "One more Card sets")).toBeDefined();
+      const complete = render({
+        complete: true,
+        href: "/more/collections/card-sets",
+      });
+      expect(complete.querySelector("a")?.getAttribute("href")).toBe(
+        "/more/collections/card-sets",
+      );
+    });
+
+    it("has no link without a page", () => {
+      expect(render().querySelectorAll("a")).toHaveLength(0);
+    });
   });
 });

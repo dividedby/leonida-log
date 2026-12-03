@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { CounterRowView } from "@/lib/collections";
 import styles from "./CounterRow.module.css";
 
@@ -35,6 +36,10 @@ export function targetsLine(
  * big jumps. No client JS. A save re-keys the `<details>`, which closes it. The bar
  * has a pink tick at the completion target and a teal one at the trophy target,
  * each only where the view puts one (short of the total).
+ *
+ * A complete set (ADR 0023) counts its ticked spots: the stepper gives way to
+ * a read-only "N of M found" with the same bar and ticks. A set with a page
+ * (`href`) links its name there, with a chevron.
  */
 export function CounterRow({
   id,
@@ -44,6 +49,8 @@ export function CounterRow({
   completionTarget,
   trophy,
   ticks,
+  complete,
+  href,
   action,
 }: CounterRowView & {
   action: (formData: FormData) => void | Promise<void>;
@@ -72,46 +79,70 @@ export function CounterRow({
     <div className={styles.row}>
       <div className={styles.top}>
         <p className={styles.text}>
-          <span className={styles.name}>{name}</span>
+          <span className={styles.name}>
+            {href ? (
+              <Link className={styles.open} href={href}>
+                {name}
+                <svg
+                  width="8"
+                  height="14"
+                  viewBox="0 0 8 14"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="m1 1 6 6-6 6" />
+                </svg>
+              </Link>
+            ) : (
+              name
+            )}
+          </span>
           <span className={styles.of}>
             {found} of {total}
+            {complete ? " found" : ""}
           </span>
           {targets ? <span className={styles.targets}>{targets}</span> : null}
         </p>
-        <div className={styles.stepper}>
-          {step("One fewer", Math.max(0, found - 1), "−", found <= 0)}
-          <details key={`${id}-${found}`} name="counter-number">
-            <summary
-              className={styles.value}
-              aria-label={`${name}, ${found} of ${total}. Enter a number`}
-            >
-              {found}
-            </summary>
-            <form action={action} className={styles.panel}>
-              <input type="hidden" name="id" value={id} />
-              <input
-                className={styles.field}
-                type="number"
-                name="found"
-                inputMode="numeric"
-                min={0}
-                max={total}
-                step={1}
-                required
-                defaultValue={found}
-                aria-label={`${name}, number found`}
-              />
-              <button
-                type="submit"
-                className={styles.save}
-                aria-label={`Save ${name}`}
+        {complete ? null : (
+          <div className={styles.stepper}>
+            {step("One fewer", Math.max(0, found - 1), "−", found <= 0)}
+            <details key={`${id}-${found}`} name="counter-number">
+              <summary
+                className={styles.value}
+                aria-label={`${name}, ${found} of ${total}. Enter a number`}
               >
-                Save
-              </button>
-            </form>
-          </details>
-          {step("One more", Math.min(total, found + 1), "+", found >= total)}
-        </div>
+                {found}
+              </summary>
+              <form action={action} className={styles.panel}>
+                <input type="hidden" name="id" value={id} />
+                <input
+                  className={styles.field}
+                  type="number"
+                  name="found"
+                  inputMode="numeric"
+                  min={0}
+                  max={total}
+                  step={1}
+                  required
+                  defaultValue={found}
+                  aria-label={`${name}, number found`}
+                />
+                <button
+                  type="submit"
+                  className={styles.save}
+                  aria-label={`Save ${name}`}
+                >
+                  Save
+                </button>
+              </form>
+            </details>
+            {step("One more", Math.min(total, found + 1), "+", found >= total)}
+          </div>
+        )}
       </div>
       <div
         className={styles.bar}

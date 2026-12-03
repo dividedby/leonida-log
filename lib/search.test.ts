@@ -11,7 +11,7 @@ import {
   searchView,
   type SearchView,
 } from "./search";
-import { type FixtureRaw } from "./test-fixtures/curated";
+import { addSpots, type FixtureRaw } from "./test-fixtures/curated";
 import {
   bannedAt,
   leakQueries,
@@ -234,6 +234,7 @@ describe("searchView matching", () => {
         areas: [],
         pois: [],
         groups: [],
+        spots: [],
       });
     }
     // Once reached, the same entries are found.
@@ -323,6 +324,7 @@ describe("searchView aliases (ADR 0020)", () => {
         areas: [],
         pois: [],
         groups: [],
+        spots: [],
       });
       expect(rowIds(searchView(fixture, late, none, q))).toEqual([id]);
     },
@@ -392,6 +394,7 @@ describe("searchView POIs (ADR 0020)", () => {
         areas: [],
         pois: [],
         groups: [],
+        spots: [],
       });
     }
   });
@@ -468,6 +471,7 @@ describe("searchView empty and capped queries", () => {
       areas: [],
       pois: [],
       groups: [],
+      spots: [],
     });
   });
 
@@ -844,4 +848,217 @@ describe("search is no oracle (ADR 0015)", () => {
     // under a loaded local run.
     120_000,
   );
+});
+
+describe("searchView spots (ADR 0023)", () => {
+  // addSpots on the search fixture: at m6 every spot shows. sp1-01 "Behind the
+  // old cannery, beneath a pier crane." (r1), sp1-02 "...flooded storm drain..."
+  // (m3, r1), sp1-03 "...reef shelf..." (m5, r2), sp1-04 "...jetty..." (m6, d1);
+  // sp2-01 (m2) and sp2-02 (m4) in r1; sp3 (m5) in r2.
+  const spotsFixture = parseCurated(addSpots(searchRaw()));
+  const spotIds = (view: SearchView) =>
+    view.spots.map((g) => [g.id, g.rows.map((r) => r.id)]);
+
+  it("matches a visible spot on its location, as a row under its set", () => {
+    const view = searchView(spotsFixture, "m6", none, "cannery");
+    expect(view.spots).toEqual([
+      {
+        id: "sp1",
+        name: "Set sp1",
+        href: "/more/collections/sp1",
+        done: 0,
+        total: 1,
+        rows: [
+          {
+            id: "sp1-01",
+            location: "Behind the old cannery, beneath a pier crane.",
+            checked: false,
+            area: { slug: "r1", name: "Region One" },
+          },
+        ],
+      },
+    ]);
+    expect(view.count).toBe(1);
+    expect(view.groups).toEqual([]);
+  });
+
+  it("matches every visible spot of a set on the set's name, grouped by set in collectibles order", () => {
+    expect(spotIds(searchView(spotsFixture, "m6", none, "set sp"))).toEqual([
+      ["sp1", ["sp1-01", "sp1-02", "sp1-03", "sp1-04"]],
+      ["sp2", ["sp2-01", "sp2-02"]],
+      ["sp3", ["sp3-01", "sp3-02"]],
+    ]);
+    expect(spotIds(searchView(spotsFixture, "m6", none, "set sp2"))).toEqual([
+      ["sp2", ["sp2-01", "sp2-02"]],
+    ]);
+  });
+
+  it("ANDs the words across a spot's location and its set's name", () => {
+    expect(spotIds(searchView(spotsFixture, "m6", none, "sp1 jetty"))).toEqual([
+      ["sp1", ["sp1-04"]],
+    ]);
+    expect(searchView(spotsFixture, "m6", none, "sp2 jetty").spots).toEqual([]);
+  });
+
+  it("counts ticked matches as done, and the spots in the header count", () => {
+    const view = searchView(
+      spotsFixture,
+      "m6",
+      new Set(["sp1-01", "sp1-04", "a"]),
+      "set sp1",
+    );
+    expect(view.spots[0]).toMatchObject({ done: 2, total: 4 });
+    expect(view.spots[0].rows.map((r) => r.checked)).toEqual([
+      true,
+      false,
+      false,
+      true,
+    ]);
+    const all = searchView(spotsFixture, "m6", none, "o");
+    expect(all.count).toBe(
+      all.areas.length +
+        all.pois.length +
+        all.groups.reduce((n, g) => n + g.rows.length, 0) +
+        all.spots.reduce((n, g) => n + g.rows.length, 0),
+    );
+    expect(all.spots.length).toBeGreaterThan(0);
+  });
+
+  it("leaves a spot hidden by its own gate, its area or its set unmatched, ticked or not", () => {
+    const everything = mixedChecked(spotsFixture);
+    for (const [mission, query] of [
+      ["m2", "storm drain"],
+      ["m4", "reef shelf"],
+      ["m5", "jetty"],
+      ["m4", "set sp3"],
+      ["m4", "quarry gate"],
+      ["m1", "bowling alley"],
+    ]) {
+      expect(
+        searchView(spotsFixture, mission, everything, query),
+        query,
+      ).toEqual({
+        query,
+        count: 0,
+        areas: [],
+        pois: [],
+        groups: [],
+        spots: [],
+      });
+    }
+    expect(spotIds(searchView(spotsFixture, "m5", none, "reef shelf"))).toEqual(
+      [["sp1", ["sp1-03"]]],
+    );
+  });
+
+  it("does not match a spot by its area's name", () => {
+    expect(searchView(spotsFixture, "m6", none, "district one").spots).toEqual(
+      [],
+    );
+  });
+
+  it("withoutHidden keeps a visible set's visible spots only, and no set without one", () => {
+    // At m3: sp1 shows sp1-01 and sp1-02; sp2 shows sp2-01 (sp2-02 is m4);
+    // sp3 is hidden until m5. s1 to s6 list no spots.
+    const trimmed = withoutHidden(spotsFixture, "m3");
+    expect(
+      trimmed.collectibles.map((s) => [s.id, s.spots?.map((p) => p.id)]),
+    ).toEqual([
+      ["sp1", ["sp1-01", "sp1-02"]],
+      ["sp2", ["sp2-01"]],
+    ]);
+    const text = JSON.stringify(trimmed);
+    for (const hidden of ["sp1-03", "sp1-04", "sp2-02", "sp3", "reef shelf"]) {
+      expect(text).not.toContain(hidden);
+    }
+    // A spot hidden only by its area stays out, though its own gate is reached.
+    const early = structuredClone(spotsFixture);
+    early.collectibles.find(
+      (s) => s.id === "sp1",
+    )!.spots![2].visible_after_mission = "m1";
+    expect(
+      withoutHidden(early, "m3").collectibles[0].spots?.map((p) => p.id),
+    ).toEqual(["sp1-01", "sp1-02"]);
+  });
+
+  it("probes every hidden spot's location and id, and no visible spot's", () => {
+    const queries = leakQueries(spotsFixture, "m3");
+    for (const probe of [
+      "Along the reef shelf past the red buoy.",
+      "sp1-03",
+      "sp1 03",
+      "Under the jetty, facing the open water.",
+      "Hanging above the marina fuel dock.",
+      // A spot of a hidden set.
+      "Carved into the west quarry gate.",
+      "sp3-01",
+      "Set sp3",
+    ]) {
+      expect(queries).toContain(probe);
+    }
+    for (const visible of [
+      "Behind the old cannery, beneath a pier crane.",
+      "sp1-01",
+      "Inside the flooded storm drain below the overpass.",
+      "sp2 01",
+    ]) {
+      expect(queries).not.toContain(visible);
+    }
+  });
+
+  it("bans every hidden spot's location and id on a page, and no visible spot's", () => {
+    const banned = bannedAt(spotsFixture, "m3");
+    expect(banned).toEqual(
+      expect.arrayContaining([
+        ["spot", "Along the reef shelf past the red buoy."],
+        ["spot", "sp1-03"],
+        ["spot", "sp1 04"],
+        ["spot", "Carved into the west quarry gate."],
+        ["spot", "sp3-02"],
+      ]),
+    );
+    const spotTexts = banned.filter(([k]) => k === "spot").map(([, t]) => t);
+    expect(spotTexts).not.toContain("sp1-01");
+    expect(spotTexts).not.toContain(
+      "Behind the old cannery, beneath a pier crane.",
+    );
+    expect(bannedAt(spotsFixture, "m7").filter(([k]) => k === "spot")).toEqual(
+      [],
+    );
+  });
+
+  it("on the fixture with spots, full data equals data with every hidden thing removed", () => {
+    for (const [checked, found] of [
+      [mixedChecked(spotsFixture), mixedFound(spotsFixture)],
+      [
+        new Set(
+          spotsFixture.collectibles
+            .flatMap((s) => s.spots ?? [])
+            .map((p) => p.id),
+        ),
+        none,
+      ],
+      [none, none],
+    ]) {
+      expect(leaks(spotsFixture, checked, found, "safe")).toEqual([]);
+    }
+  });
+
+  it("the comparison sees a difference: a reference missing a visible spot gives another view", () => {
+    // Canary: if the swap were dead, every equality above would be vacuous.
+    const trimmed = withoutHidden(spotsFixture, "m3");
+    const missing = {
+      ...trimmed,
+      collectibles: trimmed.collectibles.map((s) => ({
+        ...s,
+        spots: s.spots?.filter((p) => p.id !== "sp1-01"),
+      })),
+    };
+    expect(
+      isDeepStrictEqual(
+        searchView(trimmed, "m3", none, "cannery"),
+        searchView(missing, "m3", none, "cannery"),
+      ),
+    ).toBe(false);
+  });
 });
