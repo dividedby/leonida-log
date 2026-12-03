@@ -110,7 +110,8 @@ function detailOf(poi: Poi): string {
   return [lead, poi.fee ?? ""].filter((part) => part !== "").join(" · ");
 }
 
-function placeRow(
+/** One POI's row, as the Places screen, the area sheets and search (ADR 0020) show it. */
+export function placeRow(
   data: CuratedData,
   current: string,
   poi: Poi,
