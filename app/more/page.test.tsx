@@ -2,13 +2,17 @@ import { parse } from "node-html-parser";
 import { renderToStaticMarkup } from "react-dom/server";
 import { beforeEach, describe, expect, it, vi } from "vitest";
 import { collectionsView } from "@/lib/collections";
+import type { CuratedData } from "@/lib/curated";
 import { loadCurated } from "@/lib/curated-load";
 import { placesView } from "@/lib/places";
+import { spotData } from "@/lib/test-fixtures/curated";
 
 const state = vi.hoisted(() => ({
   current: null as string | null,
   counts: new Map<string, number>(),
   visits: new Set<string>(),
+  checked: new Set<string>(),
+  data: null as CuratedData | null,
   owns: { ultimate: false, "gta-plus": false },
 }));
 const real = loadCurated();
@@ -16,7 +20,7 @@ const real = loadCurated();
 vi.mock("server-only", () => ({}));
 vi.mock("./actions", () => ({ setTheme: vi.fn(), setOwnership: vi.fn() }));
 vi.mock("@/lib/server/data", () => ({
-  getCurated: () => real,
+  getCurated: () => state.data ?? real,
   getRepository: () => ({
     getProgress: () => ({
       currentMission: state.current,
@@ -25,6 +29,7 @@ vi.mock("@/lib/server/data", () => ({
     }),
     collectibleCounts: () => state.counts,
     poiVisits: () => state.visits,
+    checkedItemIds: () => state.checked,
   }),
 }));
 
@@ -34,6 +39,8 @@ beforeEach(() => {
   state.current = real.missions[0].slug;
   state.counts = new Map();
   state.visits = new Set();
+  state.checked = new Set();
+  state.data = null;
   state.owns = { ultimate: false, "gta-plus": false };
 });
 
@@ -99,6 +106,25 @@ describe("/more", () => {
     const subtitle = `${stored.length} of ${view.header.visible} sets at 100%`;
     expect(link?.text).toContain(subtitle);
     expect(link?.getAttribute("aria-label")).toBe(`Collections, ${subtitle}`);
+  });
+
+  it("counts a complete set at 100% from its ticked spots, not its stored count (ADR 0023)", () => {
+    const spots = spotData();
+    state.data = spots;
+    state.current = "m6";
+    const subtitle = () =>
+      parse(renderToStaticMarkup(More()))
+        .querySelector('a[href="/more/collections"]')
+        ?.getAttribute("aria-label");
+    const base = collectionsView(spots, "m6", new Map(), new Set()).header;
+    state.counts = new Map([["sp1", 4]]);
+    expect(subtitle()).toBe(
+      `Collections, ${base.at100} of ${base.visible} sets at 100%`,
+    );
+    state.checked = new Set(["sp1-01", "sp1-02", "sp1-03", "sp1-04"]);
+    expect(subtitle()).toBe(
+      `Collections, ${base.at100 + 1} of ${base.visible} sets at 100%`,
+    );
   });
 
   it("counts visible sets only, so an early mission never shows the full total", () => {

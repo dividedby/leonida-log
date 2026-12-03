@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, it } from "vitest";
-import { fixtureData } from "../test-fixtures/curated";
+import { fixtureData, spotData } from "../test-fixtures/curated";
 import { openDatabase, type OpenedDatabase } from "./open";
 import {
   createRepository,
@@ -224,6 +224,22 @@ describe("setItemChecked", () => {
     expect(repo.checkedItemIds()).toEqual(new Set(["ch2"]));
     repo.setItemChecked("ch2", false);
     expect(repo.checkedItemIds().size).toBe(0);
+  });
+
+  it("ticks a collectible spot's id, and rejects it when the data lists no such spot", () => {
+    const opened = openDatabase(dbs.fresh());
+    connections.push(opened);
+    const withSpots = createRepository(opened.db, spotData());
+    withSpots.setItemChecked("sp1-02", true);
+    expect(withSpots.checkedItemIds()).toEqual(new Set(["sp1-02"]));
+    withSpots.toggleItem("sp3-01");
+    expect(withSpots.checkedItemIds()).toEqual(new Set(["sp1-02", "sp3-01"]));
+    withSpots.setItemChecked("sp1-02", false);
+    expect(withSpots.checkedItemIds()).toEqual(new Set(["sp3-01"]));
+    // The default fixture has no spots, so its repository doesn't know the id.
+    expect(() => setup().repo.setItemChecked("sp1-02", true)).toThrow(
+      UnknownRefError,
+    );
   });
 
   it.each([true, false])("rejects an unknown item (checked=%s)", (checked) => {

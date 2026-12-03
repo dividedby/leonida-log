@@ -33,6 +33,24 @@
   font-weight: 600;
 }
 
+/* A set with a page: the name is a 44px link with a chevron. */
+.open {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  color: inherit;
+}
+
+.open svg {
+  color: var(--muted);
+}
+
+.open:focus-visible {
+  outline: 3px solid var(--pink-text);
+  outline-offset: 2px;
+}
+
 /* Inline-block: it drops to the next line whole, never splits or overlaps the stepper. */
 .of {
   display: inline-block;

@@ -8,8 +8,10 @@ import { TabBar } from "@/components/TabBar/TabBar";
 import { areaSheet, type SheetLink } from "@/lib/map";
 import { areaPlacesView } from "@/lib/places";
 import { getCurated, getRepository } from "@/lib/server/data";
+import { areaSpotGroups } from "@/lib/spots";
 import { PlaceRow } from "../../PlaceRows";
 import { SectionRows } from "../../SectionRows";
+import { SpotSetSection } from "../../SpotRows";
 import styles from "../page.module.css";
 
 // Reads the database per request; build has no DATABASE_PATH.
@@ -53,6 +55,13 @@ export default async function AreaScreen({
     repo.poiVisits(),
     spoilerMode,
   );
+  // Collectible spots (ADR 0023): visible ones only, with no LockedRow or hidden count.
+  const spotSets = areaSpotGroups(
+    curated,
+    currentMission,
+    area,
+    repo.checkedItemIds(),
+  );
 
   return (
     <div className={styles.frame}>
@@ -91,6 +100,9 @@ export default async function AreaScreen({
             ))}
           </section>
         ) : null}
+        {spotSets.map((group) => (
+          <SpotSetSection key={group.id} group={group} />
+        ))}
         {sheet.kind === "county" ? (
           <LinkGroup title="Towns" links={sheet.towns} />
         ) : null}

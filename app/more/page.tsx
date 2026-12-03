@@ -25,6 +25,7 @@ export default function More() {
     curated,
     currentMission,
     getRepository().collectibleCounts(),
+    getRepository().checkedItemIds(),
   ).header;
   // Visible discovery POIs only, for the same reason (ADR 0018).
   const places = placesView(

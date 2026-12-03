@@ -10,6 +10,7 @@ import {
   poiTexts,
   profileTexts,
   romanceTexts,
+  spotTexts,
   trainingTexts,
   trophyCountIssues,
   trophyTexts,
@@ -54,6 +55,13 @@ import {
   romanceTrophyNameLeaks,
 } from "./romance-text";
 import { sourceNameLeaks } from "./source-text";
+import {
+  spotChapterNameLeaks,
+  spotMissionTitleLeaks,
+  spotNearCopies,
+  spotPoiNameLeaks,
+  spotTrophyNameLeaks,
+} from "./spot-text";
 import { trainingMissionTitleLeaks } from "./training-text";
 import {
   trophyChapterNameLeaks,
@@ -61,6 +69,7 @@ import {
   trophyNearCopies,
 } from "./trophy-text";
 import { MISSION_DESCRIPTION_LINES } from "./test-fixtures/mission-descriptions";
+import { SPOT_SUMMARY_LINES } from "./test-fixtures/spot-summaries";
 import { TROPHY_DESCRIPTION_LINES } from "./test-fixtures/trophy-descriptions";
 
 /** Confidence wording is background only, never rendered (ADR 0008). */
@@ -812,7 +821,13 @@ describe("real curated data", () => {
     const order = new Map(data.missions.map((m) => [m.slug, m.order]));
     const raw = parse(
       readFileSync(path.join(CURATED_DIR, "collectibles.yaml"), "utf8"),
-    ) as { sets: { id: string; evidence?: { note?: string } }[] };
+    ) as {
+      sets: {
+        id: string;
+        evidence?: { note?: string };
+        spots?: { id: string; evidence?: { note?: string } }[];
+      }[];
+    };
 
     it("lists the fourteen counted sets, grouped in the screen's order", () => {
       expect(sets.map((s) => [s.group, s.id])).toEqual([
@@ -951,6 +966,69 @@ describe("real curated data", () => {
       for (const s of raw.sets) {
         expect(s.evidence?.note?.trim().length ?? 0, s.id).toBeGreaterThan(0);
       }
+    });
+
+    // ADR 0023: collectible spots. The real data lists none until the pilot
+    // data PR, so these hold vacuously now and guard every spot that lands.
+    describe("spots (ADR 0023)", () => {
+      const spots = sets.flatMap((s) => s.spots ?? []);
+      const rawSpots = raw.sets.flatMap((s) => s.spots ?? []);
+
+      it("cites at least one https source on every spot", () => {
+        for (const spot of spots) {
+          expect(spot.sources.length, spot.id).toBeGreaterThan(0);
+          for (const source of spot.sources) {
+            expect(source.url, spot.id).toMatch(/^https:\/\//);
+          }
+        }
+      });
+
+      it("keeps evidence out of the parsed data", () => {
+        expect(JSON.stringify(spots)).not.toContain('"evidence"');
+      });
+
+      it("carries an evidence note on every spot in the file", () => {
+        expect(rawSpots.map((p) => p.id)).toEqual(spots.map((p) => p.id));
+        for (const spot of rawSpots) {
+          expect(
+            spot.evidence?.note?.trim().length ?? 0,
+            spot.id,
+          ).toBeGreaterThan(0);
+        }
+      });
+
+      // ADR 0002, 0008, 0010, 0014, 0018, 0023: the text rules run over each
+      // spot's location, read at the spot's own gate.
+      it("no location names an area, an item title, a mission, a chapter, a hidden trophy or a hidden POI before it is visible", () => {
+        const own = (leaks: string[]) =>
+          leaks.filter((l) => l.startsWith("spot "));
+        expect(own(areaTextLeaks(data))).toEqual([]);
+        expect(own(itemTitleLeaks(data))).toEqual([]);
+        expect(spotMissionTitleLeaks(data)).toEqual([]);
+        expect(spotChapterNameLeaks(data)).toEqual([]);
+        expect(spotTrophyNameLeaks(data)).toEqual([]);
+        expect(spotPoiNameLeaks(data)).toEqual([]);
+      });
+
+      it("no location names a source or attributes a fact to guides or players", () => {
+        expect(
+          sourceNameLeaks(data).filter((l) => l.startsWith("spot ")),
+        ).toEqual([]);
+      });
+
+      it("has no confidence wording in any location", () => {
+        for (const t of spotTexts(sets)) {
+          expect(t.text, t.where).not.toMatch(DOUBT);
+        }
+      });
+
+      it("has a location that is not a near copy of the research run's summary lines", () => {
+        const ids = new Set(spots.map((p) => p.id));
+        expect(
+          Object.keys(SPOT_SUMMARY_LINES).filter((id) => !ids.has(id)),
+        ).toEqual([]);
+        expect(spotNearCopies(data, SPOT_SUMMARY_LINES)).toEqual([]);
+      });
     });
 
     it("says 'VI Field Guide only' in the evidence of each set that rests on it alone", () => {

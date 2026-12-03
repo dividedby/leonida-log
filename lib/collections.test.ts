@@ -140,6 +140,10 @@ describe("collectionsView", () => {
       completionTarget: 40,
       trophy: { name: "Trophy tr2", target: 25 },
       ticks: { completion: 40, trophy: 25 },
+      // A set with no spots: manual counter, no page.
+      complete: false,
+      oldCount: null,
+      href: null,
     });
   });
 

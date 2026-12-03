@@ -27,6 +27,9 @@ import { normalize } from "./normalize";
  * optional area), like a training entry. A set id is stored in
  * collectible_counts, not item_checks, but it still shares one id space with
  * items, missions, challenges and trophies so an id never names two things.
+ * A set may list `spots` (ADR 0023): each with its own area, location line,
+ * visible_after_mission, sources and evidence. A spot tick is stored in
+ * item_checks under the spot's id, so spot ids share the one id space too.
  *
  * romance.yaml and criminal-profile.yaml (ADR 0019) hold the two v7 guidance
  * screens' text: the relationship level ladder, what raises and lowers it and
@@ -277,6 +280,22 @@ export const COLLECTIBLE_GROUPS = [
   "discovery",
 ] as const;
 
+/** The longest a spot's location may be, in words (ADR 0023). */
+export const SPOT_LOCATION_MAX_WORDS = 20;
+
+/** One findable spot of a collectible set (ADR 0023). A later ADR may add a position. */
+const spotSchema = z.strictObject({
+  id: slug,
+  area: slug,
+  /** One line in our own words: how to find it. The spot row's label. */
+  location: text,
+  visible_after_mission: slug,
+  sources: requiredSources,
+  evidence: evidenceSchema.optional(),
+});
+
+type RawSpot = z.infer<typeof spotSchema>;
+
 const collectibleSetSchema = z.strictObject({
   id: slug,
   name: text,
@@ -289,6 +308,8 @@ const collectibleSetSchema = z.strictObject({
   trophy_target: z.int().min(1).optional(),
   visible_after_mission: slug,
   area: slug.optional(),
+  /** Where each one is (ADR 0023). A set is complete when it lists exactly `total`. */
+  spots: z.array(spotSchema).optional(),
   sources: requiredSources,
   evidence: evidenceSchema.optional(),
 });
@@ -547,8 +568,21 @@ export type ShopSubtype = (typeof SHOP_SUBTYPES)[number];
 export type Trophy = Omit<RawTrophy, "evidence">;
 export type TrophyGrade = (typeof TROPHY_GRADES)[number];
 export type TrophyKind = (typeof TROPHY_KINDS)[number];
-/** A collectible set as the app sees it: research background (`evidence`) removed. */
-export type CollectibleSet = Omit<RawCollectibleSet, "evidence">;
+/** A collectible spot as the app sees it: research background (`evidence`) removed. */
+export type CollectibleSpot = Omit<RawSpot, "evidence">;
+/** A collectible set as the app sees it: research background (`evidence`) removed, on its spots too. */
+export type CollectibleSet = Omit<RawCollectibleSet, "evidence" | "spots"> & {
+  spots?: CollectibleSpot[];
+};
+/**
+ * Whether a set's count comes from its ticked spots (ADR 0023): it lists
+ * exactly `total` of them. A set with fewer, or none, keeps the manual counter.
+ */
+export function isSetComplete(
+  set: Pick<CollectibleSet, "spots" | "total">,
+): boolean {
+  return (set.spots?.length ?? 0) === set.total;
+}
 export type CollectibleGroup = (typeof COLLECTIBLE_GROUPS)[number];
 /** A romance.yaml entry as the app sees it: research background (`evidence`) removed. */
 export type RomanceLevel = Omit<RawRomanceLevel, "evidence">;
@@ -887,6 +921,29 @@ export function collectibleTexts(sets: CollectibleSet[]): CollectibleText[] {
   }));
 }
 
+/** One piece of collectible spot text the app can render, and the mission it can first show at. */
+export interface SpotText {
+  where: string;
+  text: string;
+  visibleAfter: string;
+}
+
+/**
+ * The renderable text of every collectible spot (ADR 0023), for the text rules:
+ * its location, no earlier than the spot's own visible_after_mission (its set
+ * and area show no later, which parseCurated checks). Source titles and
+ * evidence are never rendered.
+ */
+export function spotTexts(sets: CollectibleSet[]): SpotText[] {
+  return sets.flatMap((s) =>
+    (s.spots ?? []).map((p) => ({
+      where: `spot ${p.id}`,
+      text: p.location,
+      visibleAfter: p.visible_after_mission,
+    })),
+  );
+}
+
 /**
  * Problems with the list's size or grade split against the game's 55 (1
  * Platinum, 2 Gold, 6 Silver, 46 Bronze). Not part of parseCurated: a fixture
@@ -1021,8 +1078,14 @@ export function parseCurated(raw: CuratedRaw): CuratedData {
   const pois: Poi[] = poisFile.data.pois.map(withoutEvidence);
   const rawTrophies = trophiesFile.data.trophies;
   const trophies: Trophy[] = rawTrophies.map(withoutEvidence);
-  const collectibles: CollectibleSet[] =
-    collectiblesFile.data.sets.map(withoutEvidence);
+  const collectibles: CollectibleSet[] = collectiblesFile.data.sets.map(
+    (set) => {
+      const { spots, ...rest } = withoutEvidence(set);
+      return spots === undefined
+        ? rest
+        : { ...rest, spots: spots.map(withoutEvidence) };
+    },
+  );
   const romance: Romance = {
     levels: romanceFile.data.levels.map(withoutEvidence),
     raises: romanceFile.data.raises.map(withoutEvidence),
@@ -1146,11 +1209,34 @@ export function parseCurated(raw: CuratedRaw): CuratedData {
     }
   }
 
+  // A spot tick is stored in item_checks under the spot's id (ADR 0023), so a
+  // spot id shares one id space with everything above, and with the other spots.
+  const spotList = collectibles.flatMap((s) => s.spots ?? []);
+  for (const d of duplicates(spotList.map((p) => p.id))) {
+    issues.push(`collectibles.yaml: duplicate spot id "${d}"`);
+  }
+  const poiIds = new Set(pois.map((p) => p.id));
+  for (const p of spotList) {
+    const clashes: [boolean, string][] = [
+      [itemIds.has(p.id), "an item id"],
+      [missionSlugs.has(p.id), "a mission slug"],
+      [challengeIds.has(p.id), "a challenge id"],
+      [trophyIds.has(p.id), "a trophy id"],
+      [setIds.has(p.id), "a set id"],
+      [poiIds.has(p.id), "a poi id"],
+    ];
+    for (const [clash, what] of clashes) {
+      if (clash) {
+        issues.push(`collectibles.yaml: spot id "${p.id}" is also ${what}`);
+      }
+    }
+  }
+  const spotIds = new Set(spotList.map((p) => p.id));
+
   // Every romance.yaml and criminal-profile.yaml id shares the same id space
   // (ADR 0019): within its file, across the two files and against everything
   // above. Their entries are not ticked or marked, but an id never names two
   // things.
-  const poiIds = new Set(pois.map((p) => p.id));
   const guidanceIds: [file: string, id: string][] = [
     ...[
       ...romance.levels,
@@ -1183,6 +1269,7 @@ export function parseCurated(raw: CuratedRaw): CuratedData {
       [trophyIds.has(id), "a trophy id"],
       [setIds.has(id), "a set id"],
       [poiIds.has(id), "a poi id"],
+      [spotIds.has(id), "a spot id"],
       [file !== "romance.yaml" && romanceIds.has(id), "a romance id"],
       [file === "romance.yaml" && profileIds.has(id), "a profile id"],
     ];
@@ -1701,6 +1788,45 @@ export function parseCurated(raw: CuratedRaw): CuratedData {
       issues.push(
         `${where} has completion_target ${s.completion_target} which is not below its total ${s.total}`,
       );
+    }
+    if ((s.spots?.length ?? 0) > s.total) {
+      issues.push(
+        `${where} lists ${s.spots?.length} spots, more than its total ${s.total}`,
+      );
+    }
+    // A spot is never visible before its set or its area (ADR 0023).
+    for (const p of s.spots ?? []) {
+      const at = `${where} spot "${p.id}"`;
+      const spotVisible = missionOrder.get(p.visible_after_mission);
+      if (spotVisible === undefined) {
+        issues.push(
+          `${at} has unknown visible_after_mission "${p.visible_after_mission}"`,
+        );
+      } else if (visible !== undefined && spotVisible < visible) {
+        issues.push(
+          `${at} becomes visible before its set (spot visible_after_mission < set visible_after_mission)`,
+        );
+      }
+      const words = p.location.split(/\s+/).filter(Boolean).length;
+      if (words > SPOT_LOCATION_MAX_WORDS) {
+        issues.push(
+          `${at} has a location of ${words} words (at most ${SPOT_LOCATION_MAX_WORDS})`,
+        );
+      }
+      if (!areaBySlug.has(p.area)) {
+        issues.push(`${at} has unknown area "${p.area}"`);
+        continue;
+      }
+      const areaVisible = areaOrder.get(p.area);
+      if (
+        spotVisible !== undefined &&
+        areaVisible !== undefined &&
+        areaVisible > spotVisible
+      ) {
+        issues.push(
+          `${at} has area "${p.area}" which becomes visible after the spot (area visible_after_mission > spot visible_after_mission)`,
+        );
+      }
     }
   }
 

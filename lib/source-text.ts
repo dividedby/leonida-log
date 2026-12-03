@@ -6,6 +6,7 @@ import {
   poiTexts,
   profileTexts,
   romanceTexts,
+  spotTexts,
   trainingTexts,
   trophyTexts,
   type CuratedData,
@@ -148,6 +149,7 @@ export function sourceNameLeaks(data: CuratedData): string[] {
     ...poiTexts(data.pois),
     ...trophyTexts(data.trophies),
     ...collectibleTexts(data.collectibles),
+    ...spotTexts(data.collectibles),
     ...romanceTexts(data.romance),
     ...profileTexts(data.criminalProfile),
   ];

@@ -82,14 +82,16 @@ function oneOf<T extends string>(
 export function createRepository(db: Db, curated: CuratedData) {
   const missionSlugs = new Set(curated.missions.map((m) => m.slug));
   // Optional missions are derived checklist rows, Fitness challenges are
-  // training entries and trophies are earned by hand; all are ticked like
-  // items, under one key space. Whether one is visible is the caller's check
-  // (isTickable): this layer doesn't know the current mission.
+  // training entries, trophies are earned by hand and collectible spots are
+  // found by hand (ADR 0023); all are ticked like items, under one key space.
+  // Whether one is visible is the caller's check (isTickable): this layer
+  // doesn't know the current mission.
   const itemIds = new Set([
     ...curated.items.map((i) => i.id),
     ...curated.optionalMissions.map((o) => o.slug),
     ...curated.training.challenges.map((c) => c.id),
     ...curated.trophies.map((t) => t.id),
+    ...curated.collectibles.flatMap((s) => (s.spots ?? []).map((p) => p.id)),
   ]);
 
   const setTotals = new Map(curated.collectibles.map((s) => [s.id, s.total]));

@@ -3,6 +3,7 @@ import {
   PLACES_KIND_ORDER,
   type Area,
   type Category,
+  type CollectibleSpot,
   type CuratedData,
   type Item,
   type OptionalMission,
@@ -15,17 +16,20 @@ import {
   isPoiVisible,
   isTickable,
   isVisible,
+  visibleSpots,
 } from "./gates";
 import { itemRowData, optionalRowData, type ChecklistRowData } from "./home";
 import { linkTo, mapSections } from "./map";
 import { normalize } from "./normalize";
 import { searchPlaceRow, type PlaceRowView } from "./places";
+import { spotSetGroup, type SpotSetGroup } from "./spots";
 
 /**
  * Search view model (ADR 0015, ADR 0020). It reads only what a player may
  * already see: visible items (ticked ones too), opened optional missions (the
- * `isTickable` set), visible POIs (closed ones too) and reached areas, with the
- * aliases of each. An alias is read only with its entry, never for a hidden
+ * `isTickable` set), visible POIs (closed ones too), visible collectible spots
+ * (ADR 0023, on their location and their set's name) and reached areas, with
+ * the aliases of each. An alias is read only with its entry, never for a hidden
  * one. A hidden entry is never matched, counted or named, so a query for hidden
  * text gives what a query for nonsense gives. The property test in
  * search.test.ts enforces it for every mission.
@@ -54,12 +58,14 @@ export interface SearchGroup {
 export interface SearchView {
   /** The query as typed, cut at 100 characters. */
   query: string;
-  /** Visible matches: areas, places and rows together. */
+  /** Visible matches: areas, places, spots and rows together. */
   count: number;
   /** In areas.yaml order. */
   areas: SearchArea[];
   /** The Places screen's rows: by kind in `PLACES_KIND_ORDER`, then file order. */
   pois: PlaceRowView[];
+  /** Matching collectible spots (ADR 0023) grouped by set in collectibles.yaml order, after Places. */
+  spots: SpotSetGroup[];
   /** Categories in the checklist's order, optional missions last. */
   groups: SearchGroup[];
 }
@@ -127,6 +133,17 @@ const poiText = textOf((p: Poi) => [
   p.description,
 ]);
 const areaText = textOf((a: Area) => [a.name, ...(a.aliases ?? [])]);
+// A spot belongs to one set, so its text, which includes the set's name, is
+// cached by the spot alone.
+const spotTextCache = new WeakMap<CollectibleSpot, string>();
+function spotText(spot: CollectibleSpot, setName: string): string {
+  let text = spotTextCache.get(spot);
+  if (text === undefined) {
+    text = [spot.location, setName].map(normalize).join(" ");
+    spotTextCache.set(spot, text);
+  }
+  return text;
+}
 
 const matches = (text: string, words: string[]) =>
   words.every((w) => text.includes(w));
@@ -147,7 +164,7 @@ export function searchView(
   const query = capQuery(q);
   const words = normalizeQuery(q);
   if (words.length === 0) {
-    return { query, count: 0, areas: [], pois: [], groups: [] };
+    return { query, count: 0, areas: [], pois: [], spots: [], groups: [] };
   }
 
   const areas = data.areas.filter(
@@ -166,6 +183,21 @@ export function searchView(
       )
       .map((p) => searchPlaceRow(data, current, p, found, spoilerMode)),
   );
+
+  // Visible spots only, matched on their location and their set's name; each
+  // row keeps its area tag, as results have no heading for it.
+  const spots = data.collectibles.flatMap((set) => {
+    const group = spotSetGroup(
+      data,
+      current,
+      set,
+      visibleSpots(data, set, current).filter((p) =>
+        matches(spotText(p, set.name), words),
+      ),
+      checkedIds,
+    );
+    return group === null ? [] : [group];
+  });
 
   const rows: ChecklistRowData[] = [
     ...data.items
@@ -202,9 +234,14 @@ export function searchView(
 
   return {
     query,
-    count: areaResults.length + pois.length + rows.length,
+    count:
+      areaResults.length +
+      pois.length +
+      spots.reduce((n, g) => n + g.rows.length, 0) +
+      rows.length,
     areas: areaResults,
     pois,
+    spots,
     groups,
   };
 }
