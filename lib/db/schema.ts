@@ -46,6 +46,14 @@ export const progress = sqliteTable(
       .notNull()
       .default("safe"),
     theme: text("theme", { enum: THEMES }).notNull().default("system"),
+    // Paid editions the player owns (ADR 0021); 0 is the standard edition.
+    // No CHECK: adding one is a table rebuild, and the repository validates.
+    ownsUltimate: integer("owns_ultimate", { mode: "boolean" })
+      .notNull()
+      .default(false),
+    ownsGtaPlus: integer("owns_gta_plus", { mode: "boolean" })
+      .notNull()
+      .default(false),
     updatedAt: timestamp("updated_at").notNull(),
   },
   (t) => [

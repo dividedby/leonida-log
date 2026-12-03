@@ -56,6 +56,12 @@
   margin: 4px 0 8px;
 }
 
+.subheading {
+  margin: 12px 0 0;
+  font-size: inherit;
+  font-weight: 600;
+}
+
 .themeLabel {
   font-weight: 600;
 }

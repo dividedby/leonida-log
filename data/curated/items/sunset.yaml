@@ -153,6 +153,7 @@ items:
     visible_after_mission: ocean-beach
     lost_at_mission: sunset
     verified: false
+    requires: ultimate
     evidence:
       basis: safe-bound
       note: "PowerPyx says it is only available during Chapter 4 (copied by Tech4Gamers, egamers, Consolyte and gtabase); GameSpot, GamesRadar+, VGC, Red Bull and Game8 EN give no expiry, and no source names a closing mission, so the chapter gate is used. Location and opening are settled."

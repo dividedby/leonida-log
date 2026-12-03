@@ -108,6 +108,10 @@ const areasFileSchema = z.strictObject({ areas: z.array(areaSchema) });
 /** One or more other names; parseCurated checks each against its entry (ADR 0020). */
 const aliasList = z.array(text).min(1);
 
+/** The paid editions an entry can need (ADR 0021). A player who doesn't own one doesn't see the entry. */
+export const EDITIONS = ["ultimate", "gta-plus"] as const;
+export type Edition = (typeof EDITIONS)[number];
+
 const itemSchema = z.strictObject({
   id: slug,
   title: text,
@@ -126,6 +130,8 @@ const itemSchema = z.strictObject({
   poi: slug.optional(),
   /** Moves the relationship meter: the Romance screen lists the row (ADR 0019). */
   romance: z.literal(true).optional(),
+  /** Hidden unless the player owns this edition (ADR 0021). */
+  requires: z.enum(EDITIONS).optional(),
   sources: z.array(sourceSchema).min(1),
 });
 
@@ -218,6 +224,8 @@ const poiSchema = z.strictObject({
   stats: z.array(z.enum(STATS)).optional(),
   /** Required on `training`, optional on any other kind. */
   fee: text.optional(),
+  /** Hidden unless the player owns this edition (ADR 0021). */
+  requires: z.enum(EDITIONS).optional(),
   sources: requiredSources,
   evidence: evidenceSchema.optional(),
 });

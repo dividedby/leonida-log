@@ -730,6 +730,7 @@ pois:
     kind: shop
     subtype: vehicle-mods
     visible_after_mission: welcome-to-vice-city
+    requires: ultimate
     area: vice-city
     evidence:
       basis: explicit-source
@@ -808,6 +809,7 @@ pois:
     kind: shop
     subtype: vehicle-mods
     visible_after_mission: welcome-to-vice-city
+    requires: ultimate
     area: leonard-county
     evidence:
       basis: explicit-source
@@ -1250,6 +1252,7 @@ pois:
     kind: shop
     subtype: clothing
     visible_after_mission: welcome-to-vice-city
+    requires: ultimate
     area: stockyard
     evidence:
       basis: explicit-source

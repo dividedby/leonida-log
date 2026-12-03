@@ -32,6 +32,7 @@ describe("progress", () => {
       currentMission: null,
       spoilerMode: "safe",
       theme: "system",
+      owns: { ultimate: false, "gta-plus": false },
     });
   });
 
@@ -47,6 +48,58 @@ describe("progress", () => {
       currentMission: "m3",
       spoilerMode: "open",
       theme: "dark",
+      owns: { ultimate: false, "gta-plus": false },
+    });
+  });
+
+  it("stores each edition apart and leaves the other settings and the mission alone", () => {
+    const file = dbs.fresh();
+    const first = open(file);
+    first.repo.setCurrentMission("m3");
+    first.repo.setTheme("dark");
+    first.repo.setOwns("ultimate", true);
+    expect(first.repo.getProgress().owns).toEqual({
+      ultimate: true,
+      "gta-plus": false,
+    });
+    first.repo.setOwns("gta-plus", true);
+    first.repo.setOwns("ultimate", false);
+    first.opened.close();
+
+    expect(open(file).repo.getProgress()).toEqual({
+      currentMission: "m3",
+      spoilerMode: "safe",
+      theme: "dark",
+      owns: { ultimate: false, "gta-plus": true },
+    });
+  });
+
+  it("sets an edition before onboarding, keeping the mission null", () => {
+    const { repo } = setup();
+    repo.setOwns("ultimate", true);
+    expect(repo.getProgress()).toMatchObject({
+      currentMission: null,
+      owns: { ultimate: true },
+    });
+  });
+
+  it.each([
+    [
+      "edition",
+      (r: ReturnType<typeof setup>["repo"]) =>
+        r.setOwns("deluxe" as never, true),
+    ],
+    [
+      "ownership",
+      (r: ReturnType<typeof setup>["repo"]) =>
+        r.setOwns("ultimate", "yes" as never),
+    ],
+  ])("rejects an invalid %s without writing", (_name, act) => {
+    const { repo } = setup();
+    expect(() => act(repo)).toThrow(InvalidValueError);
+    expect(repo.getProgress().owns).toEqual({
+      ultimate: false,
+      "gta-plus": false,
     });
   });
 

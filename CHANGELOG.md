@@ -8,6 +8,8 @@ All notable changes to this project are documented in this file. The format is b
 
 ### Added
 
+- What you own (ADR 0021). More > Settings has a "What you own" group: Ultimate Edition and GTA+, each with "Own" and "Don't own" buttons (`aria-pressed`, the Theme control's pattern). An item or POI may carry `requires: ultimate` or `gta-plus` (`lib/curated.ts`, `EDITIONS`); one filter, `ownedCurated` (`lib/ownership.ts`), removes what needs an unowned edition from the data every screen reads (`getCurated` in `lib/server/data.ts`; the repository keeps the unfiltered `getBaseCurated`), so it is gone from the checklist, counts, locked rows, Done, Map and area sheets, Places and search, and can't be ticked or marked found; stored ticks stay and count nowhere. Tagged `ultimate`: the items `dominator-buggy`, `ultimate-edition-squalo`, `ultimate-edition-vehicles` and `ultimate-edition-retro-build`, and the POIs `rideout-customs`, `one-eyed-willies-auto-shop` and `stock-305`. No entry needs GTA+ yet. Migration `0006_owned_editions` (expand-only): `progress.owns_ultimate` and `owns_gta_plus`, integer default 0. `repo.setOwns`, `setOwnership` action, `parseOwnership` and `ownershipView` (`lib/settings.ts`). Not a spoiler setting; `lib/search.ts` is unchanged.
+
 - The zero-result log (ADR 0020, docs/plans/v8.md step 3). A `/search` with a non-empty query and no matches counts the query, for a story position that exists: a hidden title and nonsense both count, so the log tells a player nothing, and nothing in the app reads it back.
   - Table `search_misses` (migration `0005_search_misses`, one `CREATE TABLE`, expand only): `query` text primary key (the normalised words joined by one space, from the first 100 characters), `count` integer and `last_seen` (a UTC `YYYY-MM-DD`). No user, IP, user agent or per-search time. A rollback leaves an unused table, as with `poi_visits`.
   - `repo.recordSearchMiss(query, today)`, a write only (no read method): one upsert, which inserts a new key only while the table holds fewer than 2,000 rows; an existing key always counts. `missKey(q)` in `lib/search.ts` builds the key from `normalizeQuery`. The page runs the write in `after()` inside a try/catch that logs and swallows any error, and skips a request with a `next-router-prefetch` or `purpose: prefetch` header, so the rendered page is the same whether the write succeeds, fails or is skipped (a test renders it both ways; the no-oracle render sweep still passes).
@@ -23,9 +25,14 @@ All notable changes to this project are documented in this file. The format is b
 ### Changed
 
 - The onboarding and change-mission picker lists every mission's number and title in the chapter the user opens, instead of "Mission 1, Mission 2…" (owner ruling 2026-12-02, ADR 0002 fifth amendment): users don't know their mission number. The subtitle now reads "Every mission in this chapter, in order." Chapter names are unchanged ("Chapter N" until reached), no other chapter's titles, no optional mission and no slug reach the page, and URLs, hidden fields and the action stay order-only.
+- Every install, new and existing, starts as the standard edition (both editions unowned), so the four Ultimate Edition items and three shops above are hidden until Own is chosen on More > Settings.
 - 26 aliases on 20 entries from the source-title sweep (docs/plans/v8.md step 2b): optional missions, two items and three POIs, such as "Alien Dreams" for UFO Abduction and "Los Santos Corkers" for the motel cards. Reviewed by the owner; no gate or other text changed, and the text rules pass.
 - The empty search page's note now reads "Search looks through the checklist, the optional missions you've opened, the places and areas you've reached." for every query (ADR 0020; it still never says whether anything hidden matched).
 - `vanessas-laptop` names the garage "Auntie's place" in its location, the name guides use, so search finds it.
+
+### Security
+
+- cross-spawn 7.0.6 → 7.1.2 in `pnpm-lock.yaml` (Dependabot alert 2, GHSA-ghv9-86vm-4v8m: command injection when spawning batch files on Windows). ESLint pulls it in, and its `^7.0.6` range already allows the fix, so no override and no `package.json` change. Dev dependency only, and the app runs on Linux.
 
 ## [0.6.0] - 2026-12-01
 

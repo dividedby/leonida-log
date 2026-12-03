@@ -304,6 +304,7 @@ items:
     visible_after_mission: gear-up
     lost_at_mission: tourist-trap
     verified: true
+    requires: ultimate
     how_to: Drive the Dinka Enduro and Crest Kayak at the safehouse while you still can; they are for Chapter 1 only, per the in-game text Output Lag quotes. VGC and KeenGamer say they are gone after the gate. Other Ultimate Edition vehicles unlock later and aren't affected.
     location: Jason's safehouse.
     poi: jasons-house
@@ -340,6 +341,7 @@ items:
     visible_after_mission: just-a-scratch
     lost_at_mission: tourist-trap
     verified: true
+    requires: ultimate
     how_to: At Coastal Auto Care, Pro Builds > Full Kits has the Retro Build for Jason's Ganado, free for Ultimate Edition owners. It's optional in Just a Scratch, and guides list it as a Chapter 1 bonus.
     location: Coastal Auto Care, Key Lento.
     area: leonida-keys
