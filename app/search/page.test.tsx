@@ -1,14 +1,16 @@
 import { renderToStaticMarkup } from "react-dom/server";
 import { parse } from "node-html-parser";
 import { beforeEach, describe, expect, it, vi } from "vitest";
-import type { CuratedData } from "@/lib/curated";
+import { parseCurated, type CuratedData } from "@/lib/curated";
 import { loadCurated } from "@/lib/curated-load";
-import { isVisible } from "@/lib/gates";
+import { isPoiVisible, isVisible } from "@/lib/gates";
 import { MAX_QUERY_LENGTH, searchView } from "@/lib/search";
+import { fixtureRaw } from "@/lib/test-fixtures/curated";
 import {
   bannedAt,
   leakQueries,
   mixedChecked,
+  mixedFound,
   visibleTextAt,
   withoutHidden,
 } from "@/lib/test-fixtures/hidden";
@@ -25,6 +27,7 @@ const real = loadCurated();
 
 vi.mock("server-only", () => ({}));
 vi.mock("@/app/actions", () => ({ setItemChecked: vi.fn() }));
+vi.mock("@/app/more/places/actions", () => ({ setPoiFound: vi.fn() }));
 vi.mock("@/lib/server/data", () => ({
   getCurated: () => state.data,
   getRepository: () => ({
@@ -63,10 +66,22 @@ const headings = (markup: string) =>
   [...markup.matchAll(/<h2 class="[^"]*">([^<]*)<\/h2>/g)].map((m) => m[1]);
 
 const NOTE =
-  "Search looks through the checklist, the optional missions you&#x27;ve opened and the areas you&#x27;ve reached.";
+  "Search looks through the checklist, the optional missions you&#x27;ve opened, the places and areas you&#x27;ve reached.";
 
 // Early enough that few areas are reached, late enough that the Keys are.
 const MISSION = "ambulance-chaser";
+
+// The fixture with aliases (ADR 0020), for the cases the real data has no entry
+// for: an unfound and a found easter egg (ee1, visible at m7), a POI alias and
+// an item alias.
+const fixtureWithAliases = (() => {
+  const raw = fixtureRaw();
+  raw.itemFiles.m3.items[0].title = "Deja Vu Bike";
+  raw.itemFiles.m3.items[0].aliases = ["Two Wheeler"];
+  raw.pois.pois.find((p) => p.id === "lm1")!.aliases = ["Quiet Spot"];
+  raw.pois.pois.find((p) => p.id === "ee1")!.aliases = ["Secret Tune Spot"];
+  return parseCurated(raw);
+})();
 
 beforeEach(() => {
   state.current = MISSION;
@@ -106,6 +121,7 @@ describe("/search", () => {
     // Areas first, with the match count (not done/total), then each group.
     expect(headings(markup)).toEqual([
       "Areas",
+      "Places",
       ...view.groups.map((g) => g.label),
     ]);
     expect(markup).toContain(`>Areas</h2><span class="`);
@@ -124,7 +140,142 @@ describe("/search", () => {
       }
     }
     const rows = view.groups.flatMap((g) => g.rows);
-    expect(markup.match(/type="checkbox"/g)).toHaveLength(rows.length);
+    // Discovery POIs carry the found checkbox too.
+    const discovery = view.pois.filter((p) => p.found !== undefined);
+    expect(markup.match(/type="checkbox"/g)).toHaveLength(
+      rows.length + discovery.length,
+    );
+  });
+
+  it("lists the matching places between the areas and the groups, with a count", async () => {
+    const view = searchView(real, MISSION, state.checked, "key");
+    expect(view.pois.length, "a place matches").toBeGreaterThan(0);
+    const markup = await render("key");
+    expect(markup).toContain(`>Places</h2><span class="`);
+    const places = markup.slice(markup.indexOf('aria-label="Places"'));
+    for (const poi of view.pois) {
+      if (!poi.spoilered) expect(places).toContain(escaped(poi.name));
+    }
+    expect(markup.indexOf('aria-label="Areas"')).toBeLessThan(
+      markup.indexOf('aria-label="Places"'),
+    );
+    expect(markup.indexOf('aria-label="Places"')).toBeLessThan(
+      markup.indexOf(`aria-label="${view.groups[0].label}"`),
+    );
+    // The count is the number of matches, not done/total, and the page header
+    // counts areas, places and rows together.
+    expect(markup).toMatch(
+      new RegExp(`>Places</h2><span class="[^"]*">${view.pois.length}<`),
+    );
+    expect(smalls(markup)).toEqual(["Map", `${view.count} matches`]);
+  });
+
+  it("leaves the Places group out when no place matches", async () => {
+    const markup = await render("wedding");
+    expect(markup).not.toContain('aria-label="Places"');
+    expect(headings(markup)).not.toContain("Places");
+  });
+
+  it("shows a landmark's found checkbox, which posts the POI's id and the state a tap would set", async () => {
+    const landmark = real.pois.find(
+      (p) => p.kind === "landmark" && isPoiVisible(real, p, MISSION),
+    );
+    expect(landmark, "a visible landmark").toBeDefined();
+    const form = async () =>
+      parse(await render(landmark?.name))
+        .querySelectorAll("form")
+        .find((f) =>
+          f.querySelector(`input[name="id"][value="${landmark?.id}"]`),
+        );
+    const open = await form();
+    expect(open?.querySelector("input[type=checkbox]")).not.toBeNull();
+    expect(
+      open?.querySelector('input[name="checked"]')?.getAttribute("value"),
+    ).toBe("true");
+    state.visits = new Set([landmark!.id]);
+    expect(
+      (await form())
+        ?.querySelector('input[name="checked"]')
+        ?.getAttribute("value"),
+    ).toBe("false");
+  });
+
+  describe("an easter egg (fixture ee1, visible at m7)", () => {
+    const eggForm = async () =>
+      parse(await render("hidden tune"))
+        .querySelectorAll("form")
+        .find((f) => f.querySelector('input[name="id"][value="ee1"]'));
+
+    beforeEach(() => {
+      state.data = fixtureWithAliases;
+      state.current = "m7";
+    });
+
+    it("is matched and listed behind the spoiler bar while unfound", async () => {
+      const form = await eggForm();
+      expect(form?.querySelector("details")?.hasAttribute("open")).toBe(false);
+      expect(form?.querySelector("summary")?.text).toContain("Easter egg");
+      expect(
+        form?.querySelector("input[type=checkbox]")?.getAttribute("aria-label"),
+      ).toBe("Easter egg");
+    });
+
+    it("shows its name plainly once found", async () => {
+      state.visits = new Set(["ee1"]);
+      const form = await eggForm();
+      expect(form?.querySelector("details")).toBeNull();
+      expect(form?.text).toContain("Place ee1");
+    });
+
+    it("shows no bar in open spoiler mode", async () => {
+      state.spoilerMode = "open";
+      expect((await eggForm())?.querySelector("details")).toBeNull();
+    });
+
+    it("is not matched before its mission, found mark or not", async () => {
+      state.current = "m5";
+      state.visits = new Set(["ee1"]);
+      const markup = await render("hidden tune");
+      expect(markup).toContain("Nothing you&#x27;ve reached matches");
+      expect(markup).not.toContain("Place ee1");
+      expect(markup).not.toContain('aria-label="Places"');
+    });
+  });
+
+  describe("aliases (ADR 0020)", () => {
+    beforeEach(() => {
+      state.data = fixtureWithAliases;
+      state.current = "m3";
+    });
+
+    // The query is echoed in the field; every other mention is a leak.
+    const withoutEcho = (markup: string, q: string) =>
+      markup.replace(`value="${escaped(q)}"`, "");
+
+    it("finds an item by an alias and shows the row as for its title, with no alias on it", async () => {
+      const byAlias = await render("two wheeler");
+      expect(byAlias).toContain("Deja Vu Bike");
+      expect(byAlias).toContain('href="/checklist/item/a"');
+      expect(withoutEcho(byAlias, "two wheeler")).not.toContain("Two Wheeler");
+      const byTitle = await render("deja vu bike");
+      const rowOf = (markup: string) =>
+        markup.slice(markup.indexOf('aria-label="General"'));
+      expect(rowOf(byAlias)).toBe(rowOf(byTitle));
+    });
+
+    it("finds a place by an alias and shows its name, never the alias", async () => {
+      const markup = await render("quiet spot");
+      expect(markup).toContain("Place lm1");
+      expect(withoutEcho(markup, "quiet spot")).not.toContain("Quiet Spot");
+    });
+
+    it("does not find a hidden place's alias and does not name it", async () => {
+      const markup = await render("secret tune");
+      expect(markup).toContain("Nothing you&#x27;ve reached matches");
+      expect(withoutEcho(markup, "secret tune")).not.toContain(
+        "Secret Tune Spot",
+      );
+    });
   });
 
   it('says "1 match" for exactly one', async () => {
@@ -255,6 +406,8 @@ describe("/search leaks nothing past the current mission", () => {
     { timeout: 480_000 },
     async () => {
       const checked = mixedChecked(real);
+      // Stored found marks that also hold hidden POI ids, as ticks do.
+      const visits = mixedFound(real);
       const leaks: string[] = [];
       let renders = 0;
       let checkboxPages = 0;
@@ -269,14 +422,27 @@ describe("/search leaks nothing past the current mission", () => {
         items: reference.items.filter((i) => i.id !== visibleItem?.id),
       };
       state.checked = checked;
+      state.visits = visits;
       state.data = real;
       const withItem = await render(visibleItem?.title);
       state.data = missing;
       expect(await render(visibleItem?.title)).not.toBe(withItem);
 
+      // The same for a visible POI: dropping it from the reference must show.
+      const visiblePoi = real.pois.find((p) => isPoiVisible(real, p, MISSION));
+      expect(visiblePoi, "a visible POI").toBeDefined();
+      state.data = real;
+      const withPoi = await render(visiblePoi?.name);
+      state.data = {
+        ...reference,
+        pois: reference.pois.filter((p) => p.id !== visiblePoi?.id),
+      };
+      expect(await render(visiblePoi?.name)).not.toBe(withPoi);
+
       for (const mission of real.missions) {
         state.current = mission.slug;
         state.checked = checked;
+        state.visits = visits;
         const ref = withoutHidden(real, mission.slug);
         const banned = bannedAt(real, mission.slug);
         const visibleText = visibleTextAt(real, mission.slug);

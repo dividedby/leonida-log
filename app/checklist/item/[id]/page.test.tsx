@@ -1,10 +1,23 @@
 import { renderToStaticMarkup } from "react-dom/server";
 import { beforeEach, describe, expect, it, vi } from "vitest";
 import { isAreaVisible, nextGate } from "@/lib/gates";
-import { treeData } from "@/lib/test-fixtures/tree";
+import { parseCurated } from "@/lib/curated";
+import { thrownDigest } from "@/lib/test-fixtures/next";
+import { treeRaw } from "@/lib/test-fixtures/tree";
 
 const state = vi.hoisted(() => ({ current: null as string | null }));
-const data = treeData();
+
+// The tree fixture with aliases (ADR 0020): visible at m1 are items a and g and
+// optional o1; item d (m5) and optional o4 (opens m5) are hidden then.
+const raw = treeRaw();
+const entry = (list: Record<string, unknown>[], id: string) =>
+  list.find((e) => e.id === id || e.slug === id)!;
+const items = Object.values(raw.itemFiles).flatMap((f) => f.items);
+entry(items, "a").aliases = ["Two Wheeler", "The Bike"];
+entry(items, "d").aliases = ["Moonlit Dig"];
+entry(raw.missions.missions, "o1").aliases = ["Vows Party"];
+entry(raw.missions.missions, "o4").aliases = ["Midnight Dip"];
+const data = parseCurated(raw);
 
 vi.mock("server-only", () => ({}));
 vi.mock("@/app/actions", () => ({
@@ -31,6 +44,70 @@ const mapLinks = (markup: string) =>
 
 beforeEach(() => {
   state.current = "m1";
+});
+
+describe("item detail aliases (ADR 0020)", () => {
+  it("shows one muted line, under the area and above the chips", async () => {
+    const markup = await render("a");
+    expect(markup).toContain("Also called Two Wheeler, The Bike.</p>");
+    expect(markup.match(/Also called/g)).toHaveLength(1);
+    expect(markup.indexOf("Area:")).toBeLessThan(markup.indexOf("Also called"));
+    expect(markup.indexOf("Also called")).toBeLessThan(
+      markup.indexOf("How to"),
+    );
+  });
+
+  it("shows an optional mission's aliases", async () => {
+    expect(await render("o1")).toContain("Also called Vows Party.");
+  });
+
+  it("shows no line for an entry without aliases", async () => {
+    expect(await render("g")).not.toContain("Also called");
+  });
+
+  it("is the same 404 for a hidden entry that has aliases", async () => {
+    const hidden = await thrownDigest(() => render("d"));
+    expect(hidden).toBe(await thrownDigest(() => render("nope")));
+    expect(await thrownDigest(() => render("o4"))).toBe(hidden);
+  });
+
+  it("shows an alias once the entry is reached, not before", async () => {
+    state.current = "m5";
+    expect(await render("d")).toContain("Also called Moonlit Dig.");
+    expect(await render("o4")).toContain("Also called Midnight Dip.");
+  });
+
+  it("names no hidden entry's alias on any page, at every mission", async () => {
+    const hiddenAliases = (mission: number) => [
+      ...data.items
+        .filter(
+          (i) =>
+            data.missions.find((m) => m.slug === i.visible_after_mission)!
+              .order > mission,
+        )
+        .flatMap((i) => i.aliases ?? []),
+      ...data.optionalMissions
+        .filter((o) => o.opensOrder > mission)
+        .flatMap((o) => o.aliases ?? []),
+    ];
+    for (const m of data.missions) {
+      state.current = m.slug;
+      for (const id of [
+        ...data.items.map((i) => i.id),
+        ...data.optionalMissions.map((o) => o.slug),
+      ]) {
+        let markup: string;
+        try {
+          markup = await render(id);
+        } catch {
+          continue; // hidden or unknown: the generic 404
+        }
+        for (const alias of hiddenAliases(m.order)) {
+          expect(markup, `${m.slug}/${id}: ${alias}`).not.toContain(alias);
+        }
+      }
+    }
+  });
 });
 
 describe("item detail area path", () => {

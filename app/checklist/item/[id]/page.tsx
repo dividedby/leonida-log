@@ -62,6 +62,11 @@ export default async function ItemDetail({
             ))}
           </p>
         ) : null}
+        {detail.aliases ? (
+          <p className={styles.aliases}>
+            Also called {detail.aliases.join(", ")}.
+          </p>
+        ) : null}
         {chips.length > 0 ? (
           <div className={styles.chips}>{chipNodes(chips)}</div>
         ) : null}

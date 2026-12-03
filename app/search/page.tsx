@@ -7,6 +7,7 @@ import { SearchField } from "@/components/SearchField/SearchField";
 import { TabBar } from "@/components/TabBar/TabBar";
 import { normalizeQuery, searchView } from "@/lib/search";
 import { getCurated, getRepository } from "@/lib/server/data";
+import { PlaceRow } from "../PlaceRows";
 import { SectionRows } from "../SectionRows";
 import styles from "./page.module.css";
 
@@ -25,8 +26,10 @@ function matchLabel(count: number): string {
 }
 
 /**
- * Search results (ADR 0015). The query is matched on the server against the
- * visible sets only, so a hidden title gets the same page as a nonsense query.
+ * Search results (ADR 0015, ADR 0020). The query is matched on the server
+ * against the visible sets only (items, opened optional missions, visible POIs
+ * and reached areas, with their aliases), so a hidden title gets the same page
+ * as a nonsense query.
  * The query is echoed as text and never reaches the page title.
  */
 export default async function Search({
@@ -36,7 +39,7 @@ export default async function Search({
 }) {
   const params = await searchParams;
   const repo = getRepository();
-  const { currentMission } = repo.getProgress();
+  const { currentMission, spoilerMode } = repo.getProgress();
   if (currentMission === null) redirect("/onboarding");
 
   const view = searchView(
@@ -44,6 +47,8 @@ export default async function Search({
     currentMission,
     repo.checkedItemIds(),
     queryParam(params.q),
+    repo.poiVisits(),
+    spoilerMode,
   );
   const searched = normalizeQuery(view.query).length > 0;
   const subtitle = searched ? matchLabel(view.count) : undefined;
@@ -63,7 +68,7 @@ export default async function Search({
             </p>
             <p className={styles.note}>
               Search looks through the checklist, the optional missions
-              you&apos;ve opened and the areas you&apos;ve reached.
+              you&apos;ve opened, the places and areas you&apos;ve reached.
             </p>
           </>
         ) : null}
@@ -77,6 +82,14 @@ export default async function Search({
                 name={area.name}
                 badge={area.badge}
               />
+            ))}
+          </section>
+        ) : null}
+        {view.pois.length > 0 ? (
+          <section aria-label="Places">
+            <CategoryHeader title="Places" count={view.pois.length} />
+            {view.pois.map((row) => (
+              <PlaceRow key={row.id} row={row} />
             ))}
           </section>
         ) : null}
