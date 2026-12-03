@@ -20,8 +20,8 @@ function numberParam(value: string | string[] | undefined): number | undefined {
  * Story position picker: chapter, then mission. Plain GET links, no client
  * JS. Chapters and missions are addressed by number only (slugs spell
  * titles); the opened chapter lists every mission's number and title, and no
- * other chapter's titles show (ADR 0002). Also
- * serves as the "Change story position" screen once a mission is saved.
+ * other chapter's titles show (ADR 0002). Also serves as the "Change story
+ * position" screen once a mission is saved.
  */
 export default async function Onboarding({
   searchParams,
