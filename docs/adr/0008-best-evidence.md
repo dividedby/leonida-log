@@ -36,3 +36,7 @@ Until now an entry needed two independent sources, one explicit non-AI source, o
 ## Note (2026-11-28): VI Field Guide counts as an explicit source until proven otherwise
 
 One VI Field Guide fact can carry a curated value on its own, as `explicit-source`, and its evidence note says "VI Field Guide only". If a named A source or first-hand play shows a fact that rests on it alone to be wrong, it drops to tier B and every entry that rests on it alone is re-checked. The rule and the first tests are in docs/sources.md ("VI Field Guide").
+
+## Note (2026-12-03): rendered text never names a source
+
+Rendered curated text states the best-evidence fact plainly. Real uncertainty the player needs reads as "can" or "may" in our own words ("the job can vanish from the map"), never as "X says" or "players report". Site and creator names live in `sources`, `evidence`, `verified` and YAML comments only, none of which the app renders. `sourceNameLeaks` (`lib/source-text.ts`, asserted against the real data in `lib/curated.data.test.ts`) flags any rendered text (item, optional and main mission, chapter, gate, area, training, POI, trophy, collectible, Romance and Criminal profile) that names a site from docs/sources.md or uses an attribution phrase such as "guides say" or "according to". Nuance an attribution carried goes into the entry's `evidence.note`.

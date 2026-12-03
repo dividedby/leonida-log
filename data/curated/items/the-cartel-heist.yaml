@@ -141,8 +141,8 @@ items:
     verified: false
     evidence:
       basis: safe-bound
-      note: "Game8 JP, GameWith, gtabase and The Click say a timer ends it; a couple of guides say it lasts until the chapter ends. No source names a closing mission, so the chapter end is only an upper bound."
-    how_to: "It's a timed hourglass job in Vice City. Pick the Freeway Run race; the payout depends on where you finish, $3,800 for first and $1,500 for second. Race it as soon as the hourglass shows up: the timer ends it partway through the chapter, and quitting the race also ends it for good. Missing it doesn't end Yago's line: players who never ran it still got his last job later. Missing it won't cost you the Strangers & Freaks trophy: that needs 8 strands and there are more than enough without Yago."
+      note: "Game8 JP, GameWith, gtabase and The Click say a timer ends it; a couple of guides say it lasts until the chapter ends. No source names a closing mission, so the chapter end is only an upper bound. The text says you still get Yago's last job after missing the race; that is from players who never ran it."
+    how_to: "It's a timed hourglass job in Vice City. Pick the Freeway Run race; the payout depends on where you finish, $3,800 for first and $1,500 for second. Race it as soon as the hourglass shows up: the timer ends it partway through the chapter, and quitting the race also ends it for good. Missing it doesn't end Yago's line: you still get his last job later. Missing it won't cost you the Strangers & Freaks trophy: that needs 8 strands and there are more than enough without Yago."
     area: vice-city
     sources:
       - url: https://www.reddit.com/comments/1y50ev3/_/19t5nkgfbnruq/

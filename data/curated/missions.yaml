@@ -1333,12 +1333,12 @@ missions:
     character: both
     opens_after: whats-in-the-bag
     closes_at: never
-    note: "Night-only finale of Kirk's strand: Kirk texts a few in-game days after the tree effigies. Every ending gives you the Mister Mangrove Laird 350 tranquilizer rifle. Shoot Mr. Mangrove and Kirk pays about $6,250, or $10,000 if you press him for more; shooting Kirk or neither pays nothing. If the marker shows a lock while you wait for night, drive away and come back. Don't hurt Kirk before the final choice: players who killed him by accident lost the mission for good."
+    note: "Night-only finale of Kirk's strand: Kirk texts a few in-game days after the tree effigies. Every ending gives you the Mister Mangrove Laird 350 tranquilizer rifle. Shoot Mr. Mangrove and Kirk pays about $6,250, or $10,000 if you press him for more; shooting Kirk or neither pays nothing. If the marker shows a lock while you wait for night, drive away and come back. Don't hurt Kirk before the final choice: killing him by accident can lose you the mission for good."
     aliases:
       - "Skunk Apeology"
     evidence:
       basis: best-guess
-      note: "Window: PowerPyx's walkthrough and KeenGamer say Chapter 2; GameWith (583812, 589465), PowerPyx's index, gtabase and IGN say Chapter 1. Reddit players finished it in Chapters 3 and 4, none clearly in Chapter 1, so the later opening stays (ADR 0008). Character: Guslok's footage shows Jason; PowerPyx's walkthrough says Lucia only; both kept. Cash: GameWith says $6,250 and PowerPyx and gtabase $10,000; Reddit reports reconcile them (about 6k by default, $10,000 after pressing Kirk). Laird 350 in every ending: GameWith, PowerPyx, and a Reddit player who killed Kirk and still got the gun. In-game title is likely Advanced Skunk Apeonomics (GameWith, PowerPyx header, datamine css_mmghh), kept as a comment like Skunk Apeology 101."
+      note: 'Window: PowerPyx''s walkthrough and KeenGamer say Chapter 2; GameWith (583812, 589465), PowerPyx''s index, gtabase and IGN say Chapter 1. Reddit players finished it in Chapters 3 and 4, none clearly in Chapter 1, so the later opening stays (ADR 0008). Character: Guslok''s footage shows Jason; PowerPyx''s walkthrough says Lucia only; both kept. Cash: GameWith says $6,250 and PowerPyx and gtabase $10,000; Reddit reports reconcile them (about 6k by default, $10,000 after pressing Kirk). Laird 350 in every ending: GameWith, PowerPyx, and a Reddit player who killed Kirk and still got the gun. In-game title is likely Advanced Skunk Apeonomics (GameWith, PowerPyx header, datamine css_mmghh), kept as a comment like Skunk Apeology 101. The note''s warning about killing Kirk by accident rests on player reports, so it reads "can".'
     sources:
       - url: https://gamewith.jp/gta6/589465
         title: "GameWith: Help Kirk Find Mr. Mangrove (Japanese)"

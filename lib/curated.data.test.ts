@@ -53,6 +53,7 @@ import {
   romanceMissionTitleLeaks,
   romanceTrophyNameLeaks,
 } from "./romance-text";
+import { sourceNameLeaks } from "./source-text";
 import { trainingMissionTitleLeaks } from "./training-text";
 import {
   trophyChapterNameLeaks,
@@ -391,6 +392,12 @@ describe("real curated data", () => {
   // so no renderable text names one before the item is visible.
   it("no optional, item, mission title, chapter name or gate lost entry names an item before it is visible", () => {
     expect(itemTitleLeaks(data)).toEqual([]);
+  });
+
+  // ADR 0008 (note 2026-12-03): rendered text states facts plainly and never
+  // names a guide site or player; names live in sources, evidence and comments.
+  it("no rendered curated text names a source or attributes a fact to guides or players", () => {
+    expect(sourceNameLeaks(data)).toEqual([]);
   });
 
   // The rule matches whole-word titles, so a short or repeated one would
@@ -1059,10 +1066,10 @@ describe("real curated data", () => {
       expect(all).toMatch(/level 3/i);
       expect(all).toMatch(/permanent/i);
       expect(all).toMatch(/criminal partners/i);
-      // The one ending line is VGC's, attributed, and names none.
+      // The one ending line says "can", names no source and no ending.
       const ending = lines.filter((l) => /ending/i.test(l));
       expect(ending).toHaveLength(1);
-      expect(ending[0]).toMatch(/^VGC also says /);
+      expect(ending[0]).toMatch(/^Neglect can also lock you out of /);
       expect(ending[0]).toMatch(/\bone ending\b/);
     });
 
