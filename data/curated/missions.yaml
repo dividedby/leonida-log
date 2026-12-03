@@ -274,7 +274,7 @@ missions:
   - slug: credit-check
     title: Credit Check
     chapter: tits-ass-drug-money
-  # Game-text title. Aliases (no aliases field exists): "Steal the Zorrusso for Randy" (first objective, KeenGamer/Polygon title), "Steal the Zorruso for Randy" (Polygon typo), "Clonin' Keys, Makin' GS" (PowerPyx).
+  # Game-text title. Other names (main missions take no aliases field): "Steal the Zorrusso for Randy" (first objective, KeenGamer/Polygon title), "Steal the Zorruso for Randy" (Polygon typo), "Clonin' Keys, Makin' GS" (PowerPyx).
   - slug: steal-the-zorrusso-for-randy
     title: "Clonin' Keys, Makin' Gs"
     chapter: tits-ass-drug-money
@@ -802,6 +802,8 @@ missions:
     opens_after: feng-shui
     closes_at: never
     note: Kenton calls a few hours after Island Dreams. He goes quiet after Chapter 1 and returns later; all his quests stay available after the story.
+    aliases:
+      - "Kenton's Treasure"
     evidence:
       basis: best-guess
       note: "Guides put Kenton's return in Chapter 2 or 3. Kenton calls a few hours after Island Dreams ends, so the anchor is the next main mission, Feng Shui."
@@ -926,6 +928,10 @@ missions:
     opens_after: check-out-mckittrick-farm
     closes_at: never
     note: Kyle texts about a day later. The van can be had free by negotiating and offering the plane as collateral; pays $1,000 and mutated strawberries. The first strawberry permanently raises max Stamina; later ones give only a temporary buff.
+    aliases:
+      - "Kyle McKittrick"
+      - "Red Hulk"
+      - "McKittrick Farm"
     area: leonard-county
     evidence:
       basis: explicit-source
@@ -1015,6 +1021,8 @@ missions:
     opens_after: join-a-street-race
     closes_at: never
     note: Jason only, a few in-game days after the first race. A lock icon means Yago isn't around yet; sleep and try again.
+    aliases:
+      - "Mentor Yago"
     area: little-cuba
     evidence:
       basis: explicit-source
@@ -1073,6 +1081,8 @@ missions:
     opens_after: take-out-kitty-litter
     closes_at: never
     note: Tyrone calls once enough labs are down and it starts at a diner outside Grayson. It pays $10,000, and the remaining labs stay open afterwards.
+    aliases:
+      - "Shut Down the Labs"
     area: grayson
     evidence:
       basis: explicit-source
@@ -1201,6 +1211,8 @@ missions:
     opens_after: company-cars
     closes_at: never
     note: Eddie invites you at the hotel bar and texts you later; go alone. Paying him gets you nothing, and refusing costs nothing. It stays open after the story.
+    aliases:
+      - "Pool Day"
     area: vice-city
     evidence:
       basis: explicit-source
@@ -1230,6 +1242,8 @@ missions:
     opens_after: prologue
     closes_at: never
     note: First step of Kirk's strand, started from a Skunk Ape poster. It has two endings, and the strand stays open after the story.
+    aliases:
+      - "Skunk Apeology"
     area: key-lento
     evidence:
       basis: best-guess
@@ -1277,6 +1291,8 @@ missions:
     opens_after: whats-in-the-bag
     closes_at: never
     note: "Night-only finale of Kirk's strand: Kirk texts a few in-game days after the tree effigies. Every ending gives you the Mister Mangrove Laird 350 tranquilizer rifle. Shoot Mr. Mangrove and Kirk pays about $6,250, or $10,000 if you press him for more; shooting Kirk or neither pays nothing. If the marker shows a lock while you wait for night, drive away and come back. Don't hurt Kirk before the final choice: players who killed him by accident lost the mission for good."
+    aliases:
+      - "Skunk Apeology"
     evidence:
       basis: best-guess
       note: "Window: PowerPyx's walkthrough and KeenGamer say Chapter 2; GameWith (583812, 589465), PowerPyx's index, gtabase and IGN say Chapter 1. Reddit players finished it in Chapters 3 and 4, none clearly in Chapter 1, so the later opening stays (ADR 0008). Character: Guslok's footage shows Jason; PowerPyx's walkthrough says Lucia only; both kept. Cash: GameWith says $6,250 and PowerPyx and gtabase $10,000; Reddit reports reconcile them (about 6k by default, $10,000 after pressing Kirk). Laird 350 in every ending: GameWith, PowerPyx, and a Reddit player who killed Kirk and still got the gun. In-game title is likely Advanced Skunk Apeonomics (GameWith, PowerPyx header, datamine css_mmghh), kept as a comment like Skunk Apeology 101."
@@ -1437,6 +1453,8 @@ missions:
     opens_after: bumper-to-bumper
     closes_at: never
     note: Jason only. Yago texts a few in-game days after Bumper to Bumper, and the job starts at the back door of El Rincon Notorio. It still comes if you missed the timed race against him, though it can take a while.
+    aliases:
+      - "Back Up Yago"
     area: little-cuba
     evidence:
       basis: first-hand
@@ -1647,6 +1665,9 @@ missions:
     opens_after: the-last-mile-stormy-weather
     closes_at: never
     note: Pete's finale, a couple of in-game days after the earlier jobs. Seven drops before 08:00, then land back at the airfield for his last paycheck.
+    aliases:
+      - "Pilot Pete"
+      - "Last Flight for Pete"
     evidence:
       basis: best-guess
       note: "opens_after names only part 4; part 3 is also required. gtabase and TrueAchievements call the finale 'Deliver Packages'."
@@ -1669,6 +1690,8 @@ missions:
     opens_after: welcome-to-vice-city
     closes_at: never
     note: Rosebud at the Oceanarium starts the Dodos Rising protest strand. This and Bring Out the Chimp come first, in either order.
+    aliases:
+      - "Help Free the Orca"
     area: vice-city
     evidence:
       basis: best-guess
@@ -1691,6 +1714,8 @@ missions:
     opens_after: welcome-to-vice-city
     closes_at: never
     note: Noah from the Dodos Rising protest group meets you by the river. It and Sisters of the Sea come first, in either order.
+    aliases:
+      - "Help Save the Chimps"
     area: vice-city
     evidence:
       basis: best-guess
@@ -1710,6 +1735,9 @@ missions:
     opens_after: sisters-of-the-sea
     closes_at: never
     note: Tyler texts once the first two jobs are done and Lucia starts it in Watson Bay.
+    aliases:
+      - "Dodos Rising"
+      - "Shut Down the Fracking Site"
     area: watson-bay
     evidence:
       basis: best-guess
@@ -1729,6 +1757,9 @@ missions:
     opens_after: twin-flames
     closes_at: never
     note: Played as Lucia, with Jason joining, at the Emerald Springs zoo. Yvonne pays $5,000.
+    aliases:
+      - "Dodos Rising"
+      - "Meet with the Dodos Contact"
     area: emerald-springs
     evidence:
       basis: best-guess
@@ -1774,6 +1805,8 @@ missions:
     opens_after: welcome-to-vice-city
     closes_at: never
     note: Kenton's finale. It needs at least three dive sites and the visit to his shop first, and it earns the This Was No Boat Accident trophy.
+    aliases:
+      - "Maritime Disputes"
     area: key-lento
     evidence:
       basis: best-guess
@@ -2113,6 +2146,8 @@ missions:
     opens_after: whats-in-the-bag
     closes_at: never
     note: An early-hours event, 1 to 6 AM, from Chapter 2 on. The secret base keypad code is 2314.
+    aliases:
+      - "Alien Dreams"
     evidence:
       basis: best-guess
       note: "Outside PowerPyx's S&F rule (it calls this an Easter egg). No source states post-story availability; it is tied to The Truth Is Out There, and PowerPyx lists no missable trophies."

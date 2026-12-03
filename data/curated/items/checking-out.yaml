@@ -93,6 +93,9 @@ items:
       note: "Bryson Powers: Vice and Beebom (same item order and wording, published a day apart, so not confirmed independent of each other), plus Jacob Fox's first-hand video description ('all five' = 3 cards + 2 magazines; footage not checked). VI Field Guide's missables FAQ counts two cards and PowerPyx and gtabase list two; this conflicts with the three-card count (pending VIFG demotion check; check Jacob Fox's footage to settle it). Victor Maravilla: Vice says 'in the fridge'; PowerPyx, Beebom, VI Field Guide and Leonida Streets put it on the fridge door."
     how_to: The Starlet Motel holds three collectible cards, Vicki, Victor Maravilla and Bryson Powers, plus two magazines, Help Me, Help You, Help Me and Children of Wizard Wang (the cover reads this on screen; some guides shorten it to Wizard Wang). The motel stops being your home at the gate. IGN lists an open-world copy of each card, so the motel cards aren't your only chance at the sets; take the magazines and cards while you can.
     location: Starlet Motel. Vicki is on the office bathroom floor by the toilet, Victor Maravilla is pinned to the communal kitchen fridge door, and Bryson Powers is on top of the laundry room washing machine. The magazines are at reception and on the cafeteria counter by the window.
+    aliases:
+      - "Los Santos Corkers"
+      - "Delights Dancers"
     poi: starlet-motel
     sources:
       - url: https://www.vice.com/en/article/gta-6-chapter-2-length-missions-missables/
@@ -439,6 +442,8 @@ items:
       note: "IGN calls it the Paradise RV Park garage; Tech4Gamers puts it in Grassrivers, Mariana County, about a day later."
     how_to: "After Billy's Thrillbillies job, Wyman texts and marks a garage on the map. Collect the buggy there; Rockstar's edition text says it's kept at the Paradise Garage in Watson Bay."
     location: "The garage marked on the map; Paradise Garage, Watson Bay."
+    aliases:
+      - "Vapid Dominator Buggy"
     area: watson-bay
     sources:
       - url: https://gta.tech4gamers.com/gta-6/vehicles/67-vapid-dominator-buggy/

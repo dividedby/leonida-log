@@ -247,6 +247,16 @@ describe("searchView aliases (ADR 0020)", () => {
     );
   });
 
+  it("finds a real optional mission by the name a guide uses, once it opens", () => {
+    // ufo-abduction opens after What's in the Bag.
+    expect(
+      rowIds(searchView(real, "whats-in-the-bag", none, "alien dreams")),
+    ).toEqual(["ufo-abduction"]);
+    expect(searchView(real, "discharge-time", none, "alien dreams").count).toBe(
+      0,
+    );
+  });
+
   it("ANDs alias words with the entry's other fields", () => {
     expect(
       rowIds(searchView(fixture, "m3", none, "wheeler boardwalk")),
