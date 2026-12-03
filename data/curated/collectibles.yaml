@@ -369,7 +369,7 @@ sets:
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: safe-bound
-          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). Placed east of Key Lento in open water, past Cinco Torres and Lujuriosa, by the VI Field Guide and KeenGamer. KeenGamer says this wreck joins the map later in Kenton's questline, with no mission named; the VI Field Guide holds Kenton's last set for a Chapter 3 job. No source says it counts before then, so the gate is the first Chapter 3 mission, where Kenton's finale opens (latest plausible, ADR 0008)."
+          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). Placed east of Key Lento in open water, past Cinco Torres and Lujuriosa, by the VI Field Guide and KeenGamer. KeenGamer says this wreck joins the map later in Kenton's questline, with no mission named; the VI Field Guide holds Kenton's last set for a Chapter 3 job; PowerPyx lists it among the sites marked after Check in with Kenton in Chapter 1. With the sources split, the latest plausible gate is kept: the first Chapter 3 mission, where Kenton's finale opens (safe bound, ADR 0008)."
         sources:
           - url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
             title: "PowerPyx: all underwater discoveries locations"
