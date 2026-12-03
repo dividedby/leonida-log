@@ -225,7 +225,7 @@ describe("setPageView", () => {
     expect(setPageView(data, current, none, new Map(), id)).toBeNull();
   });
 
-  it("groups the visible spots by area in areas.yaml order, with done/total per area", () => {
+  it("groups the visible spots by area in the order each area's first spot is listed, with done/total per area", () => {
     const view = setPageView(
       data,
       "m6",
@@ -237,7 +237,7 @@ describe("setPageView", () => {
     expect(view.subtitle).toBe("2 of 4 found");
     expect(
       view.groups.map((g) => [
-        g.area.name,
+        g.title,
         g.done,
         g.total,
         g.rows.map((r) => [r.id, r.checked]),

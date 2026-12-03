@@ -10,7 +10,7 @@ import {
   spotPoiNameLeaks,
   spotTrophyNameLeaks,
 } from "./spot-text";
-import { addSpots, fixtureRaw } from "./test-fixtures/curated";
+import { addSections, addSpots, fixtureRaw } from "./test-fixtures/curated";
 
 // Spots (see addSpots): sp1-01 shows at m1, sp1-02 at m3 and sp3-02 at m6.
 // Missions are "Mission m1" ...; chapters "First Chapter" (m1) and "Second
@@ -143,6 +143,123 @@ describe("the text rules over a spot's location", () => {
     expect(
       areaTextLeaks(build("Out in Region Two somewhere.", "sp1-03")),
     ).toEqual([]);
+  });
+});
+
+describe("the text rules over a spot's section", () => {
+  // addSections: sec1-01 shows at m2 (Harbour Quay Zone), sec1-02 at m3
+  // (Foghorn Reach); the set itself opens at m2.
+  const buildSection = (section: string, id = "sec1-01") => {
+    const raw = addSections(fixtureRaw());
+    const spots = raw.collectibles.sets.flatMap(
+      (s) => (s.spots ?? []) as { id: string; section?: string }[],
+    );
+    // Rename the whole section, so the set keeps its three.
+    const old = spots.find((s) => s.id === id)!.section;
+    for (const spot of spots) {
+      if (spot.section === old) spot.section = section;
+    }
+    return parseCurated(raw);
+  };
+
+  it("yields each section as a text of its own, at the spot's gate", () => {
+    const texts = spotTexts(
+      parseCurated(addSections(fixtureRaw())).collectibles,
+    );
+    expect(texts).toContainEqual({
+      where: "spot sec1-02",
+      text: "Foghorn Reach",
+      visibleAfter: "m3",
+    });
+    expect(texts).toContainEqual({
+      where: "spot sec1-02",
+      text: "Under the foghorn platform stairs.",
+      visibleAfter: "m3",
+    });
+    // 8 spots with a location, then 5 with a location and a section.
+    expect(texts).toHaveLength(18);
+  });
+
+  it("yields no section text for a spot without one", () => {
+    const data = parseCurated(addSpots(fixtureRaw()));
+    expect(spotTexts(data.collectibles).map((t) => t.text)).not.toContain("");
+  });
+
+  it("are empty for the fixture", () => {
+    const data = parseCurated(addSections(fixtureRaw()));
+    expect(spotMissionTitleLeaks(data)).toEqual([]);
+    expect(spotChapterNameLeaks(data)).toEqual([]);
+    expect(spotTrophyNameLeaks(data)).toEqual([]);
+    expect(spotPoiNameLeaks(data)).toEqual([]);
+    expect(areaTextLeaks(data)).toEqual([]);
+    expect(itemTitleLeaks(data)).toEqual([]);
+    expect(sourceNameLeaks(data)).toEqual([]);
+  });
+
+  it.each([
+    {
+      name: "a later mission",
+      leaks: spotMissionTitleLeaks,
+      text: "Past Mission m3",
+      leak: "spot sec1-01 names mission m3",
+    },
+    {
+      name: "a later optional mission",
+      leaks: spotMissionTitleLeaks,
+      text: "Near Optional o4",
+      leak: "spot sec1-01 names optional o4",
+    },
+    {
+      name: "a chapter before it starts",
+      leaks: spotChapterNameLeaks,
+      text: "The Second Chapter",
+      leak: "spot sec1-01 names chapter second-chapter",
+    },
+    {
+      name: "a trophy hidden at the spot's gate",
+      leaks: spotTrophyNameLeaks,
+      text: "By Trophy tr2",
+      leak: "spot sec1-01 names trophy tr2",
+    },
+    {
+      name: "a POI hidden at the spot's gate",
+      leaks: spotPoiNameLeaks,
+      text: "Behind Place sh2",
+      leak: "spot sec1-01 names poi sh2",
+    },
+    {
+      name: "an area hidden at the spot's gate",
+      leaks: areaTextLeaks,
+      text: "Out in Region Two",
+      leak: "spot sec1-01 names Region Two",
+    },
+    {
+      name: "an item title hidden at the spot's gate",
+      leaks: itemTitleLeaks,
+      text: "Next to Item d",
+      leak: "spot sec1-01 names item d",
+    },
+    {
+      name: "a source",
+      leaks: sourceNameLeaks,
+      text: "Where PowerPyx says",
+      leak: "spot sec1-01 names PowerPyx",
+    },
+    {
+      name: "an attribution",
+      leaks: sourceNameLeaks,
+      text: "Some guides list it",
+      leak: "spot sec1-01 says some guides",
+    },
+  ])("flag $name", ({ leaks, text, leak }) => {
+    expect(leaks(buildSection(text))).toContain(leak);
+  });
+
+  it("read the spot's own gate: a section may name what its spot has reached", () => {
+    // sec1-02 shows at m3: Mission m3 and Trophy tr2 are reachable.
+    const data = buildSection("After Mission m3 and Trophy tr2", "sec1-02");
+    expect(spotMissionTitleLeaks(data)).toEqual([]);
+    expect(spotTrophyNameLeaks(data)).toEqual([]);
   });
 });
 

@@ -847,6 +847,9 @@ missions:
     note: Kenton calls a few hours after Island Dreams. He goes quiet after Chapter 1 and returns later; all his quests stay available after the story.
     aliases:
       - "Kenton's Treasure"
+    collections:
+      - kenton-sets
+      - underwater-discoveries
     evidence:
       basis: best-guess
       note: "Guides put Kenton's return in Chapter 2 or 3. Kenton calls a few hours after Island Dreams ends, so the anchor is the next main mission, Feng Shui."

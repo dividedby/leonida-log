@@ -11,7 +11,11 @@ import {
   searchView,
   type SearchView,
 } from "./search";
-import { addSpots, type FixtureRaw } from "./test-fixtures/curated";
+import {
+  addSections,
+  addSpots,
+  type FixtureRaw,
+} from "./test-fixtures/curated";
 import {
   bannedAt,
   leakQueries,
@@ -1060,5 +1064,45 @@ describe("searchView spots (ADR 0023)", () => {
         searchView(missing, "m3", none, "cannery"),
       ),
     ).toBe(false);
+  });
+});
+
+describe("searchView sections (ADR 0023 amendment)", () => {
+  // addSections on the search fixture: Harbour Quay Zone is sec1-01 and
+  // sec1-03 (m2), Foghorn Reach sec1-02 (m3) and sec1-04 (m4), Zephyr Hollow
+  // Annex sec1-05 (m5).
+  const sectioned = parseCurated(addSections(searchRaw()));
+
+  it("probes the label of every section with no visible spot, and no visible section's", () => {
+    const queries = leakQueries(sectioned, "m3");
+    expect(queries).toContain("Zephyr Hollow Annex");
+    expect(queries).not.toContain("Harbour Quay Zone");
+    // Foghorn Reach shows at m3 through sec1-02, though sec1-04 is hidden.
+    expect(queries).not.toContain("Foghorn Reach");
+    expect(leakQueries(sectioned, "m1")).toEqual(
+      expect.arrayContaining([
+        "Harbour Quay Zone",
+        "Foghorn Reach",
+        "Zephyr Hollow Annex",
+      ]),
+    );
+  });
+
+  it("full data equals data with every hidden thing removed, sections included", () => {
+    for (const [checked, found] of [
+      [mixedChecked(sectioned), mixedFound(sectioned)],
+      [none, none],
+    ]) {
+      expect(leaks(sectioned, checked, found, "safe")).toEqual([]);
+    }
+  });
+
+  it("matches a visible spot by its section and a hidden one not at all", () => {
+    expect(
+      searchView(sectioned, "m3", none, "foghorn reach").spots.map((g) =>
+        g.rows.map((r) => r.id),
+      ),
+    ).toEqual([["sec1-02"]]);
+    expect(searchView(sectioned, "m3", none, "zephyr hollow").count).toBe(0);
   });
 });

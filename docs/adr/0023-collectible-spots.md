@@ -1,7 +1,7 @@
 # 23. Collectible spots: a set lists where each one is, by area, and counts its ticked spots
 
 Date: 2026-12-03
-Status: Accepted (owner grilling 2026-12-03). Amends [ADR 0016](0016-collectible-counters.md). Extends [ADR 0002](0002-spoiler-gating-by-current-mission.md), [ADR 0010](0010-map-by-area.md), [ADR 0015](0015-search.md) and [ADR 0018](0018-points-of-interest.md): see Amends and Extends.
+Status: Accepted (owner grilling 2026-12-03); amended 2026-12-03 after the owner's phone check (see the Amendment below). Amends [ADR 0016](0016-collectible-counters.md). Extends [ADR 0002](0002-spoiler-gating-by-current-mission.md), [ADR 0010](0010-map-by-area.md), [ADR 0015](0015-search.md) and [ADR 0018](0018-points-of-interest.md): see Amends and Extends.
 
 ## Context
 
@@ -69,3 +69,39 @@ The pilot is the 33 underwater discoveries. They are a separate set from Kenton'
 - A spot tick and an item tick share `item_checks`, so ids must stay unique across both; the id-space check enforces it.
 - A player's old manual count no longer drives the bar on a complete set. The muted line keeps it in view until their ticks catch up.
 - Sets the game counts in something other than spots (card sets count sets of cards) need a ruling in their rollout PR before they can be complete.
+
+## Amendment (2026-12-03, owner rulings after the phone check)
+
+The owner checked the underwater pilot on an iPhone and approved the code with these changes. They cover the Kenton sets (41 treasures in 7 sets, the plan's step 1) and the underwater set's grouping.
+
+### Sections
+
+- A spot may carry an optional `section`: a short label (non-empty, at most 6 words) naming the set page heading the spot sits under ("Key Lento", "Mile Zero Air Station", "Set 1: Nuestra Señora de La Noche"). Within one set, either every spot has a `section` or none does: a mixed set is a validation error.
+- **Text rules:** `section` is renderable text, yielded by `spotTexts` at the spot's own `visible_after_mission`, so every spot text rule covers it (mission, chapter, area, item-title, hidden trophy and POI, source-name and doubt wording). A heading shows from its first visible spot, and every spot carrying the label is read at its own gate, so the earliest one holds the label to the strictest. It is not in the near-copy check. **Search** matches a spot on its `section` as well as its `location` and set name.
+- **Set page grouping:** when a set's spots carry a `section`, the page groups by section, each SpotRow showing its area as the muted inline tag (the heading is not an area); otherwise it groups by area as before, with no tag. A heading appears only while it has a visible spot, so a hidden spot's section label never renders; the leak tests use a distinctive label and check every mission.
+- **Group order:** headings come in the order each one's first spot is listed in the set's `spots[]`, for sections and areas alike. Data authors order the spots along the island chain, or by set number. This replaces `areas.yaml` order, which put one-spot counties first.
+- A section heading's done/total counts its visible spots, as an area heading's does.
+
+### Counting sets in sections
+
+- A set may carry `counts: sections` (default `spots`: the behaviour above). It is valid only when every spot has a `section`. Kenton counts sets, so 41 treasures in 7 sections complete the Kenton sets. This replaces the `group` field the plan proposed.
+- The number of distinct sections must be at most `total` (it replaces the `spots.length` at most `total` check for that set). The set is **complete** when the distinct sections equal `total`. Its found count is the number of sections whose spots are all visible and all ticked: a section with a hidden spot can't count yet. `isSetComplete` and the derived count follow this. The "You had counted N" note and the `setCollectibleCount` rejection work unchanged off `isSetComplete`.
+- A set partway through its data PRs stays partial and keeps the manual counter, as before.
+
+### Set page header
+
+- The set page's counter no longer repeats the set name and "N of M found" under the hero: the hero title is the name and its subtitle has the count. A complete set shows only the bar (with its target ticks and targets line); a partial set shows the stepper and bar without the name line. The Collections screen's CounterRow is unchanged.
+
+### Related collections
+
+- Items and optional missions (not main missions, as with `aliases`) may carry `collections: [set-id, ...]`, each a known set. The item and optional mission detail page (`/checklist/item/[id]`) shows one line under the Area line, "Collections: " and a link per listed set to `/more/collections/{id}`, for those sets that are visible at the current mission and list at least one spot (that is, have a page). Others are left out silently; with none left there is no line. A hidden set's name or id never renders, and the leak tests sweep every mission with a related set that opens later than the entry.
+- First use: Search the Dive Sites lists `kenton-sets` and `underwater-discoveries`. Until the Kenton spots land only Underwater discoveries links, which is correct.
+
+### A wreck in two sets
+
+- Six underwater discoveries are also Kenton treasure wrecks. Each set lists its own spot for the wreck, with its own id, so it is two spots with two ticks: each set ticks its own, and ticking one does not tick the other. This settles the plan's open question; a spot listed by two sets would need a schema change.
+
+### Evidence ruling
+
+- A spot's `location` and `section` may rest on one tier-A source plus one other non-AI guide (owner ruling, 2026-12-03). The 0008 note of the same date records it with the evidence rules.
+- **A landmark no tier-A source names (owner ruling, 2026-12-03):** where the tier-A guides place a spot only as "around the Keys" and at least two other guides agree on its nearest key or landmark, the spot takes that landmark for its `section` and `location`, with `evidence.basis: best-guess` and a note naming the agreeing guides (background only, never shown). A wrong key costs the player a short swim. Where they don't agree, the spot goes in a last section, "Elsewhere around the Keys".

@@ -1,8 +1,10 @@
 import {
   COLLECTIBLE_GROUPS,
+  distinctSections,
   isSetComplete,
   type CollectibleGroup,
   type CollectibleSet,
+  type CollectibleSpot,
   type CuratedData,
 } from "./curated";
 import {
@@ -13,7 +15,6 @@ import {
   lockedSpots,
   trainingLocked,
   visibleSpots,
-  type AreaTag,
   type LockedRow,
 } from "./gates";
 import { setHref, spotRow, type SpotRowView } from "./spots";
@@ -25,7 +26,8 @@ import { setHref, spotRow, type SpotRowView } from "./spots";
  * name, id, total, targets, trophy or stored count. A trophy's name and target
  * show only while that trophy is visible (ADR 0014). Counts are the stored
  * ones, by set id: hidden sets' and orphan ids' are ignored. A complete set
- * (ADR 0023: it lists exactly `total` spots) counts its ticked visible spots
+ * (ADR 0023: it lists exactly `total` spots, or `total` sections for a set that
+ * counts sections) counts its ticked visible spots, or its finished sections,
  * instead, and its stored count only feeds a note until the ticks catch up.
  */
 
@@ -41,7 +43,8 @@ export interface CounterRowView {
   name: string;
   /**
    * The stored count, clamped to 0..total, 0 when nothing is stored; on a
-   * complete set, the ticked visible spots instead.
+   * complete set, the ticked visible spots instead, or on a set counted in
+   * sections, the sections whose spots are all visible and all ticked.
    */
   found: number;
   total: number;
@@ -56,7 +59,7 @@ export interface CounterRowView {
    * of the total. `trophy` is null while the trophy is hidden.
    */
   ticks: { completion: number | null; trophy: number | null };
-  /** The set lists exactly `total` spots (ADR 0023): `found` is derived and read-only. */
+  /** The set is complete (`isSetComplete`: `total` spots, or `total` sections for `counts: sections`), so `found` is derived and read-only (ADR 0023). */
   complete: boolean;
   /**
    * A complete set's stored count while it is above the ticked count: the page
@@ -94,6 +97,30 @@ export function setsAt100Label(
     : undefined;
 }
 
+/**
+ * A complete set's found count. Only visible spots count: a tick left on a
+ * hidden one counts nowhere. A set counted in sections counts the sections
+ * whose spots are all visible and all ticked, so a section with a hidden spot
+ * can't count yet.
+ */
+function tickedCount(
+  data: CuratedData,
+  current: string,
+  set: CollectibleSet,
+  checked: ReadonlySet<string>,
+): number {
+  const visible = visibleSpots(data, set, current);
+  if (set.counts !== "sections") {
+    return visible.filter((p) => checked.has(p.id)).length;
+  }
+  const shown = new Set(visible.map((p) => p.id));
+  return distinctSections(set.spots).filter((section) =>
+    (set.spots ?? [])
+      .filter((p) => p.section === section)
+      .every((p) => shown.has(p.id) && checked.has(p.id)),
+  ).length;
+}
+
 function counterRow(
   data: CuratedData,
   current: string,
@@ -103,9 +130,8 @@ function counterRow(
 ): CounterRowView {
   const storedCount = Math.min(Math.max(stored, 0), set.total);
   const complete = isSetComplete(set);
-  // Only visible spots count: a tick left on a hidden one counts nowhere.
   const found = complete
-    ? visibleSpots(data, set, current).filter((p) => checked.has(p.id)).length
+    ? tickedCount(data, current, set, checked)
     : storedCount;
   const target = set.completion_target ?? set.total;
   const trophy =
@@ -179,9 +205,15 @@ export function collectionsView(
   return { header: { at100, visible }, groups };
 }
 
-/** One area's visible spots on a set page: a CategoryHeader with done/total, then its rows. */
-export interface SpotAreaGroup {
-  area: AreaTag;
+/**
+ * One heading's visible spots on a set page: a CategoryHeader with done/total,
+ * then its rows. The heading is a section label when the set's spots carry
+ * one, else an area's name.
+ */
+export interface SpotGroup {
+  /** The area slug, or the section label; unique within the page. */
+  key: string;
+  title: string;
   done: number;
   total: number;
   rows: SpotRowView[];
@@ -192,10 +224,16 @@ export interface SetPageView {
   name: string;
   /** "N of M found" on a complete set; "N of M" (the stored count) on a partial one. */
   subtitle: string;
-  /** The set's CounterRow: a read-only count when complete, else the stepper. */
+  /**
+   * The set's CounterRow: a read-only count when complete, else the stepper.
+   * The page shows it without the name line, which the hero already carries.
+   */
   counter: CounterRowView;
-  /** The visible spots by area in areas.yaml order. */
-  groups: SpotAreaGroup[];
+  /**
+   * The visible spots by section when the set's spots carry one, else by area;
+   * headings in the order each one's first spot is listed in the set.
+   */
+  groups: SpotGroup[];
   /** The hidden spots: their count and the earliest unlock mission's title. */
   locked: LockedRow | null;
 }
@@ -203,10 +241,12 @@ export interface SetPageView {
 /**
  * The page of one collectible set (ADR 0023). Null for an unknown id, a hidden
  * set and a set that lists no spots, so the route can't tell them apart. Spots
- * show once visible, grouped by area in areas.yaml order; hidden ones are only
- * the LockedRow's count and unlock mission, never their text, area or id.
- * `counts` and `checked` may hold any ids; only this set's and its visible
- * spots' are read.
+ * show once visible, grouped by section when they carry one (each row then
+ * tagged with its area) and by area otherwise, headings in the order each
+ * one's first spot is listed; hidden ones are only the LockedRow's count and
+ * unlock mission, never their text, section, area or id, so a section with no
+ * visible spot has no heading. `counts` and `checked` may hold any ids; only
+ * this set's and its visible spots' are read.
  */
 export function setPageView(
   data: CuratedData,
@@ -227,20 +267,27 @@ export function setPageView(
     checked,
   );
   const spots = visibleSpots(data, set, current);
-  const groups = data.areas.flatMap((area): SpotAreaGroup[] => {
-    const inArea = spots.filter((p) => p.area === area.slug);
-    const tag = areaTag(data, current, area.slug);
-    if (inArea.length === 0 || tag === undefined) return [];
-    const rows = inArea.map((p) => spotRow(data, current, p, checked, true));
-    return [
-      {
-        area: tag,
-        done: rows.filter((r) => r.checked).length,
-        total: rows.length,
-        rows,
-      },
-    ];
-  });
+  const bySection = spots.some((p) => p.section !== undefined);
+  const keyOf = (p: CollectibleSpot) => (bySection ? p.section : p.area);
+  const groups: SpotGroup[] = [];
+  for (const key of new Set(spots.map(keyOf))) {
+    if (key === undefined) continue;
+    const inGroup = spots.filter((p) => keyOf(p) === key);
+    // A section is named by its label; an area by its visible tag.
+    const title = bySection ? key : areaTag(data, current, key)?.name;
+    if (title === undefined) continue;
+    // Where a heading is not an area, each row says its own.
+    const rows = inGroup.map((p) =>
+      spotRow(data, current, p, checked, bySection ? undefined : true),
+    );
+    groups.push({
+      key,
+      title,
+      done: rows.filter((r) => r.checked).length,
+      total: rows.length,
+      rows,
+    });
+  }
 
   return {
     id: set.id,
