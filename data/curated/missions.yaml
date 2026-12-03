@@ -274,7 +274,7 @@ missions:
   - slug: credit-check
     title: Credit Check
     chapter: tits-ass-drug-money
-  # Game-text title. Aliases (no aliases field exists): "Steal the Zorrusso for Randy" (first objective, KeenGamer/Polygon title), "Steal the Zorruso for Randy" (Polygon typo), "Clonin' Keys, Makin' GS" (PowerPyx).
+  # Game-text title. Other names (main missions take no aliases field): "Steal the Zorrusso for Randy" (first objective, KeenGamer/Polygon title), "Steal the Zorruso for Randy" (Polygon typo), "Clonin' Keys, Makin' GS" (PowerPyx).
   - slug: steal-the-zorrusso-for-randy
     title: "Clonin' Keys, Makin' Gs"
     chapter: tits-ass-drug-money
@@ -1190,9 +1190,6 @@ missions:
     opens_after: steal-the-zorrusso-for-randy
     closes_at: never
     note: Randy gives cars one at a time from his whiteboard, under Map > Robberies. Hinted cars only appear after Randy's hint.
-    aliases:
-      - "Clonin' Keys"
-      - "Makin' Gs"
     evidence:
       basis: best-guess
       note: "Guides count 15 to 24 cars."
