@@ -1,7 +1,7 @@
 # 15. Spoiler-gated search: a field on the Map, results on `/search`
 
 Date: 2026-11-29
-Status: Accepted. Extends [ADR 0002](0002-spoiler-gating-by-current-mission.md): see Extends.
+Status: Accepted. Extends [ADR 0002](0002-spoiler-gating-by-current-mission.md): see Extends. Extended 2026-12-02 by [ADR 0020](0020-search-aliases-and-misses.md): the searchable set gains visible POIs, the match fields gain `aliases`, the no-oracle tests cover both, and the empty-page note changes.
 
 ## Context
 

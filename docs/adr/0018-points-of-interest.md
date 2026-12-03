@@ -1,7 +1,7 @@
 # 18. Points of interest: one curated place file, placed by area, discovery spots marked found
 
 Date: 2026-11-29
-Status: Accepted. Extends [ADR 0002](0002-spoiler-gating-by-current-mission.md), [ADR 0010](0010-map-by-area.md) and [ADR 0012](0012-stats-how-to.md): see Extends.
+Status: Accepted. Extends [ADR 0002](0002-spoiler-gating-by-current-mission.md), [ADR 0010](0010-map-by-area.md) and [ADR 0012](0012-stats-how-to.md): see Extends. Amended 2026-12-02 by [ADR 0020](0020-search-aliases-and-misses.md): "Not searchable in v6" is lifted, so visible POIs are searchable by name, `aliases` and `description`, and `pois.yaml` gains optional `aliases`. POIs still have no detail page.
 
 ## Context
 
