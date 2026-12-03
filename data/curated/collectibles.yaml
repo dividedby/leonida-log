@@ -177,7 +177,7 @@ sets:
             accessed: 2026-12-03
       - id: underwater-02
         area: leonida-keys
-        location: "Wrecked Galleon: an old Spanish wreck resting on the seabed in the waters around the Keys."
+        location: "Wrecked Galleon: a sunken galleon resting on the seabed in the waters around the Keys."
         visible_after_mission: island-dreams
         evidence:
           basis: two-sources
@@ -191,7 +191,7 @@ sets:
             accessed: 2026-12-03
       - id: underwater-03
         area: leonida-keys
-        location: "Downed Private Jet: a small business plane that came down off the Keys and now lies on the bottom."
+        location: "Downed Private Jet: a private plane that came down off the Keys and now lies on the bottom."
         visible_after_mission: island-dreams
         evidence:
           basis: two-sources
@@ -225,7 +225,7 @@ sets:
             accessed: 2026-12-03
       - id: underwater-05
         area: key-lento
-        location: "Nuestra Señora de La Ética Laxa: an old Spanish wreck lying below Key Lento, with Abismo Key to its north."
+        location: "Nuestra Señora de La Ética Laxa: a Spanish-style wreck by Key Lento's south side, with Abismo Key to its north."
         visible_after_mission: island-dreams
         evidence:
           basis: two-sources
@@ -242,7 +242,7 @@ sets:
             accessed: 2026-12-03
       - id: underwater-06
         area: key-lento
-        location: "Nuestra Señora de La Noche: a Spanish wreck off the southern tip of Key Lento."
+        location: "Nuestra Señora de La Noche: a wreck lying off the southern end of Key Lento."
         visible_after_mission: island-dreams
         evidence:
           basis: two-sources
@@ -273,7 +273,7 @@ sets:
             accessed: 2026-12-03
       - id: underwater-08
         area: key-lento
-        location: "Nuestra Señora Lujuriosa: an old Spanish wreck by Key Lento's southeast side; head for the little green islets."
+        location: "Nuestra Señora Lujuriosa: a wreck by Key Lento's southeast side; head for the little green islets there."
         visible_after_mission: island-dreams
         evidence:
           basis: two-sources
@@ -290,7 +290,7 @@ sets:
             accessed: 2026-12-03
       - id: underwater-09
         area: key-lento
-        location: "Urca de Cinco Torres: an old Spanish wreck just east of the little green islets beyond Key Lento's southeast shore."
+        location: "Urca de Cinco Torres: a wreck close to the little green islets off Key Lento's southeast shore."
         visible_after_mission: island-dreams
         evidence:
           basis: two-sources
@@ -324,7 +324,7 @@ sets:
             accessed: 2026-12-03
       - id: underwater-11
         area: key-lento
-        location: "Urca de Santa Sierra: the last Spanish wreck heading east from Key Lento, alone in open sea."
+        location: "Urca de Santa Sierra: the last wreck you reach heading east from Key Lento, alone in open sea."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: safe-bound
@@ -386,7 +386,7 @@ sets:
             accessed: 2026-12-03
       - id: underwater-15
         area: leonida-keys
-        location: "Submerged Fishing Boat: a small fishing boat gone under in the waters around the Keys."
+        location: "Submerged Fishing Boat: a fishing boat gone under in the waters around the Keys."
         visible_after_mission: island-dreams
         evidence:
           basis: two-sources
@@ -428,7 +428,7 @@ sets:
             accessed: 2026-12-03
       - id: underwater-18
         area: leonida-keys
-        location: "Wrecked Sailing Ship: an old ship built for sail, now resting on the bottom off the Keys."
+        location: "Wrecked Sailing Ship: a ship built for sail, now resting on the bottom off the Keys."
         visible_after_mission: island-dreams
         evidence:
           basis: two-sources
@@ -456,7 +456,7 @@ sets:
             accessed: 2026-12-03
       - id: underwater-20
         area: leonida-keys
-        location: "Sailboat Wreck: a small sailboat lying on the bottom in the waters around the Keys."
+        location: "Sailboat Wreck: a sailboat lying on the bottom in the waters around the Keys."
         visible_after_mission: island-dreams
         evidence:
           basis: two-sources
@@ -470,7 +470,7 @@ sets:
             accessed: 2026-12-03
       - id: underwater-21
         area: leonida-keys
-        location: "Sunken Fighter Plane: a military jet that went down in the waters around the Keys."
+        location: "Sunken Fighter Plane: a warplane that went down in the waters around the Keys."
         visible_after_mission: island-dreams
         evidence:
           basis: two-sources
@@ -484,11 +484,11 @@ sets:
             accessed: 2026-12-03
       - id: underwater-22
         area: key-lento
-        location: "Nuestra Señora del Ocio: an old Spanish wreck beyond Key Lento's east shore; pass the islet to the northeast."
+        location: "Nuestra Señora del Ocio: from Kenton's shop, head east past the islet to its northeast; the wreck lies beyond."
         visible_after_mission: island-dreams
         evidence:
           basis: two-sources
-          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). Placed east of Key Lento by the VI Field Guide, which also says it is found during Island Dreams; KeenGamer confirms only that it counts toward the 33 and is outside Kenton's seven sets. Findable once diving opens; the set's gate is kept. Conflict: finalboss.io (unscored) says Key Lento, from the Island Dreams dive; consistent."
+          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). Placed east of Key Lento by the VI Field Guide, which also says it is found during Island Dreams; KeenGamer confirms only that it counts toward the 33 and is outside Kenton's seven sets. Findable once diving opens; the set's gate is kept. finalboss.io (not scored) also says Key Lento."
         sources:
           - url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
             title: "PowerPyx: all underwater discoveries locations"
@@ -515,7 +515,7 @@ sets:
             accessed: 2026-12-03
       - id: underwater-24
         area: leonida-keys
-        location: "Trolley Car Reefs: old trolley cars sunk to make a reef in the waters around the Keys."
+        location: "Trolley Car Reefs: a man-made reef built from sunken streetcars, off the Keys."
         visible_after_mission: island-dreams
         evidence:
           basis: two-sources
