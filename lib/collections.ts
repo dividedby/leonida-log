@@ -59,7 +59,7 @@ export interface CounterRowView {
    * of the total. `trophy` is null while the trophy is hidden.
    */
   ticks: { completion: number | null; trophy: number | null };
-  /** The set lists exactly `total` spots (ADR 0023): `found` is derived and read-only. */
+  /** The set is complete (`isSetComplete`: `total` spots, or `total` sections for `counts: sections`), so `found` is derived and read-only (ADR 0023). */
   complete: boolean;
   /**
    * A complete set's stored count while it is above the ticked count: the page
