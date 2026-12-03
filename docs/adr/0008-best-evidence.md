@@ -40,3 +40,7 @@ One VI Field Guide fact can carry a curated value on its own, as `explicit-sourc
 ## Note (2026-12-03): rendered text never names a source
 
 Rendered curated text states the best-evidence fact plainly. Real uncertainty the player needs reads as "can" or "may" in our own words ("the job can vanish from the map"), never as "X says" or "players report". Site and creator names live in `sources`, `evidence`, `verified` and YAML comments only, none of which the app renders. `sourceNameLeaks` (`lib/source-text.ts`, asserted against the real data in `lib/curated.data.test.ts`) flags any rendered text (item, optional and main mission, chapter, gate, area, training, POI, trophy, collectible, Romance and Criminal profile) that names a site from docs/sources.md or uses an attribution phrase such as "guides say" or "according to". Nuance an attribution carried goes into the entry's `evidence.note`.
+
+## Note (2026-12-03): a spot's location and section may rest on one tier-A source plus one other non-AI guide
+
+Owner ruling. A collectible spot's `location` and `section` (ADR 0023) may rest on one tier-A source plus one other non-AI guide, in place of the earlier bar of one tier-A source or two tier-B sources. Tier C sources and AI-written guides stay leads only. The spot's `evidence` note says which two it rests on, and the rule for rendered text (never naming a source) is unchanged.

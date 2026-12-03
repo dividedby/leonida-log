@@ -2,11 +2,13 @@ import { describe, expect, it } from "vitest";
 import {
   COLLECTIBLE_GROUPS,
   CuratedValidationError,
+  isSetComplete,
   parseCurated,
   trophyCountIssues,
   type Trophy,
 } from "./curated";
 import {
+  addSections,
   addSpots,
   fixtureRaw,
   groupMissions,
@@ -2730,6 +2732,172 @@ describe("parseCurated", () => {
       setOf(raw, "sp1").spots[0].location = Array(20).fill("word").join(" ");
       delete setOf(raw, "sp1").spots[1].evidence;
       expect(() => parseCurated(raw)).not.toThrow();
+    });
+  });
+
+  describe("spot sections, counts and related collections (ADR 0023 amendment)", () => {
+    // addSections: sec1 (counts sections, total 3) lists five spots in the
+    // three sections "Harbour Quay Zone", "Foghorn Reach" and "Zephyr Hollow
+    // Annex"; item a relates to sec1 and sp3, optional o1 to sp1, s2 and sp3.
+    type RawSet = { id: string; total: number; spots: Obj[]; counts?: string };
+    const setOf = (raw: FixtureRaw, id: string) =>
+      raw.collectibles.sets.find((s) => s.id === id) as unknown as RawSet;
+    // Renames a whole section, so the set keeps its three.
+    const renameSection = (raw: FixtureRaw, from: string, to: string) => {
+      for (const spot of setOf(raw, "sec1").spots) {
+        if (spot.section === from) spot.section = to;
+      }
+    };
+    const itemA = (raw: FixtureRaw) => raw.itemFiles.m3.items[0];
+    const mainMission = (raw: FixtureRaw) => raw.missions.missions[0];
+    const optional = (raw: FixtureRaw) =>
+      raw.missions.missions.find((m) => m.slug === "o1")!;
+
+    it("keeps section and counts, and the related collections, on the parsed data", () => {
+      const data = parseCurated(addSections(fixtureRaw()));
+      const sec1 = data.collectibles.find((s) => s.id === "sec1")!;
+      expect(sec1.counts).toBe("sections");
+      expect(sec1.spots?.map((p) => p.section)).toEqual([
+        "Harbour Quay Zone",
+        "Foghorn Reach",
+        "Harbour Quay Zone",
+        "Foghorn Reach",
+        "Zephyr Hollow Annex",
+      ]);
+      expect(data.items.find((i) => i.id === "a")?.collections).toEqual([
+        "sec1",
+        "sp3",
+      ]);
+      expect(
+        data.optionalMissions.find((o) => o.slug === "o1")?.collections,
+      ).toEqual(["sp1", "s2", "sp3"]);
+      expect(data.items.find((i) => i.id === "b")).not.toHaveProperty(
+        "collections",
+      );
+      expect(
+        data.optionalMissions.find((o) => o.slug === "o2"),
+      ).not.toHaveProperty("collections");
+      expect(data.collectibles.find((s) => s.id === "sp1")).not.toHaveProperty(
+        "counts",
+      );
+    });
+
+    it("counts a set in sections once it lists exactly total sections, and a set in spots as before", () => {
+      const raw = addSections(fixtureRaw());
+      expect(
+        isSetComplete(
+          parseCurated(raw).collectibles.find((s) => s.id === "sec1")!,
+        ),
+      ).toBe(true);
+      // Two sections of a total of three: not complete, although five spots
+      // are listed (more than the total).
+      setOf(raw, "sec1").spots = setOf(raw, "sec1").spots.slice(0, 4);
+      expect(
+        isSetComplete(
+          parseCurated(raw).collectibles.find((s) => s.id === "sec1")!,
+        ),
+      ).toBe(false);
+    });
+
+    it("accepts more spots than the total while the sections stay within it", () => {
+      // sec1 lists 5 spots in a set whose total is 3 (sections); and a set
+      // counted in sections may list fewer sections than its total.
+      const raw = addSections(fixtureRaw());
+      setOf(raw, "sec1").total = 4;
+      expect(() => parseCurated(raw)).not.toThrow();
+    });
+
+    it("accepts a section of exactly 6 words", () => {
+      const raw = addSections(fixtureRaw());
+      renameSection(raw, "Harbour Quay Zone", "one two three four five six");
+      expect(() => parseCurated(raw)).not.toThrow();
+    });
+
+    const invalid: {
+      name: string;
+      edit: (raw: FixtureRaw) => void;
+      error: string;
+    }[] = [
+      {
+        name: "one spot without a section among spots with one",
+        edit: (r) => delete setOf(r, "sec1").spots[1].section,
+        error:
+          'collectibles.yaml: set "sec1" has spots with and without a section; give every spot one or none',
+      },
+      {
+        name: "one spot with a section among spots with none",
+        edit: (r) => (setOf(r, "sp1").spots[0].section = "Lone Label"),
+        error:
+          'collectibles.yaml: set "sp1" has spots with and without a section; give every spot one or none',
+      },
+      {
+        name: "counts: sections on a set whose spots have no section",
+        edit: (r) => (setOf(r, "sp1").counts = "sections"),
+        error:
+          'collectibles.yaml: set "sp1" counts sections but spot "sp1-01" has no section',
+      },
+      {
+        name: "more sections than the total",
+        edit: (r) => (setOf(r, "sec1").total = 2),
+        error:
+          'collectibles.yaml: set "sec1" lists 3 sections, more than its total 2',
+      },
+      {
+        name: "a section of 7 words",
+        edit: (r) =>
+          renameSection(
+            r,
+            "Harbour Quay Zone",
+            "one two three four five six seven",
+          ),
+        error:
+          'collectibles.yaml: set "sec1" spot "sec1-01" has a section of 7 words (at most 6)',
+      },
+      {
+        name: "a blank section",
+        edit: (r) => (setOf(r, "sec1").spots[0].section = "  "),
+        error: "collectibles.yaml: sets.9.spots.0.section",
+      },
+      {
+        name: "an unknown counts value",
+        edit: (r) => (setOf(r, "sec1").counts = "areas"),
+        error: "collectibles.yaml: sets.9.counts",
+      },
+      {
+        name: "an item related to an unknown set",
+        edit: (r) => (itemA(r).collections = ["sec1", "nowhere"]),
+        error: 'items/m3.yaml: item "a" has unknown collection "nowhere"',
+      },
+      {
+        name: "an optional mission related to an unknown set",
+        edit: (r) => (optional(r).collections = ["nowhere"]),
+        error:
+          'missions.yaml: optional mission "o1" has unknown collection "nowhere"',
+      },
+      {
+        name: "an item related to a spot id, which is not a set",
+        edit: (r) => (itemA(r).collections = ["sp1-01"]),
+        error: 'items/m3.yaml: item "a" has unknown collection "sp1-01"',
+      },
+      {
+        name: "an empty collections list on an item",
+        edit: (r) => (itemA(r).collections = []),
+        error: "items/m3.yaml: items.0.collections",
+      },
+      {
+        name: "collections on a main mission",
+        edit: (r) => (mainMission(r).collections = ["sp1"]),
+        error:
+          "missions.yaml: missions.0.collections: must not be set on a main mission",
+      },
+    ];
+
+    it.each(invalid)("rejects $name", ({ edit, error }) => {
+      const raw = addSections(fixtureRaw());
+      edit(raw);
+      const run = () => parseCurated(raw);
+      expect(run).toThrow(CuratedValidationError);
+      expect(run).toThrow(error);
     });
   });
 

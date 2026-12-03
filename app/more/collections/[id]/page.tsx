@@ -15,9 +15,10 @@ import styles from "./page.module.css";
 export const dynamic = "force-dynamic";
 
 /**
- * The page of one collectible set (ADR 0023): its count (read-only once the
- * set is complete), then its visible spots by area, each tickable, and one
- * LockedRow for the hidden ones. A hidden, unknown or spot-less set is the same
+ * The page of one collectible set (ADR 0023): its count bar (read-only once
+ * the set is complete; the hero already names the set and says the count), then
+ * its visible spots by section or area, each tickable, and one LockedRow for
+ * the hidden ones. A hidden, unknown or spot-less set is the same
  * generic 404, so the route says nothing about a set past the current mission
  * (ADR 0002); the tab title stays the app's default for the same reason.
  */
@@ -52,7 +53,12 @@ export default async function SetPage({
         <Link className={styles.back} href="/more/collections">
           Back to collections
         </Link>
-        <CounterRow {...counter} href={null} action={setCollectibleCount} />
+        <CounterRow
+          {...counter}
+          href={null}
+          showName={false}
+          action={setCollectibleCount}
+        />
         {counter.oldCount !== null ? (
           <p className={styles.note}>
             You had counted {counter.oldCount} before spots were listed.
@@ -65,9 +71,9 @@ export default async function SetPage({
           </p>
         )}
         {view.groups.map((group) => (
-          <section key={group.area.slug} aria-label={group.area.name}>
+          <section key={group.key} aria-label={group.title}>
             <CategoryHeader
-              title={group.area.name}
+              title={group.title}
               done={group.done}
               total={group.total}
             />

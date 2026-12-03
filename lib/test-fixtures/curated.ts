@@ -303,6 +303,57 @@ export function spotData(): CuratedData {
 }
 
 /**
+ * `addSpots` plus a sectioned set counted in sections, and related
+ * collections (ADR 0023, amendment 2026-12-03):
+ *  - sec1 "Set sec1" (exploration, total 3, counts sections, m2): sec1-01 (m2,
+ *    r1) and sec1-03 (m2, r1) in "Harbour Quay Zone"; sec1-02 (m3, r1) and
+ *    sec1-04 (m4, r1) in "Foghorn Reach", so that section is partly hidden
+ *    until m4; sec1-05 (m5, r2) alone in "Zephyr Hollow Annex", wholly hidden
+ *    until m5. Three sections, so the set is complete. Listed in an order that
+ *    interleaves the first two sections.
+ *  - item a (visible m1) relates to sec1 (m2) and sp3 (m5): both open after
+ *    it. Optional o1 (opens m1) relates to sp1 (a page), s2 (visible, lists no
+ *    spots, so no page) and sp3 (m5).
+ */
+export function addSections(raw: FixtureRaw): FixtureRaw {
+  addSpots(raw);
+  raw.collectibles.sets.push(
+    set("sec1", "exploration", 3, "m2", {
+      counts: "sections",
+      spots: [
+        spot("sec1-01", "r1", "m2", "Beside the quay bollards at low tide.", {
+          section: "Harbour Quay Zone",
+        }),
+        spot("sec1-02", "r1", "m3", "Under the foghorn platform stairs.", {
+          section: "Foghorn Reach",
+        }),
+        spot("sec1-03", "r1", "m2", "Atop the ferry ticket hut roof.", {
+          section: "Harbour Quay Zone",
+        }),
+        spot("sec1-04", "r1", "m4", "Behind the foghorn generator shed.", {
+          section: "Foghorn Reach",
+        }),
+        spot("sec1-05", "r2", "m5", "Inside the hollow past the viaduct.", {
+          section: "Zephyr Hollow Annex",
+        }),
+      ],
+    }),
+  );
+  const itemA = raw.itemFiles.m3.items.find((i) => i.id === "a");
+  if (!itemA) throw new Error("no fixture item a");
+  itemA.collections = ["sec1", "sp3"];
+  const o1 = raw.missions.missions.find((m) => m.slug === "o1");
+  if (!o1) throw new Error("no fixture optional o1");
+  o1.collections = ["sp1", "s2", "sp3"];
+  return raw;
+}
+
+/** The fixture with sections and related collections (see `addSections`), parsed. */
+export function sectionData(): CuratedData {
+  return parseCurated(addSections(fixtureRaw()));
+}
+
+/**
  * Valid raw curated input: 2 chapters, 8 main missions (m1-m4, m5-m8), gates
  * at m3 and m7, a description on m2 ("An opening job.") and m6 ("A job in
  * Region One."), no parallel group (see `groupMissions`), and 4 optionals listed after the mains: o1 (opens m1, closes

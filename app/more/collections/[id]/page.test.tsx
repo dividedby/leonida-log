@@ -4,11 +4,12 @@ import { beforeEach, describe, expect, it, vi } from "vitest";
 import { setPageView } from "@/lib/collections";
 import type { CuratedData } from "@/lib/curated";
 import { isAreaVisible } from "@/lib/gates";
-import { spotData } from "@/lib/test-fixtures/curated";
+import { sectionData } from "@/lib/test-fixtures/curated";
 import { bannedAt, mixedChecked } from "@/lib/test-fixtures/hidden";
 import { thrownDigest } from "@/lib/test-fixtures/next";
 
-const data = spotData();
+// sectionData: addSpots plus sec1, a sectioned set counted in sections.
+const data = sectionData();
 const state = vi.hoisted(() => ({
   current: null as string | null,
   checked: new Set<string>(),
@@ -146,6 +147,66 @@ describe("/more/collections/[id]", () => {
     expect(root.querySelectorAll('a[aria-label^="Details"]')).toHaveLength(0);
   });
 
+  it("says the set's name and count once, in the hero, and not again under it", async () => {
+    state.checked = new Set(["sp1-01"]);
+    const complete = await render("sp1");
+    expect(complete.match(/>Set sp1</g)).toHaveLength(1);
+    expect(complete.match(/>1 of 4 found</g)).toHaveLength(1);
+    // The bar stays, read-only.
+    expect(complete).toContain('role="progressbar"');
+
+    state.current = "m4";
+    state.counts = new Map([["sp2", 3]]);
+    const partial = await render("sp2");
+    expect(partial.match(/>Set sp2</g)).toHaveLength(1);
+    expect(partial.match(/>3 of 6</g)).toHaveLength(1);
+    // The stepper and bar stay.
+    expect(partial).toContain('aria-label="One more Set sp2"');
+    expect(partial).toContain('role="progressbar"');
+  });
+
+  describe("a sectioned set", () => {
+    it("lists the visible spots under a heading per section, with done/total, each row tagged with its area", async () => {
+      state.current = "m5";
+      state.checked = new Set(["sec1-01", "sec1-05"]);
+      const root = parse(await render("sec1"));
+      expect(root.querySelectorAll("h2").map((h) => h.text)).toEqual([
+        "Harbour Quay Zone",
+        "Foghorn Reach",
+        "Zephyr Hollow Annex",
+      ]);
+      expect(root.querySelectorAll("h2 + span").map((c) => c.text)).toEqual([
+        "1/2",
+        "0/2",
+        "1/1",
+      ]);
+      // The row's area is its muted tag, not a heading.
+      expect(root.text).toContain("Region One");
+      expect(root.text).toContain("Region Two");
+    });
+
+    it("counts the sets in sections: found of total on the hero", async () => {
+      state.current = "m5";
+      state.checked = new Set(["sec1-01", "sec1-03"]);
+      expect(await render("sec1")).toContain(">1 of 3 found<");
+    });
+
+    it("never renders a section's label while all its spots are hidden, but shows it once one is visible", async () => {
+      state.checked = mixedChecked(data);
+      state.current = "m2";
+      const early = await render("sec1");
+      expect(early).toContain(">Harbour Quay Zone<");
+      expect(early).not.toContain("Foghorn Reach");
+      expect(early).not.toContain("Zephyr Hollow Annex");
+      state.current = "m3";
+      const mid = await render("sec1");
+      expect(mid).toContain(">Foghorn Reach<");
+      expect(mid).not.toContain("Zephyr Hollow Annex");
+      state.current = "m5";
+      expect(await render("sec1")).toContain(">Zephyr Hollow Annex<");
+    });
+  });
+
   it("ends with one LockedRow for the hidden spots, singular for one", async () => {
     state.current = "m3";
     expect(await render("sp1")).toContain(
@@ -169,7 +230,9 @@ describe("/more/collections/[id]", () => {
       // Set ids are short slugs that class names could contain: names only.
       const banned = bannedAt(data, slug).filter(
         ([kind, text]) =>
-          kind === "spot" || (kind === "set" && text.startsWith("Set ")),
+          kind === "spot" ||
+          kind === "section" ||
+          (kind === "set" && text.startsWith("Set ")),
       );
       for (const set of data.collectibles) {
         const view = setPageView(

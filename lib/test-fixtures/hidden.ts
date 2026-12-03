@@ -187,6 +187,20 @@ function laterGateFrom(data: CuratedData, at: number): number {
 /** A slug as typed both ways: `moses-car-sales` and `moses car sales`. */
 const forms = (slug: string) => [slug, slug.replace(/-/g, " ")];
 
+/**
+ * The section labels no visible spot carries at `mission`, from the gates
+ * alone: a label shared with a visible spot is shown, so not a leak.
+ */
+function hiddenSections(data: CuratedData, mission: string): string[] {
+  const hidden = new Set<string>();
+  const shown = new Set<string>();
+  for (const spot of data.collectibles.flatMap((s) => s.spots ?? [])) {
+    if (spot.section === undefined) continue;
+    (isSpotVisible(data, mission, spot.id) ? shown : hidden).add(spot.section);
+  }
+  return [...hidden].filter((label) => !shown.has(label));
+}
+
 const NONSENSE = ["qzxjv", "zzzz zzzz", "xyzzy plugh"];
 const COMMON = ["the", "car", "a", "e", "to do", "o"];
 
@@ -264,6 +278,7 @@ export function leakQueries(data: CuratedData, current: string): string[] {
     ]),
     ...hiddenSets.flatMap((s) => [s.name, ...forms(s.id)]),
     ...hiddenSpots.flatMap((p) => [p.location, ...forms(p.id)]),
+    ...hiddenSections(data, current),
     ...later.flatMap((m) => [m.title, ...forms(m.slug)]),
     ...unreached.flatMap((c) => [c.title, ...forms(c.slug)]),
     ...data.gates
@@ -319,7 +334,7 @@ export function mixedFound(data: CuratedData): Set<string> {
  * and aliases), unreached areas (name and aliases), unreached chapters, hidden collectible sets (name
  * and id, hyphenated and spaced), hidden POIs (name, aliases, description, id
  * hyphenated and spaced), hidden collectible spots (location, id hyphenated and
- * spaced) and hidden Romance and Criminal profile entries (level
+ * spaced), the section labels no visible spot carries (kind "section") and hidden Romance and Criminal profile entries (level
  * names and summaries, raise and lower text, stakes lines, tier moves and
  * effects, and each id hyphenated and spaced); a stakes block past its
  * lost_at_mission is hidden again. Unlike `withoutHidden`, this
@@ -376,6 +391,10 @@ export function bannedAt(
       .flatMap((p) =>
         [p.location, ...forms(p.id)].map((t): [string, string] => ["spot", t]),
       ),
+    ...hiddenSections(data, mission).map((t): [string, string] => [
+      "section",
+      t,
+    ]),
     ...data.pois
       .filter((p) => !isPoiVisible(data, p, mission))
       .flatMap((p) =>
@@ -405,7 +424,7 @@ export function bannedAt(
  * The text a page may carry at `mission`, from the gates alone and not from
  * `searchView`: visible items' title, how-to and location, opened optional
  * missions, reached areas and their aliases, visible POIs' name and description,
- * visible spots' location and their set's name, and the fixed headings. A
+ * visible spots' location, section and their set's name, and the fixed headings. A
  * banned string inside one of these is visible, not a leak. Item, optional mission and POI aliases are not listed: the results
  * page never shows one (ADR 0020).
  */
@@ -426,7 +445,7 @@ export function visibleTextAt(data: CuratedData, mission: string): string[] {
     ...data.collectibles.flatMap((s) =>
       (s.spots ?? [])
         .filter((p) => isSpotVisible(data, mission, p.id))
-        .flatMap((p) => [p.location, s.name]),
+        .flatMap((p) => [p.location, s.name, p.section ?? ""]),
     ),
     ...CATEGORIES,
     "Optional missions",

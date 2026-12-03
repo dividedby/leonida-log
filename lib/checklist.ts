@@ -11,6 +11,7 @@ import {
   boundGate,
   closesIn,
   countdownLabel,
+  isSetVisible,
   isTickable,
   lockedRow,
   lockedSummary,
@@ -216,6 +217,12 @@ export function checklistView(
   return { header, sections, locked, lost };
 }
 
+/** A collectible set an entry relates to, with a page to link (ADR 0023). */
+export interface RelatedCollection {
+  id: string;
+  name: string;
+}
+
 export type ItemDetail =
   | {
       kind: "item";
@@ -225,6 +232,8 @@ export type ItemDetail =
       category: Category;
       howTo: string;
       location?: string;
+      /** The related sets that show now and list spots, in the entry's order; absent when none does. */
+      collections?: RelatedCollection[];
       /** The item's area, only while that area is visible. */
       area?: AreaTag;
       /** `area` and its ancestors, finest first up to the county; only while every level is visible. */
@@ -239,6 +248,8 @@ export type ItemDetail =
       aliases?: string[];
       note?: string;
       character: Character;
+      /** The related sets that show now and list spots, in the entry's order; absent when none does. */
+      collections?: RelatedCollection[];
       /** The optional mission's area, only while that area is visible. */
       area?: AreaTag;
       /** `area` and its ancestors, finest first up to the county; only while every level is visible. */
@@ -294,6 +305,26 @@ export function safeSources(
 }
 
 /**
+ * The sets in `ids` that have a page now: visible at `current` and listing at
+ * least one spot. Any other is left out silently, so a set's name never shows
+ * before its gate (ADR 0002).
+ */
+function relatedCollections(
+  data: CuratedData,
+  current: string,
+  ids: readonly string[] | undefined,
+): RelatedCollection[] {
+  return (ids ?? []).flatMap((id) => {
+    const set = data.collectibles.find((s) => s.id === id);
+    return set !== undefined &&
+      (set.spots?.length ?? 0) > 0 &&
+      isSetVisible(data, set, current)
+      ? [{ id: set.id, name: set.name }]
+      : [];
+  });
+}
+
+/**
  * The detail sheet for a visible item or an opened optional mission; null for
  * anything hidden or unknown, so the route can't reach content past the
  * current mission. Curated fields only: no research background, no scraped data.
@@ -314,6 +345,7 @@ export function itemDetail(
   if (item) {
     const area = tagOf(item.area);
     const path = pathOf(item.area);
+    const collections = relatedCollections(data, current, item.collections);
     return {
       kind: "item",
       title: item.title,
@@ -321,6 +353,7 @@ export function itemDetail(
       category: item.category,
       howTo: item.how_to,
       ...(item.location !== undefined && { location: item.location }),
+      ...(collections.length > 0 && { collections }),
       ...(area && { area }),
       ...(path && { path }),
       sources: safeSources(data, current, item.before_gate, item.sources),
@@ -331,12 +364,14 @@ export function itemDetail(
   if (!optional) return null;
   const area = tagOf(optional.area);
   const path = pathOf(optional.area);
+  const collections = relatedCollections(data, current, optional.collections);
   return {
     kind: "optional",
     title: optional.title,
     ...(optional.aliases && { aliases: optional.aliases }),
     ...(optional.note !== undefined && { note: optional.note }),
     character: optional.character,
+    ...(collections.length > 0 && { collections }),
     ...(area && { area }),
     ...(path && { path }),
     sources: safeSources(

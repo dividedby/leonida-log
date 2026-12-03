@@ -18,9 +18,14 @@ const base: CounterRowView = {
   href: null,
 };
 
-function render(row: Partial<CounterRowView> = {}): HTMLElement {
+function render(
+  row: Partial<CounterRowView> = {},
+  showName?: boolean,
+): HTMLElement {
   return parse(
-    renderToStaticMarkup(<CounterRow {...base} {...row} action={vi.fn()} />),
+    renderToStaticMarkup(
+      <CounterRow {...base} {...row} showName={showName} action={vi.fn()} />,
+    ),
   );
 }
 
@@ -206,6 +211,57 @@ describe("CounterRow", () => {
       expect(render({ complete: true, completionTarget: 15 }).text).toContain(
         "100% at 15",
       );
+    });
+  });
+
+  describe("on the set's own page (no name line)", () => {
+    const targets = {
+      completionTarget: 15,
+      trophy: { name: "You WAiNKer!", target: 10 },
+    };
+
+    it("leaves the name and the count to the hero: a complete set is the bar and its targets", () => {
+      const root = render(
+        {
+          ...targets,
+          complete: true,
+          found: 9,
+          ticks: { completion: 9, trophy: 5 },
+        },
+        false,
+      );
+      expect(root.text).not.toContain("Card sets");
+      expect(root.text).not.toContain("9 of 18");
+      expect(root.text).toContain("100% at 15 · Trophy at 10 · You WAiNKer!");
+      expect(root.querySelectorAll("button")).toHaveLength(0);
+      const bar = root.querySelector('[role="progressbar"]');
+      expect(bar?.getAttribute("aria-valuenow")).toBe("9");
+      expect(bar?.querySelectorAll("i")).toHaveLength(2);
+    });
+
+    it("has no text at all for a complete set without targets, only the bar", () => {
+      const root = render({ complete: true, found: 9 }, false);
+      expect(root.text).toBe("");
+      expect(root.querySelector('[role="progressbar"]')).not.toBeNull();
+    });
+
+    it("keeps a partial set's stepper and bar, still named for assistive tech", () => {
+      const root = render({ found: 5 }, false);
+      expect(root.text).not.toContain("Card sets");
+      expect(root.text).not.toContain("5 of 18");
+      expect(posted(byLabel(root, "One more Card sets"))).toEqual({
+        id: "card-sets",
+        found: "6",
+      });
+      expect(root.querySelector("details > summary")?.text).toBe("5");
+      expect(
+        root.querySelector('[role="progressbar"]')?.getAttribute("aria-label"),
+      ).toBe("Card sets: 5 of 18");
+    });
+
+    it("is the full row by default", () => {
+      expect(render({}, undefined).text).toContain("5 of 18");
+      expect(render({}, true).text).toContain("Card sets");
     });
   });
 

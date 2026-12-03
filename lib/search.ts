@@ -28,7 +28,7 @@ import { spotSetGroup, type SpotSetGroup } from "./spots";
  * Search view model (ADR 0015, ADR 0020). It reads only what a player may
  * already see: visible items (ticked ones too), opened optional missions (the
  * `isTickable` set), visible POIs (closed ones too), visible collectible spots
- * (ADR 0023, on their location and their set's name) and reached areas, with
+ * (ADR 0023, on their location, section and their set's name) and reached areas, with
  * the aliases of each. An alias is read only with its entry, never for a hidden
  * one. A hidden entry is never matched, counted or named, so a query for hidden
  * text gives what a query for nonsense gives. The property test in
@@ -139,7 +139,9 @@ const spotTextCache = new WeakMap<CollectibleSpot, string>();
 function spotText(spot: CollectibleSpot, setName: string): string {
   let text = spotTextCache.get(spot);
   if (text === undefined) {
-    text = [spot.location, setName].map(normalize).join(" ");
+    text = [spot.location, spot.section ?? "", setName]
+      .map(normalize)
+      .join(" ");
     spotTextCache.set(spot, text);
   }
   return text;
@@ -184,7 +186,7 @@ export function searchView(
       .map((p) => searchPlaceRow(data, current, p, found, spoilerMode)),
   );
 
-  // Visible spots only, matched on their location and their set's name; each
+  // Visible spots only, matched on their location, section and their set's name; each
   // row keeps its area tag, as results have no heading for it.
   const spots = data.collectibles.flatMap((set) => {
     const group = spotSetGroup(

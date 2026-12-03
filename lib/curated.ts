@@ -116,6 +116,9 @@ const areasFileSchema = z.strictObject({ areas: z.array(areaSchema) });
 /** One or more other names; parseCurated checks each against its entry (ADR 0020). */
 const aliasList = z.array(text).min(1);
 
+/** One or more collectible set ids; parseCurated checks each is a set (ADR 0023). */
+const collectionList = z.array(slug).min(1);
+
 /** The paid editions an entry can need (ADR 0021). A player who doesn't own one doesn't see the entry. */
 export const EDITIONS = ["ultimate", "gta-plus"] as const;
 export type Edition = (typeof EDITIONS)[number];
@@ -133,6 +136,8 @@ const itemSchema = z.strictObject({
   location: text.optional(),
   /** Other names for the item, found by search and shown on its detail page (ADR 0020). */
   aliases: aliasList.optional(),
+  /** Collectible set ids the detail page links, once each shows and lists spots (ADR 0023). */
+  collections: collectionList.optional(),
   area: slug.optional(),
   /** A POI id (ADR 0018); the item takes its area from it, so `area` must be unset. */
   poi: slug.optional(),
@@ -282,6 +287,11 @@ export const COLLECTIBLE_GROUPS = [
 
 /** The longest a spot's location may be, in words (ADR 0023). */
 export const SPOT_LOCATION_MAX_WORDS = 20;
+/** The longest a spot's section label may be, in words (ADR 0023). */
+export const SPOT_SECTION_MAX_WORDS = 6;
+
+/** What a set's `total` counts: its spots (the default) or its sections (ADR 0023). */
+export const SET_COUNTS = ["spots", "sections"] as const;
 
 /** One findable spot of a collectible set (ADR 0023). A later ADR may add a position. */
 const spotSchema = z.strictObject({
@@ -289,6 +299,11 @@ const spotSchema = z.strictObject({
   area: slug,
   /** One line in our own words: how to find it. The spot row's label. */
   location: text,
+  /**
+   * The set page heading the spot sits under: a short label ("Key Lento").
+   * Every spot of a set has one or none; parseCurated checks it.
+   */
+  section: text.optional(),
   visible_after_mission: slug,
   sources: requiredSources,
   evidence: evidenceSchema.optional(),
@@ -308,7 +323,12 @@ const collectibleSetSchema = z.strictObject({
   trophy_target: z.int().min(1).optional(),
   visible_after_mission: slug,
   area: slug.optional(),
-  /** Where each one is (ADR 0023). A set is complete when it lists exactly `total`. */
+  /**
+   * What `total` counts (ADR 0023): the spots (default) or the sections the
+   * spots sit in. `sections` needs a section on every spot.
+   */
+  counts: z.enum(SET_COUNTS).optional(),
+  /** Where each one is (ADR 0023). A set is complete when it lists exactly `total` (spots or sections). */
   spots: z.array(spotSchema).optional(),
   sources: requiredSources,
   evidence: evidenceSchema.optional(),
@@ -465,6 +485,7 @@ const OPTIONAL_ONLY_FIELDS = [
   "area",
   "romance",
   "aliases",
+  "collections",
 ] as const;
 /** Of those, the ones a non-main mission must set. */
 const OPTIONAL_REQUIRED_FIELDS = [
@@ -491,6 +512,8 @@ const missionSchema = z
     parallel_group: slug.optional(),
     /** Other names, found by search and shown on the detail page; optional missions only (ADR 0020). */
     aliases: aliasList.optional(),
+    /** Collectible set ids the detail page links (ADR 0023); optional missions only. */
+    collections: collectionList.optional(),
     area: slug.optional(),
     /** Moves the relationship meter (ADR 0019); optional missions only. */
     romance: z.literal(true).optional(),
@@ -574,14 +597,30 @@ export type CollectibleSpot = Omit<RawSpot, "evidence">;
 export type CollectibleSet = Omit<RawCollectibleSet, "evidence" | "spots"> & {
   spots?: CollectibleSpot[];
 };
+/** A spot's section labels in first-appearance order, each once; spots without one add nothing. */
+export function distinctSections(
+  spots: readonly Pick<CollectibleSpot, "section">[] | undefined,
+): string[] {
+  return [
+    ...new Set(
+      (spots ?? []).flatMap((p) =>
+        p.section === undefined ? [] : [p.section],
+      ),
+    ),
+  ];
+}
+
 /**
  * Whether a set's count comes from its ticked spots (ADR 0023): it lists
- * exactly `total` of them. A set with fewer, or none, keeps the manual counter.
+ * exactly `total` of them, or, for a set counted in sections, exactly `total`
+ * distinct sections. A set with fewer, or none, keeps the manual counter.
  */
 export function isSetComplete(
-  set: Pick<CollectibleSet, "spots" | "total">,
+  set: Pick<CollectibleSet, "spots" | "total" | "counts">,
 ): boolean {
-  return (set.spots?.length ?? 0) === set.total;
+  return set.counts === "sections"
+    ? distinctSections(set.spots).length === set.total
+    : (set.spots?.length ?? 0) === set.total;
 }
 export type CollectibleGroup = (typeof COLLECTIBLE_GROUPS)[number];
 /** A romance.yaml entry as the app sees it: research background (`evidence`) removed. */
@@ -642,6 +681,8 @@ export interface OptionalMission {
   note?: string;
   /** Other names for it (ADR 0020). */
   aliases?: string[];
+  /** Collectible set ids related to it (ADR 0023). */
+  collections?: string[];
   /** Slug of the area it starts in; unset means Anywhere. */
   area?: string;
   /** Moves the relationship meter (ADR 0019). */
@@ -930,17 +971,24 @@ export interface SpotText {
 
 /**
  * The renderable text of every collectible spot (ADR 0023), for the text rules:
- * its location, no earlier than the spot's own visible_after_mission (its set
- * and area show no later, which parseCurated checks). Source titles and
- * evidence are never rendered.
+ * its location and its section, if any, as texts of their own (a phrase never
+ * spans the two), no earlier than the spot's own visible_after_mission (its set
+ * and area show no later, which parseCurated checks). A section heading shows
+ * from its first visible spot, and every spot carrying the label is read at its
+ * own gate, so the earliest one holds the label to the strictest. Source titles
+ * and evidence are never rendered.
  */
 export function spotTexts(sets: CollectibleSet[]): SpotText[] {
   return sets.flatMap((s) =>
-    (s.spots ?? []).map((p) => ({
-      where: `spot ${p.id}`,
-      text: p.location,
-      visibleAfter: p.visible_after_mission,
-    })),
+    (s.spots ?? []).flatMap((p) =>
+      [p.location, ...(p.section === undefined ? [] : [p.section])].map(
+        (text) => ({
+          where: `spot ${p.id}`,
+          text,
+          visibleAfter: p.visible_after_mission,
+        }),
+      ),
+    ),
   );
 }
 
@@ -1191,6 +1239,14 @@ export function parseCurated(raw: CuratedRaw): CuratedData {
   // A discovery POI is marked found by id (ADR 0018), so a POI id shares one id
   // space with items, missions, challenges, trophies and collectible sets.
   const setIds = new Set(collectibles.map((s) => s.id));
+  // An item's or optional mission's related collections must be sets (ADR 0023).
+  const collectionIssues = (
+    where: string,
+    ids: readonly string[] | undefined,
+  ): string[] =>
+    (ids ?? [])
+      .filter((id) => !setIds.has(id))
+      .map((id) => `${where} has unknown collection "${id}"`);
   for (const p of pois) {
     if (itemIds.has(p.id)) {
       issues.push(`pois.yaml: poi id "${p.id}" is also an item id`);
@@ -1397,6 +1453,7 @@ export function parseCurated(raw: CuratedRaw): CuratedData {
     const where = `missions.yaml: optional mission "${o.slug}"`;
     issues.push(
       ...aliasIssues(where, { kind: "title", text: o.title }, o.aliases),
+      ...collectionIssues(where, o.collections),
     );
     const closesAt = o.closes_at as string;
     let closesOrder: number | null = null;
@@ -1550,6 +1607,7 @@ export function parseCurated(raw: CuratedRaw): CuratedData {
           { kind: "title", text: item.title },
           item.aliases,
         ),
+        ...collectionIssues(where, item.collections),
       );
       if (item.before_gate !== name) {
         issues.push(
@@ -1789,9 +1847,29 @@ export function parseCurated(raw: CuratedRaw): CuratedData {
         `${where} has completion_target ${s.completion_target} which is not below its total ${s.total}`,
       );
     }
-    if ((s.spots?.length ?? 0) > s.total) {
+    const spotsOf = s.spots ?? [];
+    const sectioned = spotsOf.filter((p) => p.section !== undefined);
+    if (sectioned.length > 0 && sectioned.length < spotsOf.length) {
       issues.push(
-        `${where} lists ${s.spots?.length} spots, more than its total ${s.total}`,
+        `${where} has spots with and without a section; give every spot one or none`,
+      );
+    }
+    if (s.counts === "sections") {
+      const bare = spotsOf.find((p) => p.section === undefined);
+      if (bare !== undefined) {
+        issues.push(
+          `${where} counts sections but spot "${bare.id}" has no section`,
+        );
+      }
+      const sections = distinctSections(spotsOf).length;
+      if (sections > s.total) {
+        issues.push(
+          `${where} lists ${sections} sections, more than its total ${s.total}`,
+        );
+      }
+    } else if (spotsOf.length > s.total) {
+      issues.push(
+        `${where} lists ${spotsOf.length} spots, more than its total ${s.total}`,
       );
     }
     // A spot is never visible before its set or its area (ADR 0023).
@@ -1811,6 +1889,14 @@ export function parseCurated(raw: CuratedRaw): CuratedData {
       if (words > SPOT_LOCATION_MAX_WORDS) {
         issues.push(
           `${at} has a location of ${words} words (at most ${SPOT_LOCATION_MAX_WORDS})`,
+        );
+      }
+      const sectionWords = (p.section ?? "")
+        .split(/\s+/)
+        .filter(Boolean).length;
+      if (sectionWords > SPOT_SECTION_MAX_WORDS) {
+        issues.push(
+          `${at} has a section of ${sectionWords} words (at most ${SPOT_SECTION_MAX_WORDS})`,
         );
       }
       if (!areaBySlug.has(p.area)) {
@@ -1955,6 +2041,7 @@ export function parseCurated(raw: CuratedRaw): CuratedData {
         character: o.character as Character,
         ...(o.note === undefined ? {} : { note: o.note }),
         ...(o.aliases === undefined ? {} : { aliases: o.aliases }),
+        ...(o.collections === undefined ? {} : { collections: o.collections }),
         ...(o.area === undefined ? {} : { area: o.area }),
         ...(o.romance === undefined ? {} : { romance: o.romance }),
         sources: o.sources as Source[],
