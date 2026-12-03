@@ -1,10 +1,10 @@
 import { renderToStaticMarkup } from "react-dom/server";
 import { parse } from "node-html-parser";
-import { beforeEach, describe, expect, it, vi } from "vitest";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { parseCurated, type CuratedData } from "@/lib/curated";
 import { loadCurated } from "@/lib/curated-load";
 import { isPoiVisible, isVisible } from "@/lib/gates";
-import { MAX_QUERY_LENGTH, searchView } from "@/lib/search";
+import { MAX_QUERY_LENGTH, missKey, searchView } from "@/lib/search";
 import { fixtureRaw } from "@/lib/test-fixtures/curated";
 import {
   bannedAt,
@@ -22,10 +22,17 @@ const state = vi.hoisted(() => ({
   visits: new Set<string>(),
   spoilerMode: "safe" as "safe" | "open",
   data: null as unknown as CuratedData,
+  headers: new Headers(),
+  misses: [] as [string, string][],
+  recordThrows: false,
 }));
 const real = loadCurated();
 
 vi.mock("server-only", () => ({}));
+vi.mock("next/headers", () => ({ headers: async () => state.headers }));
+// Outside a request `after` throws; run the callback at once instead, so a
+// test sees the write and the page's own try/catch.
+vi.mock("next/server", () => ({ after: (task: () => void) => task() }));
 vi.mock("@/app/actions", () => ({ setItemChecked: vi.fn() }));
 vi.mock("@/app/more/places/actions", () => ({ setPoiFound: vi.fn() }));
 vi.mock("@/lib/server/data", () => ({
@@ -37,6 +44,10 @@ vi.mock("@/lib/server/data", () => ({
     }),
     checkedItemIds: () => state.checked,
     poiVisits: () => state.visits,
+    recordSearchMiss: (query: string, today: string) => {
+      if (state.recordThrows) throw new Error("database is locked");
+      state.misses.push([query, today]);
+    },
   }),
 }));
 
@@ -89,6 +100,9 @@ beforeEach(() => {
   state.visits = new Set();
   state.spoilerMode = "safe";
   state.data = real;
+  state.headers = new Headers();
+  state.misses = [];
+  state.recordThrows = false;
 });
 
 describe("/search", () => {
@@ -400,6 +414,84 @@ describe("/search", () => {
         ?.querySelector('input[name="checked"]')
         ?.getAttribute("value"),
     ).toBe("false");
+  });
+});
+
+describe("/search zero-result log (ADR 0020)", () => {
+  afterEach(() => {
+    vi.useRealTimers();
+    vi.restoreAllMocks();
+  });
+
+  it("logs a nonsense query under its normalised key and the UTC date", async () => {
+    vi.useFakeTimers({ toFake: ["Date"] });
+    vi.setSystemTime(new Date("2026-12-02T23:59:00Z"));
+    await render("  ZZZZ,  Qqqq! ");
+    expect(state.misses).toEqual([["zzzz qqqq", "2026-12-02"]]);
+  });
+
+  it("logs a hidden title the same way, under the same key shape", async () => {
+    const hidden = real.items.find(
+      (i) =>
+        !isVisible(real, i, MISSION) &&
+        searchView(real, MISSION, state.checked, i.title).count === 0,
+    );
+    expect(hidden, "a hidden item no visible text matches").toBeDefined();
+    await render(hidden?.title);
+    await render("zzzz qqqq");
+    expect(state.misses.map(([key]) => key)).toEqual([
+      missKey(hidden?.title ?? ""),
+      "zzzz qqqq",
+    ]);
+    for (const [key] of state.misses) expect(key).toMatch(/^[\p{L}\p{N} ]+$/u);
+  });
+
+  it("keys a long query on its first 100 characters", async () => {
+    await render("z".repeat(300));
+    expect(state.misses.map(([key]) => key)).toEqual(["z".repeat(100)]);
+  });
+
+  it("does not log a query that has matches", async () => {
+    await render("key");
+    expect(state.misses).toEqual([]);
+  });
+
+  it.each([
+    ["no q at all", undefined],
+    ["an empty q", ""],
+    ["only spaces", "   "],
+    ["only punctuation", "?!"],
+  ])("does not log %s", async (_name, q) => {
+    await render(q);
+    expect(state.misses).toEqual([]);
+  });
+
+  it.each([
+    ["next-router-prefetch", "1"],
+    ["purpose", "prefetch"],
+  ])("does not log a prefetch (%s: %s)", async (name, value) => {
+    state.headers = new Headers({ [name]: value });
+    await render("zzzz qqqq");
+    expect(state.misses).toEqual([]);
+  });
+
+  it("does not log without a story position", async () => {
+    state.current = null;
+    await thrownDigest(() => run("zzzz qqqq"));
+    expect(state.misses).toEqual([]);
+  });
+
+  it("renders the same page when the write fails as when it succeeds", async () => {
+    const error = vi.spyOn(console, "error").mockImplementation(() => {});
+    const ok = await render("zzzz qqqq");
+    expect(state.misses).toHaveLength(1);
+    state.recordThrows = true;
+    const failed = await render("zzzz qqqq");
+    expect(failed).toBe(ok);
+    expect(error).toHaveBeenCalledTimes(1);
+    state.misses = [];
+    state.headers = new Headers({ "next-router-prefetch": "1" });
+    expect(await render("zzzz qqqq")).toBe(ok);
   });
 });
 
