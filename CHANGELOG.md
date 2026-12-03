@@ -32,6 +32,15 @@ All notable changes to this project are documented in this file. The format is b
 - 26 aliases on 20 entries from the source-title sweep (docs/plans/v8.md step 2b): optional missions, two items and three POIs, such as "Alien Dreams" for UFO Abduction and "Los Santos Corkers" for the motel cards. Reviewed by the owner; no gate or other text changed, and the text rules pass.
 - The empty search page's note now reads "Search looks through the checklist, the optional missions you've opened, the places and areas you've reached." for every query (ADR 0020; it still never says whether anything hidden matched).
 - `vanessas-laptop` names the garage "Auntie's place" in its location, the name guides use, so search finds it.
+- Research round 9 data (`data/curated`; no code change). Values:
+  - Clock Out opens after Day Release (was Swamped) and closes at Swamped (was Don Gone, a window past the only story cutoff cited); evidence two-sources.
+  - That's Where the Money Is... opens after VCIA Takedown (was Sunset). Yasmani's ATM Jobs and Payday Loans open after Credit Check (was the jewelry job, which comes earlier); the ATM note now says three full ATMs, about one in-game day, $30,000 to $40,000.
+  - Maritime Dispute is Jason-only (was both characters); evidence explicit-source (PowerPyx).
+  - Missing Persons is titled "Missing Person" (PowerPyx, Vandal); the slug `missing-persons` is unchanged, so ticks and the trophy link hold. The Chapter 3 save item's title follows.
+  - Brother to Brother says to store or register Yago's car straight away. Race Against Yago says the race arrives after Yago's first job on a short timer, not "partway through the chapter" (first-hand Chapter 4 runs); its cutoff stays The Cartel Heist as the earliest plausible bound.
+  - Evidence and sources only, no value change: This is a Free Call From... (timer, no closing mission), Ring the Bell! (two-sources; no map marker), Get Shirley's Rum and Steal the Scooter (story-gated, not timed), Sisters of the Sea (PowerPyx's open-after-the-story rule), Hey Arnold! (the spared $10,000 arrives much later; KeenGamer, Gamer Guides), the Starlet Motel POI (grounds and office revisitable after Checking Out, first-hand; docs/design.md pool-weights question stays open).
+  - Starlet Motel cards stay three: KeenGamer names the third (Bryson Powers, laundry room), Vandal counts three, and VI Field Guide's route lists a second copy, so the pending demotion is dropped (#56).
+  - Header comments: Too Much Baggage keeps its place after Watch It and Amateur Hour (KeenGamer and VI Field Guide; #55), the Lorena transfers are Story-tab steps and New Look is a required story step, Tail the Security Van gets a clause for the owner to rule on (PowerPyx lists a separate follow-up job of that name), the criminal profile does help decide the ending (tiers still not shown), and the Cartel Heist payout is up to $150,000 for a clean run.
 
 ### Security
 
