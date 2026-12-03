@@ -17,6 +17,8 @@ import { thrownDigest } from "@/lib/test-fixtures/next";
 const state = vi.hoisted(() => ({
   current: null as string | null,
   checked: new Set<string>(),
+  visits: new Set<string>(),
+  spoilerMode: "safe" as "safe" | "open",
   data: null as unknown as CuratedData,
 }));
 const real = loadCurated();
@@ -28,8 +30,10 @@ vi.mock("@/lib/server/data", () => ({
   getRepository: () => ({
     getProgress: () => ({
       currentMission: state.current,
+      spoilerMode: state.spoilerMode,
     }),
     checkedItemIds: () => state.checked,
+    poiVisits: () => state.visits,
   }),
 }));
 
@@ -67,6 +71,8 @@ const MISSION = "ambulance-chaser";
 beforeEach(() => {
   state.current = MISSION;
   state.checked = new Set();
+  state.visits = new Set();
+  state.spoilerMode = "safe";
   state.data = real;
 });
 

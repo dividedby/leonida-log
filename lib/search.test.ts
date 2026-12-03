@@ -329,7 +329,40 @@ describe("search is no oracle (ADR 0015)", () => {
     });
     expect(trimmed.trophies).toEqual([]);
     expect(trimmed.training).toEqual({ rules: [], challenges: [] });
-    expect(trimmed.pois).toEqual([]);
+    expect(trimmed.collectibles).toEqual([]);
+  });
+
+  it("withoutHidden keeps the visible POIs and removes the hidden ones, renaming a later lost_at_mission", () => {
+    // At m3: p1, sh1, lm1 (m1), ac1 (m2, lost at m4) and sf1 (m3) show; p2, sh2,
+    // sv1 (m5), vp1 (m6) and ee1 (m7) are hidden.
+    const trimmed = withoutHidden(fixture, "m3");
+    expect(trimmed.pois.map((p) => p.id)).toEqual([
+      "p1",
+      "sh1",
+      "sf1",
+      "ac1",
+      "lm1",
+    ]);
+    // Everything else of a visible POI is kept, its description included.
+    expect(trimmed.pois.find((p) => p.id === "lm1")).toEqual(
+      fixture.pois.find((p) => p.id === "lm1"),
+    );
+    // m4 is a later mission at m3, so its slug is renamed; no real slug is left.
+    expect(trimmed.pois.find((p) => p.id === "ac1")?.lost_at_mission).toBe(
+      "mission-4",
+    );
+    expect(JSON.stringify(trimmed.pois)).not.toContain('"m4"');
+    // Once the closing mission is reached it keeps its own slug.
+    expect(
+      withoutHidden(fixture, "m4").pois.find((p) => p.id === "ac1")
+        ?.lost_at_mission,
+    ).toBe("m4");
+    // A POI whose own gate is reached but whose area is not stays out.
+    const early = structuredClone(fixture);
+    early.pois.find((p) => p.id === "lm1")!.area = "r2";
+    expect(withoutHidden(early, "m3").pois.map((p) => p.id)).not.toContain(
+      "lm1",
+    );
   });
 
   it("probes every hidden POI's name, description and id, and no visible POI's", () => {
@@ -347,6 +380,11 @@ describe("search is no oracle (ADR 0015)", () => {
     }
     expect(queries).not.toContain("Place lm1");
     expect(queries).not.toContain("A quiet corner worth a look.");
+    // A POI hidden only by its area is probed too, and banned on a page.
+    const inLaterArea = structuredClone(fixture);
+    inLaterArea.pois.find((p) => p.id === "lm1")!.area = "r2";
+    expect(leakQueries(inLaterArea, "m3")).toContain("Place lm1");
+    expect(bannedAt(inLaterArea, "m3")).toContainEqual(["poi", "Place lm1"]);
   });
 
   it("empties romance and the criminal profile in the reference, which search never reads", () => {
