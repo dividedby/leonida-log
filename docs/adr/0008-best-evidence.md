@@ -43,4 +43,4 @@ Rendered curated text states the best-evidence fact plainly. Real uncertainty th
 
 ## Note (2026-12-03): a spot's location and section may rest on one tier-A source plus one other non-AI guide
 
-Owner ruling. A collectible spot's `location` and `section` (ADR 0023) may rest on one tier-A source plus one other non-AI guide, in place of the earlier bar of one tier-A source or two tier-B sources. Tier C sources and AI-written guides stay leads only. The spot's `evidence` note says which two it rests on, and the rule for rendered text (never naming a source) is unchanged.
+Owner ruling. A collectible spot's `location` and `section` (ADR 0023) may rest on one tier-A source plus one other non-AI guide, in place of the earlier bar of one tier-A source or two tier-B sources. Tier C sources and AI-written guides stay leads only. The spot's `evidence` note says which two it rests on, and the rule for rendered text (never naming a source) is unchanged. Where the tier-A guides give no landmark at all, a spot may take one that at least two other guides agree on, as `best-guess` (ADR 0023 amendment, last bullet).
