@@ -1,4 +1,4 @@
-import { eq } from "drizzle-orm";
+import { eq, sql } from "drizzle-orm";
 import { isDiscoveryKind, type CuratedData } from "../curated";
 import type { Db } from "./open";
 import {
@@ -11,6 +11,7 @@ import {
   itemChecks,
   poiVisits,
   progress,
+  searchMisses,
   statLevels,
   type Character,
   type SpoilerMode,
@@ -39,6 +40,9 @@ export class InvalidValueError extends Error {
     this.name = "InvalidValueError";
   }
 }
+
+/** A new search-miss key is inserted only while the table holds fewer rows (ADR 0020). */
+export const MAX_SEARCH_MISS_ROWS = 2000;
 
 export interface Progress {
   currentMission: string | null;
@@ -274,6 +278,24 @@ export function createRepository(db: Db, curated: CuratedData) {
       } else {
         db.delete(poiVisits).where(eq(poiVisits.poiId, poiId)).run();
       }
+    },
+
+    /**
+     * Counts a search that found nothing (ADR 0020). Write only: nothing in the
+     * app reads the table, so the log can't be an oracle. `query` is the
+     * normalised key (missKey) and `today` a UTC `YYYY-MM-DD`. One statement:
+     * an existing key always counts, a new key is inserted only while the table
+     * is under the row cap.
+     */
+    recordSearchMiss(query: string, today: string): void {
+      db.run(sql`
+        insert into ${searchMisses} (${sql.identifier(searchMisses.query.name)}, ${sql.identifier(searchMisses.count.name)}, ${sql.identifier(searchMisses.lastSeen.name)})
+        select ${query}, 1, ${today}
+        where exists (select 1 from ${searchMisses} where ${searchMisses.query} = ${query})
+          or (select count(*) from ${searchMisses}) < ${MAX_SEARCH_MISS_ROWS}
+        on conflict (${sql.identifier(searchMisses.query.name)}) do update
+          set count = ${searchMisses.count} + 1, last_seen = excluded.last_seen
+      `);
     },
   };
 }
