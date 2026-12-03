@@ -106,6 +106,23 @@ A systemd timer on the VPS runs the scrapers every Monday at 06:15 America/Chica
 
 Exit 0 is a clean run. Any other status (1 bad setup, 2 a source's listing could not be read) fails the unit and sends one alert to Discord #attention through `OnFailure=host-alert@attention:`. To switch a source off on the server without a deploy, set `SCRAPERS_DISABLED=ign,keengamer` in `/etc/leonida-log/compose.env`. Run one by hand with `systemctl start leonida-log-scrape.service` and `journalctl -u leonida-log-scrape`. The unauthenticated GitHub budget (60 requests an hour) is per IP and shared with everything else on the host.
 
+## Alias sweep
+
+```sh
+pnpm sweep:aliases [--out <file>]
+```
+
+Lists candidate search aliases (ADR 0020) from the titles of the `sources[]` on every curated item, optional mission and POI. Offline: it reads `data/curated` through `loadCurated()` and needs no network and no database. It prints to stdout, or writes `--out <file>`. Nothing is applied: a person reads the list and adds real names to `aliases` by hand. Re-run it after a research pass adds sources.
+
+For each source title it:
+
+- strips the outlet prefix (the text up to the first colon, "IGN: ");
+- splits at commas, brackets, dashes and sentence stops, and takes every window of 1 to 4 capitalised words ("of", "the", "and" and `'s` may sit inside, never at an end), so "Auntie's Place La Perle" gives "Auntie's Place", "La Perle" and also the noise around them;
+- breaks runs at a small stoplist (outlet names, walkthrough, guide, mission, location, how to, GTA, Grand Theft Auto, Vice City, Leonida, Jason, Lucia and the like; `STOP_WORDS` and `STOP_PHRASES` in `alias-sweep-lib.ts`);
+- drops a candidate whose normalised form (`lib/normalize.ts`, the form search matches on) is a whole-word run in the entry's own title or name, `how_to`, `location`, `description`, `note` or existing aliases.
+
+Output is grouped by entry kind and id, items then optional missions then POIs, each in loaded order (optional missions are in opens-order, as `loadCurated()` sorts them), with only entries that have candidates. Each line is `candidate | source title it came from | N of M sources`, where N counts the entry's sources that name the candidate and M is the entry's source total; within an entry the most-named come first. The heuristic is noisy by design (fragments like "Out" or "Santos Corkers"): review is the only filter.
+
 ## Purging a source
 
 `pnpm scrape --purge <source>` deletes the source's `sources` rows and its candidates, then exits without scraping.
