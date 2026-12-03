@@ -18,6 +18,7 @@ All notable changes to this project are documented in this file. The format is b
 
 ### Changed
 
+- 28 aliases on 21 entries from the source-title sweep (docs/plans/v8.md step 2b): optional missions, two items and three POIs, such as "Alien Dreams" for UFO Abduction and "Los Santos Corkers" for the motel cards. Reviewed by the owner; no gate or other text changed, and the text rules pass.
 - The empty search page's note now reads "Search looks through the checklist, the optional missions you've opened, the places and areas you've reached." for every query (ADR 0020; it still never says whether anything hidden matched).
 - `vanessas-laptop` names the garage "Auntie's place" in its location, the name guides use, so search finds it.
 
