@@ -130,11 +130,33 @@ function runsOf(tokens: Token[]): string[][] {
 }
 
 /**
- * Every 1 to 4 word window of every run in the title (outlet prefix removed),
- * as written, in title order. A window starts and ends on a capitalised word.
+ * The 1 to 4 word windows of every run in the title (outlet prefix removed),
+ * as written, in title order, keeping only the maximal ones: a window that a
+ * longer window of the same title contains is dropped and counted in
+ * `subWindows`. A window starts and ends on a capitalised word.
  */
-export function candidatesFromTitle(title: string): string[] {
+export function candidatesFromTitle(title: string): {
+  candidates: string[];
+  subWindows: number;
+} {
+  const all = windowsOf(title);
+  const padded = all.map((w) => ` ${normalize(w)} `);
+  const candidates = all.filter(
+    (_, i) =>
+      !padded.some(
+        (other, j) =>
+          j !== i &&
+          other.length > padded[i].length &&
+          other.includes(padded[i]),
+      ),
+  );
+  return { candidates, subWindows: all.length - candidates.length };
+}
+
+/** Every distinct window, as written, in title order. */
+function windowsOf(title: string): string[] {
   const out: string[] = [];
+  const seen = new Set<string>();
   for (const segment of stripOutlet(title).split(SEGMENT_BREAK)) {
     for (const run of runsOf(tokensOf(segment))) {
       for (let start = 0; start < run.length; start++) {
@@ -146,7 +168,11 @@ export function candidatesFromTitle(title: string): string[] {
         ) {
           const last = run[start + len - 1];
           if (JOINERS.has(last.toLowerCase())) continue;
-          out.push(run.slice(start, start + len).join(" "));
+          const window = run.slice(start, start + len).join(" ");
+          const key = normalize(window);
+          if (seen.has(key)) continue;
+          seen.add(key);
+          out.push(window);
         }
       }
     }
@@ -176,8 +202,43 @@ export interface SweepEntry {
 
 export type SweepInput = Pick<
   CuratedData,
-  "items" | "optionalMissions" | "pois"
+  | "items"
+  | "optionalMissions"
+  | "pois"
+  | "chapters"
+  | "missions"
+  | "areas"
+  | "trophies"
+  | "collectibles"
 >;
+
+/** What each rule dropped, counted per source title and candidate. */
+export interface SweepDropped {
+  /** Windows a longer window of the same title contains. */
+  subWindows: number;
+  /** Names of other curated things (missions, chapters, areas, trophies, sets, POIs, items). */
+  crossRefs: number;
+}
+
+export interface SweepResult {
+  entries: SweepEntry[];
+  dropped: SweepDropped;
+}
+
+/** Normalised names of every curated thing a source title may be naming instead of the entry. */
+function otherNames(data: SweepInput): Set<string> {
+  const names = [
+    ...data.missions.map((m) => m.title),
+    ...data.optionalMissions.map((o) => o.title),
+    ...data.chapters.map((c) => c.title),
+    ...data.areas.flatMap((a) => [a.name, ...(a.aliases ?? [])]),
+    ...data.trophies.map((t) => t.name),
+    ...data.collectibles.map((c) => c.name),
+    ...data.pois.map((p) => p.name),
+    ...data.items.map((i) => i.title),
+  ];
+  return new Set(names.map((n) => normalize(n)));
+}
 
 interface Subject {
   kind: SweepKind;
@@ -220,24 +281,31 @@ function subjectsOf(data: SweepInput): Subject[] {
 
 /**
  * The candidates for every item, optional mission and POI, in curated order
- * (items, optional missions, POIs). A candidate is dropped when its normalised
- * form is a whole-word run in the entry's own normalised text or aliases.
- * Entries with no candidates are left out.
+ * (items, optional missions, POIs). Per source title only the maximal windows
+ * are kept; then a candidate is dropped when its normalised form is a
+ * whole-word run in the entry's own normalised text or aliases, or equals the
+ * whole normalised name of another curated thing (a cross-reference, not
+ * another name for this entry). Entries with no candidates are left out.
  */
-export function sweepAliases(data: SweepInput): SweepEntry[] {
+export function sweepAliases(data: SweepInput): SweepResult {
   const entries: SweepEntry[] = [];
+  const dropped: SweepDropped = { subWindows: 0, crossRefs: 0 };
+  const others = otherNames(data);
   for (const s of subjectsOf(data)) {
     const own = [...s.texts, ...(s.aliases ?? [])]
       .filter((t): t is string => t !== undefined)
       .map((t) => ` ${normalize(t)} `);
     const found = new Map<string, SweepCandidate>();
     for (const source of s.sources) {
-      const keys = new Set<string>();
-      for (const candidate of candidatesFromTitle(source.title)) {
+      const { candidates, subWindows } = candidatesFromTitle(source.title);
+      dropped.subWindows += subWindows;
+      for (const candidate of candidates) {
         const key = normalize(candidate);
-        if (key === "" || keys.has(key)) continue;
-        keys.add(key);
-        if (own.some((t) => t.includes(` ${key} `))) continue;
+        if (key === "" || own.some((t) => t.includes(` ${key} `))) continue;
+        if (others.has(key)) {
+          dropped.crossRefs += 1;
+          continue;
+        }
         const seen = found.get(key);
         if (seen) seen.sourceCount += 1;
         else
@@ -260,14 +328,16 @@ export function sweepAliases(data: SweepInput): SweepEntry[] {
       ),
     });
   }
-  return entries;
+  return { entries, dropped };
 }
 
 /** The report text: a summary line, then each entry with its candidates. */
-export function formatSweep(entries: SweepEntry[]): string {
+export function formatSweep({ entries, dropped }: SweepResult): string {
   const total = entries.reduce((n, e) => n + e.candidates.length, 0);
   const lines = [
     `# Alias sweep: ${total} candidates for ${entries.length} entries`,
+    "",
+    `Dropped: ${dropped.subWindows} windows inside a longer window of the same title, ${dropped.crossRefs} names of other curated things.`,
     "",
     "Noisy by design: review is the only filter, nothing here is applied. Each line: candidate | source title it came from | sources naming it.",
   ];

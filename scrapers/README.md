@@ -117,11 +117,13 @@ Lists candidate search aliases (ADR 0020) from the titles of the `sources[]` on 
 For each source title it:
 
 - strips the outlet prefix (the text up to the first colon, "IGN: ");
-- splits at commas, brackets, dashes and sentence stops, and takes every window of 1 to 4 capitalised words ("of", "the", "and" and `'s` may sit inside, never at an end), so "Auntie's Place La Perle" gives "Auntie's Place", "La Perle" and also the noise around them;
+- splits at commas, brackets, dashes and sentence stops, and takes runs of capitalised words ("of", "the", "and" and `'s` may sit inside, never at an end), as windows of 1 to 4 words;
 - breaks runs at a small stoplist (outlet names, walkthrough, guide, mission, location, how to, GTA, Grand Theft Auto, Vice City, Leonida, Jason, Lucia and the like; `STOP_WORDS` and `STOP_PHRASES` in `alias-sweep-lib.ts`);
-- drops a candidate whose normalised form (`lib/normalize.ts`, the form search matches on) is a whole-word run in the entry's own title or name, `how_to`, `location`, `description`, `note` or existing aliases.
+- keeps only the maximal windows: one that a longer window of the same title contains is dropped ("Santos" inside "Los Santos Corkers"). A run longer than 4 words gives overlapping 4-word windows;
+- drops a candidate whose normalised form (`lib/normalize.ts`, the form search matches on) is a whole-word run in the entry's own title or name, `how_to`, `location`, `description`, `note` or existing aliases;
+- drops a candidate whose normalised form equals, as a whole string, the name of another curated thing: a main or optional mission title, chapter name, area name or alias, trophy name, collectible set name, POI name or any item's title. Those are cross-references, not other names for this entry.
 
-Output is grouped by entry kind and id, items then optional missions then POIs, each in loaded order (optional missions are in opens-order, as `loadCurated()` sorts them), with only entries that have candidates. Each line is `candidate | source title it came from | N of M sources`, where N counts the entry's sources that name the candidate and M is the entry's source total; within an entry the most-named come first. The heuristic is noisy by design (fragments like "Out" or "Santos Corkers"): review is the only filter.
+Output is grouped by entry kind and id, items then optional missions then POIs, each in loaded order (optional missions are in opens-order, as `loadCurated()` sorts them), with only entries that have candidates. The header gives the candidate and entry counts and how many each of the two window rules dropped (sub-windows, cross-references; counted per source title). Each line is `candidate | source title it came from | N of M sources`, where N counts the entry's sources that name the candidate and M is the entry's source total; within an entry the most-named come first. The heuristic is still noisy: review is the only filter.
 
 ## Purging a source
 
