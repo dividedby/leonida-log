@@ -146,7 +146,7 @@ sets:
     visible_after_mission: island-dreams
     evidence:
       basis: best-guess
-      note: PowerPyx ties the metal-detector questline to Island Dreams and counts the discoveries with it; the VI Field Guide says they are found while diving from the start. The latest plausible mission is taken. 33 of 33 are needed for 100%, so no completion_target. No trophy.
+      note: PowerPyx ties the metal-detector questline to Island Dreams and counts the discoveries with it; the VI Field Guide says they are found while diving from the start. The latest plausible mission is taken. 33 of 33 are needed for 100%, so no completion_target. No trophy. The spots run along the island chain in sections, Key Lento first. A spot no tier-A guide places takes the landmark two other guides agree on (best-guess); where they disagree it sits in Elsewhere around the Keys (ADR 0023).
     sources:
       - url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
         title: "PowerPyx: all underwater discoveries locations"
@@ -158,30 +158,14 @@ sets:
         title: "VI Field Guide: 100% route guide"
         accessed: 2026-11-29
     spots:
-      - id: underwater-01
+      - id: underwater-21
         area: leonida-keys
-        location: "Burg Facility 1: from the Mile Zero base, head west to the yellow platform on the water and dive."
+        section: "Northeast of Key Lento"
+        location: "Sunken Fighter Plane: in the sea off Key Lento's northeast side, southeast of a smaller islet."
         visible_after_mission: island-dreams
         evidence:
-          basis: two-sources
-          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). The VI Field Guide lists it under Around the Keys, with Mile Zero Air Station as its landmark. Findable once diving opens; the set's gate is kept."
-        sources:
-          - url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
-            title: "PowerPyx: all underwater discoveries locations"
-            accessed: 2026-12-03
-          - url: https://vifieldguide.com/collectibles/underwater-discoveries/
-            title: "VI Field Guide: underwater discoveries"
-            accessed: 2026-12-03
-          - url: https://vifieldguide.com/collectibles/area/mariana-county/
-            title: "VI Field Guide: Mariana County collectibles"
-            accessed: 2026-12-03
-      - id: underwater-02
-        area: leonida-keys
-        location: "Wrecked Galleon: a sunken galleon resting on the seabed in the waters around the Keys."
-        visible_after_mission: island-dreams
-        evidence:
-          basis: two-sources
-          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). The VI Field Guide lists it under Around the Keys with no finer landmark, so it is placed on the region. Findable once diving opens; the set's gate is kept."
+          basis: best-guess
+          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). The VI Field Guide lists it under Around the Keys with no landmark and PowerPyx gives no location text, so no tier-A source places it. Landmark by the owner's ruling (ADR 0023): GTA6 Ops (southeast of a smaller northern islet) and Gfinity (northeast of Key Lento) agree on Key Lento. allthings.how alone says Shoeless Keys and is left out. Findable once diving opens; the set's gate is kept."
         sources:
           - url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
             title: "PowerPyx: all underwater discoveries locations"
@@ -189,47 +173,167 @@ sets:
           - url: https://vifieldguide.com/collectibles/area/mariana-county/
             title: "VI Field Guide: Mariana County collectibles"
             accessed: 2026-12-03
-      - id: underwater-03
+          - url: https://gta6ops.com/collectibles/early-treasure-wrecks/
+            title: "GTA6 Ops: underwater discoveries"
+            accessed: 2026-12-03
+          - url: https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide
+            title: "Gfinity: all 33 underwater discoveries"
+            accessed: 2026-12-03
+      - id: underwater-20
         area: leonida-keys
-        location: "Downed Private Jet: a private plane that came down off the Keys and now lies on the bottom."
+        section: "Northeast of Key Lento"
+        location: "Sailboat Wreck: off northern Key Lento, with the long islet to its southwest and a shorter islet northwest."
         visible_after_mission: island-dreams
         evidence:
-          basis: two-sources
-          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). The VI Field Guide lists it under Around the Keys with no finer landmark, so it is placed on the region. Findable once diving opens; the set's gate is kept."
+          basis: best-guess
+          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). The VI Field Guide lists it under Around the Keys with no landmark and PowerPyx gives no location text, so no tier-A source places it. Landmark by the owner's ruling (ADR 0023): GTA6 Ops (northeast of the long islet, southeast of a shorter northern islet) and Gfinity (east of northern Key Lento) agree on Key Lento. allthings.how alone says Corsair Key and is left out. Findable once diving opens; the set's gate is kept."
         sources:
           - url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
             title: "PowerPyx: all underwater discoveries locations"
             accessed: 2026-12-03
-          - url: https://vifieldguide.com/collectibles/underwater-discoveries/
-            title: "VI Field Guide: underwater discoveries"
-            accessed: 2026-12-03
           - url: https://vifieldguide.com/collectibles/area/mariana-county/
             title: "VI Field Guide: Mariana County collectibles"
             accessed: 2026-12-03
-      - id: underwater-04
+          - url: https://gta6ops.com/collectibles/early-treasure-wrecks/
+            title: "GTA6 Ops: underwater discoveries"
+            accessed: 2026-12-03
+          - url: https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide
+            title: "Gfinity: all 33 underwater discoveries"
+            accessed: 2026-12-03
+      - id: underwater-19
         area: leonida-keys
-        location: "Coral Farm: a man-made coral reef on the seabed in the waters around the Keys."
+        section: "Northeast of Key Lento"
+        location: "Sunken Yacht: the long islet off northern Key Lento lies to its west; the Sunken Helicopter lies a little south."
         visible_after_mission: island-dreams
         evidence:
-          basis: two-sources
-          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). The VI Field Guide lists it under Around the Keys with no finer landmark, so it is placed on the region. Findable once diving opens; the set's gate is kept."
+          basis: best-guess
+          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). The VI Field Guide lists it under Around the Keys with no landmark and PowerPyx gives no location text, so no tier-A source places it. Landmark by the owner's ruling (ADR 0023): GTA6 Ops (east of the long islet, a little north of the helicopter) and Gfinity (east of Key Lento, off the southern Vice-Dale coast) agree on Key Lento. Findable once diving opens; the set's gate is kept."
         sources:
           - url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
             title: "PowerPyx: all underwater discoveries locations"
             accessed: 2026-12-03
-          - url: https://vifieldguide.com/collectibles/underwater-discoveries/
-            title: "VI Field Guide: underwater discoveries"
+          - url: https://vifieldguide.com/collectibles/area/mariana-county/
+            title: "VI Field Guide: Mariana County collectibles"
+            accessed: 2026-12-03
+          - url: https://gta6ops.com/collectibles/early-treasure-wrecks/
+            title: "GTA6 Ops: underwater discoveries"
+            accessed: 2026-12-03
+          - url: https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide
+            title: "Gfinity: all 33 underwater discoveries"
+            accessed: 2026-12-03
+      - id: underwater-18
+        area: leonida-keys
+        section: "Northeast of Key Lento"
+        location: "Wrecked Sailing Ship: east of the Sunken Yacht, farther out in the Leonida Straits from Key Lento's northern end."
+        visible_after_mission: island-dreams
+        evidence:
+          basis: best-guess
+          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). The VI Field Guide lists it under Around the Keys with no landmark and PowerPyx gives no location text, so no tier-A source places it. Landmark by the owner's ruling (ADR 0023): GTA6 Ops (east of northern Key Lento, farther east than the yacht) and Gfinity (east, in the Straits) agree on Key Lento. Findable once diving opens; the set's gate is kept."
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
+            title: "PowerPyx: all underwater discoveries locations"
             accessed: 2026-12-03
           - url: https://vifieldguide.com/collectibles/area/mariana-county/
             title: "VI Field Guide: Mariana County collectibles"
             accessed: 2026-12-03
-      - id: underwater-05
+          - url: https://gta6ops.com/collectibles/early-treasure-wrecks/
+            title: "GTA6 Ops: underwater discoveries"
+            accessed: 2026-12-03
+          - url: https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide
+            title: "Gfinity: all 33 underwater discoveries"
+            accessed: 2026-12-03
+      - id: underwater-16
+        area: leonida-keys
+        section: "East of Key Lento"
+        location: "Freighter Wreck: a big hull where the seabed slopes away, southeast of the long islet's southern end off Key Lento."
+        visible_after_mission: island-dreams
+        evidence:
+          basis: best-guess
+          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). The VI Field Guide lists it under Around the Keys with no landmark and PowerPyx gives no location text, so no tier-A source places it. Landmark by the owner's ruling (ADR 0023): GTA6 Ops (southeast of the southern tip of a long islet off northern Key Lento, sloping seabed) and Gfinity (east of Key Lento, in the Straits) agree on Key Lento. Findable once diving opens; the set's gate is kept."
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
+            title: "PowerPyx: all underwater discoveries locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/mariana-county/
+            title: "VI Field Guide: Mariana County collectibles"
+            accessed: 2026-12-03
+          - url: https://gta6ops.com/collectibles/early-treasure-wrecks/
+            title: "GTA6 Ops: underwater discoveries"
+            accessed: 2026-12-03
+          - url: https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide
+            title: "Gfinity: all 33 underwater discoveries"
+            accessed: 2026-12-03
+      - id: underwater-17
+        area: leonida-keys
+        section: "East of Key Lento"
+        location: "Sunken Helicopter: near the Freighter Wreck, east-southeast of where the long islet ends in the south."
+        visible_after_mission: island-dreams
+        evidence:
+          basis: best-guess
+          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). The VI Field Guide lists it under Around the Keys with no landmark and PowerPyx gives no location text, so no tier-A source places it. Landmark by the owner's ruling (ADR 0023): GTA6 Ops (east-southeast of the long islet's tip) and Gfinity (east, near the Freighter Wreck) both place it by the Freighter Wreck, east of Key Lento. Findable once diving opens; the set's gate is kept."
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
+            title: "PowerPyx: all underwater discoveries locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/mariana-county/
+            title: "VI Field Guide: Mariana County collectibles"
+            accessed: 2026-12-03
+          - url: https://gta6ops.com/collectibles/early-treasure-wrecks/
+            title: "GTA6 Ops: underwater discoveries"
+            accessed: 2026-12-03
+          - url: https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide
+            title: "Gfinity: all 33 underwater discoveries"
+            accessed: 2026-12-03
+      - id: underwater-15
+        area: leonida-keys
+        section: "East of Key Lento"
+        location: "Submerged Fishing Boat: east of the islet pair off central Key Lento, northwest of the Old Shipwreck."
+        visible_after_mission: island-dreams
+        evidence:
+          basis: best-guess
+          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). The VI Field Guide lists it under Around the Keys with no landmark and PowerPyx gives no location text, so no tier-A source places it. Landmark by the owner's ruling (ADR 0023): GTA6 Ops (east of the islet pair off central Key Lento, northwest of the Old Shipwreck) and Gfinity (east of Key Lento) agree on Key Lento. Findable once diving opens; the set's gate is kept."
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
+            title: "PowerPyx: all underwater discoveries locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/mariana-county/
+            title: "VI Field Guide: Mariana County collectibles"
+            accessed: 2026-12-03
+          - url: https://gta6ops.com/collectibles/early-treasure-wrecks/
+            title: "GTA6 Ops: underwater discoveries"
+            accessed: 2026-12-03
+          - url: https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide
+            title: "Gfinity: all 33 underwater discoveries"
+            accessed: 2026-12-03
+      - id: underwater-14
+        area: leonida-keys
+        section: "East of Key Lento"
+        location: "Old Shipwreck: east of two islets off the middle of Key Lento."
+        visible_after_mission: island-dreams
+        evidence:
+          basis: best-guess
+          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). The VI Field Guide lists it under Around the Keys with no landmark and PowerPyx gives no location text, so no tier-A source places it. Landmark by the owner's ruling (ADR 0023): GTA6 Ops (east of an islet pair off central Key Lento) and Gfinity (southeast of Key Lento near the Kenton wrecks) agree on Key Lento. The line follows GTA6 Ops' bearing. Findable once diving opens; the set's gate is kept."
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
+            title: "PowerPyx: all underwater discoveries locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/mariana-county/
+            title: "VI Field Guide: Mariana County collectibles"
+            accessed: 2026-12-03
+          - url: https://gta6ops.com/collectibles/early-treasure-wrecks/
+            title: "GTA6 Ops: underwater discoveries"
+            accessed: 2026-12-03
+          - url: https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide
+            title: "Gfinity: all 33 underwater discoveries"
+            accessed: 2026-12-03
+      - id: underwater-22
         area: key-lento
-        location: "Nuestra Señora de La Ética Laxa: a Spanish-style wreck by Key Lento's south side, with Abismo Key to its north."
+        section: "East of Key Lento"
+        location: "Nuestra Señora del Ocio: from Kenton's shop, head east past the islet to its northeast; the wreck lies beyond."
         visible_after_mission: island-dreams
         evidence:
           basis: two-sources
-          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). Placed south of Key Lento and Abismo Key by the VI Field Guide; KeenGamer also places it off Key Lento. Findable once diving opens; the set's gate is kept. Conflict: PowerPyx and the Gaming.net copy spell it 'Nuestra Senora De Las Etica Laxa'; VIFG and KeenGamer use 'De La'."
+          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). Placed east of Key Lento by the VI Field Guide, which also says it is found during Island Dreams; KeenGamer confirms only that it counts toward the 33 and is outside Kenton's seven sets. Findable once diving opens; the set's gate is kept. finalboss.io (not scored) also says Key Lento."
         sources:
           - url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
             title: "PowerPyx: all underwater discoveries locations"
@@ -240,8 +344,66 @@ sets:
           - url: https://www.keengamer.com/articles/guides/gta-6-all-7-kentons-treasure-set-locations-and-rewards/
             title: "KeenGamer: all 7 Kenton's treasure set locations"
             accessed: 2026-12-03
+      - id: underwater-12
+        area: key-lento
+        section: "East of Key Lento"
+        location: "Burg Facility 5: dive beneath the yellow platform off Key Lento's east side and enter below the sign."
+        visible_after_mission: island-dreams
+        evidence:
+          basis: two-sources
+          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). East of Key Lento per the VI Field Guide. Findable once diving opens; the set's gate is kept."
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
+            title: "PowerPyx: all underwater discoveries locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/underwater-discoveries/
+            title: "VI Field Guide: underwater discoveries"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/mariana-county/
+            title: "VI Field Guide: Mariana County collectibles"
+            accessed: 2026-12-03
+      - id: underwater-11
+        area: key-lento
+        section: "East of Key Lento"
+        location: "Urca de Santa Sierra: open sea beyond Urca de Cinco Torres and Nuestra Señora Lujuriosa, off Key Lento's east side."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: safe-bound
+          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). Placed east of Key Lento in open water, past Cinco Torres and Lujuriosa, by the VI Field Guide and KeenGamer. KeenGamer says this wreck joins the map later in Kenton's questline, with no mission named; the VI Field Guide holds Kenton's last set for a Chapter 3 job. No source says it counts before then, so the gate is the first Chapter 3 mission, where Kenton's finale opens (latest plausible, ADR 0008)."
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
+            title: "PowerPyx: all underwater discoveries locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/underwater-discoveries/
+            title: "VI Field Guide: underwater discoveries"
+            accessed: 2026-12-03
+          - url: https://www.keengamer.com/articles/guides/gta-6-all-7-kentons-treasure-set-locations-and-rewards/
+            title: "KeenGamer: all 7 Kenton's treasure set locations"
+            accessed: 2026-12-03
+      - id: underwater-23
+        area: leonida-keys
+        section: "Around southern Key Lento"
+        location: "Underwater Hotel: a big rectangular structure just under the surface, by the coastal docks on southern Key Lento's western waterfront."
+        visible_after_mission: island-dreams
+        evidence:
+          basis: best-guess
+          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). The VI Field Guide lists it under Around the Keys with no landmark and PowerPyx gives no location text, so no tier-A source places it. Landmark by the owner's ruling (ADR 0023): GTA6 Ops (western waterfront of southern Key Lento, by the docks) and allthings.how (Key Lento) agree. Gfinity alone puts it off Vice-Dale, south of the Trolley Car Reefs, and is left out. Findable once diving opens; the set's gate is kept."
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
+            title: "PowerPyx: all underwater discoveries locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/mariana-county/
+            title: "VI Field Guide: Mariana County collectibles"
+            accessed: 2026-12-03
+          - url: https://gta6ops.com/collectibles/early-treasure-wrecks/
+            title: "GTA6 Ops: underwater discoveries"
+            accessed: 2026-12-03
+          - url: https://allthings.how/gta-6-underwater-discoveries-locations/
+            title: "allthings.how: underwater discoveries and depths"
+            accessed: 2026-12-03
       - id: underwater-06
         area: key-lento
+        section: "Around southern Key Lento"
         location: "Nuestra Señora de La Noche: a wreck lying off the southern end of Key Lento."
         visible_after_mission: island-dreams
         evidence:
@@ -257,13 +419,32 @@ sets:
           - url: https://www.keengamer.com/articles/guides/gta-6-all-7-kentons-treasure-set-locations-and-rewards/
             title: "KeenGamer: all 7 Kenton's treasure set locations"
             accessed: 2026-12-03
-      - id: underwater-07
-        area: leonida-keys
-        location: "Sunken Fishing Vessel: a fishing boat lying on the bottom in the waters around the Keys."
+      - id: underwater-05
+        area: key-lento
+        section: "Around southern Key Lento"
+        location: "Nuestra Señora de La Ética Laxa: a Spanish-style wreck by Key Lento's south side, with Abismo Key to its north."
         visible_after_mission: island-dreams
         evidence:
           basis: two-sources
-          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). The VI Field Guide lists it under Around the Keys with no finer landmark, so it is placed on the region. Findable once diving opens; the set's gate is kept."
+          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). Placed south of Key Lento and Abismo Key by the VI Field Guide; KeenGamer also places it off Key Lento. Findable once diving opens; the set's gate is kept. Conflict: PowerPyx and the Gaming.net copy spell it 'Nuestra Senora De Las Etica Laxa'; VIFG and KeenGamer use 'De La'."
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
+            title: "PowerPyx: all underwater discoveries locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/underwater-discoveries/
+            title: "VI Field Guide: underwater discoveries"
+            accessed: 2026-12-03
+          - url: https://www.keengamer.com/articles/guides/gta-6-all-7-kentons-treasure-set-locations-and-rewards/
+            title: "KeenGamer: all 7 Kenton's treasure set locations"
+            accessed: 2026-12-03
+      - id: underwater-07
+        area: leonida-keys
+        section: "Around southern Key Lento"
+        location: "Sunken Fishing Vessel: south to southeast of Key Lento's southern end; the hull has upright spars."
+        visible_after_mission: island-dreams
+        evidence:
+          basis: best-guess
+          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). The VI Field Guide lists it under Around the Keys with no landmark and PowerPyx gives no location text, so no tier-A source places it. Landmark by the owner's ruling (ADR 0023): GTA6 Ops (southeast of southern Key Lento), Gfinity (south of Key Lento, between the Kenton wrecks) and allthings.how (Key Lento) agree. The line keeps the south-to-southeast range. Findable once diving opens; the set's gate is kept."
         sources:
           - url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
             title: "PowerPyx: all underwater discoveries locations"
@@ -271,8 +452,39 @@ sets:
           - url: https://vifieldguide.com/collectibles/area/mariana-county/
             title: "VI Field Guide: Mariana County collectibles"
             accessed: 2026-12-03
+          - url: https://gta6ops.com/collectibles/early-treasure-wrecks/
+            title: "GTA6 Ops: underwater discoveries"
+            accessed: 2026-12-03
+          - url: https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide
+            title: "Gfinity: all 33 underwater discoveries"
+            accessed: 2026-12-03
+          - url: https://allthings.how/gta-6-underwater-discoveries-locations/
+            title: "allthings.how: underwater discoveries and depths"
+            accessed: 2026-12-03
+      - id: underwater-13
+        area: leonida-keys
+        section: "Around southern Key Lento"
+        location: "Sunken Passenger Jet: out in the deep off Key Lento's southeast side, past the islets there."
+        visible_after_mission: island-dreams
+        evidence:
+          basis: best-guess
+          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). The VI Field Guide lists it under Around the Keys with no landmark and PowerPyx gives no location text, so no tier-A source places it. Landmark by the owner's ruling (ADR 0023): GTA6 Ops (east-southeast, beyond the islets off the eastern coast) and Gfinity (southeast, deep) agree on Key Lento. The line says southeast, between the two. Findable once diving opens; the set's gate is kept."
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
+            title: "PowerPyx: all underwater discoveries locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/mariana-county/
+            title: "VI Field Guide: Mariana County collectibles"
+            accessed: 2026-12-03
+          - url: https://gta6ops.com/collectibles/early-treasure-wrecks/
+            title: "GTA6 Ops: underwater discoveries"
+            accessed: 2026-12-03
+          - url: https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide
+            title: "Gfinity: all 33 underwater discoveries"
+            accessed: 2026-12-03
       - id: underwater-08
         area: key-lento
+        section: "Around southern Key Lento"
         location: "Nuestra Señora Lujuriosa: a wreck by Key Lento's southeast side; head for the little green islets there."
         visible_after_mission: island-dreams
         evidence:
@@ -290,7 +502,8 @@ sets:
             accessed: 2026-12-03
       - id: underwater-09
         area: key-lento
-        location: "Urca de Cinco Torres: a wreck close to the little green islets off Key Lento's southeast shore."
+        section: "Around southern Key Lento"
+        location: "Urca de Cinco Torres: head for the little green islets southeast of Key Lento; the wreck is beside them."
         visible_after_mission: island-dreams
         evidence:
           basis: two-sources
@@ -306,46 +519,13 @@ sets:
             title: "KeenGamer: all 7 Kenton's treasure set locations"
             accessed: 2026-12-03
       - id: underwater-10
-        area: leonida-keys
-        location: "Wrecked Submarine: a submarine on the seabed west of Burg Facility 5."
-        visible_after_mission: island-dreams
-        evidence:
-          basis: two-sources
-          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). The VI Field Guide lists it under Around the Keys; its position comes from Burg Facility 5's entry. Findable once diving opens; the set's gate is kept."
-        sources:
-          - url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
-            title: "PowerPyx: all underwater discoveries locations"
-            accessed: 2026-12-03
-          - url: https://vifieldguide.com/collectibles/underwater-discoveries/
-            title: "VI Field Guide: underwater discoveries"
-            accessed: 2026-12-03
-          - url: https://vifieldguide.com/collectibles/area/mariana-county/
-            title: "VI Field Guide: Mariana County collectibles"
-            accessed: 2026-12-03
-      - id: underwater-11
         area: key-lento
-        location: "Urca de Santa Sierra: open sea beyond Urca de Cinco Torres and Nuestra Señora Lujuriosa, off Key Lento's east side."
-        visible_after_mission: welcome-to-vice-city
-        evidence:
-          basis: safe-bound
-          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). Placed east of Key Lento in open water, past Cinco Torres and Lujuriosa, by the VI Field Guide and KeenGamer. KeenGamer says this wreck joins the map later in Kenton's questline, with no mission named; the VI Field Guide holds Kenton's last set for a Chapter 3 job. No source says it counts before then, so the gate is the first Chapter 3 mission, where Kenton's finale opens (latest plausible, ADR 0008)."
-        sources:
-          - url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
-            title: "PowerPyx: all underwater discoveries locations"
-            accessed: 2026-12-03
-          - url: https://vifieldguide.com/collectibles/underwater-discoveries/
-            title: "VI Field Guide: underwater discoveries"
-            accessed: 2026-12-03
-          - url: https://www.keengamer.com/articles/guides/gta-6-all-7-kentons-treasure-set-locations-and-rewards/
-            title: "KeenGamer: all 7 Kenton's treasure set locations"
-            accessed: 2026-12-03
-      - id: underwater-12
-        area: key-lento
-        location: "Burg Facility 5: dive beneath the yellow platform off Key Lento's east side and enter below the sign."
+        section: "Around southern Key Lento"
+        location: "Wrecked Submarine: deep offshore southeast of Key Lento, west of Burg Facility 5."
         visible_after_mission: island-dreams
         evidence:
           basis: two-sources
-          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). East of Key Lento per the VI Field Guide. Findable once diving opens; the set's gate is kept."
+          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). The VI Field Guide lists it under Around the Keys and puts Burg Facility 5 east of it. GTA6 Ops (southeast of southern Key Lento, deep), Gfinity (southeast of Key Lento) and allthings.how (Key Lento) place it by Key Lento, so the landmark is at the bar and the area moves to Key Lento. Findable once diving opens; the set's gate is kept."
         sources:
           - url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
             title: "PowerPyx: all underwater discoveries locations"
@@ -356,13 +536,23 @@ sets:
           - url: https://vifieldguide.com/collectibles/area/mariana-county/
             title: "VI Field Guide: Mariana County collectibles"
             accessed: 2026-12-03
-      - id: underwater-13
+          - url: https://gta6ops.com/collectibles/early-treasure-wrecks/
+            title: "GTA6 Ops: underwater discoveries"
+            accessed: 2026-12-03
+          - url: https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide
+            title: "Gfinity: all 33 underwater discoveries"
+            accessed: 2026-12-03
+          - url: https://allthings.how/gta-6-underwater-discoveries-locations/
+            title: "allthings.how: underwater discoveries and depths"
+            accessed: 2026-12-03
+      - id: underwater-02
         area: leonida-keys
-        location: "Sunken Passenger Jet: an airliner lying on the bottom in the waters around the Keys."
+        section: "Abismo Key"
+        location: "Wrecked Galleon: well out from Abismo Key's southern shore, with masts standing upright and the hull broken."
         visible_after_mission: island-dreams
         evidence:
-          basis: two-sources
-          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). The VI Field Guide lists it under Around the Keys with no finer landmark, so it is placed on the region. Findable once diving opens; the set's gate is kept."
+          basis: best-guess
+          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). The VI Field Guide lists it under Around the Keys with no landmark and PowerPyx gives no location text, so no tier-A source places it. Landmark by the owner's ruling (ADR 0023): allthings.how (far south of Abismo Key) and GTA6 Ops (offshore of Abismo's southern coast, masts, broken hull) agree. Gfinity puts it far south of Mile Zero along the southern map edge. Findable once diving opens; the set's gate is kept."
         sources:
           - url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
             title: "PowerPyx: all underwater discoveries locations"
@@ -370,165 +560,36 @@ sets:
           - url: https://vifieldguide.com/collectibles/area/mariana-county/
             title: "VI Field Guide: Mariana County collectibles"
             accessed: 2026-12-03
-      - id: underwater-14
+          - url: https://allthings.how/gta-6-underwater-discoveries-locations/
+            title: "allthings.how: underwater discoveries and depths"
+            accessed: 2026-12-03
+          - url: https://gta6ops.com/collectibles/early-treasure-wrecks/
+            title: "GTA6 Ops: underwater discoveries"
+            accessed: 2026-12-03
+          - url: https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide
+            title: "Gfinity: all 33 underwater discoveries"
+            accessed: 2026-12-03
+      - id: underwater-01
         area: leonida-keys
-        location: "Old Shipwreck: the hull of an old ship on the bottom in the waters around the Keys."
+        section: "Mile Zero Air Station"
+        location: "Burg Facility 1: from the Mile Zero base, head west to the yellow platform on the water and dive."
         visible_after_mission: island-dreams
         evidence:
           basis: two-sources
-          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). The VI Field Guide lists it under Around the Keys with no finer landmark, so it is placed on the region. Findable once diving opens; the set's gate is kept."
-        sources:
-          - url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
-            title: "PowerPyx: all underwater discoveries locations"
-            accessed: 2026-12-03
-          - url: https://vifieldguide.com/collectibles/area/mariana-county/
-            title: "VI Field Guide: Mariana County collectibles"
-            accessed: 2026-12-03
-      - id: underwater-15
-        area: leonida-keys
-        location: "Submerged Fishing Boat: a fishing boat gone under in the waters around the Keys."
-        visible_after_mission: island-dreams
-        evidence:
-          basis: two-sources
-          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). The VI Field Guide lists it under Around the Keys with no finer landmark, so it is placed on the region. Findable once diving opens; the set's gate is kept."
-        sources:
-          - url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
-            title: "PowerPyx: all underwater discoveries locations"
-            accessed: 2026-12-03
-          - url: https://vifieldguide.com/collectibles/area/mariana-county/
-            title: "VI Field Guide: Mariana County collectibles"
-            accessed: 2026-12-03
-      - id: underwater-16
-        area: leonida-keys
-        location: "Freighter Wreck: a big merchant vessel that sank off the Keys."
-        visible_after_mission: island-dreams
-        evidence:
-          basis: two-sources
-          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). The VI Field Guide lists it under Around the Keys with no finer landmark, so it is placed on the region. Findable once diving opens; the set's gate is kept."
-        sources:
-          - url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
-            title: "PowerPyx: all underwater discoveries locations"
-            accessed: 2026-12-03
-          - url: https://vifieldguide.com/collectibles/area/mariana-county/
-            title: "VI Field Guide: Mariana County collectibles"
-            accessed: 2026-12-03
-      - id: underwater-17
-        area: leonida-keys
-        location: "Sunken Helicopter: a helicopter that went down in the waters around the Keys."
-        visible_after_mission: island-dreams
-        evidence:
-          basis: two-sources
-          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). The VI Field Guide lists it under Around the Keys with no finer landmark, so it is placed on the region. Findable once diving opens; the set's gate is kept."
-        sources:
-          - url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
-            title: "PowerPyx: all underwater discoveries locations"
-            accessed: 2026-12-03
-          - url: https://vifieldguide.com/collectibles/area/mariana-county/
-            title: "VI Field Guide: Mariana County collectibles"
-            accessed: 2026-12-03
-      - id: underwater-18
-        area: leonida-keys
-        location: "Wrecked Sailing Ship: a ship built for sail, now resting on the bottom off the Keys."
-        visible_after_mission: island-dreams
-        evidence:
-          basis: two-sources
-          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). The VI Field Guide lists it under Around the Keys with no finer landmark, so it is placed on the region. Findable once diving opens; the set's gate is kept."
-        sources:
-          - url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
-            title: "PowerPyx: all underwater discoveries locations"
-            accessed: 2026-12-03
-          - url: https://vifieldguide.com/collectibles/area/mariana-county/
-            title: "VI Field Guide: Mariana County collectibles"
-            accessed: 2026-12-03
-      - id: underwater-19
-        area: leonida-keys
-        location: "Sunken Yacht: a yacht lying on the bottom in the waters around the Keys."
-        visible_after_mission: island-dreams
-        evidence:
-          basis: two-sources
-          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). The VI Field Guide lists it under Around the Keys with no finer landmark, so it is placed on the region. Findable once diving opens; the set's gate is kept."
-        sources:
-          - url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
-            title: "PowerPyx: all underwater discoveries locations"
-            accessed: 2026-12-03
-          - url: https://vifieldguide.com/collectibles/area/mariana-county/
-            title: "VI Field Guide: Mariana County collectibles"
-            accessed: 2026-12-03
-      - id: underwater-20
-        area: leonida-keys
-        location: "Sailboat Wreck: a sailboat lying on the bottom in the waters around the Keys."
-        visible_after_mission: island-dreams
-        evidence:
-          basis: two-sources
-          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). The VI Field Guide lists it under Around the Keys with no finer landmark, so it is placed on the region. Findable once diving opens; the set's gate is kept."
-        sources:
-          - url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
-            title: "PowerPyx: all underwater discoveries locations"
-            accessed: 2026-12-03
-          - url: https://vifieldguide.com/collectibles/area/mariana-county/
-            title: "VI Field Guide: Mariana County collectibles"
-            accessed: 2026-12-03
-      - id: underwater-21
-        area: leonida-keys
-        location: "Sunken Fighter Plane: a warplane that went down in the waters around the Keys."
-        visible_after_mission: island-dreams
-        evidence:
-          basis: two-sources
-          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). The VI Field Guide lists it under Around the Keys with no finer landmark, so it is placed on the region. Findable once diving opens; the set's gate is kept."
-        sources:
-          - url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
-            title: "PowerPyx: all underwater discoveries locations"
-            accessed: 2026-12-03
-          - url: https://vifieldguide.com/collectibles/area/mariana-county/
-            title: "VI Field Guide: Mariana County collectibles"
-            accessed: 2026-12-03
-      - id: underwater-22
-        area: key-lento
-        location: "Nuestra Señora del Ocio: from Kenton's shop, head east past the islet to its northeast; the wreck lies beyond."
-        visible_after_mission: island-dreams
-        evidence:
-          basis: two-sources
-          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). Placed east of Key Lento by the VI Field Guide, which also says it is found during Island Dreams; KeenGamer confirms only that it counts toward the 33 and is outside Kenton's seven sets. Findable once diving opens; the set's gate is kept. finalboss.io (not scored) also says Key Lento."
+          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). The VI Field Guide lists it under Around the Keys, with Mile Zero Air Station as its landmark. Findable once diving opens; the set's gate is kept."
         sources:
           - url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
             title: "PowerPyx: all underwater discoveries locations"
             accessed: 2026-12-03
           - url: https://vifieldguide.com/collectibles/underwater-discoveries/
             title: "VI Field Guide: underwater discoveries"
-            accessed: 2026-12-03
-          - url: https://www.keengamer.com/articles/guides/gta-6-all-7-kentons-treasure-set-locations-and-rewards/
-            title: "KeenGamer: all 7 Kenton's treasure set locations"
-            accessed: 2026-12-03
-      - id: underwater-23
-        area: leonida-keys
-        location: "Underwater Hotel: a hotel structure sunk to the bottom in the waters around the Keys."
-        visible_after_mission: island-dreams
-        evidence:
-          basis: two-sources
-          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). The VI Field Guide lists it under Around the Keys with no finer landmark, so it is placed on the region. Findable once diving opens; the set's gate is kept."
-        sources:
-          - url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
-            title: "PowerPyx: all underwater discoveries locations"
-            accessed: 2026-12-03
-          - url: https://vifieldguide.com/collectibles/area/mariana-county/
-            title: "VI Field Guide: Mariana County collectibles"
-            accessed: 2026-12-03
-      - id: underwater-24
-        area: leonida-keys
-        location: "Trolley Car Reefs: a man-made reef built from sunken streetcars, off the Keys."
-        visible_after_mission: island-dreams
-        evidence:
-          basis: two-sources
-          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). The VI Field Guide lists it under Around the Keys with no finer landmark, so it is placed on the region. Findable once diving opens; the set's gate is kept."
-        sources:
-          - url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
-            title: "PowerPyx: all underwater discoveries locations"
             accessed: 2026-12-03
           - url: https://vifieldguide.com/collectibles/area/mariana-county/
             title: "VI Field Guide: Mariana County collectibles"
             accessed: 2026-12-03
       - id: underwater-25
         area: leonida-keys
+        section: "Mile Zero Air Station"
         location: "Burg Facility 4: from the Mile Zero base, head north to the yellow platform on the water and dive."
         visible_after_mission: island-dreams
         evidence:
@@ -544,30 +605,14 @@ sets:
           - url: https://vifieldguide.com/collectibles/area/mariana-county/
             title: "VI Field Guide: Mariana County collectibles"
             accessed: 2026-12-03
-      - id: underwater-26
-        area: leonida-keys
-        location: "Leonida Bay Carcass: what is left of an enormous sea creature, on the bottom in the waters around the Keys."
-        visible_after_mission: island-dreams
-        evidence:
-          basis: two-sources
-          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). The VI Field Guide lists it under Around the Keys with no finer landmark, so it is placed on the region. Findable once diving opens; the set's gate is kept."
-        sources:
-          - url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
-            title: "PowerPyx: all underwater discoveries locations"
-            accessed: 2026-12-03
-          - url: https://vifieldguide.com/collectibles/underwater-discoveries/
-            title: "VI Field Guide: underwater discoveries"
-            accessed: 2026-12-03
-          - url: https://vifieldguide.com/collectibles/area/mariana-county/
-            title: "VI Field Guide: Mariana County collectibles"
-            accessed: 2026-12-03
       - id: underwater-27
         area: leonida-keys
-        location: "Bobcat Key Carcass: what is left of an enormous sea creature, on the bottom in the waters around the Keys."
+        section: "Bobcat Key, Watson Bay and Belpoint"
+        location: "Bobcat Key Carcass: close inshore from the beach that lies south of the island's airstrip."
         visible_after_mission: island-dreams
         evidence:
           basis: two-sources
-          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). The VI Field Guide lists it under Around the Keys with no finer landmark, so it is placed on the region. Findable once diving opens; the set's gate is kept."
+          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). The VI Field Guide names it for Bobcat Key, which is the landmark. allthings.how, Gfinity (south of the airstrip) and GTA6 Ops (just off the beach) place it off Bobcat Key. gtabase says Watson Bay. Findable once diving opens; the set's gate is kept."
         sources:
           - url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
             title: "PowerPyx: all underwater discoveries locations"
@@ -577,14 +622,24 @@ sets:
             accessed: 2026-12-03
           - url: https://vifieldguide.com/collectibles/area/mariana-county/
             title: "VI Field Guide: Mariana County collectibles"
+            accessed: 2026-12-03
+          - url: https://allthings.how/gta-6-underwater-discoveries-locations/
+            title: "allthings.how: underwater discoveries and depths"
+            accessed: 2026-12-03
+          - url: https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide
+            title: "Gfinity: all 33 underwater discoveries"
+            accessed: 2026-12-03
+          - url: https://gta6ops.com/collectibles/early-treasure-wrecks/
+            title: "GTA6 Ops: underwater discoveries"
             accessed: 2026-12-03
       - id: underwater-28
         area: leonida-keys
-        location: "Aquatic Bones: an enormous skeleton lying on the bottom in the waters around the Keys."
+        section: "Bobcat Key, Watson Bay and Belpoint"
+        location: "Aquatic Bones: far beyond the carcass, west-southwest of the hooked beach on Bobcat Key's south side; ribs lie in rocks."
         visible_after_mission: island-dreams
         evidence:
-          basis: two-sources
-          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). The VI Field Guide lists it under Around the Keys with no finer landmark, so it is placed on the region. Findable once diving opens; the set's gate is kept."
+          basis: best-guess
+          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). The VI Field Guide lists it under Around the Keys with no landmark and PowerPyx gives no location text, so no tier-A source places it. Landmark by the owner's ruling (ADR 0023): allthings.how (Bobcat Key), Gfinity and GTA6 Ops (both west-southwest of Bobcat Key) agree. gtabase says Watson Bay. Findable once diving opens; the set's gate is kept."
         sources:
           - url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
             title: "PowerPyx: all underwater discoveries locations"
@@ -594,14 +649,51 @@ sets:
             accessed: 2026-12-03
           - url: https://vifieldguide.com/collectibles/area/mariana-county/
             title: "VI Field Guide: Mariana County collectibles"
+            accessed: 2026-12-03
+          - url: https://allthings.how/gta-6-underwater-discoveries-locations/
+            title: "allthings.how: underwater discoveries and depths"
+            accessed: 2026-12-03
+          - url: https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide
+            title: "Gfinity: all 33 underwater discoveries"
+            accessed: 2026-12-03
+          - url: https://gta6ops.com/collectibles/early-treasure-wrecks/
+            title: "GTA6 Ops: underwater discoveries"
+            accessed: 2026-12-03
+      - id: underwater-26
+        area: leonida-keys
+        section: "Bobcat Key, Watson Bay and Belpoint"
+        location: "Leonida Bay Carcass: Watson Bay lies to its northeast, with the marsh shore's islets to the east."
+        visible_after_mission: island-dreams
+        evidence:
+          basis: best-guess
+          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). The VI Field Guide lists it under Around the Keys with no landmark and PowerPyx gives no location text, so no tier-A source places it. Landmark by the owner's ruling (ADR 0023): allthings.how (Watson Bay), Gfinity and GTA6 Ops (both southwest of Watson Bay) agree. The tier-A name is Leonida Bay. Findable once diving opens; the set's gate is kept."
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
+            title: "PowerPyx: all underwater discoveries locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/underwater-discoveries/
+            title: "VI Field Guide: underwater discoveries"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/mariana-county/
+            title: "VI Field Guide: Mariana County collectibles"
+            accessed: 2026-12-03
+          - url: https://allthings.how/gta-6-underwater-discoveries-locations/
+            title: "allthings.how: underwater discoveries and depths"
+            accessed: 2026-12-03
+          - url: https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide
+            title: "Gfinity: all 33 underwater discoveries"
+            accessed: 2026-12-03
+          - url: https://gta6ops.com/collectibles/early-treasure-wrecks/
+            title: "GTA6 Ops: underwater discoveries"
             accessed: 2026-12-03
       - id: underwater-29
         area: leonida-keys
-        location: "Capri Sound Carcass: what is left of an enormous sea creature, on the bottom in the waters around the Keys."
+        section: "Bobcat Key, Watson Bay and Belpoint"
+        location: "Capri Sound Carcass: shallow water in Capri Sound, close to Belpoint."
         visible_after_mission: island-dreams
         evidence:
           basis: two-sources
-          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). The VI Field Guide lists it under Around the Keys with no finer landmark, so it is placed on the region. Findable once diving opens; the set's gate is kept."
+          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). The VI Field Guide names it for Capri Sound, which is the landmark. Gfinity (between Capri and Belpoint) and GTA6 Ops (east of Belpoint's southern end) both put it by Belpoint; the line keeps what they share. gtabase says Capri. Findable once diving opens; the set's gate is kept."
         sources:
           - url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
             title: "PowerPyx: all underwater discoveries locations"
@@ -612,8 +704,15 @@ sets:
           - url: https://vifieldguide.com/collectibles/area/mariana-county/
             title: "VI Field Guide: Mariana County collectibles"
             accessed: 2026-12-03
+          - url: https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide
+            title: "Gfinity: all 33 underwater discoveries"
+            accessed: 2026-12-03
+          - url: https://gta6ops.com/collectibles/early-treasure-wrecks/
+            title: "GTA6 Ops: underwater discoveries"
+            accessed: 2026-12-03
       - id: underwater-30
         area: kelly-county
+        section: "Along the mainland coast"
         location: "Burg Facility 3: a lab far down on the ocean floor, out to sea beyond Wild Hog Point."
         visible_after_mission: island-dreams
         evidence:
@@ -631,6 +730,7 @@ sets:
             accessed: 2026-12-03
       - id: underwater-31
         area: port-gellhorn
+        section: "Along the mainland coast"
         location: "Selfie Circle: a round art piece on the ocean floor just out from Port Gellhorn."
         visible_after_mission: island-dreams
         evidence:
@@ -648,6 +748,7 @@ sets:
             accessed: 2026-12-03
       - id: underwater-32
         area: vice-dale-county
+        section: "Along the mainland coast"
         location: "Kraken Sculpture: giant metal arms wrapped around a wrecked ship, underwater off Gloriana Key to its southeast."
         visible_after_mission: island-dreams
         evidence:
@@ -665,6 +766,7 @@ sets:
             accessed: 2026-12-03
       - id: underwater-33
         area: leonard-county
+        section: "Along the mainland coast"
         location: "Burg Facility 2: a lab on the ocean floor right out at the map's east edge, past Little Hardin Island."
         visible_after_mission: island-dreams
         evidence:
@@ -679,6 +781,90 @@ sets:
             accessed: 2026-12-03
           - url: https://vifieldguide.com/collectibles/area/leonard-county/
             title: "VI Field Guide: Leonard County collectibles"
+            accessed: 2026-12-03
+      - id: underwater-24
+        area: leonida-keys
+        section: "Elsewhere around the Keys"
+        location: "Trolley Car Reefs: three sunken streetcars forming a reef on the seabed."
+        visible_after_mission: island-dreams
+        evidence:
+          basis: two-sources
+          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). The VI Field Guide lists it on its map with no landmark and PowerPyx gives no location text. The guides disagree on the landmark (GTA6 Ops: the bay between Key Lento and Mile Zero; allthings.how: Maroon Key; Gfinity: off Vice-Dale), so it goes in Elsewhere around the Keys (ADR 0023). The line states only the streetcar reef (GTA6 Ops). Findable once diving opens; the set's gate is kept."
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
+            title: "PowerPyx: all underwater discoveries locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/mariana-county/
+            title: "VI Field Guide: Mariana County collectibles"
+            accessed: 2026-12-03
+          - url: https://gta6ops.com/collectibles/early-treasure-wrecks/
+            title: "GTA6 Ops: underwater discoveries"
+            accessed: 2026-12-03
+          - url: https://allthings.how/gta-6-underwater-discoveries-locations/
+            title: "allthings.how: underwater discoveries and depths"
+            accessed: 2026-12-03
+          - url: https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide
+            title: "Gfinity: all 33 underwater discoveries"
+            accessed: 2026-12-03
+      - id: underwater-03
+        area: leonida-keys
+        section: "Elsewhere around the Keys"
+        location: "Downed Private Jet: a private plane on the seabed, its broken fuselage showing bare ribs."
+        visible_after_mission: island-dreams
+        evidence:
+          basis: best-guess
+          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). The VI Field Guide lists it under Around the Keys with no landmark and PowerPyx gives no location text, so no tier-A source places it. Landmark by the owner's ruling (ADR 0023): allthings.how and gta6map.io say Abismo Key, while GTA6 Ops (southeast) and Gfinity (southwest) say Mile Zero: a 2-2 split, so no landmark is agreed and it sits under Elsewhere around the Keys; the fuselage detail is GTA6 Ops'. Findable once diving opens; the set's gate is kept."
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
+            title: "PowerPyx: all underwater discoveries locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/underwater-discoveries/
+            title: "VI Field Guide: underwater discoveries"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/mariana-county/
+            title: "VI Field Guide: Mariana County collectibles"
+            accessed: 2026-12-03
+          - url: https://allthings.how/gta-6-underwater-discoveries-locations/
+            title: "allthings.how: underwater discoveries and depths"
+            accessed: 2026-12-03
+          - url: https://gta6map.io/location/underwater-discovery
+            title: "gta6map.io: underwater discoveries"
+            accessed: 2026-12-03
+          - url: https://gta6ops.com/collectibles/early-treasure-wrecks/
+            title: "GTA6 Ops: underwater discoveries"
+            accessed: 2026-12-03
+          - url: https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide
+            title: "Gfinity: all 33 underwater discoveries"
+            accessed: 2026-12-03
+      - id: underwater-04
+        area: leonida-keys
+        section: "Elsewhere around the Keys"
+        location: "Coral Farm: rows of frames on the seabed, carrying branching coral."
+        visible_after_mission: island-dreams
+        evidence:
+          basis: best-guess
+          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). The VI Field Guide lists it under Around the Keys with no landmark and PowerPyx gives no location text, so no tier-A source places it. Landmark by the owner's ruling (ADR 0023): allthings.how and gta6map.io say Abismo Key, while GTA6 Ops (south of the narrow island east of Mile Zero) and Gfinity (south of Mile Zero) say Mile Zero: a 2-2 split, so no landmark is agreed and it sits under Elsewhere around the Keys; the coral frames are GTA6 Ops'. Findable once diving opens; the set's gate is kept."
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
+            title: "PowerPyx: all underwater discoveries locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/underwater-discoveries/
+            title: "VI Field Guide: underwater discoveries"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/mariana-county/
+            title: "VI Field Guide: Mariana County collectibles"
+            accessed: 2026-12-03
+          - url: https://allthings.how/gta-6-underwater-discoveries-locations/
+            title: "allthings.how: underwater discoveries and depths"
+            accessed: 2026-12-03
+          - url: https://gta6map.io/location/underwater-discovery
+            title: "gta6map.io: underwater discoveries"
+            accessed: 2026-12-03
+          - url: https://gta6ops.com/collectibles/early-treasure-wrecks/
+            title: "GTA6 Ops: underwater discoveries"
+            accessed: 2026-12-03
+          - url: https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide
+            title: "Gfinity: all 33 underwater discoveries"
             accessed: 2026-12-03
   - id: kenton-sets
     name: Kenton sets
