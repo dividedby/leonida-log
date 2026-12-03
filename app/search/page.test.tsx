@@ -176,6 +176,17 @@ describe("/search", () => {
     expect(headings(markup)).not.toContain("Places");
   });
 
+  it("names the kind on each place's line, not a description", async () => {
+    const view = searchView(real, MISSION, state.checked, "key");
+    const markup = await render("key");
+    for (const poi of view.pois) {
+      expect(poi.detail, poi.name).toMatch(/^[A-Z]/);
+      expect(markup).toContain(escaped(poi.detail ?? ""));
+    }
+    expect(view.pois.some((p) => p.kind === "shop")).toBe(true);
+    expect(markup).toContain("Shop");
+  });
+
   it("shows a landmark's found checkbox, which posts the POI's id and the state a tap would set", async () => {
     const landmark = real.pois.find(
       (p) => p.kind === "landmark" && isPoiVisible(real, p, MISSION),

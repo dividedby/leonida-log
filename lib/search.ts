@@ -19,7 +19,7 @@ import {
 import { itemRowData, optionalRowData, type ChecklistRowData } from "./home";
 import { linkTo, mapSections } from "./map";
 import { normalize } from "./normalize";
-import { placeRow, type PlaceRowView } from "./places";
+import { searchPlaceRow, type PlaceRowView } from "./places";
 
 /**
  * Search view model (ADR 0015, ADR 0020). It reads only what a player may
@@ -153,7 +153,7 @@ export function searchView(
           isPoiVisible(data, p, current) &&
           matches(poiText(p), words),
       )
-      .map((p) => placeRow(data, current, p, found, spoilerMode)),
+      .map((p) => searchPlaceRow(data, current, p, found, spoilerMode)),
   );
 
   const rows: ChecklistRowData[] = [

@@ -89,7 +89,7 @@ export default async function Search({
           <section aria-label="Places">
             <CategoryHeader title="Places" count={view.pois.length} />
             {view.pois.map((row) => (
-              <PlaceRow key={row.id} row={row} />
+              <PlaceRow key={row.id} row={row} sheet />
             ))}
           </section>
         ) : null}

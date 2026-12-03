@@ -301,6 +301,26 @@ describe("searchView POIs (ADR 0020)", () => {
     expect(view.groups).toEqual([]);
   });
 
+  it.each([
+    ["a training place", "place p1", "Training · Strength · $100"],
+    ["a shop", "place sh1", "Shop · Clothing"],
+    ["a safehouse", "place sf1", "Safehouse"],
+    ["a landmark", "place lm1", "Landmark"],
+  ])("says what %s is, kind first", (_n, query, detail) => {
+    expect(searchView(fixture, "m3", none, query).pois[0].detail).toBe(detail);
+  });
+
+  it("keeps an unfound egg's description for its spoiler bar and drops any other", () => {
+    const [egg] = searchView(fixture, "m7", none, "hidden tune").pois;
+    expect(egg).toMatchObject({
+      spoilered: true,
+      detail: "Easter egg",
+      description: "A hidden tune plays here.",
+    });
+    const [landmark] = searchView(fixture, "m3", none, "quiet corner").pois;
+    expect(landmark).not.toHaveProperty("description");
+  });
+
   it("builds the Places screen's row, with the area tag", () => {
     const [row] = searchView(fixture, "m3", none, "place p1").pois;
     expect(row).toMatchObject({
@@ -308,7 +328,7 @@ describe("searchView POIs (ADR 0020)", () => {
       name: "Place p1",
       kind: "training",
       area: { slug: "r1", name: "Region One" },
-      detail: "Strength · $100",
+      detail: "Training · Strength · $100",
     });
     expect(row).not.toHaveProperty("found");
   });
