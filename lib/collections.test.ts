@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { collectionsView, parseCollectibleCountInput } from "./collections";
-import { COLLECTIBLE_GROUPS, type CuratedData } from "./curated";
+import { COLLECTIBLE_GROUPS, type CuratedData, isSetComplete } from "./curated";
 import { loadCurated } from "./curated-load";
 import { isSetCountable, isSetVisible, isTickable } from "./gates";
 import { fixtureData } from "./test-fixtures/curated";
@@ -313,7 +313,9 @@ describe("collectionsView properties", { timeout: 120_000 }, () => {
           for (const row of view.groups.flatMap((g) => g.rows)) {
             const where = `${mission.slug} ${regime} ${row.id}`;
             const set = data.collectibles.find((s) => s.id === row.id)!;
-            const stored = counts.get(row.id) ?? 0;
+            // A complete set counts its ticked spots (ADR 0023); none are
+            // ticked here, so its found is 0 whatever the stored count.
+            const stored = isSetComplete(set) ? 0 : (counts.get(row.id) ?? 0);
             expect(row.found, where).toBeGreaterThanOrEqual(0);
             expect(row.found, where).toBeLessThanOrEqual(set.total);
             expect(row.found, where).toBe(Math.min(stored, set.total));

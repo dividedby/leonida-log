@@ -74,7 +74,10 @@ const smalls = (markup: string) =>
     (m) => m[1],
   );
 const headings = (markup: string) =>
-  [...markup.matchAll(/<h2 class="[^"]*">([^<]*)<\/h2>/g)].map((m) => m[1]);
+  [...markup.matchAll(/<h2 class="[^"]*">(.*?)<\/h2>/g)].map((m) =>
+    // A spot set's heading is a link to its page (ADR 0023).
+    m[1].replace(/<[^>]+>/g, ""),
+  );
 
 const NOTE =
   "Search looks through the checklist, the optional missions you&#x27;ve opened, the places, collectible spots and areas you&#x27;ve reached.";
@@ -136,6 +139,7 @@ describe("/search", () => {
     expect(headings(markup)).toEqual([
       "Areas",
       "Places",
+      ...view.spots.map((s) => s.name),
       ...view.groups.map((g) => g.label),
     ]);
     expect(markup).toContain(`>Areas</h2><span class="`);
@@ -156,8 +160,10 @@ describe("/search", () => {
     const rows = view.groups.flatMap((g) => g.rows);
     // Discovery POIs carry the found checkbox too.
     const discovery = view.pois.filter((p) => p.found !== undefined);
+    // So do collectible spots (ADR 0023).
+    const spotRows = view.spots.flatMap((s) => s.rows);
     expect(markup.match(/type="checkbox"/g)).toHaveLength(
-      rows.length + discovery.length,
+      rows.length + discovery.length + spotRows.length,
     );
   });
 
