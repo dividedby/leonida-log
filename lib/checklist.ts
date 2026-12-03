@@ -220,6 +220,8 @@ export type ItemDetail =
   | {
       kind: "item";
       title: string;
+      /** Other names for the item, shown as "Also called" (ADR 0020); absent when it has none. */
+      aliases?: string[];
       category: Category;
       howTo: string;
       location?: string;
@@ -233,6 +235,8 @@ export type ItemDetail =
   | {
       kind: "optional";
       title: string;
+      /** Other names for the mission, shown as "Also called" (ADR 0020); absent when it has none. */
+      aliases?: string[];
       note?: string;
       character: Character;
       /** The optional mission's area, only while that area is visible. */
@@ -313,6 +317,7 @@ export function itemDetail(
     return {
       kind: "item",
       title: item.title,
+      ...(item.aliases && { aliases: item.aliases }),
       category: item.category,
       howTo: item.how_to,
       ...(item.location !== undefined && { location: item.location }),
@@ -329,6 +334,7 @@ export function itemDetail(
   return {
     kind: "optional",
     title: optional.title,
+    ...(optional.aliases && { aliases: optional.aliases }),
     ...(optional.note !== undefined && { note: optional.note }),
     character: optional.character,
     ...(area && { area }),

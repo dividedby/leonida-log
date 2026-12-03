@@ -22,9 +22,22 @@ import {
 } from "./collectible-text";
 import { gateOptionals, safeToLeave } from "./gates";
 import { areaTextLeaks } from "./area-text";
-import { itemTitleLeaks, namesTitle } from "./item-text";
+import {
+  itemChapterNameLeaks,
+  itemMissionTitleLeaks,
+  itemOptionalNameLeaks,
+  itemTitleLeaks,
+  itemTrophyNameLeaks,
+  namesTitle,
+  optionalChapterNameLeaks,
+  optionalMissionOptionalNameLeaks,
+  optionalMissionTitleLeaks,
+  optionalTrophyNameLeaks,
+} from "./item-text";
 import {
   itemPoiNameLeaks,
+  optionalPoiNameLeaks,
+  poiAliasPoiNameLeaks,
   poiChapterNameLeaks,
   poiMissionTitleLeaks,
   poiTrophyNameLeaks,
@@ -211,60 +224,27 @@ describe("real curated data", () => {
       .toLowerCase()
       .replace(/[^a-z0-9]+/g, " ")
       .trim();
-  it("no item text names a mission after its visible_after_mission, except its own gate", () => {
-    const order = new Map(data.missions.map((m) => [m.slug, m.order]));
-    const leaks: string[] = [];
-    for (const item of data.items) {
-      const visible = order.get(item.visible_after_mission) ?? 0;
-      const banned = [
-        ...data.missions
-          .filter((m) => m.order > visible && m.slug !== item.before_gate)
-          .map((m) => m.title),
-        ...offListLate,
-      ];
-      const text = norm(`${item.title} ${item.how_to} ${item.location ?? ""}`);
-      for (const title of banned) {
-        if (text.includes(norm(title))) {
-          leaks.push(`${item.id} names ${title}`);
-        }
-      }
-    }
-    expect(leaks).toEqual([]);
+  it("no item text or alias names a mission after its visible_after_mission, except its own gate", () => {
+    expect(itemMissionTitleLeaks(data, offListLate)).toEqual([]);
   });
 
-  it("no item text names an optional mission before the item's visible_after_mission", () => {
-    const order = new Map(data.missions.map((m) => [m.slug, m.order]));
-    const leaks: string[] = [];
-    for (const item of data.items) {
-      const visible = order.get(item.visible_after_mission) ?? 0;
-      const text = norm(`${item.title} ${item.how_to} ${item.location ?? ""}`);
-      for (const o of data.optionalMissions) {
-        if (o.opensOrder > visible && text.includes(norm(o.title))) {
-          leaks.push(`${item.id} names ${o.title}`);
-        }
-      }
-    }
-    expect(leaks).toEqual([]);
+  it("no item text or alias names an optional mission before the item's visible_after_mission", () => {
+    expect(itemOptionalNameLeaks(data)).toEqual([]);
   });
 
-  it("no optional mission's title or note names a main mission after its opens_after, except its gate", () => {
-    const leaks: string[] = [];
-    for (const o of data.optionalMissions) {
-      const gate = data.gates.find(
-        (g) => o.closesOrder !== null && g.order >= o.closesOrder,
-      );
-      const banned = [
-        ...data.missions
-          .filter((m) => m.order > o.opensOrder && m.slug !== gate?.mission)
-          .map((m) => m.title),
-        ...offListLate,
-      ];
-      const text = norm(`${o.title} ${o.note ?? ""}`);
-      for (const title of banned) {
-        if (text.includes(norm(title))) leaks.push(`${o.slug} names ${title}`);
-      }
-    }
-    expect(leaks).toEqual([]);
+  it("no optional mission's title, note or alias names a main mission after its opens_after, except its gate", () => {
+    expect(optionalMissionTitleLeaks(data, offListLate)).toEqual([]);
+  });
+
+  it("no optional mission's title, note or alias names an optional mission that opens later", () => {
+    expect(optionalMissionOptionalNameLeaks(data)).toEqual([]);
+  });
+
+  it("no item or optional mission text or alias names a chapter before it starts, or a trophy before it is visible", () => {
+    expect(itemChapterNameLeaks(data)).toEqual([]);
+    expect(itemTrophyNameLeaks(data)).toEqual([]);
+    expect(optionalChapterNameLeaks(data)).toEqual([]);
+    expect(optionalTrophyNameLeaks(data)).toEqual([]);
   });
 
   const ofKind = (kind: string) => data.areas.filter((a) => a.kind === kind);
@@ -574,8 +554,10 @@ describe("real curated data", () => {
       expect(poiTrophyNameLeaks(data)).toEqual([]);
     });
 
-    it("no item text names a POI that is hidden at the item's gate", () => {
+    it("no item text, optional mission text or POI alias names a POI that is hidden at its gate", () => {
       expect(itemPoiNameLeaks(data)).toEqual([]);
+      expect(optionalPoiNameLeaks(data)).toEqual([]);
+      expect(poiAliasPoiNameLeaks(data)).toEqual([]);
     });
 
     // ADR 0008: no confidence labels; the doubt lives in evidence.

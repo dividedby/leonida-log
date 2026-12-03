@@ -49,6 +49,11 @@ export default async function ItemDetail({
         <Link className={styles.back} href="/checklist">
           Back to checklist
         </Link>
+        {detail.aliases ? (
+          <p className={styles.aliases}>
+            Also called {detail.aliases.join(", ")}.
+          </p>
+        ) : null}
         {path ? (
           <p className={styles.area}>
             Area:{" "}

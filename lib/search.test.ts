@@ -1,7 +1,8 @@
 import { isDeepStrictEqual } from "node:util";
 import { describe, expect, it } from "vitest";
 import { loadCurated } from "./curated-load";
-import { parseCurated, type CuratedData } from "./curated";
+import { parseCurated, PLACES_KIND_ORDER, type CuratedData } from "./curated";
+import type { SpoilerMode } from "./db/schema";
 import { mapView } from "./map";
 import { normalizeQuery, searchView, type SearchView } from "./search";
 import { type FixtureRaw } from "./test-fixtures/curated";
@@ -9,6 +10,7 @@ import {
   bannedAt,
   leakQueries,
   mixedChecked,
+  mixedFound,
   withoutHidden,
 } from "./test-fixtures/hidden";
 import { treeRaw } from "./test-fixtures/tree";
@@ -60,6 +62,16 @@ function searchRaw(): FixtureRaw {
   const areas = raw.areas.areas;
   entries(areas, "r1").aliases = ["Sunset Strip"];
   entries(areas, "r2").aliases = ["Crimson Bay"];
+  // Aliases (ADR 0020): visible and hidden, on items, optionals and POIs.
+  edit("a", { aliases: ["Two Wheeler"] });
+  edit("d", { aliases: ["Moonlit Dig"] });
+  edit("e", { aliases: ["Dental Plan"] });
+  entries(raw.missions.missions, "o1").aliases = ["Vows Party"];
+  entries(raw.missions.missions, "o4").aliases = ["Midnight Dip"];
+  const pois = raw.pois.pois;
+  entries(pois, "lm1").aliases = ["Quiet Spot"];
+  entries(pois, "p2").aliases = ["Sweat Cave"];
+  entries(pois, "ee1").aliases = ["Secret Tune Spot"];
   return raw;
 }
 
@@ -71,6 +83,7 @@ const none = new Set<string>();
 const rowIds = (view: SearchView) =>
   view.groups.flatMap((g) => g.rows.map((r) => r.id));
 const areaSlugs = (view: SearchView) => view.areas.map((a) => a.slug);
+const poiIds = (view: SearchView) => view.pois.map((p) => p.id);
 
 describe("normalizeQuery", () => {
   it.each([
@@ -117,7 +130,9 @@ describe("searchView matching", () => {
         .map((a) => a.slug)
         .filter((slug) => areaSlugs(view).includes(slug)),
     );
-    expect(view.count).toBe(view.areas.length + rowIds(view).length);
+    expect(view.count).toBe(
+      view.areas.length + view.pois.length + rowIds(view).length,
+    );
   });
 
   it("takes an area's badge and link from the Map", () => {
@@ -186,6 +201,7 @@ describe("searchView matching", () => {
         query,
         count: 0,
         areas: [],
+        pois: [],
         groups: [],
       });
     }
@@ -211,12 +227,205 @@ describe("searchView matching", () => {
   });
 });
 
+describe("searchView aliases (ADR 0020)", () => {
+  it("gives the same row for an alias as for the title", () => {
+    const byAlias = searchView(fixture, "m3", none, "two wheeler");
+    expect(rowIds(byAlias)).toEqual(["a"]);
+    expect(byAlias.groups).toEqual(
+      searchView(fixture, "m3", none, "deja vu").groups,
+    );
+    expect(byAlias.count).toBe(1);
+    // The row shows no alias and no "matched on" hint.
+    expect(JSON.stringify(byAlias.groups)).not.toMatch(/two wheeler/i);
+  });
+
+  it("matches an optional mission's alias with the same row as its title", () => {
+    const byAlias = searchView(fixture, "m3", none, "vows party");
+    expect(rowIds(byAlias)).toEqual(["o1"]);
+    expect(byAlias.groups).toEqual(
+      searchView(fixture, "m3", none, "wedding").groups,
+    );
+  });
+
+  it("ANDs alias words with the entry's other fields", () => {
+    expect(
+      rowIds(searchView(fixture, "m3", none, "wheeler boardwalk")),
+    ).toEqual(["a"]);
+    expect(rowIds(searchView(fixture, "m3", none, "wheeler docks"))).toEqual(
+      [],
+    );
+  });
+
+  it("finds every entry that shares an alias", () => {
+    const shared = searchRaw();
+    const found = Object.values(shared.itemFiles).flatMap((f) => f.items);
+    for (const id of ["b", "c"]) {
+      found.find((i) => i.id === id)!.aliases = ["The Laptop"];
+    }
+    const data = parseCurated(shared);
+    expect(rowIds(searchView(data, "m3", none, "the laptop")).sort()).toEqual([
+      "b",
+      "c",
+    ]);
+  });
+
+  it.each([
+    ["an item", "moonlit dig", "m3", "m5", "d"],
+    ["an item at its own gate", "dental plan", "m5", "m7", "e"],
+    ["an optional mission", "midnight dip", "m3", "m5", "o4"],
+  ])(
+    "does not match a hidden %s's alias until it shows",
+    (_n, q, early, late, id) => {
+      expect(searchView(fixture, early, none, q)).toEqual({
+        query: q,
+        count: 0,
+        areas: [],
+        pois: [],
+        groups: [],
+      });
+      expect(rowIds(searchView(fixture, late, none, q))).toEqual([id]);
+    },
+  );
+});
+
+describe("searchView POIs (ADR 0020)", () => {
+  it.each([
+    ["name", "place lm1"],
+    ["alias", "quiet spot"],
+    ["description", "quiet corner"],
+  ])("matches a visible POI by its %s", (_n, query) => {
+    const view = searchView(fixture, "m3", none, query);
+    expect(poiIds(view)).toEqual(["lm1"]);
+    expect(view.count).toBe(1);
+    expect(view.areas).toEqual([]);
+    expect(view.groups).toEqual([]);
+  });
+
+  it.each([
+    ["a training place", "place p1", "Training · Strength · $100"],
+    ["a shop", "place sh1", "Shop · Clothing"],
+    ["a safehouse", "place sf1", "Safehouse"],
+    ["a landmark", "place lm1", "Landmark"],
+  ])("says what %s is, kind first", (_n, query, detail) => {
+    expect(searchView(fixture, "m3", none, query).pois[0].detail).toBe(detail);
+  });
+
+  it("keeps an unfound egg's description for its spoiler bar and drops any other", () => {
+    const [egg] = searchView(fixture, "m7", none, "hidden tune").pois;
+    expect(egg).toMatchObject({
+      spoilered: true,
+      detail: "Easter egg",
+      description: "A hidden tune plays here.",
+    });
+    const [landmark] = searchView(fixture, "m3", none, "quiet corner").pois;
+    expect(landmark).not.toHaveProperty("description");
+  });
+
+  it("builds the Places screen's row, with the area tag", () => {
+    const [row] = searchView(fixture, "m3", none, "place p1").pois;
+    expect(row).toMatchObject({
+      id: "p1",
+      name: "Place p1",
+      kind: "training",
+      area: { slug: "r1", name: "Region One" },
+      detail: "Training · Strength · $100",
+    });
+    expect(row).not.toHaveProperty("found");
+  });
+
+  it("does not match a POI by its area's name", () => {
+    expect(poiIds(searchView(fixture, "m3", none, "region one"))).toEqual([]);
+  });
+
+  it.each([
+    ["by name", "place ee1"],
+    ["by alias", "secret tune"],
+    ["by description", "hidden tune"],
+    ["by id", "ee1"],
+  ])("does not match a hidden POI %s", (_n, query) => {
+    // ee1 shows at m7; its stored found mark at m3 changes nothing.
+    for (const found of [none, new Set(["ee1", "sh2", "p2"])]) {
+      expect(searchView(fixture, "m3", none, query, found)).toEqual({
+        query,
+        count: 0,
+        areas: [],
+        pois: [],
+        groups: [],
+      });
+    }
+  });
+
+  it("lists places by kind, then file order", () => {
+    // At m5 every POI but vp1 (m6) and ee1 (m7) shows.
+    const ids = poiIds(searchView(fixture, "m5", none, "place"));
+    const kindOf = (id: string) => fixture.pois.find((p) => p.id === id)!.kind;
+    const expected = PLACES_KIND_ORDER.flatMap((kind) =>
+      fixture.pois.filter((p) => p.kind === kind).map((p) => p.id),
+    ).filter((id) => !["vp1", "ee1"].includes(id));
+    expect(ids).toEqual(expected);
+    expect(ids.map(kindOf)).toEqual(
+      expect.arrayContaining(["landmark", "training", "shop", "activity"]),
+    );
+  });
+
+  it("finds a closed POI, without chips", () => {
+    // ac1 closes at m4.
+    const open = searchView(fixture, "m3", none, "place ac1").pois[0];
+    expect(open.chips.length).toBeGreaterThan(0);
+    const closed = searchView(fixture, "m5", none, "place ac1").pois[0];
+    expect(closed).toMatchObject({ id: "ac1", chips: [] });
+  });
+
+  it("counts areas, places and rows together", () => {
+    const view = searchView(fixture, "m3", none, "o");
+    expect(view.pois.length).toBeGreaterThan(0);
+    expect(view.count).toBe(
+      view.areas.length + view.pois.length + rowIds(view).length,
+    );
+  });
+
+  it("keeps an unfound easter egg behind the spoiler bar, and shows a found one plainly", () => {
+    const unfound = searchView(fixture, "m7", none, "hidden tune").pois[0];
+    expect(unfound).toMatchObject({
+      id: "ee1",
+      found: false,
+      spoilered: true,
+      accessibleName: "Easter egg",
+    });
+    const found = searchView(
+      fixture,
+      "m7",
+      none,
+      "hidden tune",
+      new Set(["ee1"]),
+    ).pois[0];
+    expect(found).toMatchObject({
+      found: true,
+      spoilered: false,
+      accessibleName: "Place ee1",
+    });
+    const open = searchView(fixture, "m7", none, "hidden tune", none, "open")
+      .pois[0];
+    expect(open).toMatchObject({ found: false, spoilered: false });
+  });
+
+  it("reads found marks on visible discovery POIs only", () => {
+    const marks = new Set(["lm1", "p1", "ee1"]);
+    const [lm1] = searchView(fixture, "m3", none, "place lm1", marks).pois;
+    expect(lm1).toMatchObject({ id: "lm1", found: true });
+    // A service POI keeps no mark, found or not.
+    const [p1] = searchView(fixture, "m3", none, "place p1", marks).pois;
+    expect(p1).not.toHaveProperty("found");
+  });
+});
+
 describe("searchView empty and capped queries", () => {
   it.each(["", "   ", "?! - .", "\n\t"])("%j gives an empty view", (query) => {
     expect(searchView(fixture, "m3", none, query)).toEqual({
       query,
       count: 0,
       areas: [],
+      pois: [],
       groups: [],
     });
   });
@@ -231,15 +440,20 @@ describe("searchView empty and capped queries", () => {
   });
 });
 
-function leaks(data: CuratedData, checked: Set<string>): string[] {
+function leaks(
+  data: CuratedData,
+  checked: Set<string>,
+  found: Set<string>,
+  mode: SpoilerMode,
+): string[] {
   const failures: string[] = [];
   for (const { slug: current } of data.missions) {
     const trimmed = withoutHidden(data, current);
     for (const query of new Set(leakQueries(data, current))) {
-      const full = searchView(data, current, checked, query);
-      const bare = searchView(trimmed, current, checked, query);
+      const full = searchView(data, current, checked, query, found, mode);
+      const bare = searchView(trimmed, current, checked, query, found, mode);
       if (!isDeepStrictEqual(full, bare)) {
-        failures.push(`${current}: ${JSON.stringify(query)}`);
+        failures.push(`${current}: ${JSON.stringify(query)} (${mode})`);
       }
     }
   }
@@ -329,7 +543,40 @@ describe("search is no oracle (ADR 0015)", () => {
     });
     expect(trimmed.trophies).toEqual([]);
     expect(trimmed.training).toEqual({ rules: [], challenges: [] });
-    expect(trimmed.pois).toEqual([]);
+    expect(trimmed.collectibles).toEqual([]);
+  });
+
+  it("withoutHidden keeps the visible POIs and removes the hidden ones, renaming a later lost_at_mission", () => {
+    // At m3: p1, sh1, lm1 (m1), ac1 (m2, lost at m4) and sf1 (m3) show; p2, sh2,
+    // sv1 (m5), vp1 (m6) and ee1 (m7) are hidden.
+    const trimmed = withoutHidden(fixture, "m3");
+    expect(trimmed.pois.map((p) => p.id)).toEqual([
+      "p1",
+      "sh1",
+      "sf1",
+      "ac1",
+      "lm1",
+    ]);
+    // Everything else of a visible POI is kept, its description included.
+    expect(trimmed.pois.find((p) => p.id === "lm1")).toEqual(
+      fixture.pois.find((p) => p.id === "lm1"),
+    );
+    // m4 is a later mission at m3, so its slug is renamed; no real slug is left.
+    expect(trimmed.pois.find((p) => p.id === "ac1")?.lost_at_mission).toBe(
+      "mission-4",
+    );
+    expect(JSON.stringify(trimmed.pois)).not.toContain('"m4"');
+    // Once the closing mission is reached it keeps its own slug.
+    expect(
+      withoutHidden(fixture, "m4").pois.find((p) => p.id === "ac1")
+        ?.lost_at_mission,
+    ).toBe("m4");
+    // A POI whose own gate is reached but whose area is not stays out.
+    const early = structuredClone(fixture);
+    early.pois.find((p) => p.id === "lm1")!.area = "r2";
+    expect(withoutHidden(early, "m3").pois.map((p) => p.id)).not.toContain(
+      "lm1",
+    );
   });
 
   it("probes every hidden POI's name, description and id, and no visible POI's", () => {
@@ -347,6 +594,74 @@ describe("search is no oracle (ADR 0015)", () => {
     }
     expect(queries).not.toContain("Place lm1");
     expect(queries).not.toContain("A quiet corner worth a look.");
+    // A POI hidden only by its area is probed too, and banned on a page.
+    const inLaterArea = structuredClone(fixture);
+    inLaterArea.pois.find((p) => p.id === "lm1")!.area = "r2";
+    expect(leakQueries(inLaterArea, "m3")).toContain("Place lm1");
+    expect(bannedAt(inLaterArea, "m3")).toContainEqual(["poi", "Place lm1"]);
+  });
+
+  it("withoutHidden keeps the aliases of what it keeps and drops those of what it removes", () => {
+    // At m3: item a, optional o1 and POI lm1 show; items d (m5) and e (m7),
+    // optional o4 (opens m5) and POIs p2 (m5) and ee1 (m7) are hidden.
+    const trimmed = withoutHidden(fixture, "m3");
+    expect(trimmed.items.find((i) => i.id === "a")?.aliases).toEqual([
+      "Two Wheeler",
+    ]);
+    expect(
+      trimmed.optionalMissions.find((o) => o.slug === "o1")?.aliases,
+    ).toEqual(["Vows Party"]);
+    expect(trimmed.pois.find((p) => p.id === "lm1")?.aliases).toEqual([
+      "Quiet Spot",
+    ]);
+    const text = JSON.stringify(trimmed);
+    for (const hidden of [
+      "Moonlit Dig",
+      "Dental Plan",
+      "Midnight Dip",
+      "Sweat Cave",
+      "Secret Tune Spot",
+    ]) {
+      expect(text).not.toContain(hidden);
+    }
+  });
+
+  it("probes every hidden alias of an item, optional mission, area and POI, and no visible one", () => {
+    const queries = leakQueries(fixture, "m3");
+    for (const probe of [
+      "Moonlit Dig",
+      "Dental Plan",
+      "Midnight Dip",
+      "Sweat Cave",
+      "Secret Tune Spot",
+      "Crimson Bay",
+    ]) {
+      expect(queries).toContain(probe);
+    }
+    for (const visible of ["Two Wheeler", "Vows Party", "Quiet Spot"]) {
+      expect(queries).not.toContain(visible);
+    }
+  });
+
+  it("bans every hidden alias on a page, and no visible one", () => {
+    const banned = bannedAt(fixture, "m3");
+    expect(banned).toEqual(
+      expect.arrayContaining([
+        ["item", "Moonlit Dig"],
+        ["item", "Dental Plan"],
+        ["optional", "Midnight Dip"],
+        ["poi", "Sweat Cave"],
+        ["poi", "Secret Tune Spot"],
+        ["area", "Crimson Bay"],
+      ]),
+    );
+    const texts = banned.map(([, t]) => t);
+    for (const visible of ["Two Wheeler", "Vows Party", "Quiet Spot"]) {
+      expect(texts).not.toContain(visible);
+    }
+    // Reached, an alias drops out of the bans.
+    expect(bannedAt(fixture, "m5")).not.toContainEqual(["item", "Moonlit Dig"]);
+    expect(bannedAt(fixture, "m5")).toContainEqual(["item", "Dental Plan"]);
   });
 
   it("empties romance and the criminal profile in the reference, which search never reads", () => {
@@ -473,8 +788,15 @@ describe("search is no oracle (ADR 0015)", () => {
   ])(
     "on %s, full data equals data with every hidden thing removed",
     (_n, data) => {
-      for (const checked of [mixedChecked(data), none]) {
-        expect(leaks(data, checked)).toEqual([]);
+      // Ticks and found marks that also hold hidden ids, and none at all,
+      // in both spoiler modes.
+      for (const [checked, found] of [
+        [mixedChecked(data), mixedFound(data)],
+        [none, none],
+      ]) {
+        for (const mode of ["safe", "open"] as const) {
+          expect(leaks(data, checked, found, mode)).toEqual([]);
+        }
       }
     },
     // Sweeps every mission of the real data twice; about 5 s on CI, more

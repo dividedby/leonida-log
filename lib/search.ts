@@ -1,21 +1,34 @@
 import { groupRows, isGone, rowView, type ChecklistRowView } from "./checklist";
-import type {
-  Area,
-  Category,
-  CuratedData,
-  Item,
-  OptionalMission,
+import {
+  PLACES_KIND_ORDER,
+  type Area,
+  type Category,
+  type CuratedData,
+  type Item,
+  type OptionalMission,
+  type Poi,
 } from "./curated";
-import { closesIn, isAreaVisible, isTickable, isVisible } from "./gates";
+import type { SpoilerMode } from "./db/schema";
+import {
+  closesIn,
+  isAreaVisible,
+  isPoiVisible,
+  isTickable,
+  isVisible,
+} from "./gates";
 import { itemRowData, optionalRowData, type ChecklistRowData } from "./home";
 import { linkTo, mapSections } from "./map";
+import { normalize } from "./normalize";
+import { searchPlaceRow, type PlaceRowView } from "./places";
 
 /**
- * Search view model (ADR 0015). It reads only what a player may already see:
- * visible items (ticked ones too), opened optional missions (the `isTickable`
- * set) and reached areas. A hidden entry is never matched, counted or named,
- * so a query for hidden text gives what a query for nonsense gives. The
- * property test in search.test.ts enforces it for every mission.
+ * Search view model (ADR 0015, ADR 0020). It reads only what a player may
+ * already see: visible items (ticked ones too), opened optional missions (the
+ * `isTickable` set), visible POIs (closed ones too) and reached areas, with the
+ * aliases of each. An alias is read only with its entry, never for a hidden
+ * one. A hidden entry is never matched, counted or named, so a query for hidden
+ * text gives what a query for nonsense gives. The property test in
+ * search.test.ts enforces it for every mission.
  */
 
 export const MAX_QUERY_LENGTH = 100;
@@ -41,26 +54,14 @@ export interface SearchGroup {
 export interface SearchView {
   /** The query as typed, cut at 100 characters. */
   query: string;
-  /** Visible matches: areas and rows together. */
+  /** Visible matches: areas, places and rows together. */
   count: number;
   /** In areas.yaml order. */
   areas: SearchArea[];
+  /** The Places screen's rows: by kind in `PLACES_KIND_ORDER`, then file order. */
+  pois: PlaceRowView[];
   /** Categories in the checklist's order, optional missions last. */
   groups: SearchGroup[];
-}
-
-/**
- * Lowercase, accents removed, apostrophes dropped ("Dunk's" is "dunks", as
- * written) and every other run of non-letters and non-digits one space.
- */
-function normalize(text: string): string {
-  return text
-    .normalize("NFD")
-    .replace(/\p{M}+/gu, "")
-    .toLowerCase()
-    .replace(/['’]/g, "")
-    .replace(/[^\p{L}\p{N}]+/gu, " ")
-    .trim();
 }
 
 /** The first 100 characters of the query, cut before it is normalised. */
@@ -99,25 +100,60 @@ function textOf<T extends object>(
   };
 }
 
-const itemText = textOf((i: Item) => [i.title, i.how_to, i.location]);
-const optionalText = textOf((o: OptionalMission) => [o.title]);
+const itemText = textOf((i: Item) => [
+  i.title,
+  ...(i.aliases ?? []),
+  i.how_to,
+  i.location,
+]);
+const optionalText = textOf((o: OptionalMission) => [
+  o.title,
+  ...(o.aliases ?? []),
+]);
+const poiText = textOf((p: Poi) => [
+  p.name,
+  ...(p.aliases ?? []),
+  p.description,
+]);
 const areaText = textOf((a: Area) => [a.name, ...(a.aliases ?? [])]);
 
 const matches = (text: string, words: string[]) =>
   words.every((w) => text.includes(w));
 
+/**
+ * `found` is the stored found marks (the repository's poiVisits(), any ids) and
+ * `spoilerMode` decides whether an unfound easter egg's row keeps its spoiler
+ * bar, as on Places. Only a visible POI reads either.
+ */
 export function searchView(
   data: CuratedData,
   current: string,
   checkedIds: Set<string>,
   q: string,
+  found: ReadonlySet<string> = new Set(),
+  spoilerMode: SpoilerMode = "safe",
 ): SearchView {
   const query = capQuery(q);
   const words = normalizeQuery(q);
-  if (words.length === 0) return { query, count: 0, areas: [], groups: [] };
+  if (words.length === 0) {
+    return { query, count: 0, areas: [], pois: [], groups: [] };
+  }
 
   const areas = data.areas.filter(
     (a) => isAreaVisible(data, a, current) && matches(areaText(a), words),
+  );
+
+  // A closed POI is listed, as on Places. An unfound easter egg is matched and
+  // keeps its spoiler bar (ADR 0020).
+  const pois = PLACES_KIND_ORDER.flatMap((kind) =>
+    data.pois
+      .filter(
+        (p) =>
+          p.kind === kind &&
+          isPoiVisible(data, p, current) &&
+          matches(poiText(p), words),
+      )
+      .map((p) => searchPlaceRow(data, current, p, found, spoilerMode)),
   );
 
   const rows: ChecklistRowData[] = [
@@ -155,8 +191,9 @@ export function searchView(
 
   return {
     query,
-    count: areaResults.length + rows.length,
+    count: areaResults.length + pois.length + rows.length,
     areas: areaResults,
+    pois,
     groups,
   };
 }

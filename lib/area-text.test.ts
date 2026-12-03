@@ -218,3 +218,60 @@ describe("areaTextLeaks for a district under a county", () => {
     ).toEqual([]);
   });
 });
+
+describe("areaTextLeaks on aliases (ADR 0020)", () => {
+  // An alias is shown at its entry's gate: an item's and a POI's at their
+  // visible_after_mission, an optional mission's at its anchor.
+  it.each([
+    {
+      name: "an item alias naming an area before it is visible",
+      edit: (r: FixtureRaw) =>
+        (r.itemFiles.m3.items[0].aliases = ["Trip to District One"]),
+      leak: "item a names District One",
+    },
+    {
+      name: "an item alias naming an area's own alias",
+      edit: (r: FixtureRaw) => {
+        r.areas.areas[1].aliases = ["Twoland"];
+        r.itemFiles.m3.items[1].aliases = ["Out in twoland"];
+      },
+      leak: "item b names Region Two",
+    },
+    {
+      name: "an optional mission alias before its anchor",
+      edit: (r: FixtureRaw) =>
+        (r.missions.missions[8].aliases = ["Near Region Two"]),
+      leak: "optional o1 names Region Two",
+    },
+    {
+      name: "a POI alias before the POI is visible",
+      edit: (r: FixtureRaw) => (r.pois.pois[0].aliases = ["Gym in Region Two"]),
+      leak: "poi p1 names Region Two",
+    },
+  ])("flags $name", ({ edit, leak }) => {
+    const raw = fixtureRaw();
+    edit(raw);
+    expect(areaTextLeaks(parseCurated(raw))).toContain(leak);
+  });
+
+  it.each([
+    {
+      name: "an item alias once the area is visible",
+      edit: (r: FixtureRaw) =>
+        (r.itemFiles.m7.items[0].aliases = ["Head to Region Two"]),
+    },
+    {
+      name: "an optional alias at the area's mission",
+      edit: (r: FixtureRaw) =>
+        (r.missions.missions[11].aliases = ["Near Region Two"]),
+    },
+    {
+      name: "a POI alias once the area is visible",
+      edit: (r: FixtureRaw) => (r.pois.pois[1].aliases = ["Gym in Region Two"]),
+    },
+  ])("allows $name", ({ edit }) => {
+    const raw = fixtureRaw();
+    edit(raw);
+    expect(areaTextLeaks(parseCurated(raw))).toEqual([]);
+  });
+});

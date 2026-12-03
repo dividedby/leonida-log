@@ -1,7 +1,17 @@
 import { describe, expect, it } from "vitest";
 import { parseCurated } from "./curated";
 import { fixtureRaw, type FixtureRaw } from "./test-fixtures/curated";
-import { itemTitleLeaks } from "./item-text";
+import {
+  itemChapterNameLeaks,
+  itemMissionTitleLeaks,
+  itemTrophyNameLeaks,
+  itemOptionalNameLeaks,
+  itemTitleLeaks,
+  optionalChapterNameLeaks,
+  optionalMissionOptionalNameLeaks,
+  optionalMissionTitleLeaks,
+  optionalTrophyNameLeaks,
+} from "./item-text";
 
 // Items: a (visible m1, order 1), b (m2), c (m3), d (m5), e (m7). Titles are
 // "Item a" ... "Item e". o1 opens at order 1, o3 at 2, o4 at 5.
@@ -154,5 +164,322 @@ describe("itemTitleLeaks", () => {
     const raw = fixtureRaw();
     edit(raw);
     expect(itemTitleLeaks(parseCurated(raw))).toEqual([]);
+  });
+});
+
+describe("itemTitleLeaks on aliases (ADR 0020)", () => {
+  it.each([
+    {
+      name: "an item alias naming a hidden item",
+      edit: (r: FixtureRaw) =>
+        (r.itemFiles.m3.items[0].aliases = ["Like Item e"]),
+      leak: "item a names item e",
+    },
+    {
+      name: "an optional mission alias naming a hidden item",
+      edit: (r: FixtureRaw) =>
+        (r.missions.missions[8].aliases = ["Before Item d"]),
+      leak: "optional o1 names item d",
+    },
+    {
+      name: "a POI alias naming a hidden item",
+      edit: (r: FixtureRaw) => (r.pois.pois[0].aliases = ["Item e spot"]),
+      leak: "poi p1 names item e",
+    },
+  ])("flags $name", ({ edit, leak }) => {
+    const raw = fixtureRaw();
+    edit(raw);
+    expect(itemTitleLeaks(parseCurated(raw))).toContain(leak);
+  });
+
+  it.each([
+    {
+      name: "an item alias naming an item visible by then",
+      edit: (r: FixtureRaw) =>
+        (r.itemFiles.m7.items[0].aliases = ["Like Item b"]),
+    },
+    {
+      name: "a POI alias naming an item visible by then",
+      edit: (r: FixtureRaw) => (r.pois.pois[1].aliases = ["Item d spot"]),
+    },
+  ])("allows $name", ({ edit }) => {
+    const raw = fixtureRaw();
+    edit(raw);
+    expect(itemTitleLeaks(parseCurated(raw))).toEqual([]);
+  });
+});
+
+// Main missions are "Mission m1" ... "Mission m8". Item a is visible at m1 with
+// gate m3, d at m5 with gate m7; o1 opens at m1 and closes at m3, o4 opens at m5.
+describe("itemMissionTitleLeaks", () => {
+  it("is empty for the fixture", () => {
+    expect(itemMissionTitleLeaks(parseCurated(fixtureRaw()))).toEqual([]);
+  });
+
+  it.each([
+    {
+      name: "how_to",
+      edit: (r: FixtureRaw) =>
+        (r.itemFiles.m3.items[0].how_to = "Do it after Mission m5."),
+      leak: "a names Mission m5",
+    },
+    {
+      name: "an alias",
+      edit: (r: FixtureRaw) =>
+        (r.itemFiles.m3.items[0].aliases = ["Mission m5 bike"]),
+      leak: "a names Mission m5",
+    },
+  ])("flags a later mission in $name", ({ edit, leak }) => {
+    const raw = fixtureRaw();
+    edit(raw);
+    expect(itemMissionTitleLeaks(parseCurated(raw))).toContain(leak);
+  });
+
+  it.each([
+    {
+      name: "its own gate, in an alias",
+      edit: (r: FixtureRaw) =>
+        (r.itemFiles.m3.items[0].aliases = ["Before Mission m3"]),
+    },
+    {
+      name: "a mission it can already see, in an alias",
+      edit: (r: FixtureRaw) =>
+        (r.itemFiles.m7.items[0].aliases = ["After Mission m4"]),
+    },
+  ])("allows $name", ({ edit }) => {
+    const raw = fixtureRaw();
+    edit(raw);
+    expect(itemMissionTitleLeaks(parseCurated(raw))).toEqual([]);
+  });
+
+  it("flags the extra titles it is given", () => {
+    const raw = fixtureRaw();
+    raw.itemFiles.m3.items[0].aliases = ["Honest Abe"];
+    const data = parseCurated(raw);
+    expect(itemMissionTitleLeaks(data)).toEqual([]);
+    expect(itemMissionTitleLeaks(data, ["Honest Abe"])).toEqual([
+      "a names Honest Abe",
+    ]);
+  });
+});
+
+describe("itemOptionalNameLeaks", () => {
+  it("is empty for the fixture", () => {
+    expect(itemOptionalNameLeaks(parseCurated(fixtureRaw()))).toEqual([]);
+  });
+
+  it.each([
+    {
+      name: "how_to",
+      edit: (r: FixtureRaw) =>
+        (r.itemFiles.m3.items[0].how_to = "Start Optional o4 first."),
+    },
+    {
+      name: "an alias",
+      edit: (r: FixtureRaw) =>
+        (r.itemFiles.m3.items[0].aliases = ["Optional o4 bike"]),
+    },
+  ])("flags an optional mission that opens later, in $name", ({ edit }) => {
+    const raw = fixtureRaw();
+    edit(raw);
+    expect(itemOptionalNameLeaks(parseCurated(raw))).toEqual([
+      "a names Optional o4",
+    ]);
+  });
+
+  it("allows an optional mission already open, in an alias", () => {
+    const raw = fixtureRaw();
+    raw.itemFiles.m7.items[0].aliases = ["Optional o4 bike"];
+    expect(itemOptionalNameLeaks(parseCurated(raw))).toEqual([]);
+  });
+});
+
+describe("optionalMissionTitleLeaks", () => {
+  it("is empty for the fixture", () => {
+    expect(optionalMissionTitleLeaks(parseCurated(fixtureRaw()))).toEqual([]);
+  });
+
+  it.each([
+    {
+      name: "note",
+      edit: (r: FixtureRaw) =>
+        (r.missions.missions[8].note = "See Mission m5."),
+    },
+    {
+      name: "alias",
+      edit: (r: FixtureRaw) =>
+        (r.missions.missions[8].aliases = ["Mission m5 wedding"]),
+    },
+  ])("flags a main mission after the anchor, in the $name", ({ edit }) => {
+    const raw = fixtureRaw();
+    edit(raw);
+    expect(optionalMissionTitleLeaks(parseCurated(raw))).toEqual([
+      "o1 names Mission m5",
+    ]);
+  });
+
+  it.each([
+    {
+      name: "the gate it closes at, in an alias",
+      edit: (r: FixtureRaw) =>
+        (r.missions.missions[8].aliases = ["Before Mission m3"]),
+    },
+    {
+      name: "a mission at or before its anchor, in an alias",
+      edit: (r: FixtureRaw) =>
+        (r.missions.missions[11].aliases = ["After Mission m5"]),
+    },
+  ])("allows $name", ({ edit }) => {
+    const raw = fixtureRaw();
+    edit(raw);
+    expect(optionalMissionTitleLeaks(parseCurated(raw))).toEqual([]);
+  });
+});
+
+// Chapters "First Chapter" (m1) and "Second Chapter" (m5); trophies "Trophy tr1"
+// (m1), "Trophy tr2" (m3), "Second Chapter" (m5, tr3) and "Trophy tr4" (m7).
+// Items: a m1, b m2, c m3, d m5. Optionals: o1 opens m1, o4 opens m5.
+describe.each([
+  {
+    rule: "chapter",
+    leaks: { item: itemChapterNameLeaks, optional: optionalChapterNameLeaks },
+    hidden: "Second Chapter",
+    shown: "First Chapter",
+    named: "chapter second-chapter",
+    // d and o4 show at m5, where the second chapter starts.
+    reached: "Second Chapter",
+  },
+  {
+    rule: "trophy",
+    leaks: { item: itemTrophyNameLeaks, optional: optionalTrophyNameLeaks },
+    hidden: "Trophy tr4",
+    shown: "Trophy tr2",
+    named: "trophy tr4",
+    reached: "Trophy tr2",
+  },
+])("$rule names in item and optional mission text", (c) => {
+  it("is empty for the fixture", () => {
+    const data = parseCurated(fixtureRaw());
+    expect(c.leaks.item(data)).toEqual([]);
+    expect(c.leaks.optional(data)).toEqual([]);
+  });
+
+  it.each([
+    {
+      name: "item how_to",
+      edit: (r: FixtureRaw) =>
+        (r.itemFiles.m3.items[0].how_to = `Before ${c.hidden}.`),
+      who: "item",
+      leak: `item a names ${c.named}`,
+    },
+    {
+      name: "item location",
+      edit: (r: FixtureRaw) =>
+        (r.itemFiles.m3.items[1].location = `Past ${c.hidden.toUpperCase()}`),
+      who: "item",
+      leak: `item b names ${c.named}`,
+    },
+    {
+      name: "item alias",
+      edit: (r: FixtureRaw) =>
+        (r.itemFiles.m3.items[0].aliases = [`The ${c.hidden} bike`]),
+      who: "item",
+      leak: `item a names ${c.named}`,
+    },
+    {
+      name: "optional mission note",
+      edit: (r: FixtureRaw) =>
+        (r.missions.missions[8].note = `See ${c.hidden}.`),
+      who: "optional",
+      leak: `optional o1 names ${c.named}`,
+    },
+    {
+      name: "optional mission alias",
+      edit: (r: FixtureRaw) =>
+        (r.missions.missions[8].aliases = [`${c.hidden} party`]),
+      who: "optional",
+      leak: `optional o1 names ${c.named}`,
+    },
+  ])("flags a hidden name in an $name", ({ edit, who, leak }) => {
+    const raw = fixtureRaw();
+    edit(raw);
+    const data = parseCurated(raw);
+    expect(c.leaks[who as "item" | "optional"](data)).toContain(leak);
+  });
+
+  it.each([
+    {
+      name: "an item alias at the gate that reveals it",
+      edit: (r: FixtureRaw) =>
+        (r.itemFiles.m7.items[0].aliases = [`${c.reached} bike`]),
+      who: "item",
+    },
+    {
+      name: "an optional alias at the gate that reveals it",
+      edit: (r: FixtureRaw) =>
+        (r.missions.missions[11].aliases = [`${c.reached} party`]),
+      who: "optional",
+    },
+    {
+      name: "an item alias naming one already shown",
+      edit: (r: FixtureRaw) =>
+        (r.itemFiles.m3.items[2].aliases = [`The ${c.shown} bike`]),
+      who: "item",
+    },
+    {
+      name: "a name only inside a longer word",
+      edit: (r: FixtureRaw) =>
+        (r.itemFiles.m3.items[0].aliases = [`${c.hidden}s bike`]),
+      who: "item",
+    },
+  ])("allows $name", ({ edit, who }) => {
+    const raw = fixtureRaw();
+    edit(raw);
+    expect(c.leaks[who as "item" | "optional"](parseCurated(raw))).toEqual([]);
+  });
+});
+
+// Optionals: o1 and o2 open at m1, o3 at m2, o4 at m5.
+describe("optionalMissionOptionalNameLeaks", () => {
+  it("is empty for the fixture", () => {
+    expect(
+      optionalMissionOptionalNameLeaks(parseCurated(fixtureRaw())),
+    ).toEqual([]);
+  });
+
+  it.each([
+    {
+      name: "note",
+      edit: (r: FixtureRaw) =>
+        (r.missions.missions[8].note = "Then start Optional o4."),
+    },
+    {
+      name: "alias",
+      edit: (r: FixtureRaw) =>
+        (r.missions.missions[8].aliases = ["Optional o4 wedding"]),
+    },
+  ])("flags an optional mission that opens later, in the $name", ({ edit }) => {
+    const raw = fixtureRaw();
+    edit(raw);
+    expect(optionalMissionOptionalNameLeaks(parseCurated(raw))).toEqual([
+      "o1 names Optional o4",
+    ]);
+  });
+
+  it.each([
+    {
+      name: "an alias at the gate that opens it",
+      edit: (r: FixtureRaw) =>
+        (r.missions.missions[11].aliases = ["Optional o3 swim"]),
+    },
+    {
+      name: "an alias naming one that opens at the same time",
+      edit: (r: FixtureRaw) =>
+        (r.missions.missions[8].aliases = ["Optional o2 wedding"]),
+    },
+  ])("allows $name", ({ edit }) => {
+    const raw = fixtureRaw();
+    edit(raw);
+    expect(optionalMissionOptionalNameLeaks(parseCurated(raw))).toEqual([]);
   });
 });

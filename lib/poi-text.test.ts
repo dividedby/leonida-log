@@ -2,6 +2,8 @@ import { describe, expect, it } from "vitest";
 import { parseCurated } from "./curated";
 import {
   itemPoiNameLeaks,
+  optionalPoiNameLeaks,
+  poiAliasPoiNameLeaks,
   poiChapterNameLeaks,
   poiMissionTitleLeaks,
   poiTrophyNameLeaks,
@@ -192,5 +194,154 @@ describe("itemPoiNameLeaks", () => {
     const raw = fixtureRaw();
     edit(raw);
     expect(itemPoiNameLeaks(parseCurated(raw))).toEqual([]);
+  });
+});
+
+describe("POI aliases in the text rules (ADR 0020)", () => {
+  // An alias is shown at the POI's gate, so it follows every rule the name does.
+  it.each([
+    {
+      name: "a later mission",
+      rule: poiMissionTitleLeaks,
+      edit: (r: FixtureRaw) => (r.pois.pois[0].aliases = ["Gym, Mission m5"]),
+      leak: "poi p1 names mission m5",
+    },
+    {
+      name: "a later optional mission",
+      rule: poiMissionTitleLeaks,
+      edit: (r: FixtureRaw) => (r.pois.pois[2].aliases = ["Near Optional o4"]),
+      leak: "poi sh1 names optional o4",
+    },
+    {
+      name: "a chapter before it starts",
+      rule: poiChapterNameLeaks,
+      edit: (r: FixtureRaw) =>
+        (r.pois.pois[0].aliases = ["Second Chapter gym"]),
+      leak: "poi p1 names chapter second-chapter",
+    },
+    {
+      name: "a hidden trophy",
+      rule: poiTrophyNameLeaks,
+      edit: (r: FixtureRaw) => (r.pois.pois[0].aliases = ["Trophy tr2 gym"]),
+      leak: "poi p1 names trophy tr2",
+    },
+  ])("flags an alias naming $name", ({ rule, edit, leak }) => {
+    const raw = fixtureRaw();
+    edit(raw);
+    expect(rule(parseCurated(raw))).toContain(leak);
+  });
+
+  it.each([
+    {
+      name: "the mission the POI unlocks after",
+      rule: poiMissionTitleLeaks,
+      edit: (r: FixtureRaw) => (r.pois.pois[1].aliases = ["Gym, Mission m5"]),
+    },
+    {
+      name: "a chapter that has started",
+      rule: poiChapterNameLeaks,
+      edit: (r: FixtureRaw) =>
+        (r.pois.pois[1].aliases = ["Second Chapter gym"]),
+    },
+    {
+      name: "a trophy already visible",
+      rule: poiTrophyNameLeaks,
+      edit: (r: FixtureRaw) => (r.pois.pois[1].aliases = ["Trophy tr2 gym"]),
+    },
+  ])("allows an alias naming $name", ({ rule, edit }) => {
+    const raw = fixtureRaw();
+    edit(raw);
+    expect(rule(parseCurated(raw))).toEqual([]);
+  });
+
+  it("flags an item alias naming a POI hidden at the item's gate, and allows one visible by then", () => {
+    const raw = fixtureRaw();
+    raw.itemFiles.m3.items[0].aliases = ["Buy it at Place sh2"];
+    raw.itemFiles.m7.items[0].aliases = ["Next to Place sh2"];
+    expect(itemPoiNameLeaks(parseCurated(raw))).toEqual([
+      "item a names poi sh2",
+    ]);
+  });
+});
+
+// Optionals: o1 opens at m1, o3 at m2, o4 at m5. Hidden POIs at m1: p2, sh2 (m5).
+describe("optionalPoiNameLeaks", () => {
+  it("is empty for the fixture", () => {
+    expect(optionalPoiNameLeaks(parseCurated(fixtureRaw()))).toEqual([]);
+  });
+
+  it.each([
+    {
+      name: "title",
+      edit: (r: FixtureRaw) =>
+        (r.missions.missions[8].title = "Run to Place sh2"),
+    },
+    {
+      name: "note",
+      edit: (r: FixtureRaw) =>
+        (r.missions.missions[8].note = "Ends at place SH2."),
+    },
+    {
+      name: "alias",
+      edit: (r: FixtureRaw) =>
+        (r.missions.missions[8].aliases = ["The Place sh2 job"]),
+    },
+  ])("flags a POI hidden at the anchor, in the $name", ({ edit }) => {
+    const raw = fixtureRaw();
+    edit(raw);
+    expect(optionalPoiNameLeaks(parseCurated(raw))).toEqual([
+      "optional o1 names poi sh2",
+    ]);
+  });
+
+  it.each([
+    {
+      name: "a POI visible by the anchor, in an alias",
+      edit: (r: FixtureRaw) =>
+        (r.missions.missions[11].aliases = ["Place sh2 job"]),
+    },
+    {
+      name: "a POI name only inside a longer word",
+      edit: (r: FixtureRaw) =>
+        (r.missions.missions[8].aliases = ["Place sh2x job"]),
+    },
+  ])("allows $name", ({ edit }) => {
+    const raw = fixtureRaw();
+    edit(raw);
+    expect(optionalPoiNameLeaks(parseCurated(raw))).toEqual([]);
+  });
+});
+
+describe("poiAliasPoiNameLeaks", () => {
+  it("is empty for the fixture", () => {
+    expect(poiAliasPoiNameLeaks(parseCurated(fixtureRaw()))).toEqual([]);
+  });
+
+  it("flags a POI alias naming a POI hidden at its gate", () => {
+    const raw = fixtureRaw();
+    raw.pois.pois[0].aliases = ["Next to Place sh2"];
+    expect(poiAliasPoiNameLeaks(parseCurated(raw))).toEqual([
+      "poi p1 names poi sh2",
+    ]);
+  });
+
+  it.each([
+    {
+      name: "a POI visible by then",
+      edit: (r: FixtureRaw) => (r.pois.pois[1].aliases = ["Next to Place sh2"]),
+    },
+    {
+      name: "its own name",
+      edit: (r: FixtureRaw) =>
+        (r.pois.pois[0].aliases = ["Not Place p1, but close"]),
+    },
+    {
+      name: "a name only inside a longer word",
+      edit: (r: FixtureRaw) => (r.pois.pois[0].aliases = ["Place sh2x"]),
+    },
+  ])("allows an alias naming $name", ({ edit }) => {
+    const raw = fixtureRaw();
+    edit(raw);
+    expect(poiAliasPoiNameLeaks(parseCurated(raw))).toEqual([]);
   });
 });

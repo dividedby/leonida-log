@@ -1,4 +1,5 @@
 import { z } from "zod";
+import { normalize } from "./normalize";
 
 /**
  * Curated data schemas and cross-file validation. Pure: no I/O, safe to import
@@ -104,6 +105,9 @@ type RawArea = z.infer<typeof areaSchema>;
 
 const areasFileSchema = z.strictObject({ areas: z.array(areaSchema) });
 
+/** One or more other names; parseCurated checks each against its entry (ADR 0020). */
+const aliasList = z.array(text).min(1);
+
 const itemSchema = z.strictObject({
   id: slug,
   title: text,
@@ -115,6 +119,8 @@ const itemSchema = z.strictObject({
   evidence: evidenceSchema.optional(),
   how_to: text,
   location: text.optional(),
+  /** Other names for the item, found by search and shown on its detail page (ADR 0020). */
+  aliases: aliasList.optional(),
   area: slug.optional(),
   /** A POI id (ADR 0018); the item takes its area from it, so `area` must be unset. */
   poi: slug.optional(),
@@ -206,6 +212,8 @@ const poiSchema = z.strictObject({
   lost_at_mission: slug.optional(),
   /** One line in the app's own words; the blurred text on an easter egg. */
   description: text.optional(),
+  /** Other names for the place, found by search and never shown (ADR 0020). */
+  aliases: aliasList.optional(),
   /** Required on `training` (parseCurated checks it). */
   stats: z.array(z.enum(STATS)).optional(),
   /** Required on `training`, optional on any other kind. */
@@ -417,6 +425,7 @@ const OPTIONAL_ONLY_FIELDS = [
   "note",
   "area",
   "romance",
+  "aliases",
 ] as const;
 /** Of those, the ones a non-main mission must set. */
 const OPTIONAL_REQUIRED_FIELDS = [
@@ -437,6 +446,8 @@ const missionSchema = z
     closes_at: slug.optional(),
     sources: z.array(sourceSchema).min(1).optional(),
     note: text.optional(),
+    /** Other names, found by search and shown on the detail page; optional missions only (ADR 0020). */
+    aliases: aliasList.optional(),
     area: slug.optional(),
     /** Moves the relationship meter (ADR 0019); optional missions only. */
     romance: z.literal(true).optional(),
@@ -560,6 +571,8 @@ export interface OptionalMission {
   chapter: string;
   character: Character;
   note?: string;
+  /** Other names for it (ADR 0020). */
+  aliases?: string[];
   /** Slug of the area it starts in; unset means Anywhere. */
   area?: string;
   /** Moves the relationship meter (ADR 0019). */
@@ -709,16 +722,44 @@ export interface PoiText {
 
 /**
  * The renderable text of every POI, for the text rules: its name, description
- * and fee, no earlier than its own visible_after_mission (its area shows no
+ * and fee, and each alias as a text of its own (ADR 0020: search matches it, so
+ * the rules read it at the POI's gate; apart, so a phrase never spans two
+ * aliases), no earlier than its own visible_after_mission (its area shows no
  * later, which parseCurated checks). Source titles and evidence are never
  * rendered.
  */
 export function poiTexts(pois: Poi[]): PoiText[] {
-  return pois.map((p) => ({
-    where: `poi ${p.id}`,
-    text: `${p.name} ${p.description ?? ""} ${p.fee ?? ""}`,
-    visibleAfter: p.visible_after_mission,
-  }));
+  return pois.flatMap((p) =>
+    [
+      `${p.name} ${p.description ?? ""} ${p.fee ?? ""}`,
+      ...(p.aliases ?? []),
+    ].map((text) => ({
+      where: `poi ${p.id}`,
+      text,
+      visibleAfter: p.visible_after_mission,
+    })),
+  );
+}
+
+/**
+ * The texts of an item the text rules read, each on its own: its title, how_to
+ * and location together, then each alias (ADR 0020), all shown at the item's
+ * visible_after_mission.
+ */
+export function itemTexts(item: Item): string[] {
+  return [
+    `${item.title} ${item.how_to} ${item.location ?? ""}`,
+    ...(item.aliases ?? []),
+  ];
+}
+
+/**
+ * The texts of an optional mission the text rules read, each on its own: its
+ * title and note together, then each alias (ADR 0020), all shown from the
+ * mission's `opens_after` anchor.
+ */
+export function optionalTexts(o: OptionalMission): string[] {
+  return [`${o.title} ${o.note ?? ""}`, ...(o.aliases ?? [])];
 }
 
 /** One piece of Romance or Criminal profile text the app can render, and the mission it can first show at. */
@@ -835,6 +876,33 @@ export function trophyCountIssues(trophies: Trophy[]): string[] {
 
 function duplicates(values: string[]): string[] {
   return [...new Set(values.filter((v, i) => values.indexOf(v) !== i))];
+}
+
+/**
+ * The alias rules of an item, optional mission or POI (ADR 0020): each alias
+ * has a letter or digit after search's normalisation, is unique within the
+ * entry and is not the entry's own title or name. The same alias on two
+ * entries is allowed.
+ */
+function aliasIssues(
+  where: string,
+  own: { kind: "title" | "name"; text: string },
+  aliases: readonly string[] | undefined,
+): string[] {
+  const issues: string[] = [];
+  const seen = new Set<string>();
+  for (const alias of aliases ?? []) {
+    const key = normalize(alias);
+    if (key === "") {
+      issues.push(`${where} has alias "${alias}" with no letters or digits`);
+    } else if (key === normalize(own.text)) {
+      issues.push(`${where} has alias "${alias}" equal to its own ${own.kind}`);
+    } else if (seen.has(key)) {
+      issues.push(`${where} has alias "${alias}" more than once`);
+    }
+    seen.add(key);
+  }
+  return issues;
 }
 
 /**
@@ -1205,6 +1273,9 @@ export function parseCurated(raw: CuratedRaw): CuratedData {
   >();
   for (const o of optionals) {
     const where = `missions.yaml: optional mission "${o.slug}"`;
+    issues.push(
+      ...aliasIssues(where, { kind: "title", text: o.title }, o.aliases),
+    );
     const closesAt = o.closes_at as string;
     let closesOrder: number | null = null;
     let closesValid = true;
@@ -1351,6 +1422,13 @@ export function parseCurated(raw: CuratedRaw): CuratedData {
   for (const [name, list] of itemFiles) {
     for (const item of list) {
       const where = `items/${name}.yaml: item "${item.id}"`;
+      issues.push(
+        ...aliasIssues(
+          where,
+          { kind: "title", text: item.title },
+          item.aliases,
+        ),
+      );
       if (item.before_gate !== name) {
         issues.push(
           `${where} has before_gate "${item.before_gate}"; items in this file must use "${name}"`,
@@ -1461,6 +1539,9 @@ export function parseCurated(raw: CuratedRaw): CuratedData {
   }
   for (const p of pois) {
     const where = `pois.yaml: poi "${p.id}"`;
+    issues.push(
+      ...aliasIssues(where, { kind: "name", text: p.name }, p.aliases),
+    );
     if (p.kind === "shop" && p.subtype === undefined) {
       issues.push(`${where} is a shop and needs a subtype`);
     }
@@ -1615,6 +1696,7 @@ export function parseCurated(raw: CuratedRaw): CuratedData {
         chapter: o.chapter,
         character: o.character as Character,
         ...(o.note === undefined ? {} : { note: o.note }),
+        ...(o.aliases === undefined ? {} : { aliases: o.aliases }),
         ...(o.area === undefined ? {} : { area: o.area }),
         ...(o.romance === undefined ? {} : { romance: o.romance }),
         sources: o.sources as Source[],
