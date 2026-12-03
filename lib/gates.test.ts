@@ -26,7 +26,11 @@ import {
 } from "./gates";
 import { DISCOVERY_KINDS, parseCurated } from "./curated";
 import { loadCurated } from "./curated-load";
-import { fixtureData, fixtureRaw } from "./test-fixtures/curated";
+import {
+  fixtureData,
+  fixtureRaw,
+  groupMissions,
+} from "./test-fixtures/curated";
 import { treeData } from "./test-fixtures/tree";
 
 const data = fixtureData();
@@ -497,12 +501,66 @@ describe("the current mission is always a main mission", () => {
 
 describe("missionsInChapter", () => {
   it("lists one chapter's missions in order with chapter-local numbers", () => {
-    expect(missionsInChapter(data, "second-chapter")).toEqual([
-      { slug: "m5", order: 5, number: 1, title: "Mission m5" },
-      { slug: "m6", order: 6, number: 2, title: "Mission m6" },
-      { slug: "m7", order: 7, number: 3, title: "Mission m7" },
-      { slug: "m8", order: 8, number: 4, title: "Mission m8" },
+    expect(
+      missionsInChapter(data, "second-chapter").map((m) => [
+        m.slug,
+        m.order,
+        m.number,
+        m.title,
+      ]),
+    ).toEqual([
+      ["m5", 5, 1, "Mission m5"],
+      ["m6", 6, 2, "Mission m6"],
+      ["m7", 7, 3, "Mission m7"],
+      ["m8", 8, 4, "Mission m8"],
     ]);
+  });
+
+  it("carries each description and the position in its parallel group, never the group's slug", () => {
+    const raw = fixtureRaw();
+    groupMissions(raw, "g1", ["m5", "m6"]);
+    const rows = missionsInChapter(parseCurated(raw), "second-chapter");
+    expect(rows.map((m) => [m.description, m.group])).toEqual([
+      [null, { first: true, last: false }],
+      ["A job in Region One.", { first: false, last: true }],
+      [null, null],
+      [null, null],
+    ]);
+    expect(JSON.stringify(rows)).not.toContain("g1");
+  });
+
+  it.each([
+    {
+      name: "the first, middle and last of a group",
+      groups: ["a", "a", "a", null],
+      expected: [
+        { first: true, last: false },
+        { first: false, last: false },
+        { first: false, last: true },
+        null,
+      ],
+    },
+    {
+      name: "a group that follows another",
+      groups: ["a", "a", "b", "b"],
+      expected: [
+        { first: true, last: false },
+        { first: false, last: true },
+        { first: true, last: false },
+        { first: false, last: true },
+      ],
+    },
+  ])("marks $name", ({ groups, expected }) => {
+    const grouped = {
+      ...data,
+      missions: data.missions.map((m, i) => ({
+        ...m,
+        parallelGroup: groups[i] ?? null,
+      })),
+    };
+    expect(
+      missionsInChapter(grouped, "first-chapter").map((m) => m.group),
+    ).toEqual(expected);
   });
 
   it("includes no other chapter", () => {

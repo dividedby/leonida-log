@@ -22,6 +22,7 @@ import {
 } from "./collectible-text";
 import { gateOptionals, safeToLeave } from "./gates";
 import { areaTextLeaks } from "./area-text";
+import { descriptionLeaks, descriptionNearCopies } from "./description-text";
 import {
   itemChapterNameLeaks,
   itemMissionTitleLeaks,
@@ -58,7 +59,12 @@ import {
   trophyMissionTitleLeaks,
   trophyNearCopies,
 } from "./trophy-text";
+import { MISSION_DESCRIPTION_LINES } from "./test-fixtures/mission-descriptions";
 import { TROPHY_DESCRIPTION_LINES } from "./test-fixtures/trophy-descriptions";
+
+/** Confidence wording is background only, never rendered (ADR 0008). */
+const DOUBT =
+  /\b(unconfirmed|unverified|disputed|probably|possibly|reportedly|allegedly|likely|maybe|rumou?red?|confidence|best[- ]guess|sources? differ)\b/i;
 
 // Fails on any invalid edit to data/curated.
 describe("real curated data", () => {
@@ -121,6 +127,62 @@ describe("real curated data", () => {
         !data.gates.some((g) => g.order >= (o.closesOrder as number)),
     );
     expect(unbound.map((o) => o.slug)).toEqual([]);
+  });
+
+  // ADR 0022: the parallel groups and mission descriptions.
+  describe("parallel groups and descriptions (ADR 0022)", () => {
+    const described = data.missions.filter((m) => m.description !== null);
+
+    it("groups Chapter 1's Keys odd jobs, the two after Coming Home and the two after Down to Earth", () => {
+      const groups: Record<string, string[]> = {};
+      for (const m of data.missions) {
+        if (m.parallelGroup !== null) {
+          (groups[m.parallelGroup] ??= []).push(m.slug);
+        }
+      }
+      expect(groups).toEqual({
+        "keys-odd-jobs": [
+          "gear-up",
+          "just-a-scratch",
+          "lab-fees",
+          "unwanted-attention",
+          "pipework",
+        ],
+        "after-coming-home": ["buck-me", "clean-up-after-donnie"],
+        "after-down-to-earth": ["clear-skies", "day-release"],
+      });
+    });
+
+    it("describes every Chapter 1 main mission", () => {
+      expect(
+        described
+          .filter((m) => m.chapter === "just-like-paradise")
+          .map((m) => m.slug),
+      ).toEqual(
+        data.missions
+          .filter((m) => m.chapter === "just-like-paradise")
+          .map((m) => m.slug),
+      );
+    });
+
+    it("names no mission, chapter, area, item, optional mission, POI, trophy or set a reader of the chapter's title list could not already see", () => {
+      expect(descriptionLeaks(data)).toEqual([]);
+    });
+
+    it("has no description with confidence wording", () => {
+      for (const m of described) {
+        expect(m.description, m.slug).not.toMatch(DOUBT);
+      }
+    });
+
+    it("has a description that is not a near copy of the research run's summary lines", () => {
+      expect(Object.keys(MISSION_DESCRIPTION_LINES).sort()).toEqual(
+        described.map((m) => m.slug).sort(),
+      );
+      expect(descriptionNearCopies(data, MISSION_DESCRIPTION_LINES)).toEqual(
+        [],
+      );
+    });
   });
 
   it("derives the optional rows: Shirley's pair from Pipework, the Coming Home errands only while on it, Bad Driver! before Sunset", () => {
@@ -717,10 +779,8 @@ describe("real curated data", () => {
     });
 
     it("writes each requirement in about 14 words or fewer, with no confidence wording (ADR 0008)", () => {
-      const doubt =
-        /\b(unconfirmed|unverified|disputed|probably|possibly|reportedly|allegedly|likely|maybe|rumou?red?|confidence|best[- ]guess|sources? differ)\b/i;
       for (const t of trophyTexts(trophies)) {
-        expect(t.text, t.where).not.toMatch(doubt);
+        expect(t.text, t.where).not.toMatch(DOUBT);
       }
       for (const t of trophies) {
         expect(t.requirement.split(/\s+/).length, t.id).toBeLessThanOrEqual(14);

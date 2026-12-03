@@ -6,7 +6,11 @@ import {
   trophyCountIssues,
   type Trophy,
 } from "./curated";
-import { fixtureRaw, type FixtureRaw } from "./test-fixtures/curated";
+import {
+  fixtureRaw,
+  groupMissions,
+  type FixtureRaw,
+} from "./test-fixtures/curated";
 
 describe("parseCurated", () => {
   it("derives order, chapter order and counts", () => {
@@ -557,6 +561,184 @@ describe("parseCurated", () => {
     const raw = fixtureRaw();
     raw.itemFiles.m3.items[2].lost_at_mission = "m3";
     expect(() => parseCurated(raw)).not.toThrow();
+  });
+
+  describe("parallel groups and descriptions (ADR 0022)", () => {
+    // The fixture describes m2 and m6; these tests group m5 and m6 as "g1".
+    const grouped = () => {
+      const raw = fixtureRaw();
+      groupMissions(raw, "g1", ["m5", "m6"]);
+      return raw;
+    };
+
+    it("keeps a main mission's description and group, and null elsewhere", () => {
+      const { missions } = parseCurated(grouped());
+      const pick = (slug: string) => {
+        const m = missions.find((x) => x.slug === slug);
+        return [m?.description, m?.parallelGroup];
+      };
+      expect(pick("m2")).toEqual(["An opening job.", null]);
+      expect(pick("m5")).toEqual([null, "g1"]);
+      expect(pick("m6")).toEqual(["A job in Region One.", "g1"]);
+      expect(pick("m1")).toEqual([null, null]);
+    });
+
+    const words = (n: number) => Array(n).fill("word").join(" ");
+
+    it("accepts a description of exactly 20 words", () => {
+      const raw = fixtureRaw();
+      raw.missions.missions[0].description = words(20);
+      expect(() => parseCurated(raw)).not.toThrow();
+    });
+
+    const invalid: {
+      name: string;
+      edit: (raw: FixtureRaw) => void;
+      error: string;
+    }[] = [
+      {
+        name: "a description of 21 words",
+        edit: (r) => (r.missions.missions[0].description = words(21)),
+        error: 'mission "m1" has a description of 21 words (at most 20)',
+      },
+      {
+        name: "a blank description",
+        edit: (r) => (r.missions.missions[0].description = "  "),
+        error: "missions.yaml: missions.0.description",
+      },
+      {
+        name: "a description on an optional mission",
+        edit: (r) => (r.missions.missions[8].description = "Do it."),
+        error:
+          "missions.yaml: missions.8.description: must not be set on an optional mission",
+      },
+      {
+        name: "a parallel group on an optional mission",
+        edit: (r) => (r.missions.missions[8].parallel_group = "g2"),
+        error:
+          "missions.yaml: missions.8.parallel_group: must not be set on an optional mission",
+      },
+      {
+        name: "a parallel group that is not a slug",
+        edit: (r) => (r.missions.missions[0].parallel_group = "Not A Slug"),
+        error: "missions.yaml: missions.0.parallel_group",
+      },
+      {
+        name: "a group of one mission",
+        edit: (r) => delete r.missions.missions[5].parallel_group,
+        error: 'parallel group "g1" has 1 mission; it needs at least 2',
+      },
+      {
+        name: "a group whose members are not consecutive",
+        edit: (r) => (r.missions.missions[7].parallel_group = "g1"),
+        error: 'parallel group "g1" is not consecutive',
+      },
+      {
+        name: "a group across two chapters",
+        edit: (r) => {
+          delete r.missions.missions[5].parallel_group;
+          r.missions.missions[3].parallel_group = "g1";
+        },
+        error: 'parallel group "g1" spans more than one chapter',
+      },
+      {
+        name: "a group holding a gate",
+        edit: (r) => {
+          delete r.missions.missions[4].parallel_group;
+          delete r.missions.missions[5].parallel_group;
+          r.missions.missions[6].parallel_group = "g2";
+          r.missions.missions[7].parallel_group = "g2";
+        },
+        error: 'parallel group "g2" holds gate "m7"',
+      },
+    ];
+
+    it.each(invalid)("rejects $name", ({ edit, error }) => {
+      const raw = grouped();
+      edit(raw);
+      expect(() => parseCurated(raw)).toThrow(CuratedValidationError);
+      expect(() => parseCurated(raw)).toThrow(error);
+    });
+
+    // A cutoff on the group's second member would count down on a mission the
+    // player may already have played, unless it is the mission right after the
+    // entry's own visibility (ADR 0022). Group g1 is m5 (first) and m6.
+    const cutoffs: {
+      name: string;
+      edit: (raw: FixtureRaw) => void;
+      field: string;
+    }[] = [
+      {
+        name: "an item",
+        edit: (r) => {
+          r.itemFiles.m7.items[0].visible_after_mission = "m4";
+          r.itemFiles.m7.items[0].lost_at_mission = "m6";
+        },
+        field: "lost_at_mission",
+      },
+      {
+        name: "a POI",
+        edit: (r) => (r.pois.pois[6].lost_at_mission = "m6"),
+        field: "lost_at_mission",
+      },
+      {
+        name: "the Romance stakes block",
+        edit: (r) => {
+          r.romance.stakes.visible_after_mission = "m4";
+          r.romance.stakes.lost_at_mission = "m6";
+        },
+        field: "lost_at_mission",
+      },
+      {
+        name: "an optional mission",
+        edit: (r) => (r.missions.missions[10].closes_at = "m6"),
+        field: "closes_at",
+      },
+    ];
+
+    it.each(cutoffs)(
+      "rejects a cutoff on the second member of a group: $name",
+      ({ edit, field }) => {
+        const raw = grouped();
+        edit(raw);
+        expect(() => parseCurated(raw)).toThrow(
+          `has ${field} "m6", a later mission of parallel group "g1"`,
+        );
+      },
+    );
+
+    it.each([
+      {
+        name: "an item lost at the group's first mission",
+        edit: (r: FixtureRaw) => {
+          r.itemFiles.m7.items[0].visible_after_mission = "m4";
+          r.itemFiles.m7.items[0].lost_at_mission = "m5";
+        },
+      },
+      {
+        name: "an item lost at the second member, right after its visibility",
+        edit: (r: FixtureRaw) =>
+          (r.itemFiles.m7.items[0].lost_at_mission = "m6"),
+      },
+      {
+        name: "a POI lost at the second member, right after its visibility",
+        edit: (r: FixtureRaw) => {
+          r.pois.pois[1].lost_at_mission = "m6";
+        },
+      },
+      {
+        name: "the stakes block lost at the second member, right after its visibility",
+        edit: (r: FixtureRaw) => (r.romance.stakes.lost_at_mission = "m6"),
+      },
+      {
+        name: "an optional mission closing at the second member, right after its anchor",
+        edit: (r: FixtureRaw) => (r.missions.missions[11].closes_at = "m6"),
+      },
+    ])("accepts $name", ({ edit }) => {
+      const raw = grouped();
+      edit(raw);
+      expect(() => parseCurated(raw)).not.toThrow();
+    });
   });
 
   describe("areas", () => {

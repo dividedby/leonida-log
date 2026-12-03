@@ -16,7 +16,9 @@ import {
  * the picker or the order.
  *
  * Naming rules (ADR 0002): nothing here returns a mission title, except
- * missionsInChapter (the picker's opened chapter). Callers look titles up with
+ * missionsInChapter (the picker's opened chapter, which also carries each
+ * mission's description and group position, never a group slug, ADR 0022).
+ * Callers look titles up with
  * missionTitle() and may show only
  *  - the current mission and earlier ones,
  *  - the next gate's mission (ExitSign),
@@ -206,9 +208,16 @@ export interface PickerMission {
   number: number;
   /** Shown in the picker once the user opens the chapter (ADR 0002, 2026-12-02). */
   title: string;
+  /** The confirm-card line; the picker shows it for the selected mission only (ADR 0022). */
+  description: string | null;
+  /** Where the mission sits in a run of missions playable in either order; never the group's slug (ADR 0022). */
+  group: { first: boolean; last: boolean } | null;
 }
 
-/** A chapter's missions with number and title, for the picker's opened chapter only. */
+/**
+ * A chapter's missions with number, title, description and group position, for
+ * the picker's opened chapter only.
+ */
 export function missionsInChapter(
   data: CuratedData,
   chapter: string,
@@ -216,14 +225,21 @@ export function missionsInChapter(
   if (!data.chapters.some((c) => c.slug === chapter)) {
     throw new Error(`Unknown chapter "${chapter}"`);
   }
-  return data.missions
-    .filter((m) => m.chapter === chapter)
-    .map((m) => ({
-      slug: m.slug,
-      order: m.order,
-      number: m.chapterOrder,
-      title: m.title,
-    }));
+  const inChapter = data.missions.filter((m) => m.chapter === chapter);
+  return inChapter.map((m, i) => ({
+    slug: m.slug,
+    order: m.order,
+    number: m.chapterOrder,
+    title: m.title,
+    description: m.description,
+    group:
+      m.parallelGroup === null
+        ? null
+        : {
+            first: inChapter[i - 1]?.parallelGroup !== m.parallelGroup,
+            last: inChapter[i + 1]?.parallelGroup !== m.parallelGroup,
+          },
+  }));
 }
 
 export function missionTitle(data: CuratedData, mission: string): string {

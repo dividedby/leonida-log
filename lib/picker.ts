@@ -6,7 +6,9 @@ import { missionsInChapter, pickerChapters } from "./gates";
  * data the page renders as-is. It is addressed by chapter number and global
  * mission order only: slugs spell titles, so none reach the client or a URL.
  * The opened chapter lists every mission's title (ADR 0002, 2026-12-02); no
- * other chapter's titles appear, and a chapter's name only once reached.
+ * other chapter's titles appear, and a chapter's name only once reached. The
+ * selected mission also carries its description and no other row does (ADR
+ * 0022).
  */
 
 export interface PickerSelection {
@@ -28,8 +30,16 @@ export type PickerView =
         number: number;
         title: string;
         selected: boolean;
+        /** Place in a run of missions playable in either order (ADR 0022); the group's slug never leaves the server. */
+        group: { first: boolean; last: boolean } | null;
       }[];
-      selected: { order: number; number: number; title: string } | null;
+      /** Only the selected mission carries its description (ADR 0022). */
+      selected: {
+        order: number;
+        number: number;
+        title: string;
+        description: string | null;
+      } | null;
     };
 
 /** "Chapter 2", plus the name once the chapter is reached. */
@@ -67,12 +77,14 @@ export function pickerView(
       number: m.number,
       title: m.title,
       selected: m === picked,
+      group: m.group,
     })),
     selected: picked
       ? {
           order: picked.order,
           number: picked.number,
           title: picked.title,
+          description: picked.description,
         }
       : null,
   };

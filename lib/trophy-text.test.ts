@@ -4,6 +4,7 @@ import { fixtureRaw, type FixtureRaw } from "./test-fixtures/curated";
 import {
   contentOverlap,
   longestSharedRun,
+  nearCopies,
   trophyChapterNameLeaks,
   trophyMissionTitleLeaks,
   trophyNearCopies,
@@ -234,5 +235,17 @@ describe("trophyNearCopies", () => {
         tr2: ["Perform the task a single time, quickly."],
       }),
     ).toEqual([]);
+  });
+});
+
+describe("nearCopies", () => {
+  it("returns each text's id with the line it copies, comparing a text only with its own lines", () => {
+    const texts = [
+      { id: "a", text: "Perform the task a single time" },
+      { id: "b", text: "Perform the task a single time" },
+    ];
+    expect(
+      nearCopies(texts, { a: ["Perform the task a single time, quickly."] }),
+    ).toEqual([{ id: "a", line: "Perform the task a single time, quickly." }]);
   });
 });
