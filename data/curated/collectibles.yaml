@@ -324,11 +324,11 @@ sets:
             accessed: 2026-12-03
       - id: underwater-11
         area: key-lento
-        location: "Urca de Santa Sierra: the last wreck you reach heading east from Key Lento, alone in open sea."
+        location: "Urca de Santa Sierra: open sea beyond Urca de Cinco Torres and Nuestra Señora Lujuriosa, off Key Lento's east side."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: safe-bound
-          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). Placed east of Key Lento, the farthest out of the wrecks, by the VI Field Guide and KeenGamer. KeenGamer says this wreck joins the map later in Kenton's questline, with no mission named; the VI Field Guide holds Kenton's last set for a Chapter 3 job. No source says it counts before then, so the gate is the first Chapter 3 mission, where Kenton's finale opens (latest plausible, ADR 0008)."
+          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). Placed east of Key Lento in open water, past Cinco Torres and Lujuriosa, by the VI Field Guide and KeenGamer. KeenGamer says this wreck joins the map later in Kenton's questline, with no mission named; the VI Field Guide holds Kenton's last set for a Chapter 3 job. No source says it counts before then, so the gate is the first Chapter 3 mission, where Kenton's finale opens (latest plausible, ADR 0008)."
         sources:
           - url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
             title: "PowerPyx: all underwater discoveries locations"
@@ -648,7 +648,7 @@ sets:
             accessed: 2026-12-03
       - id: underwater-32
         area: vice-dale-county
-        location: "Kraken Sculpture: giant metal arms crushing a ship's hull, underwater off Gloriana Key to its southeast."
+        location: "Kraken Sculpture: giant metal arms wrapped around a wrecked ship, underwater off Gloriana Key to its southeast."
         visible_after_mission: island-dreams
         evidence:
           basis: two-sources

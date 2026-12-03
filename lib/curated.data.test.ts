@@ -968,8 +968,7 @@ describe("real curated data", () => {
       }
     });
 
-    // ADR 0023: collectible spots. The real data lists none until the pilot
-    // data PR, so these hold vacuously now and guard every spot that lands.
+    // ADR 0023: collectible spots, checked on every spot in the real data.
     describe("spots (ADR 0023)", () => {
       const spots = sets.flatMap((s) => s.spots ?? []);
       const rawSpots = raw.sets.flatMap((s) => s.spots ?? []);
