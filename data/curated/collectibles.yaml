@@ -157,6 +157,529 @@ sets:
       - url: https://vifieldguide.com/guides/100-percent-route/
         title: "VI Field Guide: 100% route guide"
         accessed: 2026-11-29
+    spots:
+      - id: underwater-01
+        area: leonida-keys
+        location: "Burg Facility 1: from the Mile Zero base, head west to the yellow platform on the water and dive."
+        visible_after_mission: island-dreams
+        evidence:
+          basis: two-sources
+          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). The VI Field Guide lists it under Around the Keys, with Mile Zero Air Station as its landmark. Findable once diving opens; the set's gate is kept."
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
+            title: "PowerPyx: all underwater discoveries locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/underwater-discoveries/
+            title: "VI Field Guide: underwater discoveries"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/mariana-county/
+            title: "VI Field Guide: Mariana County collectibles"
+            accessed: 2026-12-03
+      - id: underwater-02
+        area: leonida-keys
+        location: "Wrecked Galleon: a sunken galleon resting on the seabed in the waters around the Keys."
+        visible_after_mission: island-dreams
+        evidence:
+          basis: two-sources
+          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). The VI Field Guide lists it under Around the Keys with no finer landmark, so it is placed on the region. Findable once diving opens; the set's gate is kept."
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
+            title: "PowerPyx: all underwater discoveries locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/mariana-county/
+            title: "VI Field Guide: Mariana County collectibles"
+            accessed: 2026-12-03
+      - id: underwater-03
+        area: leonida-keys
+        location: "Downed Private Jet: a private plane that came down off the Keys and now lies on the bottom."
+        visible_after_mission: island-dreams
+        evidence:
+          basis: two-sources
+          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). The VI Field Guide lists it under Around the Keys with no finer landmark, so it is placed on the region. Findable once diving opens; the set's gate is kept."
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
+            title: "PowerPyx: all underwater discoveries locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/underwater-discoveries/
+            title: "VI Field Guide: underwater discoveries"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/mariana-county/
+            title: "VI Field Guide: Mariana County collectibles"
+            accessed: 2026-12-03
+      - id: underwater-04
+        area: leonida-keys
+        location: "Coral Farm: a man-made coral reef on the seabed in the waters around the Keys."
+        visible_after_mission: island-dreams
+        evidence:
+          basis: two-sources
+          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). The VI Field Guide lists it under Around the Keys with no finer landmark, so it is placed on the region. Findable once diving opens; the set's gate is kept."
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
+            title: "PowerPyx: all underwater discoveries locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/underwater-discoveries/
+            title: "VI Field Guide: underwater discoveries"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/mariana-county/
+            title: "VI Field Guide: Mariana County collectibles"
+            accessed: 2026-12-03
+      - id: underwater-05
+        area: key-lento
+        location: "Nuestra Señora de La Ética Laxa: a Spanish-style wreck by Key Lento's south side, with Abismo Key to its north."
+        visible_after_mission: island-dreams
+        evidence:
+          basis: two-sources
+          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). Placed south of Key Lento and Abismo Key by the VI Field Guide; KeenGamer also places it off Key Lento. Findable once diving opens; the set's gate is kept. Conflict: PowerPyx and the Gaming.net copy spell it 'Nuestra Senora De Las Etica Laxa'; VIFG and KeenGamer use 'De La'."
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
+            title: "PowerPyx: all underwater discoveries locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/underwater-discoveries/
+            title: "VI Field Guide: underwater discoveries"
+            accessed: 2026-12-03
+          - url: https://www.keengamer.com/articles/guides/gta-6-all-7-kentons-treasure-set-locations-and-rewards/
+            title: "KeenGamer: all 7 Kenton's treasure set locations"
+            accessed: 2026-12-03
+      - id: underwater-06
+        area: key-lento
+        location: "Nuestra Señora de La Noche: a wreck lying off the southern end of Key Lento."
+        visible_after_mission: island-dreams
+        evidence:
+          basis: two-sources
+          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). Placed south of Key Lento by the VI Field Guide; KeenGamer puts it southeast of the southern tip. The line keeps what both agree on. Findable once diving opens; the set's gate is kept."
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
+            title: "PowerPyx: all underwater discoveries locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/underwater-discoveries/
+            title: "VI Field Guide: underwater discoveries"
+            accessed: 2026-12-03
+          - url: https://www.keengamer.com/articles/guides/gta-6-all-7-kentons-treasure-set-locations-and-rewards/
+            title: "KeenGamer: all 7 Kenton's treasure set locations"
+            accessed: 2026-12-03
+      - id: underwater-07
+        area: leonida-keys
+        location: "Sunken Fishing Vessel: a fishing boat lying on the bottom in the waters around the Keys."
+        visible_after_mission: island-dreams
+        evidence:
+          basis: two-sources
+          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). The VI Field Guide lists it under Around the Keys with no finer landmark, so it is placed on the region. Findable once diving opens; the set's gate is kept."
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
+            title: "PowerPyx: all underwater discoveries locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/mariana-county/
+            title: "VI Field Guide: Mariana County collectibles"
+            accessed: 2026-12-03
+      - id: underwater-08
+        area: key-lento
+        location: "Nuestra Señora Lujuriosa: a wreck by Key Lento's southeast side; head for the little green islets there."
+        visible_after_mission: island-dreams
+        evidence:
+          basis: two-sources
+          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). Placed southeast of Key Lento near small green islands by the VI Field Guide; KeenGamer puts it southwest of a small hooked island there. The line keeps what both agree on. Findable once diving opens; the set's gate is kept. Conflict: VIFG says southeast of Key Lento; KeenGamer says southwest of the hooked island between it and a longer island to the south. Both within Key Lento waters."
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
+            title: "PowerPyx: all underwater discoveries locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/underwater-discoveries/
+            title: "VI Field Guide: underwater discoveries"
+            accessed: 2026-12-03
+          - url: https://www.keengamer.com/articles/guides/gta-6-all-7-kentons-treasure-set-locations-and-rewards/
+            title: "KeenGamer: all 7 Kenton's treasure set locations"
+            accessed: 2026-12-03
+      - id: underwater-09
+        area: key-lento
+        location: "Urca de Cinco Torres: a wreck close to the little green islets off Key Lento's southeast shore."
+        visible_after_mission: island-dreams
+        evidence:
+          basis: two-sources
+          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). Placed off Key Lento's southeast coast near the green islands by the VI Field Guide; KeenGamer puts it just east of a small hooked island there. Findable once diving opens; the set's gate is kept."
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
+            title: "PowerPyx: all underwater discoveries locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/underwater-discoveries/
+            title: "VI Field Guide: underwater discoveries"
+            accessed: 2026-12-03
+          - url: https://www.keengamer.com/articles/guides/gta-6-all-7-kentons-treasure-set-locations-and-rewards/
+            title: "KeenGamer: all 7 Kenton's treasure set locations"
+            accessed: 2026-12-03
+      - id: underwater-10
+        area: leonida-keys
+        location: "Wrecked Submarine: a submarine on the seabed west of Burg Facility 5."
+        visible_after_mission: island-dreams
+        evidence:
+          basis: two-sources
+          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). The VI Field Guide lists it under Around the Keys; its position comes from Burg Facility 5's entry. Findable once diving opens; the set's gate is kept."
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
+            title: "PowerPyx: all underwater discoveries locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/underwater-discoveries/
+            title: "VI Field Guide: underwater discoveries"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/mariana-county/
+            title: "VI Field Guide: Mariana County collectibles"
+            accessed: 2026-12-03
+      - id: underwater-11
+        area: key-lento
+        location: "Urca de Santa Sierra: open sea beyond Urca de Cinco Torres and Nuestra Señora Lujuriosa, off Key Lento's east side."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: safe-bound
+          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). Placed east of Key Lento in open water, past Cinco Torres and Lujuriosa, by the VI Field Guide and KeenGamer. KeenGamer says this wreck joins the map later in Kenton's questline, with no mission named; the VI Field Guide holds Kenton's last set for a Chapter 3 job. No source says it counts before then, so the gate is the first Chapter 3 mission, where Kenton's finale opens (latest plausible, ADR 0008)."
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
+            title: "PowerPyx: all underwater discoveries locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/underwater-discoveries/
+            title: "VI Field Guide: underwater discoveries"
+            accessed: 2026-12-03
+          - url: https://www.keengamer.com/articles/guides/gta-6-all-7-kentons-treasure-set-locations-and-rewards/
+            title: "KeenGamer: all 7 Kenton's treasure set locations"
+            accessed: 2026-12-03
+      - id: underwater-12
+        area: key-lento
+        location: "Burg Facility 5: dive beneath the yellow platform off Key Lento's east side and enter below the sign."
+        visible_after_mission: island-dreams
+        evidence:
+          basis: two-sources
+          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). East of Key Lento per the VI Field Guide. Findable once diving opens; the set's gate is kept."
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
+            title: "PowerPyx: all underwater discoveries locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/underwater-discoveries/
+            title: "VI Field Guide: underwater discoveries"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/mariana-county/
+            title: "VI Field Guide: Mariana County collectibles"
+            accessed: 2026-12-03
+      - id: underwater-13
+        area: leonida-keys
+        location: "Sunken Passenger Jet: an airliner lying on the bottom in the waters around the Keys."
+        visible_after_mission: island-dreams
+        evidence:
+          basis: two-sources
+          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). The VI Field Guide lists it under Around the Keys with no finer landmark, so it is placed on the region. Findable once diving opens; the set's gate is kept."
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
+            title: "PowerPyx: all underwater discoveries locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/mariana-county/
+            title: "VI Field Guide: Mariana County collectibles"
+            accessed: 2026-12-03
+      - id: underwater-14
+        area: leonida-keys
+        location: "Old Shipwreck: the hull of an old ship on the bottom in the waters around the Keys."
+        visible_after_mission: island-dreams
+        evidence:
+          basis: two-sources
+          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). The VI Field Guide lists it under Around the Keys with no finer landmark, so it is placed on the region. Findable once diving opens; the set's gate is kept."
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
+            title: "PowerPyx: all underwater discoveries locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/mariana-county/
+            title: "VI Field Guide: Mariana County collectibles"
+            accessed: 2026-12-03
+      - id: underwater-15
+        area: leonida-keys
+        location: "Submerged Fishing Boat: a fishing boat gone under in the waters around the Keys."
+        visible_after_mission: island-dreams
+        evidence:
+          basis: two-sources
+          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). The VI Field Guide lists it under Around the Keys with no finer landmark, so it is placed on the region. Findable once diving opens; the set's gate is kept."
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
+            title: "PowerPyx: all underwater discoveries locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/mariana-county/
+            title: "VI Field Guide: Mariana County collectibles"
+            accessed: 2026-12-03
+      - id: underwater-16
+        area: leonida-keys
+        location: "Freighter Wreck: a big merchant vessel that sank off the Keys."
+        visible_after_mission: island-dreams
+        evidence:
+          basis: two-sources
+          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). The VI Field Guide lists it under Around the Keys with no finer landmark, so it is placed on the region. Findable once diving opens; the set's gate is kept."
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
+            title: "PowerPyx: all underwater discoveries locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/mariana-county/
+            title: "VI Field Guide: Mariana County collectibles"
+            accessed: 2026-12-03
+      - id: underwater-17
+        area: leonida-keys
+        location: "Sunken Helicopter: a helicopter that went down in the waters around the Keys."
+        visible_after_mission: island-dreams
+        evidence:
+          basis: two-sources
+          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). The VI Field Guide lists it under Around the Keys with no finer landmark, so it is placed on the region. Findable once diving opens; the set's gate is kept."
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
+            title: "PowerPyx: all underwater discoveries locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/mariana-county/
+            title: "VI Field Guide: Mariana County collectibles"
+            accessed: 2026-12-03
+      - id: underwater-18
+        area: leonida-keys
+        location: "Wrecked Sailing Ship: a ship built for sail, now resting on the bottom off the Keys."
+        visible_after_mission: island-dreams
+        evidence:
+          basis: two-sources
+          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). The VI Field Guide lists it under Around the Keys with no finer landmark, so it is placed on the region. Findable once diving opens; the set's gate is kept."
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
+            title: "PowerPyx: all underwater discoveries locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/mariana-county/
+            title: "VI Field Guide: Mariana County collectibles"
+            accessed: 2026-12-03
+      - id: underwater-19
+        area: leonida-keys
+        location: "Sunken Yacht: a yacht lying on the bottom in the waters around the Keys."
+        visible_after_mission: island-dreams
+        evidence:
+          basis: two-sources
+          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). The VI Field Guide lists it under Around the Keys with no finer landmark, so it is placed on the region. Findable once diving opens; the set's gate is kept."
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
+            title: "PowerPyx: all underwater discoveries locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/mariana-county/
+            title: "VI Field Guide: Mariana County collectibles"
+            accessed: 2026-12-03
+      - id: underwater-20
+        area: leonida-keys
+        location: "Sailboat Wreck: a sailboat lying on the bottom in the waters around the Keys."
+        visible_after_mission: island-dreams
+        evidence:
+          basis: two-sources
+          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). The VI Field Guide lists it under Around the Keys with no finer landmark, so it is placed on the region. Findable once diving opens; the set's gate is kept."
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
+            title: "PowerPyx: all underwater discoveries locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/mariana-county/
+            title: "VI Field Guide: Mariana County collectibles"
+            accessed: 2026-12-03
+      - id: underwater-21
+        area: leonida-keys
+        location: "Sunken Fighter Plane: a warplane that went down in the waters around the Keys."
+        visible_after_mission: island-dreams
+        evidence:
+          basis: two-sources
+          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). The VI Field Guide lists it under Around the Keys with no finer landmark, so it is placed on the region. Findable once diving opens; the set's gate is kept."
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
+            title: "PowerPyx: all underwater discoveries locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/mariana-county/
+            title: "VI Field Guide: Mariana County collectibles"
+            accessed: 2026-12-03
+      - id: underwater-22
+        area: key-lento
+        location: "Nuestra Señora del Ocio: from Kenton's shop, head east past the islet to its northeast; the wreck lies beyond."
+        visible_after_mission: island-dreams
+        evidence:
+          basis: two-sources
+          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). Placed east of Key Lento by the VI Field Guide, which also says it is found during Island Dreams; KeenGamer confirms only that it counts toward the 33 and is outside Kenton's seven sets. Findable once diving opens; the set's gate is kept. finalboss.io (not scored) also says Key Lento."
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
+            title: "PowerPyx: all underwater discoveries locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/underwater-discoveries/
+            title: "VI Field Guide: underwater discoveries"
+            accessed: 2026-12-03
+          - url: https://www.keengamer.com/articles/guides/gta-6-all-7-kentons-treasure-set-locations-and-rewards/
+            title: "KeenGamer: all 7 Kenton's treasure set locations"
+            accessed: 2026-12-03
+      - id: underwater-23
+        area: leonida-keys
+        location: "Underwater Hotel: a hotel structure sunk to the bottom in the waters around the Keys."
+        visible_after_mission: island-dreams
+        evidence:
+          basis: two-sources
+          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). The VI Field Guide lists it under Around the Keys with no finer landmark, so it is placed on the region. Findable once diving opens; the set's gate is kept."
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
+            title: "PowerPyx: all underwater discoveries locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/mariana-county/
+            title: "VI Field Guide: Mariana County collectibles"
+            accessed: 2026-12-03
+      - id: underwater-24
+        area: leonida-keys
+        location: "Trolley Car Reefs: a man-made reef built from sunken streetcars, off the Keys."
+        visible_after_mission: island-dreams
+        evidence:
+          basis: two-sources
+          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). The VI Field Guide lists it under Around the Keys with no finer landmark, so it is placed on the region. Findable once diving opens; the set's gate is kept."
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
+            title: "PowerPyx: all underwater discoveries locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/mariana-county/
+            title: "VI Field Guide: Mariana County collectibles"
+            accessed: 2026-12-03
+      - id: underwater-25
+        area: leonida-keys
+        location: "Burg Facility 4: from the Mile Zero base, head north to the yellow platform on the water and dive."
+        visible_after_mission: island-dreams
+        evidence:
+          basis: two-sources
+          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). The VI Field Guide lists it under Around the Keys, with Mile Zero Air Station as its landmark. Findable once diving opens; the set's gate is kept."
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
+            title: "PowerPyx: all underwater discoveries locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/underwater-discoveries/
+            title: "VI Field Guide: underwater discoveries"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/mariana-county/
+            title: "VI Field Guide: Mariana County collectibles"
+            accessed: 2026-12-03
+      - id: underwater-26
+        area: leonida-keys
+        location: "Leonida Bay Carcass: what is left of an enormous sea creature, on the bottom in the waters around the Keys."
+        visible_after_mission: island-dreams
+        evidence:
+          basis: two-sources
+          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). The VI Field Guide lists it under Around the Keys with no finer landmark, so it is placed on the region. Findable once diving opens; the set's gate is kept."
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
+            title: "PowerPyx: all underwater discoveries locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/underwater-discoveries/
+            title: "VI Field Guide: underwater discoveries"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/mariana-county/
+            title: "VI Field Guide: Mariana County collectibles"
+            accessed: 2026-12-03
+      - id: underwater-27
+        area: leonida-keys
+        location: "Bobcat Key Carcass: what is left of an enormous sea creature, on the bottom in the waters around the Keys."
+        visible_after_mission: island-dreams
+        evidence:
+          basis: two-sources
+          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). The VI Field Guide lists it under Around the Keys with no finer landmark, so it is placed on the region. Findable once diving opens; the set's gate is kept."
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
+            title: "PowerPyx: all underwater discoveries locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/underwater-discoveries/
+            title: "VI Field Guide: underwater discoveries"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/mariana-county/
+            title: "VI Field Guide: Mariana County collectibles"
+            accessed: 2026-12-03
+      - id: underwater-28
+        area: leonida-keys
+        location: "Aquatic Bones: an enormous skeleton lying on the bottom in the waters around the Keys."
+        visible_after_mission: island-dreams
+        evidence:
+          basis: two-sources
+          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). The VI Field Guide lists it under Around the Keys with no finer landmark, so it is placed on the region. Findable once diving opens; the set's gate is kept."
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
+            title: "PowerPyx: all underwater discoveries locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/underwater-discoveries/
+            title: "VI Field Guide: underwater discoveries"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/mariana-county/
+            title: "VI Field Guide: Mariana County collectibles"
+            accessed: 2026-12-03
+      - id: underwater-29
+        area: leonida-keys
+        location: "Capri Sound Carcass: what is left of an enormous sea creature, on the bottom in the waters around the Keys."
+        visible_after_mission: island-dreams
+        evidence:
+          basis: two-sources
+          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). The VI Field Guide lists it under Around the Keys with no finer landmark, so it is placed on the region. Findable once diving opens; the set's gate is kept."
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
+            title: "PowerPyx: all underwater discoveries locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/underwater-discoveries/
+            title: "VI Field Guide: underwater discoveries"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/mariana-county/
+            title: "VI Field Guide: Mariana County collectibles"
+            accessed: 2026-12-03
+      - id: underwater-30
+        area: kelly-county
+        location: "Burg Facility 3: a lab far down on the ocean floor, out to sea beyond Wild Hog Point."
+        visible_after_mission: island-dreams
+        evidence:
+          basis: two-sources
+          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). The county or region is explicit in both; landmark from the VI Field Guide. Findable once diving opens; the set's gate is kept. Conflict: gtabase lead says Draper Island; A sources say Kelly County, west of Wild Hog Point."
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
+            title: "PowerPyx: all underwater discoveries locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/underwater-discoveries/
+            title: "VI Field Guide: underwater discoveries"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/kelly-county/
+            title: "VI Field Guide: Kelly County collectibles"
+            accessed: 2026-12-03
+      - id: underwater-31
+        area: port-gellhorn
+        location: "Selfie Circle: a round art piece on the ocean floor just out from Port Gellhorn."
+        visible_after_mission: island-dreams
+        evidence:
+          basis: two-sources
+          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). The county or region is explicit in both; landmark from the VI Field Guide. Findable once diving opens; the set's gate is kept. Conflict: gtabase lead places it in Capri (Mariana County). A web-search summary attributed Mariana County to PowerPyx, but the fetched PowerPyx page lists it under Kelly County. A sources agree on Kelly."
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
+            title: "PowerPyx: all underwater discoveries locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/underwater-discoveries/
+            title: "VI Field Guide: underwater discoveries"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/kelly-county/
+            title: "VI Field Guide: Kelly County collectibles"
+            accessed: 2026-12-03
+      - id: underwater-32
+        area: vice-dale-county
+        location: "Kraken Sculpture: giant metal arms wrapped around a wrecked ship, underwater off Gloriana Key to its southeast."
+        visible_after_mission: island-dreams
+        evidence:
+          basis: two-sources
+          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). The county or region is explicit in both; landmark from the VI Field Guide. Findable once diving opens; the set's gate is kept."
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
+            title: "PowerPyx: all underwater discoveries locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/underwater-discoveries/
+            title: "VI Field Guide: underwater discoveries"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/vice-dale-county/
+            title: "VI Field Guide: Vice-Dale County collectibles"
+            accessed: 2026-12-03
+      - id: underwater-33
+        area: leonard-county
+        location: "Burg Facility 2: a lab on the ocean floor right out at the map's east edge, past Little Hardin Island."
+        visible_after_mission: island-dreams
+        evidence:
+          basis: two-sources
+          note: "Name and county in PowerPyx and the VI Field Guide (2026-12-03). The county or region is explicit in both; landmark from the VI Field Guide. Findable once diving opens; the set's gate is kept. Conflict: gtabase lead says Millport (Lummox County); A sources say Leonard County."
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
+            title: "PowerPyx: all underwater discoveries locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/underwater-discoveries/
+            title: "VI Field Guide: underwater discoveries"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/leonard-county/
+            title: "VI Field Guide: Leonard County collectibles"
+            accessed: 2026-12-03
   - id: kenton-sets
     name: Kenton sets
     group: exploration
