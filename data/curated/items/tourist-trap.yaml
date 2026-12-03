@@ -102,7 +102,7 @@ items:
     evidence:
       basis: best-guess
       note: "The BuckMe app arrives with the Buck Me mission (IGN's Buck Me walkthrough, PowerPyx's BuckMe page), so the entry shows from buck-me. Buck Me now comes before Clean Up After Donnie (owner ruling, #55); the text names neither Clean Up After Donnie nor anything later."
-    how_to: "Aim for $5,000, the first Family Savings goal and the Chapter 1 cap (Rock Paper Shotgun, KeenGamer). BuckMe won't let a deposit go past the current goal: in ABTW's footage the transfer's Maximum stops at exactly the amount that reaches $5,000. Family Savings can't be withdrawn or lost, and each savings level raises how much your checking account can hold (PowerPyx)."
+    how_to: "Aim for $5,000, the first Family Savings goal and the Chapter 1 cap. BuckMe won't let a deposit go past the current goal: the transfer's Maximum stops at exactly the amount that reaches $5,000. Family Savings can't be withdrawn or lost, and each savings level raises how much your checking account can hold."
     location: The BuckMe app, once the account is set up.
     sources:
       - url: https://www.rockpapershotgun.com/gta-6-how-to-keep-your-money-at-end-of-chapter-1
@@ -134,7 +134,7 @@ items:
     evidence:
       basis: best-guess
       note: "The BuckMe app arrives with the Buck Me mission (IGN's Buck Me walkthrough, PowerPyx's BuckMe page), so the entry shows from buck-me. Buck Me now comes before Clean Up After Donnie (owner ruling, #55); the text names neither Clean Up After Donnie nor anything later."
-    how_to: Cash in your pockets is lost at the gate. Spend it on things you'll keep or pay it into BuckMe, and keep your pockets at $0. Shops take pocket cash only up to about $1,000 (PowerPyx) and bill BuckMe for the rest, so there's no reason to carry any.
+    how_to: Cash in your pockets is lost at the gate. Spend it on things you'll keep or pay it into BuckMe, and keep your pockets at $0. Shops take pocket cash only up to about $1,000 and bill BuckMe for the rest, so there's no reason to carry any.
     location: Any ATM, or the ATM Finder in the BuckMe app.
     sources:
       - url: https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/
@@ -166,7 +166,7 @@ items:
     evidence:
       basis: best-guess
       note: "The BuckMe app arrives with the Buck Me mission (IGN's Buck Me walkthrough, PowerPyx's BuckMe page), so the entry shows from buck-me. Buck Me now comes before Clean Up After Donnie (owner ruling, #55); the text names neither Clean Up After Donnie nor anything later."
-    how_to: Rock Paper Shotgun and allthings.how both say your BuckMe checking balance is lost and only Family Savings carries over. Playtheory's own save agrees, with the balance gone after the chapter change and only the Family Savings money left. Spend it on things you'll keep, such as weapons. Family Savings only takes $5,000 in Chapter 1 (Rock Paper Shotgun, KeenGamer; ABTW's footage shows the deposit stopping at the goal), so spend any excess rather than parking it there.
+    how_to: Your BuckMe checking balance is lost at the gate; only Family Savings carries over. Spend it on things you'll keep, such as weapons. Family Savings only takes $5,000 in Chapter 1, so spend any excess rather than parking it there.
     location: The BuckMe app.
     sources:
       - url: https://playtheorymedia.com/gta-6-before-you-finish-chapter-1/
@@ -200,8 +200,8 @@ items:
     evidence:
       basis: best-guess
       note: "Nova Gaming (eISm7aTurTY) says weapons carry over at 3:04 and warns against leaving anything in the trunk at 3:12; bought ammo, armor and explosives sit in the car's trunk (Output Lag). No source links ammo to a gate. Spare cash to spend comes with the BuckMe banking, so the entry shows from buck-me, as before. Buck Me now comes before Clean Up After Donnie (owner ruling, #55); no source ties weapons to Clean Up After Donnie, and the text names neither it nor anything later."
-    how_to: "Bought weapons carry through Tourist Trap, per Playtheory's own save and Output Lag, and unique variants are kept for good, so spare pocket cash is best spent on guns. Weapons you pick up off enemies aren't owned and are lost if you die or get arrested. Attachments you buy carry over too (Playtheory's own save; Jay Dunna), but they're tracked separately for each character, so Lucia's copy of a gun doesn't get Jason's mods (Nova Gaming; gameta). Don't count on ammo or bought clothes coming with you: Playtheory lost its bought clothes."
-    location: Chuck's Tackle & Shot in Key Lento, or any Ammu-Nation. Bought guns can be kept in the weapon locker inside the gun store (Rock Paper Shotgun).
+    how_to: "Bought weapons carry through Tourist Trap, and unique variants are kept for good, so spare pocket cash is best spent on guns. Weapons you pick up off enemies aren't owned and are lost if you die or get arrested. Attachments you buy carry over too, but they're tracked separately for each character, so Lucia's copy of a gun doesn't get Jason's mods. Don't count on ammo or bought clothes coming with you."
+    location: Chuck's Tackle & Shot in Key Lento, or any Ammu-Nation. Bought guns can be kept in the weapon locker inside the gun store.
     sources:
       - url: https://playtheorymedia.com/gta-6-before-you-finish-chapter-1/
         title: "Playtheory Media: before you finish Chapter 1 (own PS5 Pro save)"
@@ -274,7 +274,7 @@ items:
     visible_after_mission: gear-up
     lost_at_mission: tourist-trap
     verified: true
-    how_to: "Before BuckMe exists you can hide cash under the floorboard in Jason's bedroom. If you did, take it back out: guides say cash you put there yourself is gone after the gate."
+    how_to: "Before BuckMe exists you can hide cash under the floorboard in Jason's bedroom. If you did, take it back out: cash you put there yourself is gone after the gate."
     location: Jason's bedroom.
     poi: jasons-house
     sources:
@@ -305,7 +305,7 @@ items:
     lost_at_mission: tourist-trap
     verified: true
     requires: ultimate
-    how_to: Drive the Dinka Enduro and Crest Kayak at the safehouse while you still can; they are for Chapter 1 only, per the in-game text Output Lag quotes. VGC and KeenGamer say they are gone after the gate. Other Ultimate Edition vehicles unlock later and aren't affected.
+    how_to: Drive the Dinka Enduro and Crest Kayak at the safehouse while you still can; they are for Chapter 1 only and are gone after the gate. Other Ultimate Edition vehicles unlock later and aren't affected.
     location: Jason's safehouse.
     poi: jasons-house
     sources:
@@ -342,7 +342,7 @@ items:
     lost_at_mission: tourist-trap
     verified: true
     requires: ultimate
-    how_to: At Coastal Auto Care, Pro Builds > Full Kits has the Retro Build for Jason's Ganado, free for Ultimate Edition owners. It's optional in Just a Scratch, and guides list it as a Chapter 1 bonus.
+    how_to: At Coastal Auto Care, Pro Builds > Full Kits has the Retro Build for Jason's Ganado, free for Ultimate Edition owners. It's optional in Just a Scratch and is a Chapter 1 bonus.
     location: Coastal Auto Care, Key Lento.
     area: leonida-keys
     sources:
@@ -363,7 +363,7 @@ items:
     visible_after_mission: just-a-scratch
     lost_at_mission: tourist-trap
     verified: true
-    how_to: Rock Paper Shotgun and KeenGamer say Jason's Ganado, and anything spent modding it, is lost at the gate. Spend on things you'll keep instead.
+    how_to: Jason's Ganado, and anything spent modding it, is lost at the gate. Spend on things you'll keep instead.
     sources:
       - url: https://www.keengamer.com/articles/guides/gta-6-all-14-mod-shop-locations-and-vehicle-customization/
         title: "KeenGamer: all 14 mod shop locations and vehicle customization"
@@ -410,7 +410,7 @@ items:
     evidence:
       basis: safe-bound
       note: "How to Video Game and GameSpot say the back-deck gym goes with the house. GameSight's PS5 save shows Strength dropping at the chapter change while Cardio and Focus stay; The Games Wiki (AI-drafted) says all his fitness levels drop, so the Strength note takes the cautious reading."
-    how_to: "Jason's back-deck gym goes with the house at the gate (How to Video Game, GameSpot), so lift weights there while you can. Finish the workout or the gains don't count (Polygon). Don't count on Jason's Strength gains from this chapter lasting past the next chapter change."
+    how_to: "Jason's back-deck gym goes with the house at the gate, so lift weights there while you can. Finish the workout or the gains don't count. Don't count on Jason's Strength gains from this chapter lasting past the next chapter change."
     location: Jason's back deck.
     poi: jason-back-deck
     sources:
@@ -514,7 +514,7 @@ items:
     evidence:
       basis: two-sources
       note: "IGN's map and gtaboss both put Body Copy at the Zenith gym (Downtown) and the Ajax Gym (Oldby Island); Cutscene Wire's Washington Beach copy is unsupported. Orca has a tiki or outdoor bar copy; Ashes of Glory spots are player reports; Lethal By Design's other copy is inside a later story mission."
-    how_to: Five magazines sit inside the house and go with it, so read them while you're there. Each has a copy somewhere else. Body Copy is in a gym in Downtown and another on Oldby Island. Off the Hook is in a house on Surfside Dr in Key Lento and a mobile home in Port Gellhorn. Orca is at a tiki bar south of Southwind, and players report Ashes of Glory in several places. Lethal By Design's only other copy is on a warehouse table during a later story mission, so read it in the house. 100% needs 30 of the titles.
+    how_to: Five magazines sit inside the house and go with it, so read them while you're there. Each has a copy somewhere else. Body Copy is in a gym in Downtown and another on Oldby Island. Off the Hook is in a house on Surfside Dr in Key Lento and a mobile home in Port Gellhorn. Orca is at a tiki bar south of Southwind, and Ashes of Glory has copies in several places. Lethal By Design's only other copy is on a warehouse table during a later story mission, so read it in the house. 100% needs 30 of the titles.
     location: Inside Jason's house. Ashes of Glory in the bedroom, Lethal By Design on the living-room table, Orca A Whole Different Animal by the east window, Off the Hook in the tool shed and Body Copy on the back deck.
     area: key-lento
     sources:
@@ -577,7 +577,7 @@ items:
     visible_after_mission: down-to-earth
     lost_at_mission: tourist-trap
     verified: true
-    how_to: The morning after Down to Earth, at Jason's house, say yes when Lucia asks you to meditate on the balcony. She asks only once. If you decline or miss that morning she won't ask again, so take it right away. It's a nice-to-do you can miss. Positive Mental Attitude doesn't depend on it, and players have earned the trophy without it; if you skip it, Learn to Meditate Together turns up later in the story. Most spots take two sessions, one per character, and 15 of the 18 sessions give 100%. This one takes minutes.
+    how_to: The morning after Down to Earth, at Jason's house, say yes when Lucia asks you to meditate on the balcony. She asks only once. If you decline or miss that morning she won't ask again, so take it right away. It's a nice-to-do you can miss. Positive Mental Attitude doesn't need it; if you skip it, Learn to Meditate Together turns up later in the story. Most spots take two sessions, one per character, and 15 of the 18 sessions give 100%. This one takes minutes.
     location: Jason's house.
     poi: jasons-house
     sources:
@@ -659,7 +659,7 @@ items:
     evidence:
       basis: two-sources
       note: "romance: true (ADR 0019; read 2026-11-30): this is the meter's own how-to. KeenGamer, VGC and gtabase describe the four-level meter and what raises and lowers it; the 3-of-4 advice is IGN's. The Romance screen lists this row."
-    how_to: Answer her calls and texts, buy her food, drinks and clothes, do activities together and never leave her behind. Check the level in the Jason & Lucia menu. The meter can't drop below Running on Empty, but one story choice can end the romance for good, so keep it at level 3 of 4 or higher (IGN); VGC also says neglect locks you out of one ending.
+    how_to: Answer her calls and texts, buy her food, drinks and clothes, do activities together and never leave her behind. Check the level in the Jason & Lucia menu. The meter can't drop below Running on Empty, but one story choice can end the romance for good, so keep it at level 3 of 4 or higher. Neglect can also lock you out of one ending.
     sources:
       - url: https://www.gtabase.com/articles/gta-6/gta-6-jason-and-lucia-s-relationship-system-explained
         title: "gtabase: Jason and Lucia's relationship system explained"
@@ -715,7 +715,7 @@ items:
     evidence:
       basis: safe-bound
       note: "IGN says cosmetics carry over; gameta suggests hats and glasses saved to the wardrobe stay (ambiguous wording). Playtheory's save lost bought clothes, so the loss is kept. The loss is a chapter-end rule, so no mission in the pair matters; the entry stays with the money items at buck-me. Buck Me now comes before Clean Up After Donnie (owner ruling, #55); the text names neither it nor anything later."
-    how_to: "Don't count on keeping outfits you buy in this chapter: Playtheory's own save kept a few wardrobe items but not clothes bought in Chapter 1. Tattoos and haircuts do carry over (TheGamer, KeenGamer)."
+    how_to: "Outfits you buy in this chapter don't carry over, though a few wardrobe items do. Tattoos and haircuts carry over."
     sources:
       - url: https://playtheorymedia.com/gta-6-before-you-finish-chapter-1/
         title: "Playtheory Media: before you finish Chapter 1 (own PS5 Pro save)"

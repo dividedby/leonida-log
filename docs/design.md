@@ -328,7 +328,7 @@ Decided in [ADR 0011](adr/0011-counties-and-districts.md); plan in [plans/v3.md]
 
 ## Risks
 
-- **Scraping terms:** some guide sites forbid it (IGN, KeenGamer, Polygon, GameSpot). Keep the data private, attribute sources, and drop a source module if its site objects. [docs/sources.md](sources.md) ranks the sources, records each site's robots.txt and fetch method, and says which ones get a scraper.
+- **Scraping terms:** some guide sites forbid it (IGN, KeenGamer, Polygon, GameSpot). Keep the data private, credit sources in `sources` fields (never in rendered text, ADR 0008), and drop a source module if its site objects. [docs/sources.md](sources.md) ranks the sources, records each site's robots.txt and fetch method, and says which ones get a scraper.
 - **Launch-week accuracy:** guides disagree and update daily. Hence best evidence with a tie-break toward the safe value, weekly re-research, and source links (ADR 0008).
 - **Spoiler leaks** through scraped text or item titles. Mitigated by gating every item and never rendering raw scrapes.
 - **Rockstar IP:** don't use official art or logos. Any public launch would need another look at names and assets.
