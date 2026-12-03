@@ -879,10 +879,6 @@ function duplicates(values: string[]): string[] {
 }
 
 /**
- * Validates every file, then the rules that span files, and returns the data
- * with derived order. Throws one CuratedValidationError listing every issue.
- */
-/**
  * The alias rules of an item, optional mission or POI (ADR 0020): each alias
  * has a letter or digit after search's normalisation, is unique within the
  * entry and is not the entry's own title or name. The same alias on two
@@ -909,6 +905,10 @@ function aliasIssues(
   return issues;
 }
 
+/**
+ * Validates every file, then the rules that span files, and returns the data
+ * with derived order. Throws one CuratedValidationError listing every issue.
+ */
 export function parseCurated(raw: CuratedRaw): CuratedData {
   const issues: string[] = [];
 

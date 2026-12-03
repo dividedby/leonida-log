@@ -47,11 +47,14 @@ beforeEach(() => {
 });
 
 describe("item detail aliases (ADR 0020)", () => {
-  it("shows one muted line, under the area and above the chips", async () => {
+  it("shows one muted line, under the Back link and above the area line", async () => {
     const markup = await render("a");
     expect(markup).toContain("Also called Two Wheeler, The Bike.</p>");
     expect(markup.match(/Also called/g)).toHaveLength(1);
-    expect(markup.indexOf("Area:")).toBeLessThan(markup.indexOf("Also called"));
+    expect(markup.indexOf("Back to checklist")).toBeLessThan(
+      markup.indexOf("Also called"),
+    );
+    expect(markup.indexOf("Also called")).toBeLessThan(markup.indexOf("Area:"));
     expect(markup.indexOf("Also called")).toBeLessThan(
       markup.indexOf("How to"),
     );
