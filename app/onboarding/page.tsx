@@ -3,7 +3,7 @@ import { PostcardHeader } from "@/components/PostcardHeader/PostcardHeader";
 import { PrimaryButton } from "@/components/PrimaryButton/PrimaryButton";
 import { pickerView, type PickerView } from "@/lib/picker";
 import { getCurated, getRepository } from "@/lib/server/data";
-import { saveStoryPosition } from "./actions";
+import { saveCompletedPosition, saveStoryPosition } from "./actions";
 import styles from "./page.module.css";
 
 // Reads the database per request; build has no DATABASE_PATH.
@@ -44,7 +44,16 @@ function MissionItem({
           {view.selected.description !== null ? (
             <p className={styles.description}>{view.selected.description}</p>
           ) : null}
-          <PrimaryButton type="submit">I&apos;m on this mission</PrimaryButton>
+          <div className={styles.actions}>
+            <PrimaryButton type="submit">
+              I&apos;m on this mission
+            </PrimaryButton>
+            {view.selected.hasNext ? (
+              <PrimaryButton type="submit" formAction={saveCompletedPosition}>
+                Completed
+              </PrimaryButton>
+            ) : null}
+          </div>
         </form>
       ) : (
         <Link
@@ -73,7 +82,8 @@ function numberParam(value: string | string[] | undefined): number | undefined {
  * other chapter's titles show (ADR 0002). Also serves as the "Change story
  * position" screen once a mission is saved. The selected mission's confirm card
  * shows its description; missions that can be played in either order are
- * grouped under "Any order" (ADR 0022).
+ * grouped under "Any order" (ADR 0022). "Completed" saves the next main mission
+ * (the server maps the same posted order); it is absent on the last mission.
  */
 export default async function Onboarding({
   searchParams,

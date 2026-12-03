@@ -66,6 +66,17 @@
   line-height: 1.45;
 }
 
+/* Two equal submit buttons; each button's width: 100% fills its flex child. */
+.actions {
+  display: flex;
+  gap: 10px;
+}
+
+.actions > * {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
 /* A parallel group (ADR 0022): rows that can be played in either order. */
 .group {
   margin: 6px 0;
