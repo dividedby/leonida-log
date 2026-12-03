@@ -40,6 +40,53 @@
   font-weight: 400;
 }
 
+/* A completed row's tick: the checked ChecklistRow box, decorative. */
+.tick {
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 5px;
+  background: var(--pink);
+}
+
+.tick::after {
+  content: "";
+  width: 9px;
+  height: 5px;
+  border: 2px solid var(--on-pink);
+  border-top: 0;
+  border-right: 0;
+  transform: rotate(-45deg) translate(1px, -1px);
+}
+
+/* Keeps a row without a tick as wide as one with it. */
+.tickSlot {
+  flex: none;
+  width: 20px;
+  height: 20px;
+}
+
+/* Read by screen readers only. */
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* The "You're here" chip sits at the row's end. */
+.here {
+  flex: none;
+  margin-left: auto;
+  white-space: nowrap;
+}
+
 .selected {
   display: flex;
   flex-direction: column;

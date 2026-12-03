@@ -21,11 +21,27 @@ describe("pickerView, chapter step", () => {
     expect(pickerView(data, null, {})).toEqual({
       step: "chapter",
       chapters: [
-        { order: 1, label: "Chapter 1" },
-        { order: 2, label: "Chapter 2" },
+        { order: 1, label: "Chapter 1", status: "ahead" },
+        { order: 2, label: "Chapter 2", status: "ahead" },
       ],
     });
   });
+
+  it.each([
+    { current: null, statuses: ["ahead", "ahead"] },
+    { current: "m1", statuses: ["current", "ahead"] },
+    { current: "m4", statuses: ["current", "ahead"] },
+    { current: "m5", statuses: ["done", "current"] },
+    { current: "m8", statuses: ["done", "current"] },
+  ])(
+    "marks chapters done, here or ahead for current $current",
+    ({ current, statuses }) => {
+      const view = pickerView(data, current, {});
+      expect(
+        view.step === "chapter" && view.chapters.map((c) => c.status),
+      ).toEqual(statuses);
+    },
+  );
 
   it.each([
     { current: "m4", labels: ["Chapter 1 · First Chapter", "Chapter 2"] },
@@ -60,6 +76,7 @@ describe("pickerView, mission step", () => {
           title: "Mission m5",
           selected: false,
           group: null,
+          status: "ahead",
         },
         {
           order: 6,
@@ -67,6 +84,7 @@ describe("pickerView, mission step", () => {
           title: "Mission m6",
           selected: false,
           group: null,
+          status: "ahead",
         },
         {
           order: 7,
@@ -74,6 +92,7 @@ describe("pickerView, mission step", () => {
           title: "Mission m7",
           selected: false,
           group: null,
+          status: "ahead",
         },
         {
           order: 8,
@@ -81,11 +100,48 @@ describe("pickerView, mission step", () => {
           title: "Mission m8",
           selected: false,
           group: null,
+          status: "ahead",
         },
       ],
       selected: null,
     });
   });
+
+  it.each([
+    { current: null, statuses: ["ahead", "ahead", "ahead", "ahead"] },
+    { current: "m4", statuses: ["ahead", "ahead", "ahead", "ahead"] },
+    { current: "m5", statuses: ["current", "ahead", "ahead", "ahead"] },
+    { current: "m7", statuses: ["done", "done", "current", "ahead"] },
+  ])(
+    "marks chapter 2's missions before, at and after current $current",
+    ({ current, statuses }) => {
+      const view = pickerView(data, current, { chapter: 2 });
+      expect(
+        view.step === "mission" && view.missions.map((m) => m.status),
+      ).toEqual(statuses);
+    },
+  );
+
+  it("marks a chapter's missions done once the current mission is in a later chapter", () => {
+    const view = pickerView(data, "m6", { chapter: 1 });
+    expect(
+      view.step === "mission" && view.missions.map((m) => m.status),
+    ).toEqual(["done", "done", "done", "done"]);
+  });
+
+  it.each([
+    { current: null, mission: 6, status: "ahead" },
+    { current: "m7", mission: 6, status: "done" },
+    { current: "m7", mission: 7, status: "current" },
+    { current: "m6", mission: 7, status: "ahead" },
+  ])(
+    "gives the selected mission $mission the status $status for current $current",
+    ({ current, mission, status }) => {
+      expect(pickerView(data, current, { chapter: 2, mission })).toMatchObject({
+        selected: { order: mission, status },
+      });
+    },
+  );
 
   it("marks where a parallel group's rows start and end, and shows no slug for it", () => {
     const view = pickerView(grouped, null, { chapter: 2 });
