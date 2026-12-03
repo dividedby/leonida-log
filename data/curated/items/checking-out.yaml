@@ -15,7 +15,7 @@
 # Motel magazine: the cover reads Children of Wizard Wang on screen (Cavaliers
 # Gaming footage, round 5 cross-check); PowerPyx and Game Checklists shorten it to
 # Wizard Wang, which is likely the collectible-list label.
-# Motel cards: the three-card count (Vicki, Victor Maravilla, Bryson Powers) rests on Vice, Beebom and Jacob Fox's first-hand video description; VI Field Guide's missables FAQ counts two, and PowerPyx and gtabase list two. Three is kept pending a check of Jacob Fox's footage (ADR 0008 tie-break); if the footage shows no Bryson pickup at the motel, this becomes a VI Field Guide demotion.
+# Motel cards: three (Vicki, Victor Maravilla, Bryson Powers). KeenGamer says three outright and names the Bryson Powers laundry-room spot; Vandal counts three; VI Field Guide's route lists Bryson Powers as a second copy (round 9, #56). VI Field Guide's missables FAQ counts only the two missable cards, because Bryson Powers also sits in the Vice Beach lifeguard hut (PowerPyx; VI Field Guide matches, counted once), so there is no conflict and no demotion. gta.wiki map data is not used (its api.php is disallowed by robots.txt).
 # Kingpin Bowling: the three valuables and code 0300 are two-source (IGN, Game8 JP) and match the owner's own play. VI Field Guide's sticky-bomb advice comes from PowerPyx and is contradicted by IGN and Game8 JP (a code opens the safe), so the code is given and the bomb is optional. The cutoff is unsourced, so the item stays best-guess with no lost_at.
 # Spoiler rule (ADR 0002, 2026-11-26): text never names a later mission;
 # cutoffs live in lost_at_mission.
@@ -90,7 +90,7 @@ items:
     verified: true
     evidence:
       basis: two-sources
-      note: "Bryson Powers: Vice and Beebom (same item order and wording, published a day apart, so not confirmed independent of each other), plus Jacob Fox's first-hand video description ('all five' = 3 cards + 2 magazines; footage not checked). VI Field Guide's missables FAQ counts two cards and PowerPyx and gtabase list two; this conflicts with the three-card count (pending VIFG demotion check; check Jacob Fox's footage to settle it). Victor Maravilla: Vice says 'in the fridge'; PowerPyx, Beebom, VI Field Guide and Leonida Streets put it on the fridge door."
+      note: "Three cards: KeenGamer says three and puts Bryson Powers on the laundry room washing machine (Leonida Streets copies it); Vandal counts three motel cards that can also be found elsewhere; VI Field Guide's 100% route lists Bryson Powers as a second copy in the laundry room. VI Field Guide's missables FAQ and PowerPyx count two because they list only the missable cards: Bryson Powers also sits on the table in the Vice Beach lifeguard hut (PowerPyx; VI Field Guide matches, counted once). Vice, Beebom and Jacob Fox's video description ('all five' = 3 cards + 2 magazines) agree. Victor Maravilla: Vice says 'in the fridge'; PowerPyx, Beebom, VI Field Guide and Leonida Streets put it on the fridge door. Round 9 (i56-motel-third-card, #56)."
     how_to: The Starlet Motel holds three collectible cards, Vicki, Victor Maravilla and Bryson Powers, plus two magazines, Help Me, Help You, Help Me and Children of Wizard Wang (the cover reads this on screen; some guides shorten it to Wizard Wang). The motel stops being your home at the gate. IGN lists an open-world copy of each card, so the motel cards aren't your only chance at the sets; take the magazines and cards while you can.
     location: Starlet Motel. Vicki is on the office bathroom floor by the toilet, Victor Maravilla is pinned to the communal kitchen fridge door, and Bryson Powers is on top of the laundry room washing machine. The magazines are at reception and on the cafeteria counter by the window.
     aliases:
@@ -113,6 +113,15 @@ items:
       - url: https://vifieldguide.com/guides/missables/
         title: "VI Field Guide: missables"
         accessed: "2026-11-29"
+      - url: https://www.keengamer.com/articles/guides/gta-6-chapter-2-guide-all-missables-and-things-to-do-before-checking-out/
+        title: "KeenGamer: Chapter 2 missables"
+        accessed: "2026-12-03"
+      - url: https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/tiene-contenido-perdible
+        title: "Vandal: GTA VI content you can lose"
+        accessed: "2026-12-03"
+      - url: https://vifieldguide.com/guides/100-percent-route/
+        title: "VI Field Guide: 100% route"
+        accessed: "2026-12-03"
       - url: https://www.powerpyx.com/gta-6-los-santos-corkers-collectible-card-set-locations/
         title: "PowerPyx: Los Santos Corkers card set locations"
         accessed: "2026-11-29"
