@@ -685,10 +685,11 @@ sets:
     group: exploration
     total: 7
     completion_target: 5
+    counts: sections
     visible_after_mission: feng-shui
     evidence:
       basis: explicit-source
-      note: Kenton calls a few hours after Island Dreams (PowerPyx, VI Field Guide, GTABase), so the gate is the next main mission, Feng Shui, the same anchor as the Search the Dive Sites optional mission (latest plausible, ADR 0008). 7 sets with 41 treasures; 5 sets for 100%. Sets 6 and 7 open in a later chapter, so the counter is not completable early. No trophy link, because This Was No Boat Accident is Kenton's job chain and not a count of sets (KeenGamer), though one earlier source read it as 7 shipwrecks.
+      note: "Kenton calls a few hours after Island Dreams (PowerPyx, VI Field Guide, GTABase), so the gate is the next main mission, Feng Shui, the same anchor as the Search the Dive Sites optional mission (latest plausible, ADR 0008). 7 sets with 41 treasures; 5 sets for 100%, counted in sections (the set is a site, ADR 0023). Sets 1 to 4 open at the set's gate: PowerPyx has the first two at once and the next three (Cinco Torres, Lujuriosa, Santa Sierra) after the optional Check in with Kenton, the VI Field Guide puts three sites in the first batch, and the optional mission itself opens after Search the Dive Sites. Santa Sierra and sets 6 and 7 take Welcome to Vice City (safe bound): KeenGamer says Santa Sierra joins the map later in Kenton's questline, PowerPyx has Kenton message sets 6 and 7 after Maritime Dispute, which opens after Welcome to Vice City, and the VI Field Guide holds only the last set for Kenton's Chapter 3 job. Set order follows KeenGamer and the VI Field Guide; PowerPyx and TechWiser swap sets 1 and 2 and sets 6 and 7. The counter is not completable early. No trophy link, because This Was No Boat Accident is Kenton's job chain and not a count of sets (KeenGamer), though one earlier source read it as 7 shipwrecks."
     sources:
       - url: https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/
         title: "PowerPyx: all Kenton sets locations (Search the Dive Sites)"
@@ -702,6 +703,745 @@ sets:
       - url: https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/
         title: "KeenGamer: GTA 6 trophy guide and platinum roadmap"
         accessed: 2026-11-29
+    spots:
+      - id: kenton-01
+        area: key-lento
+        section: "Nuestra Señora de La Noche"
+        location: "Antique Candlestick: at La Noche, south of the ship, by a big anchor with barrels piled near it."
+        visible_after_mission: feng-shui
+        evidence:
+          basis: two-sources
+          note: "Names, set and site in PowerPyx and KeenGamer; the position at the wreck in KeenGamer and TechWiser (south of the wreck by an anchor and barrels) (2026-12-03). The set's first batch opens the in-game day after Island Dreams (VI Field Guide, KeenGamer, PowerPyx), so the set's gate, Feng Shui, is kept."
+        sources:
+          - url: https://www.keengamer.com/articles/guides/gta-6-all-7-kentons-treasure-set-locations-and-rewards/
+            title: "KeenGamer: all 7 Kenton's treasure set locations"
+            accessed: 2026-12-03
+          - url: https://techwiser.com/kenton-sets-locations-gta-6/
+            title: "TechWiser: all Kenton sets locations"
+            accessed: 2026-12-03
+          - url: https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/
+            title: "PowerPyx: all Kenton sets locations (Search the Dive Sites)"
+            accessed: 2026-12-03
+      - id: kenton-02
+        area: key-lento
+        section: "Nuestra Señora de La Noche"
+        location: "Dragon Pipe: at La Noche, caught in a fishing net by the main mast."
+        visible_after_mission: feng-shui
+        evidence:
+          basis: two-sources
+          note: "Names, set and site in PowerPyx and KeenGamer; the position at the wreck in KeenGamer and TechWiser (around the main mast) (2026-12-03). The set's first batch opens the in-game day after Island Dreams (VI Field Guide, KeenGamer, PowerPyx), so the set's gate, Feng Shui, is kept."
+        sources:
+          - url: https://www.keengamer.com/articles/guides/gta-6-all-7-kentons-treasure-set-locations-and-rewards/
+            title: "KeenGamer: all 7 Kenton's treasure set locations"
+            accessed: 2026-12-03
+          - url: https://techwiser.com/kenton-sets-locations-gta-6/
+            title: "TechWiser: all Kenton sets locations"
+            accessed: 2026-12-03
+          - url: https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/
+            title: "PowerPyx: all Kenton sets locations (Search the Dive Sites)"
+            accessed: 2026-12-03
+      - id: kenton-03
+        area: key-lento
+        section: "Nuestra Señora de La Noche"
+        location: "Ivory Saint: at La Noche, on the hull's north side among planks and wreckage standing upright."
+        visible_after_mission: feng-shui
+        evidence:
+          basis: two-sources
+          note: "Names, set and site in PowerPyx and KeenGamer; the position at the wreck in KeenGamer and TechWiser (north side of the hull) (2026-12-03). The set's first batch opens the in-game day after Island Dreams (VI Field Guide, KeenGamer, PowerPyx), so the set's gate, Feng Shui, is kept."
+        sources:
+          - url: https://www.keengamer.com/articles/guides/gta-6-all-7-kentons-treasure-set-locations-and-rewards/
+            title: "KeenGamer: all 7 Kenton's treasure set locations"
+            accessed: 2026-12-03
+          - url: https://techwiser.com/kenton-sets-locations-gta-6/
+            title: "TechWiser: all Kenton sets locations"
+            accessed: 2026-12-03
+          - url: https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/
+            title: "PowerPyx: all Kenton sets locations (Search the Dive Sites)"
+            accessed: 2026-12-03
+      - id: kenton-04
+        area: key-lento
+        section: "Nuestra Señora de La Noche"
+        location: "Pewter Gauntlet: at La Noche, in rubble on the north side, not far from where the Ivory Saint lies."
+        visible_after_mission: feng-shui
+        evidence:
+          basis: two-sources
+          note: "Names, set and site in PowerPyx and KeenGamer; the position at the wreck in KeenGamer and TechWiser (north side, near the Ivory Saint) (2026-12-03). The set's first batch opens the in-game day after Island Dreams (VI Field Guide, KeenGamer, PowerPyx), so the set's gate, Feng Shui, is kept."
+        sources:
+          - url: https://www.keengamer.com/articles/guides/gta-6-all-7-kentons-treasure-set-locations-and-rewards/
+            title: "KeenGamer: all 7 Kenton's treasure set locations"
+            accessed: 2026-12-03
+          - url: https://techwiser.com/kenton-sets-locations-gta-6/
+            title: "TechWiser: all Kenton sets locations"
+            accessed: 2026-12-03
+          - url: https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/
+            title: "PowerPyx: all Kenton sets locations (Search the Dive Sites)"
+            accessed: 2026-12-03
+      - id: kenton-05
+        area: key-lento
+        section: "Nuestra Señora de La Noche"
+        location: "Purple Gemstone: at La Noche, by the stern, next to a barrel alongside the hull."
+        visible_after_mission: feng-shui
+        evidence:
+          basis: two-sources
+          note: "Names, set and site in PowerPyx and KeenGamer; the position at the wreck in KeenGamer and TechWiser (at the stern) (2026-12-03). The set's first batch opens the in-game day after Island Dreams (VI Field Guide, KeenGamer, PowerPyx), so the set's gate, Feng Shui, is kept."
+        sources:
+          - url: https://www.keengamer.com/articles/guides/gta-6-all-7-kentons-treasure-set-locations-and-rewards/
+            title: "KeenGamer: all 7 Kenton's treasure set locations"
+            accessed: 2026-12-03
+          - url: https://techwiser.com/kenton-sets-locations-gta-6/
+            title: "TechWiser: all Kenton sets locations"
+            accessed: 2026-12-03
+          - url: https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/
+            title: "PowerPyx: all Kenton sets locations (Search the Dive Sites)"
+            accessed: 2026-12-03
+      - id: kenton-06
+        area: key-lento
+        section: "Nuestra Señora de La Noche"
+        location: "Serpentine Statue: at La Noche's bow, partly covered by seaweed and rubble."
+        visible_after_mission: feng-shui
+        evidence:
+          basis: two-sources
+          note: "Names, set and site in PowerPyx and KeenGamer; the position at the wreck in KeenGamer and TechWiser (at the bow) (2026-12-03). The set's first batch opens the in-game day after Island Dreams (VI Field Guide, KeenGamer, PowerPyx), so the set's gate, Feng Shui, is kept."
+        sources:
+          - url: https://www.keengamer.com/articles/guides/gta-6-all-7-kentons-treasure-set-locations-and-rewards/
+            title: "KeenGamer: all 7 Kenton's treasure set locations"
+            accessed: 2026-12-03
+          - url: https://techwiser.com/kenton-sets-locations-gta-6/
+            title: "TechWiser: all Kenton sets locations"
+            accessed: 2026-12-03
+          - url: https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/
+            title: "PowerPyx: all Kenton sets locations (Search the Dive Sites)"
+            accessed: 2026-12-03
+      - id: kenton-07
+        area: key-lento
+        section: "Nuestra Señora de La Noche"
+        location: "Stained Doubloon: at La Noche, a chest buried in the seabed beside the stern; locate it with the metal detector."
+        visible_after_mission: feng-shui
+        evidence:
+          basis: two-sources
+          note: "Names, set and site in PowerPyx and KeenGamer; the position at the wreck in KeenGamer and TechWiser (a buried chest by the stern) (2026-12-03). The set's first batch opens the in-game day after Island Dreams (VI Field Guide, KeenGamer, PowerPyx), so the set's gate, Feng Shui, is kept."
+        sources:
+          - url: https://www.keengamer.com/articles/guides/gta-6-all-7-kentons-treasure-set-locations-and-rewards/
+            title: "KeenGamer: all 7 Kenton's treasure set locations"
+            accessed: 2026-12-03
+          - url: https://techwiser.com/kenton-sets-locations-gta-6/
+            title: "TechWiser: all Kenton sets locations"
+            accessed: 2026-12-03
+          - url: https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/
+            title: "PowerPyx: all Kenton sets locations (Search the Dive Sites)"
+            accessed: 2026-12-03
+      - id: kenton-08
+        area: key-lento
+        section: "Nuestra Señora de La Ética Laxa"
+        location: "Golden Pendant: at La Ética Laxa, under splintered timbers in the opening at the centre of the hull."
+        visible_after_mission: feng-shui
+        evidence:
+          basis: two-sources
+          note: "Names, set and site in PowerPyx and KeenGamer; the position at the wreck in KeenGamer and TechWiser (inside the hull's central opening) (2026-12-03). KeenGamer's first text sends the player here; the set's gate, Feng Shui, is kept."
+        sources:
+          - url: https://www.keengamer.com/articles/guides/gta-6-all-7-kentons-treasure-set-locations-and-rewards/
+            title: "KeenGamer: all 7 Kenton's treasure set locations"
+            accessed: 2026-12-03
+          - url: https://techwiser.com/kenton-sets-locations-gta-6/
+            title: "TechWiser: all Kenton sets locations"
+            accessed: 2026-12-03
+          - url: https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/
+            title: "PowerPyx: all Kenton sets locations (Search the Dive Sites)"
+            accessed: 2026-12-03
+      - id: kenton-09
+        area: key-lento
+        section: "Nuestra Señora de La Ética Laxa"
+        location: "Golden Chalice: at La Ética Laxa, on sand by a wooden crate near the opening in the hull's middle."
+        visible_after_mission: feng-shui
+        evidence:
+          basis: two-sources
+          note: "Names, set and site in PowerPyx and KeenGamer; the position at the wreck in KeenGamer and TechWiser (on sand by a crate near the hull's central opening) (2026-12-03). KeenGamer's first text sends the player here; the set's gate, Feng Shui, is kept."
+        sources:
+          - url: https://www.keengamer.com/articles/guides/gta-6-all-7-kentons-treasure-set-locations-and-rewards/
+            title: "KeenGamer: all 7 Kenton's treasure set locations"
+            accessed: 2026-12-03
+          - url: https://techwiser.com/kenton-sets-locations-gta-6/
+            title: "TechWiser: all Kenton sets locations"
+            accessed: 2026-12-03
+          - url: https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/
+            title: "PowerPyx: all Kenton sets locations (Search the Dive Sites)"
+            accessed: 2026-12-03
+      - id: kenton-10
+        area: key-lento
+        section: "Nuestra Señora de La Ética Laxa"
+        location: "Ancient Snuff Box: one of five treasures at La Ética Laxa; search the wreck with the metal detector."
+        visible_after_mission: feng-shui
+        evidence:
+          basis: two-sources
+          note: "Name, set and site in PowerPyx and KeenGamer (2026-12-03). KeenGamer puts it below a purple sea fan by broken timbers and TechWiser near the ship's mast, so the line names only the treasure and the site. KeenGamer's first text sends the player here; the set's gate, Feng Shui, is kept."
+        sources:
+          - url: https://www.keengamer.com/articles/guides/gta-6-all-7-kentons-treasure-set-locations-and-rewards/
+            title: "KeenGamer: all 7 Kenton's treasure set locations"
+            accessed: 2026-12-03
+          - url: https://techwiser.com/kenton-sets-locations-gta-6/
+            title: "TechWiser: all Kenton sets locations"
+            accessed: 2026-12-03
+          - url: https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/
+            title: "PowerPyx: all Kenton sets locations (Search the Dive Sites)"
+            accessed: 2026-12-03
+      - id: kenton-11
+        area: key-lento
+        section: "Nuestra Señora de La Ética Laxa"
+        location: "Ceremonial Spoon: at La Ética Laxa, next to the ship's broken hull."
+        visible_after_mission: feng-shui
+        evidence:
+          basis: two-sources
+          note: "Names, set and site in PowerPyx and KeenGamer; the position in KeenGamer (along the broken hull) and TechWiser (seabed past the southeastern side, by fallen metal railings) (2026-12-03). The two are compatible but vague, so the line keeps only the hull. KeenGamer's first text sends the player here; the set's gate, Feng Shui, is kept."
+        sources:
+          - url: https://www.keengamer.com/articles/guides/gta-6-all-7-kentons-treasure-set-locations-and-rewards/
+            title: "KeenGamer: all 7 Kenton's treasure set locations"
+            accessed: 2026-12-03
+          - url: https://techwiser.com/kenton-sets-locations-gta-6/
+            title: "TechWiser: all Kenton sets locations"
+            accessed: 2026-12-03
+          - url: https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/
+            title: "PowerPyx: all Kenton sets locations (Search the Dive Sites)"
+            accessed: 2026-12-03
+      - id: kenton-12
+        area: key-lento
+        section: "Nuestra Señora de La Ética Laxa"
+        location: "Battered Doubloon: at La Ética Laxa, a chest buried by the reef edge in the shade of a coral-covered rock."
+        visible_after_mission: feng-shui
+        evidence:
+          basis: two-sources
+          note: "Names, set and site in PowerPyx and KeenGamer; the position at the wreck in KeenGamer and TechWiser (a buried chest by the reef edge under a coral-covered rock) (2026-12-03). KeenGamer's first text sends the player here; the set's gate, Feng Shui, is kept."
+        sources:
+          - url: https://www.keengamer.com/articles/guides/gta-6-all-7-kentons-treasure-set-locations-and-rewards/
+            title: "KeenGamer: all 7 Kenton's treasure set locations"
+            accessed: 2026-12-03
+          - url: https://techwiser.com/kenton-sets-locations-gta-6/
+            title: "TechWiser: all Kenton sets locations"
+            accessed: 2026-12-03
+          - url: https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/
+            title: "PowerPyx: all Kenton sets locations (Search the Dive Sites)"
+            accessed: 2026-12-03
+      - id: kenton-13
+        area: key-lento
+        section: "Urca de Cinco Torres"
+        location: "Ancient Ceremonial Mask: one of the six pieces at Urca de Cinco Torres; sweep the wreck with the metal detector."
+        visible_after_mission: feng-shui
+        evidence:
+          basis: two-sources
+          note: "Name, set and site in PowerPyx and KeenGamer, the site also in the VI Field Guide (2026-12-03). Only TechWiser gives the position in the wreck, which is not enough, so the line names the treasure and the site. PowerPyx opens the set after Check in with Kenton (optional, Chapter 1), the VI Field Guide in the first batch; the set's gate, Feng Shui, is kept."
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/
+            title: "PowerPyx: all Kenton sets locations (Search the Dive Sites)"
+            accessed: 2026-12-03
+          - url: https://www.keengamer.com/articles/guides/gta-6-all-7-kentons-treasure-set-locations-and-rewards/
+            title: "KeenGamer: all 7 Kenton's treasure set locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/underwater-discoveries/
+            title: "VI Field Guide: underwater discoveries"
+            accessed: 2026-12-03
+      - id: kenton-14
+        area: key-lento
+        section: "Urca de Cinco Torres"
+        location: "Ceremonial Plate: found at the Urca de Cinco Torres wreck; one of six pieces, located with the metal detector."
+        visible_after_mission: feng-shui
+        evidence:
+          basis: two-sources
+          note: "Name, set and site in PowerPyx and KeenGamer, the site also in the VI Field Guide (2026-12-03). Only TechWiser gives the position in the wreck, which is not enough, so the line names the treasure and the site. PowerPyx opens the set after Check in with Kenton (optional, Chapter 1), the VI Field Guide in the first batch; the set's gate, Feng Shui, is kept."
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/
+            title: "PowerPyx: all Kenton sets locations (Search the Dive Sites)"
+            accessed: 2026-12-03
+          - url: https://www.keengamer.com/articles/guides/gta-6-all-7-kentons-treasure-set-locations-and-rewards/
+            title: "KeenGamer: all 7 Kenton's treasure set locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/underwater-discoveries/
+            title: "VI Field Guide: underwater discoveries"
+            accessed: 2026-12-03
+      - id: kenton-15
+        area: key-lento
+        section: "Urca de Cinco Torres"
+        location: "Golden Glove: part of the Urca de Cinco Torres set of six; use the metal detector at the wreck."
+        visible_after_mission: feng-shui
+        evidence:
+          basis: two-sources
+          note: "Name, set and site in PowerPyx and KeenGamer, the site also in the VI Field Guide (2026-12-03). Only TechWiser gives the position in the wreck, which is not enough, so the line names the treasure and the site. PowerPyx opens the set after Check in with Kenton (optional, Chapter 1), the VI Field Guide in the first batch; the set's gate, Feng Shui, is kept."
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/
+            title: "PowerPyx: all Kenton sets locations (Search the Dive Sites)"
+            accessed: 2026-12-03
+          - url: https://www.keengamer.com/articles/guides/gta-6-all-7-kentons-treasure-set-locations-and-rewards/
+            title: "KeenGamer: all 7 Kenton's treasure set locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/underwater-discoveries/
+            title: "VI Field Guide: underwater discoveries"
+            accessed: 2026-12-03
+      - id: kenton-16
+        area: key-lento
+        section: "Urca de Cinco Torres"
+        location: "Jade-Eye Cup: one of the six pieces at Urca de Cinco Torres; sweep the wreck with the metal detector."
+        visible_after_mission: feng-shui
+        evidence:
+          basis: two-sources
+          note: "Name, set and site in PowerPyx and KeenGamer, the site also in the VI Field Guide (2026-12-03). Only TechWiser gives the position in the wreck, which is not enough, so the line names the treasure and the site. PowerPyx opens the set after Check in with Kenton (optional, Chapter 1), the VI Field Guide in the first batch; the set's gate, Feng Shui, is kept."
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/
+            title: "PowerPyx: all Kenton sets locations (Search the Dive Sites)"
+            accessed: 2026-12-03
+          - url: https://www.keengamer.com/articles/guides/gta-6-all-7-kentons-treasure-set-locations-and-rewards/
+            title: "KeenGamer: all 7 Kenton's treasure set locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/underwater-discoveries/
+            title: "VI Field Guide: underwater discoveries"
+            accessed: 2026-12-03
+      - id: kenton-17
+        area: key-lento
+        section: "Urca de Cinco Torres"
+        location: "Rusty Doubloon: found at the Urca de Cinco Torres wreck; one of six pieces, located with the metal detector."
+        visible_after_mission: feng-shui
+        evidence:
+          basis: two-sources
+          note: "Name, set and site in PowerPyx and KeenGamer, the site also in the VI Field Guide (2026-12-03). Only TechWiser gives the position in the wreck, which is not enough, so the line names the treasure and the site. PowerPyx opens the set after Check in with Kenton (optional, Chapter 1), the VI Field Guide in the first batch; the set's gate, Feng Shui, is kept."
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/
+            title: "PowerPyx: all Kenton sets locations (Search the Dive Sites)"
+            accessed: 2026-12-03
+          - url: https://www.keengamer.com/articles/guides/gta-6-all-7-kentons-treasure-set-locations-and-rewards/
+            title: "KeenGamer: all 7 Kenton's treasure set locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/underwater-discoveries/
+            title: "VI Field Guide: underwater discoveries"
+            accessed: 2026-12-03
+      - id: kenton-18
+        area: key-lento
+        section: "Urca de Cinco Torres"
+        location: "Sacred Necklace: part of the Urca de Cinco Torres set of six; use the metal detector at the wreck."
+        visible_after_mission: feng-shui
+        evidence:
+          basis: two-sources
+          note: "Name, set and site in PowerPyx and KeenGamer, the site also in the VI Field Guide (2026-12-03). Only TechWiser gives the position in the wreck, which is not enough, so the line names the treasure and the site. PowerPyx opens the set after Check in with Kenton (optional, Chapter 1), the VI Field Guide in the first batch; the set's gate, Feng Shui, is kept."
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/
+            title: "PowerPyx: all Kenton sets locations (Search the Dive Sites)"
+            accessed: 2026-12-03
+          - url: https://www.keengamer.com/articles/guides/gta-6-all-7-kentons-treasure-set-locations-and-rewards/
+            title: "KeenGamer: all 7 Kenton's treasure set locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/underwater-discoveries/
+            title: "VI Field Guide: underwater discoveries"
+            accessed: 2026-12-03
+      - id: kenton-19
+        area: key-lento
+        section: "Nuestra Señora Lujuriosa"
+        location: "Ceremonial Bowl: one of the six pieces at Nuestra Señora Lujuriosa; sweep the wreck with the metal detector."
+        visible_after_mission: feng-shui
+        evidence:
+          basis: two-sources
+          note: "Name, set and site in PowerPyx and KeenGamer, the site also in the VI Field Guide (2026-12-03). Only TechWiser gives the position in the wreck, which is not enough, so the line names the treasure and the site. PowerPyx opens the set after Check in with Kenton (optional, Chapter 1), the VI Field Guide in its second stage; the set's gate, Feng Shui, is kept."
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/
+            title: "PowerPyx: all Kenton sets locations (Search the Dive Sites)"
+            accessed: 2026-12-03
+          - url: https://www.keengamer.com/articles/guides/gta-6-all-7-kentons-treasure-set-locations-and-rewards/
+            title: "KeenGamer: all 7 Kenton's treasure set locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/underwater-discoveries/
+            title: "VI Field Guide: underwater discoveries"
+            accessed: 2026-12-03
+      - id: kenton-20
+        area: key-lento
+        section: "Nuestra Señora Lujuriosa"
+        location: "Ceremonial Knife: found at the Lujuriosa wreck; one of six pieces, located with the metal detector."
+        visible_after_mission: feng-shui
+        evidence:
+          basis: two-sources
+          note: "Name, set and site in PowerPyx and KeenGamer, the site also in the VI Field Guide (2026-12-03). Only TechWiser gives the position in the wreck, which is not enough, so the line names the treasure and the site. PowerPyx opens the set after Check in with Kenton (optional, Chapter 1), the VI Field Guide in its second stage; the set's gate, Feng Shui, is kept."
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/
+            title: "PowerPyx: all Kenton sets locations (Search the Dive Sites)"
+            accessed: 2026-12-03
+          - url: https://www.keengamer.com/articles/guides/gta-6-all-7-kentons-treasure-set-locations-and-rewards/
+            title: "KeenGamer: all 7 Kenton's treasure set locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/underwater-discoveries/
+            title: "VI Field Guide: underwater discoveries"
+            accessed: 2026-12-03
+      - id: kenton-21
+        area: key-lento
+        section: "Nuestra Señora Lujuriosa"
+        location: "Golden Llama: part of the Nuestra Señora Lujuriosa set of six; use the metal detector at the wreck."
+        visible_after_mission: feng-shui
+        evidence:
+          basis: two-sources
+          note: "Name, set and site in PowerPyx and KeenGamer, the site also in the VI Field Guide (2026-12-03). Only TechWiser gives the position in the wreck, which is not enough, so the line names the treasure and the site. PowerPyx opens the set after Check in with Kenton (optional, Chapter 1), the VI Field Guide in its second stage; the set's gate, Feng Shui, is kept."
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/
+            title: "PowerPyx: all Kenton sets locations (Search the Dive Sites)"
+            accessed: 2026-12-03
+          - url: https://www.keengamer.com/articles/guides/gta-6-all-7-kentons-treasure-set-locations-and-rewards/
+            title: "KeenGamer: all 7 Kenton's treasure set locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/underwater-discoveries/
+            title: "VI Field Guide: underwater discoveries"
+            accessed: 2026-12-03
+      - id: kenton-22
+        area: key-lento
+        section: "Nuestra Señora Lujuriosa"
+        location: "Golden Statuette: one of the six pieces at Nuestra Señora Lujuriosa; sweep the wreck with the metal detector."
+        visible_after_mission: feng-shui
+        evidence:
+          basis: two-sources
+          note: "Name, set and site in PowerPyx and KeenGamer, the site also in the VI Field Guide (2026-12-03). Only TechWiser gives the position in the wreck, which is not enough, so the line names the treasure and the site. PowerPyx opens the set after Check in with Kenton (optional, Chapter 1), the VI Field Guide in its second stage; the set's gate, Feng Shui, is kept."
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/
+            title: "PowerPyx: all Kenton sets locations (Search the Dive Sites)"
+            accessed: 2026-12-03
+          - url: https://www.keengamer.com/articles/guides/gta-6-all-7-kentons-treasure-set-locations-and-rewards/
+            title: "KeenGamer: all 7 Kenton's treasure set locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/underwater-discoveries/
+            title: "VI Field Guide: underwater discoveries"
+            accessed: 2026-12-03
+      - id: kenton-23
+        area: key-lento
+        section: "Nuestra Señora Lujuriosa"
+        location: "Jade-Lobe Tankard: found at the Lujuriosa wreck; one of six pieces, located with the metal detector."
+        visible_after_mission: feng-shui
+        evidence:
+          basis: two-sources
+          note: "Name, set and site in PowerPyx and KeenGamer, the site also in the VI Field Guide (2026-12-03). Only TechWiser gives the position in the wreck, which is not enough, so the line names the treasure and the site. PowerPyx opens the set after Check in with Kenton (optional, Chapter 1), the VI Field Guide in its second stage; the set's gate, Feng Shui, is kept."
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/
+            title: "PowerPyx: all Kenton sets locations (Search the Dive Sites)"
+            accessed: 2026-12-03
+          - url: https://www.keengamer.com/articles/guides/gta-6-all-7-kentons-treasure-set-locations-and-rewards/
+            title: "KeenGamer: all 7 Kenton's treasure set locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/underwater-discoveries/
+            title: "VI Field Guide: underwater discoveries"
+            accessed: 2026-12-03
+      - id: kenton-24
+        area: key-lento
+        section: "Nuestra Señora Lujuriosa"
+        location: "Shiny Doubloon: part of the Nuestra Señora Lujuriosa set of six; use the metal detector at the wreck."
+        visible_after_mission: feng-shui
+        evidence:
+          basis: two-sources
+          note: "Name, set and site in PowerPyx and KeenGamer, the site also in the VI Field Guide (2026-12-03). Only TechWiser gives the position in the wreck, which is not enough, so the line names the treasure and the site. PowerPyx opens the set after Check in with Kenton (optional, Chapter 1), the VI Field Guide in its second stage; the set's gate, Feng Shui, is kept."
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/
+            title: "PowerPyx: all Kenton sets locations (Search the Dive Sites)"
+            accessed: 2026-12-03
+          - url: https://www.keengamer.com/articles/guides/gta-6-all-7-kentons-treasure-set-locations-and-rewards/
+            title: "KeenGamer: all 7 Kenton's treasure set locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/underwater-discoveries/
+            title: "VI Field Guide: underwater discoveries"
+            accessed: 2026-12-03
+      - id: kenton-25
+        area: key-lento
+        section: "Urca de Santa Sierra"
+        location: "Brass Spyglass: one of the six pieces at Urca de Santa Sierra; sweep the wreck with the metal detector."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: safe-bound
+          note: "Name, set and site in PowerPyx and KeenGamer, the site also in the VI Field Guide (2026-12-03). Only TechWiser gives the position in the wreck, which is not enough, so the line names the treasure and the site. KeenGamer says this wreck joins the map later in Kenton's questline, with no mission named; PowerPyx lists it among the three sites marked after Check in with Kenton. No source says it counts before the chapter where Kenton's finale opens, so the gate is Welcome to Vice City (safe bound, ADR 0008), the same as the underwater spot for this wreck."
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/
+            title: "PowerPyx: all Kenton sets locations (Search the Dive Sites)"
+            accessed: 2026-12-03
+          - url: https://www.keengamer.com/articles/guides/gta-6-all-7-kentons-treasure-set-locations-and-rewards/
+            title: "KeenGamer: all 7 Kenton's treasure set locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/underwater-discoveries/
+            title: "VI Field Guide: underwater discoveries"
+            accessed: 2026-12-03
+      - id: kenton-26
+        area: key-lento
+        section: "Urca de Santa Sierra"
+        location: "Dividing Compass: found at the Urca de Santa Sierra wreck; one of six pieces, located with the metal detector."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: safe-bound
+          note: "Name, set and site in PowerPyx and KeenGamer, the site also in the VI Field Guide (2026-12-03). Only TechWiser gives the position in the wreck, which is not enough, so the line names the treasure and the site. KeenGamer says this wreck joins the map later in Kenton's questline, with no mission named; PowerPyx lists it among the three sites marked after Check in with Kenton. No source says it counts before the chapter where Kenton's finale opens, so the gate is Welcome to Vice City (safe bound, ADR 0008), the same as the underwater spot for this wreck."
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/
+            title: "PowerPyx: all Kenton sets locations (Search the Dive Sites)"
+            accessed: 2026-12-03
+          - url: https://www.keengamer.com/articles/guides/gta-6-all-7-kentons-treasure-set-locations-and-rewards/
+            title: "KeenGamer: all 7 Kenton's treasure set locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/underwater-discoveries/
+            title: "VI Field Guide: underwater discoveries"
+            accessed: 2026-12-03
+      - id: kenton-27
+        area: key-lento
+        section: "Urca de Santa Sierra"
+        location: "Ornate Pocket Watch: part of the Urca de Santa Sierra set of six; use the metal detector at the wreck."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: safe-bound
+          note: "Name, set and site in PowerPyx and KeenGamer, the site also in the VI Field Guide (2026-12-03). Only TechWiser gives the position in the wreck, which is not enough, so the line names the treasure and the site. KeenGamer says this wreck joins the map later in Kenton's questline, with no mission named; PowerPyx lists it among the three sites marked after Check in with Kenton. No source says it counts before the chapter where Kenton's finale opens, so the gate is Welcome to Vice City (safe bound, ADR 0008), the same as the underwater spot for this wreck."
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/
+            title: "PowerPyx: all Kenton sets locations (Search the Dive Sites)"
+            accessed: 2026-12-03
+          - url: https://www.keengamer.com/articles/guides/gta-6-all-7-kentons-treasure-set-locations-and-rewards/
+            title: "KeenGamer: all 7 Kenton's treasure set locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/underwater-discoveries/
+            title: "VI Field Guide: underwater discoveries"
+            accessed: 2026-12-03
+      - id: kenton-28
+        area: key-lento
+        section: "Urca de Santa Sierra"
+        location: "Santa Sierra Bell: one of the six pieces at Urca de Santa Sierra; sweep the wreck with the metal detector."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: safe-bound
+          note: "Name, set and site in PowerPyx and KeenGamer, the site also in the VI Field Guide (2026-12-03). Only TechWiser gives the position in the wreck, which is not enough, so the line names the treasure and the site. KeenGamer says this wreck joins the map later in Kenton's questline, with no mission named; PowerPyx lists it among the three sites marked after Check in with Kenton. No source says it counts before the chapter where Kenton's finale opens, so the gate is Welcome to Vice City (safe bound, ADR 0008), the same as the underwater spot for this wreck."
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/
+            title: "PowerPyx: all Kenton sets locations (Search the Dive Sites)"
+            accessed: 2026-12-03
+          - url: https://www.keengamer.com/articles/guides/gta-6-all-7-kentons-treasure-set-locations-and-rewards/
+            title: "KeenGamer: all 7 Kenton's treasure set locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/underwater-discoveries/
+            title: "VI Field Guide: underwater discoveries"
+            accessed: 2026-12-03
+      - id: kenton-29
+        area: key-lento
+        section: "Urca de Santa Sierra"
+        location: "Silver Hip Flask: found at the Urca de Santa Sierra wreck; one of six pieces, located with the metal detector."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: safe-bound
+          note: "Name, set and site in PowerPyx and KeenGamer, the site also in the VI Field Guide (2026-12-03). Only TechWiser gives the position in the wreck, which is not enough, so the line names the treasure and the site. KeenGamer says this wreck joins the map later in Kenton's questline, with no mission named; PowerPyx lists it among the three sites marked after Check in with Kenton. No source says it counts before the chapter where Kenton's finale opens, so the gate is Welcome to Vice City (safe bound, ADR 0008), the same as the underwater spot for this wreck."
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/
+            title: "PowerPyx: all Kenton sets locations (Search the Dive Sites)"
+            accessed: 2026-12-03
+          - url: https://www.keengamer.com/articles/guides/gta-6-all-7-kentons-treasure-set-locations-and-rewards/
+            title: "KeenGamer: all 7 Kenton's treasure set locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/underwater-discoveries/
+            title: "VI Field Guide: underwater discoveries"
+            accessed: 2026-12-03
+      - id: kenton-30
+        area: key-lento
+        section: "Urca de Santa Sierra"
+        location: "Worn Doubloon: part of the Urca de Santa Sierra set of six; use the metal detector at the wreck."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: safe-bound
+          note: "Name, set and site in PowerPyx and KeenGamer, the site also in the VI Field Guide (2026-12-03). Only TechWiser gives the position in the wreck, which is not enough, so the line names the treasure and the site. KeenGamer says this wreck joins the map later in Kenton's questline, with no mission named; PowerPyx lists it among the three sites marked after Check in with Kenton. No source says it counts before the chapter where Kenton's finale opens, so the gate is Welcome to Vice City (safe bound, ADR 0008), the same as the underwater spot for this wreck."
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/
+            title: "PowerPyx: all Kenton sets locations (Search the Dive Sites)"
+            accessed: 2026-12-03
+          - url: https://www.keengamer.com/articles/guides/gta-6-all-7-kentons-treasure-set-locations-and-rewards/
+            title: "KeenGamer: all 7 Kenton's treasure set locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/underwater-discoveries/
+            title: "VI Field Guide: underwater discoveries"
+            accessed: 2026-12-03
+      - id: kenton-31
+        area: mariana-county
+        section: "Belpoint Strait"
+        location: "Avian Plate: one of the five treasures in Belpoint Strait; search the dive area with the metal detector."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: safe-bound
+          note: "Name, set and site in PowerPyx and KeenGamer, the site also in the VI Field Guide (2026-12-03). Only TechWiser gives the position in the dive area, which is not enough, so the line names the treasure and the site. PowerPyx has Kenton message sets 6 and 7 after Maritime Dispute; the VI Field Guide holds only the last set for Kenton's Chapter 3 job and gives no stage for this one. Maritime Dispute opens after Welcome to Vice City, so that is the safe bound (ADR 0008). PowerPyx and TechWiser list this site as set 7 and Bobcat as set 6; KeenGamer and the VI Field Guide order is used."
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/
+            title: "PowerPyx: all Kenton sets locations (Search the Dive Sites)"
+            accessed: 2026-12-03
+          - url: https://www.keengamer.com/articles/guides/gta-6-all-7-kentons-treasure-set-locations-and-rewards/
+            title: "KeenGamer: all 7 Kenton's treasure set locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/guides/side-contacts/
+            title: "VI Field Guide: side contacts"
+            accessed: 2026-12-03
+      - id: kenton-32
+        area: mariana-county
+        section: "Belpoint Strait"
+        location: "Ancient Ingot: part of the Belpoint Strait set of five; use the metal detector underwater there."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: safe-bound
+          note: "Name, set and site in PowerPyx and KeenGamer, the site also in the VI Field Guide (2026-12-03). Only TechWiser gives the position in the dive area, which is not enough, so the line names the treasure and the site. PowerPyx has Kenton message sets 6 and 7 after Maritime Dispute; the VI Field Guide holds only the last set for Kenton's Chapter 3 job and gives no stage for this one. Maritime Dispute opens after Welcome to Vice City, so that is the safe bound (ADR 0008). PowerPyx and TechWiser list this site as set 7 and Bobcat as set 6; KeenGamer and the VI Field Guide order is used."
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/
+            title: "PowerPyx: all Kenton sets locations (Search the Dive Sites)"
+            accessed: 2026-12-03
+          - url: https://www.keengamer.com/articles/guides/gta-6-all-7-kentons-treasure-set-locations-and-rewards/
+            title: "KeenGamer: all 7 Kenton's treasure set locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/guides/side-contacts/
+            title: "VI Field Guide: side contacts"
+            accessed: 2026-12-03
+      - id: kenton-33
+        area: mariana-county
+        section: "Belpoint Strait"
+        location: "Golden Fish: one of the five treasures in Belpoint Strait; search the dive area with the metal detector."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: safe-bound
+          note: "Name, set and site in PowerPyx and KeenGamer, the site also in the VI Field Guide (2026-12-03). Only TechWiser gives the position in the dive area, which is not enough, so the line names the treasure and the site. PowerPyx has Kenton message sets 6 and 7 after Maritime Dispute; the VI Field Guide holds only the last set for Kenton's Chapter 3 job and gives no stage for this one. Maritime Dispute opens after Welcome to Vice City, so that is the safe bound (ADR 0008). PowerPyx and TechWiser list this site as set 7 and Bobcat as set 6; KeenGamer and the VI Field Guide order is used."
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/
+            title: "PowerPyx: all Kenton sets locations (Search the Dive Sites)"
+            accessed: 2026-12-03
+          - url: https://www.keengamer.com/articles/guides/gta-6-all-7-kentons-treasure-set-locations-and-rewards/
+            title: "KeenGamer: all 7 Kenton's treasure set locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/guides/side-contacts/
+            title: "VI Field Guide: side contacts"
+            accessed: 2026-12-03
+      - id: kenton-34
+        area: mariana-county
+        section: "Belpoint Strait"
+        location: "Lover's Grail: part of the Belpoint Strait set of five; use the metal detector underwater there."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: safe-bound
+          note: "Name, set and site in PowerPyx and KeenGamer, the site also in the VI Field Guide (2026-12-03). Only TechWiser gives the position in the dive area, which is not enough, so the line names the treasure and the site. PowerPyx has Kenton message sets 6 and 7 after Maritime Dispute; the VI Field Guide holds only the last set for Kenton's Chapter 3 job and gives no stage for this one. Maritime Dispute opens after Welcome to Vice City, so that is the safe bound (ADR 0008). PowerPyx and TechWiser list this site as set 7 and Bobcat as set 6; KeenGamer and the VI Field Guide order is used."
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/
+            title: "PowerPyx: all Kenton sets locations (Search the Dive Sites)"
+            accessed: 2026-12-03
+          - url: https://www.keengamer.com/articles/guides/gta-6-all-7-kentons-treasure-set-locations-and-rewards/
+            title: "KeenGamer: all 7 Kenton's treasure set locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/guides/side-contacts/
+            title: "VI Field Guide: side contacts"
+            accessed: 2026-12-03
+      - id: kenton-35
+        area: mariana-county
+        section: "Belpoint Strait"
+        location: "Ancient Bracelet: one of the five treasures in Belpoint Strait; search the dive area with the metal detector."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: safe-bound
+          note: "Name, set and site in PowerPyx and KeenGamer, the site also in the VI Field Guide (2026-12-03). Only TechWiser gives the position in the dive area, which is not enough, so the line names the treasure and the site. PowerPyx has Kenton message sets 6 and 7 after Maritime Dispute; the VI Field Guide holds only the last set for Kenton's Chapter 3 job and gives no stage for this one. Maritime Dispute opens after Welcome to Vice City, so that is the safe bound (ADR 0008). PowerPyx and TechWiser list this site as set 7 and Bobcat as set 6; KeenGamer and the VI Field Guide order is used."
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/
+            title: "PowerPyx: all Kenton sets locations (Search the Dive Sites)"
+            accessed: 2026-12-03
+          - url: https://www.keengamer.com/articles/guides/gta-6-all-7-kentons-treasure-set-locations-and-rewards/
+            title: "KeenGamer: all 7 Kenton's treasure set locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/guides/side-contacts/
+            title: "VI Field Guide: side contacts"
+            accessed: 2026-12-03
+      - id: kenton-36
+        area: mariana-county
+        section: "Bobcat Dive Site"
+        location: "Astrolabe: one of the six treasures in the Bobcat Dive Site; search the area with the metal detector."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: safe-bound
+          note: "Name, set and site in PowerPyx and KeenGamer, the site also in the VI Field Guide (2026-12-03). Only TechWiser gives the position in the dive area, which is not enough, so the line names the treasure and the site. PowerPyx has Kenton message sets 6 and 7 after Maritime Dispute; the VI Field Guide holds this set for Kenton's last Chapter 3 job. Maritime Dispute opens after Welcome to Vice City, so that is the safe bound (ADR 0008). PowerPyx and TechWiser list this site as set 6 and Belpoint as set 7; KeenGamer and the VI Field Guide order is used."
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/
+            title: "PowerPyx: all Kenton sets locations (Search the Dive Sites)"
+            accessed: 2026-12-03
+          - url: https://www.keengamer.com/articles/guides/gta-6-all-7-kentons-treasure-set-locations-and-rewards/
+            title: "KeenGamer: all 7 Kenton's treasure set locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/guides/side-contacts/
+            title: "VI Field Guide: side contacts"
+            accessed: 2026-12-03
+      - id: kenton-37
+        area: mariana-county
+        section: "Bobcat Dive Site"
+        location: "Captain's Whistle: part of the Bobcat Dive Site set of six; use the metal detector underwater there."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: safe-bound
+          note: "Name, set and site in PowerPyx and KeenGamer, the site also in the VI Field Guide (2026-12-03). Only TechWiser gives the position in the dive area, which is not enough, so the line names the treasure and the site. PowerPyx has Kenton message sets 6 and 7 after Maritime Dispute; the VI Field Guide holds this set for Kenton's last Chapter 3 job. Maritime Dispute opens after Welcome to Vice City, so that is the safe bound (ADR 0008). PowerPyx and TechWiser list this site as set 6 and Belpoint as set 7; KeenGamer and the VI Field Guide order is used."
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/
+            title: "PowerPyx: all Kenton sets locations (Search the Dive Sites)"
+            accessed: 2026-12-03
+          - url: https://www.keengamer.com/articles/guides/gta-6-all-7-kentons-treasure-set-locations-and-rewards/
+            title: "KeenGamer: all 7 Kenton's treasure set locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/guides/side-contacts/
+            title: "VI Field Guide: side contacts"
+            accessed: 2026-12-03
+      - id: kenton-38
+        area: mariana-county
+        section: "Bobcat Dive Site"
+        location: "Ceramic Pirate: one of the six treasures in the Bobcat Dive Site; search the area with the metal detector."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: safe-bound
+          note: "Name, set and site in PowerPyx and KeenGamer, the site also in the VI Field Guide (2026-12-03). Only TechWiser gives the position in the dive area, which is not enough, so the line names the treasure and the site. PowerPyx has Kenton message sets 6 and 7 after Maritime Dispute; the VI Field Guide holds this set for Kenton's last Chapter 3 job. Maritime Dispute opens after Welcome to Vice City, so that is the safe bound (ADR 0008). PowerPyx and TechWiser list this site as set 6 and Belpoint as set 7; KeenGamer and the VI Field Guide order is used."
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/
+            title: "PowerPyx: all Kenton sets locations (Search the Dive Sites)"
+            accessed: 2026-12-03
+          - url: https://www.keengamer.com/articles/guides/gta-6-all-7-kentons-treasure-set-locations-and-rewards/
+            title: "KeenGamer: all 7 Kenton's treasure set locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/guides/side-contacts/
+            title: "VI Field Guide: side contacts"
+            accessed: 2026-12-03
+      - id: kenton-39
+        area: mariana-county
+        section: "Bobcat Dive Site"
+        location: "Ivory Sundial: part of the Bobcat Dive Site set of six; use the metal detector underwater there."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: safe-bound
+          note: "Name, set and site in PowerPyx and KeenGamer, the site also in the VI Field Guide (2026-12-03). Only TechWiser gives the position in the dive area, which is not enough, so the line names the treasure and the site. PowerPyx has Kenton message sets 6 and 7 after Maritime Dispute; the VI Field Guide holds this set for Kenton's last Chapter 3 job. Maritime Dispute opens after Welcome to Vice City, so that is the safe bound (ADR 0008). PowerPyx and TechWiser list this site as set 6 and Belpoint as set 7; KeenGamer and the VI Field Guide order is used."
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/
+            title: "PowerPyx: all Kenton sets locations (Search the Dive Sites)"
+            accessed: 2026-12-03
+          - url: https://www.keengamer.com/articles/guides/gta-6-all-7-kentons-treasure-set-locations-and-rewards/
+            title: "KeenGamer: all 7 Kenton's treasure set locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/guides/side-contacts/
+            title: "VI Field Guide: side contacts"
+            accessed: 2026-12-03
+      - id: kenton-40
+        area: mariana-county
+        section: "Bobcat Dive Site"
+        location: "Naval Hourglass: one of the six treasures in the Bobcat Dive Site; search the area with the metal detector."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: safe-bound
+          note: "Name, set and site in PowerPyx and KeenGamer, the site also in the VI Field Guide (2026-12-03). Only TechWiser gives the position in the dive area, which is not enough, so the line names the treasure and the site. PowerPyx has Kenton message sets 6 and 7 after Maritime Dispute; the VI Field Guide holds this set for Kenton's last Chapter 3 job. Maritime Dispute opens after Welcome to Vice City, so that is the safe bound (ADR 0008). PowerPyx and TechWiser list this site as set 6 and Belpoint as set 7; KeenGamer and the VI Field Guide order is used."
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/
+            title: "PowerPyx: all Kenton sets locations (Search the Dive Sites)"
+            accessed: 2026-12-03
+          - url: https://www.keengamer.com/articles/guides/gta-6-all-7-kentons-treasure-set-locations-and-rewards/
+            title: "KeenGamer: all 7 Kenton's treasure set locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/guides/side-contacts/
+            title: "VI Field Guide: side contacts"
+            accessed: 2026-12-03
+      - id: kenton-41
+        area: mariana-county
+        section: "Bobcat Dive Site"
+        location: "Pirate's Buckle: part of the Bobcat Dive Site set of six; use the metal detector underwater there."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: safe-bound
+          note: "Name, set and site in PowerPyx and KeenGamer, the site also in the VI Field Guide (2026-12-03). Only TechWiser gives the position in the dive area, which is not enough, so the line names the treasure and the site. PowerPyx has Kenton message sets 6 and 7 after Maritime Dispute; the VI Field Guide holds this set for Kenton's last Chapter 3 job. Maritime Dispute opens after Welcome to Vice City, so that is the safe bound (ADR 0008). PowerPyx and TechWiser list this site as set 6 and Belpoint as set 7; KeenGamer and the VI Field Guide order is used."
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/
+            title: "PowerPyx: all Kenton sets locations (Search the Dive Sites)"
+            accessed: 2026-12-03
+          - url: https://www.keengamer.com/articles/guides/gta-6-all-7-kentons-treasure-set-locations-and-rewards/
+            title: "KeenGamer: all 7 Kenton's treasure set locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/guides/side-contacts/
+            title: "VI Field Guide: side contacts"
+            accessed: 2026-12-03
   - id: reading-material
     name: Magazines, books and comics
     group: exploration
