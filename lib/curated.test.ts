@@ -1695,6 +1695,61 @@ describe("parseCurated", () => {
       expect(() => parseCurated(raw)).toThrow(error);
     });
   });
+  describe("requires (ADR 0021)", () => {
+    it.each(["ultimate", "gta-plus"])(
+      "is accepted on an item and on a POI, and kept (%s)",
+      (edition) => {
+        const raw = fixtureRaw();
+        raw.itemFiles.m3.items[0].requires = edition;
+        raw.pois.pois[0].requires = edition;
+        const data = parseCurated(raw);
+        expect(data.items.find((i) => i.id === "a")?.requires).toBe(edition);
+        expect(data.pois.find((p) => p.id === "p1")?.requires).toBe(edition);
+        expect(data.items.find((i) => i.id === "b")).not.toHaveProperty(
+          "requires",
+        );
+      },
+    );
+
+    it.each([
+      {
+        name: "an item with an unknown edition",
+        edit: (r: FixtureRaw) => (r.itemFiles.m3.items[0].requires = "deluxe"),
+        error: "items/m3.yaml: items.0.requires",
+      },
+      {
+        name: "an item with a wrong-case edition",
+        edit: (r: FixtureRaw) =>
+          (r.itemFiles.m3.items[0].requires = "Ultimate"),
+        error: "items/m3.yaml: items.0.requires",
+      },
+      {
+        name: "a POI with an unknown edition",
+        edit: (r: FixtureRaw) => (r.pois.pois[0].requires = "deluxe"),
+        error: "pois.yaml: pois.0.requires",
+      },
+      {
+        name: "a main mission",
+        edit: (r: FixtureRaw) => (r.missions.missions[0].requires = "ultimate"),
+        error: "missions.yaml",
+      },
+      {
+        name: "a trophy",
+        edit: (r: FixtureRaw) => (r.trophies.trophies[0].requires = "ultimate"),
+        error: "trophies.yaml",
+      },
+      {
+        name: "a collectible set",
+        edit: (r: FixtureRaw) => (r.collectibles.sets[0].requires = "ultimate"),
+        error: "collectibles.yaml",
+      },
+    ])("is rejected on $name", ({ edit, error }) => {
+      const raw = fixtureRaw();
+      edit(raw);
+      expect(() => parseCurated(raw)).toThrow(error);
+    });
+  });
+
   describe("aliases (ADR 0020)", () => {
     // Item a is items/m3.yaml index 0, optional o1 is missions.8 and POI p1 is
     // pois.0.

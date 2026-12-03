@@ -200,6 +200,54 @@ describe("db:migrate script", { timeout: 30_000 }, () => {
     }
   });
 
+  it("upgrades a database at 0004 with a progress row, keeping it and defaulting both editions to unowned", () => {
+    const folder = mkdtempSync(join(tmpdir(), "leonida-migrations-"));
+    const file = dbs.empty();
+    try {
+      cpSync(fileURLToPath(new URL("../../drizzle", import.meta.url)), folder, {
+        recursive: true,
+      });
+      const journalPath = join(folder, "meta", "_journal.json");
+      const journal = JSON.parse(readFileSync(journalPath, "utf8"));
+      journal.entries = journal.entries.filter(
+        (e: { tag: string }) => e.tag <= "0004_poi_visits",
+      );
+      writeFileSync(journalPath, JSON.stringify(journal));
+
+      const old = new Database(file);
+      migrate(drizzle(old), { migrationsFolder: folder });
+      old.exec(
+        "insert into progress (id, current_mission, theme, updated_at) values (1, 'gone-fishing', 'dark', 1);" +
+          "insert into item_checks (item_id, checked_at) values ('keep-me', 1)",
+      );
+      old.close();
+
+      runMigrateScript(file);
+
+      const after = new Database(file, { readonly: true });
+      expect(
+        after
+          .prepare(
+            "select current_mission, theme, owns_ultimate, owns_gta_plus from progress",
+          )
+          .all(),
+      ).toEqual([
+        {
+          current_mission: "gone-fishing",
+          theme: "dark",
+          owns_ultimate: 0,
+          owns_gta_plus: 0,
+        },
+      ]);
+      expect(after.prepare("select item_id from item_checks").all()).toEqual([
+        { item_id: "keep-me" },
+      ]);
+      after.close();
+    } finally {
+      rmSync(folder, { recursive: true, force: true });
+    }
+  });
+
   it("fails without DATABASE_PATH", () => {
     expect(() => runMigrateScript()).toThrow();
   });
