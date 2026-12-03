@@ -36,6 +36,13 @@
       "when": 1796050858639,
       "tag": "0004_poi_visits",
       "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "6",
+      "when": 1796265881309,
+      "tag": "0005_search_misses",
+      "breakpoints": true
     }
   ]
 }

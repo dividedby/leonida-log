@@ -76,6 +76,17 @@ export function normalizeQuery(q: string): string[] {
 }
 
 /**
+ * The key a zero-result search is logged under (ADR 0020): the normalised words
+ * of the first 100 characters joined by one space. Null when nothing is left.
+ * It is built from the query alone, so a hidden title and nonsense give the
+ * same shape.
+ */
+export function missKey(q: string): string | null {
+  const words = normalizeQuery(q);
+  return words.length === 0 ? null : words.join(" ");
+}
+
+/**
  * The searchable text of an entry kind, normalised. It depends on the entry
  * alone, so it is kept per object and a search over the whole data set
  * normalises each entry once. The cache is keyed by entry only, so each kind
