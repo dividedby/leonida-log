@@ -1,11 +1,12 @@
 import type { CuratedData } from "./curated";
-import { missionTitle, missionsInChapter, pickerChapters } from "./gates";
+import { missionsInChapter, pickerChapters } from "./gates";
 
 /**
  * View model for the story-position picker (docs/design.md, Flow 1). Plain
  * data the page renders as-is. It is addressed by chapter number and global
  * mission order only: slugs spell titles, so none reach the client or a URL.
- * A mission's title appears only for the one the user selected.
+ * The opened chapter lists every mission's title (ADR 0002, 2026-12-02); no
+ * other chapter's titles appear, and a chapter's name only once reached.
  */
 
 export interface PickerSelection {
@@ -22,7 +23,12 @@ export type PickerView =
   | {
       step: "mission";
       chapter: { order: number; label: string };
-      missions: { order: number; number: number; selected: boolean }[];
+      missions: {
+        order: number;
+        number: number;
+        title: string;
+        selected: boolean;
+      }[];
       selected: { order: number; number: number; title: string } | null;
     };
 
@@ -59,13 +65,14 @@ export function pickerView(
     missions: missions.map((m) => ({
       order: m.order,
       number: m.number,
+      title: m.title,
       selected: m === picked,
     })),
     selected: picked
       ? {
           order: picked.order,
           number: picked.number,
-          title: missionTitle(data, picked.slug),
+          title: picked.title,
         }
       : null,
   };

@@ -1,7 +1,7 @@
 # 2. Spoiler gating by current mission
 
 Date: 2026-11-25
-Status: Accepted. Extended 2026-11-27 by [ADR 0010](0010-map-by-area.md): areas are gated like missions. Extended 2026-11-29 by [ADR 0012](0012-stats-how-to.md): the Stats how-to is gated like items. Extended 2026-11-29 by [ADR 0014](0014-trophy-list.md): trophies are gated like mission titles, with their linked entries counted on the detail page. Extended 2026-11-29 by [ADR 0015](0015-search.md): search runs only over visible items, opened optional missions and reached areas, so it is never an oracle for hidden ones. Extended 2026-11-29 by [ADR 0016](0016-collectible-counters.md): collectible sets are gated like training entries, as a LockedRow count per group, and a count kept on a set that is hidden again counts nowhere. Extended 2026-11-29 by [ADR 0018](0018-points-of-interest.md): points of interest are gated like training entries, as a LockedRow count per kind on Places and no count on the Map, and a found mark on a POI that is hidden again counts nowhere. Extended 2026-11-30 by [ADR 0019](0019-romance-and-criminal-profile.md): the Romance and Criminal profile entries are gated on `visible_after_mission`, and the Romance stakes block has its own later gate. Extended 2026-12-02 by [ADR 0020](0020-search-aliases-and-misses.md): aliases are visible only with their entry under the same text rules, search covers visible POIs, and the zero-result log is write-only from the player's side.
+Status: Accepted. Extended 2026-11-27 by [ADR 0010](0010-map-by-area.md): areas are gated like missions. Extended 2026-11-29 by [ADR 0012](0012-stats-how-to.md): the Stats how-to is gated like items. Extended 2026-11-29 by [ADR 0014](0014-trophy-list.md): trophies are gated like mission titles, with their linked entries counted on the detail page. Extended 2026-11-29 by [ADR 0015](0015-search.md): search runs only over visible items, opened optional missions and reached areas, so it is never an oracle for hidden ones. Extended 2026-11-29 by [ADR 0016](0016-collectible-counters.md): collectible sets are gated like training entries, as a LockedRow count per group, and a count kept on a set that is hidden again counts nowhere. Extended 2026-11-29 by [ADR 0018](0018-points-of-interest.md): points of interest are gated like training entries, as a LockedRow count per kind on Places and no count on the Map, and a found mark on a POI that is hidden again counts nowhere. Extended 2026-11-30 by [ADR 0019](0019-romance-and-criminal-profile.md): the Romance and Criminal profile entries are gated on `visible_after_mission`, and the Romance stakes block has its own later gate. Extended 2026-12-02 by [ADR 0020](0020-search-aliases-and-misses.md): aliases are visible only with their entry under the same text rules, search covers visible POIs, and the zero-result log is write-only from the player's side. Amended 2026-12-02 (owner ruling): the picker lists every mission title in the chapter the user opens (fifth amendment).
 
 ## Context
 
@@ -34,9 +34,9 @@ Optional missions (second amendment, 2026-11-26):
 
 Picker addressing (third amendment, 2026-11-27):
 
-- The picker addresses chapters and missions by number only: the chapter's `order` and the mission's global `order`. Mission and chapter slugs are kebab-cased titles, so a slug in a URL, hidden field or client payload would name the mission. The server action maps the submitted order to a slug (`missionFromOrder`). A title appears only for the selected mission.
+- The picker addresses chapters and missions by number only: the chapter's `order` and the mission's global `order`. Mission and chapter slugs are kebab-cased titles, so a slug in a URL, hidden field or client payload would name the mission. The server action maps the submitted order to a slug (`missionFromOrder`). The original rule showed a title only for the selected mission; the fifth amendment (2026-12-02) replaces that with every title in the opened chapter.
 - Home's "Mission N of M" is chapter-relative (the mission's number in its chapter, the chapter's mission count). The current mission's chapter and title are reached, so they show.
-- Enforced by `lib/picker.test.ts` and `lib/home.test.ts`, which run every mission as the current one against the real curated data and fail if any later main mission title or slug, an unopened optional or an unreached chapter name appears.
+- Enforced by `lib/picker.test.ts` and `lib/home.test.ts`, which run every mission as the current one against the real curated data and fail if any main mission title outside the opened chapter, any slug, an unopened optional or an unreached chapter name appears.
 
 Checklist, detail and done pages (fourth amendment, 2026-11-27):
 
@@ -46,9 +46,17 @@ Checklist, detail and done pages (fourth amendment, 2026-11-27):
 - Marking a mission done posts the current mission's global order, never a slug, and moves exactly one mission; a stale or repeated form is a no-op. Crossing a gate needs the `/done` confirmation.
 - Enforced by `lib/checklist.test.ts` and `lib/done.test.ts`, which run every mission as the current one against the real curated data and fail if a later main mission title, an unopened optional or an unreached chapter name appears.
 
+Picker titles (fifth amendment, 2026-12-02, owner ruling):
+
+- Why: users don't know their mission number, so a list of "Mission 1, Mission 2…" doesn't help them find where they are. The picker now lists every mission's number and title in the chapter the user opens.
+- Still hidden: chapter names stay "Chapter N" until reached (the chapter step lists no mission title at all); the titles of every other chapter's missions never appear, whichever chapter is opened or selected; optional missions never enter the picker; no slug appears in a URL, hidden field or client payload. URLs, hidden fields and the action stay order-only (`?chapter=<n>&mission=<global order>`, `missionFromOrder`).
+- A user who opens a chapter past the one they have reached sees that chapter's mission titles. That is the deliberate cost of the ruling; the chapter's name stays hidden and nothing else changes in the spoiler model.
+- `missionsInChapter` carries the title; `lib/gates.ts` otherwise still returns ids and numbers only.
+- Enforced by `lib/picker.test.ts`, which opens every chapter of the real curated data (with and without a selected mission, and with every mission as the current one) and fails if a title outside the opened chapter, a slug, an unopened optional or an unreached chapter name appears, and checks the opened chapter's titles do appear.
+
 ## Consequences
 
 - Every item must carry `visible_after_mission`, the single visibility field; curated data validation fails without it.
-- The onboarding mission picker must itself be spoiler-safe: chapter first (named "Chapter N" until reached), then missions within the chosen chapter listed by number, with a title revealed only for the one the user selects.
-- `lib/gates.ts` returns mission ids and numbers, never titles. Titles come from a separate lookup, so each place a title is shown is a deliberate, reviewable call.
+- The onboarding mission picker must itself be spoiler-safe: chapter first (named "Chapter N" until reached), then missions within the chosen chapter listed by number and title (fifth amendment, 2026-12-02); no other chapter's titles are shown.
+- `lib/gates.ts` returns mission ids and numbers, never titles, except `missionsInChapter` for the picker's opened chapter. Other titles come from a separate lookup, so each place a title is shown is a deliberate, reviewable call.
 - Opening later content on purpose (a spoiler mode) is a setting, off by default. Not built in v1: no screen reads `spoilerMode` for gating, and More shows "Spoilers: safe" read-only (2026-11-27).

@@ -498,22 +498,16 @@ describe("the current mission is always a main mission", () => {
 describe("missionsInChapter", () => {
   it("lists one chapter's missions in order with chapter-local numbers", () => {
     expect(missionsInChapter(data, "second-chapter")).toEqual([
-      { slug: "m5", order: 5, number: 1 },
-      { slug: "m6", order: 6, number: 2 },
-      { slug: "m7", order: 7, number: 3 },
-      { slug: "m8", order: 8, number: 4 },
+      { slug: "m5", order: 5, number: 1, title: "Mission m5" },
+      { slug: "m6", order: 6, number: 2, title: "Mission m6" },
+      { slug: "m7", order: 7, number: 3, title: "Mission m7" },
+      { slug: "m8", order: 8, number: 4, title: "Mission m8" },
     ]);
   });
 
   it("includes no other chapter", () => {
     const slugs = missionsInChapter(data, "first-chapter").map((m) => m.slug);
     expect(slugs).toEqual(["m1", "m2", "m3", "m4"]);
-  });
-
-  it("returns no titles", () => {
-    for (const m of missionsInChapter(data, "first-chapter")) {
-      expect(Object.keys(m).sort()).toEqual(["number", "order", "slug"]);
-    }
   });
 
   it("throws on an unknown chapter", () => {
