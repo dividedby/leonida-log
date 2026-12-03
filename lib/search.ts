@@ -9,6 +9,7 @@ import type {
 import { closesIn, isAreaVisible, isTickable, isVisible } from "./gates";
 import { itemRowData, optionalRowData, type ChecklistRowData } from "./home";
 import { linkTo, mapSections } from "./map";
+import { normalize } from "./normalize";
 
 /**
  * Search view model (ADR 0015). It reads only what a player may already see:
@@ -47,20 +48,6 @@ export interface SearchView {
   areas: SearchArea[];
   /** Categories in the checklist's order, optional missions last. */
   groups: SearchGroup[];
-}
-
-/**
- * Lowercase, accents removed, apostrophes dropped ("Dunk's" is "dunks", as
- * written) and every other run of non-letters and non-digits one space.
- */
-function normalize(text: string): string {
-  return text
-    .normalize("NFD")
-    .replace(/\p{M}+/gu, "")
-    .toLowerCase()
-    .replace(/['’]/g, "")
-    .replace(/[^\p{L}\p{N}]+/gu, " ")
-    .trim();
 }
 
 /** The first 100 characters of the query, cut before it is normalised. */

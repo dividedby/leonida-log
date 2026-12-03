@@ -1,4 +1,4 @@
-import { poiTexts, type CuratedData } from "./curated";
+import { itemTexts, poiTexts, type CuratedData } from "./curated";
 import {
   chapterNameLeaks,
   missionOrderOf,
@@ -9,7 +9,7 @@ import {
 
 /**
  * The text rules for pois.yaml (ADR 0018), used by the curated data tests: a
- * POI's name, description and fee must not name a main or optional mission, a
+ * POI's name, description, fee and aliases must not name a main or optional mission, a
  * chapter or a trophy before the POI is visible, and an item's text must not
  * name a POI that is hidden at the item's gate. The item text rule and the
  * area-name rule cover the POI text too (lib/item-text.ts, lib/area-text.ts).
@@ -40,21 +40,22 @@ export function poiTrophyNameLeaks(data: CuratedData): string[] {
 }
 
 /**
- * Every item whose title, how_to or location names a POI that becomes visible
+ * Every item whose title, how_to, location or an alias names a POI that becomes visible
  * after the item does. A POI visible by then may be named.
  */
 export function itemPoiNameLeaks(data: CuratedData): string[] {
   const orderOf = missionOrderOf(data);
   const leaks: string[] = [];
   for (const item of data.items) {
-    const text = `${item.title} ${item.how_to} ${item.location ?? ""}`;
     const showsAt = orderOf(item.visible_after_mission);
-    for (const poi of data.pois) {
-      if (
-        orderOf(poi.visible_after_mission) > showsAt &&
-        namesTitle(text, poi.name)
-      ) {
-        leaks.push(`item ${item.id} names poi ${poi.id}`);
+    for (const text of itemTexts(item)) {
+      for (const poi of data.pois) {
+        if (
+          orderOf(poi.visible_after_mission) > showsAt &&
+          namesTitle(text, poi.name)
+        ) {
+          leaks.push(`item ${item.id} names poi ${poi.id}`);
+        }
       }
     }
   }

@@ -1,6 +1,8 @@
 import {
   collectibleTexts,
+  itemTexts,
   normalizeAreaName,
+  optionalTexts,
   poiTexts,
   profileTexts,
   romanceTexts,
@@ -31,15 +33,16 @@ export function namesArea(text: string, area: Area): boolean {
 /**
  * Every place where curated text names an area earlier than the area is
  * visible. The earliest mission each kind of text can show at:
- *  - item title/how_to/location: its visible_after_mission,
- *  - optional mission title/note: its opens_after anchor,
+ *  - item title/how_to/location and aliases: its visible_after_mission,
+ *  - optional mission title/note and aliases: its opens_after anchor,
  *  - chapter name: the chapter's first mission,
  *  - main mission title and gate `lost` entry: the first mission (a title can
  *    show as the unlock mission or next gate before it is reached, and the
  *    first gate shows from the start),
  *  - training rule line, challenge title and requirement: the entry's
  *    visible_after_mission (ADR 0012),
- *  - POI name, description and fee: its visible_after_mission (ADR 0018),
+ *  - POI name, description, fee and aliases: its visible_after_mission
+ *    (ADR 0018, ADR 0020),
  *  - trophy name and requirement: its visible_after_mission (ADR 0014),
  *  - collectible set name: its visible_after_mission (ADR 0016),
  *  - Romance level name/summary, raise and lower text and stakes lines, and
@@ -62,14 +65,14 @@ export function areaTextLeaks(data: CuratedData): string[] {
   };
 
   for (const item of data.items) {
-    check(
-      `item ${item.id}`,
-      `${item.title} ${item.how_to} ${item.location ?? ""}`,
-      orderOf(item.visible_after_mission),
-    );
+    for (const text of itemTexts(item)) {
+      check(`item ${item.id}`, text, orderOf(item.visible_after_mission));
+    }
   }
   for (const o of data.optionalMissions) {
-    check(`optional ${o.slug}`, `${o.title} ${o.note ?? ""}`, o.opensOrder);
+    for (const text of optionalTexts(o)) {
+      check(`optional ${o.slug}`, text, o.opensOrder);
+    }
   }
   for (const m of data.missions) {
     check(`mission ${m.slug}`, m.title, FIRST_MISSION_ORDER);

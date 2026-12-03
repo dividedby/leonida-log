@@ -1695,6 +1695,159 @@ describe("parseCurated", () => {
       expect(() => parseCurated(raw)).toThrow(error);
     });
   });
+  describe("aliases (ADR 0020)", () => {
+    // Item a is items/m3.yaml index 0, optional o1 is missions.8 and POI p1 is
+    // pois.0.
+    it("is kept on an item, an optional mission and a POI, and absent elsewhere", () => {
+      const raw = fixtureRaw();
+      raw.itemFiles.m3.items[0].aliases = ["The Bike", "Two Wheels"];
+      raw.missions.missions[8].aliases = ["The Wedding"];
+      raw.pois.pois[0].aliases = ["Iron Palace"];
+      const data = parseCurated(raw);
+      expect(data.items.find((i) => i.id === "a")?.aliases).toEqual([
+        "The Bike",
+        "Two Wheels",
+      ]);
+      expect(data.items.find((i) => i.id === "b")).not.toHaveProperty(
+        "aliases",
+      );
+      expect(
+        data.optionalMissions.find((o) => o.slug === "o1")?.aliases,
+      ).toEqual(["The Wedding"]);
+      expect(
+        data.optionalMissions.find((o) => o.slug === "o2"),
+      ).not.toHaveProperty("aliases");
+      expect(data.pois.find((p) => p.id === "p1")?.aliases).toEqual([
+        "Iron Palace",
+      ]);
+      expect(data.pois.find((p) => p.id === "p2")).not.toHaveProperty(
+        "aliases",
+      );
+    });
+
+    it("is rejected on a main mission", () => {
+      const raw = fixtureRaw();
+      raw.missions.missions[0].aliases = ["Opener"];
+      expect(() => parseCurated(raw)).toThrow(
+        "missions.yaml: missions.0.aliases: must not be set on a main mission",
+      );
+    });
+
+    // Every other schema is strict, so the field is an unknown key there.
+    it.each([
+      {
+        name: "a trophy",
+        edit: (r: FixtureRaw) => (r.trophies.trophies[0].aliases = ["x"]),
+        error: 'trophies.yaml: trophies.0: Unrecognized key: "aliases"',
+      },
+      {
+        name: "a collectible set",
+        edit: (r: FixtureRaw) => (r.collectibles.sets[0].aliases = ["x"]),
+        error: 'collectibles.yaml: sets.0: Unrecognized key: "aliases"',
+      },
+      {
+        name: "a training challenge",
+        edit: (r: FixtureRaw) => (r.training.challenges[0].aliases = ["x"]),
+        error: 'training.yaml: challenges.0: Unrecognized key: "aliases"',
+      },
+    ])("is rejected on $name", ({ edit, error }) => {
+      const raw = fixtureRaw();
+      edit(raw);
+      expect(() => parseCurated(raw)).toThrow(error);
+    });
+
+    const entries = [
+      {
+        name: "an item",
+        set: (r: FixtureRaw, aliases: string[]) =>
+          (r.itemFiles.m3.items[0].aliases = aliases),
+        where: 'items/m3.yaml: item "a"',
+        path: "items/m3.yaml: items.0.aliases",
+        own: "Item a",
+        title: "title",
+      },
+      {
+        name: "an optional mission",
+        set: (r: FixtureRaw, aliases: string[]) =>
+          (r.missions.missions[8].aliases = aliases),
+        where: 'missions.yaml: optional mission "o1"',
+        path: "missions.yaml: missions.8.aliases",
+        own: "Optional o1",
+        title: "title",
+      },
+      {
+        name: "a POI",
+        set: (r: FixtureRaw, aliases: string[]) =>
+          (r.pois.pois[0].aliases = aliases),
+        where: 'pois.yaml: poi "p1"',
+        path: "pois.yaml: pois.0.aliases",
+        own: "Place p1",
+        title: "name",
+      },
+    ];
+
+    it.each(entries)("rejects an empty list on $name", ({ set, path }) => {
+      const raw = fixtureRaw();
+      set(raw, []);
+      expect(() => parseCurated(raw)).toThrow(path);
+    });
+
+    it.each(entries)("rejects a blank alias on $name", ({ set, path }) => {
+      const raw = fixtureRaw();
+      set(raw, [" "]);
+      expect(() => parseCurated(raw)).toThrow(path);
+    });
+
+    it.each(entries)(
+      "rejects an alias with no letter or digit on $name",
+      ({ set, where }) => {
+        const raw = fixtureRaw();
+        set(raw, ["Fine", "?! -"]);
+        expect(() => parseCurated(raw)).toThrow(
+          `${where} has alias "?! -" with no letters or digits`,
+        );
+      },
+    );
+
+    it.each(entries)(
+      "rejects a repeated alias on $name, however it is written",
+      ({ set, where }) => {
+        const raw = fixtureRaw();
+        set(raw, ["Dunk's Spot", "DUNKS  spot!"]);
+        expect(() => parseCurated(raw)).toThrow(
+          `${where} has alias "DUNKS  spot!" more than once`,
+        );
+      },
+    );
+
+    it.each(entries)(
+      "rejects an alias equal to the entry's own $title on $name",
+      ({ set, where, own, title }) => {
+        const raw = fixtureRaw();
+        set(raw, [own.toUpperCase() + "."]);
+        expect(() => parseCurated(raw)).toThrow(
+          `${where} has alias "${own.toUpperCase()}." equal to its own ${title}`,
+        );
+      },
+    );
+
+    it("keeps an accented alias, since search folds accents", () => {
+      const raw = fixtureRaw();
+      raw.itemFiles.m3.items[0].aliases = ["É"];
+      expect(() => parseCurated(raw)).not.toThrow();
+    });
+
+    it("allows the same alias on two entries and on an entry and an area", () => {
+      const raw = fixtureRaw();
+      raw.itemFiles.m3.items[0].aliases = ["the laptop"];
+      raw.itemFiles.m3.items[1].aliases = ["The Laptop"];
+      raw.missions.missions[8].aliases = ["the laptop"];
+      raw.pois.pois[0].aliases = ["the laptop"];
+      raw.areas.areas[0].aliases = ["the laptop"];
+      expect(() => parseCurated(raw)).not.toThrow();
+    });
+  });
+
   describe("trophies", () => {
     it("keeps trophies in file order, without evidence", () => {
       const raw = fixtureRaw();

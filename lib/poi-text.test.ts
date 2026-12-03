@@ -194,3 +194,70 @@ describe("itemPoiNameLeaks", () => {
     expect(itemPoiNameLeaks(parseCurated(raw))).toEqual([]);
   });
 });
+
+describe("POI aliases in the text rules (ADR 0020)", () => {
+  // An alias is shown at the POI's gate, so it follows every rule the name does.
+  it.each([
+    {
+      name: "a later mission",
+      rule: poiMissionTitleLeaks,
+      edit: (r: FixtureRaw) => (r.pois.pois[0].aliases = ["Gym, Mission m5"]),
+      leak: "poi p1 names mission m5",
+    },
+    {
+      name: "a later optional mission",
+      rule: poiMissionTitleLeaks,
+      edit: (r: FixtureRaw) => (r.pois.pois[2].aliases = ["Near Optional o4"]),
+      leak: "poi sh1 names optional o4",
+    },
+    {
+      name: "a chapter before it starts",
+      rule: poiChapterNameLeaks,
+      edit: (r: FixtureRaw) =>
+        (r.pois.pois[0].aliases = ["Second Chapter gym"]),
+      leak: "poi p1 names chapter second-chapter",
+    },
+    {
+      name: "a hidden trophy",
+      rule: poiTrophyNameLeaks,
+      edit: (r: FixtureRaw) => (r.pois.pois[0].aliases = ["Trophy tr2 gym"]),
+      leak: "poi p1 names trophy tr2",
+    },
+  ])("flags an alias naming $name", ({ rule, edit, leak }) => {
+    const raw = fixtureRaw();
+    edit(raw);
+    expect(rule(parseCurated(raw))).toContain(leak);
+  });
+
+  it.each([
+    {
+      name: "the mission the POI unlocks after",
+      rule: poiMissionTitleLeaks,
+      edit: (r: FixtureRaw) => (r.pois.pois[1].aliases = ["Gym, Mission m5"]),
+    },
+    {
+      name: "a chapter that has started",
+      rule: poiChapterNameLeaks,
+      edit: (r: FixtureRaw) =>
+        (r.pois.pois[1].aliases = ["Second Chapter gym"]),
+    },
+    {
+      name: "a trophy already visible",
+      rule: poiTrophyNameLeaks,
+      edit: (r: FixtureRaw) => (r.pois.pois[1].aliases = ["Trophy tr2 gym"]),
+    },
+  ])("allows an alias naming $name", ({ rule, edit }) => {
+    const raw = fixtureRaw();
+    edit(raw);
+    expect(rule(parseCurated(raw))).toEqual([]);
+  });
+
+  it("flags an item alias naming a POI hidden at the item's gate, and allows one visible by then", () => {
+    const raw = fixtureRaw();
+    raw.itemFiles.m3.items[0].aliases = ["Buy it at Place sh2"];
+    raw.itemFiles.m7.items[0].aliases = ["Next to Place sh2"];
+    expect(itemPoiNameLeaks(parseCurated(raw))).toEqual([
+      "item a names poi sh2",
+    ]);
+  });
+});
