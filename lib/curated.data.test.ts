@@ -23,11 +23,15 @@ import {
 import { gateOptionals, safeToLeave } from "./gates";
 import { areaTextLeaks } from "./area-text";
 import {
+  itemChapterNameLeaks,
   itemMissionTitleLeaks,
   itemOptionalNameLeaks,
   itemTitleLeaks,
+  itemTrophyNameLeaks,
   namesTitle,
+  optionalChapterNameLeaks,
   optionalMissionTitleLeaks,
+  optionalTrophyNameLeaks,
 } from "./item-text";
 import {
   itemPoiNameLeaks,
@@ -227,6 +231,13 @@ describe("real curated data", () => {
 
   it("no optional mission's title, note or alias names a main mission after its opens_after, except its gate", () => {
     expect(optionalMissionTitleLeaks(data, offListLate)).toEqual([]);
+  });
+
+  it("no item or optional mission text or alias names a chapter before it starts, or a trophy before it is visible", () => {
+    expect(itemChapterNameLeaks(data)).toEqual([]);
+    expect(itemTrophyNameLeaks(data)).toEqual([]);
+    expect(optionalChapterNameLeaks(data)).toEqual([]);
+    expect(optionalTrophyNameLeaks(data)).toEqual([]);
   });
 
   const ofKind = (kind: string) => data.areas.filter((a) => a.kind === kind);

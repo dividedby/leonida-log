@@ -248,6 +248,48 @@ export function trophyNameLeaks(
   return leaks;
 }
 
+/** An item's texts (aliases included) at its gate, as the shared rules read them. */
+function itemGatedTexts(data: CuratedData) {
+  return data.items.flatMap((item) =>
+    itemTexts(item).map((text) => ({
+      where: `item ${item.id}`,
+      text,
+      visibleAfter: item.visible_after_mission,
+    })),
+  );
+}
+
+/** An optional mission's texts (aliases included) at its `opens_after` anchor. */
+function optionalGatedTexts(data: CuratedData) {
+  return data.optionalMissions.flatMap((o) =>
+    optionalTexts(o).map((text) => ({
+      where: `optional ${o.slug}`,
+      text,
+      visibleAfter: o.opensAnchor,
+    })),
+  );
+}
+
+/** Every item text or alias that names a chapter before its first main mission. */
+export function itemChapterNameLeaks(data: CuratedData): string[] {
+  return chapterNameLeaks(itemGatedTexts(data), data);
+}
+
+/** Every item text or alias that names a trophy hidden at the item's gate. */
+export function itemTrophyNameLeaks(data: CuratedData): string[] {
+  return trophyNameLeaks(itemGatedTexts(data), data);
+}
+
+/** Every optional mission title, note or alias that names a chapter before its first main mission. */
+export function optionalChapterNameLeaks(data: CuratedData): string[] {
+  return chapterNameLeaks(optionalGatedTexts(data), data);
+}
+
+/** Every optional mission title, note or alias that names a trophy hidden at its anchor. */
+export function optionalTrophyNameLeaks(data: CuratedData): string[] {
+  return trophyNameLeaks(optionalGatedTexts(data), data);
+}
+
 /**
  * Every place where gated text names a main mission later than the text's
  * visible_after_mission, or an optional mission that opens later (its
