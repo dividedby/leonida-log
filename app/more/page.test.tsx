@@ -9,15 +9,20 @@ const state = vi.hoisted(() => ({
   current: null as string | null,
   counts: new Map<string, number>(),
   visits: new Set<string>(),
+  owns: { ultimate: false, "gta-plus": false },
 }));
 const real = loadCurated();
 
 vi.mock("server-only", () => ({}));
-vi.mock("./actions", () => ({ setTheme: vi.fn() }));
+vi.mock("./actions", () => ({ setTheme: vi.fn(), setOwnership: vi.fn() }));
 vi.mock("@/lib/server/data", () => ({
   getCurated: () => real,
   getRepository: () => ({
-    getProgress: () => ({ currentMission: state.current, theme: "system" }),
+    getProgress: () => ({
+      currentMission: state.current,
+      theme: "system",
+      owns: state.owns,
+    }),
     collectibleCounts: () => state.counts,
     poiVisits: () => state.visits,
   }),
@@ -29,9 +34,48 @@ beforeEach(() => {
   state.current = real.missions[0].slug;
   state.counts = new Map();
   state.visits = new Set();
+  state.owns = { ultimate: false, "gta-plus": false };
 });
 
 describe("/more", () => {
+  // ADR 0021: one row per edition, an Own and a Don't own button, same pattern as Theme.
+  it("offers Own and Don't own for each edition, standard edition by default", () => {
+    const root = parse(renderToStaticMarkup(More()));
+    const group = (label: string) =>
+      root.querySelectorAll('[role="group"]').find((g) => {
+        const id = g.getAttribute("aria-labelledby") ?? "";
+        return root.querySelector(`#${id}`)?.text === label;
+      });
+    for (const label of ["Ultimate Edition", "GTA+"]) {
+      const buttons = group(label)?.querySelectorAll("button") ?? [];
+      expect(buttons.map((b) => b.text)).toEqual(["Own", "Don't own"]);
+      expect(buttons.map((b) => b.getAttribute("aria-pressed"))).toEqual([
+        "false",
+        "true",
+      ]);
+    }
+    expect(root.text).toContain("What you own");
+  });
+
+  it("marks Own as pressed for an owned edition only", () => {
+    state.owns = { ultimate: true, "gta-plus": false };
+    const root = parse(renderToStaticMarkup(More()));
+    const pressed = (edition: string) =>
+      root
+        .querySelectorAll(`button[name="owned"]`)
+        .filter(
+          (b) =>
+            b
+              .closest("form")
+              ?.querySelector(`input[name="edition"]`)
+              ?.getAttribute("value") === edition,
+        )
+        .filter((b) => b.getAttribute("aria-pressed") === "true")
+        .map((b) => b.getAttribute("value"));
+    expect(pressed("ultimate")).toEqual(["1"]);
+    expect(pressed("gta-plus")).toEqual(["0"]);
+  });
+
   it("links a Trophies row to /more/trophies, with no count", () => {
     const link = parse(renderToStaticMarkup(More())).querySelector(
       'a[href="/more/trophies"]',

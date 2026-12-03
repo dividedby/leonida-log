@@ -91,6 +91,23 @@ describe("real curated data", () => {
     }
   });
 
+  // ADR 0021: edition-only entries are hidden from a standard-edition player.
+  it.each([
+    "dominator-buggy",
+    "ultimate-edition-squalo",
+    "ultimate-edition-vehicles",
+    "ultimate-edition-retro-build",
+  ])("tags the Ultimate Edition item %s", (id) => {
+    expect(data.items.find((i) => i.id === id)?.requires).toBe("ultimate");
+  });
+
+  it.each(["rideout-customs", "one-eyed-willies-auto-shop", "stock-305"])(
+    "tags the Ultimate Edition POI %s",
+    (id) => {
+      expect(data.pois.find((p) => p.id === id)?.requires).toBe("ultimate");
+    },
+  );
+
   it("has optional missions that share no slug with the main missions", () => {
     expect(data.optionalMissions.length).toBeGreaterThan(0);
     const mains = new Set(data.missions.map((m) => m.slug));

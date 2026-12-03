@@ -5,16 +5,17 @@ import { PostcardHeader } from "@/components/PostcardHeader/PostcardHeader";
 import { TabBar } from "@/components/TabBar/TabBar";
 import { collectionsView, setsAt100Label } from "@/lib/collections";
 import { moreView } from "@/lib/more";
+import { ownershipView } from "@/lib/settings";
 import { placesFoundLabel, placesView } from "@/lib/places";
 import { getCurated, getRepository } from "@/lib/server/data";
-import { setTheme } from "./actions";
+import { setOwnership, setTheme } from "./actions";
 import styles from "./page.module.css";
 
 // Reads the database per request; build has no DATABASE_PATH.
 export const dynamic = "force-dynamic";
 
 export default function More() {
-  const { currentMission, theme } = getRepository().getProgress();
+  const { currentMission, theme, owns } = getRepository().getProgress();
   if (currentMission === null) redirect("/onboarding");
 
   const curated = getCurated();
@@ -104,6 +105,52 @@ export default function More() {
               ))}
             </div>
           </form>
+          {/* ADR 0021: hides what needs an edition the player doesn't own. Not a spoiler setting. */}
+          <h3 className={styles.subheading}>What you own</h3>
+          {ownershipView(owns).map((row) => (
+            <form
+              key={row.edition}
+              action={setOwnership}
+              className={styles.theme}
+            >
+              <input type="hidden" name="edition" value={row.edition} />
+              <span
+                id={`own-${row.edition}-label`}
+                className={styles.themeLabel}
+              >
+                {row.label}
+              </span>
+              <div
+                className={styles.options}
+                role="group"
+                aria-labelledby={`own-${row.edition}-label`}
+              >
+                {[
+                  { value: "1", label: "Own", selected: row.owned },
+                  { value: "0", label: "Don't own", selected: !row.owned },
+                ].map((option) => (
+                  <button
+                    key={option.value}
+                    type="submit"
+                    name="owned"
+                    value={option.value}
+                    className={
+                      option.selected
+                        ? `${styles.option} ${styles.selected}`
+                        : styles.option
+                    }
+                    aria-pressed={option.selected}
+                  >
+                    {option.label}
+                  </button>
+                ))}
+              </div>
+            </form>
+          ))}
+          <p className={styles.muted}>
+            Hides Ultimate Edition and GTA+ content you don&apos;t own. Changes
+            apply right away.
+          </p>
           <p className={styles.muted}>{view.spoilers}</p>
         </section>
       </main>

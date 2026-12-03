@@ -1,5 +1,11 @@
 import { eq, sql } from "drizzle-orm";
-import { isDiscoveryKind, type CuratedData } from "../curated";
+import {
+  EDITIONS,
+  isDiscoveryKind,
+  type CuratedData,
+  type Edition,
+} from "../curated";
+import type { Owns } from "../ownership";
 import type { Db } from "./open";
 import {
   CHARACTERS,
@@ -48,6 +54,7 @@ export interface Progress {
   currentMission: string | null;
   spoilerMode: SpoilerMode;
   theme: Theme;
+  owns: Owns;
 }
 
 export interface StatLevel {
@@ -94,7 +101,7 @@ export function createRepository(db: Db, curated: CuratedData) {
   );
 
   function upsertProgress(
-    patch: Partial<Progress>,
+    patch: Partial<typeof progress.$inferInsert>,
     now: Date = new Date(),
   ): void {
     db.insert(progress)
@@ -113,6 +120,10 @@ export function createRepository(db: Db, curated: CuratedData) {
         currentMission: row?.currentMission ?? null,
         spoilerMode: row?.spoilerMode ?? "safe",
         theme: row?.theme ?? "system",
+        owns: {
+          ultimate: row?.ownsUltimate ?? false,
+          "gta-plus": row?.ownsGtaPlus ?? false,
+        },
       };
     },
 
@@ -130,6 +141,20 @@ export function createRepository(db: Db, curated: CuratedData) {
 
     setTheme(theme: Theme, now?: Date): void {
       upsertProgress({ theme: oneOf("theme", THEMES, theme) }, now);
+    },
+
+    /** Whether the player owns an edition (ADR 0021); others and the mission are untouched. */
+    setOwns(edition: Edition, owned: boolean, now?: Date): void {
+      oneOf("edition", EDITIONS, edition);
+      if (typeof owned !== "boolean") {
+        throw new InvalidValueError(`Invalid ownership: ${String(owned)}`);
+      }
+      upsertProgress(
+        edition === "ultimate"
+          ? { ownsUltimate: owned }
+          : { ownsGtaPlus: owned },
+        now,
+      );
     },
 
     checkedItemIds(): Set<string> {

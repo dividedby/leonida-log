@@ -437,6 +437,7 @@ items:
     before_gate: checking-out
     visible_after_mission: afternoon-delight
     verified: true
+    requires: ultimate
     evidence:
       basis: explicit-source
       note: "IGN calls it the Paradise RV Park garage; Tech4Gamers puts it in Grassrivers, Mariana County, about a day later."
