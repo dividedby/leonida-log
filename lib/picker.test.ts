@@ -86,6 +86,12 @@ describe("pickerView, mission step", () => {
   ])("selects nothing for a mission number $name", ({ mission }) => {
     const view = pickerView(data, null, { chapter: 2, mission });
     expect(view).toMatchObject({ step: "mission", selected: null });
+    const json = JSON.stringify(view);
+    for (const m of data.missions.filter(
+      (m) => m.chapter !== "second-chapter",
+    )) {
+      expect(json).not.toContain(m.title);
+    }
   });
 });
 
@@ -115,6 +121,21 @@ describe("pickerView leaks (real data)", () => {
         for (const o of real.optionalMissions) {
           expect(json).not.toContain(o.title);
         }
+      }
+    }
+  });
+
+  it("selects nothing and names nothing for a mission outside the opened chapter", () => {
+    for (const chapter of real.chapters) {
+      for (const outside of real.missions.filter(
+        (m) => m.chapter !== chapter.slug,
+      )) {
+        const view = pickerView(real, null, {
+          chapter: chapter.order,
+          mission: outside.order,
+        });
+        expect(view).toMatchObject({ step: "mission", selected: null });
+        expect(JSON.stringify(view)).not.toContain(outside.title);
       }
     }
   });
