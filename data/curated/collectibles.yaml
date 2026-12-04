@@ -41,7 +41,7 @@ sets:
     visible_after_mission: gone-fishing
     evidence:
       basis: two-sources
-      note: 'The game counts sets (18 sets, 480 cards; 15 sets are the game''s 100% and any 3 earn Don''t Touch My Deck; gta.wiki, VI Field Guide, KeenGamer), so the spots are grouped by set and the set counts in sections (owner ruling 2026-12-03, option A, by set): each card''s section is its set''s name, rows within a set run along the map by place, and people browse by place on the Map''s area sheets. Sets land whole, one or two per PR, because a sections-counted set is complete once all 18 sections exist; until then the set keeps its hand counter, and a data test holds each listed section to exactly its set''s card count. Listed so far: Los Santos Corkers (24) and Backyard Wrestling (12). Spot ids are cards-<stem>-NN with NN the card''s in-game number (Progress, Collections, Collectible Cards; VI Field Guide and PowerPyx agree); the stems still to come are flamingos, narcos, manatees, futbol, swingers, penetrators, wrath, panic, pounders, antm, delights, jack-of-hearts, nine1nine, ratface, right-wing and ed-comics. A card with two copies counts once, so its row names the permanent copy. gta.wiki says the sets unlock after Gone Fishing; VI Field Guide says from Chapter 1 with no mission named. "From the start" is read as the first free-roam mission. Sold cards stay counted. Of the Starlet Motel''s cards in Chapter 2 only Vicki (Delights 1) is missable (VI Field Guide and PowerPyx say the motel is the only copy; IGN lists a Southside rooftop one); Victor Maravilla (Corkers 2) and Bryson Powers (Narcos 1) are second copies with permanent ones elsewhere (VI Field Guide, PowerPyx, gta.wiki).'
+      note: 'The game counts sets (18 sets, 480 cards; 15 sets are the game''s 100% and any 3 earn Don''t Touch My Deck; gta.wiki, VI Field Guide, KeenGamer), so the spots are grouped by set and the set counts in sections (owner ruling 2026-12-03, option A, by set): each card''s section is its set''s name, rows within a set run along the map by place, and people browse by place on the Map''s area sheets. Sets land whole, one or two per PR, because a sections-counted set is complete once all 18 sections exist; until then the set keeps its hand counter, and a data test holds each listed section to exactly its set''s card count. Listed so far: Los Santos Corkers (24), Los Santos Panic (24) and Backyard Wrestling (12). Spot ids are cards-<stem>-NN with NN the card''s in-game number (Progress, Collections, Collectible Cards; VI Field Guide and PowerPyx agree); the stems still to come are flamingos, narcos, manatees, futbol, swingers, penetrators, wrath, pounders, antm, delights, jack-of-hearts, nine1nine, ratface, right-wing and ed-comics. A card with two copies counts once, so its row names the permanent copy. gta.wiki says the sets unlock after Gone Fishing; VI Field Guide says from Chapter 1 with no mission named. "From the start" is read as the first free-roam mission. Sold cards stay counted. Of the Starlet Motel''s cards in Chapter 2 only Vicki (Delights 1) is missable (VI Field Guide and PowerPyx say the motel is the only copy; IGN lists a Southside rooftop one); Victor Maravilla (Corkers 2) and Bryson Powers (Narcos 1) are second copies with permanent ones elsewhere (VI Field Guide, PowerPyx, gta.wiki).'
     sources:
       - url: https://gta.wiki/w/Collectible_Card_Sets
         title: "gta.wiki: Collectible Card Sets"
@@ -515,6 +515,501 @@ sets:
           - url: https://www.ign.com/wikis/gta-6/All_Los_Santos_Corkers_Baseball_Card_Locations
             title: "IGN: all Los Santos Corkers baseball card locations"
             accessed: 2026-12-03
+      - id: cards-panic-03
+        area: key-lento
+        section: "Los Santos Panic"
+        location: "#03 Marquise Bernard: Key Lento, boat charter shop at the end of the dock; on top of a barrel outside."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Key Lento, on a barrel outside the dock-end boat charter shop: the VI Field Guide (right beside the shop, on a barrel outdoors), PowerPyx (wooden barrel outside the shop's dock), IGN (against the side of the shop at the end of the dock, northeastern Key Lento) and Push Square (just left of the entrance, on Dolphin Dr); gta.wiki also files a Marquise Bernard card under Key Lento. The guides name the shop after a later main mission (Island Dreams), so the line says boat charter shop. Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1). (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/los-santos-panic/
+            title: "VI Field Guide: Los Santos Panic cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-los-santos-panic-collectible-card-set-locations/
+            title: "PowerPyx: Los Santos Panic card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Los_Santos_Panic_Basketball_Card_Locations
+            title: "IGN: all Los Santos Panic basketball card locations"
+            accessed: 2026-12-04
+          - url: https://www.pushsquare.com/guides/gta-6-los-santos-panic-card-locations
+            title: "Push Square: Los Santos Panic card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-04
+      - id: cards-panic-04
+        area: key-lento
+        section: "Los Santos Panic"
+        location: "#04 Santiago Lopez: northern Key Lento, yellow and white trailer; bedroom, on the bedside table by a box of ammo."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Key Lento, the bedroom of a yellow and white trailer, on a bedside table: the VI Field Guide (the trailer just west of Jason's house, by a box of ammo on the nightstand), PowerPyx (bedroom nightstand), IGN (bedside table, Peach Palm Dr, northern Key Lento) and Push Square (bedside cabinet at the trailer's northern end, next to the bedroom); gta.wiki agrees (trailer bedroom nightstand). The line leaves out the street name, which is a later optional mission's title (PEACH!), and the VI Field Guide's landmark. Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1). (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/los-santos-panic/
+            title: "VI Field Guide: Los Santos Panic cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-los-santos-panic-collectible-card-set-locations/
+            title: "PowerPyx: Los Santos Panic card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Los_Santos_Panic_Basketball_Card_Locations
+            title: "IGN: all Los Santos Panic basketball card locations"
+            accessed: 2026-12-04
+          - url: https://www.pushsquare.com/guides/gta-6-los-santos-panic-card-locations
+            title: "Push Square: Los Santos Panic card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-04
+      - id: cards-panic-07
+        area: watson-bay
+        section: "Los Santos Panic"
+        location: "#07 Nikkander Orlov: east Watson Bay, green house off Seabell Ave; side carport, storage shelf one up from the bottom."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "East Watson Bay, a green house's makeshift carport, on a storage shelf one up from the bottom: the VI Field Guide (storage shelves under the carport roof at the house's side), PowerPyx (shelves in the carport) and IGN (second shelf from the bottom of a storage cabinet under the overhang, off Seabell Ave); gta.wiki has a Silver Nikkander Orlov card on a shelf at the back of a garage (filed as Leonida). This is the Silver card (VI Field Guide, IGN). Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1). (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/los-santos-panic/
+            title: "VI Field Guide: Los Santos Panic cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-los-santos-panic-collectible-card-set-locations/
+            title: "PowerPyx: Los Santos Panic card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Los_Santos_Panic_Basketball_Card_Locations
+            title: "IGN: all Los Santos Panic basketball card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-04
+      - id: cards-panic-19
+        area: la-perle
+        section: "Los Santos Panic"
+        location: "#19 Terrance Ericks: La Perle, the lockup behind the Tropical Thrift shop on Del Rio Blvd; break in, back shelf."
+        visible_after_mission: first-impressions
+        evidence:
+          basis: safe-bound
+          note: "La Perle, in the lockup behind the Tropical Thrift shop on Del Rio Blvd, on a shelf at the back: the VI Field Guide (the locked lockup) and IGN (shelf at the back of the lockup); PowerPyx says a shelf inside the garage. Only the VI Field Guide calls it locked; gta.wiki has a Terrance Ericks card in a Vice City garage you can break open, by the door, which reads as the same lockup (it names no shop), so the line says to break in. This is the Bronze card (IGN). Gate: breaking in is the way in, the Snap Gun, which opens locked doors without the alarm, comes from Yasmani's Jewelry Jobs (VI Field Guide's equipment list), a strand that opens after First Impressions in our data, and no source names the tool for this door, so First Impressions is the latest plausible reading even though Vice City opens earlier (safe bound, as Corkers 10 and 16). (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/los-santos-panic/
+            title: "VI Field Guide: Los Santos Panic cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-los-santos-panic-collectible-card-set-locations/
+            title: "PowerPyx: Los Santos Panic card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Los_Santos_Panic_Basketball_Card_Locations
+            title: "IGN: all Los Santos Panic basketball card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-04
+          - url: https://vifieldguide.com/guides/equipment/
+            title: "VI Field Guide: equipment"
+            accessed: 2026-12-04
+      - id: cards-panic-21
+        area: salton
+        section: "Los Santos Panic"
+        location: "#21 Terrance Ericks: Salton, Aguilar Apartments' eastern tower; climb to the roof's highest corner, edge before a lawn chair."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Salton, the roof of the eastern tower of the Aguilar Apartments, on the edge in front of a lawn chair: the VI Field Guide (climb to the top of the eastern tower, the highest corner of the roof; it counts it among the climbs), PowerPyx (climb to the roof, the highest corner, edge before a lawn chair) and IGN (ledge around the high roof of the eastern tower, SW 6th Ave); gta.wiki lists a Gold Terrance Ericks card under Vice City. This is the Gold card (IGN). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); the area itself is open from the start. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/los-santos-panic/
+            title: "VI Field Guide: Los Santos Panic cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-los-santos-panic-collectible-card-set-locations/
+            title: "PowerPyx: Los Santos Panic card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Los_Santos_Panic_Basketball_Card_Locations
+            title: "IGN: all Los Santos Panic basketball card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-04
+      - id: cards-panic-05
+        area: rockridge
+        section: "Los Santos Panic"
+        location: "#05 Oluwa Mohammed: Rockridge, yellow apartment block on NW 5th St; middle ground-floor apartment, desk in the small back room."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Rockridge, the middle apartment on the ground floor of a yellow block, on a desk in the small back room: the VI Field Guide, PowerPyx (lower middle apartment, back room, desk) and IGN (NW 5th St, desk in a small room). A different yellow block from Corkers 21's roof. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); the area itself is open from the start. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/los-santos-panic/
+            title: "VI Field Guide: Los Santos Panic cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-los-santos-panic-collectible-card-set-locations/
+            title: "PowerPyx: Los Santos Panic card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Los_Santos_Panic_Basketball_Card_Locations
+            title: "IGN: all Los Santos Panic basketball card locations"
+            accessed: 2026-12-04
+      - id: cards-panic-06
+        area: little-cuba
+        section: "Los Santos Panic"
+        location: "#06 Jackson Belton: Little Cuba, white brick house on NW 3rd Ave; second-floor balcony, resting on the metal railing."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Little Cuba, the second-floor balcony of a white brick house, on the metal railing: the VI Field Guide and IGN (NW 3rd Ave, top of the metal railing); PowerPyx says a railing upstairs. gta.wiki's one Vice City entry says on the rooftop, the dissent; three guides agree on the balcony. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); the area itself is open from the start. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/los-santos-panic/
+            title: "VI Field Guide: Los Santos Panic cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-los-santos-panic-collectible-card-set-locations/
+            title: "PowerPyx: Los Santos Panic card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Los_Santos_Panic_Basketball_Card_Locations
+            title: "IGN: all Los Santos Panic basketball card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-04
+      - id: cards-panic-10
+        area: little-cuba
+        section: "Los Santos Panic"
+        location: "#10 Jakob Markic: Little Cuba, red-and-white apartment complex on Northbrook Dr; passage between its halves, on a washing machine."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Northern Little Cuba, the passage between the two halves of a red-and-white apartment complex, on a dirty washing machine under the staircase: the VI Field Guide and IGN (Northbrook Dr); PowerPyx says on the washing machines outside. This is the Silver card (IGN). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); the area itself is open from the start. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/los-santos-panic/
+            title: "VI Field Guide: Los Santos Panic cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-los-santos-panic-collectible-card-set-locations/
+            title: "PowerPyx: Los Santos Panic card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Los_Santos_Panic_Basketball_Card_Locations
+            title: "IGN: all Los Santos Panic basketball card locations"
+            accessed: 2026-12-04
+      - id: cards-panic-17
+        area: little-cuba
+        section: "Los Santos Panic"
+        location: "#17 Chibuike Bello: Little Cuba, loan store on NW 4th Ave; ladder to the roof, edge beside a lawn chair."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Northern Little Cuba, the roof of a loan store, on the edge beside the ladder near a lawn chair: the VI Field Guide (by ladder; it counts it among the climbs), PowerPyx (on the roof near the lawn chair) and IGN (NW 4th Ave, edge of the roof next to a ladder). The guides name the store after a later optional mission (Yasmani's Payday Loans Jobs, which opens after the jewelry strand), so the line says loan store. This is the Silver card (IGN). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); the area itself is open from the start. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/los-santos-panic/
+            title: "VI Field Guide: Los Santos Panic cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-los-santos-panic-collectible-card-set-locations/
+            title: "PowerPyx: Los Santos Panic card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Los_Santos_Panic_Basketball_Card_Locations
+            title: "IGN: all Los Santos Panic basketball card locations"
+            accessed: 2026-12-04
+      - id: cards-panic-02
+        area: vice-city
+        section: "Los Santos Panic"
+        location: "#02 Lloyd Robinson: Tequesta, Catalan Blvd bridge control tower over the canal; control room at the top, on the desk."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Tequesta, the control tower of the Catalan Blvd bridge over the canal between Tequesta and Downtown, on the desk in the control room at the top: the VI Field Guide, PowerPyx (bridge control room upstairs) and IGN (desk inside the tower). Tequesta has no area of its own, so the row sits on Vice City. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); the area itself is open from the start. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/los-santos-panic/
+            title: "VI Field Guide: Los Santos Panic cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-los-santos-panic-collectible-card-set-locations/
+            title: "PowerPyx: Los Santos Panic card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Los_Santos_Panic_Basketball_Card_Locations
+            title: "IGN: all Los Santos Panic basketball card locations"
+            accessed: 2026-12-04
+      - id: cards-panic-12
+        area: vice-city
+        section: "Los Santos Panic"
+        location: "#12 Jakob Markic: Tequesta, raised tram station over South Vice Ave; on the platform, end of the northern bench."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Tequesta, the platform of the raised tram station over South Vice Ave, at the end of the northern bench: the VI Field Guide and IGN (inside the station); PowerPyx says a bench at the station upstairs. Tequesta has no area of its own, so the row sits on Vice City. This is the Purple card (IGN). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); the area itself is open from the start. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/los-santos-panic/
+            title: "VI Field Guide: Los Santos Panic cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-los-santos-panic-collectible-card-set-locations/
+            title: "PowerPyx: Los Santos Panic card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Los_Santos_Panic_Basketball_Card_Locations
+            title: "IGN: all Los Santos Panic basketball card locations"
+            accessed: 2026-12-04
+      - id: cards-panic-20
+        area: vice-city
+        section: "Los Santos Panic"
+        location: "#20 Terrance Ericks: Decor District, Brock's Antiques, NE 19th St; staff-only room in the southeast corner, on the wall board."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "The Decor District, the staff-only room in the southeast corner of Brock's Antiques, on a board on the wall: the VI Field Guide (the empty shop; the card hangs on the board), PowerPyx (staff room, corkboard) and IGN (hanging from a clipboard on the wall, corner of NE 19th St and Crockett Ter). The VI Field Guide places the shop west of a jewelry store; the line leaves that name out because the jewelry strand opens later. The Decor District has no area of its own, so the row sits on Vice City. This is the Silver card (IGN). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); the area itself is open from the start. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/los-santos-panic/
+            title: "VI Field Guide: Los Santos Panic cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-los-santos-panic-collectible-card-set-locations/
+            title: "PowerPyx: Los Santos Panic card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Los_Santos_Panic_Basketball_Card_Locations
+            title: "IGN: all Los Santos Panic basketball card locations"
+            accessed: 2026-12-04
+      - id: cards-panic-13
+        area: vice-beach
+        section: "Los Santos Panic"
+        location: "#13 Damarion Carter: Washington Beach, Avast Apartments on Atlantic Ave; climb to the roof seating area, folder on the desk."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Washington Beach, the roof of the Avast Apartments, in a folder on the desk unit in the outdoor seating area: the VI Field Guide (it counts it among the climbs; desk unit), PowerPyx (desk in the outdoor living area on the roof) and IGN (a folder on a cabinet in the roof courtyard, Atlantic Ave); gta.wiki lists a Silver Damarion Carter card under Vice Beach. No guide gives the way up. Washington Beach is not an area (areas.yaml), so the row takes Vice Beach. This is the Silver card (IGN). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); the area itself is open from the start. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/los-santos-panic/
+            title: "VI Field Guide: Los Santos Panic cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-los-santos-panic-collectible-card-set-locations/
+            title: "PowerPyx: Los Santos Panic card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Los_Santos_Panic_Basketball_Card_Locations
+            title: "IGN: all Los Santos Panic basketball card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-04
+      - id: cards-panic-15
+        area: vice-beach
+        section: "Los Santos Panic"
+        location: "#15 Damarion Carter: Vice Beach, yellow-and-teal apartment block on Grape St; second floor, right-hand balcony railing by the elevator."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Ocean Beach, the second floor of a yellow-and-teal apartment block, on the railing of the right-hand balcony in front of the elevator: the VI Field Guide and PowerPyx (banister on the second floor in front of the lift) and IGN (Grape St, top of the railing of the right-side balcony); gta.wiki lists a Purple Damarion Carter card under Vice Beach. Ocean Beach is a neighbourhood of Vice Beach (gta.wiki), so the row takes Vice Beach, and the line says Vice Beach because Ocean Beach is the title of a later mission. This is the Purple card (IGN). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); the area itself is open from the start. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/los-santos-panic/
+            title: "VI Field Guide: Los Santos Panic cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-los-santos-panic-collectible-card-set-locations/
+            title: "PowerPyx: Los Santos Panic card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Los_Santos_Panic_Basketball_Card_Locations
+            title: "IGN: all Los Santos Panic basketball card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-04
+      - id: cards-panic-08
+        area: vice-dale-county
+        section: "Los Santos Panic"
+        location: "#08 Nikkander Orlov: Southside, pink house on SW 12th St; round the back, on the porch's wooden railing."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Southside, the back porch of a pink house, on the wooden railing: the VI Field Guide, PowerPyx (banister on the back porch) and IGN (SW 12th St); gta.wiki lists a Yellow Nikkander Orlov card under Vice City. Southside has no area of its own; the VI Field Guide and PowerPyx file it under Vice-Dale County, so the row takes the county (as the reading material's Southside rows do). This is the Yellow card (IGN). Gate: Welcome to Vice City, Vice-Dale places take the Vice City gate. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/los-santos-panic/
+            title: "VI Field Guide: Los Santos Panic cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-los-santos-panic-collectible-card-set-locations/
+            title: "PowerPyx: Los Santos Panic card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Los_Santos_Panic_Basketball_Card_Locations
+            title: "IGN: all Los Santos Panic basketball card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-04
+      - id: cards-panic-01
+        area: ambrosia
+        section: "Los Santos Panic"
+        location: "#01 Carl Camp: Ambrosia, behind the Colonel Crystal Recreation Center on Willow Ave; top row of the northernmost bleachers."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Northern Ambrosia, behind the recreation center by the two tennis courts and the basketball court, on the top row of the northernmost bleachers: the VI Field Guide, IGN (top seat, Willow Ave) and PowerPyx (bleachers outside the basketball court); gta.wiki lists a Standard Carl Camp card under Ambrosia. gta.wiki also has a Carl Camp card in a yellow box on a Key Lento roof, random loot, so this permanent copy is the row. Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide files Kelly County under Chapter 2 but no source ties the card to a mission, as with the reading material's Port Gellhorn and Ambrosia rows). (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/los-santos-panic/
+            title: "VI Field Guide: Los Santos Panic cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-los-santos-panic-collectible-card-set-locations/
+            title: "PowerPyx: Los Santos Panic card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Los_Santos_Panic_Basketball_Card_Locations
+            title: "IGN: all Los Santos Panic basketball card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-04
+      - id: cards-panic-16
+        area: ambrosia
+        section: "Los Santos Panic"
+        location: "#16 Chibuike Bello: Ambrosia, blue mobile home on Meadowlark Rd in the west; stuck to the side of the fridge."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Western Ambrosia, the kitchen of a blue mobile home, on the side of the fridge: the VI Field Guide, PowerPyx (on the refrigerator inside the trailer) and IGN (Meadowlark Rd); gta.wiki agrees (the middle trailer, on the fridge). This is the Bronze card (IGN). Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide files Kelly County under Chapter 2 but no source ties the card to a mission, as with the reading material's Port Gellhorn and Ambrosia rows). (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/los-santos-panic/
+            title: "VI Field Guide: Los Santos Panic cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-los-santos-panic-collectible-card-set-locations/
+            title: "PowerPyx: Los Santos Panic card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Los_Santos_Panic_Basketball_Card_Locations
+            title: "IGN: all Los Santos Panic basketball card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-04
+      - id: cards-panic-23
+        area: ambrosia
+        section: "Los Santos Panic"
+        location: "#23 Quinton Allen: Big Day Motel north of Ambrosia, room 115; safe ahead; the bathtub man hints the code, 4242."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Room 115 of the Big Day Motel beside the gas station just north of Ambrosia, in the safe straight ahead (IGN: on the cabinet at the back): the VI Field Guide, PowerPyx and Push Square give the code, 4242, which the stoned man in the bathtub hints at; gta.wiki agrees (the code from the man in the bathroom, 4242). IGN names US-35 and gives no code. This is the Silver card (IGN). The code is sourced and no tool is needed, so the safe adds no later gate. Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide files Kelly County under Chapter 2 but no source ties the card to a mission, as with the reading material's Port Gellhorn and Ambrosia rows). (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/los-santos-panic/
+            title: "VI Field Guide: Los Santos Panic cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-los-santos-panic-collectible-card-set-locations/
+            title: "PowerPyx: Los Santos Panic card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Los_Santos_Panic_Basketball_Card_Locations
+            title: "IGN: all Los Santos Panic basketball card locations"
+            accessed: 2026-12-04
+          - url: https://www.pushsquare.com/guides/gta-6-los-santos-panic-card-locations
+            title: "Push Square: Los Santos Panic card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-04
+      - id: cards-panic-24
+        area: emerald-springs
+        section: "Los Santos Panic"
+        location: "#24 Quinton Allen: abandoned swamp house, southern Emerald Springs; drop in via the roof, plant explosives on the crate safe."
+        visible_after_mission: safe-word
+        evidence:
+          basis: safe-bound
+          note: "Southern Emerald Springs, an abandoned swamp house: in through the roof, then a safe on a crate in the corner, opened by planted explosives: the VI Field Guide (it needs explosives for the safe), PowerPyx (planted explosives) and IGN (the safe on a crate, off Emerald Springs Dr). No tier-A source gives a code or says where the explosives come from. Conflict: gta.wiki lists a safe with code 23554 in a deserted house entered through the roof, matching this place, but under a card it labels Dunks Exclusive; one tier-B source with an odd label, so below the bar and not in the line. This is the Gold card (IGN). Gate: Safe Word, a safe bound (as Corkers 24): it teaches safecracking (the Cartel Heist items' practice safe), and it comes after Welcome to Vice City, which gates Ammu-Nation and Tequesta Guns & Ammo, where explosives are bought; no source shows the safe opening earlier. Emerald Springs itself is in Kelly County. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/los-santos-panic/
+            title: "VI Field Guide: Los Santos Panic cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-los-santos-panic-collectible-card-set-locations/
+            title: "PowerPyx: Los Santos Panic card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Los_Santos_Panic_Basketball_Card_Locations
+            title: "IGN: all Los Santos Panic basketball card locations"
+            accessed: 2026-12-04
+      - id: cards-panic-09
+        area: leonard-county
+        section: "Los Santos Panic"
+        location: "#09 Nikkander Orlov: Waning Sands, large white villa on Mamey Cir; garage, on the back counter beside a magazine."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Southern Waning Sands, the garage of a large white villa, on the counter by the back wall next to a magazine: the VI Field Guide, PowerPyx (garage counter) and IGN (Mamey Cir); gta.wiki agrees (back of a garage by the workbench). Waning Sands has no area of its own, so the row takes Leonard County. This is the Purple card (IGN). Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Lummox County under Chapter 2 and Leonard County under Chapter 3, but no source ties the card to a mission, and the reading material's and POIs' Leonard and Lummox rows use this gate. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/los-santos-panic/
+            title: "VI Field Guide: Los Santos Panic cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-los-santos-panic-collectible-card-set-locations/
+            title: "PowerPyx: Los Santos Panic card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Los_Santos_Panic_Basketball_Card_Locations
+            title: "IGN: all Los Santos Panic basketball card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-04
+      - id: cards-panic-14
+        area: leonard-county
+        section: "Los Santos Panic"
+        location: "#14 Damarion Carter: Waning Sands, billboard behind the gas station above I-97; climb the walkway, floor corner by a chair."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Waning Sands, the walkway of the billboard behind the gas station over I-97, on the floor in the corner by a chair: the VI Field Guide (it counts it among the climbs) and PowerPyx (climb the billboard, on the floor by a chair) and IGN (corner of the catwalk around the billboard); gta.wiki lists a Yellow Damarion Carter card under Waning Sands. Waning Sands has no area of its own, so the row takes Leonard County. This is the Yellow card (IGN). Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Lummox County under Chapter 2 and Leonard County under Chapter 3, but no source ties the card to a mission, and the reading material's and POIs' Leonard and Lummox rows use this gate. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/los-santos-panic/
+            title: "VI Field Guide: Los Santos Panic cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-los-santos-panic-collectible-card-set-locations/
+            title: "PowerPyx: Los Santos Panic card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Los_Santos_Panic_Basketball_Card_Locations
+            title: "IGN: all Los Santos Panic basketball card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-04
+      - id: cards-panic-18
+        area: leonard-county
+        section: "Los Santos Panic"
+        location: "#18 Chibuike Bello: Waning Sands, large beige waterfront villa on Flamingo Pkwy; detached garage, on the counter near a cooler."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Waning Sands, the detached garage of a large beige villa on the waterfront, on the counter near a cooler: the VI Field Guide, PowerPyx (garage, near the cooler) and IGN (Flamingo Pkwy, northeastern Waning Sands); gta.wiki lists a Gold card in a garage. Waning Sands has no area of its own, so the row takes Leonard County. This is the Gold card (IGN). Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Lummox County under Chapter 2 and Leonard County under Chapter 3, but no source ties the card to a mission, and the reading material's and POIs' Leonard and Lummox rows use this gate. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/los-santos-panic/
+            title: "VI Field Guide: Los Santos Panic cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-los-santos-panic-collectible-card-set-locations/
+            title: "PowerPyx: Los Santos Panic card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Los_Santos_Panic_Basketball_Card_Locations
+            title: "IGN: all Los Santos Panic basketball card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-04
+      - id: cards-panic-11
+        area: lummox-county
+        section: "Los Santos Panic"
+        location: "#11 Jakob Markic: East Lummox, grey house on the east shore of Lake Tallaloko; against the front-lawn basketball hoop's base."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "East Lummox County, a grey house on the east shore of Lake Tallaloko, leaning on the base of the basketball hoop on the front lawn: the VI Field Guide, PowerPyx (base of the hoop on the front lawn) and IGN (resting on the base, front yard); gta.wiki agrees and warns of a Rottweiler. This is the Yellow card (IGN). Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Lummox County under Chapter 2 and Leonard County under Chapter 3, but no source ties the card to a mission, and the reading material's and POIs' Leonard and Lummox rows use this gate. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/los-santos-panic/
+            title: "VI Field Guide: Los Santos Panic cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-los-santos-panic-collectible-card-set-locations/
+            title: "PowerPyx: Los Santos Panic card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Los_Santos_Panic_Basketball_Card_Locations
+            title: "IGN: all Los Santos Panic basketball card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-04
+      - id: cards-panic-22
+        area: lummox-county
+        section: "Los Santos Panic"
+        location: "#22 Quinton Allen: East Lummox, red-and-beige camper on the northwest riverbank off I-297; safe on top of the minifridge inside."
+        visible_after_mission: safe-word
+        evidence:
+          basis: safe-bound
+          note: "Northwest East Lummox County, a red-and-beige camper on the riverbank off I-297, in the safe on top of the minifridge: the VI Field Guide, PowerPyx (safe inside the trailer) and IGN; gta.wiki agrees (the safe in the caravan). No source gives a code or says how it opens. This is the Bronze card (IGN). Gate: Safe Word, the mission that teaches safecracking (the Cartel Heist items' practice safe), since the card is in a safe and no source gives its code or shows it opening earlier, so Safe Word is the latest plausible reading (safe bound, as Corkers 24). East Lummox itself would need only Welcome to Vice City. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/los-santos-panic/
+            title: "VI Field Guide: Los Santos Panic cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-los-santos-panic-collectible-card-set-locations/
+            title: "PowerPyx: Los Santos Panic card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Los_Santos_Panic_Basketball_Card_Locations
+            title: "IGN: all Los Santos Panic basketball card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-04
       - id: cards-wrestling-10
         area: watson-bay
         section: "Backyard Wrestling"

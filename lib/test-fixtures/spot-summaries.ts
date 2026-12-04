@@ -732,6 +732,126 @@ export const SPOT_SUMMARY_LINES: Record<string, string[]> = {
     "Shipping container; IGN: front yard, stack of wood, Tallaloko Lake Rd.",
     "Silver card.",
   ],
+  "cards-panic-03": [
+    "Key Lento dock, barrel beside the charter shop's entrance.",
+    "Push Square: left of the entrance, Dolphin Dr.",
+    "Standard card.",
+  ],
+  "cards-panic-04": [
+    "Trailer a little west of Jason's house.",
+    "Bedroom nightstand with an ammo box.",
+    "Peach Palm Dr; Push Square: northern end, bedside cabinet.",
+  ],
+  "cards-panic-07": [
+    "Watson Bay east edge, green house.",
+    "Makeshift carport with storage shelves; second shelf from the bottom.",
+    "Silver card; Seabell Ave.",
+  ],
+  "cards-panic-19": [
+    "Thrift shop's rear storage unit, La Perle, Del Rio Blvd.",
+    "Locked (VIFG); gta.wiki: a garage you can break open.",
+    "Card on a shelf at the back.",
+  ],
+  "cards-panic-21": [
+    "Aguilar Apartments, Salton, SW 6th Ave.",
+    "Eastern tower, top of the roof, highest corner.",
+    "Edge in front of a lawn chair; Gold card.",
+  ],
+  "cards-panic-05": [
+    "Yellow apartment complex, NW 5th St.",
+    "Middle flat on the lower floor.",
+    "Back room desk; standard card.",
+  ],
+  "cards-panic-06": [
+    "White brick house, Little Cuba, NW 3rd Ave.",
+    "Upstairs balcony; metal railing.",
+    "gta.wiki says rooftop.",
+  ],
+  "cards-panic-10": [
+    "Red and white complex split into two halves, northern Little Cuba.",
+    "Passage between them, beneath the staircase.",
+    "Grimy washing machine; Silver card.",
+  ],
+  "cards-panic-17": [
+    "Roof of the Payday Loans shop, northern Little Cuba, NW 4th Ave.",
+    "Ladder up; edge of the roof by the ladder.",
+    "Lawn chair nearby; Silver card.",
+  ],
+  "cards-panic-02": [
+    "Bridge over the canal between Tequesta and Downtown.",
+    "Control tower, room upstairs, desk.",
+    "Standard card.",
+  ],
+  "cards-panic-12": [
+    "Elevated tram stop spanning South Vice Ave.",
+    "Upstairs platform; northern bench, far end.",
+    "Purple card.",
+  ],
+  "cards-panic-20": [
+    "Empty antique shop west of a jewelry store, Decor District.",
+    "Back room marked staff only, southeast; card pinned to a board (corkboard or clipboard).",
+    "NE 19th St and Crockett Ter; Silver card.",
+  ],
+  "cards-panic-13": [
+    "Avast Apartments, Washington Beach, Atlantic Ave.",
+    "Rooftop seating area; desk unit with a folder.",
+    "Silver card; a climb.",
+  ],
+  "cards-panic-15": [
+    "Yellow and teal flats, Ocean Beach, Grape St.",
+    "Second floor in front of the lift, balcony on the right.",
+    "On the railing; Purple card.",
+  ],
+  "cards-panic-08": [
+    "Pink house in Southside, SW 12th St.",
+    "Back patio, wooden railing.",
+    "Yellow card.",
+  ],
+  "cards-panic-01": [
+    "Outdoor sports courts behind the rec center, north Ambrosia.",
+    "Between two tennis courts and a basketball court.",
+    "Top seat of the bleachers furthest north; standard card; Willow Ave.",
+  ],
+  "cards-panic-16": [
+    "Blue trailer, west Ambrosia, Meadowlark Rd.",
+    "Kitchen fridge, card on its side.",
+    "Bronze card; gta.wiki: the middle trailer.",
+  ],
+  "cards-panic-23": [
+    "Motel and gas station on US-35, north of the town; room 115 has a safe.",
+    "Stoned guy in the tub gives the clue; code 4242 in three guides.",
+    "Silver card; US-35 (IGN).",
+  ],
+  "cards-panic-24": [
+    "Abandoned house in the swamp, south Emerald Springs.",
+    "Drop in through the roof; safe on a crate in the corner.",
+    "Planted explosives blow it open; Gold card.",
+  ],
+  "cards-panic-09": [
+    "Big white villa, south Waning Sands, Mamey Cir.",
+    "Garage; counter at the back with a magazine.",
+    "Purple card.",
+  ],
+  "cards-panic-14": [
+    "Billboard above I-97 behind a gas station.",
+    "Up to its catwalk; corner of the floor next to a chair.",
+    "Yellow card.",
+  ],
+  "cards-panic-18": [
+    "Beige villa on the water, Waning Sands, Flamingo Pkwy.",
+    "Separate garage; counter beside a cooler.",
+    "Gold card.",
+  ],
+  "cards-panic-11": [
+    "Grey house, Lake Tallaloko's east side.",
+    "Base of the hoop on the front lawn.",
+    "Yellow card; gta.wiki warns of a dog.",
+  ],
+  "cards-panic-22": [
+    "Camper on the river's edge, northwest East Lummox, near I-297.",
+    "Safe sits on the minifridge.",
+    "Bronze card; no code given.",
+  ],
   "cards-wrestling-10": [
     "Rail-mounted container crane, north Watson Bay, by the water.",
     "Ladders, follow the steps round, duck under the arm.",
