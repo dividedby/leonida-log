@@ -3287,7 +3287,7 @@ sets:
       - id: reading-03
         area: key-lento
         section: "Key Lento"
-        location: "Dicked Down in Deep Space: found on an outdoor tabletop behind the Psychic Fortune Teller in Key Lento."
+        location: "Dicked Down in Deep Space: the Psychic Fortune Teller's backyard table. Climb in from next door, the decorated house."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
@@ -3326,7 +3326,7 @@ sets:
       - id: reading-05
         area: leonida-keys
         section: "Southwind"
-        location: "Orca: a book left lying on one of the tables within Chicky's Tiki Bar."
+        location: "Orca: Southwind's Chicky's Tiki Bar; a book left out on one of the indoor tables."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
@@ -3437,7 +3437,7 @@ sets:
       - id: reading-12
         area: la-perle
         section: "La Perle"
-        location: "Ashes of Glory: kitchen table, in the house just north of Tyrone's flat; a card lies there too."
+        location: "Ashes of Glory: walk one door north from Tyrone's apartment; it's on that home's kitchen table, a card inside too."
         visible_after_mission: tyrone
         evidence:
           basis: safe-bound
@@ -3476,7 +3476,7 @@ sets:
       - id: reading-14
         area: stockyard
         section: "Stockyard"
-        location: "Children of Wizard Wang: a book on a table in the rearmost part of Dr Froogal's clothes shop."
+        location: "Children of Wizard Wang: Dr Froogal's clothes shop, Stockyard; walk to the very back, where it lies on a table."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -3491,7 +3491,7 @@ sets:
       - id: reading-15
         area: vice-city
         section: "Tequesta Retreat"
-        location: "High Rollerz: table beneath the gazebo by the building at Tequesta Retreat's northern tip; a card lies nearby."
+        location: "High Rollerz: Tequesta Retreat, far north; a gazebo by the building there shelters the table, with a card alongside."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -3524,7 +3524,7 @@ sets:
       - id: reading-17
         area: vice-beach
         section: "Vice Beach"
-        location: "Endowed: magazine on the couch beside the pool behind Leaf Links' most northerly house; expect a guard there."
+        location: "Endowed: in Leaf Links, the house furthest north has a pool behind; magazine on the couch there. Expect one guard."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -3797,7 +3797,7 @@ sets:
       - id: reading-33
         area: millport
         section: "Millport"
-        location: "The Cowboy's Prayer Is to Die Young: lying on one of the tables within Jacob's Tavern."
+        location: "The Cowboy's Prayer Is to Die Young: Jacob's Tavern in Millport; the book waits on a table indoors."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -3818,7 +3818,7 @@ sets:
       - id: reading-34
         area: millport
         section: "Millport"
-        location: "Trigger Happy: magazine on the countertop of the small office at the lumber camp just north of town."
+        location: "Trigger Happy: drive north out of Millport to the logging camp; in its small office, the magazine's on the counter."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
