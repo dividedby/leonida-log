@@ -410,7 +410,7 @@ sets:
       - id: cards-corkers-22
         area: kelly-county
         section: "Los Santos Corkers"
-        location: "#22 Anthony Herndon: western Frogswater, along US-70; check the farmhouse's barn-like garage and look on its workbench."
+        location: "#22 Anthony Herndon: western Frogswater, US-70; a farmhouse has a separate garage built like a barn; check the workbench."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
@@ -518,7 +518,7 @@ sets:
       - id: cards-panic-03
         area: key-lento
         section: "Los Santos Panic"
-        location: "#03 Marquise Bernard: Key Lento; at the dock's end, the barrel by the charter shop."
+        location: "#03 Marquise Bernard: northeast Key Lento, where the pier runs out; the barrel by the charter shop wall."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
@@ -611,7 +611,7 @@ sets:
       - id: cards-panic-21
         area: salton
         section: "Los Santos Panic"
-        location: "#21 Terrance Ericks: Salton; scale Aguilar Apartments' east tower to the roof's highest corner, beside a lawn chair."
+        location: "#21 Terrance Ericks: Salton; climb Aguilar Apartments' east block. It's on the roof's top corner by a lawn chair."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -1241,7 +1241,7 @@ sets:
       - id: cards-wrestling-07
         area: mount-kalaga
         section: "Backyard Wrestling"
-        location: "#07 Luke X: Kalaga National Park; check the dressing table in the grey and red trailer's bedroom."
+        location: "#07 Luke X: Kalaga National Park; enter the grey and red trailer, walk to the bedroom, check the dressing table."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -1634,7 +1634,7 @@ sets:
       - id: meditation-14
         area: lummox-county
         section: "Waterfall, northwest of Tallaloko"
-        location: "As Jason: the lip of the falls where the river runs east, northwest of Tallaloko and south of the tracks."
+        location: "As Jason: the lip of the falls where the river runs east; Tallaloko lies southeast of it, the tracks north."
         visible_after_mission: coffee-break
         evidence:
           basis: two-sources
@@ -1655,7 +1655,7 @@ sets:
       - id: meditation-15
         area: lummox-county
         section: "Waterfall, northwest of Tallaloko"
-        location: "As Lucia: on the falls northwest of Tallaloko where the river runs east; stand atop them or right alongside."
+        location: "As Lucia: on the falls where the river runs east, Tallaloko to the southeast; stand atop them or right alongside."
         visible_after_mission: coffee-break
         evidence:
           basis: two-sources
@@ -1758,7 +1758,7 @@ sets:
       - id: underwater-21
         area: leonida-keys
         section: "Northeast of Key Lento"
-        location: "Sunken Fighter Plane: in the sea off Key Lento's northeast side, southeast of a smaller islet."
+        location: "Sunken Fighter Plane: seabed wreck with Key Lento to its southwest; the smaller northern islet lies to its northwest."
         visible_after_mission: island-dreams
         evidence:
           basis: best-guess
@@ -1779,7 +1779,7 @@ sets:
       - id: underwater-20
         area: leonida-keys
         section: "Northeast of Key Lento"
-        location: "Sailboat Wreck: off northern Key Lento, with the long islet to its southwest and a shorter islet northwest."
+        location: "Sailboat Wreck: off northern Key Lento, beside two islets, the long one southwest and the shorter one northwest."
         visible_after_mission: island-dreams
         evidence:
           basis: best-guess
@@ -1863,7 +1863,7 @@ sets:
       - id: underwater-17
         area: leonida-keys
         section: "East of Key Lento"
-        location: "Sunken Helicopter: near the Freighter Wreck, east-southeast of where the long islet ends in the south."
+        location: "Sunken Helicopter: by the Freighter Wreck. From it, the long islet's southern end lies west-northwest."
         visible_after_mission: island-dreams
         evidence:
           basis: best-guess
@@ -1884,7 +1884,7 @@ sets:
       - id: underwater-15
         area: leonida-keys
         section: "East of Key Lento"
-        location: "Submerged Fishing Boat: east of the islet pair off central Key Lento, northwest of the Old Shipwreck."
+        location: "Submerged Fishing Boat: small hull east of the central Key Lento islet pair; the Old Shipwreck lies to its southeast."
         visible_after_mission: island-dreams
         evidence:
           basis: best-guess
@@ -1980,7 +1980,7 @@ sets:
       - id: underwater-23
         area: leonida-keys
         section: "Around southern Key Lento"
-        location: "Underwater Hotel: a big rectangular structure just under the surface, by the coastal docks on southern Key Lento's western waterfront."
+        location: "Underwater Hotel: a big rectangular structure a few metres down, off south Key Lento's west shore near the docks."
         visible_after_mission: island-dreams
         evidence:
           basis: best-guess
@@ -2037,7 +2037,7 @@ sets:
       - id: underwater-07
         area: leonida-keys
         section: "Around southern Key Lento"
-        location: "Sunken Fishing Vessel: south to southeast of Key Lento's southern end; the hull has upright spars."
+        location: "Sunken Fishing Vessel: Key Lento's southern end lies to its north or northwest; the hull has upright spars."
         visible_after_mission: island-dreams
         evidence:
           basis: best-guess
@@ -2118,7 +2118,7 @@ sets:
       - id: underwater-10
         area: key-lento
         section: "Around southern Key Lento"
-        location: "Wrecked Submarine: deep offshore southeast of Key Lento, west of Burg Facility 5."
+        location: "Wrecked Submarine: long curved hull deep offshore; Key Lento lies to its northwest, Burg Facility 5 to its east."
         visible_after_mission: island-dreams
         evidence:
           basis: two-sources
@@ -2232,7 +2232,7 @@ sets:
       - id: underwater-28
         area: leonida-keys
         section: "Bobcat Key, Watson Bay and Belpoint"
-        location: "Aquatic Bones: far beyond the carcass, west-southwest of the hooked beach on Bobcat Key's south side; ribs lie in rocks."
+        location: "Aquatic Bones: far beyond the carcass; the hooked beach on Bobcat Key's south side lies east-northeast. Ribs lie in rocks."
         visible_after_mission: island-dreams
         evidence:
           basis: best-guess
@@ -2286,7 +2286,7 @@ sets:
       - id: underwater-29
         area: leonida-keys
         section: "Bobcat Key, Watson Bay and Belpoint"
-        location: "Capri Sound Carcass: shallow water in Capri Sound, close to Belpoint."
+        location: "Capri Sound Carcass: huge skeleton lying in shallow Capri Sound water, close to the southern end of Belpoint."
         visible_after_mission: island-dreams
         evidence:
           basis: two-sources
@@ -2508,7 +2508,7 @@ sets:
       - id: kenton-02
         area: key-lento
         section: "Nuestra Señora de La Noche"
-        location: "Dragon Pipe: at La Noche, caught in a fishing net by the main mast."
+        location: "Dragon Pipe: at La Noche, snagged in netting beside the main mast."
         visible_after_mission: feng-shui
         evidence:
           basis: two-sources
@@ -2562,7 +2562,7 @@ sets:
       - id: kenton-05
         area: key-lento
         section: "Nuestra Señora de La Noche"
-        location: "Purple Gemstone: at La Noche, by the stern, next to a barrel alongside the hull."
+        location: "Purple Gemstone: at La Noche, close to the stern, next to a barrel resting against the hull."
         visible_after_mission: feng-shui
         evidence:
           basis: two-sources
@@ -2688,7 +2688,7 @@ sets:
       - id: kenton-12
         area: key-lento
         section: "Nuestra Señora de La Ética Laxa"
-        location: "Battered Doubloon: at La Ética Laxa, a chest buried by the reef edge in the shade of a coral-covered rock."
+        location: "Battered Doubloon: at La Ética Laxa, a chest buried near the reef, shadowed by a coral-crusted rock."
         visible_after_mission: feng-shui
         evidence:
           basis: two-sources
@@ -3251,7 +3251,7 @@ sets:
       - id: reading-01
         area: key-lento
         section: "Key Lento"
-        location: "RX Men: the magazine rack in the 247 gas-station store."
+        location: "RX Men: a comic lying with the other magazines on the rack at Key Lento's 247 gas-station shop."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
@@ -3269,7 +3269,7 @@ sets:
       - id: reading-02
         area: key-lento
         section: "Key Lento"
-        location: "Off the Hook: on the magazine rack inside Key Lento's 247 gas-station store."
+        location: "Off the Hook: a magazine lying with the others on the rack at Key Lento's 247 gas-station shop."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
@@ -3287,7 +3287,7 @@ sets:
       - id: reading-03
         area: key-lento
         section: "Key Lento"
-        location: "Dicked Down in Deep Space: on an outdoor table in the yard behind the Psychic Fortune Teller shop."
+        location: "Dicked Down in Deep Space: the Psychic Fortune Teller's backyard table. Climb in from next door, the decorated house."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
@@ -3326,7 +3326,7 @@ sets:
       - id: reading-05
         area: leonida-keys
         section: "Southwind"
-        location: "Orca: on a table inside Chicky's Tiki Bar."
+        location: "Orca: Southwind's Chicky's Tiki Bar; a book left out on one of the indoor tables."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
@@ -3341,7 +3341,7 @@ sets:
       - id: reading-06
         area: leonida-keys
         section: "Southwind"
-        location: "Remote Strike: on a table on the lower deck of the dock building northeast of Chicky's Tiki Bar."
+        location: "Remote Strike: a book on a table, lower deck of the pier-side building; Chicky's Tiki Bar stands to its southwest."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
@@ -3356,7 +3356,7 @@ sets:
       - id: reading-07
         area: capri
         section: "Capri"
-        location: "Two Pricks in the Bush: bed in the upstairs right-hand bedroom of a house on the northwest road; occupants attack."
+        location: "Two Pricks in the Bush: Capri house along the northwest road; upstairs right-hand bedroom, on the bed. Residents attack."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
@@ -3407,7 +3407,7 @@ sets:
       - id: reading-10
         area: little-cuba
         section: "Little Cuba"
-        location: "Ratface: on the magazine rack inside Ron Stop'n'Snack."
+        location: "Ratface: a comic left among the magazines in Little Cuba's Stop'n'Snack, one of the Ron stores."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -3422,7 +3422,7 @@ sets:
       - id: reading-11
         area: little-cuba
         section: "Little Cuba"
-        location: "Passion B.C.: on a bedroom table in a second-floor room of the motel just east of Fast Cash pawn shop."
+        location: "Passion B.C.: bedroom table on the motel's second floor; the pawn shop Fast Cash stands next door, west of it."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -3437,7 +3437,7 @@ sets:
       - id: reading-12
         area: la-perle
         section: "La Perle"
-        location: "Ashes of Glory: on the kitchen table of the house just north of Tyrone's apartment."
+        location: "Ashes of Glory: walk one door north from Tyrone's apartment; it's on that home's kitchen table, a card inside too."
         visible_after_mission: tyrone
         evidence:
           basis: safe-bound
@@ -3452,7 +3452,7 @@ sets:
       - id: reading-13
         area: stockyard
         section: "Stockyard"
-        location: "Lights, Camera, Affirmative Action: table in the central office of the building between Lot6 bar and the speedshop; break in."
+        location: "Lights, Camera, Affirmative Action: break into premises flanked by Lot6 bar and the speedshop; table sits within the central office."
         visible_after_mission: first-impressions
         evidence:
           basis: safe-bound
@@ -3476,7 +3476,7 @@ sets:
       - id: reading-14
         area: stockyard
         section: "Stockyard"
-        location: "Children of Wizard Wang: on a table at the very back of the Dr Froogal clothing store."
+        location: "Children of Wizard Wang: Dr Froogal's clothes shop, Stockyard; walk to the very back, where it lies on a table."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -3491,7 +3491,7 @@ sets:
       - id: reading-15
         area: vice-city
         section: "Tequesta Retreat"
-        location: "High Rollerz: on a table under the gazebo by the building at the north tip; a card lies beside it."
+        location: "High Rollerz: Tequesta Retreat, far north; a gazebo by the building there shelters the table, with a card alongside."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -3509,7 +3509,7 @@ sets:
       - id: reading-16
         area: vice-beach
         section: "Vice Beach"
-        location: "Lethal By Design: third-floor northeast flat's bedroom, in the square apartment block north of the park, southwest of WHS."
+        location: "Lethal By Design: bedroom of the northeast corner unit, level three, square apartment building; WHS lies northeast, the park south."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -3524,7 +3524,7 @@ sets:
       - id: reading-17
         area: vice-beach
         section: "Vice Beach"
-        location: "Endowed: on the couch by the pool behind the northernmost house in Leaf Links; expect a guard out back."
+        location: "Endowed: in Leaf Links, the house furthest north has a pool behind; magazine on the couch there. Expect one guard."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -3539,7 +3539,7 @@ sets:
       - id: reading-18
         area: hamlet
         section: "Hamlet"
-        location: "Bombazo: magazine rack by the cashier in the 247 store."
+        location: "Bombazo: a magazine on the rack next to the cashier at the 247 shop in Hamlet."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -3557,7 +3557,7 @@ sets:
       - id: reading-19
         area: hamlet
         section: "Hamlet"
-        location: "Special Friends Force: on the magazine rack by the cashier in Hamlet's 247 store."
+        location: "Special Friends Force: a comic on the rack next to the cashier at the 247 shop in Hamlet."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -3575,7 +3575,7 @@ sets:
       - id: reading-20
         area: hamlet
         section: "Hamlet"
-        location: "Body Copy: on the magazine rack by the cashier in Hamlet's 247 store."
+        location: "Body Copy: a magazine on the rack next to the cashier at the 247 shop in Hamlet."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -3593,7 +3593,7 @@ sets:
       - id: reading-21
         area: hamlet
         section: "Hamlet"
-        location: "Law and Litigation: table just inside the second-floor left flat, middle apartment block west of Mariana's Cafeteria; break in."
+        location: "Law and Litigation: middle flat block, Mariana's Cafeteria east of it; second floor left-hand flat, forced entry; table by entrance."
         visible_after_mission: first-impressions
         evidence:
           basis: safe-bound
@@ -3614,7 +3614,7 @@ sets:
       - id: reading-22
         area: vice-dale-county
         section: "Southside"
-        location: "Driveshaft: magazine rack inside the Xero Food Mart."
+        location: "Driveshaft: a magazine on the stand beside Pêche, at Southside's Xero Food Mart."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -3629,7 +3629,7 @@ sets:
       - id: reading-23
         area: vice-dale-county
         section: "Southside"
-        location: "Pêche: on the magazine rack inside the Xero Food Mart in Southside."
+        location: "Pêche: a magazine on the stand beside Driveshaft, at Southside's Xero Food Mart."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -3674,7 +3674,7 @@ sets:
       - id: reading-26
         area: port-gellhorn
         section: "Port Gellhorn"
-        location: "The Johnsons: on the magazine rack inside the Alpha convenience store."
+        location: "The Johnsons: a comic found on a magazine stand at the convenience store called Alpha."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
@@ -3689,7 +3689,7 @@ sets:
       - id: reading-27
         area: port-gellhorn
         section: "Port Gellhorn"
-        location: "11:59: magazine rack in the Eager Beaver Express grocery store."
+        location: "11:59: a magazine on a display stand, beside Foiled, at the Eager Beaver Express grocery."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
@@ -3707,7 +3707,7 @@ sets:
       - id: reading-28
         area: port-gellhorn
         section: "Port Gellhorn"
-        location: "Foiled: on the magazine rack in Port Gellhorn's Eager Beaver Express grocery store."
+        location: "Foiled: a magazine on a display stand, beside 11:59, at Port Gellhorn's Eager Beaver Express grocery."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
@@ -3728,7 +3728,7 @@ sets:
       - id: reading-29
         area: kelly-county
         section: "Manifest Canyon"
-        location: "Manly Gaze: on a barrel in the back room of Farmer Scrumpy's; climb the tractor to the open back door."
+        location: "Manly Gaze: Farmer Scrumpy's orchard; scramble up the tractor to the open rear doorway; it sits on a barrel inside."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
@@ -3761,7 +3761,7 @@ sets:
       - id: reading-31
         area: belville
         section: "Belville"
-        location: "Help Me, Help You, Help Me: living room of the house just north of Peewees."
+        location: "Help Me, Help You, Help Me: a book in the lounge of a house, with Peewees just to its south."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -3797,7 +3797,7 @@ sets:
       - id: reading-33
         area: millport
         section: "Millport"
-        location: "The Cowboy's Prayer Is to Die Young: on a table inside Jacob's Tavern."
+        location: "The Cowboy's Prayer Is to Die Young: Jacob's Tavern in Millport; the book waits on a table indoors."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -3818,7 +3818,7 @@ sets:
       - id: reading-34
         area: millport
         section: "Millport"
-        location: "Trigger Happy: on the counter in the small office at the logging camp north of town."
+        location: "Trigger Happy: drive north out of Millport to the logging camp; in its small office, the magazine's on the counter."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources

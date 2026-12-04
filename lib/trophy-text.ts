@@ -83,10 +83,17 @@ const ARTICLES = new Set(["a", "an", "the"]);
  */
 function words(text: string): string[] {
   // One form for money: "$100,000" and "100k" both become 100000.
+  // An apostrophe joins its word ("Chicky's" is one word, not "chicky s").
   const plain = text
+    .replace(/(\w)['’](\w)/g, "$1$2")
     .replace(/(\d),(?=\d{3}\b)/g, "$1")
     .replace(/\b(\d+)k\b/gi, "$1000");
-  const normalized = normalizeAreaName(plain);
+  // Hyphens already split ("north-east"); split the joined compass words the
+  // same way so "northeast" and "north-east" are the same two words.
+  const normalized = normalizeAreaName(plain).replace(
+    /\b(north|south)(east|west)\b/g,
+    "$1 $2",
+  );
   if (normalized === "") return [];
   const out: string[] = [];
   for (const raw of normalized.split(" ")) {

@@ -340,4 +340,46 @@ describe("spotNearCopies", () => {
       expect(copies(location, line)).toHaveLength(1);
     });
   });
+
+  describe("hyphenated and joined spellings of a direction", () => {
+    const copies = (location: string, line: string) =>
+      spotNearCopies(build(location), { "sp1-01": [line] });
+
+    it.each([
+      {
+        name: "a hyphenated direction against the joined source",
+        location: "Wreck north-east of Key Lento, beyond the old pier.",
+        line: "Wreck northeast of Key Lento lies far out.",
+      },
+      {
+        name: "a joined direction against the hyphenated source",
+        location: "Wreck southwest of Key Lento, beyond the old pier.",
+        line: "Wreck south-west of Key Lento lies far out.",
+      },
+    ])("counts $name in the shared run", ({ location, line }) => {
+      expect(copies(location, line)).toHaveLength(1);
+    });
+
+    it("counts hyphenated directions in the per-sentence overlap", () => {
+      expect(
+        copies(
+          "Quarry by the lake, south-west and north-east.",
+          "Go northeast then southwest past the quarry by the lake.",
+        ),
+      ).toHaveLength(1);
+    });
+  });
+
+  describe("possessives", () => {
+    it("counts a name without its apostrophe in the shared run", () => {
+      expect(
+        spotNearCopies(
+          build(
+            "Orca: find a table inside Chickys Tiki Bar, the Southwind joint with live music.",
+          ),
+          { "sp1-01": ["Find a table inside Chicky's Tiki Bar."] },
+        ),
+      ).toHaveLength(1);
+    });
+  });
 });
