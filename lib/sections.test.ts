@@ -255,6 +255,25 @@ describe("real data: tags within a section agree", () => {
       expect(tagged + untagged).toBeGreaterThan(0);
     },
   );
+
+  it("tags the mainland coast's rows and leaves East of Key Lento untagged", () => {
+    const last = real.missions[real.missions.length - 1].slug;
+    const view = setPageView(
+      real,
+      last,
+      none,
+      new Map(),
+      "underwater-discoveries",
+    )!;
+    const group = (title: string) =>
+      view.groups.find((g) => g.title === title)!;
+    expect(
+      group("East of Key Lento").rows.every((r) => r.area === undefined),
+    ).toBe(true);
+    expect(
+      group("Along the mainland coast").rows.every((r) => r.area !== undefined),
+    ).toBe(true);
+  });
 });
 
 describe("a set counted in sections", () => {
