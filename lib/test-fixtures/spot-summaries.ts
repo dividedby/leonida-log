@@ -611,4 +611,184 @@ export const SPOT_SUMMARY_LINES: Record<string, string[]> = {
     "Position: small office building, counter top.",
     "Second copy: Key Lento Sunset Dr beach house (VIFG, Push Square).",
   ],
+  "cards-corkers-18": [
+    "Capri mansion, upstairs to the second floor.",
+    "Table or dresser at the foot of the stairs to the third floor.",
+    "Coconut Cove Ct (IGN).",
+    "Push Square: forced entry, small chest of drawers.",
+  ],
+  "cards-corkers-10": [
+    "Small house on Watson Bay's north island, by the river.",
+    "Hallway, a woman on the floor, bedroom on the right furthest from the door.",
+    "Card on a stand (a table per IGN); silver card.",
+    "Forced entry gets you reported (VIFG).",
+  ],
+  "cards-corkers-15": [
+    "Wooden house, upstairs porch, bench.",
+    "IGN: patio bench next to a gnome, Seabell Ave.",
+    "Watson Bay.",
+  ],
+  "cards-corkers-09": [
+    "Station between Grassrivers and the county's north (IGN).",
+    "Floor next to the bench closest to the ticket window.",
+    "A red gym bag lies beside it.",
+  ],
+  "cards-corkers-13": [
+    "Radio tower beside the county sheriff's office, US-82.",
+    "Climb it; electrical junction box at the top.",
+    "gta.wiki files a tower card under Watson Bay.",
+  ],
+  "cards-corkers-11": [
+    "Salton, a chess table under an overhang.",
+    "IGN: blue recreation shelter by an apartment complex, SW 4th St.",
+    "Deep red card.",
+  ],
+  "cards-corkers-21": [
+    "Rockridge rooftop, ground near some chairs.",
+    "Yellow apartment complex, NW 9th St (IGN).",
+    "Gold card.",
+  ],
+  "cards-corkers-01": [
+    "Peacock Bay mall, tower at the northwest corner.",
+    "Railing at the very top, lawn chairs looking down on the mall.",
+    "gta.wiki: top cabana over the plaza.",
+  ],
+  "cards-corkers-14": [
+    "Tequesta tram station bench.",
+    "IGN: north end of the west side, train station in northern Tequesta.",
+    "Deep red card.",
+  ],
+  "cards-corkers-24": [
+    "Safe inside a storage garage, Tequesta.",
+    "IGN: southern garage of a motel on Bayside Dr.",
+    "Gold card; no code or method given.",
+  ],
+  "cards-corkers-03": [
+    "Washington Beach, closed refreshments stand.",
+    "Counter (VIFG) or ledge round the kiosk (IGN).",
+    "Standard card.",
+  ],
+  "cards-corkers-19": [
+    "Ocean Beach park, baseball field at the northwest corner.",
+    "Western dugout, under the roof by the cooler.",
+    "Bronze card; gym bag nearby (IGN).",
+  ],
+  "cards-corkers-05": [
+    "Hamlet car wash, office fridge.",
+    "IGN: staff room, Vine St, western Hamlet.",
+  ],
+  "cards-corkers-06": [
+    "Galerina St, Hamlet; upper floor railing.",
+    "East of a grocery store (VIFG).",
+    "IGN: large yellow apartment complex, end of the balcony railing.",
+  ],
+  "cards-corkers-12": [
+    "Southside rooftops, ground by a chair.",
+    "IGN: steakhouse roof, SW 10th Ave, near the roof door.",
+    "Navy blue card.",
+  ],
+  "cards-corkers-20": [
+    "Balsero, US National Mail Service, corkboard inside.",
+    "IGN: desk by the entrance, warehouse on NW 17th St.",
+    "Silver card.",
+  ],
+  "cards-corkers-23": [
+    "VCIA, room behind Lost and Found.",
+    "On a desk; entering calls the police.",
+    "IGN: under a folder on the tables, silver card.",
+  ],
+  "cards-corkers-02": [
+    "Ambrosia, bench outside the public restrooms.",
+    "Baseball field's dugout bench, west Ambrosia (IGN).",
+    "Duplicate at the motel kitchen fridge in Chapter 2.",
+  ],
+  "cards-corkers-22": [
+    "Frogswater, detached garage, workbench.",
+    "IGN: barn-shaped garage, farmhouse, US-70, west side.",
+    "Bronze card.",
+  ],
+  "cards-corkers-08": [
+    "Belville, pool, lounge chair, ground.",
+    "IGN: two beach chairs, pink house, east of town.",
+    "Deep red card.",
+  ],
+  "cards-corkers-16": [
+    "Belville, northern row of houses, westernmost one.",
+    "Garage must be broken into; bench by a baseball bat.",
+    "IGN: white house, Grave Ave, counter on the side wall; bronze card.",
+  ],
+  "cards-corkers-17": [
+    "Waning Sands garage, back counter.",
+    "IGN: mansion, Catalan Blvd, counter in a corner.",
+    "Silver card.",
+  ],
+  "cards-corkers-04": [
+    "Moreau Ranger Station, wall at the back.",
+    "IGN: stone railing on the patio, by the river, east Moreau.",
+    "Standard card.",
+  ],
+  "cards-corkers-07": [
+    "East Lummox County, property with gnomes.",
+    "Shipping container; IGN: front yard, stack of wood, Tallaloko Lake Rd.",
+    "Silver card.",
+  ],
+  "cards-wrestling-10": [
+    "Rail-mounted container crane, north Watson Bay, by the water.",
+    "Ladders, follow the steps round, duck under the arm.",
+    "Ledge on the far side of the walkway.",
+  ],
+  "cards-wrestling-12": [
+    "Watson Bay, house with a small gym in back.",
+    "Ground by the punching bag, magazine beside it.",
+    "House colour differs: pink vs red.",
+  ],
+  "cards-wrestling-11": [
+    "Grassrivers settlement south of Hamlet, off Aminita Rd.",
+    "Shack with a decapitated alligator; card in the mouth.",
+    "Other copy: yellow box on a Grayson back deck (random loot).",
+  ],
+  "cards-wrestling-04": [
+    "Abandoned yellow train car beside Seabell Ave, north of the county.",
+    "Climb through the gap; card on the floor among rubbish.",
+    "gta.wiki files it under Watson Bay.",
+  ],
+  "cards-wrestling-05": [
+    "Harper Simmons Legal Services, Rockridge, by Fleeca Field.",
+    "Right-hand lift to the roof, door opposite the stairwell, behind the exit.",
+    "Ledge by some plastic chairs; helicopter works.",
+  ],
+  "cards-wrestling-01": [
+    "Hamlet, backyard wrestling ring behind a green and white house.",
+    "Landmark: Boone Speedway, the house lies to its east.",
+    "Wooden bleachers beside the ring.",
+  ],
+  "cards-wrestling-02": [
+    "Gloriana Key, abandoned Aqua Stadium.",
+    "Platform above the seats, ladder through the hatch to the roof.",
+    "Card immediately left, by garden gnomes (and a hammer); Push Square says break in.",
+  ],
+  "cards-wrestling-03": [
+    "Western Ambrosia trailer park, southeast of a gun shop.",
+    "Black sofa behind a green and white mobile home.",
+    "PowerPyx mislabels the county.",
+  ],
+  "cards-wrestling-08": [
+    "Wild Hog Point, lone trailer on the western beach.",
+    "Living room, table between two armchairs.",
+    "gta.wiki pins disagree.",
+  ],
+  "cards-wrestling-09": [
+    "Manifest Canyon camp, three treehouses, east of the shooting range.",
+    "Ladders up to the one with a red sheet.",
+    "Floor by a small chair.",
+  ],
+  "cards-wrestling-06": [
+    "The Boulder Cabin, east of Mount Kalaga National Park.",
+    "Porch, floor by the front door, small backpack.",
+  ],
+  "cards-wrestling-07": [
+    "Grey and red mobile home, Mount Kalaga National Park.",
+    "Bedroom, dressing table (PowerPyx) or bedside cabinet (Push Square).",
+    "Push Square places it in south-west Lummox County.",
+  ],
 };

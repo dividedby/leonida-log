@@ -1030,6 +1030,44 @@ describe("real curated data", () => {
       });
     });
 
+    // The card sets count in sections (ADR 0023), and a sections-counted set is
+    // complete once it has `total` sections. A set listed part-way must not look
+    // done, so each card set lands whole: a section holds exactly its set's cards.
+    it("lists every card set that appears with all of its cards, and no other section", () => {
+      const cardsInSet: Record<string, number> = {
+        "Vice City Flamingos": 24,
+        "Vice City Narcos": 24,
+        "Vice City Manatees": 24,
+        "Vice City Club De Futbol": 30,
+        "Liberty City Swingers": 24,
+        "Liberty City Penetrators": 24,
+        "Liberty City Wrath": 24,
+        "Los Santos Corkers": 24,
+        "Los Santos Panic": 24,
+        "Los Santos Pounders": 24,
+        "Backyard Wrestling": 12,
+        "America's Next Top Hooker": 24,
+        "Delights Dancers": 18,
+        "Jack of Hearts Dancers": 36,
+        "Nine1Nine Dancers": 36,
+        "The Legends of Ratface": 36,
+        "Right Wing: America's Hero": 36,
+        "Ed Comics Universe": 36,
+      };
+      const listed = new Map<string, number>();
+      const cardSets = byId.get("card-sets");
+      expect(cardSets).toBeDefined();
+      for (const spot of cardSets?.spots ?? []) {
+        const section = spot.section ?? "";
+        listed.set(section, (listed.get(section) ?? 0) + 1);
+      }
+      expect(Object.fromEntries(listed)).toEqual(
+        Object.fromEntries(
+          Object.entries(cardsInSet).filter(([section]) => listed.has(section)),
+        ),
+      );
+    });
+
     it("says 'VI Field Guide only' in the evidence of each set that rests on it alone", () => {
       const only = raw.sets
         .filter((s) => s.evidence?.note?.includes("VI Field Guide only"))

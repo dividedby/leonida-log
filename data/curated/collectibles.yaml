@@ -35,12 +35,13 @@ sets:
     group: collections
     total: 18
     completion_target: 15
+    counts: sections
     trophy: dont-touch-my-deck
     trophy_target: 3
     visible_after_mission: gone-fishing
     evidence:
       basis: two-sources
-      note: Counted in sets (480 cards in 18 sets), not cards; 15 sets are the game's 100% and any 3 earn Don't Touch My Deck (gta.wiki, VI Field Guide, KeenGamer). gta.wiki says the sets unlock after Gone Fishing; VI Field Guide says from Chapter 1 with no mission named. "From the start" is read as the first free-roam mission. Sold cards stay counted. Two Chapter 2 cards at the Starlet Motel are missable (VI Field Guide).
+      note: 'The game counts sets (18 sets, 480 cards; 15 sets are the game''s 100% and any 3 earn Don''t Touch My Deck; gta.wiki, VI Field Guide, KeenGamer), so the spots are grouped by set and the set counts in sections (owner ruling 2026-12-03, option A, by set): each card''s section is its set''s name, rows within a set run along the map by place, and people browse by place on the Map''s area sheets. Sets land whole, one or two per PR, because a sections-counted set is complete once all 18 sections exist; until then the set keeps its hand counter, and a data test holds each listed section to exactly its set''s card count. Listed so far: Los Santos Corkers (24) and Backyard Wrestling (12). Spot ids are cards-<stem>-NN with NN the card''s in-game number (Progress, Collections, Collectible Cards; VI Field Guide and PowerPyx agree); the stems still to come are flamingos, narcos, manatees, futbol, swingers, penetrators, wrath, panic, pounders, antm, delights, jack-of-hearts, nine1nine, ratface, right-wing and ed-comics. A card with two copies counts once, so its row names the permanent copy. gta.wiki says the sets unlock after Gone Fishing; VI Field Guide says from Chapter 1 with no mission named. "From the start" is read as the first free-roam mission. Sold cards stay counted. Of the Starlet Motel''s cards in Chapter 2 only Vicki (Delights 1) is missable (VI Field Guide and PowerPyx say the motel is the only copy; IGN lists a Southside rooftop one); Victor Maravilla (Corkers 2) and Bryson Powers (Narcos 1) are second copies with permanent ones elsewhere (VI Field Guide, PowerPyx, gta.wiki).'
     sources:
       - url: https://gta.wiki/w/Collectible_Card_Sets
         title: "gta.wiki: Collectible Card Sets"
@@ -54,6 +55,715 @@ sets:
       - url: https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/
         title: "KeenGamer: GTA 6 trophy guide and platinum roadmap"
         accessed: 2026-11-29
+    spots:
+      - id: cards-corkers-18
+        area: capri
+        section: "Los Santos Corkers"
+        location: "#18 Franklin Turner: Capri mansion on Coconut Cove Ct; upstairs on the second floor, by the staircase to the third."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Second floor of a Capri mansion, by the stairs up to the third floor: the VI Field Guide and PowerPyx (a table at the foot of those stairs), IGN (Coconut Cove Ct, on a dresser beside the staircase), Push Square (a small chest of drawers by the staircase) and gta.wiki (upstairs, on a table under a flower painting). The furniture differs by guide; the staircase is the constant. Push Square alone says to break in, so the line leaves it out. Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1). (2026-12-03)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/los-santos-corkers/
+            title: "VI Field Guide: Los Santos Corkers cards"
+            accessed: 2026-12-03
+          - url: https://www.powerpyx.com/gta-6-los-santos-corkers-collectible-card-set-locations/
+            title: "PowerPyx: Los Santos Corkers card set locations"
+            accessed: 2026-12-03
+          - url: https://www.ign.com/wikis/gta-6/All_Los_Santos_Corkers_Baseball_Card_Locations
+            title: "IGN: all Los Santos Corkers baseball card locations"
+            accessed: 2026-12-03
+          - url: https://www.pushsquare.com/guides/gta-6-los-santos-corkers-collectible-card-locations
+            title: "Push Square: Los Santos Corkers card locations"
+            accessed: 2026-12-03
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-03
+      - id: cards-corkers-10
+        area: watson-bay
+        section: "Los Santos Corkers"
+        location: "#10 Jonah Clemmons: riverfront house in Watson Bay; break in, pass the woman in the hallway, right-hand bedroom stand."
+        visible_after_mission: first-impressions
+        evidence:
+          basis: safe-bound
+          note: "A small riverfront house on the north island of Watson Bay: down the hallway past the woman lying there, then the right-hand bedroom (the one furthest from the door), on a stand or table against the wall. The VI Field Guide, PowerPyx and IGN agree; the VI Field Guide says breaking in gets you reported. This is the Silver Jonah Clemmons (VI Field Guide, IGN). Gate: breaking in is the way in (VI Field Guide), the Snap Gun, a lockpicking tool, comes from Yasmani's Jewelry Jobs (gta.wiki), a strand that opens after First Impressions in our data, and no source names the tool for this door, so First Impressions is the latest plausible reading even though the VI Field Guide lists Mariana County under Chapter 1 (safe bound, as the reading material's Hamlet break-in and Corkers 16). (2026-12-03)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/los-santos-corkers/
+            title: "VI Field Guide: Los Santos Corkers cards"
+            accessed: 2026-12-03
+          - url: https://www.powerpyx.com/gta-6-los-santos-corkers-collectible-card-set-locations/
+            title: "PowerPyx: Los Santos Corkers card set locations"
+            accessed: 2026-12-03
+          - url: https://www.ign.com/wikis/gta-6/All_Los_Santos_Corkers_Baseball_Card_Locations
+            title: "IGN: all Los Santos Corkers baseball card locations"
+            accessed: 2026-12-03
+      - id: cards-corkers-15
+        area: watson-bay
+        section: "Los Santos Corkers"
+        location: "#15 Samuel Buono: upstairs front porch of a wooden house on Seabell Ave, Watson Bay; bench beside a gnome."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Upstairs front porch of a wooden house on Seabell Ave in Watson Bay, on a bench: the VI Field Guide and PowerPyx (bench on the upstairs front porch) and IGN (bench on the patio next to a gnome, Seabell Ave). Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1). (2026-12-03)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/los-santos-corkers/
+            title: "VI Field Guide: Los Santos Corkers cards"
+            accessed: 2026-12-03
+          - url: https://www.powerpyx.com/gta-6-los-santos-corkers-collectible-card-set-locations/
+            title: "PowerPyx: Los Santos Corkers card set locations"
+            accessed: 2026-12-03
+          - url: https://www.ign.com/wikis/gta-6/All_Los_Santos_Corkers_Baseball_Card_Locations
+            title: "IGN: all Los Santos Corkers baseball card locations"
+            accessed: 2026-12-03
+      - id: cards-corkers-09
+        area: grassrivers
+        section: "Los Santos Corkers"
+        location: "#09 Terrence Jackson: Grassrivers train station; on the floor by the bench nearest the ticket window."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Train station at Grassrivers, on the floor beside the bench closest to the ticket window: the VI Field Guide and PowerPyx; IGN agrees (train station between Grassrivers and the north of the county, on the ground between a red gym bag and a bench) and gta.wiki has a card at a train station. Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1). (2026-12-03)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/los-santos-corkers/
+            title: "VI Field Guide: Los Santos Corkers cards"
+            accessed: 2026-12-03
+          - url: https://www.powerpyx.com/gta-6-los-santos-corkers-collectible-card-set-locations/
+            title: "PowerPyx: Los Santos Corkers card set locations"
+            accessed: 2026-12-03
+          - url: https://www.ign.com/wikis/gta-6/All_Los_Santos_Corkers_Baseball_Card_Locations
+            title: "IGN: all Los Santos Corkers baseball card locations"
+            accessed: 2026-12-03
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-03
+      - id: cards-corkers-13
+        area: grassrivers
+        section: "Los Santos Corkers"
+        location: "#13 Samuel Buono: climb the radio tower by Grassrivers' sheriff's office; the junction box at the very top."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Top of the radio tower in Grassrivers, on the junction box: the VI Field Guide, PowerPyx and IGN (tower outside the county sheriff's office on US-82). gta.wiki also has a card at the top of a tall radio tower, filed under Watson Bay. Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1). (2026-12-03)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/los-santos-corkers/
+            title: "VI Field Guide: Los Santos Corkers cards"
+            accessed: 2026-12-03
+          - url: https://www.powerpyx.com/gta-6-los-santos-corkers-collectible-card-set-locations/
+            title: "PowerPyx: Los Santos Corkers card set locations"
+            accessed: 2026-12-03
+          - url: https://www.ign.com/wikis/gta-6/All_Los_Santos_Corkers_Baseball_Card_Locations
+            title: "IGN: all Los Santos Corkers baseball card locations"
+            accessed: 2026-12-03
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-03
+      - id: cards-corkers-11
+        area: salton
+        section: "Los Santos Corkers"
+        location: "#11 Jonah Clemmons: Salton, sitting on the chess table beneath the shelter by an apartment block on SW 4th St."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Salton, on a chess table in a covered play area by an apartment block on SW 4th St: the VI Field Guide (chess table under the overhang), PowerPyx (chess table under the overhang) and IGN (SW 4th St, southern Salton). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); the area itself is open from the start. (2026-12-03)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/los-santos-corkers/
+            title: "VI Field Guide: Los Santos Corkers cards"
+            accessed: 2026-12-03
+          - url: https://www.powerpyx.com/gta-6-los-santos-corkers-collectible-card-set-locations/
+            title: "PowerPyx: Los Santos Corkers card set locations"
+            accessed: 2026-12-03
+          - url: https://www.ign.com/wikis/gta-6/All_Los_Santos_Corkers_Baseball_Card_Locations
+            title: "IGN: all Los Santos Corkers baseball card locations"
+            accessed: 2026-12-03
+      - id: cards-corkers-21
+        area: rockridge
+        section: "Los Santos Corkers"
+        location: "#21 Carlos Larios: roof of a yellow apartment block on NW 9th St, east Rockridge, near the lawn chairs."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Roof of a yellow apartment block in east Rockridge, on the ground by chairs: the VI Field Guide, PowerPyx and IGN (NW 9th St, under a lawn chair); gta.wiki agrees (roof, next to a chair). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); the area itself is open from the start. (2026-12-03)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/los-santos-corkers/
+            title: "VI Field Guide: Los Santos Corkers cards"
+            accessed: 2026-12-03
+          - url: https://www.powerpyx.com/gta-6-los-santos-corkers-collectible-card-set-locations/
+            title: "PowerPyx: Los Santos Corkers card set locations"
+            accessed: 2026-12-03
+          - url: https://www.ign.com/wikis/gta-6/All_Los_Santos_Corkers_Baseball_Card_Locations
+            title: "IGN: all Los Santos Corkers baseball card locations"
+            accessed: 2026-12-03
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-03
+      - id: cards-corkers-01
+        area: vice-city
+        section: "Los Santos Corkers"
+        location: "#01 Aoi Watanabe: Peacock Bay mall; top of the northwest corner tower, on the railing by the lawn chairs."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Peacock Bay, at the mall: the VI Field Guide (the mall with the Nola store, the very top of the northwest rooftop tower, the railing by lawn chairs), PowerPyx (highest point, lawn chairs, the banister) and IGN (railing of the top tower, Peacock Bay); gta.wiki has the top cabana overlooking the shopping plaza. Peacock Bay has no area of its own, so the row sits on Vice City. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); the area itself is open from the start. (2026-12-03)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/los-santos-corkers/
+            title: "VI Field Guide: Los Santos Corkers cards"
+            accessed: 2026-12-03
+          - url: https://www.powerpyx.com/gta-6-los-santos-corkers-collectible-card-set-locations/
+            title: "PowerPyx: Los Santos Corkers card set locations"
+            accessed: 2026-12-03
+          - url: https://www.ign.com/wikis/gta-6/All_Los_Santos_Corkers_Baseball_Card_Locations
+            title: "IGN: all Los Santos Corkers baseball card locations"
+            accessed: 2026-12-03
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-03
+      - id: cards-corkers-14
+        area: vice-city
+        section: "Los Santos Corkers"
+        location: "#14 Samuel Buono: Tequesta tram station; on the northern bench on the west side."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Tequesta tram station, on a bench: the VI Field Guide and PowerPyx (bench at the tram station) and IGN (the northern bench on the west side of the station in north Tequesta). Tequesta has no area of its own, so the row sits on Vice City. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); the area itself is open from the start. (2026-12-03)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/los-santos-corkers/
+            title: "VI Field Guide: Los Santos Corkers cards"
+            accessed: 2026-12-03
+          - url: https://www.powerpyx.com/gta-6-los-santos-corkers-collectible-card-set-locations/
+            title: "PowerPyx: Los Santos Corkers card set locations"
+            accessed: 2026-12-03
+          - url: https://www.ign.com/wikis/gta-6/All_Los_Santos_Corkers_Baseball_Card_Locations
+            title: "IGN: all Los Santos Corkers baseball card locations"
+            accessed: 2026-12-03
+      - id: cards-corkers-24
+        area: vice-city
+        section: "Los Santos Corkers"
+        location: "#24 Anthony Herndon: safe inside the Sunrise Motel's south garage, Bayside Dr, Tequesta."
+        visible_after_mission: safe-word
+        evidence:
+          basis: safe-bound
+          note: "A safe in a storage garage in Tequesta: the VI Field Guide and PowerPyx; IGN names it (the southern garage of the Sunrise Motel on Bayside Dr). No source gives a code or says how the safe is opened. Tequesta has no area of its own, so the row sits on Vice City. Gate: Safe Word, the mission that teaches safecracking (the Cartel Heist items' practice safe), since the card is in a safe and no source gives its code or shows it opening earlier, so Safe Word is the latest plausible reading (safe bound, as Corkers 10 and 16 for break-ins); Tequesta itself opens with Welcome to Vice City. (2026-12-03)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/los-santos-corkers/
+            title: "VI Field Guide: Los Santos Corkers cards"
+            accessed: 2026-12-03
+          - url: https://www.powerpyx.com/gta-6-los-santos-corkers-collectible-card-set-locations/
+            title: "PowerPyx: Los Santos Corkers card set locations"
+            accessed: 2026-12-03
+          - url: https://www.ign.com/wikis/gta-6/All_Los_Santos_Corkers_Baseball_Card_Locations
+            title: "IGN: all Los Santos Corkers baseball card locations"
+            accessed: 2026-12-03
+      - id: cards-corkers-03
+        area: vice-beach
+        section: "Los Santos Corkers"
+        location: "#03 Si-Woo Choo: Washington Beach; on the counter of the closed refreshment stand."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Washington Beach, on the counter of the shut refreshment stand: the VI Field Guide and PowerPyx (the closed refreshment stand); IGN has it on the ledge around the closed kiosk. Washington Beach is not an area (areas.yaml), so the row takes Vice Beach. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); the area itself is open from the start. (2026-12-03)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/los-santos-corkers/
+            title: "VI Field Guide: Los Santos Corkers cards"
+            accessed: 2026-12-03
+          - url: https://www.powerpyx.com/gta-6-los-santos-corkers-collectible-card-set-locations/
+            title: "PowerPyx: Los Santos Corkers card set locations"
+            accessed: 2026-12-03
+          - url: https://www.ign.com/wikis/gta-6/All_Los_Santos_Corkers_Baseball_Card_Locations
+            title: "IGN: all Los Santos Corkers baseball card locations"
+            accessed: 2026-12-03
+      - id: cards-corkers-19
+        area: vice-beach
+        section: "Los Santos Corkers"
+        location: "#19 Carlos Larios: Vice Beach, large park's northwest baseball field; on the ground in the western dugout."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Ocean Beach, the baseball field in the park's northwest corner, on the ground in the western dugout: the VI Field Guide (under the roof by the cooler), PowerPyx (under the overhang by the cooler) and IGN (dugout, next to a gym bag). Ocean Beach is a neighbourhood of Vice Beach (gta.wiki), so the row takes Vice Beach. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); the area itself is open from the start. (2026-12-03)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/los-santos-corkers/
+            title: "VI Field Guide: Los Santos Corkers cards"
+            accessed: 2026-12-03
+          - url: https://www.powerpyx.com/gta-6-los-santos-corkers-collectible-card-set-locations/
+            title: "PowerPyx: Los Santos Corkers card set locations"
+            accessed: 2026-12-03
+          - url: https://www.ign.com/wikis/gta-6/All_Los_Santos_Corkers_Baseball_Card_Locations
+            title: "IGN: all Los Santos Corkers baseball card locations"
+            accessed: 2026-12-03
+      - id: cards-corkers-05
+        area: hamlet
+        section: "Los Santos Corkers"
+        location: "#05 Xavier Gomez: the car wash office on Vine St in Hamlet; it's stuck to the side of the fridge."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "The car wash office in Hamlet, stuck to the fridge: the VI Field Guide and PowerPyx; IGN agrees (staff room of the Hamlet car wash on Vine St, side of the fridge). Gate: Welcome to Vice City, Vice-Dale places take the Vice City gate. (2026-12-03)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/los-santos-corkers/
+            title: "VI Field Guide: Los Santos Corkers cards"
+            accessed: 2026-12-03
+          - url: https://www.powerpyx.com/gta-6-los-santos-corkers-collectible-card-set-locations/
+            title: "PowerPyx: Los Santos Corkers card set locations"
+            accessed: 2026-12-03
+          - url: https://www.ign.com/wikis/gta-6/All_Los_Santos_Corkers_Baseball_Card_Locations
+            title: "IGN: all Los Santos Corkers baseball card locations"
+            accessed: 2026-12-03
+      - id: cards-corkers-06
+        area: hamlet
+        section: "Los Santos Corkers"
+        location: "#06 Jesus De Fuente: Hamlet, Galerina St; second-floor balcony of the yellow apartment block, at the railing's far end."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Hamlet, the second-floor railing of a building on Galerina St: the VI Field Guide (upper-floor railing, just east of Ramon's Groceries), PowerPyx (banister on the second floor) and IGN (end of the second-floor balcony railing of the large yellow apartment complex on Galerina St). Gate: Welcome to Vice City, Vice-Dale places take the Vice City gate. (2026-12-03)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/los-santos-corkers/
+            title: "VI Field Guide: Los Santos Corkers cards"
+            accessed: 2026-12-03
+          - url: https://www.powerpyx.com/gta-6-los-santos-corkers-collectible-card-set-locations/
+            title: "PowerPyx: Los Santos Corkers card set locations"
+            accessed: 2026-12-03
+          - url: https://www.ign.com/wikis/gta-6/All_Los_Santos_Corkers_Baseball_Card_Locations
+            title: "IGN: all Los Santos Corkers baseball card locations"
+            accessed: 2026-12-03
+      - id: cards-corkers-12
+        area: vice-dale-county
+        section: "Los Santos Corkers"
+        location: "#12 Jonah Clemmons: Southside; roof of Sloppy Joe's Steakhouse by the access door, next to a folding chair."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Southside rooftop, on the ground next to a chair: the VI Field Guide and PowerPyx; IGN names the roof (Sloppy Joe's Steakhouse, SW 10th Ave, by the roof access door and a folding chair). Southside has no area of its own: the VI Field Guide files it under Vice-Dale County and PowerPyx under Vice City, so the row takes the parent county (as the reading material's Southside rows do). Gate: Welcome to Vice City, Vice-Dale places take the Vice City gate. (2026-12-03)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/los-santos-corkers/
+            title: "VI Field Guide: Los Santos Corkers cards"
+            accessed: 2026-12-03
+          - url: https://www.powerpyx.com/gta-6-los-santos-corkers-collectible-card-set-locations/
+            title: "PowerPyx: Los Santos Corkers card set locations"
+            accessed: 2026-12-03
+          - url: https://www.ign.com/wikis/gta-6/All_Los_Santos_Corkers_Baseball_Card_Locations
+            title: "IGN: all Los Santos Corkers baseball card locations"
+            accessed: 2026-12-03
+      - id: cards-corkers-20
+        area: vice-dale-county
+        section: "Los Santos Corkers"
+        location: "#20 Carlos Larios: Balsero, inside the National Mail Service building at NW 17th St; pinned to the corkboard."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Balsero, inside the US National Mail Service building, on the corkboard: the VI Field Guide and PowerPyx. IGN puts it on a desk by the entrance of the same building (NW 17th St, southern Balsero), the dissent on the exact spot. Balsero has no area of its own and both tier-A guides file it under Vice-Dale County, so the row takes the county. Gate: Welcome to Vice City, Vice-Dale places take the Vice City gate. (2026-12-03)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/los-santos-corkers/
+            title: "VI Field Guide: Los Santos Corkers cards"
+            accessed: 2026-12-03
+          - url: https://www.powerpyx.com/gta-6-los-santos-corkers-collectible-card-set-locations/
+            title: "PowerPyx: Los Santos Corkers card set locations"
+            accessed: 2026-12-03
+          - url: https://www.ign.com/wikis/gta-6/All_Los_Santos_Corkers_Baseball_Card_Locations
+            title: "IGN: all Los Santos Corkers baseball card locations"
+            accessed: 2026-12-03
+      - id: cards-corkers-23
+        area: vice-dale-county
+        section: "Los Santos Corkers"
+        location: "#23 Anthony Herndon: Vice City airport; room behind the Lost & Found, on a desk. Walking in brings the police."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Vice City International Airport, the room behind the Lost & Found, on a desk: the VI Field Guide and PowerPyx (walking in triggers the police) and IGN (under a folder on the middle tables, behind the Lost & Found at the terminals). The VI Field Guide files it under Vice-Dale County. Gate: Welcome to Vice City, Vice-Dale places take the Vice City gate. (2026-12-03)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/los-santos-corkers/
+            title: "VI Field Guide: Los Santos Corkers cards"
+            accessed: 2026-12-03
+          - url: https://www.powerpyx.com/gta-6-los-santos-corkers-collectible-card-set-locations/
+            title: "PowerPyx: Los Santos Corkers card set locations"
+            accessed: 2026-12-03
+          - url: https://www.ign.com/wikis/gta-6/All_Los_Santos_Corkers_Baseball_Card_Locations
+            title: "IGN: all Los Santos Corkers baseball card locations"
+            accessed: 2026-12-03
+      - id: cards-corkers-02
+        area: ambrosia
+        section: "Los Santos Corkers"
+        location: "#02 Victor Maravilla: Ambrosia's baseball field on the west side; bench by the public restrooms."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Ambrosia, on a bench outside the public restrooms: the VI Field Guide and PowerPyx; IGN (edge of a bench in the baseball field's dugout on Ambrosia's west side), gta.wiki (bench next to the baseball field) agree. This is the permanent copy; a second copy hangs in the Starlet Motel kitchen in Chapter 2 (VI Field Guide, Push Square, gta.wiki) and is the motel-cards item's. Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide files Kelly County under Chapter 2 but no source ties the card to a mission, as with the reading material's Port Gellhorn and Ambrosia rows). (2026-12-03)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/los-santos-corkers/
+            title: "VI Field Guide: Los Santos Corkers cards"
+            accessed: 2026-12-03
+          - url: https://www.powerpyx.com/gta-6-los-santos-corkers-collectible-card-set-locations/
+            title: "PowerPyx: Los Santos Corkers card set locations"
+            accessed: 2026-12-03
+          - url: https://www.ign.com/wikis/gta-6/All_Los_Santos_Corkers_Baseball_Card_Locations
+            title: "IGN: all Los Santos Corkers baseball card locations"
+            accessed: 2026-12-03
+          - url: https://www.pushsquare.com/guides/gta-6-los-santos-corkers-collectible-card-locations
+            title: "Push Square: Los Santos Corkers card locations"
+            accessed: 2026-12-03
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/guides/missables/
+            title: "VI Field Guide: missables"
+            accessed: 2026-12-03
+      - id: cards-corkers-22
+        area: kelly-county
+        section: "Los Santos Corkers"
+        location: "#22 Anthony Herndon: western Frogswater; workbench in the barn-like detached garage beside a farmhouse on US-70."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Frogswater, on the workbench of a detached garage: the VI Field Guide and PowerPyx; IGN adds the barn-shaped garage by a large farmhouse on US-70 in western Frogswater. Frogswater has no area of its own, so the row takes Kelly County. Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide files Kelly County under Chapter 2 but no source ties the card to a mission, as with the reading material's Port Gellhorn and Ambrosia rows). (2026-12-03)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/los-santos-corkers/
+            title: "VI Field Guide: Los Santos Corkers cards"
+            accessed: 2026-12-03
+          - url: https://www.powerpyx.com/gta-6-los-santos-corkers-collectible-card-set-locations/
+            title: "PowerPyx: Los Santos Corkers card set locations"
+            accessed: 2026-12-03
+          - url: https://www.ign.com/wikis/gta-6/All_Los_Santos_Corkers_Baseball_Card_Locations
+            title: "IGN: all Los Santos Corkers baseball card locations"
+            accessed: 2026-12-03
+      - id: cards-corkers-08
+        area: belville
+        section: "Los Santos Corkers"
+        location: "#08 Terrence Jackson: Belville, on the ground by a poolside lounge chair behind a pink house."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Belville, on the ground next to a poolside lounge chair: the VI Field Guide and PowerPyx; IGN agrees (between two beach chairs by a pool behind a pink house, east of Belville). Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Lummox County under Chapter 2 and Leonard County under Chapter 3, but no source ties the card to a mission, and the reading material's and POIs' Leonard and Lummox rows use this gate. (2026-12-03)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/los-santos-corkers/
+            title: "VI Field Guide: Los Santos Corkers cards"
+            accessed: 2026-12-03
+          - url: https://www.powerpyx.com/gta-6-los-santos-corkers-collectible-card-set-locations/
+            title: "PowerPyx: Los Santos Corkers card set locations"
+            accessed: 2026-12-03
+          - url: https://www.ign.com/wikis/gta-6/All_Los_Santos_Corkers_Baseball_Card_Locations
+            title: "IGN: all Los Santos Corkers baseball card locations"
+            accessed: 2026-12-03
+      - id: cards-corkers-16
+        area: belville
+        section: "Los Santos Corkers"
+        location: "#16 Franklin Turner: western Belville, white house on Grave Ave; break into the garage, workbench by a baseball bat."
+        visible_after_mission: first-impressions
+        evidence:
+          basis: safe-bound
+          note: "Belville, a garage on the northern row of houses west of Andy's house (the westernmost), on the workbench beside a baseball bat: the VI Field Guide (break into the garage), PowerPyx (garage bench by the bat) and IGN (white house on Grave Ave, a counter on the side wall). Only the VI Field Guide says to break in. Gate: the Snap Gun, a lockpicking tool, comes from Yasmani's Jewelry Jobs (gta.wiki), a strand that opens after First Impressions in our data, and no source names the tool for this door, so First Impressions is the latest plausible reading (safe bound, as the reading material's Hamlet break-in). (2026-12-03)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/los-santos-corkers/
+            title: "VI Field Guide: Los Santos Corkers cards"
+            accessed: 2026-12-03
+          - url: https://www.powerpyx.com/gta-6-los-santos-corkers-collectible-card-set-locations/
+            title: "PowerPyx: Los Santos Corkers card set locations"
+            accessed: 2026-12-03
+          - url: https://www.ign.com/wikis/gta-6/All_Los_Santos_Corkers_Baseball_Card_Locations
+            title: "IGN: all Los Santos Corkers baseball card locations"
+            accessed: 2026-12-03
+      - id: cards-corkers-17
+        area: leonard-county
+        section: "Los Santos Corkers"
+        location: "#17 Franklin Turner: Waning Sands mansion on Catalan Blvd; garage, on the counter at the back."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Waning Sands, in a garage, on the counter at the back: the VI Field Guide and PowerPyx; IGN names the mansion (Catalan Blvd, southern Waning Sands, corner of the garage counter). Waning Sands has no area of its own, so the row takes Leonard County. Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Lummox County under Chapter 2 and Leonard County under Chapter 3, but no source ties the card to a mission, and the reading material's and POIs' Leonard and Lummox rows use this gate. (2026-12-03)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/los-santos-corkers/
+            title: "VI Field Guide: Los Santos Corkers cards"
+            accessed: 2026-12-03
+          - url: https://www.powerpyx.com/gta-6-los-santos-corkers-collectible-card-set-locations/
+            title: "PowerPyx: Los Santos Corkers card set locations"
+            accessed: 2026-12-03
+          - url: https://www.ign.com/wikis/gta-6/All_Los_Santos_Corkers_Baseball_Card_Locations
+            title: "IGN: all Los Santos Corkers baseball card locations"
+            accessed: 2026-12-03
+      - id: cards-corkers-04
+        area: lummox-county
+        section: "Los Santos Corkers"
+        location: "#04 Miguel Ayala: behind the ranger station in Moreau, on the concrete wall near the river."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Moreau, on the concrete wall behind the ranger station: the VI Field Guide and PowerPyx; IGN has the stone railing of the patio outside the Moreau Pass State Park ranger station near the river. Moreau has no area of its own, so the row takes Lummox County. Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Lummox County under Chapter 2 and Leonard County under Chapter 3, but no source ties the card to a mission, and the reading material's and POIs' Leonard and Lummox rows use this gate. (2026-12-03)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/los-santos-corkers/
+            title: "VI Field Guide: Los Santos Corkers cards"
+            accessed: 2026-12-03
+          - url: https://www.powerpyx.com/gta-6-los-santos-corkers-collectible-card-set-locations/
+            title: "PowerPyx: Los Santos Corkers card set locations"
+            accessed: 2026-12-03
+          - url: https://www.ign.com/wikis/gta-6/All_Los_Santos_Corkers_Baseball_Card_Locations
+            title: "IGN: all Los Santos Corkers baseball card locations"
+            accessed: 2026-12-03
+      - id: cards-corkers-07
+        area: lummox-county
+        section: "Los Santos Corkers"
+        location: "#07 Terrence Jackson: East Lummox ranch on Tallaloko Lake Rd with garden gnomes; inside the front-yard shipping container."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "East Lummox County, the property full of garden gnomes, in its shipping container: the VI Field Guide and PowerPyx (the container on the gnome property); IGN names the ranch (Tallaloko Lake Rd, front yard, on a stack of wood in the container). Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Lummox County under Chapter 2 and Leonard County under Chapter 3, but no source ties the card to a mission, and the reading material's and POIs' Leonard and Lummox rows use this gate. (2026-12-03)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/los-santos-corkers/
+            title: "VI Field Guide: Los Santos Corkers cards"
+            accessed: 2026-12-03
+          - url: https://www.powerpyx.com/gta-6-los-santos-corkers-collectible-card-set-locations/
+            title: "PowerPyx: Los Santos Corkers card set locations"
+            accessed: 2026-12-03
+          - url: https://www.ign.com/wikis/gta-6/All_Los_Santos_Corkers_Baseball_Card_Locations
+            title: "IGN: all Los Santos Corkers baseball card locations"
+            accessed: 2026-12-03
+      - id: cards-wrestling-10
+        area: watson-bay
+        section: "Backyard Wrestling"
+        location: "#10 L.Heavy: climb ladders up the rail crane in north Watson Bay; card is on the ledge past the arm."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "The rail-mounted container crane on the water in north Watson Bay: the VI Field Guide, PowerPyx and Push Square (ladders up, follow the steps round, the ledge on the far side of the walkway, past the mechanical arm); gta.wiki has a card on a ledge under a crane near a ladder over the water, north-west Watson Bay. Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1). (2026-12-03)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/backyard-wrestling/
+            title: "VI Field Guide: Backyard Wrestling cards"
+            accessed: 2026-12-03
+          - url: https://www.powerpyx.com/gta-6-backyard-wrestling-collectible-card-set-locations/
+            title: "PowerPyx: Backyard Wrestling card set locations"
+            accessed: 2026-12-03
+          - url: https://www.pushsquare.com/guides/gta-6-backyard-wrestling-card-locations
+            title: "Push Square: all Backyard Wrestling card locations"
+            accessed: 2026-12-03
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-03
+      - id: cards-wrestling-12
+        area: watson-bay
+        section: "Backyard Wrestling"
+        location: "#12 Danny McLean: Watson Bay house's small outdoor gym out back; lying beside the punching bag."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Watson Bay, a small open-air gym at the back of a house, on the ground by the punching bag (next to a magazine): the VI Field Guide, PowerPyx, Push Square and gta.wiki agree. The guides give the house as pink (PowerPyx) or big and red (Push Square), so the line names no colour. Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1). (2026-12-03)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/backyard-wrestling/
+            title: "VI Field Guide: Backyard Wrestling cards"
+            accessed: 2026-12-03
+          - url: https://www.powerpyx.com/gta-6-backyard-wrestling-collectible-card-set-locations/
+            title: "PowerPyx: Backyard Wrestling card set locations"
+            accessed: 2026-12-03
+          - url: https://www.pushsquare.com/guides/gta-6-backyard-wrestling-card-locations
+            title: "Push Square: all Backyard Wrestling card locations"
+            accessed: 2026-12-03
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-03
+      - id: cards-wrestling-11
+        area: grassrivers
+        section: "Backyard Wrestling"
+        location: "#11 J.D. Wild: shack with a severed gator head in a Grassrivers settlement just below Hamlet; card's in its mouth."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Grassrivers, the shack with the severed alligator head, the card in its mouth: the VI Field Guide (a loose card, not a box), PowerPyx (listed as the alternate location) and Push Square (a settlement off Aminita Rd, south of Hamlet); gta.wiki agrees (next to the headless alligator in the wooden shed). A second copy comes only from a yellow box on a back deck in Grayson (PowerPyx), random loot, so this permanent copy is the row. Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1). (2026-12-03)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/backyard-wrestling/
+            title: "VI Field Guide: Backyard Wrestling cards"
+            accessed: 2026-12-03
+          - url: https://www.powerpyx.com/gta-6-backyard-wrestling-collectible-card-set-locations/
+            title: "PowerPyx: Backyard Wrestling card set locations"
+            accessed: 2026-12-03
+          - url: https://www.pushsquare.com/guides/gta-6-backyard-wrestling-card-locations
+            title: "Push Square: all Backyard Wrestling card locations"
+            accessed: 2026-12-03
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-03
+      - id: cards-wrestling-04
+        area: mariana-county
+        section: "Backyard Wrestling"
+        location: "#04 Cherry O'Glade: yellow railway car by Seabell Ave in north Mariana County; climb in, card on the floor."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "A lone yellow train car off the main road by Seabell Ave, card on the floor inside among rubbish: the VI Field Guide, PowerPyx and Push Square (north Mariana County). gta.wiki files it under Watson Bay (inside the abandoned railway car on the tracks), and IGN puts Seabell Ave in Watson Bay for another card; three guides say north Mariana County, so the row takes the county. Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1). (2026-12-03)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/backyard-wrestling/
+            title: "VI Field Guide: Backyard Wrestling cards"
+            accessed: 2026-12-03
+          - url: https://www.powerpyx.com/gta-6-backyard-wrestling-collectible-card-set-locations/
+            title: "PowerPyx: Backyard Wrestling card set locations"
+            accessed: 2026-12-03
+          - url: https://www.pushsquare.com/guides/gta-6-backyard-wrestling-card-locations
+            title: "Push Square: all Backyard Wrestling card locations"
+            accessed: 2026-12-03
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-03
+      - id: cards-wrestling-05
+        area: rockridge
+        section: "Backyard Wrestling"
+        location: "#05 Katie K: the Harper Simmons building in Rockridge; lift on the right to the roof, ledge by plastic chairs."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Rockridge, the Harper Simmons Legal Services building near Fleeca Field: the VI Field Guide, PowerPyx and Push Square (the right-hand lift to the roof, out the door across from the stairwell, round behind it, plastic chairs); gta.wiki agrees (roof ledge above the entrance). A helicopter can land on the roof (VI Field Guide, PowerPyx). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); the area itself is open from the start. (2026-12-03)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/backyard-wrestling/
+            title: "VI Field Guide: Backyard Wrestling cards"
+            accessed: 2026-12-03
+          - url: https://www.powerpyx.com/gta-6-backyard-wrestling-collectible-card-set-locations/
+            title: "PowerPyx: Backyard Wrestling card set locations"
+            accessed: 2026-12-03
+          - url: https://www.pushsquare.com/guides/gta-6-backyard-wrestling-card-locations
+            title: "Push Square: all Backyard Wrestling card locations"
+            accessed: 2026-12-03
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-03
+      - id: cards-wrestling-01
+        area: hamlet
+        section: "Backyard Wrestling"
+        location: "#01 Chico Bonez: Hamlet, east of Boone Speedway; wooden bleachers by the wrestling ring behind a white and green house."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Hamlet, the Backyard American Mania wrestling ring behind a green and white house east of Boone Speedway, on the wooden bleachers beside the ring: the VI Field Guide, PowerPyx and Push Square; gta.wiki agrees (bleachers by the ring). Gate: Welcome to Vice City, Vice-Dale places take the Vice City gate. (2026-12-03)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/backyard-wrestling/
+            title: "VI Field Guide: Backyard Wrestling cards"
+            accessed: 2026-12-03
+          - url: https://www.powerpyx.com/gta-6-backyard-wrestling-collectible-card-set-locations/
+            title: "PowerPyx: Backyard Wrestling card set locations"
+            accessed: 2026-12-03
+          - url: https://www.pushsquare.com/guides/gta-6-backyard-wrestling-card-locations
+            title: "Push Square: all Backyard Wrestling card locations"
+            accessed: 2026-12-03
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-03
+      - id: cards-wrestling-02
+        area: vice-dale-county
+        section: "Backyard Wrestling"
+        location: "#02 Judas Sterling: Aqua Stadium, Gloriana Key; climb the platform ladder to the roof, next to gnomes."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Gloriana Key, the abandoned Aqua Stadium: the platform above the seats, its ladder through the hatch onto the roof, the card immediately on the left by garden gnomes (the VI Field Guide, PowerPyx and Push Square; gta.wiki agrees, adding a hammer). Push Square alone says to break in (the VI Field Guide and PowerPyx say to head into the stadium), so the line leaves it out. Gloriana Key has no area of its own, so the row takes Vice-Dale County. Gate: Welcome to Vice City; Vice-Dale places take the Vice City gate. (2026-12-03)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/backyard-wrestling/
+            title: "VI Field Guide: Backyard Wrestling cards"
+            accessed: 2026-12-03
+          - url: https://www.powerpyx.com/gta-6-backyard-wrestling-collectible-card-set-locations/
+            title: "PowerPyx: Backyard Wrestling card set locations"
+            accessed: 2026-12-03
+          - url: https://www.pushsquare.com/guides/gta-6-backyard-wrestling-card-locations
+            title: "Push Square: all Backyard Wrestling card locations"
+            accessed: 2026-12-03
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-03
+      - id: cards-wrestling-03
+        area: ambrosia
+        section: "Backyard Wrestling"
+        location: "#03 Axel Hughes: trailer park in western Ambrosia; on the black sofa behind the white and green mobile home."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Ambrosia, the trailer park in the west, on the black sofa behind the green and white mobile home: the VI Field Guide, PowerPyx and Push Square; gta.wiki agrees (the sofa outside the trailer, Ambrosia). PowerPyx calls the county Leonard, an error. Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide files Kelly County under Chapter 2 but no source ties the card to a mission, as with the reading material's Port Gellhorn and Ambrosia rows). (2026-12-03)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/backyard-wrestling/
+            title: "VI Field Guide: Backyard Wrestling cards"
+            accessed: 2026-12-03
+          - url: https://www.powerpyx.com/gta-6-backyard-wrestling-collectible-card-set-locations/
+            title: "PowerPyx: Backyard Wrestling card set locations"
+            accessed: 2026-12-03
+          - url: https://www.pushsquare.com/guides/gta-6-backyard-wrestling-card-locations
+            title: "Push Square: all Backyard Wrestling card locations"
+            accessed: 2026-12-03
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-03
+      - id: cards-wrestling-08
+        area: kelly-county
+        section: "Backyard Wrestling"
+        location: "#08 Shovel: isolated beach trailer in western Wild Hog Point; inside, on the side table flanked by two armchairs."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Wild Hog Point, the lone mobile home on the beach in the west, the little table between two armchairs in the living room: the VI Field Guide, PowerPyx and Push Square. gta.wiki's pins for this card disagree (a second floor of a pink saloon, and an unlabelled Port Gellhorn pin), the dissent. Wild Hog Point has no area of its own, so the row takes Kelly County. Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide files Kelly County under Chapter 2 but no source ties the card to a mission, as with the reading material's Port Gellhorn and Ambrosia rows). (2026-12-03)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/backyard-wrestling/
+            title: "VI Field Guide: Backyard Wrestling cards"
+            accessed: 2026-12-03
+          - url: https://www.powerpyx.com/gta-6-backyard-wrestling-collectible-card-set-locations/
+            title: "PowerPyx: Backyard Wrestling card set locations"
+            accessed: 2026-12-03
+          - url: https://www.pushsquare.com/guides/gta-6-backyard-wrestling-card-locations
+            title: "Push Square: all Backyard Wrestling card locations"
+            accessed: 2026-12-03
+      - id: cards-wrestling-09
+        area: kelly-county
+        section: "Backyard Wrestling"
+        location: "#09 Blood Smith: treehouse camp in Manifest Canyon; climb to the red-tarp treehouse, card on its floor."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Manifest Canyon, a camp of three treehouses east of Rodgers Ranch & Shooting Range, the one under a red sheet or tarp, on the floor by a small chair: the VI Field Guide, PowerPyx and Push Square; gta.wiki agrees (the red-tarp treehouse, on the ground next to a pile of magazines). Manifest Canyon is not an area (the reading material's rows take Kelly County). Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide files Kelly County under Chapter 2 but no source ties the card to a mission, as with the reading material's Port Gellhorn and Ambrosia rows). (2026-12-03)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/backyard-wrestling/
+            title: "VI Field Guide: Backyard Wrestling cards"
+            accessed: 2026-12-03
+          - url: https://www.powerpyx.com/gta-6-backyard-wrestling-collectible-card-set-locations/
+            title: "PowerPyx: Backyard Wrestling card set locations"
+            accessed: 2026-12-03
+          - url: https://www.pushsquare.com/guides/gta-6-backyard-wrestling-card-locations
+            title: "Push Square: all Backyard Wrestling card locations"
+            accessed: 2026-12-03
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-03
+      - id: cards-wrestling-06
+        area: mount-kalaga
+        section: "Backyard Wrestling"
+        location: "#06 Chrissy DeAngelo: porch of the Boulder Cabin, east Mount Kalaga; on the floor by the door, beside a backpack."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Mount Kalaga National Park, east side, the porch of The Boulder Cabin, on the floor by the front door next to a small backpack: the VI Field Guide, PowerPyx, Push Square and gta.wiki agree. Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Lummox County under Chapter 2 and Leonard County under Chapter 3, but no source ties the card to a mission, and the reading material's and POIs' Leonard and Lummox rows use this gate. (2026-12-03)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/backyard-wrestling/
+            title: "VI Field Guide: Backyard Wrestling cards"
+            accessed: 2026-12-03
+          - url: https://www.powerpyx.com/gta-6-backyard-wrestling-collectible-card-set-locations/
+            title: "PowerPyx: Backyard Wrestling card set locations"
+            accessed: 2026-12-03
+          - url: https://www.pushsquare.com/guides/gta-6-backyard-wrestling-card-locations
+            title: "Push Square: all Backyard Wrestling card locations"
+            accessed: 2026-12-03
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-03
+      - id: cards-wrestling-07
+        area: mount-kalaga
+        section: "Backyard Wrestling"
+        location: "#07 Luke X: grey and red trailer in Kalaga National Park; bedroom, on a dressing table."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Mount Kalaga National Park, a grey and red mobile home, in the bedroom on a dressing table: the VI Field Guide and PowerPyx (Mount Kalaga National Park). Push Square puts the trailer in south-west Lummox County, on the bedside cabinet, the dissent on the place; gta.wiki says only the bedroom of a trailer. The two tier-A guides are followed. Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Lummox County under Chapter 2 and Leonard County under Chapter 3, but no source ties the card to a mission, and the reading material's and POIs' Leonard and Lummox rows use this gate. (2026-12-03)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/backyard-wrestling/
+            title: "VI Field Guide: Backyard Wrestling cards"
+            accessed: 2026-12-03
+          - url: https://www.powerpyx.com/gta-6-backyard-wrestling-collectible-card-set-locations/
+            title: "PowerPyx: Backyard Wrestling card set locations"
+            accessed: 2026-12-03
+          - url: https://www.pushsquare.com/guides/gta-6-backyard-wrestling-card-locations
+            title: "Push Square: all Backyard Wrestling card locations"
+            accessed: 2026-12-03
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-03
   - id: waink-locations
     name: WAiNK locations
     group: collections
@@ -186,7 +896,7 @@ sets:
       - id: meditation-03
         area: capri
         section: "Smooth Sand, off Capri"
-        location: "As Lucia: the same sandbar, west of Capri; take a boat or swim out, then search for the stone pattern."
+        location: "As Lucia: the sandbar west of Capri; sail or swim out and scan the sand for a pattern of stones."
         visible_after_mission: coffee-break
         evidence:
           basis: two-sources
@@ -228,7 +938,7 @@ sets:
       - id: meditation-05
         area: kelly-county
         section: "Buckskin Swamp"
-        location: "As Lucia: the same dock by the lookout tower. Boats are the practical way; alligators swim in the water."
+        location: "As Lucia: the wooden dock at the lookout tower's foot in Buckskin Swamp. Boats are practical; alligators swim there."
         visible_after_mission: coffee-break
         evidence:
           basis: two-sources
@@ -273,7 +983,7 @@ sets:
       - id: meditation-07
         area: kelly-county
         section: "Worn Stone, Camp Moonflower"
-        location: "As Lucia: the same riverbank beside Camp Moonflower, NW of the swamp dock."
+        location: "As Lucia: Camp Moonflower's waterfront on the Emerald River, a short walk northwest of Buckskin Swamp's dock."
         visible_after_mission: coffee-break
         evidence:
           basis: two-sources
@@ -321,7 +1031,7 @@ sets:
       - id: meditation-09
         area: kelly-county
         section: "Red Rocks, Manifest Canyon"
-        location: "As Lucia: the same tall rocks in Manifest Canyon; pull up past them, then walk back."
+        location: "As Lucia: Manifest Canyon, Port Gellhorn's northeast side; pull up past the rocks south of the road and walk back."
         visible_after_mission: coffee-break
         evidence:
           basis: two-sources
@@ -366,7 +1076,7 @@ sets:
       - id: meditation-11
         area: lummox-county
         section: "Water Wheel, old paper mill"
-        location: "As Lucia: the same waterwheel; look for the little path just north from the gas station nearby."
+        location: "As Lucia: the waterwheel opposite the ruined paper mill; a short trail runs north from a nearby gas station."
         visible_after_mission: coffee-break
         evidence:
           basis: two-sources
@@ -408,7 +1118,7 @@ sets:
       - id: meditation-13
         area: mount-kalaga
         section: "Jutting Cliff, Mount Kalaga"
-        location: "As Lucia: the same shelf, at the tower's foot; the hunting supply store is a little south-west of it."
+        location: "As Lucia: the ledge below the lookout tower above a mine in the Kalaga park; hunting supply store lies southwest."
         visible_after_mission: coffee-break
         evidence:
           basis: two-sources
@@ -450,7 +1160,7 @@ sets:
       - id: meditation-15
         area: lummox-county
         section: "Waterfall, northwest of Tallaloko"
-        location: "As Lucia: the same waterfall, either on top of it or right beside it."
+        location: "As Lucia: on the falls northwest of Tallaloko where the river runs east; stand atop them or right alongside."
         visible_after_mission: coffee-break
         evidence:
           basis: two-sources
@@ -492,7 +1202,7 @@ sets:
       - id: meditation-17
         area: leonard-county
         section: "Seaside, Leonard County"
-        location: "As Lucia: the same rock, out on the beach; keep to the shoreline past Waning Sands, heading east."
+        location: "As Lucia: a rock jutting from the sand, past Waning Sands to the east; keep walking along the waterline."
         visible_after_mission: coffee-break
         evidence:
           basis: two-sources
@@ -2064,7 +2774,7 @@ sets:
       - id: reading-02
         area: key-lento
         section: "Key Lento"
-        location: "Off the Hook: same 247 rack."
+        location: "Off the Hook: on the magazine rack inside Key Lento's 247 gas-station store."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
@@ -2352,7 +3062,7 @@ sets:
       - id: reading-19
         area: hamlet
         section: "Hamlet"
-        location: "Special Friends Force: same 247 rack."
+        location: "Special Friends Force: on the magazine rack by the cashier in Hamlet's 247 store."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -2370,7 +3080,7 @@ sets:
       - id: reading-20
         area: hamlet
         section: "Hamlet"
-        location: "Body Copy: same 247 rack."
+        location: "Body Copy: on the magazine rack by the cashier in Hamlet's 247 store."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -2424,7 +3134,7 @@ sets:
       - id: reading-23
         area: vice-dale-county
         section: "Southside"
-        location: "Pêche: same Xero rack."
+        location: "Pêche: on the magazine rack inside the Xero Food Mart in Southside."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -2502,7 +3212,7 @@ sets:
       - id: reading-28
         area: port-gellhorn
         section: "Port Gellhorn"
-        location: "Foiled: same Eager Beaver rack."
+        location: "Foiled: on the magazine rack in Port Gellhorn's Eager Beaver Express grocery store."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
