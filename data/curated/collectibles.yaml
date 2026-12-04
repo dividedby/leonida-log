@@ -59,7 +59,7 @@ sets:
       - id: cards-corkers-18
         area: capri
         section: "Los Santos Corkers"
-        location: "#18 Franklin Turner: Capri mansion on Coconut Cove Ct; upstairs on the second floor, by the staircase to the third."
+        location: "#18 Franklin Turner: Capri, Coconut Cove Ct; upstairs in the mansion, where the flight to the third floor begins."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
@@ -83,7 +83,7 @@ sets:
       - id: cards-corkers-10
         area: watson-bay
         section: "Los Santos Corkers"
-        location: "#10 Jonah Clemmons: riverfront house in Watson Bay; break in, pass the woman in the hallway, right-hand bedroom stand."
+        location: "#10 Jonah Clemmons: Watson Bay riverfront house; break in, pass the woman in the hall, try the right bedroom's stand."
         visible_after_mission: first-impressions
         evidence:
           basis: safe-bound
@@ -101,7 +101,7 @@ sets:
       - id: cards-corkers-15
         area: watson-bay
         section: "Los Santos Corkers"
-        location: "#15 Samuel Buono: upstairs front porch of a wooden house on Seabell Ave, Watson Bay; bench beside a gnome."
+        location: "#15 Samuel Buono: Seabell Ave, Watson Bay; the wooden house's upstairs front porch, where a bench sits by a gnome."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
@@ -119,7 +119,7 @@ sets:
       - id: cards-corkers-09
         area: grassrivers
         section: "Los Santos Corkers"
-        location: "#09 Terrence Jackson: Grassrivers train station; on the floor by the bench nearest the ticket window."
+        location: "#09 Terrence Jackson: Grassrivers train station; among the benches, pick the one closest to the ticket window; floor beside it."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
@@ -140,7 +140,7 @@ sets:
       - id: cards-corkers-13
         area: grassrivers
         section: "Los Santos Corkers"
-        location: "#13 Samuel Buono: climb the radio tower by Grassrivers' sheriff's office; the junction box at the very top."
+        location: "#13 Samuel Buono: climb the Grassrivers radio tower next to the sheriff's office; look on the junction box up top."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
@@ -161,7 +161,7 @@ sets:
       - id: cards-corkers-11
         area: salton
         section: "Los Santos Corkers"
-        location: "#11 Jonah Clemmons: Salton, sitting on the chess table beneath the shelter by an apartment block on SW 4th St."
+        location: "#11 Jonah Clemmons: Salton; beside the SW 4th St apartments, an overhang shelters the chess table holding it."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -179,7 +179,7 @@ sets:
       - id: cards-corkers-21
         area: rockridge
         section: "Los Santos Corkers"
-        location: "#21 Carlos Larios: roof of a yellow apartment block on NW 9th St, east Rockridge, near the lawn chairs."
+        location: "#21 Carlos Larios: NW 9th St, east Rockridge; get onto the yellow apartments' roof and search around the lawn chairs."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -200,7 +200,7 @@ sets:
       - id: cards-corkers-01
         area: vice-city
         section: "Los Santos Corkers"
-        location: "#01 Aoi Watanabe: Peacock Bay mall; top of the northwest corner tower, on the railing by the lawn chairs."
+        location: "#01 Aoi Watanabe: Peacock Bay mall; reach the northwest corner tower's summit and check the railing beside the lawn chairs."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -221,7 +221,7 @@ sets:
       - id: cards-corkers-14
         area: vice-city
         section: "Los Santos Corkers"
-        location: "#14 Samuel Buono: Tequesta tram station; on the northern bench on the west side."
+        location: "#14 Samuel Buono: Tequesta; go to the tram station's west side and find the northern bench."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -239,7 +239,7 @@ sets:
       - id: cards-corkers-24
         area: vice-city
         section: "Los Santos Corkers"
-        location: "#24 Anthony Herndon: safe inside the Sunrise Motel's south garage, Bayside Dr, Tequesta."
+        location: "#24 Anthony Herndon: Tequesta; the Sunrise Motel's south garage keeps a safe; open it for the card."
         visible_after_mission: safe-word
         evidence:
           basis: safe-bound
@@ -257,7 +257,7 @@ sets:
       - id: cards-corkers-03
         area: vice-beach
         section: "Los Santos Corkers"
-        location: "#03 Si-Woo Choo: Washington Beach; on the counter of the closed refreshment stand."
+        location: "#03 Si-Woo Choo: Washington Beach; find the closed refreshment stand and look on its counter."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -275,7 +275,7 @@ sets:
       - id: cards-corkers-19
         area: vice-beach
         section: "Los Santos Corkers"
-        location: "#19 Carlos Larios: Vice Beach, large park's northwest baseball field; on the ground in the western dugout."
+        location: "#19 Carlos Larios: Vice Beach; the large park's baseball field has a western dugout; look on the ground inside."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -293,7 +293,7 @@ sets:
       - id: cards-corkers-05
         area: hamlet
         section: "Los Santos Corkers"
-        location: "#05 Xavier Gomez: the car wash office on Vine St in Hamlet; it's stuck to the side of the fridge."
+        location: "#05 Xavier Gomez: Vine St car wash, Hamlet; in the office, stuck onto the fridge."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -311,7 +311,7 @@ sets:
       - id: cards-corkers-06
         area: hamlet
         section: "Los Santos Corkers"
-        location: "#06 Jesus De Fuente: Hamlet, Galerina St; second-floor balcony of the yellow apartment block, at the railing's far end."
+        location: "#06 Jesus De Fuente: Hamlet, Galerina St; the yellow apartments' upstairs balcony, at the railing's far end."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -329,7 +329,7 @@ sets:
       - id: cards-corkers-12
         area: vice-dale-county
         section: "Los Santos Corkers"
-        location: "#12 Jonah Clemmons: Southside; roof of Sloppy Joe's Steakhouse by the access door, next to a folding chair."
+        location: "#12 Jonah Clemmons: head up onto Sloppy Joe's roof in Southside and check the ground by the folding chair."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -347,7 +347,7 @@ sets:
       - id: cards-corkers-20
         area: vice-dale-county
         section: "Los Santos Corkers"
-        location: "#20 Carlos Larios: Balsero, inside the National Mail Service building at NW 17th St; pinned to the corkboard."
+        location: "#20 Carlos Larios: Balsero; go into the National Mail Service warehouse and find the corkboard."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -365,7 +365,7 @@ sets:
       - id: cards-corkers-23
         area: vice-dale-county
         section: "Los Santos Corkers"
-        location: "#23 Anthony Herndon: Vice City airport; room behind the Lost & Found, on a desk. Walking in brings the police."
+        location: "#23 Anthony Herndon: airport; find Lost & Found, step into the room behind it, and check its desk; police respond."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -383,7 +383,7 @@ sets:
       - id: cards-corkers-02
         area: ambrosia
         section: "Los Santos Corkers"
-        location: "#02 Victor Maravilla: Ambrosia's baseball field on the west side; bench by the public restrooms."
+        location: "#02 Victor Maravilla: west Ambrosia baseball field; the bench outside the public restrooms."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
@@ -410,7 +410,7 @@ sets:
       - id: cards-corkers-22
         area: kelly-county
         section: "Los Santos Corkers"
-        location: "#22 Anthony Herndon: western Frogswater; workbench in the barn-like detached garage beside a farmhouse on US-70."
+        location: "#22 Anthony Herndon: Frogswater, west side; look on the workbench inside the barn-like garage by the farmhouse."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
@@ -428,7 +428,7 @@ sets:
       - id: cards-corkers-08
         area: belville
         section: "Los Santos Corkers"
-        location: "#08 Terrence Jackson: Belville, on the ground by a poolside lounge chair behind a pink house."
+        location: "#08 Terrence Jackson: Belville; behind a pink house, down by the pool next to a lounge chair."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -446,7 +446,7 @@ sets:
       - id: cards-corkers-16
         area: belville
         section: "Los Santos Corkers"
-        location: "#16 Franklin Turner: western Belville, white house on Grave Ave; break into the garage, workbench by a baseball bat."
+        location: "#16 Franklin Turner: Grave Ave, western Belville; break into the white house's garage; workbench, beside a baseball bat."
         visible_after_mission: first-impressions
         evidence:
           basis: safe-bound
@@ -464,7 +464,7 @@ sets:
       - id: cards-corkers-17
         area: leonard-county
         section: "Los Santos Corkers"
-        location: "#17 Franklin Turner: Waning Sands mansion on Catalan Blvd; garage, on the counter at the back."
+        location: "#17 Franklin Turner: Waning Sands; check the rear counter inside the Catalan Blvd mansion's garage."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -482,7 +482,7 @@ sets:
       - id: cards-corkers-04
         area: lummox-county
         section: "Los Santos Corkers"
-        location: "#04 Miguel Ayala: behind the ranger station in Moreau, on the concrete wall near the river."
+        location: "#04 Miguel Ayala: Moreau; round the back of the ranger station, a concrete wall by the river."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -500,7 +500,7 @@ sets:
       - id: cards-corkers-07
         area: lummox-county
         section: "Los Santos Corkers"
-        location: "#07 Terrence Jackson: East Lummox ranch on Tallaloko Lake Rd with garden gnomes; inside the front-yard shipping container."
+        location: "#07 Terrence Jackson: Tallaloko Lake Rd ranch in East Lummox, gnomes scattered about; check the shipping container out front."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -518,7 +518,7 @@ sets:
       - id: cards-panic-03
         area: key-lento
         section: "Los Santos Panic"
-        location: "#03 Marquise Bernard: Key Lento, boat charter shop at the end of the dock; on top of a barrel outside."
+        location: "#03 Marquise Bernard: Key Lento; at the dock's end, the barrel by the charter shop."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
@@ -542,7 +542,7 @@ sets:
       - id: cards-panic-04
         area: key-lento
         section: "Los Santos Panic"
-        location: "#04 Santiago Lopez: northern Key Lento, yellow and white trailer; bedroom, on the bedside table by a box of ammo."
+        location: "#04 Santiago Lopez: north Key Lento; the trailer in yellow and white, bedroom nightstand, with an ammo box beside it."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
@@ -566,7 +566,7 @@ sets:
       - id: cards-panic-07
         area: watson-bay
         section: "Los Santos Panic"
-        location: "#07 Nikkander Orlov: east Watson Bay, green house off Seabell Ave; side carport, storage shelf one up from the bottom."
+        location: "#07 Nikkander Orlov: east Watson Bay, Seabell Ave; the green house's side carport, on the storage shelves' second level up."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
@@ -587,7 +587,7 @@ sets:
       - id: cards-panic-19
         area: la-perle
         section: "Los Santos Panic"
-        location: "#19 Terrance Ericks: La Perle, the lockup behind the Tropical Thrift shop on Del Rio Blvd; break in, back shelf."
+        location: "#19 Terrance Ericks: La Perle; force your way into the Tropical Thrift lockup and search along the back shelf."
         visible_after_mission: first-impressions
         evidence:
           basis: safe-bound
@@ -611,7 +611,7 @@ sets:
       - id: cards-panic-21
         area: salton
         section: "Los Santos Panic"
-        location: "#21 Terrance Ericks: Salton, Aguilar Apartments' eastern tower; climb to the roof's highest corner, edge before a lawn chair."
+        location: "#21 Terrance Ericks: Salton; scale Aguilar Apartments' east tower to the roof's highest corner, beside a lawn chair."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -632,7 +632,7 @@ sets:
       - id: cards-panic-05
         area: rockridge
         section: "Los Santos Panic"
-        location: "#05 Oluwa Mohammed: Rockridge, yellow apartment block on NW 5th St; middle ground-floor apartment, desk in the small back room."
+        location: "#05 Oluwa Mohammed: NW 5th St; go into the yellow apartments, middle one, ground floor, find the desk in back."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -650,7 +650,7 @@ sets:
       - id: cards-panic-06
         area: little-cuba
         section: "Los Santos Panic"
-        location: "#06 Jackson Belton: Little Cuba, white brick house on NW 3rd Ave; second-floor balcony, resting on the metal railing."
+        location: "#06 Jackson Belton: NW 3rd Ave, Little Cuba; head upstairs at the white brick house and check along the railing."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -671,7 +671,7 @@ sets:
       - id: cards-panic-10
         area: little-cuba
         section: "Los Santos Panic"
-        location: "#10 Jakob Markic: Little Cuba, red-and-white apartment complex on Northbrook Dr; passage between its halves, on a washing machine."
+        location: "#10 Jakob Markic: Northbrook Dr, Little Cuba; look on the washing machine in the passage under the stairs."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -689,7 +689,7 @@ sets:
       - id: cards-panic-17
         area: little-cuba
         section: "Los Santos Panic"
-        location: "#17 Chibuike Bello: Little Cuba, loan store on NW 4th Ave; ladder to the roof, edge beside a lawn chair."
+        location: "#17 Chibuike Bello: NW 4th Ave; climb the loan store's ladder and check the roof edge near a lawn chair."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -707,7 +707,7 @@ sets:
       - id: cards-panic-02
         area: vice-city
         section: "Los Santos Panic"
-        location: "#02 Lloyd Robinson: Tequesta, Catalan Blvd bridge control tower over the canal; control room at the top, on the desk."
+        location: "#02 Lloyd Robinson: head for the control room atop the Catalan Blvd bridge tower in Tequesta and check the desk."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -725,7 +725,7 @@ sets:
       - id: cards-panic-12
         area: vice-city
         section: "Los Santos Panic"
-        location: "#12 Jakob Markic: Tequesta, raised tram station over South Vice Ave; on the platform, end of the northern bench."
+        location: "#12 Jakob Markic: Tequesta; climb to the tram station's platform and check the northern bench's far end."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -743,7 +743,7 @@ sets:
       - id: cards-panic-20
         area: vice-city
         section: "Los Santos Panic"
-        location: "#20 Terrance Ericks: Decor District, Brock's Antiques, NE 19th St; staff-only room in the southeast corner, on the wall board."
+        location: "#20 Terrance Ericks: Brock's Antiques; go through to the staff-only room and look for a board."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -761,7 +761,7 @@ sets:
       - id: cards-panic-13
         area: vice-beach
         section: "Los Santos Panic"
-        location: "#13 Damarion Carter: Washington Beach, Avast Apartments on Atlantic Ave; climb to the roof seating area, folder on the desk."
+        location: "#13 Damarion Carter: Washington Beach, Atlantic Ave; Avast Apartments' rooftop seating, a folder on the desk."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -782,7 +782,7 @@ sets:
       - id: cards-panic-15
         area: vice-beach
         section: "Los Santos Panic"
-        location: "#15 Damarion Carter: Vice Beach, yellow-and-teal apartment block on Grape St; second floor, right-hand balcony railing by the elevator."
+        location: "#15 Damarion Carter: Grape St, Vice Beach; go upstairs at the yellow-and-teal apartments and check the right balcony's railing."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -803,7 +803,7 @@ sets:
       - id: cards-panic-08
         area: vice-dale-county
         section: "Los Santos Panic"
-        location: "#08 Nikkander Orlov: Southside, pink house on SW 12th St; round the back, on the porch's wooden railing."
+        location: "#08 Nikkander Orlov: Southside's SW 12th St has a pink house; its back porch's wooden railing holds it."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -824,7 +824,7 @@ sets:
       - id: cards-panic-01
         area: ambrosia
         section: "Los Santos Panic"
-        location: "#01 Carl Camp: Ambrosia, behind the Colonel Crystal Recreation Center on Willow Ave; top row of the northernmost bleachers."
+        location: "#01 Carl Camp: top row of the bleachers furthest north at the Colonel Crystal rec center, Willow Ave."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
@@ -845,7 +845,7 @@ sets:
       - id: cards-panic-16
         area: ambrosia
         section: "Los Santos Panic"
-        location: "#16 Chibuike Bello: Ambrosia, blue mobile home on Meadowlark Rd in the west; stuck to the side of the fridge."
+        location: "#16 Chibuike Bello: west Ambrosia; Meadowlark Rd's mobile home has it stuck to the fridge."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
@@ -866,7 +866,7 @@ sets:
       - id: cards-panic-23
         area: ambrosia
         section: "Los Santos Panic"
-        location: "#23 Quinton Allen: Big Day Motel north of Ambrosia, room 115; safe ahead; the bathtub man hints the code, 4242."
+        location: "#23 Quinton Allen: Big Day Motel; get into room 115 and key 4242 into the safe."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
@@ -890,7 +890,7 @@ sets:
       - id: cards-panic-24
         area: emerald-springs
         section: "Los Santos Panic"
-        location: "#24 Quinton Allen: abandoned swamp house, southern Emerald Springs; drop in via the roof, plant explosives on the crate safe."
+        location: "#24 Quinton Allen: south Emerald Springs; drop onto the swamp house's roof, go inside, and plant explosives on the safe."
         visible_after_mission: safe-word
         evidence:
           basis: safe-bound
@@ -908,7 +908,7 @@ sets:
       - id: cards-panic-09
         area: leonard-county
         section: "Los Santos Panic"
-        location: "#09 Nikkander Orlov: Waning Sands, large white villa on Mamey Cir; garage, on the back counter beside a magazine."
+        location: "#09 Nikkander Orlov: Mamey Cir villa in Waning Sands; go into the garage and check the counter beside a magazine."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -929,7 +929,7 @@ sets:
       - id: cards-panic-14
         area: leonard-county
         section: "Los Santos Panic"
-        location: "#14 Damarion Carter: Waning Sands, billboard behind the gas station above I-97; climb the walkway, floor corner by a chair."
+        location: "#14 Damarion Carter: I-97; scale the gas station's rear billboard to the walkway, then a corner next to a chair."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -950,7 +950,7 @@ sets:
       - id: cards-panic-18
         area: leonard-county
         section: "Los Santos Panic"
-        location: "#18 Chibuike Bello: Waning Sands, large beige waterfront villa on Flamingo Pkwy; detached garage, on the counter near a cooler."
+        location: "#18 Chibuike Bello: Waning Sands; step into the Flamingo Pkwy villa's garage and look along the counter by the cooler."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -971,7 +971,7 @@ sets:
       - id: cards-panic-11
         area: lummox-county
         section: "Los Santos Panic"
-        location: "#11 Jakob Markic: East Lummox, grey house on the east shore of Lake Tallaloko; against the front-lawn basketball hoop's base."
+        location: "#11 Jakob Markic: East Lummox, Lake Tallaloko; the grey house's lawn has a basketball hoop; look at its foot."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -992,7 +992,7 @@ sets:
       - id: cards-panic-22
         area: lummox-county
         section: "Los Santos Panic"
-        location: "#22 Quinton Allen: East Lummox, red-and-beige camper on the northwest riverbank off I-297; safe on top of the minifridge inside."
+        location: "#22 Quinton Allen: I-297; look for a riverbank camper that's red and beige, then the safe within."
         visible_after_mission: safe-word
         evidence:
           basis: safe-bound
@@ -1013,7 +1013,7 @@ sets:
       - id: cards-wrestling-10
         area: watson-bay
         section: "Backyard Wrestling"
-        location: "#10 L.Heavy: climb ladders up the rail crane in north Watson Bay; card is on the ledge past the arm."
+        location: "#10 L.Heavy: Watson Bay's northern waterfront; scale the rail crane, walk round to the ledge with an ashtray and cans."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
@@ -1034,7 +1034,7 @@ sets:
       - id: cards-wrestling-12
         area: watson-bay
         section: "Backyard Wrestling"
-        location: "#12 Danny McLean: Watson Bay house's small outdoor gym out back; lying beside the punching bag."
+        location: "#12 Danny McLean: Watson Bay; a house's backyard gym has it near a punching bag and a magazine."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
@@ -1055,7 +1055,7 @@ sets:
       - id: cards-wrestling-11
         area: grassrivers
         section: "Backyard Wrestling"
-        location: "#11 J.D. Wild: shack with a severed gator head in a Grassrivers settlement just below Hamlet; card's in its mouth."
+        location: "#11 J.D. Wild: south of Hamlet, in Grassrivers; a shack has a decapitated gator; check inside its mouth."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
@@ -1076,7 +1076,7 @@ sets:
       - id: cards-wrestling-04
         area: mariana-county
         section: "Backyard Wrestling"
-        location: "#04 Cherry O'Glade: yellow railway car by Seabell Ave in north Mariana County; climb in, card on the floor."
+        location: "#04 Cherry O'Glade: Seabell Ave, in Mariana's north; climb into the lone yellow railway car and search around."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
@@ -1097,7 +1097,7 @@ sets:
       - id: cards-wrestling-05
         area: rockridge
         section: "Backyard Wrestling"
-        location: "#05 Katie K: the Harper Simmons building in Rockridge; lift on the right to the roof, ledge by plastic chairs."
+        location: "#05 Katie K: Harper Simmons law building, Rockridge; right lift up; the ledge behind the roof door, by plastic chairs."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -1118,7 +1118,7 @@ sets:
       - id: cards-wrestling-01
         area: hamlet
         section: "Backyard Wrestling"
-        location: "#01 Chico Bonez: Hamlet, east of Boone Speedway; wooden bleachers by the wrestling ring behind a white and green house."
+        location: "#01 Chico Bonez: Hamlet; walk to the bleachers at the house in green and white, Boone Speedway to the west."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -1139,7 +1139,7 @@ sets:
       - id: cards-wrestling-02
         area: vice-dale-county
         section: "Backyard Wrestling"
-        location: "#02 Judas Sterling: Aqua Stadium, Gloriana Key; climb the platform ladder to the roof, next to gnomes."
+        location: "#02 Judas Sterling: derelict Aqua Stadium, Gloriana Key; climb out the roof hatch, card just left among gnomes."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -1160,7 +1160,7 @@ sets:
       - id: cards-wrestling-03
         area: ambrosia
         section: "Backyard Wrestling"
-        location: "#03 Axel Hughes: trailer park in western Ambrosia; on the black sofa behind the white and green mobile home."
+        location: "#03 Axel Hughes: Ambrosia; check the black sofa behind a trailer in green and white, in the park out west."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
@@ -1181,7 +1181,7 @@ sets:
       - id: cards-wrestling-08
         area: kelly-county
         section: "Backyard Wrestling"
-        location: "#08 Shovel: isolated beach trailer in western Wild Hog Point; inside, on the side table flanked by two armchairs."
+        location: "#08 Shovel: beach trailer in west Wild Hog Point; step in to the side table with an armchair either side."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
@@ -1199,7 +1199,7 @@ sets:
       - id: cards-wrestling-09
         area: kelly-county
         section: "Backyard Wrestling"
-        location: "#09 Blood Smith: treehouse camp in Manifest Canyon; climb to the red-tarp treehouse, card on its floor."
+        location: "#09 Blood Smith: Manifest Canyon camp; of three treehouses, take the red-tarp one, up two ladders; check the floor."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
@@ -1220,7 +1220,7 @@ sets:
       - id: cards-wrestling-06
         area: mount-kalaga
         section: "Backyard Wrestling"
-        location: "#06 Chrissy DeAngelo: porch of the Boulder Cabin, east Mount Kalaga; on the floor by the door, beside a backpack."
+        location: "#06 Chrissy DeAngelo: east Mount Kalaga; go to Boulder Cabin and look beside the backpack on the porch floor."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -1241,7 +1241,7 @@ sets:
       - id: cards-wrestling-07
         area: mount-kalaga
         section: "Backyard Wrestling"
-        location: "#07 Luke X: grey and red trailer in Kalaga National Park; bedroom, on a dressing table."
+        location: "#07 Luke X: Kalaga National Park; check the dressing table in the grey and red trailer's bedroom."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
