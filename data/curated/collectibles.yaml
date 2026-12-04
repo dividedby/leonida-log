@@ -275,7 +275,7 @@ sets:
       - id: cards-corkers-19
         area: vice-beach
         section: "Los Santos Corkers"
-        location: "#19 Carlos Larios: Vice Beach; the large park's baseball field has a western dugout; look on the ground inside."
+        location: "#19 Carlos Larios: Vice Beach; the large park's northwest baseball field has a western dugout; look on the ground inside."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -365,7 +365,7 @@ sets:
       - id: cards-corkers-23
         area: vice-dale-county
         section: "Los Santos Corkers"
-        location: "#23 Anthony Herndon: airport; find Lost & Found, step into the room behind it, and check its desk; police respond."
+        location: "#23 Anthony Herndon: Vice City airport; find Lost & Found, enter the room behind it, check its desk; police respond."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -410,7 +410,7 @@ sets:
       - id: cards-corkers-22
         area: kelly-county
         section: "Los Santos Corkers"
-        location: "#22 Anthony Herndon: Frogswater, west side; look on the workbench inside the barn-like garage by the farmhouse."
+        location: "#22 Anthony Herndon: western Frogswater, along US-70; check the farmhouse's barn-like garage and look on its workbench."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
@@ -632,7 +632,7 @@ sets:
       - id: cards-panic-05
         area: rockridge
         section: "Los Santos Panic"
-        location: "#05 Oluwa Mohammed: NW 5th St; go into the yellow apartments, middle one, ground floor, find the desk in back."
+        location: "#05 Oluwa Mohammed: Rockridge, NW 5th St; yellow block, ground floor, middle unit; the small back room has a desk."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -671,7 +671,7 @@ sets:
       - id: cards-panic-10
         area: little-cuba
         section: "Los Santos Panic"
-        location: "#10 Jakob Markic: Northbrook Dr, Little Cuba; look on the washing machine in the passage under the stairs."
+        location: "#10 Jakob Markic: Northbrook Dr; red-and-white apartments split in two halves; washing machine in the passage under the stairs."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -689,7 +689,7 @@ sets:
       - id: cards-panic-17
         area: little-cuba
         section: "Los Santos Panic"
-        location: "#17 Chibuike Bello: NW 4th Ave; climb the loan store's ladder and check the roof edge near a lawn chair."
+        location: "#17 Chibuike Bello: Little Cuba, NW 4th Ave; climb the loan store's ladder; roof edge near a lawn chair."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -845,7 +845,7 @@ sets:
       - id: cards-panic-16
         area: ambrosia
         section: "Los Santos Panic"
-        location: "#16 Chibuike Bello: west Ambrosia; Meadowlark Rd's mobile home has it stuck to the fridge."
+        location: "#16 Chibuike Bello: west Ambrosia; Meadowlark Rd's blue mobile home has it stuck to the fridge."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
@@ -929,7 +929,7 @@ sets:
       - id: cards-panic-14
         area: leonard-county
         section: "Los Santos Panic"
-        location: "#14 Damarion Carter: I-97; scale the gas station's rear billboard to the walkway, then a corner next to a chair."
+        location: "#14 Damarion Carter: Waning Sands, off I-97; climb the gas station's rear billboard to the walkway corner by a chair."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -992,7 +992,7 @@ sets:
       - id: cards-panic-22
         area: lummox-county
         section: "Los Santos Panic"
-        location: "#22 Quinton Allen: I-297; look for a riverbank camper that's red and beige, then the safe within."
+        location: "#22 Quinton Allen: northwest East Lummox; riverbank camper, red and beige; check the safe atop its minifridge."
         visible_after_mission: safe-word
         evidence:
           basis: safe-bound
@@ -1055,7 +1055,7 @@ sets:
       - id: cards-wrestling-11
         area: grassrivers
         section: "Backyard Wrestling"
-        location: "#11 J.D. Wild: south of Hamlet, in Grassrivers; a shack has a decapitated gator; check inside its mouth."
+        location: "#11 J.D. Wild: Grassrivers, south of Hamlet; a shack where a decapitated gator head holds the card inside its mouth."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
@@ -1076,7 +1076,7 @@ sets:
       - id: cards-wrestling-04
         area: mariana-county
         section: "Backyard Wrestling"
-        location: "#04 Cherry O'Glade: Seabell Ave, in Mariana's north; climb into the lone yellow railway car and search around."
+        location: "#04 Cherry O'Glade: Seabell Ave, in Mariana's north; climb into the lone yellow railway car and look on the floor."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
@@ -1097,7 +1097,7 @@ sets:
       - id: cards-wrestling-05
         area: rockridge
         section: "Backyard Wrestling"
-        location: "#05 Katie K: Harper Simmons law building, Rockridge; right lift up; the ledge behind the roof door, by plastic chairs."
+        location: "#05 Katie K: Harper Simmons building, Rockridge; right lift, exit door, then the ledge behind it by plastic chairs."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -1118,7 +1118,7 @@ sets:
       - id: cards-wrestling-01
         area: hamlet
         section: "Backyard Wrestling"
-        location: "#01 Chico Bonez: Hamlet; walk to the bleachers at the house in green and white, Boone Speedway to the west."
+        location: "#01 Chico Bonez: Hamlet; the wrestling ring's bleachers at the house painted green and white, Boone Speedway to the west."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -1139,7 +1139,7 @@ sets:
       - id: cards-wrestling-02
         area: vice-dale-county
         section: "Backyard Wrestling"
-        location: "#02 Judas Sterling: derelict Aqua Stadium, Gloriana Key; climb out the roof hatch, card just left among gnomes."
+        location: "#02 Judas Sterling: Aqua Stadium, Gloriana Key; platform over the seats, ladder out the hatch, card immediately left by gnomes."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -1160,7 +1160,7 @@ sets:
       - id: cards-wrestling-03
         area: ambrosia
         section: "Backyard Wrestling"
-        location: "#03 Axel Hughes: Ambrosia; check the black sofa behind a trailer in green and white, in the park out west."
+        location: "#03 Axel Hughes: mobile-home park on Ambrosia's west side; a black couch sits out back of the white-and-green unit."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
