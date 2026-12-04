@@ -201,6 +201,11 @@ missions:
     chapter: just-like-paradise
     description: "A package Donnie is waiting on has gone missing by the river, and Jason has to track it down."
     parallel_group: after-coming-home
+    aliases:
+      - "Find Donnie's Package"
+    evidence:
+      basis: first-hand
+      note: 'The owner saw "Find Donnie''s Package" as the in-game objective while on this mission (2026-12-04); no guide source was checked for the wording.'
   - slug: down-to-earth
     title: Down to Earth
     chapter: just-like-paradise
@@ -317,7 +322,7 @@ missions:
   - slug: credit-check
     title: Credit Check
     chapter: tits-ass-drug-money
-  # Game-text title. Other names (main missions take no aliases field): "Steal the Zorrusso for Randy" (first objective, KeenGamer/Polygon title), "Steal the Zorruso for Randy" (Polygon typo), "Clonin' Keys, Makin' GS" (PowerPyx).
+  # Game-text title. Other names (not entered as `aliases` yet; a main mission may take them, ADR 0020 amendment 2026-12-04): "Steal the Zorrusso for Randy" (first objective, KeenGamer/Polygon title), "Steal the Zorruso for Randy" (Polygon typo), "Clonin' Keys, Makin' GS" (PowerPyx).
   - slug: steal-the-zorrusso-for-randy
     title: "Clonin' Keys, Makin' Gs"
     chapter: tits-ass-drug-money

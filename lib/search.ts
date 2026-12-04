@@ -7,6 +7,7 @@ import {
   type CollectibleSpot,
   type CuratedData,
   type Item,
+  type Mission,
   type OptionalMission,
   type Poi,
 } from "./curated";
@@ -14,6 +15,7 @@ import type { SpoilerMode } from "./db/schema";
 import {
   closesIn,
   isAreaVisible,
+  isMissionReached,
   isPoiVisible,
   isTickable,
   isVisible,
@@ -29,9 +31,10 @@ import { spotSetGroup, type SpotSetGroup } from "./spots";
  * Search view model (ADR 0015, ADR 0020). It reads only what a player may
  * already see: visible items (ticked ones too), opened optional missions (the
  * `isTickable` set), visible POIs (closed ones too), visible collectible spots
- * (ADR 0023, on their location, section and their set's name) and reached areas, with
- * the aliases of each. An alias is read only with its entry, never for a hidden
- * one. A hidden entry is never matched, counted or named, so a query for hidden
+ * (ADR 0023, on their location, section and their set's name), reached areas
+ * and reached main missions (the current one and earlier, on title, description
+ * and aliases; ADR 0020, amended 2026-12-04), with the aliases of each. An
+ * alias is read only with its entry, never for a hidden one. A hidden entry is never matched, counted or named, so a query for hidden
  * text gives what a query for nonsense gives. The property test in
  * search.test.ts enforces it for every mission.
  */
@@ -44,6 +47,15 @@ export interface SearchArea {
   /** Unticked rows on the area's sheet: the Map's badge. */
   badge: number;
   href: string;
+}
+
+/** A reached main mission in results: plain text, no page to open. */
+export interface SearchMission {
+  /** Position in the story; the row's key. */
+  order: number;
+  title: string;
+  /** The picker's line; null when the mission has none. */
+  description: string | null;
 }
 
 export interface SearchGroup {
@@ -67,6 +79,8 @@ export interface SearchView {
   pois: PlaceRowView[];
   /** Matching collectible spots (ADR 0023) grouped by set in collectibles.yaml order, after Places. */
   spots: SpotSetGroup[];
+  /** Reached main missions that match, in story order, after the spots. */
+  missions: SearchMission[];
   /** Categories in the checklist's order, optional missions last. */
   groups: SearchGroup[];
 }
@@ -134,6 +148,11 @@ const poiText = textOf((p: Poi) => [
   p.description,
 ]);
 const areaText = textOf((a: Area) => [a.name, ...(a.aliases ?? [])]);
+const missionText = textOf((m: Mission) => [
+  m.title,
+  m.description ?? undefined,
+  ...(m.aliases ?? []),
+]);
 // A spot belongs to one set, so its text, which includes the set's name, is
 // cached by the spot alone.
 const spotTextCache = new WeakMap<CollectibleSpot, string>();
@@ -168,6 +187,8 @@ interface VisibleSet {
   spots: { set: CollectibleSet; spots: Searchable<CollectibleSpot>[] }[];
   items: Searchable<Item>[];
   optionals: Searchable<OptionalMission>[];
+  /** The current mission and earlier ones, in story order. */
+  missions: Searchable<Mission>[];
 }
 
 // Keyed by the data object, then the mission. Curated data is never mutated
@@ -203,6 +224,9 @@ function visibleAt(data: CuratedData, current: string): VisibleSet {
       optionals: data.optionalMissions
         .filter((o) => isTickable(data, o.slug, current))
         .map((o) => ({ entry: o, text: optionalText(o) })),
+      missions: data.missions
+        .filter((m) => isMissionReached(data, m, current))
+        .map((m) => ({ entry: m, text: missionText(m) })),
     };
     byMission.set(current, visible);
   }
@@ -223,6 +247,7 @@ export interface SearchMatch {
   spots: { set: CollectibleSet; spots: CollectibleSpot[] }[];
   items: Item[];
   optionals: OptionalMission[];
+  missions: Mission[];
 }
 
 export function searchMatch(
@@ -241,6 +266,7 @@ export function searchMatch(
       spots: [],
       items: [],
       optionals: [],
+      missions: [],
     };
   }
   const visible = visibleAt(data, current);
@@ -258,6 +284,7 @@ export function searchMatch(
     }),
     items: hits(visible.items),
     optionals: hits(visible.optionals),
+    missions: hits(visible.missions),
   };
 }
 
@@ -278,7 +305,15 @@ export function searchRender(
 ): SearchView {
   const { query } = match;
   if (match.blank) {
-    return { query, count: 0, areas: [], pois: [], spots: [], groups: [] };
+    return {
+      query,
+      count: 0,
+      areas: [],
+      pois: [],
+      spots: [],
+      missions: [],
+      groups: [],
+    };
   }
 
   // A closed POI is listed, as on Places. An unfound easter egg is matched and
@@ -292,6 +327,13 @@ export function searchRender(
     const group = spotSetGroup(data, current, set, spots, checkedIds);
     return group === null ? [] : [group];
   });
+
+  // A reached main mission has no page and no tick: its title and its line.
+  const missions = match.missions.map((m): SearchMission => ({
+    order: m.order,
+    title: m.title,
+    description: m.description,
+  }));
 
   const rows: ChecklistRowData[] = [
     ...match.items.map((i) => itemRowData(data, i, current)),
@@ -327,10 +369,12 @@ export function searchRender(
       areaResults.length +
       pois.length +
       spots.reduce((n, g) => n + g.rows.length, 0) +
+      missions.length +
       rows.length,
     areas: areaResults,
     pois,
     spots,
+    missions,
     groups,
   };
 }

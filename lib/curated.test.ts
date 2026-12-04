@@ -1967,12 +1967,61 @@ describe("parseCurated", () => {
       );
     });
 
-    it("is rejected on a main mission", () => {
+    // Main missions take aliases from the 2026-12-04 amendment: m1 is
+    // missions.0, m2 missions.1.
+    it("is kept on a main mission, and absent on one without", () => {
       const raw = fixtureRaw();
-      raw.missions.missions[0].aliases = ["Opener"];
+      raw.missions.missions[0].aliases = ["Opener", "First Job"];
+      const data = parseCurated(raw);
+      expect(data.missions[0].aliases).toEqual(["Opener", "First Job"]);
+      expect(data.missions[1]).not.toHaveProperty("aliases");
+    });
+
+    it.each([
+      ["an empty list", [] as string[], "missions.yaml: missions.0.aliases"],
+      ["a blank alias", [" "], "missions.yaml: missions.0.aliases"],
+      [
+        "an alias with no letter or digit",
+        ["Fine", "?! -"],
+        'missions.yaml: mission "m1" has alias "?! -" with no letters or digits',
+      ],
+      [
+        "a repeated alias",
+        ["Dunk's Spot", "DUNKS  spot!"],
+        'missions.yaml: mission "m1" has alias "DUNKS  spot!" more than once',
+      ],
+      [
+        "its own title",
+        ["MISSION m1."],
+        'missions.yaml: mission "m1" has alias "MISSION m1." equal to its own title',
+      ],
+      [
+        "another main mission's title",
+        ["mission M2"],
+        'missions.yaml: mission "m1" has alias "mission M2" already used by mission "m2"',
+      ],
+    ])("rejects %s on a main mission", (_name, aliases, error) => {
+      const raw = fixtureRaw();
+      raw.missions.missions[0].aliases = aliases;
+      expect(() => parseCurated(raw)).toThrow(error);
+    });
+
+    it("rejects an alias another main mission already has, however it is written", () => {
+      const raw = fixtureRaw();
+      raw.missions.missions[0].aliases = ["Find the Package"];
+      raw.missions.missions[1].aliases = ["find  THE package!"];
       expect(() => parseCurated(raw)).toThrow(
-        "missions.yaml: missions.0.aliases: must not be set on a main mission",
+        'missions.yaml: mission "m2" has alias "find  THE package!" already used by mission "m1"',
       );
+    });
+
+    it("allows a main mission's alias that an item, optional mission or area also has", () => {
+      const raw = fixtureRaw();
+      raw.missions.missions[0].aliases = ["the laptop"];
+      raw.itemFiles.m3.items[0].aliases = ["the laptop"];
+      raw.missions.missions[8].aliases = ["the laptop"];
+      raw.areas.areas[0].aliases = ["the laptop"];
+      expect(() => parseCurated(raw)).not.toThrow();
     });
 
     // Every other schema is strict, so the field is an unknown key there.

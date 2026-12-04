@@ -7,6 +7,7 @@ import { NavRow } from "@/components/NavRow/NavRow";
 import { PostcardHeader } from "@/components/PostcardHeader/PostcardHeader";
 import { SearchField } from "@/components/SearchField/SearchField";
 import { TabBar } from "@/components/TabBar/TabBar";
+import { TrainingPlaceRow } from "@/components/TrainingPlaceRow/TrainingPlaceRow";
 import { missKey, normalizeQuery, searchView } from "@/lib/search";
 import { getCurated, getRepository } from "@/lib/server/data";
 import { PlaceRow } from "../PlaceRows";
@@ -39,8 +40,8 @@ function isPrefetch(h: Headers): boolean {
 /**
  * Search results (ADR 0015, ADR 0020). The query is matched on the server
  * against the visible sets only (items, opened optional missions, visible POIs,
- * visible collectible spots and reached areas, with their aliases), so a hidden
- * title gets the same page as a nonsense query.
+ * visible collectible spots, reached areas and reached main missions, with
+ * their aliases), so a hidden title gets the same page as a nonsense query.
  * The query is echoed as text and never reaches the page title.
  * A query with no matches is counted after the response (ADR 0020): a hidden
  * title and nonsense both count, nothing reads the count back, and a failed
@@ -93,8 +94,8 @@ export default async function Search({
             </p>
             <p className={styles.note}>
               Search looks through the checklist, the optional missions
-              you&apos;ve opened, the places, collectible spots and areas
-              you&apos;ve reached.
+              you&apos;ve opened, the story missions, places, collectible spots
+              and areas you&apos;ve reached.
             </p>
           </>
         ) : null}
@@ -122,6 +123,21 @@ export default async function Search({
         {view.spots.map((group) => (
           <SpotSetSection key={group.id} group={group} />
         ))}
+        {view.missions.length > 0 ? (
+          <section aria-label="Story missions">
+            <CategoryHeader
+              title="Story missions"
+              count={view.missions.length}
+            />
+            {view.missions.map((mission) => (
+              <TrainingPlaceRow
+                key={mission.order}
+                name={mission.title}
+                detail={mission.description ?? undefined}
+              />
+            ))}
+          </section>
+        ) : null}
         {view.groups.map((group) => (
           <SectionRows
             key={group.category}

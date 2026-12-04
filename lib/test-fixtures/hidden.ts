@@ -2,6 +2,7 @@ import { CATEGORIES, type CuratedData } from "../curated";
 import {
   closesIn,
   isAreaVisible,
+  isMissionReached,
   isPoiVisible,
   isSpotVisible,
   isTickable,
@@ -18,7 +19,8 @@ import {
  * their titles are replaced, so no code path can read a hidden title from the
  * reference. Gates after the next one keep their mission and order, but their
  * `lost` entries and sources are replaced too: only the next gate's list is ever
- * shown. The slugs of later missions and unreached chapters are renamed too
+ * shown. A later mission also loses its description and aliases, which search
+ * reads for a reached mission only (ADR 0020, amended 2026-12-04). The slugs of later missions and unreached chapters are renamed too
  * (`mission-12`, `chapter-3`), everywhere they appear, because the real slugs
  * are the titles in kebab case. Trophies and training, which search does not
  * read, are emptied, and so are Romance and the Criminal profile (ADR 0019),
@@ -62,16 +64,17 @@ export function withoutHidden(data: CuratedData, current: string): CuratedData {
     slug === undefined ? undefined : r(slug);
   return {
     ...data,
-    missions: data.missions.map((m) =>
-      m.order <= at
-        ? m
-        : {
-            ...m,
-            slug: r(m.slug),
-            chapter: r(m.chapter),
-            title: `Mission ${m.order}`,
-          },
-    ),
+    missions: data.missions.map((m) => {
+      if (m.order <= at) return m;
+      return {
+        ...m,
+        aliases: undefined,
+        slug: r(m.slug),
+        chapter: r(m.chapter),
+        title: `Mission ${m.order}`,
+        description: null,
+      };
+    }),
     chapters: data.chapters.map((c) =>
       c.order <= chapterAt
         ? c
@@ -279,7 +282,12 @@ export function leakQueries(data: CuratedData, current: string): string[] {
     ...hiddenSets.flatMap((s) => [s.name, ...forms(s.id)]),
     ...hiddenSpots.flatMap((p) => [p.location, ...forms(p.id)]),
     ...hiddenSections(data, current),
-    ...later.flatMap((m) => [m.title, ...forms(m.slug)]),
+    ...later.flatMap((m) => [
+      m.title,
+      ...(m.description === null ? [] : [m.description]),
+      ...(m.aliases ?? []),
+      ...forms(m.slug),
+    ]),
     ...unreached.flatMap((c) => [c.title, ...forms(c.slug)]),
     ...data.gates
       .filter((g) => g.order > laterGateFrom(data, at))
@@ -330,7 +338,7 @@ export function mixedFound(data: CuratedData): Set<string> {
 
 /**
  * The titles and names a page must not carry at `mission`, as [kind, text]
- * pairs: later missions, hidden items and unopened optional missions (title
+ * pairs: later missions (title, description and aliases), hidden items and unopened optional missions (title
  * and aliases), unreached areas (name and aliases), unreached chapters, hidden collectible sets (name
  * and id, hyphenated and spaced), hidden POIs (name, aliases, description, id
  * hyphenated and spaced), hidden collectible spots (location, id hyphenated and
@@ -352,7 +360,11 @@ export function bannedAt(
   return [
     ...data.missions
       .filter((m) => m.order > current.order)
-      .map((m): [string, string] => ["mission", m.title]),
+      .flatMap((m) =>
+        [m.title, m.description ?? "", ...(m.aliases ?? [])]
+          .filter((t) => t !== "")
+          .map((t): [string, string] => ["mission", t]),
+      ),
     ...data.items
       .filter((i) => !isVisible(data, i, mission))
       .flatMap((i) =>
@@ -422,14 +434,17 @@ export function bannedAt(
 
 /**
  * The text a page may carry at `mission`, from the gates alone and not from
- * `searchView`: visible items' title, how-to and location, opened optional
+ * `searchView`: reached main missions' title and description, visible items' title, how-to and location, opened optional
  * missions, reached areas and their aliases, visible POIs' name and description,
  * visible spots' location, section and their set's name, and the fixed headings. A
- * banned string inside one of these is visible, not a leak. Item, optional mission and POI aliases are not listed: the results
+ * banned string inside one of these is visible, not a leak. Item, optional mission, main mission and POI aliases are not listed: the results
  * page never shows one (ADR 0020).
  */
 export function visibleTextAt(data: CuratedData, mission: string): string[] {
   return [
+    ...data.missions
+      .filter((m) => isMissionReached(data, m, mission))
+      .flatMap((m) => [m.title, m.description ?? ""]),
     ...data.items
       .filter((i) => isVisible(data, i, mission))
       .flatMap((i) => [i.title, i.how_to, i.location ?? ""]),

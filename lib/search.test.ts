@@ -84,6 +84,37 @@ function searchRaw(): FixtureRaw {
   entries(pois, "lm1").aliases = ["Quiet Spot"];
   entries(pois, "p2").aliases = ["Sweat Cave"];
   entries(pois, "ee1").aliases = ["Secret Tune Spot"];
+  // Main missions (ADR 0020, amended 2026-12-04): m1 and m2 are a parallel
+  // group, so m2 is later than m1 though they can be played in either order.
+  // At m3 the reached ones are m1 to m3; m4 is later in the opened chapter, m5
+  // and m7 are in a chapter not yet reached.
+  const mains = raw.missions.missions;
+  Object.assign(entries(mains, "m1"), {
+    description: "Open the boatyard gate before dawn.",
+    aliases: ["Gate Duty"],
+    parallel_group: "opening-pair",
+  });
+  Object.assign(entries(mains, "m2"), {
+    description: "Meet the courier at the old pier.",
+    aliases: ["Courier Run"],
+    parallel_group: "opening-pair",
+  });
+  Object.assign(entries(mains, "m3"), {
+    description: "Fetch the crate from the ferry.",
+    aliases: ["Crate Duty"],
+  });
+  Object.assign(entries(mains, "m4"), {
+    description: "Follow the foreman across the salt flats.",
+    aliases: ["Salt Flat Chase"],
+  });
+  Object.assign(entries(mains, "m5"), {
+    description: "Deliver the parcel to the quarry office.",
+    aliases: ["Quarry Errand"],
+  });
+  Object.assign(entries(mains, "m7"), {
+    description: "Escort the singer through the festival.",
+    aliases: ["Festival Escort"],
+  });
   return raw;
 }
 
@@ -96,6 +127,7 @@ const rowIds = (view: SearchView) =>
   view.groups.flatMap((g) => g.rows.map((r) => r.id));
 const areaSlugs = (view: SearchView) => view.areas.map((a) => a.slug);
 const poiIds = (view: SearchView) => view.pois.map((p) => p.id);
+const missionTitles = (view: SearchView) => view.missions.map((m) => m.title);
 
 describe("normalizeQuery", () => {
   it.each([
@@ -168,7 +200,10 @@ describe("searchView matching", () => {
         .filter((slug) => areaSlugs(view).includes(slug)),
     );
     expect(view.count).toBe(
-      view.areas.length + view.pois.length + rowIds(view).length,
+      view.areas.length +
+        view.pois.length +
+        view.missions.length +
+        rowIds(view).length,
     );
   });
 
@@ -241,6 +276,7 @@ describe("searchView matching", () => {
         pois: [],
         groups: [],
         spots: [],
+        missions: [],
       });
     }
     // Once reached, the same entries are found.
@@ -331,6 +367,7 @@ describe("searchView aliases (ADR 0020)", () => {
         pois: [],
         groups: [],
         spots: [],
+        missions: [],
       });
       expect(rowIds(searchView(fixture, late, none, q))).toEqual([id]);
     },
@@ -401,6 +438,7 @@ describe("searchView POIs (ADR 0020)", () => {
         pois: [],
         groups: [],
         spots: [],
+        missions: [],
       });
     }
   });
@@ -430,7 +468,10 @@ describe("searchView POIs (ADR 0020)", () => {
     const view = searchView(fixture, "m3", none, "o");
     expect(view.pois.length).toBeGreaterThan(0);
     expect(view.count).toBe(
-      view.areas.length + view.pois.length + rowIds(view).length,
+      view.areas.length +
+        view.pois.length +
+        view.missions.length +
+        rowIds(view).length,
     );
   });
 
@@ -469,6 +510,152 @@ describe("searchView POIs (ADR 0020)", () => {
   });
 });
 
+describe("searchView main missions (ADR 0020, amended 2026-12-04)", () => {
+  // The search fixture's main missions: m1 and m2 are one parallel group, m3 is
+  // the gate. Reached at m3: m1 to m3. m4 is later in the opened chapter; m5
+  // and m7 are in a chapter not yet reached.
+
+  it.each([
+    ["title", "mission m2"],
+    ["description", "courier pier"],
+    ["alias", "courier run"],
+  ])(
+    "matches a reached mission by its %s, as title and description",
+    (_n, q) => {
+      const view = searchView(fixture, "m3", none, q);
+      expect(missionTitles(view)).toEqual(["Mission m2"]);
+      expect(view.missions[0].description).toBe(
+        "Meet the courier at the old pier.",
+      );
+      expect(view.count).toBe(1);
+      expect(view.areas).toEqual([]);
+      expect(view.groups).toEqual([]);
+    },
+  );
+
+  it("matches the current mission, and shows no alias on its row", () => {
+    const view = searchView(fixture, "m3", none, "crate duty");
+    expect(view.missions).toEqual([
+      {
+        order: 3,
+        title: "Mission m3",
+        description: "Fetch the crate from the ferry.",
+      },
+    ]);
+    expect(JSON.stringify(view.missions)).not.toMatch(/crate duty/i);
+  });
+
+  it("lists matches in story order, and counts them in the header", () => {
+    const view = searchView(fixture, "m3", none, "the");
+    expect(view.missions.map((m) => m.order)).toEqual([1, 2, 3]);
+    expect(view.count).toBe(
+      view.areas.length +
+        view.pois.length +
+        view.missions.length +
+        rowIds(view).length,
+    );
+  });
+
+  it("ANDs the words across a mission's title, description and aliases", () => {
+    expect(
+      missionTitles(searchView(fixture, "m3", none, "m2 courier")),
+    ).toEqual(["Mission m2"]);
+    expect(searchView(fixture, "m3", none, "m1 courier").count).toBe(0);
+  });
+
+  it("gives a reached mission with no description a title-only row", () => {
+    const bareRaw = treeRaw();
+    delete bareRaw.missions.missions.find((m) => m.slug === "m2")!.description;
+    const bare = parseCurated(bareRaw);
+    expect(searchView(bare, "m3", none, "mission m2").missions).toEqual([
+      { order: 2, title: "Mission m2", description: null },
+    ]);
+  });
+
+  it.each([
+    [
+      "a later mission in the same parallel group, by title",
+      "m1",
+      "mission m2",
+    ],
+    ["its description", "m1", "courier pier"],
+    ["its alias", "m1", "courier run"],
+    ["the next mission, by alias", "m2", "crate duty"],
+    [
+      "a later mission in the opened chapter, by description",
+      "m3",
+      "salt flats",
+    ],
+    ["its alias", "m3", "salt flat chase"],
+    ["a mission in a chapter not yet reached, by title", "m3", "mission m5"],
+    ["its description", "m3", "quarry office"],
+    ["its alias", "m3", "quarry errand"],
+    ["the last mission's alias", "m4", "festival escort"],
+  ])("does not match %s at %s: %j", (_n, current, q) => {
+    expect(searchView(fixture, current, none, q)).toEqual({
+      query: q,
+      count: 0,
+      areas: [],
+      pois: [],
+      groups: [],
+      spots: [],
+      missions: [],
+    });
+  });
+
+  it("finds a mission's alias once it is reached, and at every position after", () => {
+    for (const [current, alias] of [
+      ["m1", "gate duty"],
+      ["m2", "courier run"],
+      ["m4", "salt flat chase"],
+      ["m5", "quarry errand"],
+      ["m8", "festival escort"],
+    ]) {
+      expect(searchView(fixture, current, none, alias).missions).toHaveLength(
+        1,
+      );
+    }
+    // A later mission stays unmatched at every position before it.
+    for (const current of ["m1", "m2", "m3", "m4", "m5", "m6"]) {
+      expect(searchView(fixture, current, none, "festival escort").count).toBe(
+        0,
+      );
+    }
+  });
+
+  it("finds the real clean-up mission by the in-game objective once reached, not before", () => {
+    const query = "find donnie's package";
+    const view = searchView(real, "clean-up-after-donnie", none, query);
+    expect(view.missions).toEqual([
+      {
+        order: expect.any(Number),
+        title: "Clean Up After Donnie",
+        description:
+          "A package Donnie is waiting on has gone missing by the river, and Jason has to track it down.",
+      },
+    ]);
+    expect(view.count).toBe(1);
+    // buck-me is before it in the list and in its parallel group: not reached.
+    expect(searchView(real, "buck-me", none, query).count).toBe(0);
+    expect(searchView(real, "coming-home", none, "donnies package").count).toBe(
+      0,
+    );
+    expect(
+      searchView(real, "down-to-earth", none, query).missions,
+    ).toHaveLength(1);
+  });
+
+  it("does not match a mission by its chapter's name", () => {
+    expect(searchView(fixture, "m3", none, "first chapter").missions).toEqual(
+      [],
+    );
+    expect(
+      searchView(real, "clean-up-after-donnie", none, "just like paradise")
+        .missions,
+    ).toEqual([]);
+  });
+});
+
 describe("searchView empty and capped queries", () => {
   it.each(["", "   ", "?! - .", "\n\t"])("%j gives an empty view", (query) => {
     expect(searchView(fixture, "m3", none, query)).toEqual({
@@ -478,6 +665,7 @@ describe("searchView empty and capped queries", () => {
       pois: [],
       groups: [],
       spots: [],
+      missions: [],
     });
   });
 
@@ -568,9 +756,21 @@ describe("search is no oracle (ADR 0015)", () => {
               slug: slugOf(m.slug),
               chapter: slugOf(m.chapter),
               title: `Mission ${m.order}`,
+              description: null,
+              aliases: undefined,
             },
       ),
     );
+    // A reached mission keeps its description and aliases, a later one has
+    // neither (ADR 0020, amended 2026-12-04).
+    expect(trimmed.missions[0]).toMatchObject({
+      description: "Open the boatyard gate before dawn.",
+      aliases: ["Gate Duty"],
+    });
+    for (const later of trimmed.missions.filter((m) => m.order > 3)) {
+      expect(later.description).toBeNull();
+      expect(later).not.toHaveProperty("aliases", expect.anything());
+    }
     expect(trimmed.chapters.map((c) => [c.slug, c.title])).toEqual(
       fixture.chapters.map((c) =>
         c.order <= reachedChapter
@@ -943,6 +1143,7 @@ describe("searchView spots (ADR 0023)", () => {
     expect(all.count).toBe(
       all.areas.length +
         all.pois.length +
+        all.missions.length +
         all.groups.reduce((n, g) => n + g.rows.length, 0) +
         all.spots.reduce((n, g) => n + g.rows.length, 0),
     );
@@ -969,6 +1170,7 @@ describe("searchView spots (ADR 0023)", () => {
         pois: [],
         groups: [],
         spots: [],
+        missions: [],
       });
     }
     expect(spotIds(searchView(spotsFixture, "m5", none, "reef shelf"))).toEqual(
