@@ -866,6 +866,131 @@ export const SPOT_SUMMARY_LINES: Record<string, string[]> = {
     "Safe inside the trailer (PowerPyx).",
     "Northwestern East Lummox: camper on the river coast off I-297, safe on the minifridge (IGN).",
   ],
+  "cards-pounders-03": [
+    "VIFG: party house on Dolphin Dr; go upstairs, bathroom on the left of the entrance, card on the toilet.",
+    "PowerPyx: Key Lento, inside a house, bathroom, on the toilet.",
+    "IGN: top of the toilet in the bathroom inside the party house on Dolphin Dr, northern Key Lento. Standard.",
+    "Push Square: stairs up into the party house, bathroom left of the entrance, card discarded on the toilet.",
+  ],
+  "cards-pounders-13": [
+    "VIFG: Goose Key; screened porch of the house across the street from the Cangrejo St dead-end hoop by the docks, on the TV table (Silver).",
+    "PowerPyx: Southwind, TV stand outside of the shed downstairs.",
+    "IGN: TV stand on the underside of the house next to the built-in shed, end of Cangrejo St over the water, Southwind. Silver.",
+    "gta.wiki: ground floor, outside, on the TV console.",
+  ],
+  "cards-pounders-01": [
+    "VIFG: house on Kingston Rd at the north end of town; first bedroom on the right, card on the floor.",
+    "PowerPyx: Watson Bay, first bedroom on the right, card on the floor.",
+    "IGN: bedroom floor inside the white hoarder's house on Kingston Rd, northern Watson Bay. Standard.",
+  ],
+  "cards-pounders-19": [
+    "VIFG: safe in a trailer on the southwest shore of Cottonmouth Lake; the code is 44017, in the photos on the wall left of the safe.",
+    "PowerPyx: Cottonmouth Lake, inside the safe, code 44017.",
+    "IGN: safe on top of the mini fridge in the red, white and yellow camper off Old Fort Rd, western coast of the large southwestern island in Cottonmouth Lake. Bronze.",
+  ],
+  "cards-pounders-14": [
+    "VIFG: outside the parking garage in southern Salton, card slot of the chess table by the entrance (Red).",
+    "PowerPyx: Salton, chess table just outside the building.",
+    "IGN: card holder in a chess table in front of the Vice City Parking Department parking garage off SW 7th Ave. Deep Red.",
+  ],
+  "cards-pounders-07": [
+    "VIFG: brightly coloured apartment complex; top floor, the apartment's back room, card on a desk.",
+    "PowerPyx: Rockridge, Apartment 23 on the top floor, back room, on a desk.",
+    "IGN: table in the back room of apartment 21 on the top floor of the color apartment complex on Rialto Cswy, northeastern Rockridge. Silver.",
+  ],
+  "cards-pounders-08": [
+    "VIFG: gym at the Vice Seven Condominiums, southern changing room (Red).",
+    "PowerPyx: Tequesta, locker room of the Vice Seven Condominiums Gym.",
+    "IGN: corner of a bench in a locker room of the Vice Seven Condominiums Gym near the rooftop bar. Deep Red.",
+  ],
+  "cards-pounders-24": [
+    "VIFG: roof of the Fenestra Plaza tower below the helipad, next to a chair by the roof door that can't be opened.",
+    "PowerPyx: Tequesta, roof, next to a chair outside an inaccessible door to the roof.",
+    "IGN: wedged inside a magazine next to the door onto the roof of the Fenestra Plaza tower under the helipad, SE 2nd Ave. Gold.",
+  ],
+  "cards-pounders-10": [
+    "VIFG: apartment building with a pool; second-floor walkway on the pool side, card with a box of sports memorabilia on the floor.",
+    "PowerPyx: Washington Beach, second floor poolside hallway, box of sports memorabilia on the floor, card with it.",
+    "IGN: ground at the corner of the second floor balcony, south side at the back of the yellow and teal waterfront apartment building off Cubera Ln, northwestern Washington Beach. Silver.",
+  ],
+  "cards-pounders-12": [
+    "VIFG: Muscle Sands outdoor gym on the beach; card hangs on the lockers inside the shipping container.",
+    "PowerPyx: Ocean Beach, shipping container, hanging on the lockers at the Muscle Sands workout area.",
+    "IGN: hanging from an opening at the top of a locker at the back of a shipping container next to the gym on the beach. Yellow.",
+  ],
+  "cards-pounders-18": [
+    "VIFG: Hummingbird Park public pool, low seat that rings a palm tree beside the pool.",
+    "PowerPyx: Ocean Beach, a bench in the swimming pool area.",
+    "IGN: concrete base of a palm tree next to the Hummingbird Park Pool. Gold.",
+  ],
+  "cards-pounders-20": [
+    "VIFG: apartment building, top floor, ladder where the purple lights are, rooftop lounge, card on the ground by the workout equipment.",
+    "PowerPyx: Ocean Beach, roof living area, ladder upstairs by the purple lights, ground near the workout equipment.",
+    "IGN: next to a gym bag on the roof courtyard of the light blue apartment building, Atlantic Ave and Viola St, southern Ocean Beach. Silver.",
+  ],
+  "cards-pounders-11": [
+    "VIFG: railing of the front patio at Skeeter's bar.",
+    "PowerPyx: Hamlet, banister in front of Skeeter's.",
+    "IGN: top of the railing along the front patio of Skeeter's bar, next to a table, Aminita Rd, southern Hamlet. Deep Red.",
+  ],
+  "cards-pounders-22": [
+    "VIFG: small maintenance shed next to a farm; card on the floor under a folding chair.",
+    "PowerPyx: Hamlet, floor inside the little shack.",
+    "IGN: under a folding chair in the corner of a maintenance shed next to a farm on Farmers Walk, southern Bluegrass. Bronze.",
+  ],
+  "cards-pounders-16": [
+    "VIFG: Balsero, inside a red mobile home, bookcase in the living room.",
+    "PowerPyx: Balsero, living room of the trailer.",
+    "IGN: middle shelf of a bookshelf in the living room of a red mobile home on NW 22nd Pl, southwestern Balsero. Bronze.",
+  ],
+  "cards-pounders-21": [
+    "VIFG: white mansion at the north end of Casanova Island (listed as Vespucci Island), second-floor gym, TV stand (Gold).",
+    "PowerPyx: Rialto Islands, workout room on the second floor.",
+    "IGN: TV stand against the wall in the gym on the second floor of the white, modern mansion on Rialto Cswy, northern coast of Casanova Island. Gold.",
+  ],
+  "cards-pounders-05": [
+    "VIFG: Copperheads ball field in northern Ambrosia; windowsill of the recreation pavilion, side under the canopy.",
+    "PowerPyx: Ambrosia, windowsill on the canopy side of the building.",
+    "IGN: windowsill of the recreation pavilion by the Copperheads field on Reservoir St, northern Ambrosia. Standard.",
+  ],
+  "cards-pounders-06": [
+    "VIFG: green-and-white trailer on the dirt roads off Gellhorn Ave; card hangs on the fridge in the kitchen.",
+    "PowerPyx: Port Gellhorn, inside the trailer, hanging on the refrigerator.",
+    "IGN: side of the fridge in the kitchen of the green and white mobile home off Gellhorn Ave, western Port Gellhorn. Standard.",
+    "Push Square: green and white trailer in western Port Gellhorn; immediately left inside, attached to the fridge.",
+  ],
+  "cards-pounders-23": [
+    "VIFG: apple orchard; climb the tractor parked at the back of the barn into the upper floor, card up there.",
+    "PowerPyx: Manifest Canyon, upper part of the barn of the Apple Orchard building, climb the tractor in the back.",
+    "IGN: crate next to an old TV in the small room at the back of Farmer Scrumpy's Red Apple Orchard near SR-73. Silver.",
+    "gta.wiki: room at the top of the barn, climb the tractor, same room as the magazine.",
+  ],
+  "cards-pounders-02": [
+    "VIFG: seaside pavilion on the north shore of the eastern island; outside, near the bench by the stone railing behind the building.",
+    "PowerPyx: Waning Sands, near the bench outside the pavilion.",
+    "IGN: top of the stone railing behind the pavilion, northern coast of the eastern island of Waning Sands. Standard.",
+  ],
+  "cards-pounders-04": [
+    "VIFG: inside a garage, lying on the counter.",
+    "PowerPyx: Waning Sands, inside the garage on the counter.",
+    "IGN: counter in the corner of the detached garage of a farmhouse near I-297, northwestern Waning Sands. Standard.",
+  ],
+  "cards-pounders-15": [
+    "VIFG: garage of the villa east of the Waning Sands Pay 'n' Spray, shelf on the back wall.",
+    "PowerPyx: Waning Sands, garage, back wall shelf.",
+    "IGN: corner of a shelf hanging from the back wall of the northeastern garage in front of the large waterfront mansion on Flamingo Pkwy. Yellow.",
+    "gta.wiki: garage, left side, by the tool rack.",
+  ],
+  "cards-pounders-17": [
+    "VIFG: Millport train station, platform floor between a bench and the payphone.",
+    "PowerPyx: Millport, floor next to a bench at the train station.",
+    "IGN: ground between a bench and a payphone next to the tracks at the Millport Train Station, southeastern Millport. Silver.",
+  ],
+  "cards-pounders-09": [
+    "VIFG: Stick's Bar on SR-45; the deck along the side of the building, card tucked inside a magazine by the side door.",
+    "PowerPyx: Grayson, porch on the side of the house, tucked into a magazine.",
+    "IGN: tucked inside a magazine next to the side door on the deck around Stick's Bar on SR-45. Yellow.",
+  ],
   "cards-wrestling-10": [
     "Watson Bay, north, by the water: ladders up the container crane that runs on rails (VIFG).",
     "steps round it, under the arm, ledge on the far side of the walkway (VIFG).",
