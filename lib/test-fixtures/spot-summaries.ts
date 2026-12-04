@@ -1164,12 +1164,9 @@ export const SPOT_SUMMARY_LINES: Record<string, string[]> = {
     "On top of a sewage building on the edge of VCIA and Southside, on the wall next to a small blue plastic chair (Push Square).",
   ],
   "cards-delights-01": [
-    "Port Gellhorn, Starlet Motel office: through the door on the right in reception; on the floor next to the toilet; missable, Chapter 2 only (VIFG).",
-    "Port Gellhorn: in the bathroom in the office of the Starlet Motel, on the ground by the toilet; no longer accessible after Chapter 2 (PowerPyx).",
-    "Starlet Motel on US-183: reception, door on the right opposite the counter, toilet on the left, on the floor (Push Square).",
-    "Alternative in Southside: climb onto the roof using the table, on the floor by the plastic chair (Push Square).",
     "On top of the highest roof of the apartments on SW 10th Ave and SW 11th St in Southside, under a chair (IGN).",
-    "Floor of the office bathroom behind the Starlet Motel reception, reported unreachable after Chapter 2 (gta.wiki).",
+    "Alternatively on the roof of a building in Southside (Push Square).",
+    "Climb onto the roof using the table; the card is on the floor next to the plastic chair (Push Square).",
   ],
   "cards-delights-03": [
     "Port Gellhorn: inside Delights, on the seat of a small booth along the east wall; if missed in Chapter 2 the club opens again later (VIFG).",
@@ -1184,12 +1181,9 @@ export const SPOT_SUMMARY_LINES: Record<string, string[]> = {
     "Dancers in Port Gellhorn, only once it has reopened in Chapter 3; in the toilet next to the bar, on the surface next to the sink (Push Square).",
   ],
   "cards-delights-05": [
-    "no fixed spot: card 5 comes only from yellow boxes, random loot, so it is left off the list (VIFG).",
-    "Kelly County, Draper Island: yellow box on the north side of a building by the guard posts on the road at the south edge of the island (PowerPyx).",
-    "alternate: yellow box on the rooftop of the building directly west of Cafe Orquidea on Vice Beach (PowerPyx).",
-    "On the side of the Agricore mining tower on a ledge next to the entry door under a chair in South Leonard County (IGN).",
-    "Agricore Mining Group building in South Leonard County, up the staircase, next to a chair beside the door (Push Square).",
-    "Pins for Amber under Vice City and Key Lento, the latter in a mailbox on the street outside a house (gta.wiki).",
+    "On the side of the Agricore mining tower, on a ledge next to the entry door under a chair, in South Leonard County (IGN).",
+    "At the Agricore Mining Group building in South Leonard County (Push Square).",
+    "Take the staircase up; the card is next to a chair to the side of the door (Push Square).",
   ],
   "cards-delights-09": [
     "Lummox County, Bonanza: south of the town, inside the building that is half falling off a cliff (VIFG).",
