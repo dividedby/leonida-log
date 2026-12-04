@@ -587,7 +587,7 @@ sets:
       - id: cards-panic-19
         area: la-perle
         section: "Los Santos Panic"
-        location: "#19 Terrance Ericks: La Perle, locked lockup behind the Tropical Thrift shop on Del Rio Blvd; break in, back shelf."
+        location: "#19 Terrance Ericks: La Perle, the lockup behind the Tropical Thrift shop on Del Rio Blvd; break in, back shelf."
         visible_after_mission: first-impressions
         evidence:
           basis: safe-bound
