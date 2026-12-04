@@ -289,4 +289,55 @@ describe("spotNearCopies", () => {
       }),
     ).toEqual([]);
   });
+
+  describe("per sentence (owner ruling 2026-12-04)", () => {
+    const entry =
+      "Take the lift to the roof of the law building. Go through the roof door onto the ledge. Plastic chairs sit near the edge.";
+    const copies = (location: string, line: string) =>
+      spotNearCopies(build(location), { "sp1-01": [line] });
+
+    it("passes a how-to whose facts are spread across a long entry's sentences", () => {
+      // 9 of its 11 content words are in the entry, but at most 4 in any one sentence.
+      expect(
+        copies(
+          "Law building lift up, then ledge past roof door, near plastic chairs.",
+          entry,
+        ),
+      ).toEqual([]);
+    });
+
+    it.each([
+      {
+        name: "a verbatim source sentence",
+        location: "Go through the roof door onto the ledge.",
+      },
+      {
+        name: "a source sentence with one verb swapped",
+        location: "Walk through the roof door onto the ledge.",
+      },
+      {
+        name: "a source sentence reordered, from a long entry",
+        location: "Ledge onto, roof door, through: go.",
+      },
+    ])("flags $name", ({ location }) => {
+      expect(copies(location, entry)).toEqual([
+        `spot sp1-01 location copies "${entry}"`,
+      ]);
+    });
+
+    it.each([
+      {
+        abbreviation: "St.",
+        line: "Take Dr. Quinn St. north to the bank.",
+        location: "North bank, Quinn St by the Dr.",
+      },
+      {
+        abbreviation: "No.",
+        line: "Meet the dealer at Gate No. 7 near the old pier.",
+        location: "Pier near gate 7, no dealer.",
+      },
+    ])("does not split a sentence at $abbreviation", ({ line, location }) => {
+      expect(copies(location, line)).toHaveLength(1);
+    });
+  });
 });

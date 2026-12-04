@@ -46,8 +46,8 @@ export function spotPoiNameLeaks(data: CuratedData): string[] {
 
 /**
  * Every spot location that is a near copy of one of its `lines` (keyed by spot
- * id), by the trophy requirement rule (lib/trophy-text.ts). A spot with no
- * entry is not checked.
+ * id), by the trophy requirement rule (lib/trophy-text.ts) with the overlap
+ * ratio read per sentence of the line. A spot with no entry is not checked.
  */
 export function spotNearCopies(
   data: CuratedData,
@@ -58,5 +58,6 @@ export function spotNearCopies(
       (s.spots ?? []).map((p) => ({ id: p.id, text: p.location })),
     ),
     lines,
+    { perSentence: true },
   ).map((c) => `spot ${c.id} location copies "${c.line}"`);
 }
