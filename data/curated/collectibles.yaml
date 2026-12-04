@@ -1037,7 +1037,7 @@ sets:
       - id: cards-pounders-13
         area: leonida-keys
         section: "Los Santos Pounders"
-        location: "#13 Maximus Goldbart: Southwind, Cangrejo St. Downstairs outside the waterfront house, a TV stand by its built-in shed holds it."
+        location: "#13 Maximus Goldbart: Southwind, Cangrejo St docks. Ground level, under a house over the water: TV stand near the shed."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
@@ -1058,11 +1058,11 @@ sets:
       - id: cards-pounders-01
         area: watson-bay
         section: "Los Santos Pounders"
-        location: "#01 Granian Beach: north Watson Bay, Kingston Rd. Hoarder's white house: floor of the first bedroom off to the right."
+        location: "#01 Granian Beach: Kingston Rd, north Watson Bay. A hoarder's house, painted white: first right-hand bedroom, on the floor."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
-          note: "Northern Watson Bay, a house on Kingston Rd: in through the front, the first bedroom on the right, on the floor: the VI Field Guide, PowerPyx and IGN (a white hoarder's house). gta.wiki has a Granian Beach card in a yellow loot box in a Key Lento tower; a yellow box is random loot, so it is not a row (the VI Field Guide lists no yellow-box cards). This is the Standard card (IGN). Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1). (2026-12-04)"
+          note: "Northern Watson Bay, a house on Kingston Rd: the first bedroom on the right, on the floor: the VI Field Guide, PowerPyx and IGN (a white hoarder's house). gta.wiki has a Granian Beach card in a yellow loot box in a Key Lento tower; a yellow box is random loot, so it is not a row (the VI Field Guide lists no yellow-box cards). This is the Standard card (IGN). Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1). (2026-12-04)"
         sources:
           - url: https://vifieldguide.com/collectibles/collectible-cards/los-santos-pounders/
             title: "VI Field Guide: Los Santos Pounders cards"
@@ -1079,7 +1079,7 @@ sets:
       - id: cards-pounders-19
         area: grassrivers
         section: "Los Santos Pounders"
-        location: "#19 Laki Maivia: Cottonmouth Lake, southwest shore. In the trailer, the mini fridge's top has the safe; code 44017."
+        location: "#19 Laki Maivia: Cottonmouth Lake, southwest shore. A mini fridge in the trailer has the safe on top; code 44017."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
@@ -1100,7 +1100,7 @@ sets:
       - id: cards-pounders-14
         area: salton
         section: "Los Santos Pounders"
-        location: "#14 Maximus Goldbart: south Salton, SW 7th Ave. The parking garage entrance's chess table has the card in its slot."
+        location: "#14 Maximus Goldbart: south Salton, SW 7th Ave. Chess table at the garage entrance has the card in its slot."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -1121,7 +1121,7 @@ sets:
       - id: cards-pounders-07
         area: rockridge
         section: "Los Santos Pounders"
-        location: "#07 Sione Apa: Rockridge's northeast, Rialto Cswy. Brightly coloured apartments: head to the top floor, then the back room's desk."
+        location: "#07 Sione Apa: northeast Rockridge, Rialto Cswy. Brightly coloured apartments, top floor: a desk in the back room."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -1160,7 +1160,7 @@ sets:
       - id: cards-pounders-24
         area: vice-city
         section: "Los Santos Pounders"
-        location: "#24 Randolph Topolski: Tequesta, SE 2nd Ave. Fenestra Plaza's roof, under the helipad: card by the sealed door's chair."
+        location: "#24 Randolph Topolski: Tequesta, SE 2nd Ave. Fenestra Plaza roof, under the helipad: beside the chair at the sealed door."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -1202,7 +1202,7 @@ sets:
       - id: cards-pounders-12
         area: vice-beach
         section: "Los Santos Pounders"
-        location: "#12 Dravy Mease: Vice Beach, outdoor Muscle Sands gym. The shipping container's back locker: the card hangs off its top."
+        location: "#12 Dravy Mease: Vice Beach, Muscle Sands beach gym. In its shipping container, dangling atop the back locker."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -1301,7 +1301,7 @@ sets:
       - id: cards-pounders-16
         area: vice-dale-county
         section: "Los Santos Pounders"
-        location: "#16 Rider Butler: southwest Balsero. NW 22nd Pl's red trailer; the card sits on the living room bookcase, middle shelf."
+        location: "#16 Rider Butler: southwest Balsero, NW 22nd Pl. Red trailer: the living room bookcase has it on the middle shelf."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -1322,7 +1322,7 @@ sets:
       - id: cards-pounders-21
         area: vice-dale-county
         section: "Los Santos Pounders"
-        location: "#21 Laki Maivia: Casanova Island's north end, Rialto Cswy. Upstairs gym of the white mansion; card on the TV stand."
+        location: "#21 Laki Maivia: Rialto Cswy, Casanova Island, north end. Upstairs gym in the white mansion: card on the TV stand."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -1340,7 +1340,7 @@ sets:
       - id: cards-pounders-05
         area: ambrosia
         section: "Los Santos Pounders"
-        location: "#05 Benjamin Quintana: Ambrosia's north, Reservoir St. The Copperheads field's recreation pavilion has the card on a windowsill, canopy side."
+        location: "#05 Benjamin Quintana: north Ambrosia, Reservoir St, by the Copperheads field. Pavilion windowsill, on the side with the canopy."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
@@ -1427,7 +1427,7 @@ sets:
       - id: cards-pounders-04
         area: leonard-county
         section: "Los Santos Pounders"
-        location: "#04 Tyson Brooks: northwest Waning Sands, near I-297. The farmhouse's detached garage keeps the card on its corner counter."
+        location: "#04 Tyson Brooks: Waning Sands, northwest, by I-297. A farmhouse with a garage standing apart; card on its corner counter."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -1448,7 +1448,7 @@ sets:
       - id: cards-pounders-15
         area: leonard-county
         section: "Los Santos Pounders"
-        location: "#15 Maximus Goldbart: Waning Sands, Flamingo Pkwy. Rear shelf, waterfront villa's garage, east of the Pay 'n' Spray."
+        location: "#15 Maximus Goldbart: Waning Sands, Flamingo Pkwy. Rear shelf, waterfront villa's northeastern garage, east of the Pay 'n' Spray."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
