@@ -1059,7 +1059,7 @@ sets:
         visible_after_mission: feng-shui
         evidence:
           basis: two-sources
-          note: "Name, set and site in PowerPyx and KeenGamer (2026-12-03). KeenGamer puts it below a purple sea fan by broken timbers and TechWiser near the ship's mast, so the line names only the treasure and the site. KeenGamer's first text sends the player here; the set's gate, Feng Shui, is kept. Re-checked 2026-12-03: itemlevel agrees with KeenGamer and Gamesfuze with TechWiser, but itemlevel and Gamesfuze look AI-written and the tier-A and other readings still split, so no position reaches the bar and the line stays a metal-detector search."
+          note: "Name, set and site in PowerPyx and KeenGamer (2026-12-03). KeenGamer puts it below a purple sea fan by broken timbers and TechWiser near the ship's mast, so the line names only the treasure and the site. KeenGamer's first text sends the player here; the set's gate, Feng Shui, is kept. Re-checked 2026-12-03: KeenGamer (tier A) and itemlevel put it by a purple sea fan near the broken timbers; TechWiser and Gamesfuze put it by the mast. itemlevel and Gamesfuze look AI-written and share a publisher network, so the non-AI readings (KeenGamer, TechWiser) disagree and no position reaches the bar; the line stays a metal-detector search."
         sources:
           - url: https://www.keengamer.com/articles/guides/gta-6-all-7-kentons-treasure-set-locations-and-rewards/
             title: "KeenGamer: all 7 Kenton's treasure set locations"
