@@ -1,7 +1,7 @@
 # 23. Collectible spots: a set lists where each one is, by area, and counts its ticked spots
 
 Date: 2026-12-03
-Status: Accepted (owner grilling 2026-12-03); amended 2026-12-03 after the owner's phone check and 2026-12-04 for a named unit (see the Amendments below). Amends [ADR 0016](0016-collectible-counters.md). Extends [ADR 0002](0002-spoiler-gating-by-current-mission.md), [ADR 0010](0010-map-by-area.md), [ADR 0015](0015-search.md) and [ADR 0018](0018-points-of-interest.md): see Amends and Extends.
+Status: Accepted (owner grilling 2026-12-03); amended 2026-12-03 after the owner's phone check, and again the same day for a named unit (see the Amendments below). Amends [ADR 0016](0016-collectible-counters.md). Extends [ADR 0002](0002-spoiler-gating-by-current-mission.md), [ADR 0010](0010-map-by-area.md), [ADR 0015](0015-search.md) and [ADR 0018](0018-points-of-interest.md): see Amends and Extends.
 
 ## Context
 
@@ -111,7 +111,7 @@ The owner checked the underwater pilot on an iPhone and approved the code with t
 - A spot's `location` and `section` may rest on one tier-A source plus one other non-AI guide (owner ruling, 2026-12-03). The 0008 note of the same date records it with the evidence rules.
 - **A landmark no tier-A source names (owner ruling, 2026-12-03):** where the tier-A guides place a spot only as "around the Keys" and at least two other guides agree on its nearest key or landmark, the spot takes that landmark for its `section` and `location`, with `evidence.basis: best-guess` and a note naming the agreeing guides (background only, never shown). A wrong key costs the player a short swim. Where they don't agree, the spot goes in a last section, "Elsewhere around the Keys".
 
-## Amendment (2026-12-04, owner ruling: a set names its unit; meditation spots)
+## Amendment (2026-12-03, owner ruling: a set names its unit; meditation spots)
 
 - **Named unit:** a set may carry `unit`, what its count is called: one or two lowercase words ("meditations"). Every count the set shows says it after the figures ("0 of 18 meditations": the set page hero, the Collections CounterRow and the accessible labels), in place of "found" and "sets". With no `unit` the defaults above stand: "sets" for `counts: sections`, none for a set counted in spots. `unit` is renderable text and passes the same rules as the set's `name`.
 - **Meditation spots count meditations, not places.** The game counts 18 meditations, one per character at each place, so the set counts spots: `total: 18`, 18 spots (the balcony and the summit one each, eight places two each), grouped in 10 sections by place, with `unit: meditations`. It does not take `counts: sections`; the plan's sections reading for this set (10 places) is replaced. The 15-for-100% and 18-for-trophy figures stay as spot counts.
