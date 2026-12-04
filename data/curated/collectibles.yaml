@@ -1058,7 +1058,7 @@ sets:
       - id: cards-pounders-01
         area: watson-bay
         section: "Los Santos Pounders"
-        location: "#01 Granian Beach: Kingston Rd, north Watson Bay. A hoarder's house, painted white: first right-hand bedroom, on the floor."
+        location: "#01 Granian Beach: Kingston Rd, north Watson Bay. A white hoarder's house: first right-hand bedroom, on the floor."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
@@ -1202,7 +1202,7 @@ sets:
       - id: cards-pounders-12
         area: vice-beach
         section: "Los Santos Pounders"
-        location: "#12 Dravy Mease: Vice Beach, Muscle Sands beach gym. In its shipping container, dangling atop the back locker."
+        location: "#12 Dravy Mease: Vice Beach, Muscle Sands beach gym. In its shipping container, hanging from the back locker's top."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -1427,7 +1427,7 @@ sets:
       - id: cards-pounders-04
         area: leonard-county
         section: "Los Santos Pounders"
-        location: "#04 Tyson Brooks: Waning Sands, northwest, by I-297. A farmhouse with a garage standing apart; card on its corner counter."
+        location: "#04 Tyson Brooks: Waning Sands, northwest, by I-297. A farmhouse's garage stands apart; card on that garage's corner counter."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
