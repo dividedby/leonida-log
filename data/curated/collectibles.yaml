@@ -125,10 +125,11 @@ sets:
     completion_target: 15
     trophy: positive-mental-attitude
     trophy_target: 18
+    unit: meditations
     visible_after_mission: down-to-earth
     evidence:
       basis: two-sources
-      note: Three sources (PowerPyx, VI Field Guide, KeenGamer). 18 meditations over 10 spots; 15 for 100%; the trophy needs all 18. Lucia offers the Chapter 1 balcony spot the morning after Down to Earth; the others need both characters, after Coffee Break. PowerPyx says the Chapter 1 balcony spot may not count toward the trophy; KeenGamer is unclear.
+      note: 'PowerPyx, the VI Field Guide and KeenGamer (all tier A) agree on 18 meditations over 10 places; 15 give 100% and the trophy needs all 18. The game counts one meditation per character at each place, so the set counts spots, not places (owner ruling 2026-12-03, ADR 0023): 18 spots in 10 sections, one section per place, named in its unit ("0 of 18 meditations"). Spots 1 and 18 are single entries (the Chapter 1 balcony, Jason''s; the Mount Kalaga summit); spots 2 to 17 are Jason''s and Lucia''s entries at eight places, listed from Capri inland through Kelly and Lummox counties to the Leonard coast. The balcony row shows from Down to Earth, where Lucia offers it the next morning; the other places open to both characters after Coffee Break, and the summit opens once every other meditation is done, with no mission of its own, so it takes the same gate. PowerPyx and the VI Field Guide say the balcony is not needed for the trophy, though one player reports being short without it (see the trophy''s evidence). Each row''s evidence note gives its sources and conflicts.'
     sources:
       - url: https://www.powerpyx.com/gta-6-all-meditation-spot-locations/
         title: "PowerPyx: all meditation spot locations"
@@ -139,6 +140,397 @@ sets:
       - url: https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/
         title: "KeenGamer: GTA 6 trophy guide and platinum roadmap"
         accessed: 2026-11-29
+    spots:
+      - id: meditation-01
+        area: key-lento
+        section: "Jason's balcony, Key Lento"
+        location: "As Jason: his house's balcony, by his training gear. Say yes when Lucia asks; Down to Earth must be done."
+        visible_after_mission: down-to-earth
+        evidence:
+          basis: two-sources
+          note: "Balcony of Jason's house in Key Lento. PowerPyx (Jason's House, first meditation, missable, counts toward the total), the VI Field Guide (balcony, his training gear, offered after Down to Earth) and KeenGamer (Lucia's balcony at the house, no map marker, lost after Chapter 1) agree (2026-12-03). VGC puts it on the dock by the house and leaves it out of the 18; the three tier-A guides, which all count it, are followed. One session, Jason's; Lucia only offers it. The gate is the morning after Down to Earth (all three), so down-to-earth; it is lost when Chapter 1 ends. PowerPyx and the VI Field Guide say skipping it does not block the trophy; Beebom is unclear. (2026-12-03)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-meditation-spot-locations/
+            title: "PowerPyx: all meditation spot locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/mariana-county/
+            title: "VI Field Guide: Mariana County collectibles"
+            accessed: 2026-12-03
+          - url: https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/
+            title: "KeenGamer: meditation spots, all 18 locations"
+            accessed: 2026-12-03
+          - url: https://www.videogameschronicle.com/guide/gta-6-all-meditation-spot-locations/
+            title: "VGC: all meditation spot locations"
+            accessed: 2026-12-03
+      - id: meditation-02
+        area: capri
+        section: "Smooth Sand, off Capri"
+        location: "As Jason: a little sandbar off Capri's western shore; sail or swim out and spot the stones in the sand."
+        visible_after_mission: coffee-break
+        evidence:
+          basis: two-sources
+          note: "Sandbar off Capri's west coast: PowerPyx and the VI Field Guide (the second visit is the other character). KeenGamer adds the stone pattern in the sand and boat or swimming, and calls it the northernmost sandbar off Belpoint, west of Capri; VGC puts it on an islet off the north tip of Belpoint's island. Conflict on Capri against Belpoint: the location follows the PowerPyx and VI Field Guide reading (Capri's west coast, area capri); the KeenGamer and VGC Belpoint reading is the dissent, and Belpoint is not an area. Both characters are free to meditate after Coffee Break (PowerPyx, KeenGamer, the VI Field Guide), open in free roam; VGC adds that meditation must be unlocked first. One entry per character at the place (PowerPyx, KeenGamer, the VI Field Guide); the guides tell the two apart only by character, so which does which first is free. (2026-12-03)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-meditation-spot-locations/
+            title: "PowerPyx: all meditation spot locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/mariana-county/
+            title: "VI Field Guide: Mariana County collectibles"
+            accessed: 2026-12-03
+          - url: https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/
+            title: "KeenGamer: meditation spots, all 18 locations"
+            accessed: 2026-12-03
+          - url: https://www.videogameschronicle.com/guide/gta-6-all-meditation-spot-locations/
+            title: "VGC: all meditation spot locations"
+            accessed: 2026-12-03
+      - id: meditation-03
+        area: capri
+        section: "Smooth Sand, off Capri"
+        location: "As Lucia: the same sandbar, west of Capri; take a boat or swim out, then search for the stone pattern."
+        visible_after_mission: coffee-break
+        evidence:
+          basis: two-sources
+          note: "Sandbar off Capri's west coast: PowerPyx and the VI Field Guide (the second visit is the other character). KeenGamer adds the stone pattern in the sand and boat or swimming, and calls it the northernmost sandbar off Belpoint, west of Capri; VGC puts it on an islet off the north tip of Belpoint's island. Conflict on Capri against Belpoint: the location follows the PowerPyx and VI Field Guide reading (Capri's west coast, area capri); the KeenGamer and VGC Belpoint reading is the dissent, and Belpoint is not an area. Both characters are free to meditate after Coffee Break (PowerPyx, KeenGamer, the VI Field Guide), open in free roam; VGC adds that meditation must be unlocked first. One entry per character at the place (PowerPyx, KeenGamer, the VI Field Guide); the guides tell the two apart only by character, so which does which first is free. (2026-12-03)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-meditation-spot-locations/
+            title: "PowerPyx: all meditation spot locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/mariana-county/
+            title: "VI Field Guide: Mariana County collectibles"
+            accessed: 2026-12-03
+          - url: https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/
+            title: "KeenGamer: meditation spots, all 18 locations"
+            accessed: 2026-12-03
+          - url: https://www.videogameschronicle.com/guide/gta-6-all-meditation-spot-locations/
+            title: "VGC: all meditation spot locations"
+            accessed: 2026-12-03
+      - id: meditation-04
+        area: kelly-county
+        section: "Buckskin Swamp"
+        location: "As Jason: out on Buckskin Swamp's timber pier beneath the watchtower. An airboat gets you there quickest."
+        visible_after_mission: coffee-break
+        evidence:
+          basis: two-sources
+          note: "End of the wooden dock at the base of the lookout tower in Buckskin Swamp, Kelly County: PowerPyx, the VI Field Guide and KeenGamer (airboat fastest); VGC agrees (dock in the middle of the swamp, boat, alligators). No conflict on location. Both characters are free to meditate after Coffee Break (PowerPyx, KeenGamer, the VI Field Guide), open in free roam; VGC adds that meditation must be unlocked first. One entry per character at the place (PowerPyx, KeenGamer, the VI Field Guide); the guides tell the two apart only by character, so which does which first is free. (2026-12-03)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-meditation-spot-locations/
+            title: "PowerPyx: all meditation spot locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/kelly-county/
+            title: "VI Field Guide: Kelly County collectibles"
+            accessed: 2026-12-03
+          - url: https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/
+            title: "KeenGamer: meditation spots, all 18 locations"
+            accessed: 2026-12-03
+          - url: https://www.videogameschronicle.com/guide/gta-6-all-meditation-spot-locations/
+            title: "VGC: all meditation spot locations"
+            accessed: 2026-12-03
+      - id: meditation-05
+        area: kelly-county
+        section: "Buckskin Swamp"
+        location: "As Lucia: the same dock by the lookout tower. Boats are the practical way; alligators swim in the water."
+        visible_after_mission: coffee-break
+        evidence:
+          basis: two-sources
+          note: "End of the wooden dock at the base of the lookout tower in Buckskin Swamp, Kelly County: PowerPyx, the VI Field Guide and KeenGamer (airboat fastest); VGC agrees (dock in the middle of the swamp, boat, alligators). No conflict on location. Both characters are free to meditate after Coffee Break (PowerPyx, KeenGamer, the VI Field Guide), open in free roam; VGC adds that meditation must be unlocked first. One entry per character at the place (PowerPyx, KeenGamer, the VI Field Guide); the guides tell the two apart only by character, so which does which first is free. (2026-12-03)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-meditation-spot-locations/
+            title: "PowerPyx: all meditation spot locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/kelly-county/
+            title: "VI Field Guide: Kelly County collectibles"
+            accessed: 2026-12-03
+          - url: https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/
+            title: "KeenGamer: meditation spots, all 18 locations"
+            accessed: 2026-12-03
+          - url: https://www.videogameschronicle.com/guide/gta-6-all-meditation-spot-locations/
+            title: "VGC: all meditation spot locations"
+            accessed: 2026-12-03
+      - id: meditation-06
+        area: kelly-county
+        section: "Worn Stone, Camp Moonflower"
+        location: "As Jason: at the Emerald River's edge, down by the water where Camp Moonflower sits."
+        visible_after_mission: coffee-break
+        evidence:
+          basis: two-sources
+          note: "Emerald River bank at Camp Moonflower: PowerPyx, the VI Field Guide (riverbank at Camp Moonflower) and KeenGamer (below the camp). Its place northwest of the swamp dock is from Beebom, and VGC agrees (a short walk from the swamp's northwest shore). VGC names the area Emerald Springs, a river spot at the edge of a tourist retreat a short walk from the swamp's northwest shore; the three tier-A guides are followed and the area stays kelly-county. Both characters are free to meditate after Coffee Break (PowerPyx, KeenGamer, the VI Field Guide), open in free roam; VGC adds that meditation must be unlocked first. One entry per character at the place (PowerPyx, KeenGamer, the VI Field Guide); the guides tell the two apart only by character, so which does which first is free. (2026-12-03)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-meditation-spot-locations/
+            title: "PowerPyx: all meditation spot locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/kelly-county/
+            title: "VI Field Guide: Kelly County collectibles"
+            accessed: 2026-12-03
+          - url: https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/
+            title: "KeenGamer: meditation spots, all 18 locations"
+            accessed: 2026-12-03
+          - url: https://www.videogameschronicle.com/guide/gta-6-all-meditation-spot-locations/
+            title: "VGC: all meditation spot locations"
+            accessed: 2026-12-03
+          - url: https://beebom.com/gta-6-meditation-spots-locations/
+            title: "Beebom: GTA 6 meditation spots"
+            accessed: 2026-12-03
+      - id: meditation-07
+        area: kelly-county
+        section: "Worn Stone, Camp Moonflower"
+        location: "As Lucia: the same riverbank beside Camp Moonflower, NW of the swamp dock."
+        visible_after_mission: coffee-break
+        evidence:
+          basis: two-sources
+          note: "Emerald River bank at Camp Moonflower: PowerPyx, the VI Field Guide (riverbank at Camp Moonflower) and KeenGamer (below the camp). Its place northwest of the swamp dock is from Beebom, and VGC agrees (a short walk from the swamp's northwest shore). VGC names the area Emerald Springs, a river spot at the edge of a tourist retreat a short walk from the swamp's northwest shore; the three tier-A guides are followed and the area stays kelly-county. Both characters are free to meditate after Coffee Break (PowerPyx, KeenGamer, the VI Field Guide), open in free roam; VGC adds that meditation must be unlocked first. One entry per character at the place (PowerPyx, KeenGamer, the VI Field Guide); the guides tell the two apart only by character, so which does which first is free. (2026-12-03)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-meditation-spot-locations/
+            title: "PowerPyx: all meditation spot locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/kelly-county/
+            title: "VI Field Guide: Kelly County collectibles"
+            accessed: 2026-12-03
+          - url: https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/
+            title: "KeenGamer: meditation spots, all 18 locations"
+            accessed: 2026-12-03
+          - url: https://www.videogameschronicle.com/guide/gta-6-all-meditation-spot-locations/
+            title: "VGC: all meditation spot locations"
+            accessed: 2026-12-03
+          - url: https://beebom.com/gta-6-meditation-spots-locations/
+            title: "Beebom: GTA 6 meditation spots"
+            accessed: 2026-12-03
+      - id: meditation-08
+        area: kelly-county
+        section: "Red Rocks, Manifest Canyon"
+        location: "As Jason: Manifest Canyon, NE of Port Gellhorn, by the tall rocks south of the road, before the bridge."
+        visible_after_mission: coffee-break
+        evidence:
+          basis: two-sources
+          note: "Manifest Canyon where the railway crosses the highway, northeast of Port Gellhorn: PowerPyx, the VI Field Guide (Kelly County) and KeenGamer; VGC adds the high rocks on the south side of the road just before the railway bridge. Beebom calls the area Manifest County, between Kelly and Lummox; the three tier-A guides say Kelly County, so the area is kelly-county. Both characters are free to meditate after Coffee Break (PowerPyx, KeenGamer, the VI Field Guide), open in free roam; VGC adds that meditation must be unlocked first. One entry per character at the place (PowerPyx, KeenGamer, the VI Field Guide); the guides tell the two apart only by character, so which does which first is free. (2026-12-03)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-meditation-spot-locations/
+            title: "PowerPyx: all meditation spot locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/kelly-county/
+            title: "VI Field Guide: Kelly County collectibles"
+            accessed: 2026-12-03
+          - url: https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/
+            title: "KeenGamer: meditation spots, all 18 locations"
+            accessed: 2026-12-03
+          - url: https://www.videogameschronicle.com/guide/gta-6-all-meditation-spot-locations/
+            title: "VGC: all meditation spot locations"
+            accessed: 2026-12-03
+          - url: https://beebom.com/gta-6-meditation-spots-locations/
+            title: "Beebom: GTA 6 meditation spots"
+            accessed: 2026-12-03
+      - id: meditation-09
+        area: kelly-county
+        section: "Red Rocks, Manifest Canyon"
+        location: "As Lucia: the same tall rocks in Manifest Canyon; pull up past them, then walk back."
+        visible_after_mission: coffee-break
+        evidence:
+          basis: two-sources
+          note: "Manifest Canyon where the railway crosses the highway, northeast of Port Gellhorn: PowerPyx, the VI Field Guide (Kelly County) and KeenGamer; VGC adds the high rocks on the south side of the road just before the railway bridge. Beebom calls the area Manifest County, between Kelly and Lummox; the three tier-A guides say Kelly County, so the area is kelly-county. Both characters are free to meditate after Coffee Break (PowerPyx, KeenGamer, the VI Field Guide), open in free roam; VGC adds that meditation must be unlocked first. One entry per character at the place (PowerPyx, KeenGamer, the VI Field Guide); the guides tell the two apart only by character, so which does which first is free. (2026-12-03)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-meditation-spot-locations/
+            title: "PowerPyx: all meditation spot locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/kelly-county/
+            title: "VI Field Guide: Kelly County collectibles"
+            accessed: 2026-12-03
+          - url: https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/
+            title: "KeenGamer: meditation spots, all 18 locations"
+            accessed: 2026-12-03
+          - url: https://www.videogameschronicle.com/guide/gta-6-all-meditation-spot-locations/
+            title: "VGC: all meditation spot locations"
+            accessed: 2026-12-03
+          - url: https://beebom.com/gta-6-meditation-spots-locations/
+            title: "Beebom: GTA 6 meditation spots"
+            accessed: 2026-12-03
+      - id: meditation-10
+        area: lummox-county
+        section: "Water Wheel, old paper mill"
+        location: "As Jason: the waterwheel left standing opposite the derelict paper mill, down in south Moreau."
+        visible_after_mission: coffee-break
+        evidence:
+          basis: two-sources
+          note: "Waterwheel across the river from the ruined Lawton Co. paper mill in southern Moreau, Lummox County: PowerPyx, the VI Field Guide (south of MacAlister Gold Mine) and KeenGamer (across from the mill ruins); VGC agrees (riverside ruins by a water wheel, a short trail north of a gas station at the edge of Mount Kalaga National Park). Moreau has no area slug, so the area is lummox-county. No conflict. Both characters are free to meditate after Coffee Break (PowerPyx, KeenGamer, the VI Field Guide), open in free roam; VGC adds that meditation must be unlocked first. One entry per character at the place (PowerPyx, KeenGamer, the VI Field Guide); the guides tell the two apart only by character, so which does which first is free. (2026-12-03)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-meditation-spot-locations/
+            title: "PowerPyx: all meditation spot locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/lummox-county/
+            title: "VI Field Guide: Lummox County collectibles"
+            accessed: 2026-12-03
+          - url: https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/
+            title: "KeenGamer: meditation spots, all 18 locations"
+            accessed: 2026-12-03
+          - url: https://www.videogameschronicle.com/guide/gta-6-all-meditation-spot-locations/
+            title: "VGC: all meditation spot locations"
+            accessed: 2026-12-03
+      - id: meditation-11
+        area: lummox-county
+        section: "Water Wheel, old paper mill"
+        location: "As Lucia: the same waterwheel; look for the little path just north from the gas station nearby."
+        visible_after_mission: coffee-break
+        evidence:
+          basis: two-sources
+          note: "Waterwheel across the river from the ruined Lawton Co. paper mill in southern Moreau, Lummox County: PowerPyx, the VI Field Guide (south of MacAlister Gold Mine) and KeenGamer (across from the mill ruins); VGC agrees (riverside ruins by a water wheel, a short trail north of a gas station at the edge of Mount Kalaga National Park). Moreau has no area slug, so the area is lummox-county. No conflict. Both characters are free to meditate after Coffee Break (PowerPyx, KeenGamer, the VI Field Guide), open in free roam; VGC adds that meditation must be unlocked first. One entry per character at the place (PowerPyx, KeenGamer, the VI Field Guide); the guides tell the two apart only by character, so which does which first is free. (2026-12-03)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-meditation-spot-locations/
+            title: "PowerPyx: all meditation spot locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/lummox-county/
+            title: "VI Field Guide: Lummox County collectibles"
+            accessed: 2026-12-03
+          - url: https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/
+            title: "KeenGamer: meditation spots, all 18 locations"
+            accessed: 2026-12-03
+          - url: https://www.videogameschronicle.com/guide/gta-6-all-meditation-spot-locations/
+            title: "VGC: all meditation spot locations"
+            accessed: 2026-12-03
+      - id: meditation-12
+        area: mount-kalaga
+        section: "Jutting Cliff, Mount Kalaga"
+        location: "As Jason: the stone shelf beneath a lookout tower above a mine, within the Kalaga park."
+        visible_after_mission: coffee-break
+        evidence:
+          basis: two-sources
+          note: "Rocky ledge at the base of the tower overlooking a mine in Mount Kalaga National Park: PowerPyx, the VI Field Guide and KeenGamer; VGC puts the cliff edge north and a little east of a hunting supply store and race event. No conflict. Both characters are free to meditate after Coffee Break (PowerPyx, KeenGamer, the VI Field Guide), open in free roam; VGC adds that meditation must be unlocked first. One entry per character at the place (PowerPyx, KeenGamer, the VI Field Guide); the guides tell the two apart only by character, so which does which first is free. (2026-12-03)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-meditation-spot-locations/
+            title: "PowerPyx: all meditation spot locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/lummox-county/
+            title: "VI Field Guide: Lummox County collectibles"
+            accessed: 2026-12-03
+          - url: https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/
+            title: "KeenGamer: meditation spots, all 18 locations"
+            accessed: 2026-12-03
+          - url: https://www.videogameschronicle.com/guide/gta-6-all-meditation-spot-locations/
+            title: "VGC: all meditation spot locations"
+            accessed: 2026-12-03
+      - id: meditation-13
+        area: mount-kalaga
+        section: "Jutting Cliff, Mount Kalaga"
+        location: "As Lucia: the same shelf, at the tower's foot; the hunting supply store is a little south-west of it."
+        visible_after_mission: coffee-break
+        evidence:
+          basis: two-sources
+          note: "Rocky ledge at the base of the tower overlooking a mine in Mount Kalaga National Park: PowerPyx, the VI Field Guide and KeenGamer; VGC puts the cliff edge north and a little east of a hunting supply store and race event. No conflict. Both characters are free to meditate after Coffee Break (PowerPyx, KeenGamer, the VI Field Guide), open in free roam; VGC adds that meditation must be unlocked first. One entry per character at the place (PowerPyx, KeenGamer, the VI Field Guide); the guides tell the two apart only by character, so which does which first is free. (2026-12-03)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-meditation-spot-locations/
+            title: "PowerPyx: all meditation spot locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/lummox-county/
+            title: "VI Field Guide: Lummox County collectibles"
+            accessed: 2026-12-03
+          - url: https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/
+            title: "KeenGamer: meditation spots, all 18 locations"
+            accessed: 2026-12-03
+          - url: https://www.videogameschronicle.com/guide/gta-6-all-meditation-spot-locations/
+            title: "VGC: all meditation spot locations"
+            accessed: 2026-12-03
+      - id: meditation-14
+        area: lummox-county
+        section: "Waterfall, northwest of Tallaloko"
+        location: "As Jason: the lip of the falls where the river runs east, northwest of Tallaloko and south of the tracks."
+        visible_after_mission: coffee-break
+        evidence:
+          basis: two-sources
+          note: "Waterfall on an east-flowing river northwest of Tallaloko, south of the railway: PowerPyx (overlooking), the VI Field Guide (beside it) and KeenGamer (above it); Beebom agrees. VGC puts it at the northeast tip of Kalaga Reservoir inside Mount Kalaga National Park; the tier-A majority is followed and VGC is the dissent. Both characters are free to meditate after Coffee Break (PowerPyx, KeenGamer, the VI Field Guide), open in free roam; VGC adds that meditation must be unlocked first. One entry per character at the place (PowerPyx, KeenGamer, the VI Field Guide); the guides tell the two apart only by character, so which does which first is free. (2026-12-03)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-meditation-spot-locations/
+            title: "PowerPyx: all meditation spot locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/lummox-county/
+            title: "VI Field Guide: Lummox County collectibles"
+            accessed: 2026-12-03
+          - url: https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/
+            title: "KeenGamer: meditation spots, all 18 locations"
+            accessed: 2026-12-03
+          - url: https://www.videogameschronicle.com/guide/gta-6-all-meditation-spot-locations/
+            title: "VGC: all meditation spot locations"
+            accessed: 2026-12-03
+      - id: meditation-15
+        area: lummox-county
+        section: "Waterfall, northwest of Tallaloko"
+        location: "As Lucia: the same waterfall, either on top of it or right beside it."
+        visible_after_mission: coffee-break
+        evidence:
+          basis: two-sources
+          note: "Waterfall on an east-flowing river northwest of Tallaloko, south of the railway: PowerPyx (overlooking), the VI Field Guide (beside it) and KeenGamer (above it); Beebom agrees. VGC puts it at the northeast tip of Kalaga Reservoir inside Mount Kalaga National Park; the tier-A majority is followed and VGC is the dissent. Both characters are free to meditate after Coffee Break (PowerPyx, KeenGamer, the VI Field Guide), open in free roam; VGC adds that meditation must be unlocked first. One entry per character at the place (PowerPyx, KeenGamer, the VI Field Guide); the guides tell the two apart only by character, so which does which first is free. (2026-12-03)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-meditation-spot-locations/
+            title: "PowerPyx: all meditation spot locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/lummox-county/
+            title: "VI Field Guide: Lummox County collectibles"
+            accessed: 2026-12-03
+          - url: https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/
+            title: "KeenGamer: meditation spots, all 18 locations"
+            accessed: 2026-12-03
+          - url: https://www.videogameschronicle.com/guide/gta-6-all-meditation-spot-locations/
+            title: "VGC: all meditation spot locations"
+            accessed: 2026-12-03
+      - id: meditation-16
+        area: leonard-county
+        section: "Seaside, Leonard County"
+        location: "As Jason: from Waning Sands, walk east to a lump of rock rising from the sand."
+        visible_after_mission: coffee-break
+        evidence:
+          basis: two-sources
+          note: "Rocky outcrop on the beach east of Waning Sands, Leonard County: PowerPyx and KeenGamer (follow the shore east); Beebom agrees (Waning Sands, sandy coast). The VI Field Guide Leonard page was not read, so this rests on two tier-A guides, which meets the bar. VGC calls it a sand patch jutting from Vinewood Beach on the east side of the map; the tier-A reading is followed. Waning Sands has no area slug, so the area is leonard-county. Both characters are free to meditate after Coffee Break (PowerPyx, KeenGamer, the VI Field Guide), open in free roam; VGC adds that meditation must be unlocked first. One entry per character at the place (PowerPyx, KeenGamer, the VI Field Guide); the guides tell the two apart only by character, so which does which first is free. (2026-12-03)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-meditation-spot-locations/
+            title: "PowerPyx: all meditation spot locations"
+            accessed: 2026-12-03
+          - url: https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/
+            title: "KeenGamer: meditation spots, all 18 locations"
+            accessed: 2026-12-03
+          - url: https://www.videogameschronicle.com/guide/gta-6-all-meditation-spot-locations/
+            title: "VGC: all meditation spot locations"
+            accessed: 2026-12-03
+          - url: https://beebom.com/gta-6-meditation-spots-locations/
+            title: "Beebom: GTA 6 meditation spots"
+            accessed: 2026-12-03
+      - id: meditation-17
+        area: leonard-county
+        section: "Seaside, Leonard County"
+        location: "As Lucia: the same rock, out on the beach; keep to the shoreline past Waning Sands, heading east."
+        visible_after_mission: coffee-break
+        evidence:
+          basis: two-sources
+          note: "Rocky outcrop on the beach east of Waning Sands, Leonard County: PowerPyx and KeenGamer (follow the shore east); Beebom agrees (Waning Sands, sandy coast). The VI Field Guide Leonard page was not read, so this rests on two tier-A guides, which meets the bar. VGC calls it a sand patch jutting from Vinewood Beach on the east side of the map; the tier-A reading is followed. Waning Sands has no area slug, so the area is leonard-county. Both characters are free to meditate after Coffee Break (PowerPyx, KeenGamer, the VI Field Guide), open in free roam; VGC adds that meditation must be unlocked first. One entry per character at the place (PowerPyx, KeenGamer, the VI Field Guide); the guides tell the two apart only by character, so which does which first is free. (2026-12-03)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-meditation-spot-locations/
+            title: "PowerPyx: all meditation spot locations"
+            accessed: 2026-12-03
+          - url: https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/
+            title: "KeenGamer: meditation spots, all 18 locations"
+            accessed: 2026-12-03
+          - url: https://www.videogameschronicle.com/guide/gta-6-all-meditation-spot-locations/
+            title: "VGC: all meditation spot locations"
+            accessed: 2026-12-03
+          - url: https://beebom.com/gta-6-meditation-spots-locations/
+            title: "Beebom: GTA 6 meditation spots"
+            accessed: 2026-12-03
+      - id: meditation-18
+        area: mount-kalaga
+        section: "Mount Kalaga summit"
+        location: "The stone circle on top of Mount Kalaga. Its icon shows once both characters have meditated everywhere else."
+        visible_after_mission: coffee-break
+        evidence:
+          basis: two-sources
+          note: "Stone circle at the summit of Mount Kalaga: PowerPyx (one meditation, appears after all the others), the VI Field Guide (summit stone circle, needs both characters at the others) and KeenGamer (one session). VGC says both characters meditate together here; the game counts one entry either way. No mission opens it: the icon appears once every other meditation is done by both characters, so it takes coffee-break, the gate of the others, as the earliest that can be and nothing later is sourced. The one entry has no character of its own. (2026-12-03)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-meditation-spot-locations/
+            title: "PowerPyx: all meditation spot locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/lummox-county/
+            title: "VI Field Guide: Lummox County collectibles"
+            accessed: 2026-12-03
+          - url: https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/
+            title: "KeenGamer: meditation spots, all 18 locations"
+            accessed: 2026-12-03
+          - url: https://www.videogameschronicle.com/guide/gta-6-all-meditation-spot-locations/
+            title: "VGC: all meditation spot locations"
+            accessed: 2026-12-03
   - id: underwater-discoveries
     name: Underwater discoveries
     group: exploration

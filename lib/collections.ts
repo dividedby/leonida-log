@@ -67,10 +67,11 @@ export interface CounterRowView {
    */
   oldCount: number | null;
   /**
-   * What the count counts, said after it: "sets" for a set counted in sections
-   * ("N of M sets"); absent for a set counted in spots ("N of M found" / "N of M").
+   * What the count counts, said after it ("N of M sets"): the set's own `unit`,
+   * else "sets" for a set counted in sections; absent for a set counted in spots
+   * ("N of M found" / "N of M").
    */
-  unit?: "sets";
+  unit?: string;
   /** The set's page; null while the set lists no spots. */
   href: string | null;
 }
@@ -166,7 +167,9 @@ function counterRow(
     },
     complete,
     oldCount: complete && storedCount > found ? storedCount : null,
-    ...(set.counts === "sections" ? { unit: "sets" as const } : {}),
+    ...(set.unit !== undefined || set.counts === "sections"
+      ? { unit: set.unit ?? "sets" }
+      : {}),
     href: (set.spots?.length ?? 0) > 0 ? setHref(set) : null,
   };
 }

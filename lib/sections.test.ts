@@ -128,6 +128,38 @@ describe("a sectioned set's page", () => {
   });
 });
 
+describe("a set that names its unit", () => {
+  const named = (id: string, unit: string) => {
+    const clone = structuredClone(data);
+    clone.collectibles.find((s) => s.id === id)!.unit = unit;
+    return clone;
+  };
+
+  it("says it on the page subtitle and the Collections row: a spots set, and over the sections default", () => {
+    const spots = named("sp1", "meditations");
+    expect(
+      setPageView(spots, "m6", all(["sp1-01"]), new Map(), "sp1")!.subtitle,
+    ).toBe("1 of 4 meditations");
+    expect(
+      collectionsView(spots, "m6", new Map(), none)
+        .groups.flatMap((g) => g.rows)
+        .find((r) => r.id === "sp1")?.unit,
+    ).toBe("meditations");
+    const sections = named("sec1", "locations");
+    expect(setPageView(sections, "m5", none, new Map(), "sec1")!.subtitle).toBe(
+      "0 of 3 locations",
+    );
+  });
+
+  it("names it on a partial set too", () => {
+    const clone = named("sp1", "meditations");
+    const set = clone.collectibles.find((s) => s.id === "sp1")!;
+    set.spots = set.spots!.slice(0, 3);
+    const view = setPageView(clone, "m6", none, new Map([["sp1", 2]]), "sp1")!;
+    expect(view.subtitle).toBe("2 of 4 meditations");
+  });
+});
+
 describe("a set page's area tags (sectioned sets roll rows up to a region)", () => {
   // The fixture's areas: c1 county > r1 region, r2 region > d1 district.
   // Each case re-areas sec1's spots on a clone, then reads the page.
