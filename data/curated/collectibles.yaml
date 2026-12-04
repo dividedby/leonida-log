@@ -1863,7 +1863,7 @@ sets:
       - id: underwater-17
         area: leonida-keys
         section: "East of Key Lento"
-        location: "Sunken Helicopter: near the Freighter Wreck; to its west-northwest, the long islet ends in the south."
+        location: "Sunken Helicopter: by the Freighter Wreck. From it, the long islet's southern end lies west-northwest."
         visible_after_mission: island-dreams
         evidence:
           basis: best-guess
