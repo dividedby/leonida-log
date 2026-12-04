@@ -4,6 +4,7 @@ import { beforeEach, describe, expect, it, vi } from "vitest";
 import type { CuratedData } from "@/lib/curated";
 import { loadCurated } from "@/lib/curated-load";
 import { isAreaVisible, isPoiVisible, nextGate } from "@/lib/gates";
+import { AREA_SHEET_LOCK_WORDS } from "@/lib/map-text";
 import { thrownDigest } from "@/lib/test-fixtures/next";
 import { placedData } from "@/lib/test-fixtures/placed";
 import { treeData } from "@/lib/test-fixtures/tree";
@@ -131,7 +132,7 @@ describe("/map", () => {
           later.title,
         );
       }
-      expect(markup).not.toMatch(/unlock|locked/i);
+      expect(markup).not.toMatch(AREA_SHEET_LOCK_WORDS);
     }
   });
 });
@@ -449,7 +450,7 @@ describe("/map/[area] Places section", () => {
     state.current = "m2";
     const markup = await renderArea("r1");
     expect(placesSection(markup)).not.toBe("");
-    expect(markup).not.toMatch(/unlock|locked|more unlock/i);
+    expect(markup).not.toMatch(AREA_SHEET_LOCK_WORDS);
   });
 });
 
@@ -541,7 +542,7 @@ describe("/map/[area] names nothing past the current mission", () => {
         for (const text of banned) {
           if (markup.includes(text)) leaks.push(`${where}: ${text}`);
         }
-        if (/unlock|locked/i.test(markup))
+        if (AREA_SHEET_LOCK_WORDS.test(markup))
           leaks.push(`${where}: unlock/locked`);
       }
     }

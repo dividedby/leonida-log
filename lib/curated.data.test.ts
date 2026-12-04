@@ -22,6 +22,7 @@ import {
   collectibleTrophyNameLeaks,
 } from "./collectible-text";
 import { gateOptionals, safeToLeave } from "./gates";
+import { areaSheetLockWords } from "./map-text";
 import { areaTextLeaks } from "./area-text";
 import {
   descriptionLeaks,
@@ -1093,6 +1094,12 @@ describe("real curated data", () => {
         "basketball-hoops",
       ]);
     });
+  });
+
+  // ADR 0010, 0023: the map shows no LockedRow and no locked count, so no text
+  // an area sheet prints may say "unlock" or "locked".
+  it("has no text on the map or an area sheet that says unlock or locked", () => {
+    expect(areaSheetLockWords(data)).toEqual([]);
   });
 
   describe("romance.yaml and criminal-profile.yaml (ADR 0019)", () => {
