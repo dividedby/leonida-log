@@ -1,8 +1,10 @@
 import { describe, expect, it } from "vitest";
 import { collectionsView, setPageView } from "./collections";
 import { isSetComplete } from "./curated";
+import { loadCurated } from "./curated-load";
 import { lockedSpots } from "./gates";
 import { searchView } from "./search";
+import { areaSpotGroups } from "./spots";
 import { sectionData } from "./test-fixtures/curated";
 import { bannedAt, mixedChecked } from "./test-fixtures/hidden";
 
@@ -76,15 +78,7 @@ describe("a sectioned set's page", () => {
     ]);
   });
 
-  it("tags each sectioned row with its area, and tags no row of an area-grouped set", () => {
-    const view = page("m5")!;
-    expect(view.groups.flatMap((g) => g.rows).map((r) => r.area)).toEqual([
-      { slug: "r1", name: "Region One" },
-      { slug: "r1", name: "Region One" },
-      { slug: "r1", name: "Region One" },
-      { slug: "r1", name: "Region One" },
-      { slug: "r2", name: "Region Two" },
-    ]);
+  it("tags no row of an area-grouped set", () => {
     const byArea = page("m6", none, "sp1")!;
     for (const row of byArea.groups.flatMap((g) => g.rows)) {
       expect(row).not.toHaveProperty("area");
@@ -110,11 +104,157 @@ describe("a sectioned set's page", () => {
     );
   });
 
-  it("keeps the subtitle as the found count of a complete set", () => {
+  it("counts the subtitle in sets, not found, and a spots set stays found", () => {
     expect(page("m5", all(["sec1-01", "sec1-03"]))!.subtitle).toBe(
-      "1 of 3 found",
+      "1 of 3 sets",
+    );
+    expect(page("m5", none)!.subtitle).toBe("0 of 3 sets");
+    expect(page("m6", all(["sp1-01"]), "sp1")!.subtitle).toBe("1 of 4 found");
+  });
+
+  it("counts a partial sections set in sets too", () => {
+    const clone = structuredClone(data);
+    const set = clone.collectibles.find((s) => s.id === "sec1")!;
+    set.spots = set.spots!.slice(0, 4);
+    const view = setPageView(
+      clone,
+      "m5",
+      none,
+      new Map([["sec1", 2]]),
+      "sec1",
+    )!;
+    expect(view.subtitle).toBe("2 of 3 sets");
+    expect(view.counter.unit).toBe("sets");
+  });
+});
+
+describe("a set page's area tags (sectioned sets roll rows up to a region)", () => {
+  // The fixture's areas: c1 county > r1 region, r2 region > d1 district.
+  // Each case re-areas sec1's spots on a clone, then reads the page.
+  const withAreas = (
+    areas: Record<string, string>,
+    current: string,
+    sections: Record<string, string> = {},
+  ) => {
+    const clone = structuredClone(data);
+    for (const spot of clone.collectibles.find((s) => s.id === "sec1")!
+      .spots!) {
+      if (areas[spot.id] !== undefined) spot.area = areas[spot.id];
+      if (sections[spot.id] !== undefined) spot.section = sections[spot.id];
+    }
+    return setPageView(clone, current, none, new Map(), "sec1")!;
+  };
+  const tags = (view: ReturnType<typeof page>, title: string) =>
+    view!.groups
+      .find((g) => g.title === title)!
+      .rows.map((r) => r.area?.name ?? null);
+
+  it("shows no tags where every row rolls up to one region, a district under its region included", () => {
+    const view = withAreas({ "sec1-01": "r2", "sec1-03": "d1" }, "m6");
+    expect(tags(view, "Harbour Quay Zone")).toEqual([null, null]);
+  });
+
+  it("shows no tags where every row is in the same area", () => {
+    expect(tags(page("m5"), "Harbour Quay Zone")).toEqual([null, null]);
+    expect(tags(page("m5"), "Zephyr Hollow Annex")).toEqual([null]);
+  });
+
+  it("tags every row of a mixed section with its region or county, a district as its parent region", () => {
+    const view = withAreas(
+      { "sec1-01": "d1", "sec1-03": "r1", "sec1-02": "c1", "sec1-04": "r2" },
+      "m6",
+    );
+    expect(tags(view, "Harbour Quay Zone")).toEqual([
+      "Region Two",
+      "Region One",
+    ]);
+    expect(tags(view, "Foghorn Reach")).toEqual(["County One", "Region Two"]);
+    expect(view.groups.flatMap((g) => g.rows).map((r) => r.area?.slug)).toEqual(
+      ["r2", "r1", "c1", "r2", undefined],
     );
   });
+
+  it("decides per section: one section can be tagged while another is not", () => {
+    const view = withAreas({ "sec1-01": "r2" }, "m6");
+    expect(tags(view, "Harbour Quay Zone")).toEqual([
+      "Region Two",
+      "Region One",
+    ]);
+    expect(tags(view, "Foghorn Reach")).toEqual([null, null]);
+  });
+
+  it("lets a hidden spot never decide: a section whose only differing spot is hidden has no tags", () => {
+    // sec1-04 (m4) joins Harbour Quay Zone in Region Two.
+    const move = { "sec1-04": "Harbour Quay Zone" };
+    const early = withAreas({ "sec1-04": "r2" }, "m3", move);
+    expect(early.groups[0].rows.map((r) => r.id)).toEqual([
+      "sec1-01",
+      "sec1-03",
+    ]);
+    expect(tags(early, "Harbour Quay Zone")).toEqual([null, null]);
+    // The page says nothing of the hidden spot's area at m3 either.
+    expect(JSON.stringify(early)).not.toContain("Region Two");
+    // Visible at m5, the differing spot makes every row of the section tagged.
+    const later = withAreas({ "sec1-04": "r2" }, "m5", move);
+    expect(tags(later, "Harbour Quay Zone")).toEqual([
+      "Region One",
+      "Region One",
+      "Region Two",
+    ]);
+  });
+
+  it("leaves a set grouped by area untagged", () => {
+    for (const row of page("m6", none, "sp1")!.groups.flatMap((g) => g.rows)) {
+      expect(row).not.toHaveProperty("area");
+    }
+  });
+
+  it("keeps the finest area tag on an area sheet and in search", () => {
+    const sheet = areaSpotGroups(data, "m6", "r2", none);
+    const sp1 = sheet.find((g) => g.id === "sp1")!;
+    expect(sp1.rows.find((r) => r.id === "sp1-04")?.area).toEqual({
+      slug: "d1",
+      name: "District One",
+    });
+    const found = searchView(data, "m6", none, "jetty").spots;
+    expect(found[0].rows[0].area).toEqual({
+      slug: "d1",
+      name: "District One",
+    });
+  });
+});
+
+describe("real data: tags within a section agree", () => {
+  const real = loadCurated();
+  const kinds = new Map(real.areas.map((a) => [a.slug, a.kind]));
+
+  it.each(["underwater-discoveries", "kenton-sets"])(
+    "%s shows, in every section at every mission, no tags or only region and county tags",
+    (id) => {
+      let tagged = 0;
+      let untagged = 0;
+      for (const { slug } of real.missions) {
+        const view = setPageView(real, slug, none, new Map(), id);
+        if (view === null) continue;
+        for (const group of view.groups) {
+          const areas = group.rows.map((r) => r.area);
+          const shown = areas.filter((a) => a !== undefined);
+          expect(
+            shown.length === 0 || shown.length === areas.length,
+            `${slug}: ${group.title} mixes tagged and untagged rows`,
+          ).toBe(true);
+          for (const tag of shown) {
+            expect(kinds.get(tag.slug), `${slug}: ${tag.name}`).not.toBe(
+              "district",
+            );
+          }
+          if (shown.length === 0) untagged++;
+          else tagged++;
+        }
+      }
+      expect(tagged + untagged).toBeGreaterThan(0);
+    },
+  );
 });
 
 describe("a set counted in sections", () => {
@@ -154,6 +294,12 @@ describe("a set counted in sections", () => {
     expect(
       rowOf("m5", all(["sec1-01", "sec1-03", "sec1-05"]), "sec1")?.found,
     ).toBe(2);
+  });
+
+  it("says its count in sets on the CounterRow; a spots set says none", () => {
+    expect(rowOf("m5", none, "sec1")?.unit).toBe("sets");
+    expect(rowOf("m5", none, "sp1")).not.toHaveProperty("unit");
+    expect(rowOf("m5", none, "sp2")).not.toHaveProperty("unit");
   });
 
   it("reaches 100% when every section is done", () => {
