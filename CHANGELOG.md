@@ -54,6 +54,10 @@ All notable changes to this project are documented in this file. The format is b
 - The empty search page's note now reads "Search looks through the checklist, the optional missions you've opened, the places and areas you've reached." for every query (ADR 0020; it still never says whether anything hidden matched).
 - `vanessas-laptop` names the garage "Auntie's place" in its location, the name guides use, so search finds it.
 
+### Fixed
+
+- The `/search` every-mission leak sweep (`app/search/page.test.tsx`) filters and escapes each mission's hidden text once instead of once per render. It had grown past its 480 s limit after the Kenton spots and failed the #148 deploy; it now runs in about a minute with the same coverage.
+
 ### Security
 
 - cross-spawn 7.0.6 → 7.1.2 in `pnpm-lock.yaml` (Dependabot alert 2, GHSA-ghv9-86vm-4v8m: command injection when spawning batch files on Windows). ESLint pulls it in, and its `^7.0.6` range already allows the fix, so no override and no `package.json` change. Dev dependency only, and the app runs on Linux.
