@@ -55,6 +55,20 @@ function orderOf(data: CuratedData, mission: string): number {
   return order;
 }
 
+// Curated data is never mutated after loading, so an index built once per data
+// object can't go stale. First slug wins, as `find` did.
+const areaIndexes = new WeakMap<CuratedData, Map<string, Area>>();
+
+function areaIndex(data: CuratedData): Map<string, Area> {
+  let index = areaIndexes.get(data);
+  if (!index) {
+    index = new Map();
+    for (const a of data.areas) if (!index.has(a.slug)) index.set(a.slug, a);
+    areaIndexes.set(data, index);
+  }
+  return index;
+}
+
 /** An item shows once the user has reached its visible_after_mission. */
 export function isVisible(
   data: CuratedData,
@@ -370,7 +384,7 @@ export function isTrainingVisible(
     return false;
   }
   if (entry.area === undefined) return true;
-  const area = data.areas.find((a) => a.slug === entry.area);
+  const area = areaIndex(data).get(entry.area);
   return area !== undefined && isAreaVisible(data, area, current);
 }
 

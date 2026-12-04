@@ -3,6 +3,7 @@ import {
   PLACES_KIND_ORDER,
   type Area,
   type Category,
+  type CollectibleSet,
   type CollectibleSpot,
   type CuratedData,
   type Item,
@@ -150,73 +151,159 @@ function spotText(spot: CollectibleSpot, setName: string): string {
 const matches = (text: string, words: string[]) =>
   words.every((w) => text.includes(w));
 
+interface Searchable<T> {
+  entry: T;
+  text: string;
+}
+
 /**
- * `found` is the stored found marks (the repository's poiVisits(), any ids) and
- * `spoilerMode` decides whether an unfound easter egg's row keeps its spoiler
- * bar, as on Places. Only a visible POI reads either.
+ * What a player at `current` may see, with each entry's searchable text: the
+ * gating half of a search, which no query changes.
  */
-export function searchView(
+interface VisibleSet {
+  areas: Searchable<Area>[];
+  /** By kind in `PLACES_KIND_ORDER`, then file order. */
+  pois: Searchable<Poi>[];
+  /** Per set in collectibles.yaml order; sets with no visible spot are left out. */
+  spots: { set: CollectibleSet; spots: Searchable<CollectibleSpot>[] }[];
+  items: Searchable<Item>[];
+  optionals: Searchable<OptionalMission>[];
+}
+
+// Keyed by the data object, then the mission. Curated data is never mutated
+// after loading, and ownedCurated hands out a new object when ownership hides
+// anything, so an entry can't go stale. A data object that is dropped takes
+// its entries with it.
+const visibleSets = new WeakMap<CuratedData, Map<string, VisibleSet>>();
+
+function visibleAt(data: CuratedData, current: string): VisibleSet {
+  let byMission = visibleSets.get(data);
+  if (byMission === undefined) visibleSets.set(data, (byMission = new Map()));
+  let visible = byMission.get(current);
+  if (visible === undefined) {
+    visible = {
+      areas: data.areas
+        .filter((a) => isAreaVisible(data, a, current))
+        .map((a) => ({ entry: a, text: areaText(a) })),
+      pois: PLACES_KIND_ORDER.flatMap((kind) =>
+        data.pois
+          .filter((p) => p.kind === kind && isPoiVisible(data, p, current))
+          .map((p) => ({ entry: p, text: poiText(p) })),
+      ),
+      spots: data.collectibles.flatMap((set) => {
+        const spots = visibleSpots(data, set, current).map((p) => ({
+          entry: p,
+          text: spotText(p, set.name),
+        }));
+        return spots.length === 0 ? [] : [{ set, spots }];
+      }),
+      items: data.items
+        .filter((i) => isVisible(data, i, current))
+        .map((i) => ({ entry: i, text: itemText(i) })),
+      optionals: data.optionalMissions
+        .filter((o) => isTickable(data, o.slug, current))
+        .map((o) => ({ entry: o, text: optionalText(o) })),
+    };
+    byMission.set(current, visible);
+  }
+  return visible;
+}
+
+/**
+ * The entries a query matches among the visible ones: the first half of a
+ * search. It reads no ticks, found marks or spoiler mode, so one match can be
+ * rendered with any of them.
+ */
+export interface SearchMatch {
+  query: string;
+  /** No query words: nothing matches and nothing renders. */
+  blank: boolean;
+  areas: Area[];
+  pois: Poi[];
+  spots: { set: CollectibleSet; spots: CollectibleSpot[] }[];
+  items: Item[];
+  optionals: OptionalMission[];
+}
+
+export function searchMatch(
   data: CuratedData,
   current: string,
-  checkedIds: Set<string>,
   q: string,
-  found: ReadonlySet<string> = new Set(),
-  spoilerMode: SpoilerMode = "safe",
-): SearchView {
+): SearchMatch {
   const query = capQuery(q);
   const words = normalizeQuery(q);
   if (words.length === 0) {
+    return {
+      query,
+      blank: true,
+      areas: [],
+      pois: [],
+      spots: [],
+      items: [],
+      optionals: [],
+    };
+  }
+  const visible = visibleAt(data, current);
+  const hits = <T>(list: Searchable<T>[]) =>
+    list.filter((e) => matches(e.text, words)).map((e) => e.entry);
+  return {
+    query,
+    blank: false,
+    areas: hits(visible.areas),
+    pois: hits(visible.pois),
+    // Matched on their location, section and their set's name.
+    spots: visible.spots.flatMap(({ set, spots }) => {
+      const hit = hits(spots);
+      return hit.length === 0 ? [] : [{ set, spots: hit }];
+    }),
+    items: hits(visible.items),
+    optionals: hits(visible.optionals),
+  };
+}
+
+/**
+ * The second half of a search: the matched entries as rows, with the ticks,
+ * found marks and spoiler mode. `found` is the stored found marks (the
+ * repository's poiVisits(), any ids) and `spoilerMode` decides whether an
+ * unfound easter egg's row keeps its spoiler bar, as on Places. Only a visible
+ * POI reads either.
+ */
+export function searchRender(
+  data: CuratedData,
+  current: string,
+  match: SearchMatch,
+  checkedIds: Set<string>,
+  found: ReadonlySet<string> = new Set(),
+  spoilerMode: SpoilerMode = "safe",
+): SearchView {
+  const { query } = match;
+  if (match.blank) {
     return { query, count: 0, areas: [], pois: [], spots: [], groups: [] };
   }
 
-  const areas = data.areas.filter(
-    (a) => isAreaVisible(data, a, current) && matches(areaText(a), words),
-  );
-
   // A closed POI is listed, as on Places. An unfound easter egg is matched and
   // keeps its spoiler bar (ADR 0020).
-  const pois = PLACES_KIND_ORDER.flatMap((kind) =>
-    data.pois
-      .filter(
-        (p) =>
-          p.kind === kind &&
-          isPoiVisible(data, p, current) &&
-          matches(poiText(p), words),
-      )
-      .map((p) => searchPlaceRow(data, current, p, found, spoilerMode)),
+  const pois = match.pois.map((p) =>
+    searchPlaceRow(data, current, p, found, spoilerMode),
   );
 
-  // Visible spots only, matched on their location, section and their set's name; each
-  // row keeps its area tag, as results have no heading for it.
-  const spots = data.collectibles.flatMap((set) => {
-    const group = spotSetGroup(
-      data,
-      current,
-      set,
-      visibleSpots(data, set, current).filter((p) =>
-        matches(spotText(p, set.name), words),
-      ),
-      checkedIds,
-    );
+  // Each row keeps its area tag, as results have no heading for it.
+  const spots = match.spots.flatMap(({ set, spots }) => {
+    const group = spotSetGroup(data, current, set, spots, checkedIds);
     return group === null ? [] : [group];
   });
 
   const rows: ChecklistRowData[] = [
-    ...data.items
-      .filter((i) => isVisible(data, i, current) && matches(itemText(i), words))
-      .map((i) => itemRowData(data, i, current)),
-    ...data.optionalMissions
-      .filter(
-        (o) =>
-          isTickable(data, o.slug, current) && matches(optionalText(o), words),
-      )
-      .map((o) => optionalRowData(o, closesIn(data, current, o.closesAt))),
+    ...match.items.map((i) => itemRowData(data, i, current)),
+    ...match.optionals.map((o) =>
+      optionalRowData(o, closesIn(data, current, o.closesAt)),
+    ),
   ];
 
   // The Map's own sections, only when an area matched: the badge counts come from them.
   const sections =
-    areas.length > 0 ? mapSections(data, current, checkedIds) : [];
-  const areaResults = areas.map((a): SearchArea => {
+    match.areas.length > 0 ? mapSections(data, current, checkedIds) : [];
+  const areaResults = match.areas.map((a): SearchArea => {
     const { name, href, badge } = linkTo(data, sections, a);
     return { slug: a.slug, name, badge, href };
   });
@@ -246,4 +333,23 @@ export function searchView(
     spots,
     groups,
   };
+}
+
+/** `searchMatch` then `searchRender`; see `searchRender` for `found` and `spoilerMode`. */
+export function searchView(
+  data: CuratedData,
+  current: string,
+  checkedIds: Set<string>,
+  q: string,
+  found: ReadonlySet<string> = new Set(),
+  spoilerMode: SpoilerMode = "safe",
+): SearchView {
+  return searchRender(
+    data,
+    current,
+    searchMatch(data, current, q),
+    checkedIds,
+    found,
+    spoilerMode,
+  );
 }
