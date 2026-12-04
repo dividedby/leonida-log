@@ -63,6 +63,7 @@ All notable changes to this project are documented in this file. The format is b
 - 26 aliases on 20 entries from the source-title sweep (docs/plans/v8.md step 2b): optional missions, two items and three POIs, such as "Alien Dreams" for UFO Abduction and "Los Santos Corkers" for the motel cards. Reviewed by the owner; no gate or other text changed, and the text rules pass.
 - The empty search page's note now reads "Search looks through the checklist, the optional missions you've opened, the places and areas you've reached." for every query (ADR 0020; it still never says whether anything hidden matched).
 - `vanessas-laptop` names the garage "Auntie's place" in its location, the name guides use, so search finds it.
+- The `/more/places` and `/search` leak sweeps now render every easter egg unfound as well as found at every mission. Places had marked every POI found, and search left two thirds of the POIs found, so an unfound egg's spoiler-bar text was rarely rendered or checked. Same coverage otherwise, no sampling. The `/search` sweep matches once per mission, query and data set, renders each found state from that match, and scans each page by its segments between `<` and `>` (an escaped text holds neither, so the result is the same). Locally it runs in 18.6 s (12.7 s without the new pass) and 25 s with spots tripled; 32 s on PR CI. `/more/places` takes 1.5 s.
 
 ### Fixed
 
