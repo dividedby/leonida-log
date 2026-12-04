@@ -359,4 +359,93 @@ export const SPOT_SUMMARY_LINES: Record<string, string[]> = {
     "Open water west of Bobcat Key.",
     "Position (single guide): East of the marker toward the purple boundary.",
   ],
+  "meditation-01": [
+    "Balcony of Jason's house, where his training gear sits (VI Field Guide).",
+    "Lucia offers it the morning after Down to Earth; follow her and accept. No map marker (KeenGamer).",
+    "One session only (Jason). Chapter 1 only; missable; no replay.",
+    "If skipped, an alternative 'Learn to Meditate Together' invite arrives by text after Coffee Break, near Port Gellhorn (Dexerto snippet, VGC); sources disagree on whether it must be done to unlock the rest.",
+  ],
+  "meditation-02": [
+    "Small sandbar just off the west coast of Capri, north of the Belpoint island tip.",
+    "Reach by boat or swimming; look for a stone pattern in the sand (KeenGamer).",
+    "Session 1 of 2 at this spot is done with one character; the two sessions are indistinguishable in sources apart from which character does them (one per character, same place).",
+  ],
+  "meditation-03": [
+    "Small sandbar just off the west coast of Capri, north of the Belpoint island tip.",
+    "Reach by boat or swimming; look for a stone pattern in the sand (KeenGamer).",
+    "Session 2 of 2 at this spot is done with the other character; the two sessions are indistinguishable in sources apart from which character does them (one per character, same place).",
+  ],
+  "meditation-04": [
+    "End of a wooden dock at the foot of the big lookout tower in the middle of Buckskin Swamp.",
+    "Boat or airboat is the practical way; alligators in the water.",
+    "Session 1 of 2 at this spot is done with one character; the two sessions are indistinguishable in sources apart from which character does them (one per character, same place).",
+  ],
+  "meditation-05": [
+    "End of a wooden dock at the foot of the big lookout tower in the middle of Buckskin Swamp.",
+    "Boat or airboat is the practical way; alligators in the water.",
+    "Session 2 of 2 at this spot is done with the other character; the two sessions are indistinguishable in sources apart from which character does them (one per character, same place).",
+  ],
+  "meditation-06": [
+    "Bank of the Emerald River at Camp Moonflower, northwest of the Swamp spot (Beebom).",
+    "Session 1 of 2 at this spot is done with one character; the two sessions are indistinguishable in sources apart from which character does them (one per character, same place).",
+  ],
+  "meditation-07": [
+    "Bank of the Emerald River at Camp Moonflower, northwest of the Swamp spot (Beebom).",
+    "Session 2 of 2 at this spot is done with the other character; the two sessions are indistinguishable in sources apart from which character does them (one per character, same place).",
+  ],
+  "meditation-08": [
+    "Manifest Canyon, where the railway crosses the highway; high rocks on the south side of the road, just before the railway bridge (VGC), stop and walk back.",
+    "Northeast of Port Gellhorn (KeenGamer).",
+    "Session 1 of 2 at this spot is done with one character; the two sessions are indistinguishable in sources apart from which character does them (one per character, same place).",
+  ],
+  "meditation-09": [
+    "Manifest Canyon, where the railway crosses the highway; high rocks on the south side of the road, just before the railway bridge (VGC), stop and walk back.",
+    "Northeast of Port Gellhorn (KeenGamer).",
+    "Session 2 of 2 at this spot is done with the other character; the two sessions are indistinguishable in sources apart from which character does them (one per character, same place).",
+  ],
+  "meditation-10": [
+    "Beside the old waterwheel across the river from the ruined Lawton Co. paper mill in southern Moreau, south of MacAlister Gold Mine.",
+    "Short trail north of a gas station at the edge of Mount Kalaga National Park (VGC).",
+    "Session 1 of 2 at this spot is done with one character; the two sessions are indistinguishable in sources apart from which character does them (one per character, same place).",
+  ],
+  "meditation-11": [
+    "Beside the old waterwheel across the river from the ruined Lawton Co. paper mill in southern Moreau, south of MacAlister Gold Mine.",
+    "Short trail north of a gas station at the edge of Mount Kalaga National Park (VGC).",
+    "Session 2 of 2 at this spot is done with the other character; the two sessions are indistinguishable in sources apart from which character does them (one per character, same place).",
+  ],
+  "meditation-12": [
+    "Rocky ledge at the base of the tower that overlooks a mine, in Mount Kalaga National Park.",
+    "VGC: cliff edge north and a little east of a hunting supply store and race event.",
+    "Session 1 of 2 at this spot is done with one character; the two sessions are indistinguishable in sources apart from which character does them (one per character, same place).",
+  ],
+  "meditation-13": [
+    "Rocky ledge at the base of the tower that overlooks a mine, in Mount Kalaga National Park.",
+    "VGC: cliff edge north and a little east of a hunting supply store and race event.",
+    "Session 2 of 2 at this spot is done with the other character; the two sessions are indistinguishable in sources apart from which character does them (one per character, same place).",
+  ],
+  "meditation-14": [
+    "Above or beside a waterfall on an east-flowing river, northwest of Tallaloko, south of the railway.",
+    "Do not confuse with the Water Wheel spot (Beebom).",
+    "Session 1 of 2 at this spot is done with one character; the two sessions are indistinguishable in sources apart from which character does them (one per character, same place).",
+  ],
+  "meditation-15": [
+    "Above or beside a waterfall on an east-flowing river, northwest of Tallaloko, south of the railway.",
+    "Do not confuse with the Water Wheel spot (Beebom).",
+    "Session 2 of 2 at this spot is done with the other character; the two sessions are indistinguishable in sources apart from which character does them (one per character, same place).",
+  ],
+  "meditation-16": [
+    "Rocky outcrop on the beach east of Waning Sands; follow the shore east (KeenGamer).",
+    "VGC calls it a sand patch jutting out from Vinewood Beach on the eastern side of the map.",
+    "Session 1 of 2 at this spot is done with one character; the two sessions are indistinguishable in sources apart from which character does them (one per character, same place).",
+  ],
+  "meditation-17": [
+    "Rocky outcrop on the beach east of Waning Sands; follow the shore east (KeenGamer).",
+    "VGC calls it a sand patch jutting out from Vinewood Beach on the eastern side of the map.",
+    "Session 2 of 2 at this spot is done with the other character; the two sessions are indistinguishable in sources apart from which character does them (one per character, same place).",
+  ],
+  "meditation-18": [
+    "Stone circle at the peak of Mount Kalaga.",
+    "Icon appears only after every other spot has been done by both characters; a popup announces it.",
+    "VGC: next to two ponds shaped like the UK and Ireland from above; path circles the area.",
+  ],
 };

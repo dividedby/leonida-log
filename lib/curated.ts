@@ -328,6 +328,14 @@ const collectibleSetSchema = z.strictObject({
    * spots sit in. `sections` needs a section on every spot.
    */
   counts: z.enum(SET_COUNTS).optional(),
+  /**
+   * What the count is called, said after it ("N of 18 meditations"): one or two
+   * lowercase words. Absent: "sets" for `counts: sections`, none for spots.
+   */
+  unit: z
+    .string()
+    .regex(/^[a-z]+(?: [a-z]+)?$/, "must be one or two lowercase words")
+    .optional(),
   /** Where each one is (ADR 0023). A set is complete when it lists exactly `total` (spots or sections). */
   spots: z.array(spotSchema).optional(),
   sources: requiredSources,
@@ -949,17 +957,19 @@ export interface CollectibleText {
 }
 
 /**
- * The renderable text of every collectible set, for the text rules: its name,
- * no earlier than its own visible_after_mission (its area, if set, shows no
+ * The renderable text of every collectible set, for the text rules: its name
+ * and its unit, if any, no earlier than its own visible_after_mission (its area, if set, shows no
  * later, which parseCurated checks). Source titles and evidence are never
  * rendered.
  */
 export function collectibleTexts(sets: CollectibleSet[]): CollectibleText[] {
-  return sets.map((s) => ({
-    where: `set ${s.id}`,
-    text: s.name,
-    visibleAfter: s.visible_after_mission,
-  }));
+  return sets.flatMap((s) =>
+    [s.name, ...(s.unit === undefined ? [] : [s.unit])].map((text) => ({
+      where: `set ${s.id}`,
+      text,
+      visibleAfter: s.visible_after_mission,
+    })),
+  );
 }
 
 /** One piece of collectible spot text the app can render, and the mission it can first show at. */

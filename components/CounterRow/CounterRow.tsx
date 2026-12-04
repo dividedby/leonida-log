@@ -39,7 +39,8 @@ export function targetsLine(
  *
  * A complete set (ADR 0023) counts its ticked spots: the stepper gives way to
  * a read-only "N of M found" with the same bar and ticks. A set counted in
- * sections says "N of M sets" instead, complete or not, in the labels too. A set with a page
+ * sections, or one that names its unit, says "N of M sets" (or its unit) instead,
+ * complete or not, in the labels too. A set with a page
  * (`href`) links its name there, with a chevron.
  *
  * On the set's own page `showName` is false: the hero already has the name and
@@ -66,7 +67,7 @@ export function CounterRow({
   action: (formData: FormData) => void | Promise<void>;
 }) {
   const targets = targetsLine({ total, completionTarget, trophy });
-  // "5 of 18 sets" for a set counted in sections, else "5 of 18".
+  // "5 of 18 sets" (or "5 of 18 meditations") for a set with a unit, else "5 of 18".
   const count = `${found} of ${total}${unit ? ` ${unit}` : ""}`;
   const step = (
     label: string,

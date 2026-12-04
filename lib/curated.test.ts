@@ -2739,7 +2739,13 @@ describe("parseCurated", () => {
     // addSections: sec1 (counts sections, total 3) lists five spots in the
     // three sections "Harbour Quay Zone", "Foghorn Reach" and "Zephyr Hollow
     // Annex"; item a relates to sec1 and sp3, optional o1 to sp1, s2 and sp3.
-    type RawSet = { id: string; total: number; spots: Obj[]; counts?: string };
+    type RawSet = {
+      id: string;
+      total: number;
+      spots: Obj[];
+      counts?: string;
+      unit?: string;
+    };
     const setOf = (raw: FixtureRaw, id: string) =>
       raw.collectibles.sets.find((s) => s.id === id) as unknown as RawSet;
     // Renames a whole section, so the set keeps its three.
@@ -2807,6 +2813,18 @@ describe("parseCurated", () => {
       expect(() => parseCurated(raw)).not.toThrow();
     });
 
+    it("keeps a set's unit on the parsed data, and none where it names none", () => {
+      const raw = addSections(fixtureRaw());
+      setOf(raw, "sp1").unit = "meditation spots";
+      const data = parseCurated(raw);
+      expect(data.collectibles.find((s) => s.id === "sp1")?.unit).toBe(
+        "meditation spots",
+      );
+      expect(data.collectibles.find((s) => s.id === "sec1")).not.toHaveProperty(
+        "unit",
+      );
+    });
+
     it("accepts a section of exactly 6 words", () => {
       const raw = addSections(fixtureRaw());
       renameSection(raw, "Harbour Quay Zone", "one two three four five six");
@@ -2863,6 +2881,16 @@ describe("parseCurated", () => {
         edit: (r) => (setOf(r, "sec1").counts = "areas"),
         error: "collectibles.yaml: sets.9.counts",
       },
+      ...[
+        ["an empty unit", ""],
+        ["a capitalised unit", "Meditations"],
+        ["a three-word unit", "quiet little moments"],
+        ["a unit with a digit", "18 spots"],
+      ].map(([name, unit]) => ({
+        name,
+        edit: (r: FixtureRaw) => (setOf(r, "sec1").unit = unit),
+        error: "collectibles.yaml: sets.9.unit",
+      })),
       {
         name: "an item related to an unknown set",
         edit: (r) => (itemA(r).collections = ["sec1", "nowhere"]),

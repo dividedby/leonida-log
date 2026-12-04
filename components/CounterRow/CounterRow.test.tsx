@@ -240,6 +240,21 @@ describe("CounterRow", () => {
       );
     });
 
+    it("says a set's own unit the same way", () => {
+      const done = render({
+        name: "Meditation spots",
+        found: 3,
+        total: 18,
+        unit: "meditations",
+        complete: true,
+      });
+      expect(done.text).toContain("3 of 18 meditations");
+      expect(done.text).not.toContain("found");
+      expect(
+        done.querySelector('[role="progressbar"]')?.getAttribute("aria-label"),
+      ).toBe("Meditation spots: 3 of 18 meditations");
+    });
+
     it("leaves a spots set as it was", () => {
       expect(render({ complete: true }).text).toContain("5 of 18 found");
       expect(render().text).toContain("5 of 18");
