@@ -59,11 +59,11 @@ sets:
       - id: cards-flamingos-02
         area: key-lento
         section: "Vice City Flamingos"
-        location: "#02 Jude Flores: placeholder."
+        location: "#02 Jude Flores: Key Lento, Bugners Getaways. Apartment 13's ground-floor patio, on the ground by a baseball bat."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
-          note: "Key Lento, the patio of apartment 13 at the Bugners Getaways complex on Sunset Dr: the VI Field Guide and PowerPyx (the patio of Apartment 13), IGN (a small ground-floor patio, the card on the ground) and Push Square (the complex on Sunset Dr, on the floor next to a baseball bat) agree. gta.wiki has Jude Flores pins in Key Lento that read as yellow-box loot (on top of a building, in a yellow box) or are unclear (the far end of a parking lot), and one under Port Gellhorn with no text; none is used. This is the Standard card (IGN). Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1). (2026-12-04)"
+          note: "Key Lento, the patio of apartment 13 at the Bugners Getaways complex on Sunset Dr: the VI Field Guide and PowerPyx (the patio of Apartment 13), IGN (a small ground-floor patio, the card on the ground) and Push Square (the complex on Sunset Dr, on the floor next to a baseball bat) agree. gta.wiki has Jude Flores pins in Key Lento that read as yellow-box loot (on top of a building, in a yellow box) or are unclear (the far end of a parking lot), and one under Port Gellhorn with no text; none is used. This is the Standard card (IGN). Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1). Line: it doesn't name Sunset Dr, because the Sunset main mission is gated later. (2026-12-04)"
         sources:
           - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-flamingos/
             title: "VI Field Guide: Vice City Flamingos cards"
@@ -80,7 +80,7 @@ sets:
       - id: cards-flamingos-08
         area: leonida-keys
         section: "Vice City Flamingos"
-        location: "#08 Angel Cienfuegos: placeholder."
+        location: "#08 Angel Cienfuegos: Abismo Key. Find the wooden beach deck; the card sits on a post of its back fence."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
@@ -101,11 +101,11 @@ sets:
       - id: cards-flamingos-22
         area: capri
         section: "Vice City Flamingos"
-        location: "#22 Ulysses Whitlock: placeholder."
+        location: "#22 Ulysses Whitlock: Capri. A small storage room hides beside Oscar's Seafood; look on its corkboard's side."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
-          note: "Capri, the small building between the Nola store and Oscar's Seafood: the VI Field Guide and PowerPyx (behind the two shops, in the small building between them) and IGN (a small storage room between them on Beacon Cir in central Capri, the card on the side of a corkboard); gta.wiki has a pin under Capri with no text. The Nola store in Capri (POI nola-capri) is gated Gear Up, later than this row, so the line must not name it. This is the Bronze card (VI Field Guide, PowerPyx, IGN). Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1). (2026-12-04)"
+          note: "Capri, the small building between the Nola store and Oscar's Seafood: the VI Field Guide and PowerPyx (behind the two shops, in the small building between them) and IGN (a small storage room between them on Beacon Cir in central Capri, the card on the side of a corkboard); gta.wiki has a pin under Capri with no text. The Nola store in Capri (POI nola-capri) is gated Gear Up, later than this row, so the line must not name it. This is the Bronze card (VI Field Guide, PowerPyx, IGN). Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1). Line (owner ruling 5, 2026-12-04): leaves out Beacon Cir. It doesn't name Nola, which is gated later in Capri (Gear Up). (2026-12-04)"
         sources:
           - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-flamingos/
             title: "VI Field Guide: Vice City Flamingos cards"
@@ -119,11 +119,11 @@ sets:
       - id: cards-flamingos-10
         area: watson-bay
         section: "Vice City Flamingos"
-        location: "#10 Elias Delgado: placeholder."
+        location: "#10 Elias Delgado: Watson Bay. Enter the garage standing apart from JD's Fabrication; look under the workbench, lower shelf."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
-          note: "Watson Bay, the detached garage beside the JD's Fabrication warehouse, the card on a workbench: the VI Field Guide and PowerPyx (a workbench in the garage next to the warehouse) and IGN (the lower shelf of a workbench in the detached garage, on Beaumont Ave); gta.wiki has a Watson Bay pin with no text. This is the Silver card (VI Field Guide, PowerPyx, IGN). Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1). (2026-12-04)"
+          note: "Watson Bay, the detached garage beside the JD's Fabrication warehouse, the card on a workbench: the VI Field Guide and PowerPyx (a workbench in the garage next to the warehouse) and IGN (the lower shelf of a workbench in the detached garage, on Beaumont Ave); gta.wiki has a Watson Bay pin with no text. This is the Silver card (VI Field Guide, PowerPyx, IGN). Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1). Line (owner ruling 5, 2026-12-04): leaves out Beaumont Ave; JD's Fabrication finds it. (2026-12-04)"
         sources:
           - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-flamingos/
             title: "VI Field Guide: Vice City Flamingos cards"
@@ -137,7 +137,7 @@ sets:
       - id: cards-flamingos-17
         area: watson-bay
         section: "Vice City Flamingos"
-        location: "#17 Julian Cruz: placeholder."
+        location: "#17 Julian Cruz: Sweetbay Rd, Watson Bay. Behind the shopping block, take scaffolding stairs up; top balcony, left side."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
@@ -158,7 +158,7 @@ sets:
       - id: cards-flamingos-21
         area: watson-bay
         section: "Vice City Flamingos"
-        location: "#21 Mateo Caballero: placeholder."
+        location: "#21 Mateo Caballero: the card sits in an eagle's nest atop Watson Bay's water tower; two ladders, long then short."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
@@ -179,11 +179,11 @@ sets:
       - id: cards-flamingos-20
         area: la-perle
         section: "Vice City Flamingos"
-        location: "#20 Mateo Caballero: placeholder."
+        location: "#20 Mateo Caballero: La Perle, NW 11th Pl. Zenon's Pawn Shop's neighbour to the north; check the bedroom windowsill."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
-          note: "La Perle, a bedroom of the house just north of Zenon's Pawn Shop: the VI Field Guide and PowerPyx (a bedroom in the house directly north of the pawn shop; PowerPyx places the shop at the Ammu-Nation) and IGN (the windowsill in the bedroom of a green and white house on NW 11th Pl); gta.wiki's pin under Vice City says in a bedroom, on the window. The VI Field Guide and PowerPyx do not say where in the bedroom, so the line follows IGN and gta.wiki for the windowsill. Zenon's Pawn Shop (POI) is gated Welcome to Vice City, the row's own gate. This is the Silver card (VI Field Guide, PowerPyx, IGN). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. (2026-12-04)"
+          note: "La Perle, a bedroom of the house just north of Zenon's Pawn Shop: the VI Field Guide and PowerPyx (a bedroom in the house directly north of the pawn shop; PowerPyx places the shop at the Ammu-Nation) and IGN (the windowsill in the bedroom of a green and white house on NW 11th Pl); gta.wiki's pin under Vice City says in a bedroom, on the window. The VI Field Guide and PowerPyx do not say where in the bedroom, so the line follows IGN and gta.wiki for the windowsill. Zenon's Pawn Shop (POI) is gated Welcome to Vice City, the row's own gate. This is the Silver card (VI Field Guide, PowerPyx, IGN). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. Line (owner ruling 5, 2026-12-04): leaves out the house's green and white colours; Zenon's Pawn Shop finds it. (2026-12-04)"
         sources:
           - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-flamingos/
             title: "VI Field Guide: Vice City Flamingos cards"
@@ -200,7 +200,7 @@ sets:
       - id: cards-flamingos-03
         area: little-cuba
         section: "Vice City Flamingos"
-        location: "#03 Charlie Spears: placeholder."
+        location: "#03 Charlie Spears: Little Cuba, Northbrook Dr. In the blue house's kitchen, the card is stuck to the fridge door."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -221,11 +221,11 @@ sets:
       - id: cards-flamingos-18
         area: little-cuba
         section: "Vice City Flamingos"
-        location: "#18 Julian Cruz: placeholder."
+        location: "#18 Julian Cruz: Little Cuba, Spire Theatre on Northbrook Dr. Down the long hallway, a small north office; corkboard corner."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
-          note: "Little Cuba, the Spire Theatre on Northbrook Dr: the office on the north side of the long hallway, the card pinned to a board (the corner of a corkboard, IGN). The VI Field Guide, PowerPyx and IGN agree. The VI Field Guide and PowerPyx place the theatre just south of Yasmani's shop, which IGN does not mention; Yasmani's strand opens after First Impressions in our data, later than this row, so the line must not name it. gta.wiki has no pin for this card. This is the Gold card (VI Field Guide, PowerPyx, IGN). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. (2026-12-04)"
+          note: "Little Cuba, the Spire Theatre on Northbrook Dr: the office on the north side of the long hallway, the card pinned to a board (the corner of a corkboard, IGN). The VI Field Guide, PowerPyx and IGN agree. The VI Field Guide and PowerPyx place the theatre just south of Yasmani's shop, which IGN does not mention; Yasmani's strand opens after First Impressions in our data, later than this row, so the line must not name it. gta.wiki has no pin for this card. This is the Gold card (VI Field Guide, PowerPyx, IGN). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. Line: it doesn't name Yasmani's shop, which is gated later (after First Impressions). (2026-12-04)"
         sources:
           - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-flamingos/
             title: "VI Field Guide: Vice City Flamingos cards"
@@ -239,11 +239,11 @@ sets:
       - id: cards-flamingos-15
         area: vice-city
         section: "Vice City Flamingos"
-        location: "#15 Harold Toye: placeholder."
+        location: "#15 Harold Toye: Peacock Bay. A folding chair stands by the garage marked Keep Clear; the card lies beneath it."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
-          note: "Peacock Bay, on the ground under a folding chair beside the garage that has Keep Clear painted on its side: the VI Field Guide and PowerPyx. IGN and gta.wiki (a pin under Vice City) put the chair behind the Open Door Immigration Services building on SW 8th St, which does not contradict the garage. Peacock Bay has no area of its own, so the row sits on Vice City. This is the Blue card (VI Field Guide, PowerPyx; Light Blue in IGN). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. (2026-12-04)"
+          note: "Peacock Bay, on the ground under a folding chair beside the garage that has Keep Clear painted on its side: the VI Field Guide and PowerPyx. IGN and gta.wiki (a pin under Vice City) put the chair behind the Open Door Immigration Services building on SW 8th St, which does not contradict the garage. Peacock Bay has no area of its own, so the row sits on Vice City. This is the Blue card (VI Field Guide, PowerPyx; Light Blue in IGN). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. Line (owner ruling 5, 2026-12-04): leaves out SW 8th St and the Open Door Immigration Services building (IGN, gta.wiki); the Keep Clear garage (VIFG, PowerPyx) finds it. (2026-12-04)"
         sources:
           - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-flamingos/
             title: "VI Field Guide: Vice City Flamingos cards"
@@ -260,7 +260,7 @@ sets:
       - id: cards-flamingos-23
         area: vice-city
         section: "Vice City Flamingos"
-        location: "#23 Ulysses Whitlock: placeholder."
+        location: "#23 Ulysses Whitlock: Tequesta, near the Grand Majestic Gym. Elevator to the helipad roof, spiral stairs up; under a chair."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -281,11 +281,11 @@ sets:
       - id: cards-flamingos-11
         area: vice-beach
         section: "Vice City Flamingos"
-        location: "#11 Elias Delgado: placeholder."
+        location: "#11 Elias Delgado: Vice Beach, Spirea Ln. Behind the yellow condo block, card lies on the ground at a couch."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
-          note: "Ocean Beach, behind a yellow condo building at the back of the complex, on the ground by a couch: the VI Field Guide and PowerPyx (under a couch in the back alley) and IGN and gta.wiki (next to a couch under an awning on the side of the building; IGN: Spirea Ln). Under or next to the couch differs between the guides. The guides call the district Ocean Beach; our area is Vice Beach, and Ocean Beach is also a main mission title gated later, so the line must not use the name. This is the Pink card (VI Field Guide, PowerPyx, IGN). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. (2026-12-04)"
+          note: "Ocean Beach, behind a yellow condo building at the back of the complex, on the ground by a couch: the VI Field Guide and PowerPyx (under a couch in the back alley) and IGN and gta.wiki (next to a couch under an awning on the side of the building; IGN: Spirea Ln). Under or next to the couch differs between the guides. The guides call the district Ocean Beach; our area is Vice Beach, and Ocean Beach is also a main mission title gated later, so the line must not use the name. This is the Pink card (VI Field Guide, PowerPyx, IGN). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. Line (owner ruling 5, 2026-12-04): leaves out the awning. It says Vice Beach, not Ocean Beach, which is a later main mission's title. (2026-12-04)"
         sources:
           - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-flamingos/
             title: "VI Field Guide: Vice City Flamingos cards"
@@ -302,11 +302,11 @@ sets:
       - id: cards-flamingos-04
         area: vice-dale-county
         section: "Vice City Flamingos"
-        location: "#04 Bill Norton: placeholder."
+        location: "#04 Bill Norton: over Southside's E-Z Kwik, a second-floor balcony ends in a brick arch; card rests on its ledge."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
-          note: "Southside, the E-Z Kwik: the second-floor balcony, the card on the ledge of the brick arch at its end. The VI Field Guide, PowerPyx, IGN (SW 3rd Ave) and gta.wiki (a pin under Vice City, the same words) agree. gta.wiki also has Bill Norton pins under Hamlet (no text) and Port Gellhorn (on a roof, in a yellow box) that read as loot; they are not used. Southside has no area of its own, so the row sits on Vice-Dale County, as Delights 10 and 16 do. This is the Standard card (IGN). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. (2026-12-04)"
+          note: "Southside, the E-Z Kwik: the second-floor balcony, the card on the ledge of the brick arch at its end. The VI Field Guide, PowerPyx, IGN (SW 3rd Ave) and gta.wiki (a pin under Vice City, the same words) agree. gta.wiki also has Bill Norton pins under Hamlet (no text) and Port Gellhorn (on a roof, in a yellow box) that read as loot; they are not used. Southside has no area of its own, so the row sits on Vice-Dale County, as Delights 10 and 16 do. This is the Standard card (IGN). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. Line (owner ruling 5, 2026-12-04): leaves out SW 3rd Ave; the E-Z Kwik in Southside finds it. (2026-12-04)"
         sources:
           - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-flamingos/
             title: "VI Field Guide: Vice City Flamingos cards"
@@ -323,11 +323,11 @@ sets:
       - id: cards-flamingos-06
         area: vice-dale-county
         section: "Vice City Flamingos"
-        location: "#06 Julian Hall: placeholder."
+        location: "#06 Julian Hall: Balsero, Omega Pkwy's RON station. Walk through to the back break room; look atop the microwave."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
-          note: "Balsero, a gas station's break room, the card on top of the microwave: the VI Field Guide, PowerPyx and IGN (the RON gas station on Omega Pkwy in western Balsero, the employee break room at the back). No source says the door needs breaking. gta.wiki has Julian Hall pins in Key Lento (two in yellow boxes, one in a garage described as a second spot) and one under Vice City (inside an office); they read as loot or other copies and are not used, since the three guides agree on this one. Balsero has no area of its own, so the row sits on Vice-Dale County, as Delights 10 does. This is the Standard card (IGN). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. (2026-12-04)"
+          note: "Balsero, a gas station's break room, the card on top of the microwave: the VI Field Guide, PowerPyx and IGN (the RON gas station on Omega Pkwy in western Balsero, the employee break room at the back). No source says the door needs breaking. gta.wiki has Julian Hall pins in Key Lento (two in yellow boxes, one in a garage described as a second spot) and one under Vice City (inside an office); they read as loot or other copies and are not used, since the three guides agree on this one. Balsero has no area of its own, so the row sits on Vice-Dale County, as Delights 10 does. This is the Standard card (IGN). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. Line (owner ruling 5, 2026-12-04): leaves out that it is western Balsero. (2026-12-04)"
         sources:
           - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-flamingos/
             title: "VI Field Guide: Vice City Flamingos cards"
@@ -341,11 +341,11 @@ sets:
       - id: cards-flamingos-24
         area: ambrosia
         section: "Vice City Flamingos"
-        location: "#24 Ulysses Whitlock: placeholder."
+        location: "#24 Ulysses Whitlock: Ambrosia. Climb the radio tower by the baseball field all the way up."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
-          note: "Ambrosia, the top of the radio tower that looks over the baseball field: the VI Field Guide and PowerPyx (the tower overlooking the field), IGN (a small fenced-in area near the Crystal Baseball Field in western Ambrosia) and gta.wiki (a pin under Ambrosia, the top of the radio tower). The VI Field Guide counts it among its climbs. No tool is needed, only the climb. This is the Gold card (VI Field Guide, PowerPyx, IGN). Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide files Kelly County under Chapter 2 but no source ties the card to a mission, as with the reading material's Port Gellhorn and Ambrosia rows). (2026-12-04)"
+          note: "Ambrosia, the top of the radio tower that looks over the baseball field: the VI Field Guide and PowerPyx (the tower overlooking the field), IGN (a small fenced-in area near the Crystal Baseball Field in western Ambrosia) and gta.wiki (a pin under Ambrosia, the top of the radio tower). The VI Field Guide counts it among its climbs. No tool is needed, only the climb. This is the Gold card (VI Field Guide, PowerPyx, IGN). Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide files Kelly County under Chapter 2 but no source ties the card to a mission, as with the reading material's Port Gellhorn and Ambrosia rows). Line (owner ruling 5, 2026-12-04): leaves out that it is western Ambrosia. (2026-12-04)"
         sources:
           - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-flamingos/
             title: "VI Field Guide: Vice City Flamingos cards"
@@ -362,7 +362,7 @@ sets:
       - id: cards-flamingos-01
         area: port-gellhorn
         section: "Vice City Flamingos"
-        location: "#01 Sammy Woodsworth: placeholder."
+        location: "#01 Sammy Woodsworth: Glenwood Ave, Port Gellhorn. Break into the lone garage beside a white house; cabinet, left side."
         visible_after_mission: first-impressions
         evidence:
           basis: safe-bound
@@ -386,11 +386,11 @@ sets:
       - id: cards-flamingos-16
         area: port-gellhorn
         section: "Vice City Flamingos"
-        location: "#16 Julian Cruz: placeholder."
+        location: "#16 Julian Cruz: Port Gellhorn, by Gellhorn Ave. Break into the trailer painted red and white; bookshelf, top shelf."
         visible_after_mission: first-impressions
         evidence:
           basis: safe-bound
-          note: "Port Gellhorn, the red and white mobile home near Gellhorn Ave (IGN; Push Square: opposite the La Cascara hotel), the card on a bookshelf inside: the VI Field Guide, PowerPyx, IGN (the top shelf) and Push Square (the shelf to the right of the entrance); gta.wiki has a pin under Port Gellhorn with no text. The mobile home has to be broken into: the VI Field Guide and PowerPyx agree; IGN and Push Square do not mention it. This is the Bronze card (VI Field Guide, PowerPyx, IGN). Gate: First Impressions, a safe bound: breaking in is the way in (VI Field Guide, PowerPyx), the Snap Gun, a lockpicking tool, comes from Yasmani's Jewelry Jobs (gta.wiki), a strand that opens after First Impressions in our data, and no source names the tool for this door, so First Impressions is the latest plausible reading even though the VI Field Guide files Kelly County under Chapter 2 (safe bound, as Corkers 10 and 16). (2026-12-04)"
+          note: "Port Gellhorn, the red and white mobile home near Gellhorn Ave (IGN; Push Square: opposite the La Cascara hotel), the card on a bookshelf inside: the VI Field Guide, PowerPyx, IGN (the top shelf) and Push Square (the shelf to the right of the entrance); gta.wiki has a pin under Port Gellhorn with no text. The mobile home has to be broken into: the VI Field Guide and PowerPyx agree; IGN and Push Square do not mention it. This is the Bronze card (VI Field Guide, PowerPyx, IGN). Gate: First Impressions, a safe bound: breaking in is the way in (VI Field Guide, PowerPyx), the Snap Gun, a lockpicking tool, comes from Yasmani's Jewelry Jobs (gta.wiki), a strand that opens after First Impressions in our data, and no source names the tool for this door, so First Impressions is the latest plausible reading even though the VI Field Guide files Kelly County under Chapter 2 (safe bound, as Corkers 10 and 16). Line (owner ruling 5, 2026-12-04): leaves out that it is western Port Gellhorn. (2026-12-04)"
         sources:
           - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-flamingos/
             title: "VI Field Guide: Vice City Flamingos cards"
@@ -407,11 +407,11 @@ sets:
       - id: cards-flamingos-12
         area: emerald-springs
         section: "Vice City Flamingos"
-        location: "#12 Elias Delgado: placeholder."
+        location: "#12 Elias Delgado: Emerald Springs. A bridge leads to a hut out over the river; card on its railing."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
-          note: "Emerald Springs, a small hut standing over the river, the card on its railing: the VI Field Guide and PowerPyx (the railing of the small hut over the river) and IGN (the top of the railing of a small hut at the end of a bridge over the Emerald River). gta.wiki has an Elias Delgado pin with no colour that says on the bench, which is not used. This is the Blue card (VI Field Guide, PowerPyx; Light Blue in IGN). Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide files Kelly County under Chapter 2 but no source ties the card to a mission, as with the reading material's Port Gellhorn and Ambrosia rows). (2026-12-04)"
+          note: "Emerald Springs, a small hut standing over the river, the card on its railing: the VI Field Guide and PowerPyx (the railing of the small hut over the river) and IGN (the top of the railing of a small hut at the end of a bridge over the Emerald River). gta.wiki has an Elias Delgado pin with no colour that says on the bench, which is not used. This is the Blue card (VI Field Guide, PowerPyx; Light Blue in IGN). Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide files Kelly County under Chapter 2 but no source ties the card to a mission, as with the reading material's Port Gellhorn and Ambrosia rows). Line (owner ruling 5, 2026-12-04): leaves out the Emerald River's name. (2026-12-04)"
         sources:
           - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-flamingos/
             title: "VI Field Guide: Vice City Flamingos cards"
@@ -425,7 +425,7 @@ sets:
       - id: cards-flamingos-09
         area: kelly-county
         section: "Vice City Flamingos"
-        location: "#09 Angel Cienfuegos: placeholder."
+        location: "#09 Angel Cienfuegos: Buckskin Swamp, Omega Pkwy's Xero station. Break in, then the back staff room; card atop the microwave."
         visible_after_mission: first-impressions
         evidence:
           basis: safe-bound
@@ -446,11 +446,11 @@ sets:
       - id: cards-flamingos-19
         area: kelly-county
         section: "Vice City Flamingos"
-        location: "#19 Mateo Caballero: placeholder."
+        location: "#19 Mateo Caballero: Frogswater batting cages. Cage number 2, in the corner."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
-          note: "Frogswater, batting cage 2 beside the Dino Golf course (IGN: in the corner of the cage, at the edge of the Dino Golf Challenge course): the VI Field Guide, PowerPyx and IGN agree. gta.wiki has a Bronze Mateo Caballero pin filed under Ambrosia (right next to the baseball bat), one pin against three guides, so Frogswater stands. The Dino Golf Challenge (POI) is gated Ambulance Chaser, later than this row, so the line must not name it. Frogswater has no area of its own, so the row sits on Kelly County, as Corkers 22 does. This is the Bronze card (VI Field Guide, PowerPyx, IGN). Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide files Kelly County under Chapter 2 but no source ties the card to a mission, as with the reading material's Port Gellhorn and Ambrosia rows). (2026-12-04)"
+          note: "Frogswater, batting cage 2 beside the Dino Golf course (IGN: in the corner of the cage, at the edge of the Dino Golf Challenge course): the VI Field Guide, PowerPyx and IGN agree. gta.wiki has a Bronze Mateo Caballero pin filed under Ambrosia (right next to the baseball bat), one pin against three guides, so Frogswater stands. The Dino Golf Challenge (POI) is gated Ambulance Chaser, later than this row, so the line must not name it. Frogswater has no area of its own, so the row sits on Kelly County, as Corkers 22 does. This is the Bronze card (VI Field Guide, PowerPyx, IGN). Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide files Kelly County under Chapter 2 but no source ties the card to a mission, as with the reading material's Port Gellhorn and Ambrosia rows). Line: it doesn't name the Dino Golf course, which is gated later (Ambulance Chaser). (2026-12-04)"
         sources:
           - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-flamingos/
             title: "VI Field Guide: Vice City Flamingos cards"
@@ -464,11 +464,11 @@ sets:
       - id: cards-flamingos-05
         area: belville
         section: "Vice City Flamingos"
-        location: "#05 Thunder Lee: placeholder."
+        location: "#05 Thunder Lee: Belville, on Grace Ave. Check the baseball field dugout; the card waits on its bench."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
-          note: "Belville, the baseball field's dugout, the card on the edge of the bench: the VI Field Guide, PowerPyx, IGN (the corner of Grace Ave and Harmony Dr in southern Belville) and gta.wiki (a pin, the same words). This is the Standard card (IGN). Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Leonard County under Chapter 3, but no source ties the card to a mission, and the reading material's and POIs' Leonard and Lummox rows use this gate. (2026-12-04)"
+          note: "Belville, the baseball field's dugout, the card on the edge of the bench: the VI Field Guide, PowerPyx, IGN (the corner of Grace Ave and Harmony Dr in southern Belville) and gta.wiki (a pin, the same words). This is the Standard card (IGN). Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Leonard County under Chapter 3, but no source ties the card to a mission, and the reading material's and POIs' Leonard and Lummox rows use this gate. Line (owner ruling 5, 2026-12-04): leaves out the Harmony Dr corner, that it is southern Belville, and the bench's edge. (2026-12-04)"
         sources:
           - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-flamingos/
             title: "VI Field Guide: Vice City Flamingos cards"
@@ -485,11 +485,11 @@ sets:
       - id: cards-flamingos-07
         area: belville
         section: "Vice City Flamingos"
-        location: "#07 Angel Cienfuegos: placeholder."
+        location: "#07 Angel Cienfuegos: Grace Ave, Belville. White house, green flag out front; card atop its garage file cabinet."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
-          note: "Belville, the garage of the house with a green Cellerica flag out front, the card on a cabinet: the VI Field Guide and PowerPyx (a cabinet in the garage), IGN (a small file cabinet in the garage of a white house on Grace Ave in central Belville) and gta.wiki (an Angel Cienfuegos pin with no colour: inside the garage, the house has no interior, on the edge of a white desk next to a black filing cabinet). The three guides say cabinet and gta.wiki adds a desk beside a cabinet, so the line says cabinet. The Cellerica strand (Andy) opens after Car Service, later than this row, so the line must not name Cellerica. This is the Silver card (VI Field Guide, PowerPyx, IGN). Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Leonard County under Chapter 3, but no source ties the card to a mission, and the reading material's and POIs' Leonard and Lummox rows use this gate. (2026-12-04)"
+          note: "Belville, the garage of the house with a green Cellerica flag out front, the card on a cabinet: the VI Field Guide and PowerPyx (a cabinet in the garage), IGN (a small file cabinet in the garage of a white house on Grace Ave in central Belville) and gta.wiki (an Angel Cienfuegos pin with no colour: inside the garage, the house has no interior, on the edge of a white desk next to a black filing cabinet). The three guides say cabinet and gta.wiki adds a desk beside a cabinet, so the line says cabinet. The Cellerica strand (Andy) opens after Car Service, later than this row, so the line must not name Cellerica. This is the Silver card (VI Field Guide, PowerPyx, IGN). Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Leonard County under Chapter 3, but no source ties the card to a mission, and the reading material's and POIs' Leonard and Lummox rows use this gate. Line (owner ruling 5, 2026-12-04): leaves out that the file cabinet is small. It calls the flag green rather than naming its Cellerica brand, which is gated later (after Car Service). (2026-12-04)"
         sources:
           - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-flamingos/
             title: "VI Field Guide: Vice City Flamingos cards"
@@ -506,11 +506,11 @@ sets:
       - id: cards-flamingos-14
         area: leonard-county
         section: "Vice City Flamingos"
-        location: "#14 Harold Toye: placeholder."
+        location: "#14 Harold Toye: Flamingo Pkwy, Leonard County. Garage beside the large pink house; shelf on the back wall."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
-          note: "A small detached garage beside the pink house, the card on a shelf: the VI Field Guide and PowerPyx (Vinewood Beach, on the south of the island) and IGN (the large pink mansion on Flamingo Pkwy in southeastern Waning Sands; the shelf against the back wall); gta.wiki's pin says only the pink flamingo garage. The guides name different places for it (Vinewood Beach, Waning Sands), but both are in Leonard County, so the area and gate do not change; the line follows the pink house and the garage shelf and leaves out the place name. Neither Vinewood Beach nor Waning Sands has an area of its own, so the row sits on Leonard County, as the Pounders' Waning Sands rows do. This is the Pink card (VI Field Guide, PowerPyx, IGN). Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Leonard County under Chapter 3, but no source ties the card to a mission, and the reading material's and POIs' Leonard and Lummox rows use this gate. (2026-12-04)"
+          note: "A small detached garage beside the pink house, the card on a shelf: the VI Field Guide and PowerPyx (Vinewood Beach, on the south of the island) and IGN (the large pink mansion on Flamingo Pkwy in southeastern Waning Sands; the shelf against the back wall); gta.wiki's pin says only the pink flamingo garage. The guides name different places for it (Vinewood Beach, Waning Sands), but both are in Leonard County, so the area and gate do not change; the line follows the pink house and the garage shelf and leaves out the place name. Neither Vinewood Beach nor Waning Sands has an area of its own, so the row sits on Leonard County, as the Pounders' Waning Sands rows do. This is the Pink card (VI Field Guide, PowerPyx, IGN). Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Leonard County under Chapter 3, but no source ties the card to a mission, and the reading material's and POIs' Leonard and Lummox rows use this gate. Line: it names Flamingo Pkwy (IGN) and no place, since the sources split between Vinewood Beach and Waning Sands. (2026-12-04)"
         sources:
           - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-flamingos/
             title: "VI Field Guide: Vice City Flamingos cards"
@@ -527,7 +527,7 @@ sets:
       - id: cards-flamingos-13
         area: grayson
         section: "Vice City Flamingos"
-        location: "#13 Harold Toye: placeholder."
+        location: "#13 Harold Toye: Grayson, off SR-45. Wooden house flying a US flag over a rocking chair; card on the ground."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
