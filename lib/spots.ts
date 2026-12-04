@@ -36,6 +36,24 @@ export function setHref(set: Pick<CollectibleSet, "id">): string {
 }
 
 /**
+ * A spot's area rolled up to region level: a district gives its parent
+ * region, a region or county itself. Undefined, like `areaTag`, when the area
+ * (or the parent) is unknown or not yet visible.
+ */
+export function regionTag(
+  data: CuratedData,
+  current: string,
+  slug: string,
+): AreaTag | undefined {
+  const area = data.areas.find((a) => a.slug === slug);
+  return areaTag(
+    data,
+    current,
+    area?.kind === "district" && area.parent !== undefined ? area.parent : slug,
+  );
+}
+
+/**
  * A visible spot's row. The area tag is left off when the spot's area is
  * `hideTagFor` (a sheet needs no tag for its own area) and, where the view
  * groups by area, never needed: pass `true`.

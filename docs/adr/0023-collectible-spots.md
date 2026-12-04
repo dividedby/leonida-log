@@ -78,7 +78,7 @@ The owner checked the underwater pilot on an iPhone and approved the code with t
 
 - A spot may carry an optional `section`: a short label (non-empty, at most 6 words) naming the set page heading the spot sits under ("Key Lento", "Mile Zero Air Station", "Set 1: Nuestra Señora de La Noche"). Within one set, either every spot has a `section` or none does: a mixed set is a validation error.
 - **Text rules:** `section` is renderable text, yielded by `spotTexts` at the spot's own `visible_after_mission`, so every spot text rule covers it (mission, chapter, area, item-title, hidden trophy and POI, source-name and doubt wording). A heading shows from its first visible spot, and every spot carrying the label is read at its own gate, so the earliest one holds the label to the strictest. It is not in the near-copy check. **Search** matches a spot on its `section` as well as its `location` and set name.
-- **Set page grouping:** when a set's spots carry a `section`, the page groups by section, each SpotRow showing its area as the muted inline tag (the heading is not an area); otherwise it groups by area as before, with no tag. A heading appears only while it has a visible spot, so a hidden spot's section label never renders; the leak tests use a distinctive label and check every mission.
+- **Set page grouping:** when a set's spots carry a `section`, the page groups by section, each SpotRow showing its area as the muted inline tag where the section's rows differ (the heading is not an area; see Unit and tags); otherwise it groups by area as before, with no tag. A heading appears only while it has a visible spot, so a hidden spot's section label never renders; the leak tests use a distinctive label and check every mission.
 - **Group order:** headings come in the order each one's first spot is listed in the set's `spots[]`, for sections and areas alike. Data authors order the spots along the island chain, or by set number. This replaces `areas.yaml` order, which put one-spot counties first.
 - A section heading's done/total counts its visible spots, as an area heading's does.
 
@@ -90,7 +90,7 @@ The owner checked the underwater pilot on an iPhone and approved the code with t
 
 ### Set page header
 
-- The set page's counter no longer repeats the set name and "N of M found" under the hero: the hero title is the name and its subtitle has the count. A complete set shows only the bar (with its target ticks and targets line); a partial set shows the stepper and bar without the name line. The Collections screen's CounterRow is unchanged.
+- The set page's counter no longer repeats the set name and "N of M found" under the hero: the hero title is the name and its subtitle has the count. A complete set shows only the bar (with its target ticks and targets line); a partial set shows the stepper and bar without the name line. The Collections screen's CounterRow is unchanged, except for the unit a set counted in sections says (see Unit and tags).
 
 ### Related collections
 
@@ -100,6 +100,11 @@ The owner checked the underwater pilot on an iPhone and approved the code with t
 ### A wreck in two sets
 
 - Six underwater discoveries are also Kenton treasure wrecks. Each set lists its own spot for the wreck, with its own id, so it is two spots with two ticks: each set ticks its own, and ticking one does not tick the other. This settles the plan's open question; a spot listed by two sets would need a schema change.
+
+### Unit and tags, after the re-check
+
+- **Unit (owner ruling, 2026-12-03, iPhone re-check):** every count of a set with `counts: sections` says its unit. The set page hero reads "N of M sets" (not "N of M found"), the Collections screen's CounterRow reads "N of M sets" where it showed "found of total", and the accessible labels that state the count follow ("Kenton sets, 0 of 7 sets"). Sets counted in spots are unchanged ("N of M found" / "N of M"). The section headings keep their done/total of spots, and the hero shows no treasure total, which would count hidden spots.
+- **One area-tag rule within a section (owner ruling, same day):** on a sectioned set page a row's tag is its area rolled up to region (a district shows its parent region; a region or county shows itself), not its finest area, so a section no longer mixes "Key Lento" with "Leonida Keys". If every visible row of a section rolls up to the same area, the section shows no tags at all, since its heading already says where. Otherwise each row shows its rolled-up tag. Only visible rows decide, so a tag, or the lack of one, can't hint at a hidden spot. Set pages grouped by area still show no tags; area sheets and search keep the finest area tag.
 
 ### Evidence ruling
 
