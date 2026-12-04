@@ -41,7 +41,7 @@ sets:
     visible_after_mission: gone-fishing
     evidence:
       basis: two-sources
-      note: 'The game counts sets (18 sets, 480 cards; 15 sets are the game''s 100% and any 3 earn Don''t Touch My Deck; gta.wiki, VI Field Guide, KeenGamer), so the spots are grouped by set and the set counts in sections (owner ruling 2026-12-03, option A, by set): each card''s section is its set''s name, rows within a set run along the map by place, and people browse by place on the Map''s area sheets. Sets land whole, one or two per PR, because a sections-counted set is complete once all 18 sections exist; until then the set keeps its hand counter, and a data test holds each listed section to exactly its set''s card count. Listed so far: Los Santos Corkers (24), Los Santos Panic (24), Los Santos Pounders (24) and Backyard Wrestling (12). Spot ids are cards-<stem>-NN with NN the card''s in-game number (Progress, Collections, Collectible Cards; VI Field Guide and PowerPyx agree); the stems still to come are flamingos, narcos, manatees, futbol, swingers, penetrators, wrath, antm, delights, jack-of-hearts, nine1nine, ratface, right-wing and ed-comics. A card with two copies counts once, so its row names the permanent copy. gta.wiki says the sets unlock after Gone Fishing; VI Field Guide says from Chapter 1 with no mission named. "From the start" is read as the first free-roam mission. Sold cards stay counted. Of the Starlet Motel''s cards in Chapter 2 only Vicki (Delights 1) is missable (VI Field Guide and PowerPyx say the motel is the only copy; IGN lists a Southside rooftop one); Victor Maravilla (Corkers 2) and Bryson Powers (Narcos 1) are second copies with permanent ones elsewhere (VI Field Guide, PowerPyx, gta.wiki).'
+      note: 'The game counts sets (18 sets, 480 cards; 15 sets are the game''s 100% and any 3 earn Don''t Touch My Deck; gta.wiki, VI Field Guide, KeenGamer), so the spots are grouped by set and the set counts in sections (owner ruling 2026-12-03, option A, by set): each card''s section is its set''s name, rows within a set run along the map by place, and people browse by place on the Map''s area sheets. Sets land whole, one or two per PR, because a sections-counted set is complete once all 18 sections exist; until then the set keeps its hand counter, and a data test holds each listed section to exactly its set''s card count. Listed so far: Los Santos Corkers (24), Los Santos Panic (24), Los Santos Pounders (24), Backyard Wrestling (12) and Delights Dancers (18). Spot ids are cards-<stem>-NN with NN the card''s in-game number (Progress, Collections, Collectible Cards; VI Field Guide and PowerPyx agree); the stems still to come are flamingos, narcos, manatees, futbol, swingers, penetrators, wrath, antm, jack-of-hearts, nine1nine, ratface, right-wing and ed-comics. A card with two copies counts once, so its row names the permanent copy. gta.wiki says the sets unlock after Gone Fishing; VI Field Guide says from Chapter 1 with no mission named. "From the start" is read as the first free-roam mission. Sold cards stay counted. Of the Starlet Motel''s cards in Chapter 2 only Vicki (Delights 1) is missable (VI Field Guide and PowerPyx say the motel is the only copy; IGN lists a Southside rooftop one); Victor Maravilla (Corkers 2) and Bryson Powers (Narcos 1) are second copies with permanent ones elsewhere (VI Field Guide, PowerPyx, gta.wiki).'
     sources:
       - url: https://gta.wiki/w/Collectible_Card_Sets
         title: "gta.wiki: Collectible Card Sets"
@@ -1757,6 +1757,393 @@ sets:
           - url: https://gta.wiki/w/Collectible_Card_Sets
             title: "gta.wiki: Collectible Card Sets"
             accessed: 2026-12-03
+      - id: cards-delights-04
+        area: key-lento
+        section: "Delights Dancers"
+        location: "#04 Thelma: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Key Lento, the control room at the top of the tall tower (the Badger R&D Tower), on a table by a small TV showing No Signal: the VI Field Guide, PowerPyx, IGN and Push Square agree; gta.wiki's pin names the tower and the TV. The VI Field Guide and Push Square place the tower northeast of Donnie's trailer, IGN beside the Badger warehouse; IGN says desk where the others say table. The way up is a climb, no mission or tool. Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1). The owner collected a Delights card here in Chapter 1 (2026-12-04), which fits the gate. The Badger R&D Tower POI is gated Gear Up, later than this row, so the line must not name it. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/delights-dancers/
+            title: "VI Field Guide: Delights Dancers cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-delights-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Delights Dancers card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Delights_Dancers_Card_Locations
+            title: "IGN: all Delights Dancers card locations"
+            accessed: 2026-12-04
+          - url: https://www.pushsquare.com/guides/gta-6-delights-dancers-card-locations
+            title: "Push Square: Delights Dancers card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-04
+      - id: cards-delights-18
+        area: watson-bay
+        section: "Delights Dancers"
+        location: "#18 Chip: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Watson Bay, a house in the north of the bay: up the stairs, left into the bathroom, the card on the toilet seat. The VI Field Guide, PowerPyx, IGN and Push Square agree on the house and the toilet; the VI Field Guide puts it on the west side at the north end, IGN on the northern island by the river off Kingston Rd, Push Square gives a brown and green house, and PowerPyx and the VI Field Guide give the stairs and the left turn. Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1). (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/delights-dancers/
+            title: "VI Field Guide: Delights Dancers cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-delights-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Delights Dancers card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Delights_Dancers_Card_Locations
+            title: "IGN: all Delights Dancers card locations"
+            accessed: 2026-12-04
+          - url: https://www.pushsquare.com/guides/gta-6-delights-dancers-card-locations
+            title: "Push Square: Delights Dancers card locations"
+            accessed: 2026-12-04
+      - id: cards-delights-12
+        area: la-perle
+        section: "Delights Dancers"
+        location: "#12 Daisy: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "La Perle, the Xero gas station: through the shop to the staff area at the back, the room with a microwave on the fridge, the card pinned to a cork board. The VI Field Guide, PowerPyx, IGN and Push Square agree on the staff area and the board. The VI Field Guide and PowerPyx put the board on the right-hand wall of the fridge room; Push Square puts it at the end of the corridor after an immediate right, and IGN says only the kitchenette at the back; the line follows the two guides. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/delights-dancers/
+            title: "VI Field Guide: Delights Dancers cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-delights-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Delights Dancers card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Delights_Dancers_Card_Locations
+            title: "IGN: all Delights Dancers card locations"
+            accessed: 2026-12-04
+          - url: https://www.pushsquare.com/guides/gta-6-delights-dancers-card-locations
+            title: "Push Square: Delights Dancers card locations"
+            accessed: 2026-12-04
+      - id: cards-delights-13
+        area: la-perle
+        section: "Delights Dancers"
+        location: "#13 Lucky: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "La Perle, the mobile home with a blue gazebo out front on the corner of Caldonia Blvd and NW 9th Ave, in the bedroom on a dresser: the VI Field Guide, PowerPyx and IGN agree. Push Square spells the street Caledonia, calls it a wooden trailer, and has the bedroom on the left and the card on a chest of drawers by the bed. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/delights-dancers/
+            title: "VI Field Guide: Delights Dancers cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-delights-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Delights Dancers card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Delights_Dancers_Card_Locations
+            title: "IGN: all Delights Dancers card locations"
+            accessed: 2026-12-04
+          - url: https://www.pushsquare.com/guides/gta-6-delights-dancers-card-locations
+            title: "Push Square: Delights Dancers card locations"
+            accessed: 2026-12-04
+      - id: cards-delights-08
+        area: salton
+        section: "Delights Dancers"
+        location: "#08 Tracy: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Salton, the Vice-Dale Water Dept building by the river east of the Hit 'n' Run race start: the ladder at the back climbs to the rooftop room, the card by a folding chair. The VI Field Guide, PowerPyx and Push Square agree (Push Square adds climbing the wall to an open door and the first room inside); IGN says the ground of the second-floor storage room, which the line does not follow. The VI Field Guide and Push Square say a story mission also goes through the building; the roof ladder needs no mission. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/delights-dancers/
+            title: "VI Field Guide: Delights Dancers cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-delights-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Delights Dancers card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Delights_Dancers_Card_Locations
+            title: "IGN: all Delights Dancers card locations"
+            accessed: 2026-12-04
+          - url: https://www.pushsquare.com/guides/gta-6-delights-dancers-card-locations
+            title: "Push Square: Delights Dancers card locations"
+            accessed: 2026-12-04
+      - id: cards-delights-14
+        area: salton
+        section: "Delights Dancers"
+        location: "#14 Cyrus: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Salton, the Park Apartments on the airport's east side: top floor, second-last apartment, the card stuck to the kitchen fridge. The VI Field Guide, PowerPyx and IGN agree. Push Square adds the eastern tower block's staircase and says the apartment door needs the Snap Gun; no other source mentions a break-in, so the line leaves it out (Push Square alone is corroboration only), and a break-in would move the gate to First Impressions. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/delights-dancers/
+            title: "VI Field Guide: Delights Dancers cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-delights-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Delights Dancers card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Delights_Dancers_Card_Locations
+            title: "IGN: all Delights Dancers card locations"
+            accessed: 2026-12-04
+          - url: https://www.pushsquare.com/guides/gta-6-delights-dancers-card-locations
+            title: "Push Square: Delights Dancers card locations"
+            accessed: 2026-12-04
+      - id: cards-delights-06
+        area: little-cuba
+        section: "Delights Dancers"
+        location: "#06 Kandi: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Little Cuba, the Farmacia Tu Salud pharmacy (corner of Northbrook Dr and NW 4th Ave): upstairs, the first apartment on the second floor, the card on the closed toilet lid in its bathroom. The VI Field Guide and PowerPyx say the closed lid; IGN says on top of the toilet and Push Square on the seat with the toilet on the left. Push Square alone says break in, so the line leaves it out and a break-in would move the gate to First Impressions. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/delights-dancers/
+            title: "VI Field Guide: Delights Dancers cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-delights-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Delights Dancers card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Delights_Dancers_Card_Locations
+            title: "IGN: all Delights Dancers card locations"
+            accessed: 2026-12-04
+          - url: https://www.pushsquare.com/guides/gta-6-delights-dancers-card-locations
+            title: "Push Square: Delights Dancers card locations"
+            accessed: 2026-12-04
+      - id: cards-delights-07
+        area: downtown-vice-city
+        section: "Delights Dancers"
+        location: "#07 Crystal: placeholder."
+        visible_after_mission: first-impressions
+        evidence:
+          basis: safe-bound
+          note: "Downtown, a stone balcony above an alley off East Royale St, the card under a chair at the far end: the VI Field Guide, PowerPyx and IGN agree on the balcony and chair. Route (VI Field Guide, PowerPyx): the alley door opens with the Snap Gun, first door on the right, the door on the left, up two flights of stairs, right through a door, then the door on the left onto the balcony (PowerPyx says that last door can also be forced). Push Square has a break-in, one flight up, the exit opposite the vending machines, and the card on the floor by a plastic chair; the line follows the two guides. Both say the Snap Gun comes from Yasmani's Jewelry Jobs. Gate: First Impressions, a safe bound: that strand opens after First Impressions in our data, as for Corkers 10 and 16 and reading material 13 and 14. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/delights-dancers/
+            title: "VI Field Guide: Delights Dancers cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-delights-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Delights Dancers card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Delights_Dancers_Card_Locations
+            title: "IGN: all Delights Dancers card locations"
+            accessed: 2026-12-04
+          - url: https://www.pushsquare.com/guides/gta-6-delights-dancers-card-locations
+            title: "Push Square: Delights Dancers card locations"
+            accessed: 2026-12-04
+      - id: cards-delights-17
+        area: vice-beach
+        section: "Delights Dancers"
+        location: "#17 Lance: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Vice Beach, the lifeguard cabin on the beach (the south coast, IGN and Push Square), on the desk beside a laptop: the VI Field Guide, PowerPyx, IGN and Push Square agree. The guides call the district Ocean Beach (VI Field Guide, PowerPyx); our area is Vice Beach, and Ocean Beach is also a main mission title gated later. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/delights-dancers/
+            title: "VI Field Guide: Delights Dancers cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-delights-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Delights Dancers card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Delights_Dancers_Card_Locations
+            title: "IGN: all Delights Dancers card locations"
+            accessed: 2026-12-04
+          - url: https://www.pushsquare.com/guides/gta-6-delights-dancers-card-locations
+            title: "Push Square: Delights Dancers card locations"
+            accessed: 2026-12-04
+      - id: cards-delights-02
+        area: hamlet
+        section: "Delights Dancers"
+        location: "#02 Nicole: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Hamlet, the middle block of the apartments on Formosa Ave in the centre of the district: the second apartment from the right-hand end, the card on a table beside the bed. The VI Field Guide, PowerPyx and IGN agree. Push Square puts the block west of Mariana's Cafeteria, upstairs, and says you break in (bedside table immediately left); no other source says break in or gives a floor, so the line leaves both out, and a break-in would move the gate to First Impressions. PowerPyx labels Hamlet as Mariana County; the VI Field Guide and our areas put it in Vice-Dale County. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/delights-dancers/
+            title: "VI Field Guide: Delights Dancers cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-delights-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Delights Dancers card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Delights_Dancers_Card_Locations
+            title: "IGN: all Delights Dancers card locations"
+            accessed: 2026-12-04
+          - url: https://www.pushsquare.com/guides/gta-6-delights-dancers-card-locations
+            title: "Push Square: Delights Dancers card locations"
+            accessed: 2026-12-04
+      - id: cards-delights-10
+        area: vice-dale-county
+        section: "Delights Dancers"
+        location: "#10 Perla: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Balsero, the rail yard in the north: climb the ladders of the big container crane that runs on rails over the tracks, the card on top of the electrical box by the control cabin at the top. The VI Field Guide, PowerPyx, IGN and Push Square agree (Push Square: the crane by SR-25, just north of Griffin Shooting Range). Balsero has no area of its own, so the row sits on Vice-Dale County (the VI Field Guide's county; PowerPyx says Leonard County, which no other source does). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/delights-dancers/
+            title: "VI Field Guide: Delights Dancers cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-delights-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Delights Dancers card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Delights_Dancers_Card_Locations
+            title: "IGN: all Delights Dancers card locations"
+            accessed: 2026-12-04
+          - url: https://www.pushsquare.com/guides/gta-6-delights-dancers-card-locations
+            title: "Push Square: Delights Dancers card locations"
+            accessed: 2026-12-04
+      - id: cards-delights-16
+        area: vice-dale-county
+        section: "Delights Dancers"
+        location: "#16 Mario: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Southside, the sewage works building on the edge of Southside and the airport district: round the back, the ladders to the roof, the card on the roof edge by a blue plastic chair. The VI Field Guide, PowerPyx, IGN and Push Square agree (IGN calls it the Vice-Dale County Water and Sewage building). Southside has no area of its own, so the row sits on Vice-Dale County. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/delights-dancers/
+            title: "VI Field Guide: Delights Dancers cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-delights-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Delights Dancers card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Delights_Dancers_Card_Locations
+            title: "IGN: all Delights Dancers card locations"
+            accessed: 2026-12-04
+          - url: https://www.pushsquare.com/guides/gta-6-delights-dancers-card-locations
+            title: "Push Square: Delights Dancers card locations"
+            accessed: 2026-12-04
+      - id: cards-delights-01
+        area: port-gellhorn
+        section: "Delights Dancers"
+        location: "#01 Vicki: placeholder."
+        visible_after_mission: ambulance-chaser
+        evidence:
+          basis: two-sources
+          note: "Port Gellhorn, the Starlet Motel's office: through the door on the right in reception, the card on the bathroom floor by the toilet. The VI Field Guide, PowerPyx, Push Square and gta.wiki agree, and the VI Field Guide, PowerPyx and gta.wiki say the motel can't be entered after Chapter 2, so the card is missable; this is the motel-cards item (data/curated/items/checking-out.yaml), whose gate, Ambulance Chaser, the row takes (it is not earlier than the set's own). Conflict: IGN and Push Square also list a Vicki on a Southside roof (IGN: the highest roof of the apartments at SW 10th Ave and SW 11th St, under a chair; Push Square: climb onto the roof by a table, card by a plastic chair), and gta.wiki has an unlabelled Vice City pin, which would make the card not missable; the row follows the motel copy and the item, as the VI Field Guide and PowerPyx say it is the only copy; the rooftop reports are unresolved. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/delights-dancers/
+            title: "VI Field Guide: Delights Dancers cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-delights-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Delights Dancers card set locations"
+            accessed: 2026-12-04
+          - url: https://www.pushsquare.com/guides/gta-6-delights-dancers-card-locations
+            title: "Push Square: Delights Dancers card locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Delights_Dancers_Card_Locations
+            title: "IGN: all Delights Dancers card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-04
+      - id: cards-delights-03
+        area: port-gellhorn
+        section: "Delights Dancers"
+        location: "#03 Harley: placeholder."
+        visible_after_mission: the-cartel-heist
+        evidence:
+          basis: safe-bound
+          note: "Port Gellhorn, inside the Delights club on the seat of a small booth along the east wall: the VI Field Guide, PowerPyx, IGN and Push Square agree (Push Square: beneath a Thirst Trap Thursdays poster; IGN: a seat against the wall, naming the club Delights Cabaret). Settled 2026-12-04: found only once the club reopens. The VI Field Guide and PowerPyx say it can also be taken in Chapter 2 and that the club opens again later if it is missed, so the later gate is the safe bound. Gate: The Cartel Heist, the last main mission of Chapter 3, with basis safe-bound. The club reopens in Chapter 3 (VI Field Guide, PowerPyx, Push Square) but no source names the mission that reopens it, so the latest plausible reading is the end of that chapter. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/delights-dancers/
+            title: "VI Field Guide: Delights Dancers cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-delights-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Delights Dancers card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Delights_Dancers_Card_Locations
+            title: "IGN: all Delights Dancers card locations"
+            accessed: 2026-12-04
+          - url: https://www.pushsquare.com/guides/gta-6-delights-dancers-card-locations
+            title: "Push Square: Delights Dancers card locations"
+            accessed: 2026-12-04
+      - id: cards-delights-15
+        area: port-gellhorn
+        section: "Delights Dancers"
+        location: "#15 Officer XXX: placeholder."
+        visible_after_mission: the-cartel-heist
+        evidence:
+          basis: safe-bound
+          note: "Port Gellhorn, inside the Delights club, in the toilet next to the bar, on the counter by the sinks: the VI Field Guide, PowerPyx, IGN (which calls the card Jason) and Push Square agree, and all but IGN say it only appears once the club reopens in Chapter 3 (PowerPyx ties the first access to the Chapter 2 mission at the club, then a return in Chapter 3). Settled 2026-12-04: found only after the club reopens. Gate: The Cartel Heist, the last main mission of Chapter 3, with basis safe-bound. The club reopens in Chapter 3 (VI Field Guide, PowerPyx, Push Square) but no source names the mission that reopens it, so the latest plausible reading is the end of that chapter. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/delights-dancers/
+            title: "VI Field Guide: Delights Dancers cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-delights-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Delights Dancers card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Delights_Dancers_Card_Locations
+            title: "IGN: all Delights Dancers card locations"
+            accessed: 2026-12-04
+          - url: https://www.pushsquare.com/guides/gta-6-delights-dancers-card-locations
+            title: "Push Square: Delights Dancers card locations"
+            accessed: 2026-12-04
+      - id: cards-delights-05
+        area: kelly-county
+        section: "Delights Dancers"
+        location: "#05 Amber: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "Yellow-box loot only (settled 2026-12-04): the row names no place. The VI Field Guide says card 5 has no fixed spot and comes only from yellow boxes, which give random loot; PowerPyx lists a yellow box on the north side of a building by the guard posts at the south edge of Draper Island in Kelly County, with an alternate yellow box on a rooftop in Vice Beach, so the row sits on Kelly County. Conflict: IGN and Push Square give a loose card at the Agricore Mining building in South Leonard County, by a chair beside the door, and gta.wiki has loot-style Amber pins (Vice City, a Key Lento mailbox); the row follows the VI Field Guide and PowerPyx, so it sits below the bar for a place and is best-guess. If the Agricore reading wins the area becomes Leonard County and the gate Welcome to Vice City. Gate: Gone Fishing, the set's own. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/delights-dancers/
+            title: "VI Field Guide: Delights Dancers cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-delights-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Delights Dancers card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Delights_Dancers_Card_Locations
+            title: "IGN: all Delights Dancers card locations"
+            accessed: 2026-12-04
+          - url: https://www.pushsquare.com/guides/gta-6-delights-dancers-card-locations
+            title: "Push Square: Delights Dancers card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-04
+      - id: cards-delights-09
+        area: lummox-county
+        section: "Delights Dancers"
+        location: "#09 Nevaeh: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Lummox County, Bonanza, inside the building half falling off a cliff: the VI Field Guide and PowerPyx (south of the town) agree on the building. IGN says a barn torn in half by a landslide in the hills above Bonanza, on a workbench, and Push Square a collapsed building on a hill in central Bonanza, on the desk to the right, so the place wording differs and the work surface is IGN and Push Square only (workbench or desk). Bonanza has no area of its own, so the row sits on Lummox County. Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Lummox County under Chapter 2, but no source ties the card to a mission, and the earlier card sets' Lummox rows use this gate. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/delights-dancers/
+            title: "VI Field Guide: Delights Dancers cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-delights-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Delights Dancers card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Delights_Dancers_Card_Locations
+            title: "IGN: all Delights Dancers card locations"
+            accessed: 2026-12-04
+          - url: https://www.pushsquare.com/guides/gta-6-delights-dancers-card-locations
+            title: "Push Square: Delights Dancers card locations"
+            accessed: 2026-12-04
+      - id: cards-delights-11
+        area: mount-kalaga
+        section: "Delights Dancers"
+        location: "#11 Cleo: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Mount Kalaga National Park, the small white building in front of the Kalaga Reservoir, by the dam: inside, the card on a large battery in the far right-hand corner (VI Field Guide, PowerPyx). IGN puts it on a large battery on the back wall of a supply closet at the south end of the reservoir; Push Square a small storage unit south of the reservoir, the card on a small yellow object at the back. The building and the battery agree; corner or back wall differs, and the line follows the two guides. Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Lummox County under Chapter 2, but no source ties the card to a mission, and the earlier card sets' Lummox rows use this gate. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/delights-dancers/
+            title: "VI Field Guide: Delights Dancers cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-delights-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Delights Dancers card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Delights_Dancers_Card_Locations
+            title: "IGN: all Delights Dancers card locations"
+            accessed: 2026-12-04
+          - url: https://www.pushsquare.com/guides/gta-6-delights-dancers-card-locations
+            title: "Push Square: Delights Dancers card locations"
+            accessed: 2026-12-04
   - id: waink-locations
     name: WAiNK locations
     group: collections

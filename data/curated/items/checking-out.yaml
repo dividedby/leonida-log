@@ -96,6 +96,8 @@ items:
     aliases:
       - "Los Santos Corkers"
       - "Delights Dancers"
+    collections:
+      - card-sets
     poi: starlet-motel
     sources:
       - url: https://www.vice.com/en/article/gta-6-chapter-2-length-missions-missables/
