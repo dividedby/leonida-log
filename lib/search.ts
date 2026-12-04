@@ -33,8 +33,8 @@ import { spotSetGroup, type SpotSetGroup } from "./spots";
  * `isTickable` set), visible POIs (closed ones too), visible collectible spots
  * (ADR 0023, on their location, section and their set's name), reached areas
  * and reached main missions (the current one and earlier, on title, description
- * and aliases; ADR 0020, amended 2026-12-04), with the aliases of each. An alias is read only with its entry, never for a hidden
- * one. A hidden entry is never matched, counted or named, so a query for hidden
+ * and aliases; ADR 0020, amended 2026-12-04), with the aliases of each. An
+ * alias is read only with its entry, never for a hidden one. A hidden entry is never matched, counted or named, so a query for hidden
  * text gives what a query for nonsense gives. The property test in
  * search.test.ts enforces it for every mission.
  */

@@ -117,8 +117,8 @@ export function itemTitleLeaks(data: CuratedData): string[] {
 
 /**
  * Every item text (title, how_to, location and each alias, ADR 0020) that
- * contains the title or an alias of a main mission after the item's visible_after_mission,
- * except the item's own gate, or one of `extra` (off-list objective titles the
+ * contains the title or an alias of a main mission after the item's
+ * visible_after_mission, except the item's own gate, or one of `extra` (off-list objective titles the
  * data tests add). A plain substring of the normalised text, stricter than the
  * whole-word rules above.
  */
@@ -174,8 +174,8 @@ export function itemOptionalNameLeaks(data: CuratedData): string[] {
 
 /**
  * Every optional mission text (title, note and each alias, ADR 0020) that
- * contains the title or an alias of a main mission after its `opens_after` anchor, except
- * the first gate at or after its `closes_at` (the mission it is bound to), or
+ * contains the title or an alias of a main mission after its `opens_after`
+ * anchor, except the first gate at or after its `closes_at` (the mission it is bound to), or
  * one of `extra`.
  */
 export function optionalMissionTitleLeaks(
