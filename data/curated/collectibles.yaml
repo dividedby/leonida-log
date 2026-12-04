@@ -410,7 +410,7 @@ sets:
       - id: cards-corkers-22
         area: kelly-county
         section: "Los Santos Corkers"
-        location: "#22 Anthony Herndon: western Frogswater, along US-70; check the farmhouse's barn-like garage and look on its workbench."
+        location: "#22 Anthony Herndon: western Frogswater, US-70; a farmhouse has a separate garage built like a barn; check the workbench."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
@@ -1241,7 +1241,7 @@ sets:
       - id: cards-wrestling-07
         area: mount-kalaga
         section: "Backyard Wrestling"
-        location: "#07 Luke X: Kalaga National Park; check the dressing table in the grey and red trailer's bedroom."
+        location: "#07 Luke X: Kalaga National Park; enter the grey and red trailer, walk to the bedroom, check the dressing table."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -1980,7 +1980,7 @@ sets:
       - id: underwater-23
         area: leonida-keys
         section: "Around southern Key Lento"
-        location: "Underwater Hotel: a big rectangular structure a few metres down, off south Key Lento's west shore near moored boats."
+        location: "Underwater Hotel: a big rectangular structure a few metres down, off south Key Lento's west shore near the docks."
         visible_after_mission: island-dreams
         evidence:
           basis: best-guess
@@ -3269,7 +3269,7 @@ sets:
       - id: reading-02
         area: key-lento
         section: "Key Lento"
-        location: "Off the Hook: a fishing magazine lying with the others on the rack at Key Lento's 247 gas-station shop."
+        location: "Off the Hook: a magazine lying with the others on the rack at Key Lento's 247 gas-station shop."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
@@ -3326,7 +3326,7 @@ sets:
       - id: reading-05
         area: leonida-keys
         section: "Southwind"
-        location: "Orca: a book on a table in Chicky's Tiki Bar, Southwind."
+        location: "Orca: a book left lying on one of the tables within Chicky's Tiki Bar."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
@@ -3341,7 +3341,7 @@ sets:
       - id: reading-06
         area: leonida-keys
         section: "Southwind"
-        location: "Remote Strike: a book on a table, lower deck of the pier-side building; Chicky's bar stands to its southwest."
+        location: "Remote Strike: a book on a table, lower deck of the pier-side building; Chicky's Tiki Bar stands to its southwest."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
@@ -3422,7 +3422,7 @@ sets:
       - id: reading-11
         area: little-cuba
         section: "Little Cuba"
-        location: "Passion B.C.: bedroom table, motel's second floor; Fast Cash pawnshop next door, west of it."
+        location: "Passion B.C.: bedroom table on the motel's second floor; the pawn shop Fast Cash stands next door, west of it."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -3437,7 +3437,7 @@ sets:
       - id: reading-12
         area: la-perle
         section: "La Perle"
-        location: "Ashes of Glory: kitchen table, in the house with Tyrone's flat just south of it; a card lies there too."
+        location: "Ashes of Glory: kitchen table, in the house just north of Tyrone's flat; a card lies there too."
         visible_after_mission: tyrone
         evidence:
           basis: safe-bound

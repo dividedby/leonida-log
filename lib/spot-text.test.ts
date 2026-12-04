@@ -369,4 +369,17 @@ describe("spotNearCopies", () => {
       ).toHaveLength(1);
     });
   });
+
+  describe("possessives", () => {
+    it("counts a name without its apostrophe in the shared run", () => {
+      expect(
+        spotNearCopies(
+          build(
+            "Orca: find a table inside Chickys Tiki Bar, the Southwind joint with live music.",
+          ),
+          { "sp1-01": ["Find a table inside Chicky's Tiki Bar."] },
+        ),
+      ).toHaveLength(1);
+    });
+  });
 });
