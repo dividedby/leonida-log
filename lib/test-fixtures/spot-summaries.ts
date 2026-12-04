@@ -448,4 +448,167 @@ export const SPOT_SUMMARY_LINES: Record<string, string[]> = {
     "Icon appears only after every other spot has been done by both characters; a popup announces it.",
     "VGC: next to two ponds shaped like the UK and Ireland from above; path circles the area.",
   ],
+  "reading-01": [
+    "Key Lento 247 store (PP, VIFG, gta.wiki); PP's map tooltip: a convenience store at a gas station.",
+    "Position: the rack of magazines, same rack as Off the Hook.",
+    "Comic; its only listed copy.",
+  ],
+  "reading-02": [
+    "Key Lento 247 store (PP, VIFG, gta.wiki).",
+    "Position: rack of magazines, next to RX Men.",
+    "Also at Jason's house in Chapter 1; gta.wiki has a Port Gellhorn pin.",
+  ],
+  "reading-03": [
+    "Key Lento: table in a yard (PP: house east of Coastal Auto Care).",
+    "VIFG and Push Square: the yard of the psychic shop; Push Square hops the fence from the decorated house next door.",
+    "Other copies: Lost Vista trailer, Port Gellhorn (VIFG).",
+  ],
+  "reading-04": [
+    "VIFG: swap box sits on Dolphin Dr.",
+    "Push Square: tortoise shelf, Key Lento housing estate; gta.wiki: turtle bookcase by the road, house in front.",
+    "Swap 2 of 7.",
+  ],
+  "reading-05": [
+    "Southwind bar called Chicky's: copy lies on a table (PP, VIFG).",
+    "Southwind is a town on Goose Key (gta.wiki).",
+  ],
+  "reading-06": [
+    "Southwind: the dock building NE of Chicky's, lower deck, on a table (PP, VIFG).",
+    "Ajax Gym copy is behind a story mission; Goose Key pier bar copy (VIFG).",
+  ],
+  "reading-07": [
+    "Capri house on the NW road (PP, VIFG).",
+    "Bed, bedroom on the right at the top of the stairs; residents attack, can be knocked out.",
+    "Bayside copy missable.",
+  ],
+  "reading-08": [
+    "Swap 7 of 7 is in Capri (PP, VIFG; gta.wiki pin).",
+    "PP screenshots only: map street label Fortuna St; coffin bookcase with a skeleton; Halloween yard.",
+  ],
+  "reading-09": [
+    "Swap 1 of 7 is in Watson Bay (PP, VIFG; gta.wiki pin).",
+    "PP screenshots only: map street label Beaumont Ave; blue painted box on a post beside a white porch.",
+  ],
+  "reading-10": [
+    "Little Cuba: the Ron convenience store (Stop'n'Snack) (PP, VIFG).",
+    "Position: the magazines rack.",
+    "VIFG alone: an Issue 1 on a La Perle Xero rack.",
+  ],
+  "reading-11": [
+    "Little Cuba: a motel next to Fast Cash, a pawn store; upstairs room (PP, VIFG).",
+    "Position: bedroom table.",
+    "Other copies: Bayside (missable), Key Lento resort bar.",
+  ],
+  "reading-12": [
+    "La Perle: the house sits north of the apartment where Tyrone lives (PP, VIFG).",
+    "Position: kitchen table.",
+    "Jason's house copy is Chapter 1 only.",
+  ],
+  "reading-13": [
+    "Stockyard: the Lot6 bar sits on one side, the speedshop rentals on the other; the building between them (PP, VIFG).",
+    "Position: central office, on a table.",
+    "Push Square: Lot 6 roof entry, Snap Gun break-in, staff room down the stairs; gta.wiki: next to the couches.",
+  ],
+  "reading-14": [
+    "Stockyard: clothing shop Dr Froogal (PP, VIFG).",
+    "Position: table in the furthest back area.",
+    "Cover reads Wizard Wang (motel-cards note); some guides print Zang.",
+  ],
+  "reading-15": [
+    "Tequesta Retreat: gazebo by the building on the north tip (PP, VIFG).",
+    "Position: table, with a card beside it.",
+    "Second copy upstairs at Jack of Hearts, Crosstown (VIFG, Push Square).",
+  ],
+  "reading-16": [
+    "Ocean Beach: the park has a square apartment block on its north side, WHS to its SW (PP, VIFG).",
+    "Position: 3rd floor, NE corner apartment, bedroom.",
+    "Jason's house copy is Chapter 1 only.",
+  ],
+  "reading-17": [
+    "Leaf Links: the northernmost house (PP, VIFG).",
+    "Position: couch at the back by the pool; one guard.",
+    "gta.wiki has other Endowed pins.",
+  ],
+  "reading-18": [
+    "Hamlet 247 store (PP, VIFG, gta.wiki).",
+    "Position: the shelf next to the cashier holds three titles (gta.wiki).",
+    "Another copy at a Washington Beach Ron Stop'n'Snack (VIFG).",
+  ],
+  "reading-19": [
+    "Hamlet 247 store (PP, VIFG, gta.wiki).",
+    "Position: the shelf next to the cashier holds three titles (gta.wiki).",
+    "VIFG alone: Issue 1 on a La Perle Xero rack.",
+  ],
+  "reading-20": [
+    "Hamlet 247 store (PP, VIFG, gta.wiki).",
+    "Position: the shelf next to the cashier holds three titles (gta.wiki).",
+    "Also at Jason's house (Chapter 1).",
+  ],
+  "reading-21": [
+    "Hamlet: Mariana's Cafeteria; the apartment row lies to its west, middle block (PP, VIFG).",
+    "Position: 2nd floor, left flat that is broken into, table just inside the door.",
+    "gta.wiki: the coffee table in the messy first flat up the stairs.",
+  ],
+  "reading-22": [
+    "Southside Xero Food Mart (PP, VIFG).",
+    "Position: the magazines rack; no further landmark in any guide.",
+    "PP files Southside under Vice City, VIFG under Vice-Dale County.",
+  ],
+  "reading-23": [
+    "Southside Xero Food Mart (PP, VIFG).",
+    "Position: the magazines rack, next to Driveshaft.",
+    "Second copy: Dolphin Dr party house, Key Lento (VIFG, Push Square).",
+  ],
+  "reading-24": [
+    "Swap 3 of 7 is in Southside (PP, VIFG).",
+    "PP screenshots only: the street label on the map is SW 12th Ave.",
+    "A painted box under a yellow roof, in the yard of an orange-walled house.",
+  ],
+  "reading-25": [
+    "Swap 4 of 7 is on Vespucci Island (PP, VIFG).",
+    "PP screenshots only: map street label Neptune Cir; striped lighthouse box on a roadside lawn.",
+  ],
+  "reading-26": [
+    "Gellhorn: Alpha convenience store (PP); VIFG: Alpha Gas, NE of the motel.",
+    "Position: the magazines rack.",
+    "No place in gta.wiki.",
+  ],
+  "reading-27": [
+    "Port Gellhorn: Eager Beaver Express (PP, VIFG); gta.wiki: a grocery store, at the entrance.",
+    "Position: the magazines rack, next to Foiled.",
+    "Another copy at the Kalaga Reservoir lookout (VIFG, Push Square).",
+  ],
+  "reading-28": [
+    "Port Gellhorn: Eager Beaver Express (PP, VIFG, gta.wiki).",
+    "Position: the magazines rack, next to 11:59.",
+    "Alternates: Belville garage bed (VIFG), Grassrivers fishing-compound shack (Push Square).",
+  ],
+  "reading-29": [
+    "Manifest Canyon: Farmer Scrumpy's Apple Orchard (PP, VIFG).",
+    "Position: barrel in the rear room, entered by the open door at the back; the tractor is the way up; a card is there too.",
+    "gta.wiki pin: Port Gellhorn.",
+  ],
+  "reading-30": [
+    "Swap 6 of 7 is in Ambrosia (PP, VIFG; gta.wiki pin).",
+    "PP screenshots only: map street label Reservoir St; red boat-shaped shelf on the verge.",
+  ],
+  "reading-31": [
+    "Belville: house north of Peewees, next door to a story stranger's house (PP, VIFG).",
+    "Position: living room.",
+    "gta.wiki: that stranger's garage table.",
+  ],
+  "reading-32": [
+    "Swap 5 of 7 is in Waning Sands (PP, VIFG; gta.wiki pin).",
+    "PP screenshots only: map street label Mamey Cir; mushroom shelf on a house lawn.",
+  ],
+  "reading-33": [
+    "Millport: Jacob's Tavern (PP, VIFG).",
+    "Position: a table.",
+    "Alternates: Moreau motel reception (Push Square, VIFG), Key Lento marina office (VIFG, gta.wiki).",
+  ],
+  "reading-34": [
+    "Millport: the logging camp is a short way north of the town (PP, VIFG).",
+    "Position: small office building, counter top.",
+    "Second copy: Key Lento Sunset Dr beach house (VIFG, Push Square).",
+  ],
 };

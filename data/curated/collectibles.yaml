@@ -2028,7 +2028,7 @@ sets:
     visible_after_mission: gone-fishing
     evidence:
       basis: two-sources
-      note: 27 items plus 7 Book Swaps is 34 (VI Field Guide); 30 for 100% only fits the 34 total, so the higher figure is used. gta.wiki says collectibles unlock after Gone Fishing and the VI Field Guide says from the start, which agree once Jason's house opens at Gone Fishing. Some are missable in Chapters 1 to 3 (VI Field Guide), though PowerPyx says they can be found again.
+      note: "The game shows two counters, 27 titles and 7 Book Swaps, and 30 for 100% spans both (PowerPyx, gta.wiki, the VI Field Guide: 34 in game, 30 for 100%). It is listed as one set of 34, counted in spots with no unit (owner ruling 2026-12-03, ADR 0023), so the two counters are one header here. Each title counts once whichever copy is read (PowerPyx, gta.wiki, the VI Field Guide), so every title row names its permanent copy, picked from the copies two guides agree on; the other copies are noted in the row's evidence. The missable copies stay as checklist items (house-magazines, motel-cards, bayside-books). gta.wiki, which has one counter for both, is the dissent on the split; its map pins are loose and are used only as corroboration. The 27 titles each have a permanent copy (PowerPyx, the VI Field Guide); the 7 Book Swaps are each placed by street and the shelf's shape: Killer Prom's roadside tortoise shelf on Dolphin Dr rests on three guides, the other six on PowerPyx's screenshots alone (map street label and shelf), so those rows are best-guess below the town. Rows are in sections by place, along the map from Mariana through Vice City, Vice Beach and Vice-Dale to Kelly, Leonard and Lummox. gta.wiki says collectibles unlock after Gone Fishing and the VI Field Guide says from the start, which agree once Jason's house opens at Gone Fishing, so the set's gate stays. Rows in Vice City, Vice Beach, Vice-Dale, Leonard and Lummox take Welcome to Vice City, and rows behind a break-in or a later anchor take that mission (see each row). Each row's evidence note gives its sources and conflicts."
     sources:
       - url: https://gta.wiki/w/Magazines,_Books_%26_Comics
         title: "gta.wiki: Magazines, Books & Comics"
@@ -2042,6 +2042,589 @@ sets:
       - url: https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/
         title: "PowerPyx: all magazines, books and comics locations"
         accessed: 2026-11-29
+    spots:
+      - id: reading-01
+        area: key-lento
+        section: "Key Lento"
+        location: "RX Men: the magazine rack in the 247 gas-station store."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Inside the 247 store in Key Lento, on the magazine rack: PowerPyx and the VI Field Guide agree, and gta.wiki's map note agrees (gas station store, magazine rack). It is the title's only listed copy. Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then, the VI Field Guide says from the start). (2026-12-03)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/
+            title: "PowerPyx: all magazines, books and comics locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/mariana-county/
+            title: "VI Field Guide: Mariana County collectibles"
+            accessed: 2026-12-03
+          - url: https://gta.wiki/w/Magazines,_Books_%26_Comics
+            title: "gta.wiki: Magazines, Books & Comics"
+            accessed: 2026-12-03
+      - id: reading-02
+        area: key-lento
+        section: "Key Lento"
+        location: "Off the Hook: same 247 rack."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "The 247 store in Key Lento, on the magazine rack beside RX Men: PowerPyx and the VI Field Guide; gta.wiki has one on the magazine board in the Key Lento gas station. Other copies: Jason's house (Chapter 1 only; the house-magazines item) and a Port Gellhorn pin on gta.wiki's map. The house-magazines item's Surfside Dr house and Port Gellhorn mobile home (IGN map and gtaboss, leads) are other copies and don't contradict this one. Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then, the VI Field Guide says from the start). (2026-12-03)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/
+            title: "PowerPyx: all magazines, books and comics locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/mariana-county/
+            title: "VI Field Guide: Mariana County collectibles"
+            accessed: 2026-12-03
+          - url: https://gta.wiki/w/Magazines,_Books_%26_Comics
+            title: "gta.wiki: Magazines, Books & Comics"
+            accessed: 2026-12-03
+      - id: reading-03
+        area: key-lento
+        section: "Key Lento"
+        location: "Dicked Down in Deep Space: on an outdoor table in the yard behind the Psychic Fortune Teller shop."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Key Lento, outdoor table behind the psychic shop: the VI Field Guide (table in the backyard of the psychic shop) and Push Square (outdoor table behind the Psychic Fortune Teller shop, reached by hopping the fence from the decorated house next door); PowerPyx says a table in the yard of a house east of Coastal Auto Care, read as the same yard. Other copies, not used: a Port Gellhorn trailer at Lost Vista (VI Field Guide) and a Port Gellhorn bedroom shelf (gta.wiki map). Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then, the VI Field Guide says from the start). (2026-12-03)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/
+            title: "PowerPyx: all magazines, books and comics locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/mariana-county/
+            title: "VI Field Guide: Mariana County collectibles"
+            accessed: 2026-12-03
+          - url: https://www.pushsquare.com/guides/gta-6-key-lento-collectibles-and-secrets-walkthrough
+            title: "Push Square: Key Lento collectibles and secrets"
+            accessed: 2026-12-03
+      - id: reading-04
+        area: key-lento
+        section: "Key Lento"
+        location: "Book Swap box (Killer Prom): a tortoise-shaped shelf standing at the roadside outside a house on Dolphin Dr."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Book Swap #2 in Key Lento. The VI Field Guide says the box is on Dolphin Dr; Push Square says a tortoise-shaped shelf by the road on Dolphin Dr, in a small housing estate two houses past a swordfish-decorated house; gta.wiki says a turtle bookcase by the road in front of a house; PowerPyx lists it under Key Lento. One of the game's 7 Book Swaps, a counter apart from the 27 titles; listed here with them as one set of 34 (owner ruling 2026-12-03). Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then, the VI Field Guide says from the start). (2026-12-03)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-book-swap-locations/
+            title: "PowerPyx: all Book Swap locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/mariana-county/
+            title: "VI Field Guide: Mariana County collectibles"
+            accessed: 2026-12-03
+          - url: https://www.pushsquare.com/guides/gta-6-book-swap-locations
+            title: "Push Square: Book Swap locations"
+            accessed: 2026-12-03
+          - url: https://gta.wiki/w/Book_Swaps
+            title: "gta.wiki: Book Swaps"
+            accessed: 2026-12-03
+      - id: reading-05
+        area: leonida-keys
+        section: "Southwind"
+        location: "Orca: on a table inside Chicky's Tiki Bar."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Inside Chicky's Tiki Bar in Southwind, on a table: PowerPyx and the VI Field Guide agree. Southwind has no area of its own; gta.wiki puts it on Goose Key in the Leonida Keys region, so the row takes leonida-keys (both guides say Mariana County, which contains it). Other copy: Jason's house (Chapter 1 only). The house-magazines item calls the tiki bar copy 'south of Southwind' (IGN map, lead); both guides name Chicky's in Southwind itself. Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then, the VI Field Guide says from the start). (2026-12-03)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/
+            title: "PowerPyx: all magazines, books and comics locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/mariana-county/
+            title: "VI Field Guide: Mariana County collectibles"
+            accessed: 2026-12-03
+      - id: reading-06
+        area: leonida-keys
+        section: "Southwind"
+        location: "Remote Strike: on a table on the lower deck of the dock building northeast of Chicky's Tiki Bar."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Dock building northeast of Chicky's Tiki Bar in Southwind, on a table on the lower-level deck: PowerPyx and the VI Field Guide agree. Other copies, not used: the Ajax Gym trauma room in Vice Beach (behind the Blood Sweat and Gear mission per Push Square; the VI Field Guide says Lucia can get in from Chapter 4), a table outside a pier bar on Goose Key (VI Field Guide) and a table in Jackson Firearms (gta.wiki map). Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then, the VI Field Guide says from the start). (2026-12-03)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/
+            title: "PowerPyx: all magazines, books and comics locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/mariana-county/
+            title: "VI Field Guide: Mariana County collectibles"
+            accessed: 2026-12-03
+      - id: reading-07
+        area: capri
+        section: "Capri"
+        location: "Two Pricks in the Bush: bed in the upstairs right-hand bedroom of a house on the northwest road; occupants attack."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "A house on Capri's northwest road, on the bed in the bedroom to the right at the top of the stairs: PowerPyx and the VI Field Guide agree, and both say the occupants usually attack and can be knocked out. The Bayside apartment copy is missable (Chapter 3; the bayside-books item). Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then, the VI Field Guide says from the start). (2026-12-03)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/
+            title: "PowerPyx: all magazines, books and comics locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/mariana-county/
+            title: "VI Field Guide: Mariana County collectibles"
+            accessed: 2026-12-03
+      - id: reading-08
+        area: capri
+        section: "Capri"
+        location: "Book Swap box (Badlands Revenge): a coffin-shaped shelf with a skeleton, in a Halloween-decked front yard on Fortuna St."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "Book Swap #7. The town is PowerPyx and the VI Field Guide (gta.wiki's Book Swap map also pins one in Capri; its numbering differs). The position is from PowerPyx's screenshots alone: the map label reads Fortuna St and the box is a coffin-shaped bookcase holding a skeleton, in a front yard dressed for Halloween. No second guide gives the street or the box, so the finer detail is a best guess. One of the game's 7 Book Swaps, a counter apart from the 27 titles; listed here with them as one set of 34 (owner ruling 2026-12-03). Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then, the VI Field Guide says from the start). (2026-12-03)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-book-swap-locations/
+            title: "PowerPyx: all Book Swap locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/mariana-county/
+            title: "VI Field Guide: Mariana County collectibles"
+            accessed: 2026-12-03
+          - url: https://gta.wiki/w/Book_Swaps
+            title: "gta.wiki: Book Swaps"
+            accessed: 2026-12-03
+      - id: reading-09
+        area: watson-bay
+        section: "Watson Bay"
+        location: "Book Swap box (The Wizard's Ruin): a blue painted house-shaped box on a post by a porch on Beaumont Ave."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "Book Swap #1. The town is PowerPyx and the VI Field Guide (gta.wiki's Book Swap map also pins one in Watson Bay; its numbering differs). The position is from PowerPyx's screenshots alone: the map label reads Beaumont Ave and the box is a blue painted house-shaped box on a post, in the yard of a white house with a porch, a few steps from a junction near the docks. No second guide gives the street or the box, so the finer detail is a best guess. One of the game's 7 Book Swaps, a counter apart from the 27 titles; listed here with them as one set of 34 (owner ruling 2026-12-03). Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then, the VI Field Guide says from the start). (2026-12-03)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-book-swap-locations/
+            title: "PowerPyx: all Book Swap locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/mariana-county/
+            title: "VI Field Guide: Mariana County collectibles"
+            accessed: 2026-12-03
+          - url: https://gta.wiki/w/Book_Swaps
+            title: "gta.wiki: Book Swaps"
+            accessed: 2026-12-03
+      - id: reading-10
+        area: little-cuba
+        section: "Little Cuba"
+        location: "Ratface: on the magazine rack inside Ron Stop'n'Snack."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Ron Stop'n'Snack in Little Cuba, on the magazine rack: PowerPyx and the VI Field Guide agree. Conflict from the research note: the VI Field Guide also lists an Issue 1 copy on the Xero Food Mart rack in La Perle; that one rests on the VI Field Guide alone, so Little Cuba, backed by both, is the row. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); the area itself is open from the start. (2026-12-03)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/
+            title: "PowerPyx: all magazines, books and comics locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/vice-city/
+            title: "VI Field Guide: Vice City collectibles"
+            accessed: 2026-12-03
+      - id: reading-11
+        area: little-cuba
+        section: "Little Cuba"
+        location: "Passion B.C.: on a bedroom table in a second-floor room of the motel just east of Fast Cash pawn shop."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Little Cuba, a second-floor motel room just east of the Fast Cash pawn shop, on a bedroom table: PowerPyx and the VI Field Guide agree. Other copies: the Bayside apartment (Chapter 3 only; the bayside-books item), Jason's house bar corner in Chapter 1 (gta.wiki) and a nudist resort bar counter in Key Lento (VI Field Guide). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); the area itself is open from the start. (2026-12-03)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/
+            title: "PowerPyx: all magazines, books and comics locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/vice-city/
+            title: "VI Field Guide: Vice City collectibles"
+            accessed: 2026-12-03
+      - id: reading-12
+        area: la-perle
+        section: "La Perle"
+        location: "Ashes of Glory: on the kitchen table of the house just north of Tyrone's apartment."
+        visible_after_mission: tyrone
+        evidence:
+          basis: safe-bound
+          note: "La Perle, the kitchen table of the house just north of Tyrone's apartment: PowerPyx and the VI Field Guide agree; neither names another landmark near the house. Other copy: Jason's house (Chapter 1 only; the house-magazines item). Gate: the line names Tyrone, a main mission title, so the row waits for that mission (safe bound, a short delay after Welcome to Vice City opens the district). (2026-12-03)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/
+            title: "PowerPyx: all magazines, books and comics locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/vice-city/
+            title: "VI Field Guide: Vice City collectibles"
+            accessed: 2026-12-03
+      - id: reading-13
+        area: stockyard
+        section: "Stockyard"
+        location: "Lights, Camera, Affirmative Action: table in the central office of the building between Lot6 bar and the speedshop; break in."
+        visible_after_mission: first-impressions
+        evidence:
+          basis: safe-bound
+          note: "Stockyard, a table in the central office of the building between the Lot6 bar and Stockyard Speedshop Rentals: PowerPyx and the VI Field Guide agree; gta.wiki puts it on the table next to the couches. Push Square describes the Lot 6 building (roof entry, break in with the Snap Gun, stairs down to the staff room). The Tequesta penthouse copy is Chapter 5 only (VI Field Guide) and is not used. Gate: the Snap Gun comes from Yasmani's Jewelry Jobs (gta.wiki), a strand that opens after First Impressions in our data, so the row takes First Impressions as the latest plausible reading; only Push Square names the tool for this door (safe bound). (2026-12-03)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/
+            title: "PowerPyx: all magazines, books and comics locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/vice-city/
+            title: "VI Field Guide: Vice City collectibles"
+            accessed: 2026-12-03
+          - url: https://gta.wiki/w/Magazines,_Books_%26_Comics
+            title: "gta.wiki: Magazines, Books & Comics"
+            accessed: 2026-12-03
+          - url: https://www.pushsquare.com/guides/gta-6-magazines-books-and-comics-locations
+            title: "Push Square: magazines, books and comics locations"
+            accessed: 2026-12-03
+          - url: https://gta.wiki/w/Snap_Gun
+            title: "gta.wiki: Snap Gun"
+            accessed: 2026-12-03
+      - id: reading-14
+        area: stockyard
+        section: "Stockyard"
+        location: "Children of Wizard Wang: on a table at the very back of the Dr Froogal clothing store."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Stockyard, a table right at the back of the Dr Froogal clothing store: PowerPyx and the VI Field Guide agree. The in-game cover reads Children of Wizard Wang (the motel-cards item records the same); the guides' Wizard Wang and Zang variants are not used. Other copy: the Starlet Motel cafeteria, Chapter 2 only (the motel-cards item). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); the area itself is open from the start. (2026-12-03)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/
+            title: "PowerPyx: all magazines, books and comics locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/vice-city/
+            title: "VI Field Guide: Vice City collectibles"
+            accessed: 2026-12-03
+      - id: reading-15
+        area: vice-city
+        section: "Tequesta Retreat"
+        location: "High Rollerz: on a table under the gazebo by the building at the north tip; a card lies beside it."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Tequesta Retreat, a table under the gazebo beside the building on the north tip, with a collectible card right next to it: PowerPyx and the VI Field Guide agree. Tequesta Retreat has no area of its own, so the row sits on Vice City. Another copy at the Jack of Hearts club in Crosstown (Issue 37; upstairs hallway, a table by the keyboard) is listed by the VI Field Guide and Push Square and meets the bar too; the outdoor gazebo copy is the one PowerPyx lists. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); the area itself is open from the start. (2026-12-03)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/
+            title: "PowerPyx: all magazines, books and comics locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/vice-city/
+            title: "VI Field Guide: Vice City collectibles"
+            accessed: 2026-12-03
+          - url: https://www.pushsquare.com/guides/gta-6-magazines-books-and-comics-locations
+            title: "Push Square: magazines, books and comics locations"
+            accessed: 2026-12-03
+      - id: reading-16
+        area: vice-beach
+        section: "Vice Beach"
+        location: "Lethal By Design: third-floor northeast flat's bedroom, in the square apartment block north of the park, southwest of WHS."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Ocean Beach in Vice Beach, the bedroom of the third-floor northeast apartment in the square block north of the park and southwest of WHS: PowerPyx and the VI Field Guide agree on this free-roam copy. gta.wiki lists only the Jason's house copy. The house-magazines item said the only other copy was inside a later story mission; two guides list this permanent one, so the item's how_to and note are corrected in the same PR. Ocean Beach is a main mission title, so the line names the block and the park but not the district. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); the area itself is open from the start. (2026-12-03)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/
+            title: "PowerPyx: all magazines, books and comics locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/vice-beach/
+            title: "VI Field Guide: Vice Beach collectibles"
+            accessed: 2026-12-03
+      - id: reading-17
+        area: vice-beach
+        section: "Vice Beach"
+        location: "Endowed: on the couch by the pool behind the northernmost house in Leaf Links; expect a guard out back."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Leaf Links, the couch by the pool behind the northernmost house, one security guard out back: PowerPyx and the VI Field Guide agree. gta.wiki's map shows other Endowed pins (Vice Beach, Waning Sands) without detail. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); the area itself is open from the start. (2026-12-03)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/
+            title: "PowerPyx: all magazines, books and comics locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/vice-beach/
+            title: "VI Field Guide: Vice Beach collectibles"
+            accessed: 2026-12-03
+      - id: reading-18
+        area: hamlet
+        section: "Hamlet"
+        location: "Bombazo: magazine rack by the cashier in the 247 store."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "The 247 store in Hamlet, on the magazine rack: PowerPyx, the VI Field Guide and gta.wiki (magazines on the shelf by the cashier: Bombazo, Special Friends Force, Body Copy). The VI Field Guide also lists one on a Ron Stop'n'Snack rack on Washington Beach, not used. Gate: Welcome to Vice City; Vice-Dale places take the Vice City gate. (2026-12-03)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/
+            title: "PowerPyx: all magazines, books and comics locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/vice-dale-county/
+            title: "VI Field Guide: Vice-Dale County collectibles"
+            accessed: 2026-12-03
+          - url: https://gta.wiki/w/Magazines,_Books_%26_Comics
+            title: "gta.wiki: Magazines, Books & Comics"
+            accessed: 2026-12-03
+      - id: reading-19
+        area: hamlet
+        section: "Hamlet"
+        location: "Special Friends Force: same 247 rack."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "The 247 store in Hamlet, on the magazine rack: PowerPyx, the VI Field Guide and gta.wiki. Conflict from the research note: the VI Field Guide also lists an Issue 1 copy on the Xero Food Mart rack in La Perle, which rests on that guide alone, so the three-source Hamlet copy is the row. Gate: Welcome to Vice City; Vice-Dale places take the Vice City gate. (2026-12-03)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/
+            title: "PowerPyx: all magazines, books and comics locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/vice-dale-county/
+            title: "VI Field Guide: Vice-Dale County collectibles"
+            accessed: 2026-12-03
+          - url: https://gta.wiki/w/Magazines,_Books_%26_Comics
+            title: "gta.wiki: Magazines, Books & Comics"
+            accessed: 2026-12-03
+      - id: reading-20
+        area: hamlet
+        section: "Hamlet"
+        location: "Body Copy: same 247 rack."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "The 247 store in Hamlet, on the magazine rack: PowerPyx, the VI Field Guide and gta.wiki (the same title as at Jason's house). The house-magazines item lists other copies in a Downtown gym and on Oldby Island (IGN map and gtaboss, leads); neither guide lists them, and the item names other copies, not the only ones, so it stands. Gate: Welcome to Vice City; Vice-Dale places take the Vice City gate. (2026-12-03)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/
+            title: "PowerPyx: all magazines, books and comics locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/vice-dale-county/
+            title: "VI Field Guide: Vice-Dale County collectibles"
+            accessed: 2026-12-03
+          - url: https://gta.wiki/w/Magazines,_Books_%26_Comics
+            title: "gta.wiki: Magazines, Books & Comics"
+            accessed: 2026-12-03
+      - id: reading-21
+        area: hamlet
+        section: "Hamlet"
+        location: "Law and Litigation: table just inside the second-floor left flat, middle apartment block west of Mariana's Cafeteria; break in."
+        visible_after_mission: first-impressions
+        evidence:
+          basis: safe-bound
+          note: "Hamlet, the middle apartment block west of Mariana's Cafeteria, second floor, the left apartment you break into, on the table just inside the door: PowerPyx and the VI Field Guide agree; gta.wiki says the coffee table in the messy first apartment up one floor on the left. Gate: breaking in takes the Snap Gun, which comes from Yasmani's Jewelry Jobs (gta.wiki), a strand that opens after First Impressions in our data; neither guide names the tool for this door, so First Impressions is the latest plausible reading (safe bound). (2026-12-03)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/
+            title: "PowerPyx: all magazines, books and comics locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/vice-dale-county/
+            title: "VI Field Guide: Vice-Dale County collectibles"
+            accessed: 2026-12-03
+          - url: https://gta.wiki/w/Magazines,_Books_%26_Comics
+            title: "gta.wiki: Magazines, Books & Comics"
+            accessed: 2026-12-03
+          - url: https://gta.wiki/w/Snap_Gun
+            title: "gta.wiki: Snap Gun"
+            accessed: 2026-12-03
+      - id: reading-22
+        area: vice-dale-county
+        section: "Southside"
+        location: "Driveshaft: magazine rack inside the Xero Food Mart."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "The Xero Food Mart in Southside, on the magazine rack: PowerPyx and the VI Field Guide agree. Southside has no area of its own: the VI Field Guide files it under Vice-Dale County and PowerPyx under Vice City, so the row takes the parent county. Gate: Welcome to Vice City; Vice-Dale places take the Vice City gate. (2026-12-03)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/
+            title: "PowerPyx: all magazines, books and comics locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/vice-dale-county/
+            title: "VI Field Guide: Vice-Dale County collectibles"
+            accessed: 2026-12-03
+      - id: reading-23
+        area: vice-dale-county
+        section: "Southside"
+        location: "Pêche: same Xero rack."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "The Xero Food Mart in Southside, on the magazine rack next to Driveshaft: PowerPyx and the VI Field Guide agree. A second copy in the Key Lento party house on Dolphin Dr (first bedroom on the left, on the bed; VI Field Guide and Push Square) also meets the bar; the Xero copy is the one PowerPyx lists. Gate: Welcome to Vice City; Vice-Dale places take the Vice City gate. (2026-12-03)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/
+            title: "PowerPyx: all magazines, books and comics locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/vice-dale-county/
+            title: "VI Field Guide: Vice-Dale County collectibles"
+            accessed: 2026-12-03
+      - id: reading-24
+        area: vice-dale-county
+        section: "Southside"
+        location: "Book Swap box (Thighlander): a yellow-roofed box on a post, front yard of an orange house on SW 12th Ave."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Book Swap #3. The town is PowerPyx and the VI Field Guide. The position is from PowerPyx's screenshots alone: the map label reads SW 12th Ave and the box is a yellow-roofed painted box on a post in the front yard of an orange single-storey house. No second guide gives the street or the box, so the finer detail is a best guess. One of the game's 7 Book Swaps, a counter apart from the 27 titles; listed here with them as one set of 34 (owner ruling 2026-12-03). Gate: Welcome to Vice City; Vice-Dale places take the Vice City gate. (2026-12-03)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-book-swap-locations/
+            title: "PowerPyx: all Book Swap locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/vice-dale-county/
+            title: "VI Field Guide: Vice-Dale County collectibles"
+            accessed: 2026-12-03
+      - id: reading-25
+        area: vice-dale-county
+        section: "Vespucci Island"
+        location: "Book Swap box (Goodnight, Dollface, Goodnight): a red-and-white lighthouse-shaped shelf on a lawn by Neptune Cir."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Book Swap #4. The island is PowerPyx and the VI Field Guide (the VI Field Guide files Vespucci Island under Vice-Dale County, which has no finer area). The position is from PowerPyx's screenshots alone: the map label reads Neptune Cir and the box is a red-and-white striped lighthouse-shaped shelf on a lawn at the roadside. No second guide gives the street or the box, so the finer detail is a best guess. One of the game's 7 Book Swaps, a counter apart from the 27 titles; listed here with them as one set of 34 (owner ruling 2026-12-03). Gate: Welcome to Vice City; Vice-Dale places take the Vice City gate. (2026-12-03)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-book-swap-locations/
+            title: "PowerPyx: all Book Swap locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/vice-dale-county/
+            title: "VI Field Guide: Vice-Dale County collectibles"
+            accessed: 2026-12-03
+      - id: reading-26
+        area: port-gellhorn
+        section: "Port Gellhorn"
+        location: "The Johnsons: on the magazine rack inside the Alpha convenience store."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "The Alpha convenience store in Gellhorn, on the magazine rack: PowerPyx; the VI Field Guide lists Issue 1 inside Alpha Gas in Gellhorn, northeast of the Starlet Motel, read as the same store. gta.wiki gives no location for the comic. Gellhorn is an alias of the Port Gellhorn region in our areas, so the row shares the Port Gellhorn heading. Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then, the VI Field Guide says from the start). (2026-12-03)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/
+            title: "PowerPyx: all magazines, books and comics locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/kelly-county/
+            title: "VI Field Guide: Kelly County collectibles"
+            accessed: 2026-12-03
+      - id: reading-27
+        area: port-gellhorn
+        section: "Port Gellhorn"
+        location: "11:59: magazine rack in the Eager Beaver Express grocery store."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Eager Beaver Express in Port Gellhorn, on the magazine rack: PowerPyx, the VI Field Guide and gta.wiki (grocery store at the entrance). Other copy, not used: the lookout east of the Kalaga Reservoir in Mount Kalaga National Park, up the ladder (VI Field Guide, Push Square). Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then, the VI Field Guide says from the start). (2026-12-03)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/
+            title: "PowerPyx: all magazines, books and comics locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/kelly-county/
+            title: "VI Field Guide: Kelly County collectibles"
+            accessed: 2026-12-03
+          - url: https://gta.wiki/w/Magazines,_Books_%26_Comics
+            title: "gta.wiki: Magazines, Books & Comics"
+            accessed: 2026-12-03
+      - id: reading-28
+        area: port-gellhorn
+        section: "Port Gellhorn"
+        location: "Foiled: same Eager Beaver rack."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Eager Beaver Express in Port Gellhorn, on the magazine rack next to 11:59: PowerPyx, the VI Field Guide and gta.wiki (grocery store at the entrance). Conflicts from the research note, settled by source count: the VI Field Guide lists a Belville garage bed (a break-in) and Push Square a floor spot outside a fishing-compound shack west of Gullet Marsh in Grassrivers; each rests on one guide, against three for Eager Beaver. Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then, the VI Field Guide says from the start). (2026-12-03)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/
+            title: "PowerPyx: all magazines, books and comics locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/kelly-county/
+            title: "VI Field Guide: Kelly County collectibles"
+            accessed: 2026-12-03
+          - url: https://gta.wiki/w/Magazines,_Books_%26_Comics
+            title: "gta.wiki: Magazines, Books & Comics"
+            accessed: 2026-12-03
+          - url: https://www.pushsquare.com/guides/gta-6-magazines-books-and-comics-locations
+            title: "Push Square: magazines, books and comics locations"
+            accessed: 2026-12-03
+      - id: reading-29
+        area: kelly-county
+        section: "Manifest Canyon"
+        location: "Manly Gaze: on a barrel in the back room of Farmer Scrumpy's; climb the tractor to the open back door."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Farmer Scrumpy's Apple Orchard in Manifest Canyon: climb the tractor to the open door at the back of the main building; the magazine is on a barrel in that room, with a collectible card. PowerPyx and the VI Field Guide agree. gta.wiki's map pins it in Port Gellhorn without detail. Manifest Canyon has no area of its own, so the row takes Kelly County. Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then, the VI Field Guide says from the start). (2026-12-03)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/
+            title: "PowerPyx: all magazines, books and comics locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/kelly-county/
+            title: "VI Field Guide: Kelly County collectibles"
+            accessed: 2026-12-03
+      - id: reading-30
+        area: ambrosia
+        section: "Ambrosia"
+        location: "Book Swap box (Humanity vs Space): a red rowboat-shaped shelf on the grass verge of Reservoir St."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "Book Swap #6. The region is PowerPyx and the VI Field Guide (gta.wiki's Book Swap map also pins one in Ambrosia; its numbering differs). The position is from PowerPyx's screenshots alone: the map label reads Reservoir St and the box is a red rowboat-shaped shelf on the grass beside the road, near a waterfront park. No second guide gives the street or the box, so the finer detail is a best guess. One of the game's 7 Book Swaps, a counter apart from the 27 titles; listed here with them as one set of 34 (owner ruling 2026-12-03). Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then, the VI Field Guide says from the start). (2026-12-03)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-book-swap-locations/
+            title: "PowerPyx: all Book Swap locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/kelly-county/
+            title: "VI Field Guide: Kelly County collectibles"
+            accessed: 2026-12-03
+          - url: https://gta.wiki/w/Book_Swaps
+            title: "gta.wiki: Book Swaps"
+            accessed: 2026-12-03
+      - id: reading-31
+        area: belville
+        section: "Belville"
+        location: "Help Me, Help You, Help Me: living room of the house just north of Peewees."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Belville, the living room of the house north of Peewees: PowerPyx and the VI Field Guide agree; both also name the neighbour's house as the other anchor (the house is directly to its right), which is left out of the line because it is a character's home that a stranger's missions reveal later. gta.wiki has a copy on the table in that neighbour's garage. The Starlet Motel reception copy is Chapter 2 only (the motel-cards item). Gate: Welcome to Vice City, the latest plausible reading: no chapter is set in Leonard or Lummox County before Chapter 3 (the POIs there use the same gate). (2026-12-03)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/
+            title: "PowerPyx: all magazines, books and comics locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/leonard-county/
+            title: "VI Field Guide: Leonard County collectibles"
+            accessed: 2026-12-03
+          - url: https://gta.wiki/w/Magazines,_Books_%26_Comics
+            title: "gta.wiki: Magazines, Books & Comics"
+            accessed: 2026-12-03
+      - id: reading-32
+        area: leonard-county
+        section: "Waning Sands"
+        location: "Book Swap box (Outback Gas Junkie): a red-capped mushroom-shaped shelf on a front lawn on Mamey Cir."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Book Swap #5. The town is PowerPyx and the VI Field Guide (gta.wiki's Book Swap map also pins one in Waning Sands; its numbering differs). The position is from PowerPyx's screenshots alone: the map label reads Mamey Cir and the box is a red-capped mushroom-shaped shelf on the front lawn of a stucco house. No second guide gives the street or the box, so the finer detail is a best guess. One of the game's 7 Book Swaps, a counter apart from the 27 titles; listed here with them as one set of 34 (owner ruling 2026-12-03). Gate: Welcome to Vice City, the latest plausible reading: no chapter is set in Leonard or Lummox County before Chapter 3 (the POIs there use the same gate). (2026-12-03)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-book-swap-locations/
+            title: "PowerPyx: all Book Swap locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/leonard-county/
+            title: "VI Field Guide: Leonard County collectibles"
+            accessed: 2026-12-03
+          - url: https://gta.wiki/w/Book_Swaps
+            title: "gta.wiki: Book Swaps"
+            accessed: 2026-12-03
+      - id: reading-33
+        area: millport
+        section: "Millport"
+        location: "The Cowboy's Prayer Is to Die Young: on a table inside Jacob's Tavern."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Millport, on a table inside Jacob's Tavern: PowerPyx and the VI Field Guide agree; gta.wiki has a copy on a table in a bar. Conflicts from the research note: Push Square puts a copy in the Grayson Motel reception in Moreau (the VI Field Guide: an unmarked building north of Taco Bomb in West Kalaga) and the VI Field Guide and gta.wiki one in the Key Lento marina office. Each meets the bar, so the permanent copy is PowerPyx's Millport tavern, with the others noted here. Gate: Welcome to Vice City, the latest plausible reading: no chapter is set in Leonard or Lummox County before Chapter 3 (the POIs there use the same gate). (2026-12-03)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/
+            title: "PowerPyx: all magazines, books and comics locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/lummox-county/
+            title: "VI Field Guide: Lummox County collectibles"
+            accessed: 2026-12-03
+          - url: https://gta.wiki/w/Magazines,_Books_%26_Comics
+            title: "gta.wiki: Magazines, Books & Comics"
+            accessed: 2026-12-03
+          - url: https://www.pushsquare.com/guides/gta-6-magazines-books-and-comics-locations
+            title: "Push Square: magazines, books and comics locations"
+            accessed: 2026-12-03
+      - id: reading-34
+        area: millport
+        section: "Millport"
+        location: "Trigger Happy: on the counter in the small office at the logging camp north of town."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "The logging camp north of Millport, on the counter of the small office: PowerPyx and the VI Field Guide agree. A second copy in a Key Lento beach house on Sunset Dr (dining table corner; VI Field Guide and Push Square) also meets the bar; the logging camp copy is the one PowerPyx lists. Gate: Welcome to Vice City, the latest plausible reading: no chapter is set in Leonard or Lummox County before Chapter 3 (the POIs there use the same gate). (2026-12-03)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/
+            title: "PowerPyx: all magazines, books and comics locations"
+            accessed: 2026-12-03
+          - url: https://vifieldguide.com/collectibles/area/lummox-county/
+            title: "VI Field Guide: Lummox County collectibles"
+            accessed: 2026-12-03
   - id: discovered-styles
     name: Discovered styles
     group: exploration
