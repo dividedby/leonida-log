@@ -1037,7 +1037,7 @@ sets:
       - id: cards-pounders-13
         area: leonida-keys
         section: "Los Santos Pounders"
-        location: "#13 Maximus Goldbart: Southwind, Cangrejo St's end. Downstairs outside the house, a TV stand by its built-in shed holds it."
+        location: "#13 Maximus Goldbart: Southwind, Cangrejo St. Downstairs outside the waterfront house, a TV stand by its built-in shed holds it."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
@@ -1058,7 +1058,7 @@ sets:
       - id: cards-pounders-01
         area: watson-bay
         section: "Los Santos Pounders"
-        location: "#01 Granian Beach: north Watson Bay, Kingston Rd. Hoarder's white house: first bedroom on your right, lying on the floor."
+        location: "#01 Granian Beach: north Watson Bay, Kingston Rd. Hoarder's white house: floor of the first bedroom off to the right."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
@@ -1079,7 +1079,7 @@ sets:
       - id: cards-pounders-19
         area: grassrivers
         section: "Los Santos Pounders"
-        location: "#19 Laki Maivia: Cottonmouth Lake, southwest shore. The camper's mini fridge holds the safe; its code is 44017."
+        location: "#19 Laki Maivia: Cottonmouth Lake, southwest shore. In the trailer, the mini fridge's top has the safe; code 44017."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
@@ -1100,7 +1100,7 @@ sets:
       - id: cards-pounders-14
         area: salton
         section: "Los Santos Pounders"
-        location: "#14 Maximus Goldbart: SW 7th Ave, south Salton. Outside the parking garage, a chess table's slot holds the card."
+        location: "#14 Maximus Goldbart: south Salton, SW 7th Ave. The parking garage entrance's chess table has the card in its slot."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -1121,7 +1121,7 @@ sets:
       - id: cards-pounders-07
         area: rockridge
         section: "Los Santos Pounders"
-        location: "#07 Sione Apa: Rockridge's northeast, Rialto Cswy. Back room of a brightly coloured apartment block's top floor; a desk."
+        location: "#07 Sione Apa: Rockridge's northeast, Rialto Cswy. Brightly coloured apartments: head to the top floor, then the back room's desk."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -1139,7 +1139,7 @@ sets:
       - id: cards-pounders-08
         area: vice-city
         section: "Los Santos Pounders"
-        location: "#08 Sione Apa: Vice Seven Condominiums, Tequesta. Its gym's southern changing room, a bench beside the lockers."
+        location: "#08 Sione Apa: Tequesta, Vice Seven Condominiums. Gym's southern changing room: the card sits on a bench by the lockers."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -1160,7 +1160,7 @@ sets:
       - id: cards-pounders-24
         area: vice-city
         section: "Los Santos Pounders"
-        location: "#24 Randolph Topolski: Tequesta, SE 2nd Ave. Fenestra Plaza rooftop below the helipad: card in a magazine by the chair."
+        location: "#24 Randolph Topolski: Tequesta, SE 2nd Ave. Fenestra Plaza's roof, under the helipad: card by the sealed door's chair."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -1202,7 +1202,7 @@ sets:
       - id: cards-pounders-12
         area: vice-beach
         section: "Los Santos Pounders"
-        location: "#12 Dravy Mease: Vice Beach, Muscle Sands beachfront gym. In the shipping container, the card dangles from a back locker."
+        location: "#12 Dravy Mease: Vice Beach, outdoor Muscle Sands gym. The shipping container's back locker: the card hangs off its top."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -1220,7 +1220,7 @@ sets:
       - id: cards-pounders-18
         area: vice-beach
         section: "Los Santos Pounders"
-        location: "#18 Rider Butler: Vice Beach. A low concrete seat circles a palm tree by the Hummingbird Park pool."
+        location: "#18 Rider Butler: Vice Beach, Hummingbird Park. Card on the low concrete seat around the public pool's palm tree."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -1280,7 +1280,7 @@ sets:
       - id: cards-pounders-22
         area: hamlet
         section: "Los Santos Pounders"
-        location: "#22 Randolph Topolski: Hamlet, Farmers Walk. A farm's little shack; floor in its corner, tucked under a folding chair."
+        location: "#22 Randolph Topolski: Hamlet, Farmers Walk. Farm shack: look on the floor in its corner, under a folding chair."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -1427,7 +1427,7 @@ sets:
       - id: cards-pounders-04
         area: leonard-county
         section: "Los Santos Pounders"
-        location: "#04 Tyson Brooks: northwest Waning Sands, near I-297. Farmhouse's separate garage has the card on a counter in the corner."
+        location: "#04 Tyson Brooks: northwest Waning Sands, near I-297. The farmhouse's detached garage keeps the card on its corner counter."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -1490,7 +1490,7 @@ sets:
       - id: cards-pounders-09
         area: grayson
         section: "Los Santos Pounders"
-        location: "#09 Sione Apa: Grayson, along SR-45. Stick's Bar's side porch: the card hides in a magazine near the door."
+        location: "#09 Sione Apa: Grayson, on SR-45. Outside Stick's Bar, a magazine by the side porch's door holds the card."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
