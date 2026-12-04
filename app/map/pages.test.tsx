@@ -512,8 +512,13 @@ describe("/map/[area] names nothing past the current mission", () => {
     ["the real data", real],
   ])("on %s, at every mission", { timeout: 120_000 }, async (_, curated) => {
     state.data = curated;
-    // A mark on every POI, hidden and service ones too, and an orphan.
-    state.visits = new Set([...curated.pois.map((p) => p.id), "orphan-poi"]);
+    // Each sheet twice: a found POI shows its name and detail, an unfound
+    // easter egg its spoiler bar. Found marks every POI, hidden and service
+    // ones too, and an orphan.
+    const visitStates = {
+      found: new Set([...curated.pois.map((p) => p.id), "orphan-poi"]),
+      unfound: new Set<string>(),
+    };
     const leaks: string[] = [];
     for (const mission of curated.missions) {
       state.current = mission.slug;
@@ -537,13 +542,16 @@ describe("/map/[area] names nothing past the current mission", () => {
       ];
       for (const area of curated.areas) {
         if (!isAreaVisible(curated, area, mission.slug)) continue;
-        const markup = await renderArea(area.slug);
-        const where = `${mission.slug}/${area.slug}`;
-        for (const text of banned) {
-          if (markup.includes(text)) leaks.push(`${where}: ${text}`);
+        for (const [visited, visits] of Object.entries(visitStates)) {
+          state.visits = visits;
+          const markup = await renderArea(area.slug);
+          const where = `${mission.slug}/${area.slug} (${visited})`;
+          for (const text of banned) {
+            if (markup.includes(text)) leaks.push(`${where}: ${text}`);
+          }
+          if (AREA_SHEET_LOCK_WORDS.test(markup))
+            leaks.push(`${where}: unlock/locked`);
         }
-        if (AREA_SHEET_LOCK_WORDS.test(markup))
-          leaks.push(`${where}: unlock/locked`);
       }
     }
     expect(leaks).toEqual([]);
