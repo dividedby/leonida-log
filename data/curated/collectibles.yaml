@@ -41,7 +41,7 @@ sets:
     visible_after_mission: gone-fishing
     evidence:
       basis: two-sources
-      note: 'The game counts sets (18 sets, 480 cards; 15 sets are the game''s 100% and any 3 earn Don''t Touch My Deck; gta.wiki, VI Field Guide, KeenGamer), so the spots are grouped by set and the set counts in sections (owner ruling 2026-12-03, option A, by set): each card''s section is its set''s name, rows within a set run along the map by place, and people browse by place on the Map''s area sheets. Sets land whole, one or two per PR, because a sections-counted set is complete once all 18 sections exist; until then the set keeps its hand counter, and a data test holds each listed section to exactly its set''s card count. Listed so far: Los Santos Corkers (24), Los Santos Panic (24) and Backyard Wrestling (12). Spot ids are cards-<stem>-NN with NN the card''s in-game number (Progress, Collections, Collectible Cards; VI Field Guide and PowerPyx agree); the stems still to come are flamingos, narcos, manatees, futbol, swingers, penetrators, wrath, pounders, antm, delights, jack-of-hearts, nine1nine, ratface, right-wing and ed-comics. A card with two copies counts once, so its row names the permanent copy. gta.wiki says the sets unlock after Gone Fishing; VI Field Guide says from Chapter 1 with no mission named. "From the start" is read as the first free-roam mission. Sold cards stay counted. Of the Starlet Motel''s cards in Chapter 2 only Vicki (Delights 1) is missable (VI Field Guide and PowerPyx say the motel is the only copy; IGN lists a Southside rooftop one); Victor Maravilla (Corkers 2) and Bryson Powers (Narcos 1) are second copies with permanent ones elsewhere (VI Field Guide, PowerPyx, gta.wiki).'
+      note: 'The game counts sets (18 sets, 480 cards; 15 sets are the game''s 100% and any 3 earn Don''t Touch My Deck; gta.wiki, VI Field Guide, KeenGamer), so the spots are grouped by set and the set counts in sections (owner ruling 2026-12-03, option A, by set): each card''s section is its set''s name, rows within a set run along the map by place, and people browse by place on the Map''s area sheets. Sets land whole, one or two per PR, because a sections-counted set is complete once all 18 sections exist; until then the set keeps its hand counter, and a data test holds each listed section to exactly its set''s card count. Listed so far: Los Santos Corkers (24), Los Santos Panic (24), Los Santos Pounders (24) and Backyard Wrestling (12). Spot ids are cards-<stem>-NN with NN the card''s in-game number (Progress, Collections, Collectible Cards; VI Field Guide and PowerPyx agree); the stems still to come are flamingos, narcos, manatees, futbol, swingers, penetrators, wrath, antm, delights, jack-of-hearts, nine1nine, ratface, right-wing and ed-comics. A card with two copies counts once, so its row names the permanent copy. gta.wiki says the sets unlock after Gone Fishing; VI Field Guide says from Chapter 1 with no mission named. "From the start" is read as the first free-roam mission. Sold cards stay counted. Of the Starlet Motel''s cards in Chapter 2 only Vicki (Delights 1) is missable (VI Field Guide and PowerPyx say the motel is the only copy; IGN lists a Southside rooftop one); Victor Maravilla (Corkers 2) and Bryson Powers (Narcos 1) are second copies with permanent ones elsewhere (VI Field Guide, PowerPyx, gta.wiki).'
     sources:
       - url: https://gta.wiki/w/Collectible_Card_Sets
         title: "gta.wiki: Collectible Card Sets"
@@ -1006,6 +1006,504 @@ sets:
             accessed: 2026-12-04
           - url: https://www.ign.com/wikis/gta-6/All_Los_Santos_Panic_Basketball_Card_Locations
             title: "IGN: all Los Santos Panic basketball card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-04
+      - id: cards-pounders-03
+        area: key-lento
+        section: "Los Santos Pounders"
+        location: "#03 Lionel Taber: Key Lento, Dolphin Dr party house; upstairs, bathroom left as you come in; on the toilet."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Key Lento, the party house on Dolphin Dr: up the stairs, the bathroom to the left of the entrance, on the toilet: the VI Field Guide, PowerPyx (inside a house, in the bathroom), IGN (northern Key Lento) and Push Square (up the stairs, the bathroom to the left of the entrance, discarded on the toilet); gta.wiki agrees (on the toilet). This is the Standard card (IGN). Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1). (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/los-santos-pounders/
+            title: "VI Field Guide: Los Santos Pounders cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-los-santos-pounders-collectible-card-set-locations/
+            title: "PowerPyx: Los Santos Pounders card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Los_Santos_Pounders_Football_Card_Locations
+            title: "IGN: all Los Santos Pounders football card locations"
+            accessed: 2026-12-04
+          - url: https://www.pushsquare.com/guides/gta-6-los-santos-pounders-card-locations
+            title: "Push Square: Los Santos Pounders card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-04
+      - id: cards-pounders-13
+        area: leonida-keys
+        section: "Los Santos Pounders"
+        location: "#13 Maximus Goldbart: Southwind, Cangrejo St docks. Ground level, under a house over the water: TV stand near the shed."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Southwind, a house over the water, on a TV stand at ground level by the built-in shed: PowerPyx (TV stand outside the shed downstairs) and IGN (TV stand on the underside of the house next to the shed, at the end of Cangrejo St over the water); gta.wiki agrees (ground floor, outside, on the TV console). The VI Field Guide puts the house across the street from the Cangrejo St dead-end hoop by the docks and calls the spot the screened porch, on the TV table, so the line does not say the house is at the end of the street, and files it under Goose Key. Southwind has no area of its own; gta.wiki puts it on Goose Key in the Leonida Keys region, so the row takes leonida-keys (as reading material 5). This is the Silver card (IGN). Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1). (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/los-santos-pounders/
+            title: "VI Field Guide: Los Santos Pounders cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-los-santos-pounders-collectible-card-set-locations/
+            title: "PowerPyx: Los Santos Pounders card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Los_Santos_Pounders_Football_Card_Locations
+            title: "IGN: all Los Santos Pounders football card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-04
+      - id: cards-pounders-01
+        area: watson-bay
+        section: "Los Santos Pounders"
+        location: "#01 Granian Beach: Kingston Rd, north Watson Bay. A white hoarder's house: first right-hand bedroom, on the floor."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Northern Watson Bay, a house on Kingston Rd: the first bedroom on the right, on the floor: the VI Field Guide, PowerPyx and IGN (a white hoarder's house). gta.wiki has a Granian Beach card in a yellow loot box in a Key Lento tower; a yellow box is random loot, so it is not a row (the VI Field Guide lists no yellow-box cards). This is the Standard card (IGN). Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1). (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/los-santos-pounders/
+            title: "VI Field Guide: Los Santos Pounders cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-los-santos-pounders-collectible-card-set-locations/
+            title: "PowerPyx: Los Santos Pounders card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Los_Santos_Pounders_Football_Card_Locations
+            title: "IGN: all Los Santos Pounders football card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-04
+      - id: cards-pounders-19
+        area: grassrivers
+        section: "Los Santos Pounders"
+        location: "#19 Laki Maivia: Cottonmouth Lake, southwest shore. A mini fridge in the trailer has the safe on top; code 44017."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "The southwest shore of Cottonmouth Lake, a trailer (IGN: red, white and yellow, off Old Fort Rd on the large southwestern island) with a safe on top of the minifridge: the VI Field Guide (the code is 44017, in the photos on the wall to the left of the safe), PowerPyx (code 44017) and IGN (the safe, no code); gta.wiki has a Laki Maivia card in a safe (filed as Leonida). The code is sourced and no tool is needed, so the safe adds no later gate. This is the Bronze card (IGN). Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1). (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/los-santos-pounders/
+            title: "VI Field Guide: Los Santos Pounders cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-los-santos-pounders-collectible-card-set-locations/
+            title: "PowerPyx: Los Santos Pounders card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Los_Santos_Pounders_Football_Card_Locations
+            title: "IGN: all Los Santos Pounders football card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-04
+      - id: cards-pounders-14
+        area: salton
+        section: "Los Santos Pounders"
+        location: "#14 Maximus Goldbart: south Salton, SW 7th Ave. Chess table at the garage entrance has the card in its slot."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Southern Salton, outside the entrance of a parking garage off SW 7th Ave, in the card slot of the chess table: the VI Field Guide, PowerPyx (chess table just outside the building) and IGN (a card holder in the table, in front of the city parking department's garage); gta.wiki lists a Deep Red Maximus Goldbart card under Vice City. This is the Deep Red card (IGN). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); the area itself is open from the start. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/los-santos-pounders/
+            title: "VI Field Guide: Los Santos Pounders cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-los-santos-pounders-collectible-card-set-locations/
+            title: "PowerPyx: Los Santos Pounders card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Los_Santos_Pounders_Football_Card_Locations
+            title: "IGN: all Los Santos Pounders football card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-04
+      - id: cards-pounders-07
+        area: rockridge
+        section: "Los Santos Pounders"
+        location: "#07 Sione Apa: northeast Rockridge, Rialto Cswy. Brightly coloured apartments, top floor: a desk in the back room."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Rockridge, the brightly coloured apartment complex (IGN: on Rialto Cswy, northeastern Rockridge): up to the top floor, in an apartment's back room, on a desk: the VI Field Guide, PowerPyx and IGN. The apartment number differs (PowerPyx 23, IGN 21), so the line leaves it out. This is the Silver card (IGN). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); the area itself is open from the start. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/los-santos-pounders/
+            title: "VI Field Guide: Los Santos Pounders cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-los-santos-pounders-collectible-card-set-locations/
+            title: "PowerPyx: Los Santos Pounders card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Los_Santos_Pounders_Football_Card_Locations
+            title: "IGN: all Los Santos Pounders football card locations"
+            accessed: 2026-12-04
+      - id: cards-pounders-08
+        area: vice-city
+        section: "Los Santos Pounders"
+        location: "#08 Sione Apa: Tequesta, Vice Seven Condominiums. Gym's southern changing room: the card sits on a bench by the lockers."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Tequesta, the gym at the Vice Seven Condominiums, in the southern changing room, on the corner of a bench by the lockers: the VI Field Guide (southern changing room), PowerPyx (locker room) and IGN (a bench corner in the locker room, near the rooftop bar); gta.wiki agrees (locker room, on a bench next to the lockers). Tequesta has no area of its own, so the row sits on Vice City. This is the Deep Red card (IGN). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); the area itself is open from the start. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/los-santos-pounders/
+            title: "VI Field Guide: Los Santos Pounders cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-los-santos-pounders-collectible-card-set-locations/
+            title: "PowerPyx: Los Santos Pounders card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Los_Santos_Pounders_Football_Card_Locations
+            title: "IGN: all Los Santos Pounders football card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-04
+      - id: cards-pounders-24
+        area: vice-city
+        section: "Los Santos Pounders"
+        location: "#24 Randolph Topolski: Tequesta, SE 2nd Ave. Fenestra Plaza, under the rooftop helipad: by a chair at the sealed door."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Tequesta, the roof of the Fenestra Plaza tower, under the helipad, by the roof door that cannot be opened: the VI Field Guide and PowerPyx (next to a chair) and IGN (SE 2nd Ave; wedged inside a magazine by the door), so the object differs and the line follows the two guides that say a chair. No guide says how to get up there. Tequesta has no area of its own, so the row sits on Vice City. This is the Gold card (IGN); gta.wiki lists a Gold Randolph Topolski card under Vice City. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); the area itself is open from the start. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/los-santos-pounders/
+            title: "VI Field Guide: Los Santos Pounders cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-los-santos-pounders-collectible-card-set-locations/
+            title: "PowerPyx: Los Santos Pounders card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Los_Santos_Pounders_Football_Card_Locations
+            title: "IGN: all Los Santos Pounders football card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-04
+      - id: cards-pounders-10
+        area: vice-beach
+        section: "Los Santos Pounders"
+        location: "#10 Dravy Mease: Washington Beach, Cubera Ln. Poolside apartments' second-floor walkway; card beside a sports memorabilia box."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Washington Beach, an apartment building with a pool: on the second-floor walkway on the pool side, by a box of sports memorabilia on the floor: the VI Field Guide and PowerPyx. IGN puts a Dravy Mease card in a yellow-and-teal waterfront apartment building off Cubera Ln in northwestern Washington Beach, on the floor at the corner of the second-floor balcony at the back, which reads as the same building but names no box, so the line follows the two guides. Washington Beach is not an area (areas.yaml), so the row takes Vice Beach. This is the Silver card (IGN); gta.wiki lists a Silver Dravy Mease card under Vice Beach. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); the area itself is open from the start. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/los-santos-pounders/
+            title: "VI Field Guide: Los Santos Pounders cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-los-santos-pounders-collectible-card-set-locations/
+            title: "PowerPyx: Los Santos Pounders card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Los_Santos_Pounders_Football_Card_Locations
+            title: "IGN: all Los Santos Pounders football card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-04
+      - id: cards-pounders-12
+        area: vice-beach
+        section: "Los Santos Pounders"
+        location: "#12 Dravy Mease: Vice Beach, Muscle Sands beach gym. In its shipping container, hanging from the back locker's top."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "The Muscle Sands outdoor gym on the beach at Ocean Beach: inside the shipping container, hanging from the top of a locker at the back: the VI Field Guide, PowerPyx and IGN. Ocean Beach is a neighbourhood of Vice Beach (gta.wiki), so the row takes Vice Beach, and the line says Vice Beach because Ocean Beach is the title of a later mission. This is the Yellow card (IGN). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); the area itself is open from the start. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/los-santos-pounders/
+            title: "VI Field Guide: Los Santos Pounders cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-los-santos-pounders-collectible-card-set-locations/
+            title: "PowerPyx: Los Santos Pounders card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Los_Santos_Pounders_Football_Card_Locations
+            title: "IGN: all Los Santos Pounders football card locations"
+            accessed: 2026-12-04
+      - id: cards-pounders-18
+        area: vice-beach
+        section: "Los Santos Pounders"
+        location: "#18 Rider Butler: Vice Beach, Hummingbird Park. Card on the low concrete seat around the public pool's palm tree."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "The public pool in Hummingbird Park at Ocean Beach, on the low seat (IGN: the concrete base) around a palm tree beside the pool: the VI Field Guide, PowerPyx (a bench in the pool area) and IGN; gta.wiki lists a Gold Rider Butler card under Vice Beach. Ocean Beach is a neighbourhood of Vice Beach (gta.wiki), so the row takes Vice Beach, and the line says Vice Beach because Ocean Beach is the title of a later mission. This is the Gold card (IGN). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); the area itself is open from the start. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/los-santos-pounders/
+            title: "VI Field Guide: Los Santos Pounders cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-los-santos-pounders-collectible-card-set-locations/
+            title: "PowerPyx: Los Santos Pounders card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Los_Santos_Pounders_Football_Card_Locations
+            title: "IGN: all Los Santos Pounders football card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-04
+      - id: cards-pounders-20
+        area: vice-beach
+        section: "Los Santos Pounders"
+        location: "#20 Laki Maivia: Vice Beach, Atlantic Ave at Viola St. Top-floor ladder by purple lights; roof lounge, near workout gear."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "An apartment building at Ocean Beach: to the top floor, up the ladder where the purple lights are, to a rooftop lounge, on the ground by the workout equipment: the VI Field Guide, PowerPyx and IGN (a light-blue building at Atlantic Ave and Viola St, southern Ocean Beach, next to a gym bag in the roof courtyard). Ocean Beach is a neighbourhood of Vice Beach (gta.wiki), so the row takes Vice Beach, and the line says Vice Beach because Ocean Beach is the title of a later mission. This is the Silver card (IGN). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); the area itself is open from the start. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/los-santos-pounders/
+            title: "VI Field Guide: Los Santos Pounders cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-los-santos-pounders-collectible-card-set-locations/
+            title: "PowerPyx: Los Santos Pounders card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Los_Santos_Pounders_Football_Card_Locations
+            title: "IGN: all Los Santos Pounders football card locations"
+            accessed: 2026-12-04
+      - id: cards-pounders-11
+        area: hamlet
+        section: "Los Santos Pounders"
+        location: "#11 Dravy Mease: Hamlet. Skeeter's bar, Aminita Rd; the card rests on the railing out front."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Southern Hamlet, Skeeter's bar on Aminita Rd, on the railing of the front patio next to a table: the VI Field Guide, PowerPyx (banister in front of the bar) and IGN; gta.wiki lists a red Dravy Mease card under Hamlet. This is the Deep Red card (IGN). Gate: Welcome to Vice City, Vice-Dale places take the Vice City gate. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/los-santos-pounders/
+            title: "VI Field Guide: Los Santos Pounders cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-los-santos-pounders-collectible-card-set-locations/
+            title: "PowerPyx: Los Santos Pounders card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Los_Santos_Pounders_Football_Card_Locations
+            title: "IGN: all Los Santos Pounders football card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-04
+      - id: cards-pounders-22
+        area: hamlet
+        section: "Los Santos Pounders"
+        location: "#22 Randolph Topolski: Hamlet, Farmers Walk. Farm shack: look on the floor in its corner, under a folding chair."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Hamlet, a small maintenance shed beside a farm, on the floor under a folding chair: the VI Field Guide and PowerPyx (the little shack); IGN has the same shed on Farmers Walk and calls the town southern Bluegrass, the dissent on the town, and gta.wiki lists a Bronze Randolph Topolski card under Hamlet, which fits the guides. This is the Bronze card (IGN). Gate: Welcome to Vice City, Vice-Dale places take the Vice City gate. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/los-santos-pounders/
+            title: "VI Field Guide: Los Santos Pounders cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-los-santos-pounders-collectible-card-set-locations/
+            title: "PowerPyx: Los Santos Pounders card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Los_Santos_Pounders_Football_Card_Locations
+            title: "IGN: all Los Santos Pounders football card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-04
+      - id: cards-pounders-16
+        area: vice-dale-county
+        section: "Los Santos Pounders"
+        location: "#16 Rider Butler: southwest Balsero, NW 22nd Pl. Red trailer: the living room bookcase has it on the middle shelf."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Southwestern Balsero, a red mobile home on NW 22nd Pl, in the living room, on the middle shelf of the bookcase: the VI Field Guide (the bookcase in the living room), PowerPyx (the living room) and IGN (NW 22nd Pl, the middle shelf); gta.wiki lists a Bronze Rider Butler card under Vice City. Balsero has no area of its own and the VI Field Guide files it under Vice-Dale County, so the row takes the county (as Corkers 20). This is the Bronze card (IGN). Gate: Welcome to Vice City, Vice-Dale places take the Vice City gate. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/los-santos-pounders/
+            title: "VI Field Guide: Los Santos Pounders cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-los-santos-pounders-collectible-card-set-locations/
+            title: "PowerPyx: Los Santos Pounders card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Los_Santos_Pounders_Football_Card_Locations
+            title: "IGN: all Los Santos Pounders football card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-04
+      - id: cards-pounders-21
+        area: vice-dale-county
+        section: "Los Santos Pounders"
+        location: "#21 Laki Maivia: Rialto Cswy, Casanova Island, north end. Upstairs gym in the white mansion: card on the TV stand."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "The north end of Casanova Island, a white modern mansion (IGN: on Rialto Cswy), in the gym on the second floor, on the TV stand: the VI Field Guide (its list files it as Vespucci Island, its text as Casanova Island), PowerPyx (the Rialto Islands, the workout room on the second floor, no stand named) and IGN. The island has no area of its own and the VI Field Guide files it under Vice-Dale County, so the row takes the county (as reading material 25). This is the Gold card (IGN). Gate: Welcome to Vice City, Vice-Dale places take the Vice City gate. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/los-santos-pounders/
+            title: "VI Field Guide: Los Santos Pounders cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-los-santos-pounders-collectible-card-set-locations/
+            title: "PowerPyx: Los Santos Pounders card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Los_Santos_Pounders_Football_Card_Locations
+            title: "IGN: all Los Santos Pounders football card locations"
+            accessed: 2026-12-04
+      - id: cards-pounders-05
+        area: ambrosia
+        section: "Los Santos Pounders"
+        location: "#05 Benjamin Quintana: north Ambrosia, Reservoir St, by the Copperheads field. Pavilion windowsill, on the side with the canopy."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Northern Ambrosia, the recreation pavilion at the Copperheads ball field (IGN: Reservoir St), on a windowsill on the side under the canopy: the VI Field Guide, PowerPyx and IGN; gta.wiki lists a Standard Benjamin Quintana card under Ambrosia. This is the Standard card (IGN). Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide files Kelly County under Chapter 2 but no source ties the card to a mission, as with the reading material's Port Gellhorn and Ambrosia rows). (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/los-santos-pounders/
+            title: "VI Field Guide: Los Santos Pounders cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-los-santos-pounders-collectible-card-set-locations/
+            title: "PowerPyx: Los Santos Pounders card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Los_Santos_Pounders_Football_Card_Locations
+            title: "IGN: all Los Santos Pounders football card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-04
+      - id: cards-pounders-06
+        area: port-gellhorn
+        section: "Los Santos Pounders"
+        location: "#06 Bingo Johnson: western Port Gellhorn, Gellhorn Ave's dirt roads. Trailer painted green and white; card stuck to the fridge."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Western Port Gellhorn, a green-and-white trailer on the dirt roads off Gellhorn Ave, attached to the fridge in the kitchen, on the left as you enter: the VI Field Guide, PowerPyx, IGN and Push Square (immediately to the left inside, attached to the fridge); gta.wiki agrees (in the kitchen). This is the Standard card (IGN). Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide files Kelly County under Chapter 2 but no source ties the card to a mission, as with the reading material's Port Gellhorn and Ambrosia rows). (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/los-santos-pounders/
+            title: "VI Field Guide: Los Santos Pounders cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-los-santos-pounders-collectible-card-set-locations/
+            title: "PowerPyx: Los Santos Pounders card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Los_Santos_Pounders_Football_Card_Locations
+            title: "IGN: all Los Santos Pounders football card locations"
+            accessed: 2026-12-04
+          - url: https://www.pushsquare.com/guides/gta-6-los-santos-pounders-card-locations
+            title: "Push Square: Los Santos Pounders card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-04
+      - id: cards-pounders-23
+        area: kelly-county
+        section: "Los Santos Pounders"
+        location: "#23 Randolph Topolski: Manifest Canyon, near SR-73. Farmer Scrumpy's orchard barn: climb the tractor out back to the upper room."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Manifest Canyon, the apple orchard (IGN: Farmer Scrumpy's Red Apple Orchard, near SR-73): climb the tractor parked at the back of the barn to the upper room, where the card is (IGN: on a crate next to an old TV): the VI Field Guide, PowerPyx and IGN; gta.wiki agrees (the room at the top of the barn, reached by the tractor, filed under Port Gellhorn). The same room holds a reading material row (reading 29). Manifest Canyon has no area of its own, so the row takes Kelly County. This is the Silver card (IGN). Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide files Kelly County under Chapter 2 but no source ties the card to a mission, as with the reading material's Port Gellhorn and Ambrosia rows). (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/los-santos-pounders/
+            title: "VI Field Guide: Los Santos Pounders cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-los-santos-pounders-collectible-card-set-locations/
+            title: "PowerPyx: Los Santos Pounders card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Los_Santos_Pounders_Football_Card_Locations
+            title: "IGN: all Los Santos Pounders football card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-04
+      - id: cards-pounders-02
+        area: leonard-county
+        section: "Los Santos Pounders"
+        location: "#02 Zander Paton: Waning Sands' eastern island, north shore pavilion. Out back, on the stone railing near a bench."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Waning Sands, the seaside pavilion on the north shore of the eastern island, outside behind the building on the stone railing by a bench: the VI Field Guide, PowerPyx (near the bench outside the pavilion) and IGN (on top of the stone railing). gta.wiki has a Zander Paton card inside a Key Lento bungalow, on the fridge, one tier-B entry against three guides, so it is not used. Waning Sands has no area of its own, so the row takes Leonard County. This is the Standard card (IGN); gta.wiki lists a Standard Zander Paton card under Leonida. Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Lummox County under Chapter 2 and Leonard County under Chapter 3, but no source ties the card to a mission, and the reading material's and POIs' Leonard and Lummox rows use this gate. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/los-santos-pounders/
+            title: "VI Field Guide: Los Santos Pounders cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-los-santos-pounders-collectible-card-set-locations/
+            title: "PowerPyx: Los Santos Pounders card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Los_Santos_Pounders_Football_Card_Locations
+            title: "IGN: all Los Santos Pounders football card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-04
+      - id: cards-pounders-04
+        area: leonard-county
+        section: "Los Santos Pounders"
+        location: "#04 Tyson Brooks: Waning Sands, northwest, by I-297. A farmhouse's garage stands apart; card on that garage's corner counter."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Northwestern Waning Sands, the detached garage of a farmhouse near I-297, on the counter in the corner: the VI Field Guide and PowerPyx (inside a garage, on the counter) and IGN (the farmhouse, the corner of the counter). gta.wiki has a Tyson Brooks card in a phone box at the top of a Key Lento tower, which reads as random loot (a yellow box), so it is not a row. Waning Sands has no area of its own, so the row takes Leonard County. This is the Standard card (IGN). Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Lummox County under Chapter 2 and Leonard County under Chapter 3, but no source ties the card to a mission, and the reading material's and POIs' Leonard and Lummox rows use this gate. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/los-santos-pounders/
+            title: "VI Field Guide: Los Santos Pounders cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-los-santos-pounders-collectible-card-set-locations/
+            title: "PowerPyx: Los Santos Pounders card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Los_Santos_Pounders_Football_Card_Locations
+            title: "IGN: all Los Santos Pounders football card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-04
+      - id: cards-pounders-15
+        area: leonard-county
+        section: "Los Santos Pounders"
+        location: "#15 Maximus Goldbart: Waning Sands, Flamingo Pkwy. Rear shelf, waterfront villa's northeastern garage, east of the Pay 'n' Spray."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Waning Sands, the garage of the villa east of the Pay 'n' Spray, on a shelf on the back wall: the VI Field Guide and PowerPyx (shelf on the back wall of the garage) and IGN (the corner of a shelf on the back wall of the northeastern garage in front of the large waterfront mansion on Flamingo Pkwy). gta.wiki has a Maximus Goldbart card in a Waning Sands garage on the left side by the tool rack, the dissent on the spot. Waning Sands has no area of its own, so the row takes Leonard County. This is the Yellow card (IGN). Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Lummox County under Chapter 2 and Leonard County under Chapter 3, but no source ties the card to a mission, and the reading material's and POIs' Leonard and Lummox rows use this gate. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/los-santos-pounders/
+            title: "VI Field Guide: Los Santos Pounders cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-los-santos-pounders-collectible-card-set-locations/
+            title: "PowerPyx: Los Santos Pounders card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Los_Santos_Pounders_Football_Card_Locations
+            title: "IGN: all Los Santos Pounders football card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-04
+      - id: cards-pounders-17
+        area: millport
+        section: "Los Santos Pounders"
+        location: "#17 Rider Butler: southeast Millport. The train station's platform floor, beside the tracks, with a bench and payphone either side."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Southeastern Millport, the train station, on the ground of the platform between a bench and a payphone by the tracks: the VI Field Guide, PowerPyx (on the floor by a bench) and IGN; gta.wiki lists a Silver Rider Butler card under Leonida. This is the Silver card (IGN). Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Lummox County under Chapter 2 and Leonard County under Chapter 3, but no source ties the card to a mission, and the reading material's and POIs' Leonard and Lummox rows use this gate. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/los-santos-pounders/
+            title: "VI Field Guide: Los Santos Pounders cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-los-santos-pounders-collectible-card-set-locations/
+            title: "PowerPyx: Los Santos Pounders card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Los_Santos_Pounders_Football_Card_Locations
+            title: "IGN: all Los Santos Pounders football card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-04
+      - id: cards-pounders-09
+        area: grayson
+        section: "Los Santos Pounders"
+        location: "#09 Sione Apa: Grayson, on SR-45. Outside Stick's Bar, a magazine by the side porch's door holds the card."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Grayson, Stick's Bar on SR-45, on the deck around the building, tucked inside a magazine by the side door: the VI Field Guide, PowerPyx (on the side of the house, on the porch, tucked in a magazine) and IGN. Grayson is a district of Lummox County (areas.yaml). This is the Yellow card (IGN); gta.wiki lists a Yellow Sione Apa card under Leonida. Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Lummox County under Chapter 2 and Leonard County under Chapter 3, but no source ties the card to a mission, and the reading material's and POIs' Leonard and Lummox rows use this gate. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/los-santos-pounders/
+            title: "VI Field Guide: Los Santos Pounders cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-los-santos-pounders-collectible-card-set-locations/
+            title: "PowerPyx: Los Santos Pounders card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Los_Santos_Pounders_Football_Card_Locations
+            title: "IGN: all Los Santos Pounders football card locations"
             accessed: 2026-12-04
           - url: https://gta.wiki/w/Collectible_Card_Sets
             title: "gta.wiki: Collectible Card Sets"
