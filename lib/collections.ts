@@ -17,7 +17,7 @@ import {
   visibleSpots,
   type LockedRow,
 } from "./gates";
-import { setHref, spotRow, type SpotRowView } from "./spots";
+import { regionTag, setHref, spotRow, type SpotRowView } from "./spots";
 
 /**
  * View model for the Collections screen (ADR 0016). Pages only render it. A
@@ -66,6 +66,11 @@ export interface CounterRowView {
    * says "You had counted N before spots were listed". Null otherwise.
    */
   oldCount: number | null;
+  /**
+   * What the count counts, said after it: "sets" for a set counted in sections
+   * ("N of M sets"); absent for a set counted in spots ("N of M found" / "N of M").
+   */
+  unit?: "sets";
   /** The set's page; null while the set lists no spots. */
   href: string | null;
 }
@@ -161,6 +166,7 @@ function counterRow(
     },
     complete,
     oldCount: complete && storedCount > found ? storedCount : null,
+    ...(set.counts === "sections" ? { unit: "sets" as const } : {}),
     href: (set.spots?.length ?? 0) > 0 ? setHref(set) : null,
   };
 }
@@ -222,7 +228,10 @@ export interface SpotGroup {
 export interface SetPageView {
   id: string;
   name: string;
-  /** "N of M found" on a complete set; "N of M" (the stored count) on a partial one. */
+  /**
+   * "N of M sets" on a set counted in sections; else "N of M found" on a
+   * complete set and "N of M" (the stored count) on a partial one.
+   */
   subtitle: string;
   /**
    * The set's CounterRow: a read-only count when complete, else the stepper.
@@ -241,9 +250,11 @@ export interface SetPageView {
 /**
  * The page of one collectible set (ADR 0023). Null for an unknown id, a hidden
  * set and a set that lists no spots, so the route can't tell them apart. Spots
- * show once visible, grouped by section when they carry one (each row then
- * tagged with its area) and by area otherwise, headings in the order each
- * one's first spot is listed; hidden ones are only the LockedRow's count and
+ * show once visible, grouped by section when they carry one and by area
+ * otherwise, headings in the order each one's first spot is listed. Under a
+ * section a row's tag is its area rolled up to region (`regionTag`), and a
+ * section whose visible rows all roll up to one area has no tags, since its
+ * heading already says where; a hidden spot never counts toward that; hidden ones are only the LockedRow's count and
  * unlock mission, never their text, section, area or id, so a section with no
  * visible spot has no heading. `counts` and `checked` may hold any ids; only
  * this set's and its visible spots' are read.
@@ -276,10 +287,17 @@ export function setPageView(
     // A section is named by its label; an area by its visible tag.
     const title = bySection ? key : areaTag(data, current, key)?.name;
     if (title === undefined) continue;
-    // Where a heading is not an area, each row says its own.
-    const rows = inGroup.map((p) =>
-      spotRow(data, current, p, checked, bySection ? undefined : true),
-    );
+    const rows = inGroup.map((p) => spotRow(data, current, p, checked, true));
+    if (bySection) {
+      // Where a heading is not an area, rows say their own, one level for all.
+      const tags = inGroup.map((p) => regionTag(data, current, p.area));
+      if (new Set(tags.map((t) => t?.slug)).size > 1) {
+        rows.forEach((row, i) => {
+          const tag = tags[i];
+          if (tag !== undefined) row.area = tag;
+        });
+      }
+    }
     groups.push({
       key,
       title,
@@ -292,9 +310,12 @@ export function setPageView(
   return {
     id: set.id,
     name: set.name,
-    subtitle: counter.complete
-      ? `${counter.found} of ${counter.total} found`
-      : `${counter.found} of ${counter.total}`,
+    subtitle:
+      counter.unit !== undefined
+        ? `${counter.found} of ${counter.total} ${counter.unit}`
+        : counter.complete
+          ? `${counter.found} of ${counter.total} found`
+          : `${counter.found} of ${counter.total}`,
     counter,
     groups,
     locked: lockedSpots(data, set, current),

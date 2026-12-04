@@ -10,6 +10,7 @@ import { thrownDigest } from "@/lib/test-fixtures/next";
 
 // sectionData: addSpots plus sec1, a sectioned set counted in sections.
 const data = sectionData();
+const mutated = vi.hoisted(() => ({ data: null as CuratedData | null }));
 const state = vi.hoisted(() => ({
   current: null as string | null,
   checked: new Set<string>(),
@@ -22,7 +23,7 @@ vi.mock("@/app/more/collections/actions", () => ({
   setCollectibleCount: vi.fn(),
 }));
 vi.mock("@/lib/server/data", () => ({
-  getCurated: () => data,
+  getCurated: () => mutated.data ?? data,
   getRepository: () => ({
     getProgress: () => ({ currentMission: state.current }),
     checkedItemIds: () => state.checked,
@@ -166,7 +167,7 @@ describe("/more/collections/[id]", () => {
   });
 
   describe("a sectioned set", () => {
-    it("lists the visible spots under a heading per section, with done/total, each row tagged with its area", async () => {
+    it("lists the visible spots under a heading per section, with done/total, and no tag where a section's rows share a region", async () => {
       state.current = "m5";
       state.checked = new Set(["sec1-01", "sec1-05"]);
       const root = parse(await render("sec1"));
@@ -180,15 +181,35 @@ describe("/more/collections/[id]", () => {
         "0/2",
         "1/1",
       ]);
-      // The row's area is its muted tag, not a heading.
-      expect(root.text).toContain("Region One");
-      expect(root.text).toContain("Region Two");
+      // Every section's visible rows share one area, so the headings say it.
+      expect(root.text).not.toContain("Region One");
+      expect(root.text).not.toContain("Region Two");
     });
 
-    it("counts the sets in sections: found of total on the hero", async () => {
+    it("tags every row of a section whose rows are in different regions", async () => {
+      state.current = "m5";
+      const clone = structuredClone(data);
+      const sec1 = clone.collectibles.find((s) => s.id === "sec1")!;
+      sec1.spots![0].area = "r2";
+      mutated.data = clone;
+      try {
+        const root = parse(await render("sec1"));
+        expect(root.text).toContain("Region One");
+        expect(root.text).toContain("Region Two");
+      } finally {
+        mutated.data = null;
+      }
+    });
+
+    it("counts the sets in sections: sets of total on the hero and the bar, a spots set stays found", async () => {
       state.current = "m5";
       state.checked = new Set(["sec1-01", "sec1-03"]);
-      expect(await render("sec1")).toContain(">1 of 3 found<");
+      const markup = await render("sec1");
+      expect(markup).toContain(">1 of 3 sets<");
+      expect(markup).not.toContain("1 of 3 found");
+      expect(markup).toContain('aria-label="Set sec1: 1 of 3 sets"');
+      state.checked = new Set(["sp1-01"]);
+      expect(await render("sp1")).toContain(">1 of 4 found<");
     });
 
     it("never renders a section's label while all its spots are hidden, but shows it once one is visible", async () => {

@@ -38,7 +38,8 @@ export function targetsLine(
  * each only where the view puts one (short of the total).
  *
  * A complete set (ADR 0023) counts its ticked spots: the stepper gives way to
- * a read-only "N of M found" with the same bar and ticks. A set with a page
+ * a read-only "N of M found" with the same bar and ticks. A set counted in
+ * sections says "N of M sets" instead, complete or not, in the labels too. A set with a page
  * (`href`) links its name there, with a chevron.
  *
  * On the set's own page `showName` is false: the hero already has the name and
@@ -55,6 +56,7 @@ export function CounterRow({
   trophy,
   ticks,
   complete,
+  unit,
   href,
   showName = true,
   action,
@@ -64,6 +66,8 @@ export function CounterRow({
   action: (formData: FormData) => void | Promise<void>;
 }) {
   const targets = targetsLine({ total, completionTarget, trophy });
+  // "5 of 18 sets" for a set counted in sections, else "5 of 18".
+  const count = `${found} of ${total}${unit ? ` ${unit}` : ""}`;
   const step = (
     label: string,
     to: number,
@@ -113,8 +117,8 @@ export function CounterRow({
                   )}
                 </span>
                 <span className={styles.of}>
-                  {found} of {total}
-                  {complete ? " found" : ""}
+                  {count}
+                  {complete && !unit ? " found" : ""}
                 </span>
               </>
             ) : null}
@@ -126,7 +130,7 @@ export function CounterRow({
               <details key={`${id}-${found}`} name="counter-number">
                 <summary
                   className={styles.value}
-                  aria-label={`${name}, ${found} of ${total}. Enter a number`}
+                  aria-label={`${name}, ${count}. Enter a number`}
                 >
                   {found}
                 </summary>
@@ -166,7 +170,7 @@ export function CounterRow({
       <div
         className={styles.bar}
         role="progressbar"
-        aria-label={`${name}: ${found} of ${total}`}
+        aria-label={`${name}: ${count}`}
         aria-valuemin={0}
         aria-valuemax={total}
         aria-valuenow={found}

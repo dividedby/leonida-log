@@ -4,7 +4,11 @@ import { beforeEach, describe, expect, it, vi } from "vitest";
 import { collectionsView } from "@/lib/collections";
 import type { CuratedData } from "@/lib/curated";
 import { loadCurated } from "@/lib/curated-load";
-import { fixtureData, spotData } from "@/lib/test-fixtures/curated";
+import {
+  fixtureData,
+  sectionData,
+  spotData,
+} from "@/lib/test-fixtures/curated";
 import { bannedAt, mixedChecked } from "@/lib/test-fixtures/hidden";
 import { thrownDigest } from "@/lib/test-fixtures/next";
 
@@ -349,6 +353,25 @@ describe("/more/collections", () => {
       expect(leaks).toEqual([]);
     },
   );
+});
+
+describe("/more/collections with a set counted in sections", () => {
+  beforeEach(() => {
+    state.data = sectionData();
+    state.current = "m5";
+  });
+
+  it("says sets after a sections set's count and in its labels, and found after a spots set's", () => {
+    state.checked = new Set(["sec1-01", "sec1-03", "sp1-01"]);
+    const root = parse(render());
+    expect(root.text).toContain("1 of 3 sets");
+    expect(root.text).not.toContain("1 of 3 found");
+    expect(root.text).toContain("1 of 4 found");
+    expect(root.querySelector('[aria-label="Set sec1: 1 of 3 sets"]')).not.toBe(
+      null,
+    );
+    expect(root.querySelector('[aria-label="Set sp1: 1 of 4"]')).not.toBe(null);
+  });
 });
 
 describe("/more/collections with spots (ADR 0023)", () => {
