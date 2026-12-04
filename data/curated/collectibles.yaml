@@ -1055,11 +1055,11 @@ sets:
       - id: kenton-10
         area: key-lento
         section: "Nuestra Señora de La Ética Laxa"
-        location: "Ancient Snuff Box: one of five treasures at La Ética Laxa; search the wreck with the metal detector."
+        location: "Ancient Snuff Box: one of five at La Ética Laxa; circle the wreck with the metal detector to find it."
         visible_after_mission: feng-shui
         evidence:
           basis: two-sources
-          note: "Name, set and site in PowerPyx and KeenGamer (2026-12-03). KeenGamer puts it below a purple sea fan by broken timbers and TechWiser near the ship's mast, so the line names only the treasure and the site. KeenGamer's first text sends the player here; the set's gate, Feng Shui, is kept."
+          note: "Name, set and site in PowerPyx and KeenGamer (2026-12-03). KeenGamer puts it below a purple sea fan by broken timbers and TechWiser near the ship's mast, so the line names only the treasure and the site. KeenGamer's first text sends the player here; the set's gate, Feng Shui, is kept. Re-checked 2026-12-03: KeenGamer (tier A) and itemlevel put it by a purple sea fan near the broken timbers; TechWiser and Gamesfuze put it by the mast. itemlevel and Gamesfuze look AI-written and share a publisher network, so the non-AI readings (KeenGamer, TechWiser) disagree and no position reaches the bar; the line stays a metal-detector search."
         sources:
           - url: https://www.keengamer.com/articles/guides/gta-6-all-7-kentons-treasure-set-locations-and-rewards/
             title: "KeenGamer: all 7 Kenton's treasure set locations"
@@ -1109,11 +1109,11 @@ sets:
       - id: kenton-13
         area: key-lento
         section: "Urca de Cinco Torres"
-        location: "Ancient Ceremonial Mask: one of the six pieces at Urca de Cinco Torres; sweep the wreck with the metal detector."
+        location: "Ancient Ceremonial Mask: dive Urca de Cinco Torres by the green islets and follow the metal detector."
         visible_after_mission: feng-shui
         evidence:
           basis: two-sources
-          note: "Name, set and site in PowerPyx and KeenGamer, the site also in the VI Field Guide (2026-12-03). Only TechWiser gives the position in the wreck, which is not enough, so the line names the treasure and the site. PowerPyx opens the set after Check in with Kenton (optional, Chapter 1), the VI Field Guide in the first batch; the set's gate, Feng Shui, is kept."
+          note: "Name, set and site in PowerPyx and KeenGamer, the site also in the VI Field Guide (2026-12-03). No tier-A source gives the position in the wreck, so the line names the treasure and the site. PowerPyx opens the set after Check in with Kenton (optional, Chapter 1), the VI Field Guide in the first batch; the set's gate, Feng Shui, is kept. Re-checked 2026-12-03: no tier-A source gives a position in this wreck; only TechWiser, Magic Game World and itemlevel do (the last two look AI-written), so no position reaches the bar and the line stays a metal-detector search."
         sources:
           - url: https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/
             title: "PowerPyx: all Kenton sets locations (Search the Dive Sites)"
@@ -1127,11 +1127,11 @@ sets:
       - id: kenton-14
         area: key-lento
         section: "Urca de Cinco Torres"
-        location: "Ceremonial Plate: found at the Urca de Cinco Torres wreck; one of six pieces, located with the metal detector."
+        location: "Ceremonial Plate: another Cinco Torres find; let the metal detector lead you across the wreck."
         visible_after_mission: feng-shui
         evidence:
           basis: two-sources
-          note: "Name, set and site in PowerPyx and KeenGamer, the site also in the VI Field Guide (2026-12-03). Only TechWiser gives the position in the wreck, which is not enough, so the line names the treasure and the site. PowerPyx opens the set after Check in with Kenton (optional, Chapter 1), the VI Field Guide in the first batch; the set's gate, Feng Shui, is kept."
+          note: "Name, set and site in PowerPyx and KeenGamer, the site also in the VI Field Guide (2026-12-03). No tier-A source gives the position in the wreck, so the line names the treasure and the site. PowerPyx opens the set after Check in with Kenton (optional, Chapter 1), the VI Field Guide in the first batch; the set's gate, Feng Shui, is kept. Re-checked 2026-12-03: no tier-A source gives a position in this wreck; only TechWiser, Magic Game World and itemlevel do (the last two look AI-written), so no position reaches the bar and the line stays a metal-detector search."
         sources:
           - url: https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/
             title: "PowerPyx: all Kenton sets locations (Search the Dive Sites)"
@@ -1145,11 +1145,11 @@ sets:
       - id: kenton-15
         area: key-lento
         section: "Urca de Cinco Torres"
-        location: "Golden Glove: part of the Urca de Cinco Torres set of six; use the metal detector at the wreck."
+        location: "Golden Glove: hidden at Urca de Cinco Torres; sweep the wreck slowly until the detector signals."
         visible_after_mission: feng-shui
         evidence:
           basis: two-sources
-          note: "Name, set and site in PowerPyx and KeenGamer, the site also in the VI Field Guide (2026-12-03). Only TechWiser gives the position in the wreck, which is not enough, so the line names the treasure and the site. PowerPyx opens the set after Check in with Kenton (optional, Chapter 1), the VI Field Guide in the first batch; the set's gate, Feng Shui, is kept."
+          note: "Name, set and site in PowerPyx and KeenGamer, the site also in the VI Field Guide (2026-12-03). No tier-A source gives the position in the wreck, so the line names the treasure and the site. PowerPyx opens the set after Check in with Kenton (optional, Chapter 1), the VI Field Guide in the first batch; the set's gate, Feng Shui, is kept. Re-checked 2026-12-03: no tier-A source gives a position in this wreck; only TechWiser, Magic Game World and itemlevel do (the last two look AI-written), so no position reaches the bar and the line stays a metal-detector search."
         sources:
           - url: https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/
             title: "PowerPyx: all Kenton sets locations (Search the Dive Sites)"
@@ -1163,11 +1163,11 @@ sets:
       - id: kenton-16
         area: key-lento
         section: "Urca de Cinco Torres"
-        location: "Jade-Eye Cup: one of the six pieces at Urca de Cinco Torres; sweep the wreck with the metal detector."
+        location: "Jade-Eye Cup: on the Cinco Torres site; work around the hull with the metal detector running."
         visible_after_mission: feng-shui
         evidence:
           basis: two-sources
-          note: "Name, set and site in PowerPyx and KeenGamer, the site also in the VI Field Guide (2026-12-03). Only TechWiser gives the position in the wreck, which is not enough, so the line names the treasure and the site. PowerPyx opens the set after Check in with Kenton (optional, Chapter 1), the VI Field Guide in the first batch; the set's gate, Feng Shui, is kept."
+          note: "Name, set and site in PowerPyx and KeenGamer, the site also in the VI Field Guide (2026-12-03). No tier-A source gives the position in the wreck, so the line names the treasure and the site. PowerPyx opens the set after Check in with Kenton (optional, Chapter 1), the VI Field Guide in the first batch; the set's gate, Feng Shui, is kept. Re-checked 2026-12-03: no tier-A source gives a position in this wreck; only TechWiser, Magic Game World and itemlevel do (the last two look AI-written), so no position reaches the bar and the line stays a metal-detector search."
         sources:
           - url: https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/
             title: "PowerPyx: all Kenton sets locations (Search the Dive Sites)"
@@ -1181,11 +1181,11 @@ sets:
       - id: kenton-17
         area: key-lento
         section: "Urca de Cinco Torres"
-        location: "Rusty Doubloon: found at the Urca de Cinco Torres wreck; one of six pieces, located with the metal detector."
+        location: "Rusty Doubloon: lies at Urca de Cinco Torres; pass over the wreck with the metal detector to locate it."
         visible_after_mission: feng-shui
         evidence:
           basis: two-sources
-          note: "Name, set and site in PowerPyx and KeenGamer, the site also in the VI Field Guide (2026-12-03). Only TechWiser gives the position in the wreck, which is not enough, so the line names the treasure and the site. PowerPyx opens the set after Check in with Kenton (optional, Chapter 1), the VI Field Guide in the first batch; the set's gate, Feng Shui, is kept."
+          note: "Name, set and site in PowerPyx and KeenGamer, the site also in the VI Field Guide (2026-12-03). No tier-A source gives the position in the wreck, so the line names the treasure and the site. PowerPyx opens the set after Check in with Kenton (optional, Chapter 1), the VI Field Guide in the first batch; the set's gate, Feng Shui, is kept. Re-checked 2026-12-03: no tier-A source gives a position in this wreck; only TechWiser, Magic Game World and itemlevel do (the last two look AI-written), so no position reaches the bar and the line stays a metal-detector search."
         sources:
           - url: https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/
             title: "PowerPyx: all Kenton sets locations (Search the Dive Sites)"
@@ -1199,11 +1199,11 @@ sets:
       - id: kenton-18
         area: key-lento
         section: "Urca de Cinco Torres"
-        location: "Sacred Necklace: part of the Urca de Cinco Torres set of six; use the metal detector at the wreck."
+        location: "Sacred Necklace: one of six at Cinco Torres; check each part of the wreck with the detector."
         visible_after_mission: feng-shui
         evidence:
           basis: two-sources
-          note: "Name, set and site in PowerPyx and KeenGamer, the site also in the VI Field Guide (2026-12-03). Only TechWiser gives the position in the wreck, which is not enough, so the line names the treasure and the site. PowerPyx opens the set after Check in with Kenton (optional, Chapter 1), the VI Field Guide in the first batch; the set's gate, Feng Shui, is kept."
+          note: "Name, set and site in PowerPyx and KeenGamer, the site also in the VI Field Guide (2026-12-03). No tier-A source gives the position in the wreck, so the line names the treasure and the site. PowerPyx opens the set after Check in with Kenton (optional, Chapter 1), the VI Field Guide in the first batch; the set's gate, Feng Shui, is kept. Re-checked 2026-12-03: no tier-A source gives a position in this wreck; only TechWiser, Magic Game World and itemlevel do (the last two look AI-written), so no position reaches the bar and the line stays a metal-detector search."
         sources:
           - url: https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/
             title: "PowerPyx: all Kenton sets locations (Search the Dive Sites)"
@@ -1217,11 +1217,11 @@ sets:
       - id: kenton-19
         area: key-lento
         section: "Nuestra Señora Lujuriosa"
-        location: "Ceremonial Bowl: one of the six pieces at Nuestra Señora Lujuriosa; sweep the wreck with the metal detector."
+        location: "Ceremonial Bowl: at Nuestra Señora Lujuriosa, off Key Lento's southeast side; sweep it with the metal detector."
         visible_after_mission: feng-shui
         evidence:
           basis: two-sources
-          note: "Name, set and site in PowerPyx and KeenGamer, the site also in the VI Field Guide (2026-12-03). Only TechWiser gives the position in the wreck, which is not enough, so the line names the treasure and the site. PowerPyx opens the set after Check in with Kenton (optional, Chapter 1), the VI Field Guide in its second stage; the set's gate, Feng Shui, is kept."
+          note: "Name, set and site in PowerPyx and KeenGamer, the site also in the VI Field Guide (2026-12-03). No tier-A source gives the position in the wreck, so the line names the treasure and the site. PowerPyx opens the set after Check in with Kenton (optional, Chapter 1), the VI Field Guide in its second stage; the set's gate, Feng Shui, is kept. Re-checked 2026-12-03: no tier-A source gives a position in this wreck; only TechWiser and Gamesfuze do (Gamesfuze looks AI-written), so no position reaches the bar and the line stays a metal-detector search."
         sources:
           - url: https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/
             title: "PowerPyx: all Kenton sets locations (Search the Dive Sites)"
@@ -1235,11 +1235,11 @@ sets:
       - id: kenton-20
         area: key-lento
         section: "Nuestra Señora Lujuriosa"
-        location: "Ceremonial Knife: found at the Lujuriosa wreck; one of six pieces, located with the metal detector."
+        location: "Ceremonial Knife: a Lujuriosa find; the metal detector leads you to it around the wreck."
         visible_after_mission: feng-shui
         evidence:
           basis: two-sources
-          note: "Name, set and site in PowerPyx and KeenGamer, the site also in the VI Field Guide (2026-12-03). Only TechWiser gives the position in the wreck, which is not enough, so the line names the treasure and the site. PowerPyx opens the set after Check in with Kenton (optional, Chapter 1), the VI Field Guide in its second stage; the set's gate, Feng Shui, is kept."
+          note: "Name, set and site in PowerPyx and KeenGamer, the site also in the VI Field Guide (2026-12-03). No tier-A source gives the position in the wreck, so the line names the treasure and the site. PowerPyx opens the set after Check in with Kenton (optional, Chapter 1), the VI Field Guide in its second stage; the set's gate, Feng Shui, is kept. Re-checked 2026-12-03: no tier-A source gives a position in this wreck; only TechWiser and Gamesfuze do (Gamesfuze looks AI-written), so no position reaches the bar and the line stays a metal-detector search."
         sources:
           - url: https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/
             title: "PowerPyx: all Kenton sets locations (Search the Dive Sites)"
@@ -1253,11 +1253,11 @@ sets:
       - id: kenton-21
         area: key-lento
         section: "Nuestra Señora Lujuriosa"
-        location: "Golden Llama: part of the Nuestra Señora Lujuriosa set of six; use the metal detector at the wreck."
+        location: "Golden Llama: hidden at the Lujuriosa wreck; pass over the site slowly with the detector."
         visible_after_mission: feng-shui
         evidence:
           basis: two-sources
-          note: "Name, set and site in PowerPyx and KeenGamer, the site also in the VI Field Guide (2026-12-03). Only TechWiser gives the position in the wreck, which is not enough, so the line names the treasure and the site. PowerPyx opens the set after Check in with Kenton (optional, Chapter 1), the VI Field Guide in its second stage; the set's gate, Feng Shui, is kept."
+          note: "Name, set and site in PowerPyx and KeenGamer, the site also in the VI Field Guide (2026-12-03). No tier-A source gives the position in the wreck, so the line names the treasure and the site. PowerPyx opens the set after Check in with Kenton (optional, Chapter 1), the VI Field Guide in its second stage; the set's gate, Feng Shui, is kept. Re-checked 2026-12-03: no tier-A source gives a position in this wreck; only TechWiser and Gamesfuze do (Gamesfuze looks AI-written), so no position reaches the bar and the line stays a metal-detector search."
         sources:
           - url: https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/
             title: "PowerPyx: all Kenton sets locations (Search the Dive Sites)"
@@ -1271,11 +1271,11 @@ sets:
       - id: kenton-22
         area: key-lento
         section: "Nuestra Señora Lujuriosa"
-        location: "Golden Statuette: one of the six pieces at Nuestra Señora Lujuriosa; sweep the wreck with the metal detector."
+        location: "Golden Statuette: on the Lujuriosa wreck; keep the detector running as you swim its length."
         visible_after_mission: feng-shui
         evidence:
           basis: two-sources
-          note: "Name, set and site in PowerPyx and KeenGamer, the site also in the VI Field Guide (2026-12-03). Only TechWiser gives the position in the wreck, which is not enough, so the line names the treasure and the site. PowerPyx opens the set after Check in with Kenton (optional, Chapter 1), the VI Field Guide in its second stage; the set's gate, Feng Shui, is kept."
+          note: "Name, set and site in PowerPyx and KeenGamer, the site also in the VI Field Guide (2026-12-03). No tier-A source gives the position in the wreck, so the line names the treasure and the site. PowerPyx opens the set after Check in with Kenton (optional, Chapter 1), the VI Field Guide in its second stage; the set's gate, Feng Shui, is kept. Re-checked 2026-12-03: no tier-A source gives a position in this wreck; only TechWiser and Gamesfuze do (Gamesfuze looks AI-written), so no position reaches the bar and the line stays a metal-detector search."
         sources:
           - url: https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/
             title: "PowerPyx: all Kenton sets locations (Search the Dive Sites)"
@@ -1289,11 +1289,11 @@ sets:
       - id: kenton-23
         area: key-lento
         section: "Nuestra Señora Lujuriosa"
-        location: "Jade-Lobe Tankard: found at the Lujuriosa wreck; one of six pieces, located with the metal detector."
+        location: "Jade-Lobe Tankard: lies at Nuestra Señora Lujuriosa; search hull and seabed with the metal detector."
         visible_after_mission: feng-shui
         evidence:
           basis: two-sources
-          note: "Name, set and site in PowerPyx and KeenGamer, the site also in the VI Field Guide (2026-12-03). Only TechWiser gives the position in the wreck, which is not enough, so the line names the treasure and the site. PowerPyx opens the set after Check in with Kenton (optional, Chapter 1), the VI Field Guide in its second stage; the set's gate, Feng Shui, is kept."
+          note: "Name, set and site in PowerPyx and KeenGamer, the site also in the VI Field Guide (2026-12-03). No tier-A source gives the position in the wreck, so the line names the treasure and the site. PowerPyx opens the set after Check in with Kenton (optional, Chapter 1), the VI Field Guide in its second stage; the set's gate, Feng Shui, is kept. Re-checked 2026-12-03: no tier-A source gives a position in this wreck; only TechWiser and Gamesfuze do (Gamesfuze looks AI-written), so no position reaches the bar and the line stays a metal-detector search."
         sources:
           - url: https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/
             title: "PowerPyx: all Kenton sets locations (Search the Dive Sites)"
@@ -1307,11 +1307,11 @@ sets:
       - id: kenton-24
         area: key-lento
         section: "Nuestra Señora Lujuriosa"
-        location: "Shiny Doubloon: part of the Nuestra Señora Lujuriosa set of six; use the metal detector at the wreck."
+        location: "Shiny Doubloon: one of six at Lujuriosa; comb the wreck with the metal detector."
         visible_after_mission: feng-shui
         evidence:
           basis: two-sources
-          note: "Name, set and site in PowerPyx and KeenGamer, the site also in the VI Field Guide (2026-12-03). Only TechWiser gives the position in the wreck, which is not enough, so the line names the treasure and the site. PowerPyx opens the set after Check in with Kenton (optional, Chapter 1), the VI Field Guide in its second stage; the set's gate, Feng Shui, is kept."
+          note: "Name, set and site in PowerPyx and KeenGamer, the site also in the VI Field Guide (2026-12-03). No tier-A source gives the position in the wreck, so the line names the treasure and the site. PowerPyx opens the set after Check in with Kenton (optional, Chapter 1), the VI Field Guide in its second stage; the set's gate, Feng Shui, is kept. Re-checked 2026-12-03: no tier-A source gives a position in this wreck; only TechWiser and Gamesfuze do (Gamesfuze looks AI-written), so no position reaches the bar and the line stays a metal-detector search."
         sources:
           - url: https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/
             title: "PowerPyx: all Kenton sets locations (Search the Dive Sites)"
