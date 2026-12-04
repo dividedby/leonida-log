@@ -1160,7 +1160,7 @@ sets:
       - id: cards-pounders-24
         area: vice-city
         section: "Los Santos Pounders"
-        location: "#24 Randolph Topolski: Tequesta, SE 2nd Ave. Fenestra Plaza roof, under the helipad: beside the chair at the sealed door."
+        location: "#24 Randolph Topolski: Tequesta, SE 2nd Ave. Fenestra Plaza, under the rooftop helipad: by a chair at the sealed door."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
