@@ -30,7 +30,7 @@ Research (2026-12-02):
 ### Mission descriptions
 
 - **Field:** an optional `description` on main missions (optional missions keep `note`). It gives the setup and goal only, in our own words: who gives the mission, where it starts and its main objective. It never says how the mission ends, who dies or betrays whom, any twist, or anything about later missions.
-- **Shown** only in the picker's confirm card for the selected row, inside the opened chapter. No other screen renders it.
+- **Shown** in the picker's confirm card for the selected row, inside the opened chapter, and (ADR 0020, amended 2026-12-04) on a search result row once the mission is reached. No other screen renders it.
 - **Safe from the chapter's start (owner ruling):** the picker shows any chapter's titles to anyone who opens it, so a description must be safe to read from anywhere in the game, short of what the chapter's own title list already shows. Its text may name:
   - main mission titles in its own chapter at or before itself, and no others;
   - no chapter name;

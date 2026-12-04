@@ -1,6 +1,10 @@
 import { describe, expect, it } from "vitest";
 import { parseCurated } from "./curated";
-import { descriptionLeaks, descriptionNearCopies } from "./description-text";
+import {
+  descriptionLeaks,
+  descriptionNearCopies,
+  missionSearchTextLeaks,
+} from "./description-text";
 import { fixtureRaw, type FixtureRaw } from "./test-fixtures/curated";
 
 // Missions m1..m4 are in "First Chapter", m5..m8 in "Second Chapter"; m6
@@ -151,6 +155,73 @@ describe("descriptionNearCopies", () => {
     const data = parseCurated(fixtureRaw());
     expect(
       descriptionNearCopies(data, { m1: ["An opening job."], m3: ["x"] }),
+    ).toEqual([]);
+  });
+});
+
+describe("missionSearchTextLeaks (ADR 0020, amended 2026-12-04)", () => {
+  // Read at the mission's own position: m2 (order 2) may name what is visible
+  // by m2 (Region One m1, Place p1 m1, Set s3 m2, First Chapter) and no more.
+  const leaksOf = (edit: (raw: FixtureRaw) => void) => {
+    const raw = fixtureRaw();
+    edit(raw);
+    return missionSearchTextLeaks(parseCurated(raw));
+  };
+  const nameM2 = (text: string) => (r: FixtureRaw) =>
+    (r.missions.missions[1].aliases = [text]);
+
+  it("is empty for the fixture", () => {
+    expect(leaksOf(() => {})).toEqual([]);
+  });
+
+  it.each([
+    ["a later main mission", "Mission m3 again", "mission m3"],
+    ["a mission of a later chapter", "Mission m5 again", "mission m5"],
+    ["an optional mission that opens later", "Optional o4", "optional o4"],
+    [
+      "a chapter not yet reached",
+      "Second Chapter run",
+      "chapter second-chapter",
+    ],
+    ["an area not yet visible", "Out in Region Two", "area r2"],
+    ["an item not yet visible", "Item d hunt", "item d"],
+    ["a POI not yet visible", "Place p2 visit", "poi p2"],
+    ["a trophy not yet visible", "Trophy tr2 chase", "trophy tr2"],
+  ])("flags an alias naming %s", (_name, text, named) => {
+    expect(leaksOf(nameM2(text))).toContain(`mission m2 names ${named}`);
+  });
+
+  it("flags a description naming what is hidden at the mission, not only at the first one", () => {
+    expect(
+      leaksOf(
+        (r) => (r.missions.missions[1].description = "Before Mission m3."),
+      ),
+    ).toContain("mission m2 names mission m3");
+  });
+
+  it("flags a later mission named by one of its aliases", () => {
+    expect(
+      leaksOf((r) => {
+        r.missions.missions[2].aliases = ["The Late Job"];
+        nameM2("Skip the Late Job")(r);
+      }),
+    ).toContain("mission m2 names mission m3");
+  });
+
+  it.each([
+    ["its own title", "Mission m2 again"],
+    ["an earlier mission", "Mission m1 again"],
+    ["its own chapter, already started", "First Chapter run"],
+    ["an area, POI and set visible by then", "Region One, Place p1 and Set s3"],
+    ["a title only as part of a longer word", "Mission m33 and Mission m5x"],
+  ])("allows an alias naming %s", (_name, text) => {
+    expect(leaksOf(nameM2(text))).toEqual([]);
+  });
+
+  it("allows an alias naming a trophy once the mission after which it shows is reached", () => {
+    // Trophy tr2 is visible after m3.
+    expect(
+      leaksOf((r) => (r.missions.missions[2].aliases = ["Trophy tr2 chase"])),
     ).toEqual([]);
   });
 });

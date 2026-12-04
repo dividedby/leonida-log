@@ -88,7 +88,7 @@ const headings = (markup: string) =>
   );
 
 const NOTE =
-  "Search looks through the checklist, the optional missions you&#x27;ve opened, the places, collectible spots and areas you&#x27;ve reached.";
+  "Search looks through the checklist, the optional missions you&#x27;ve opened, the story missions, places, collectible spots and areas you&#x27;ve reached.";
 
 // Early enough that few areas are reached, late enough that the Keys are.
 const MISSION = "ambulance-chaser";
@@ -148,6 +148,7 @@ describe("/search", () => {
       "Areas",
       "Places",
       ...view.spots.map((s) => s.name),
+      ...(view.missions.length > 0 ? ["Story missions"] : []),
       ...view.groups.map((g) => g.label),
     ]);
     expect(markup).toContain(`>Areas</h2><span class="`);
@@ -314,6 +315,89 @@ describe("/search", () => {
       expect(withoutEcho(markup, "secret tune")).not.toContain(
         "Secret Tune Spot",
       );
+    });
+  });
+
+  describe("story missions (ADR 0020, amended 2026-12-04)", () => {
+    const OBJECTIVE = "find donnie's package";
+
+    it("lists a reached mission found by its in-game objective as plain text: its title and line, no link, no checkbox", async () => {
+      state.current = "clean-up-after-donnie";
+      const view = searchView(real, state.current, state.checked, OBJECTIVE);
+      expect(view.missions).toHaveLength(1);
+      const markup = await render(OBJECTIVE);
+      const root = parse(markup);
+
+      expect(headings(markup)).toEqual(["Story missions"]);
+      expect(markup).toMatch(
+        />Story missions<\/h2><span class="[^"]*">1<\/span>/,
+      );
+      expect(smalls(markup)).toEqual(["Map", "1 match"]);
+      const section = root.querySelector(
+        'section[aria-label="Story missions"]',
+      );
+      expect(section?.text).toContain("Clean Up After Donnie");
+      expect(section?.text).toContain(
+        "A package Donnie is waiting on has gone missing by the river, and Jason has to track it down.",
+      );
+      // There is no mission page: nothing to follow, nothing to tick.
+      expect(section?.querySelectorAll("a")).toHaveLength(0);
+      expect(section?.querySelectorAll("input")).toHaveLength(0);
+      // The alias is search-only: it is not on the page apart from the echoed query.
+      const body = markup
+        .replace(`value="${escaped(OBJECTIVE)}"`, "")
+        .toLowerCase();
+      expect(body).not.toContain("find donnie");
+      expect(markup).not.toContain("Nothing you");
+    });
+
+    it("sits after the places and spots and before the checklist groups", async () => {
+      state.current = "ambulance-chaser";
+      const view = searchView(real, state.current, state.checked, "jason");
+      expect(view.missions.length, "a mission matches").toBeGreaterThan(0);
+      expect(view.groups.length, "a row matches").toBeGreaterThan(0);
+      const markup = await render("jason");
+      expect(markup.indexOf('aria-label="Story missions"')).toBeLessThan(
+        markup.indexOf(`aria-label="${view.groups[0].label}"`),
+      );
+      expect(smalls(markup)).toEqual(["Map", `${view.count} matches`]);
+    });
+
+    it.each([
+      ["buck-me", "the other mission of its parallel group, which comes first"],
+      ["coming-home", "the mission before the group"],
+    ])("shows nothing for the objective at %s: %s", async (current) => {
+      state.current = current;
+      const markup = await render(OBJECTIVE);
+      expect(headings(markup)).toEqual([]);
+      expect(markup).toContain(
+        "Nothing you&#x27;ve reached matches “find donnie&#x27;s package”.",
+      );
+      expect(markup).not.toContain("Clean Up After Donnie");
+    });
+
+    it("renders a later mission's title and description nowhere, in its chapter or past it", async () => {
+      state.current = "coming-home";
+      const at = real.missions.find((m) => m.slug === "coming-home")!.order;
+      const later = real.missions.filter(
+        (m) => m.order > at && m.description !== null,
+      );
+      expect(later.length).toBeGreaterThan(0);
+      for (const m of later) {
+        for (const query of [m.title, m.description as string]) {
+          const markup = await render(query);
+          // A reached mission may share the query's words; it never shows the later one.
+          const start = markup.indexOf('aria-label="Story missions"');
+          const section =
+            start < 0
+              ? ""
+              : markup.slice(start, markup.indexOf("</section>", start));
+          expect(section, query).not.toContain(escaped(m.title));
+          expect(section, query).not.toContain(
+            escaped(m.description as string),
+          );
+        }
+      }
     });
   });
 

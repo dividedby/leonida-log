@@ -6,6 +6,7 @@ import {
   type CuratedData,
   type Gate,
   type Item,
+  type Mission,
   type OptionalMission,
   type Trophy,
 } from "./curated";
@@ -76,6 +77,20 @@ export function isVisible(
   current: string,
 ): boolean {
   return orderOf(data, item.visible_after_mission) <= orderOf(data, current);
+}
+
+/**
+ * A main mission may be searched and named in results once the user has
+ * reached it: it is the current mission or an earlier one (ADR 0020, amended
+ * 2026-12-04). A later one never is, even in the opened chapter or the same
+ * parallel group.
+ */
+export function isMissionReached(
+  data: CuratedData,
+  mission: Mission,
+  current: string,
+): boolean {
+  return mission.order <= orderOf(data, current);
 }
 
 /**

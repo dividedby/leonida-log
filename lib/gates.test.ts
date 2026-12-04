@@ -8,6 +8,7 @@ import {
   gateAt as gateStoodOn,
   gateOptionals,
   isAreaVisible,
+  isMissionReached,
   isPoiMarkable,
   isPoiVisible,
   isTickable,
@@ -64,6 +65,36 @@ describe("isVisible", () => {
 
   it("throws on an unknown current mission", () => {
     expect(() => isVisible(data, itemById("b"), "nope")).toThrow(/nope/);
+  });
+});
+
+describe("isMissionReached", () => {
+  const mission = (slug: string) => data.missions.find((m) => m.slug === slug)!;
+
+  it.each([
+    { slug: "m3", current: "m2", expected: false },
+    { slug: "m3", current: "m3", expected: true },
+    { slug: "m3", current: "m4", expected: true },
+    { slug: "m5", current: "m4", expected: false },
+    { slug: "m1", current: "m8", expected: true },
+  ])(
+    "mission $slug at current $current -> $expected",
+    ({ slug, current, expected }) => {
+      expect(isMissionReached(data, mission(slug), current)).toBe(expected);
+    },
+  );
+
+  it("does not reach a later member of the current mission's parallel group", () => {
+    const raw = fixtureRaw();
+    groupMissions(raw, "g1", ["m5", "m6"]);
+    const grouped = parseCurated(raw);
+    const m6 = grouped.missions.find((m) => m.slug === "m6")!;
+    expect(isMissionReached(grouped, m6, "m5")).toBe(false);
+    expect(isMissionReached(grouped, m6, "m6")).toBe(true);
+  });
+
+  it("throws on an unknown current mission", () => {
+    expect(() => isMissionReached(data, mission("m1"), "nope")).toThrow(/nope/);
   });
 });
 

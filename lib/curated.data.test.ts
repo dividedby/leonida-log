@@ -23,7 +23,11 @@ import {
 } from "./collectible-text";
 import { gateOptionals, safeToLeave } from "./gates";
 import { areaTextLeaks } from "./area-text";
-import { descriptionLeaks, descriptionNearCopies } from "./description-text";
+import {
+  descriptionLeaks,
+  descriptionNearCopies,
+  missionSearchTextLeaks,
+} from "./description-text";
 import {
   itemChapterNameLeaks,
   itemMissionTitleLeaks,
@@ -177,6 +181,16 @@ describe("real curated data", () => {
 
     it("names no mission, chapter, area, item, optional mission, POI, trophy or set a reader of the chapter's title list could not already see", () => {
       expect(descriptionLeaks(data)).toEqual([]);
+    });
+
+    it("gives Clean Up After Donnie its in-game objective as an alias (owner, 2026-12-04)", () => {
+      expect(
+        data.missions.find((m) => m.slug === "clean-up-after-donnie")?.aliases,
+      ).toEqual(["Find Donnie's Package"]);
+    });
+
+    it("names, in a main mission's description or alias, nothing hidden at that mission (ADR 0020, amended 2026-12-04)", () => {
+      expect(missionSearchTextLeaks(data)).toEqual([]);
     });
 
     it("has no description with confidence wording", () => {
@@ -425,9 +439,10 @@ describe("real curated data", () => {
   });
 
   it("no gate lost entry names a mission (the app shows it as a countdown)", () => {
-    const titles = [...data.missions, ...data.optionalMissions].map(
-      (m) => m.title,
-    );
+    const titles = [
+      ...data.missions.flatMap((m) => [m.title, ...(m.aliases ?? [])]),
+      ...data.optionalMissions.map((m) => m.title),
+    ];
     const leaks: string[] = [];
     for (const gate of data.gates) {
       for (const entry of gate.lost) {

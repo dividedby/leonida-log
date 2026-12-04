@@ -29,6 +29,11 @@ export function namesTitle(text: string, title: string): boolean {
   );
 }
 
+/** A main mission's names: its title and its aliases (ADR 0020, amended 2026-12-04). */
+export function missionNames(m: { title: string; aliases?: string[] }) {
+  return [m.title, ...(m.aliases ?? [])];
+}
+
 /**
  * Every place where curated text names an item's title earlier than the item
  * is visible. The earliest mission each kind of text can show at is the same
@@ -112,7 +117,7 @@ export function itemTitleLeaks(data: CuratedData): string[] {
 
 /**
  * Every item text (title, how_to, location and each alias, ADR 0020) that
- * contains the title of a main mission after the item's visible_after_mission,
+ * contains the title or an alias of a main mission after the item's visible_after_mission,
  * except the item's own gate, or one of `extra` (off-list objective titles the
  * data tests add). A plain substring of the normalised text, stricter than the
  * whole-word rules above.
@@ -128,7 +133,7 @@ export function itemMissionTitleLeaks(
     const banned = [
       ...data.missions
         .filter((m) => m.order > visible && m.slug !== item.before_gate)
-        .map((m) => m.title),
+        .flatMap(missionNames),
       ...extra,
     ];
     for (const text of itemTexts(item)) {
@@ -169,7 +174,7 @@ export function itemOptionalNameLeaks(data: CuratedData): string[] {
 
 /**
  * Every optional mission text (title, note and each alias, ADR 0020) that
- * contains the title of a main mission after its `opens_after` anchor, except
+ * contains the title or an alias of a main mission after its `opens_after` anchor, except
  * the first gate at or after its `closes_at` (the mission it is bound to), or
  * one of `extra`.
  */
@@ -185,7 +190,7 @@ export function optionalMissionTitleLeaks(
     const banned = [
       ...data.missions
         .filter((m) => m.order > o.opensOrder && m.slug !== gate?.mission)
-        .map((m) => m.title),
+        .flatMap(missionNames),
       ...extra,
     ];
     for (const text of optionalTexts(o)) {
@@ -342,7 +347,7 @@ export function missionTitleLeaks(
       if (
         m.order > showsAt &&
         m.slug !== t.ownGate &&
-        namesTitle(t.text, m.title)
+        missionNames(m).some((name) => namesTitle(t.text, name))
       ) {
         leaks.push(`${t.where} names mission ${m.slug}`);
       }

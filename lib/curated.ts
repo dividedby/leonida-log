@@ -46,7 +46,9 @@ import { normalize } from "./normalize";
  * Main missions may carry a `description` (the picker's confirm card) and a
  * `parallel_group` (consecutive missions that can be played in either order;
  * the picker labels them "Any order"), both ADR 0022. The group slug is
- * background data and never leaves the server.
+ * background data and never leaves the server. They may also carry `aliases`
+ * (ADR 0020, amended 2026-12-04): other names for the mission, such as an
+ * in-game objective, found by search once the mission is reached.
  *
  * Areas (ADR 0010) are map regions and districts named in areas.yaml. They are
  * a separate namespace from missions and items: only their own slugs and names
@@ -492,7 +494,6 @@ const OPTIONAL_ONLY_FIELDS = [
   "note",
   "area",
   "romance",
-  "aliases",
   "collections",
 ] as const;
 /** Of those, the ones a non-main mission must set. */
@@ -518,7 +519,7 @@ const missionSchema = z
     description: text.optional(),
     /** Slug shared by consecutive main missions playable in either order; main missions only (ADR 0022). */
     parallel_group: slug.optional(),
-    /** Other names, found by search and shown on the detail page; optional missions only (ADR 0020). */
+    /** Other names, found by search (ADR 0020); shown on the detail page of an optional mission. A main mission's are search-only. */
     aliases: aliasList.optional(),
     /** Collectible set ids the detail page links (ADR 0023); optional missions only. */
     collections: collectionList.optional(),
@@ -669,8 +670,10 @@ export interface Mission {
   order: number;
   /** 1-based position inside its chapter. */
   chapterOrder: number;
-  /** The picker's confirm-card line (ADR 0022). */
+  /** The picker's confirm-card line (ADR 0022); also searched and shown on a result once the mission is reached (ADR 0020). */
   description: string | null;
+  /** Other names for it, such as an in-game objective (ADR 0020, amended 2026-12-04). Search only. */
+  aliases?: string[];
   /** Slug of the group of missions playable in either order (ADR 0022). Server only: never rendered or sent to the client. */
   parallelGroup: string | null;
 }
@@ -1926,6 +1929,32 @@ export function parseCurated(raw: CuratedRaw): CuratedData {
     }
   }
 
+  // A main mission's aliases (ADR 0020, amended 2026-12-04). Whole-word text
+  // rules name a mission by title or alias, so each must be unique among the
+  // main missions' titles and aliases under the area-name normalisation.
+  const missionNames = new Map<string, string>();
+  for (const m of missions) {
+    missionNames.set(normalizeAreaName(m.title), m.slug);
+  }
+  for (const m of missions) {
+    const where = `missions.yaml: mission "${m.slug}"`;
+    issues.push(
+      ...aliasIssues(where, { kind: "title", text: m.title }, m.aliases),
+    );
+    for (const alias of m.aliases ?? []) {
+      const key = normalizeAreaName(alias);
+      if (key === "" || key === normalizeAreaName(m.title)) continue;
+      const owner = missionNames.get(key);
+      if (owner !== undefined && owner !== m.slug) {
+        issues.push(
+          `${where} has alias "${alias}" already used by mission "${owner}"`,
+        );
+      } else if (owner === undefined) {
+        missionNames.set(key, m.slug);
+      }
+    }
+  }
+
   for (const m of missions) {
     const count = (m.description ?? "").split(/\s+/).filter(Boolean).length;
     if (count > DESCRIPTION_MAX_WORDS) {
@@ -2034,6 +2063,7 @@ export function parseCurated(raw: CuratedRaw): CuratedData {
       order: i + 1,
       chapterOrder,
       description: m.description ?? null,
+      ...(m.aliases === undefined ? {} : { aliases: m.aliases }),
       parallelGroup: m.parallel_group ?? null,
     };
   });
