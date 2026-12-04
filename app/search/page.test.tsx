@@ -518,8 +518,67 @@ describe("/search leaks nothing past the current mission", () => {
       // Stored found marks that also hold hidden POI ids, as ticks do.
       const visits = mixedFound(real);
       const leaks: string[] = [];
-      let renders = 0;
+      let pagesChecked = 0;
       let checkboxPages = 0;
+
+      // The page's markup is a function of the SearchView it is given and
+      // nothing else (it reads no other state), so a page is rendered once per
+      // distinct view: a query whose results are the same at two missions
+      // shares one render. The key is the view's full serialisation, not a
+      // hash, so two views that differ can't share a key. Every hit counts as a
+      // page checked against its own mission's banned list; every
+      // CHECK_EVERY-th hit is rendered again and must equal the cached markup,
+      // which fails the test if the page ever reads more than the view. So
+      // where the full and bare views are equal the bare page is the cached
+      // full page, and full-vs-bare proves only that the views match; a leak
+      // the page added on its own would be caught by the banned scan or the
+      // re-render check.
+      const CHECK_EVERY = 100;
+      const rendered = new Map<
+        string,
+        { html: string; body: number; hasCheckbox: boolean }
+      >();
+      // The distinct cut bodies, numbered: a body is scanned once per mission.
+      const bodies: string[] = [];
+      const bodyIds = new Map<string, number>();
+      let hits = 0;
+      const renderOnce = async (
+        view: ReturnType<typeof searchView>,
+        renderNow: () => Promise<string>,
+        failures: string[],
+      ) => {
+        const key = JSON.stringify(view);
+        const hit = rendered.get(key);
+        if (hit !== undefined) {
+          if (++hits % CHECK_EVERY === 0 && (await renderNow()) !== hit.html) {
+            failures.push(`render cache: same view, different page for ${key}`);
+          }
+          return hit;
+        }
+        const html = await renderNow();
+        // The echoed query is the one thing the page repeats from the visitor:
+        // the input's value and the no-match sentence. Only those two spots
+        // are cut, so a result row that names the query's own text still shows.
+        // The page echoes the query cut at 100 characters, as searchView does.
+        const echo = escaped(
+          [...view.query].slice(0, MAX_QUERY_LENGTH).join(""),
+        );
+        const body = html
+          .replace(`value="${echo}"`, "")
+          .replace(`matches “${echo}”.`, "");
+        let id = bodyIds.get(body);
+        if (id === undefined) {
+          id = bodies.push(body) - 1;
+          bodyIds.set(body, id);
+        }
+        const entry = {
+          html,
+          body: id,
+          hasCheckbox: html.includes('type="checkbox"'),
+        };
+        rendered.set(key, entry);
+        return entry;
+      };
 
       // Canary: dropping one visible matching item from the reference must
       // show. If it doesn't, the data swap is dead and every equality is vacuous.
@@ -559,33 +618,47 @@ describe("/search leaks nothing past the current mission", () => {
         const banned = bannedAt(real, mission.slug)
           .filter(([, text]) => !visibleText.some((s) => s.includes(text)))
           .map(([kind, text]) => [kind, text, escaped(text)] as const);
+        // Most queries match nothing and render the same body once the echo is
+        // cut, so the banned texts a body carries are scanned once per body and
+        // recorded again for each query that renders it.
+        const carried = new Map<number, (typeof banned)[number][]>();
 
         for (const query of new Set(leakQueries(real, mission.slug))) {
-          state.data = real;
-          const markup = await render(query);
-          state.data = ref;
-          const bare = await render(query);
-          renders += 2;
-          if (markup.includes('type="checkbox"')) checkboxPages++;
-          if (markup !== bare) {
+          const page = async (data: CuratedData) => {
+            state.data = data;
+            return renderOnce(
+              searchView(
+                data,
+                mission.slug,
+                checked,
+                query,
+                visits,
+                state.spoilerMode,
+              ),
+              () => render(query),
+              leaks,
+            );
+          };
+          const markup = await page(real);
+          const bare = await page(ref);
+          pagesChecked += 2;
+          if (markup.hasCheckbox) checkboxPages++;
+          if (markup.html !== bare.html) {
             leaks.push(`${mission.slug}: differs on "${query}"`);
           }
-          // The echoed query is the one thing the page repeats from the visitor:
-          // the input's value and the no-match sentence. Only those two spots
-          // are cut, so a result row that names the query's own text still shows.
-          // The page echoes the query cut at 100 characters, as searchView does.
-          const echo = escaped([...query].slice(0, MAX_QUERY_LENGTH).join(""));
-          const body = markup
-            .replace(`value="${echo}"`, "")
-            .replace(`matches “${echo}”.`, "");
-          for (const [kind, text, html] of banned) {
-            if (body.includes(html)) {
-              leaks.push(`${mission.slug}: ${kind} "${text}" for "${query}"`);
-            }
+          let found = carried.get(markup.body);
+          if (found === undefined) {
+            found = banned.filter(([, , html]) =>
+              bodies[markup.body].includes(html),
+            );
+            carried.set(markup.body, found);
+          }
+          for (const [kind, text] of found) {
+            leaks.push(`${mission.slug}: ${kind} "${text}" for "${query}"`);
           }
         }
       }
-      expect(renders).toBeGreaterThan(10_000);
+      expect(pagesChecked).toBeGreaterThan(10_000);
       // Some queries must reach result rows, or the comparison sees only the
       // no-match page.
       expect(checkboxPages).toBeGreaterThan(0);

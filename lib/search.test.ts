@@ -8,6 +8,8 @@ import {
   MAX_QUERY_LENGTH,
   missKey,
   normalizeQuery,
+  searchMatch,
+  searchRender,
   searchView,
   type SearchView,
 } from "./search";
@@ -489,24 +491,40 @@ describe("searchView empty and capped queries", () => {
   });
 });
 
+type Pass = [checked: Set<string>, found: Set<string>, mode: SpoilerMode];
+
+/**
+ * Every mission and leak query on the full data and on the data with nothing
+ * hidden, under each pass of ticks, found marks and spoiler mode. A query
+ * matches once per data set and renders once per pass: the match reads none of
+ * the three.
+ */
+function leakPasses(data: CuratedData, passes: Pass[]): string[] {
+  const failures: string[] = [];
+  for (const { slug: current } of data.missions) {
+    const trimmed = withoutHidden(data, current);
+    for (const query of new Set(leakQueries(data, current))) {
+      const full = searchMatch(data, current, query);
+      const bare = searchMatch(trimmed, current, query);
+      for (const [checked, found, mode] of passes) {
+        const a = searchRender(data, current, full, checked, found, mode);
+        const b = searchRender(trimmed, current, bare, checked, found, mode);
+        if (!isDeepStrictEqual(a, b)) {
+          failures.push(`${current}: ${JSON.stringify(query)} (${mode})`);
+        }
+      }
+    }
+  }
+  return failures;
+}
+
 function leaks(
   data: CuratedData,
   checked: Set<string>,
   found: Set<string>,
   mode: SpoilerMode,
 ): string[] {
-  const failures: string[] = [];
-  for (const { slug: current } of data.missions) {
-    const trimmed = withoutHidden(data, current);
-    for (const query of new Set(leakQueries(data, current))) {
-      const full = searchView(data, current, checked, query, found, mode);
-      const bare = searchView(trimmed, current, checked, query, found, mode);
-      if (!isDeepStrictEqual(full, bare)) {
-        failures.push(`${current}: ${JSON.stringify(query)} (${mode})`);
-      }
-    }
-  }
-  return failures;
+  return leakPasses(data, [[checked, found, mode]]);
 }
 
 describe("search is no oracle (ADR 0015)", () => {
@@ -839,17 +857,20 @@ describe("search is no oracle (ADR 0015)", () => {
     (_n, data) => {
       // Ticks and found marks that also hold hidden ids, and none at all,
       // in both spoiler modes.
-      for (const [checked, found] of [
-        [mixedChecked(data), mixedFound(data)],
-        [none, none],
-      ]) {
-        for (const mode of ["safe", "open"] as const) {
-          expect(leaks(data, checked, found, mode)).toEqual([]);
-        }
-      }
+      const mixed = [mixedChecked(data), mixedFound(data)] as const;
+      expect(
+        leakPasses(data, [
+          [...mixed, "safe"],
+          [...mixed, "open"],
+          [none, none, "safe"],
+          [none, none, "open"],
+        ]),
+      ).toEqual([]);
     },
-    // Sweeps every mission of the real data twice; about 5 s on CI, more
-    // under a loaded local run.
+    // Sweeps every mission and leak query of the real data once per data set
+    // and renders four passes from each match: about 4 s locally (69 s before
+    // the match was shared and the gating memoised), about 8 s with the spot
+    // count tripled. The limit is headroom for a loaded runner.
     120_000,
   );
 });

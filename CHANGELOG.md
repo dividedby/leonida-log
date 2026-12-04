@@ -66,6 +66,7 @@ All notable changes to this project are documented in this file. The format is b
 
 ### Fixed
 
+- The search leak sweeps' cost no longer grows with the number of spots squared. The deploy's verify step timed out at 120 s on the `lib/search.test.ts` real-data sweep. `searchView` is now a match phase (`searchMatch`) and a render phase (`searchRender`) with the same signature and output; the visible entries and their text are gated once per data set and mission instead of once per query, and `isTrainingVisible` looks areas up by slug in an index instead of scanning them. The lib sweep matches once per query and renders its four tick and mode passes from that match, and the `/search` page sweep renders once per distinct `SearchView` (the page's only input; a sampled re-render checks the key) and scans each distinct rendered body for banned text once per mission. Same coverage, no sampling. Locally: the lib sweep 69 s to 4 s, the `/search` page sweep 88 s to 12 s; with the spot count tripled, 8 s and 28 s.
 - The `/search` every-mission leak sweep (`app/search/page.test.tsx`) filters and escapes each mission's hidden text once instead of once per render. It had grown past its 480 s limit after the Kenton spots and failed the #148 deploy; it now runs in about a minute with the same coverage.
 
 ### Security
