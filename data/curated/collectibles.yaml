@@ -41,7 +41,7 @@ sets:
     visible_after_mission: gone-fishing
     evidence:
       basis: two-sources
-      note: 'The game counts sets (18 sets, 480 cards; 15 sets are the game''s 100% and any 3 earn Don''t Touch My Deck; gta.wiki, VI Field Guide, KeenGamer), so the spots are grouped by set and the set counts in sections (owner ruling 2026-12-03, option A, by set): each card''s section is its set''s name, rows within a set run along the map by place, and people browse by place on the Map''s area sheets. Sets land whole, one or two per PR, because a sections-counted set is complete once all 18 sections exist; until then the set keeps its hand counter, and a data test holds each listed section to exactly its set''s card count. Listed so far: Vice City Flamingos (24), Vice City Narcos (24), Vice City Manatees (24), Los Santos Corkers (24), Los Santos Panic (24), Los Santos Pounders (24), Backyard Wrestling (12) and Delights Dancers (18). Spot ids are cards-<stem>-NN with NN the card''s in-game number (Progress, Collections, Collectible Cards; VI Field Guide and PowerPyx agree); the stems still to come are futbol, swingers, penetrators, wrath, antm, jack-of-hearts, nine1nine, ratface, right-wing and ed-comics. A card with two copies counts once, so its row names the permanent copy. gta.wiki says the sets unlock after Gone Fishing; VI Field Guide says from Chapter 1 with no mission named. "From the start" is read as the first free-roam mission. Sold cards stay counted. None of the Starlet Motel''s three Chapter 2 cards is missable: Vicki (Delights 1) has a later copy on a Southside rooftop (IGN, Push Square; owner ruling 2026-12-04, reversing the 2026-12-03 reading that the motel copy was her only one, as the VI Field Guide and PowerPyx say), and Victor Maravilla (Corkers 2) and Bryson Powers (Narcos 1) are second copies with permanent ones elsewhere (VI Field Guide, PowerPyx, gta.wiki).'
+      note: 'The game counts sets (18 sets, 480 cards; 15 sets are the game''s 100% and any 3 earn Don''t Touch My Deck; gta.wiki, VI Field Guide, KeenGamer), so the spots are grouped by set and the set counts in sections (owner ruling 2026-12-03, option A, by set): each card''s section is its set''s name, rows within a set run along the map by place, and people browse by place on the Map''s area sheets. Sets land whole, one or two per PR, because a sections-counted set is complete once all 18 sections exist; until then the set keeps its hand counter, and a data test holds each listed section to exactly its set''s card count. Listed so far: Vice City Flamingos (24), Vice City Narcos (24), Vice City Manatees (24), Vice City Club De Futbol (30), Los Santos Corkers (24), Los Santos Panic (24), Los Santos Pounders (24), Backyard Wrestling (12) and Delights Dancers (18). Spot ids are cards-<stem>-NN with NN the card''s in-game number (Progress, Collections, Collectible Cards; VI Field Guide and PowerPyx agree); the stems still to come are swingers, penetrators, wrath, antm, jack-of-hearts, nine1nine, ratface, right-wing and ed-comics. A card with two copies counts once, so its row names the permanent copy. gta.wiki says the sets unlock after Gone Fishing; VI Field Guide says from Chapter 1 with no mission named. "From the start" is read as the first free-roam mission. Sold cards stay counted. None of the Starlet Motel''s three Chapter 2 cards is missable: Vicki (Delights 1) has a later copy on a Southside rooftop (IGN, Push Square; owner ruling 2026-12-04, reversing the 2026-12-03 reading that the motel copy was her only one, as the VI Field Guide and PowerPyx say), and Victor Maravilla (Corkers 2) and Bryson Powers (Narcos 1) are second copies with permanent ones elsewhere (VI Field Guide, PowerPyx, gta.wiki).'
     sources:
       - url: https://gta.wiki/w/Collectible_Card_Sets
         title: "gta.wiki: Collectible Card Sets"
@@ -1688,6 +1688,615 @@ sets:
           - url: https://gta.wiki/w/Collectible_Card_Sets
             title: "gta.wiki: Collectible Card Sets"
             accessed: 2026-12-03
+      - id: cards-futbol-02
+        area: key-lento
+        section: "Vice City Club De Futbol"
+        location: "#02 Lupin Juarez: northern Key Lento, red trailer east of a bar (break-in if you enter). Living room TV stand."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Key Lento, the TV stand in the living room of a red trailer east of The Rusty Anchor: the VI Field Guide (a trailer east of The Rusty Anchor; walking in counts as a break-in), PowerPyx (on the TV stand inside the mobile home), IGN (on top of a TV stand in the living room of a red and gray mobile home across from the Rusty Anchor in northern Key Lento), Push Square (a red and white trailer east of the Rusty Anchor, in the living room beneath the TV) and gta.wiki (a Key Lento pin: in the living room). The guides differ on the trailer's colour (red and white in Push Square, red and gray in IGN) and on east of against across from the Rusty Anchor; neither moves the place. Only the VI Field Guide mentions the break-in, and its wording is that walking in counts as one: no tool is named (as the Manatees 17 walk-in, owner ruling 2026-12-04), so the row takes no Snap Gun gate. The Rusty Anchor is also a POI gated Swamped, later than this row's gate, so the line must not name it. This is the Standard card (IGN), White in PowerPyx. Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1). Line (owner ruling 5, 2026-12-04): says a bar for The Rusty Anchor (gated Swamped, later than this row) and follows east of (the VI Field Guide, Push Square) over IGN's across from; it says red only, since the second colour splits (white in Push Square, gray in IGN). The break-in if you enter is the VI Field Guide's walk-in that counts as one (no tool, so no Snap Gun gate). It leaves out Push Square's under the TV: with it the line runs past 20 words, and the TV stand places the card. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-club-de-futbol/
+            title: "VI Field Guide: Vice City Club De Futbol cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-vice-city-club-de-futbol-collectible-card-set-locations/
+            title: "PowerPyx: Vice City Club De Futbol card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Vice_City_Club_de_Futbol_Soccer_Card_Locations
+            title: "IGN: all Vice City Club de Futbol soccer card locations"
+            accessed: 2026-12-04
+          - url: https://www.pushsquare.com/guides/gta-6-vice-city-club-de-futbol-card-locations
+            title: "Push Square: Vice City Club de Futbol card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-04
+      - id: cards-futbol-06
+        area: capri
+        section: "Vice City Club De Futbol"
+        location: "#06 Oskar Wolff: northern Capri's waterfront warehouse. Head upstairs to the second-floor office; card's pinned on the noticeboard."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Capri, a noticeboard in the second-floor office of a waterfront warehouse in the north of the town: the VI Field Guide (the card pinned to the noticeboard), PowerPyx and IGN (the cork board of the office on the second floor of the warehouse on the water in northern Capri). gta.wiki's Oskar Wolff (Dusty Pink) pin under Capri has no description. This is the Pink card (VI Field Guide, IGN's Dusty Pink; PowerPyx Pink). Card 6 is one of two Capri cards (6 and 23, VI Field Guide). Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1). (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-club-de-futbol/
+            title: "VI Field Guide: Vice City Club De Futbol cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-vice-city-club-de-futbol-collectible-card-set-locations/
+            title: "PowerPyx: Vice City Club De Futbol card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Vice_City_Club_de_Futbol_Soccer_Card_Locations
+            title: "IGN: all Vice City Club de Futbol soccer card locations"
+            accessed: 2026-12-04
+      - id: cards-futbol-23
+        area: capri
+        section: "Vice City Club De Futbol"
+        location: "#23 Leon Correo: Ravella Dr mansion, southeastern Capri. Upstairs on floor two: the huge TV, marble stand under it."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Capri, the marble stand under the huge TV on the second floor of a mansion in the southeast of the town: the VI Field Guide (a mansion in southeast Capri; on the second floor, the card on the marble stand under the huge TV), PowerPyx (on the second floor of the mansion under a huge TV, on the marble surface) and IGN (on top of a marble TV stand on the second floor of a mansion on Ravella Dr in southern Capri). gta.wiki's Leon Correo (Gold) pin under Capri has no description. This is the Gold card (VI Field Guide, PowerPyx, IGN). Card 23 is one of two Capri cards (6 and 23, VI Field Guide). Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1). (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-club-de-futbol/
+            title: "VI Field Guide: Vice City Club De Futbol cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-vice-city-club-de-futbol-collectible-card-set-locations/
+            title: "PowerPyx: Vice City Club De Futbol card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Vice_City_Club_de_Futbol_Soccer_Card_Locations
+            title: "IGN: all Vice City Club de Futbol soccer card locations"
+            accessed: 2026-12-04
+      - id: cards-futbol-14
+        area: mariana-county
+        section: "Vice City Club De Futbol"
+        location: "#14 Renata Vasquez: North Mariana County's west, Pigeon Plum Rd farm. Inside the run-down shed: corner, folding chair beside."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "North Mariana County, the corner of a small run-down shed on a farm, beside a folding chair: the VI Field Guide, PowerPyx (inside the small shed in a corner next to a folding chair) and IGN (the corner of a rundown shed next to a folding chair on a farm off Pigeon Plum Rd in western North Mariana County). CONFLICT (place, no change to the gate): gta.wiki's Renata Vasquez (Teal) pin is filed under Capri (no description); Capri is also in Mariana County and takes Gone Fishing, so the gate is the same, but the area differs, and the three tier-A guides agree on North Mariana County, so the row follows them. North Mariana County has no area of its own, so the row sits on Mariana County. This is the Teal card (VI Field Guide, PowerPyx, IGN). Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1). Line (owner ruling 5, 2026-12-04): leaves out the size word (small) for the shed, and IGN's off before Pigeon Plum Rd (the line says Pigeon Plum Rd farm): with off, the line shares 12 of its 20 content words with IGN's sentence (0.6). (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-club-de-futbol/
+            title: "VI Field Guide: Vice City Club De Futbol cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-vice-city-club-de-futbol-collectible-card-set-locations/
+            title: "PowerPyx: Vice City Club De Futbol card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Vice_City_Club_de_Futbol_Soccer_Card_Locations
+            title: "IGN: all Vice City Club de Futbol soccer card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-04
+      - id: cards-futbol-29
+        area: la-perle
+        section: "Vice City Club De Futbol"
+        location: "#29 Badge: NW 10th Ave's white house. Go inside, head to the bedroom; card waits on the bookshelf's top shelf."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "La Perle, a bookshelf in the bedroom of a white house: the VI Field Guide (the card on the bookshelf in the bedroom), PowerPyx (on a shelf in a bedroom in the white house) and IGN (on the top shelf of a bookshelf in a bedroom of a white house on NW 10th Ave in La Perle). gta.wiki has a Badge pin under Vice City (in the gaming room, next to the safe) that names neither a colour nor a house and does not match: it is left out. PowerPyx files La Perle under Vice-Dale County; the gate is the same. This is the Teal card (VI Field Guide, PowerPyx, IGN). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. Line (owner ruling 5, 2026-12-04): leaves out La Perle, the row's own area, so the town may go: with it the line shares 0.6 or more of its content words with IGN's sentence or runs past 20 words. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-club-de-futbol/
+            title: "VI Field Guide: Vice City Club De Futbol cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-vice-city-club-de-futbol-collectible-card-set-locations/
+            title: "PowerPyx: Vice City Club De Futbol card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Vice_City_Club_de_Futbol_Soccer_Card_Locations
+            title: "IGN: all Vice City Club de Futbol soccer card locations"
+            accessed: 2026-12-04
+      - id: cards-futbol-11
+        area: little-cuba
+        section: "Vice City Club De Futbol"
+        location: "#11 Ellie Burke: NW 4th Ave, southern Little Cuba. Red block, floor two's terrace: only open flat, kitchen fridge's side."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Little Cuba, the kitchen fridge of the one second-floor flat that opens, in a red apartment block in the south of the district: the VI Field Guide (only one flat on the second floor opens; the card stuck to its kitchen fridge), PowerPyx (on a fridge in the only apartment you can enter on the second floor), IGN (the side of a fridge in the kitchen of an apartment on the second floor of a red apartment complex on NW 4th Ave in southern Little Cuba) and gta.wiki (a Vice City pin: inside the unlocked flat on the upper terrace, on the fridge). This is the Teal card (VI Field Guide, PowerPyx, IGN). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. Line (owner ruling 5, 2026-12-04): leaves out apartment from the VI Field Guide's red apartment block: with it the line shares a five-word run with IGN's sentence and runs to 21 words. The terrace is gta.wiki's upper terrace without upper (floor two places it). It also leaves out the VI Field Guide's stuck (how the card sits). (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-club-de-futbol/
+            title: "VI Field Guide: Vice City Club De Futbol cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-vice-city-club-de-futbol-collectible-card-set-locations/
+            title: "PowerPyx: Vice City Club De Futbol card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Vice_City_Club_de_Futbol_Soccer_Card_Locations
+            title: "IGN: all Vice City Club de Futbol soccer card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-04
+      - id: cards-futbol-08
+        area: downtown-vice-city
+        section: "Vice City Club De Futbol"
+        location: "#08 Anne Florence: Zenith gym, southern Downtown. As Lucia, enter the women's locker room; left-side bench, at its end."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Downtown, a bench in the women's locker room of the Zenith gym: the VI Field Guide (at the end of a bench; only Lucia can open the locker-room door), PowerPyx (on a bench in the female locker room; only accessible as Lucia, the door will not open as Jason), IGN (on the corner of a bench inside the women's locker room in the Zenith gym on the south side of Downtown), Push Square (the women's changing room at the Zenith gym in Downtown; on the left-hand side is a bench) and gta.wiki (a Vice City pin: on the bench in the Zenith gym changing room). Lucia is the playable character needed: both characters are free to roam and meditate after Coffee Break (the meditation rows' sources), which is before this row's gate, so the character needs no later mission. This is the Teal card (VI Field Guide, PowerPyx, IGN). Card 8 is one of three Downtown cards (8, 9 and 20, VI Field Guide). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. Line (owner ruling 5, 2026-12-04): says the bench's end (the VI Field Guide) for IGN's corner of the bench; the left side is Push Square's. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-club-de-futbol/
+            title: "VI Field Guide: Vice City Club De Futbol cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-vice-city-club-de-futbol-collectible-card-set-locations/
+            title: "PowerPyx: Vice City Club De Futbol card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Vice_City_Club_de_Futbol_Soccer_Card_Locations
+            title: "IGN: all Vice City Club de Futbol soccer card locations"
+            accessed: 2026-12-04
+          - url: https://www.pushsquare.com/guides/gta-6-vice-city-club-de-futbol-card-locations
+            title: "Push Square: Vice City Club de Futbol card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-04
+      - id: cards-futbol-09
+        area: downtown-vice-city
+        section: "Vice City Club De Futbol"
+        location: "#09 Anne Florence: eastern Downtown's waterside Shoreline Market. Small rental kiosk for water taxis; card on its counter."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Downtown, the rental kiosk by the water on the east side: the VI Field Guide (the card on the counter of the small rental kiosk) and PowerPyx (on the counter of the rental kiosk), and IGN (on top of a water taxi kiosk in the Shoreline Market in eastern Downtown, a different object). gta.wiki's Anne Florence (Dusty Pink) pin has no description. The row follows the VI Field Guide and PowerPyx on the object (the counter). This is the Pink card (VI Field Guide, PowerPyx; Dusty Pink in IGN). Card 9 is one of three Downtown cards (8, 9 and 20, VI Field Guide). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. Line (owner ruling 5, 2026-12-04): the Shoreline Market and the water taxis are IGN's; the line follows the counter (the VI Field Guide, PowerPyx) over IGN's top of the kiosk. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-club-de-futbol/
+            title: "VI Field Guide: Vice City Club De Futbol cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-vice-city-club-de-futbol-collectible-card-set-locations/
+            title: "PowerPyx: Vice City Club De Futbol card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Vice_City_Club_de_Futbol_Soccer_Card_Locations
+            title: "IGN: all Vice City Club de Futbol soccer card locations"
+            accessed: 2026-12-04
+      - id: cards-futbol-20
+        area: downtown-vice-city
+        section: "Vice City Club De Futbol"
+        location: "#20 Emma Croydon: northern Downtown's Badger building, NW 6th St. Roof access door, at the giant white sphere's foot."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Downtown, the roof of the Badger building, at the foot of the giant white sphere by the roof access door: the VI Field Guide (at the foot of the giant white sphere, by the roof access door), PowerPyx (at the base of a giant sphere on the roof) and IGN (at the base of the entrance to the roof under a large white sphere on top of the Badger building on NW 6th St in northern Downtown). gta.wiki's Emma Croydon (Gold) pin has no description. PowerPyx files Downtown under Vice-Dale County; the gate is the same. Badger is also in the Badger R&D Tower POI (Gear Up), earlier than this row's gate, so naming it is no leak. This is the Gold card (VI Field Guide, PowerPyx, IGN). Card 20 is one of three Downtown cards (8, 9 and 20, VI Field Guide). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-club-de-futbol/
+            title: "VI Field Guide: Vice City Club De Futbol cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-vice-city-club-de-futbol-collectible-card-set-locations/
+            title: "PowerPyx: Vice City Club De Futbol card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Vice_City_Club_de_Futbol_Soccer_Card_Locations
+            title: "IGN: all Vice City Club de Futbol soccer card locations"
+            accessed: 2026-12-04
+      - id: cards-futbol-15
+        area: vice-city
+        section: "Vice City Club De Futbol"
+        location: "#15 Renata Vasquez: Decor District's NE 19th St, above Vangelico. North-side ladder; grassy roof's edge ledge, by a football net."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Decor District, the grassy roof of a building at the roof edge, reached by a ladder on the building's north side: the VI Field Guide (the grass-covered roof, at the roof edge; the ladder on the north side), PowerPyx (on the grassy roof; the ladder on the north side) and IGN (on top of a ledge on a grassy roof of a building above a Vangelico on NE 19th St), and gta.wiki (a Vice City pin: on the roof, next to a football net and ball). Decor District has no area of its own, so the row sits on Vice City. PowerPyx files it under Vice-Dale County; the gate is the same. This is the Pink card (VI Field Guide, PowerPyx; Dusty Pink in IGN). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. Line (owner ruling 5, 2026-12-04): leaves out IGN's word building (above Vangelico stands for the building above a Vangelico); the edge ledge is IGN's ledge at the VI Field Guide's roof edge, and the football net is gta.wiki's; it leaves out gta.wiki's ball beside the net (with it the line runs past 20 words). (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-club-de-futbol/
+            title: "VI Field Guide: Vice City Club De Futbol cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-vice-city-club-de-futbol-collectible-card-set-locations/
+            title: "PowerPyx: Vice City Club De Futbol card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Vice_City_Club_de_Futbol_Soccer_Card_Locations
+            title: "IGN: all Vice City Club de Futbol soccer card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-04
+      - id: cards-futbol-22
+        area: vice-city
+        section: "Vice City Club De Futbol"
+        location: "#22 Leon Correo: Peacock Bay, Emory Ave. At the complex's back corner, apartment 017 has a noticeboard outside; bench nearby."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Peacock Bay, the noticeboard outside apartment 017 at the back of an apartment complex: the VI Field Guide (walk round to the back; the card pinned to the noticeboard outside apartment 017), PowerPyx (on a noticeboard outside apartment 017 of the complex), IGN (on the cork board in the corner of the suites in front of room 017 in the back of the complex on Emory Ave in Peacock Bay) and gta.wiki (a Vice City pin: on the cork board next to the bench). Peacock Bay has no area of its own, so the row sits on Vice City. PowerPyx files it under Vice-Dale County; the gate is the same. This is the Silver card (VI Field Guide, PowerPyx, IGN). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. Line (owner ruling 5, 2026-12-04): leaves out IGN's word suites; the complex, its back, the corner, apartment 017 and the bench are all in. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-club-de-futbol/
+            title: "VI Field Guide: Vice City Club De Futbol cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-vice-city-club-de-futbol-collectible-card-set-locations/
+            title: "PowerPyx: Vice City Club De Futbol card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Vice_City_Club_de_Futbol_Soccer_Card_Locations
+            title: "IGN: all Vice City Club de Futbol soccer card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-04
+      - id: cards-futbol-26
+        area: vice-city
+        section: "Vice City Club De Futbol"
+        location: "#26 Badge: north Tequesta's The Place. Pitch partway up its side, bench with backpack. Reach it by helicopter, else parachute."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Tequesta, the football pitch built into the side of The Place tower in the north, part-way up and not on the roof, the card by a bench with a backpack: the VI Field Guide (a bench with a backpack; land a helicopter on the pitch or parachute down from a taller building), PowerPyx (a football pitch high up on the side of The Place building, not the roof; fly a helicopter and land it, or parachute down from a higher building) and IGN (on a rooftop soccer field next to a bench and a backpack on top of The Place building in northern Tequesta). IGN says rooftop and on top of the building; the VI Field Guide and PowerPyx say it is part-way up the side and not the roof, so the row follows them. gta.wiki's Badge (Bronze) pin has no description. Tequesta has no area of its own, so the row sits on Vice City, as the Flamingos, Narcos and Manatees Tequesta rows do. PowerPyx files it under Vice-Dale County; the gate is the same. This is the Bronze card (VI Field Guide, PowerPyx, IGN). The only way up is a helicopter or a parachute jump from a taller building; no source names a mission or an item for either, so the row keeps the area gate. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. Line (owner ruling 5, 2026-12-04): leaves out tower (the VI Field Guide's word; The Place stays), football for the pitch, not the roof (partway up its side says it) and the taller building to parachute from: with it the line runs to 21 words and shares 0.63 of its content words with the VI Field Guide's sentence. IGN's rooftop is left out, as the note above says. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-club-de-futbol/
+            title: "VI Field Guide: Vice City Club De Futbol cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-vice-city-club-de-futbol-collectible-card-set-locations/
+            title: "PowerPyx: Vice City Club De Futbol card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Vice_City_Club_de_Futbol_Soccer_Card_Locations
+            title: "IGN: all Vice City Club de Futbol soccer card locations"
+            accessed: 2026-12-04
+      - id: cards-futbol-01
+        area: vice-beach
+        section: "Vice City Club De Futbol"
+        location: "#01 Gerry Northgate: Vice Beach, the beach's south end. Green lifeguard station: card hides inside a magazine on its desk."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Ocean Beach on Vice Beach, a magazine on the desk (or ledge) inside the green lifeguard station on the south end of the beach: the VI Field Guide, PowerPyx and IGN agree on the station and the magazine or desk, and gta.wiki has a Gerry Northgate (Standard) pin that reads teal lifeguard tower. The guides differ on the object it rests on (the VI Field Guide and PowerPyx: the desk, the card tucked into a magazine; IGN: inside a magazine on the ledge of the station), so the row follows the station and the magazine. A second gta.wiki Gerry Northgate pin (on top of the chimney stack, Leonida) reads as a different spot and is left out: single-source, below the evidence bar. PowerPyx files Ocean Beach under Vice-Dale County; the gate is the same. Ocean Beach is also the title of a main mission (later than this row's gate), so the line must not name it; the row takes Vice Beach. This is the White card (PowerPyx), Standard in IGN. Card 1 is one of four Ocean Beach cards (1, 16, 18 and 21, VI Field Guide). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. Line (owner ruling 5, 2026-12-04): names the desk (the VI Field Guide, PowerPyx) rather than IGN's ledge, and the green station rather than gta.wiki's teal tower; it says Vice Beach and the beach's south end for the Ocean Beach district, a later main mission title. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-club-de-futbol/
+            title: "VI Field Guide: Vice City Club De Futbol cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-vice-city-club-de-futbol-collectible-card-set-locations/
+            title: "PowerPyx: Vice City Club De Futbol card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Vice_City_Club_de_Futbol_Soccer_Card_Locations
+            title: "IGN: all Vice City Club de Futbol soccer card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-04
+      - id: cards-futbol-04
+        area: vice-beach
+        section: "Vice City Club De Futbol"
+        location: "#04 Oskar Wolff: Oleander Blvd's Hadley complex, Oldby Island. One ground-floor flat's patio: second of its little steps up."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Oldby Island, the little steps up to the patio of a ground-floor flat at an apartment complex: the VI Field Guide (Vice Beach, listed under Washington Beach), PowerPyx (Oldby Island, the small stairs leading up to a patio on a ground-floor apartment) and IGN (the second stair heading up on a patio in front of a first-floor apartment in the Hadley on Oleander Blvd on Oldby Island). gta.wiki's pin (Oskar Wolff (Silver), Vice Beach) has no description. Oldby Island has no area of its own, so the row sits on Vice Beach (the VI Field Guide's county tag). PowerPyx files Oldby Island under Vice-Dale County; the gate is the same. This is the Silver card (VI Field Guide, PowerPyx, IGN). Card 4 is one of two Washington Beach cards (4 and 24, VI Field Guide). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. Line (owner ruling 5, 2026-12-04): names neither Vice Beach (the row's own area, so the town may go) nor the VI Field Guide's Washington Beach tag: Oldby Island and the Hadley on Oleander Blvd place it. The Hadley complex stands for the VI Field Guide's apartment complex; the flat says what it holds. Ground-floor is IGN's first floor in US usage. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-club-de-futbol/
+            title: "VI Field Guide: Vice City Club De Futbol cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-vice-city-club-de-futbol-collectible-card-set-locations/
+            title: "PowerPyx: Vice City Club De Futbol card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Vice_City_Club_de_Futbol_Soccer_Card_Locations
+            title: "IGN: all Vice City Club de Futbol soccer card locations"
+            accessed: 2026-12-04
+      - id: cards-futbol-16
+        area: vice-beach
+        section: "Vice City Club De Futbol"
+        location: "#16 Ian Harris: coast's middle, east of Ocean View's rooftop bar. Orange wooden lifeguard hut: top shelf, inside wall."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Ocean Beach on Vice Beach, a shelf on the wall inside the orange lifeguard stand on the beach, east of the Ocean View rooftop bar: the VI Field Guide, PowerPyx (a shelf in the wooden lifeguard hut), IGN (the top shelf of the wall in the lifeguard post on the coast in the middle of Ocean Beach) and gta.wiki (an orange lifeguard tower, Vice Beach). PowerPyx files Ocean Beach under Vice-Dale County; the gate is the same. Ocean Beach is also the title of a main mission (later than this row's gate), so the line must not name it; the row takes Vice Beach. This is the Silver card (VI Field Guide, PowerPyx, IGN). Card 16 is one of four Ocean Beach cards (1, 16, 18 and 21, VI Field Guide). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. Line (owner ruling 5, 2026-12-04): names neither Vice Beach (the row's own area, so the town may go) nor the Ocean Beach district, a later main mission title; the coast's middle is IGN's, and the hut is PowerPyx's word for the VI Field Guide's stand. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-club-de-futbol/
+            title: "VI Field Guide: Vice City Club De Futbol cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-vice-city-club-de-futbol-collectible-card-set-locations/
+            title: "PowerPyx: Vice City Club De Futbol card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Vice_City_Club_de_Futbol_Soccer_Card_Locations
+            title: "IGN: all Vice City Club de Futbol soccer card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-04
+      - id: cards-futbol-17
+        area: vice-beach
+        section: "Vice City Club De Futbol"
+        location: "#17 Ian Harris: Delamore Dr's west side, western Leaf Links. Enter the mansion's garage; card sits on the second shelf."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Leaf Links on Vice Beach, a shelf in the garage of a mansion in the west of the district: the VI Field Guide, PowerPyx (a shelf in the garage of the mansion), IGN (the second shelf of a shelving unit in the garage of a mansion on the west side of Delamore Dr in the Leaf Links) and gta.wiki (a Vice City pin: in the garage). Leaf Links has no area of its own, so the row sits on Vice Beach (the VI Field Guide's county tag). PowerPyx files it under Vice-Dale County; the gate is the same. This is the Gold card (VI Field Guide, PowerPyx, IGN). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. Line (owner ruling 5, 2026-12-04): leaves out IGN's shelving unit (the line keeps its second shelf) and names Leaf Links, not Vice Beach (the row's own area). Every wording that keeps the shelving unit with the street, the side, the district and the garage shares 0.6 or more of its content words with IGN's sentence or runs past 20 words. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-club-de-futbol/
+            title: "VI Field Guide: Vice City Club De Futbol cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-vice-city-club-de-futbol-collectible-card-set-locations/
+            title: "PowerPyx: Vice City Club De Futbol card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Vice_City_Club_de_Futbol_Soccer_Card_Locations
+            title: "IGN: all Vice City Club de Futbol soccer card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-04
+      - id: cards-futbol-18
+        area: vice-beach
+        section: "Vice City Club De Futbol"
+        location: "#18 Ian Harris: Cabega St's square Adella Whittaker Condominium, WHS shoe shop northeast. Lift, floor five: east-side storage closet, desk."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Ocean Beach on Vice Beach, a desk in a small room on the east side of the fifth floor of the Adella Whittaker Condominium: the VI Field Guide (the square block southwest of the WHS shoe shop; the lift to the fifth floor; the card on a desk in a small room on the east side), PowerPyx (the elevator up to the 5th floor; on a desk in an eastern apartment) and IGN (on top of a desk in a storage closet of an apartment on the fifth floor of the Adella Whittaker Condominium on Cabega St in Ocean Beach); gta.wiki's Vice Beach pin says the top floor of an apartment. The guides name the room differently (a small room on the east side, an eastern apartment, a storage closet of an apartment); all put it on a desk on the fifth floor. PowerPyx files Ocean Beach under Vice-Dale County; the gate is the same. Ocean Beach is also the title of a main mission (later than this row's gate), so the line must not name it; the row takes Vice Beach. This is the Pink card (VI Field Guide, PowerPyx; Dusty Pink in IGN). Card 18 is one of four Ocean Beach cards (1, 16, 18 and 21, VI Field Guide). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. Line (owner ruling 5, 2026-12-04): names neither Vice Beach (the row's own area) nor the Ocean Beach district, a later main mission title. WHS shoe shop northeast turns round the VI Field Guide's square block southwest of the WHS shoe shop. It leaves out the VI Field Guide's size word (small) for the room; the storage closet is IGN's and east-side is the VI Field Guide's east side (PowerPyx's eastern apartment). It also leaves out gta.wiki's top floor (the fifth floor stands) and the apartment the closet sits in (IGN, PowerPyx): with either, the line runs past 20 words. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-club-de-futbol/
+            title: "VI Field Guide: Vice City Club De Futbol cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-vice-city-club-de-futbol-collectible-card-set-locations/
+            title: "PowerPyx: Vice City Club De Futbol card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Vice_City_Club_de_Futbol_Soccer_Card_Locations
+            title: "IGN: all Vice City Club de Futbol soccer card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-04
+      - id: cards-futbol-21
+        area: vice-beach
+        section: "Vice City Club De Futbol"
+        location: "#21 Emma Croydon: Indigo St's Venus Fitness, Vice Beach. Head through to the gym's back; card on a bench."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Ocean Beach on Vice Beach, a bench at the back of Venus Fitness: the VI Field Guide (inside Venus Fitness, at the back of the gym, on a bench), PowerPyx (on a bench at the back of the Venus Gym), IGN (on top of a bench in the back of Venus Fitness on Indigo St in Ocean Beach) and gta.wiki (a Vice Beach pin: at the back of the gym). PowerPyx files Ocean Beach under Vice-Dale County; the gate is the same. Ocean Beach is also the title of a main mission (later than this row's gate), so the line must not name it; the row takes Vice Beach. This is the Pink card (VI Field Guide, PowerPyx; Dusty Pink in IGN). Card 21 is one of four Ocean Beach cards (1, 16, 18 and 21, VI Field Guide). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. Line (owner ruling 5, 2026-12-04): says Vice Beach for the Ocean Beach district, a later main mission title. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-club-de-futbol/
+            title: "VI Field Guide: Vice City Club De Futbol cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-vice-city-club-de-futbol-collectible-card-set-locations/
+            title: "PowerPyx: Vice City Club De Futbol card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Vice_City_Club_de_Futbol_Soccer_Card_Locations
+            title: "IGN: all Vice City Club de Futbol soccer card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-04
+      - id: cards-futbol-24
+        area: vice-beach
+        section: "Vice City Club De Futbol"
+        location: "#24 Leon Correo: Waterfront Suites, north Washington Island. Ground-floor corner apartment's living room: middle shelf beside the TV."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Washington Island on Vice Beach, a shelf beside the TV in the ground-floor corner apartment of an apartment complex on the north side: the VI Field Guide (listed under Washington Beach; the ground-floor corner apartment, the card on the shelf beside the TV), PowerPyx (Washington Island, next to the TV in the ground-floor apartment of the complex), IGN (on the middle shelf next to the television in the corner room on the first floor of the Waterfront Suites in northern Washington Island) and gta.wiki (a Vice Beach pin: in the first-floor apartment, in front of the living-room TV). Washington Island has no area of its own, so the row sits on Vice Beach (the VI Field Guide's county tag). PowerPyx files it under Vice-Dale County; the gate is the same. This is the Pink card (VI Field Guide, PowerPyx; Dusty Pink in IGN). Card 24 is one of two Washington Beach cards (4 and 24, VI Field Guide). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. Line (owner ruling 5, 2026-12-04): names neither Vice Beach (the row's own area) nor the VI Field Guide's Washington Beach tag; ground-floor is IGN's first floor in US usage, and the living room is gta.wiki's. Beside the TV follows the VI Field Guide and IGN over gta.wiki's in front of the TV. The Waterfront Suites (IGN) stand for the VI Field Guide's apartment complex; the corner apartment says what it holds. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-club-de-futbol/
+            title: "VI Field Guide: Vice City Club De Futbol cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-vice-city-club-de-futbol-collectible-card-set-locations/
+            title: "PowerPyx: Vice City Club De Futbol card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Vice_City_Club_de_Futbol_Soccer_Card_Locations
+            title: "IGN: all Vice City Club de Futbol soccer card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-04
+      - id: cards-futbol-07
+        area: vice-dale-county
+        section: "Vice City Club De Futbol"
+        location: "#07 Anne Florence: Gloriana Key's east beach. Inside the lifeguard post, look on the top shelf."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Gloriana Key, a shelf inside the lifeguard post on the east beach: the VI Field Guide (the lifeguard post on the east beach, the card on a shelf inside), PowerPyx (a shelf in the lifeguard hut), IGN (the top shelf in a lifeguard boat on the beach in eastern Gloriana Key) and gta.wiki (a Gloriana Key pin: inside the lifeguard tower). IGN's boat is the one outlier on the building; the row follows the post, hut and tower. Gloriana Key has no area of its own, so the row sits on Vice-Dale County (as Wrestling 2). This is the Silver card (VI Field Guide, PowerPyx, IGN). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. Line (owner ruling 5, 2026-12-04): the top shelf is IGN's, given for its lifeguard boat; the line follows the post (the VI Field Guide, with PowerPyx's hut and gta.wiki's tower). (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-club-de-futbol/
+            title: "VI Field Guide: Vice City Club De Futbol cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-vice-city-club-de-futbol-collectible-card-set-locations/
+            title: "PowerPyx: Vice City Club De Futbol card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Vice_City_Club_de_Futbol_Soccer_Card_Locations
+            title: "IGN: all Vice City Club de Futbol soccer card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-04
+      - id: cards-futbol-13
+        area: vice-dale-county
+        section: "Vice City Club De Futbol"
+        location: "#13 Renata Vasquez: Bluegrass cemetery off Cicada Ave. Atop the 'Hermano' headstone, beside a soccer ball and potted plant."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Bluegrass, a headstone in the cemetery with a ball beside it: the VI Field Guide (the card lies on the headstone inscribed "Hermano - Had Zero Game"), PowerPyx (on a gravestone marked ''Hermano - Had Zero Game'' in the graveyard), IGN (on top of the grave for Strall Randy next to a potted plant and a soccer ball off of Cicada Ave in Bluegrass) and gta.wiki (a Vice City pin: on the grave with the soccer ball). The guides name the grave by different inscriptions (Hermano - Had Zero Game in the VI Field Guide and PowerPyx, Strall Randy in IGN); the soccer ball beside it is in IGN and gta.wiki. Bluegrass has no area of its own, so the row sits on Vice-Dale County. This is the Silver card (VI Field Guide, PowerPyx, IGN). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. Line (owner ruling 5, 2026-12-04): shortens the inscription to Hermano: the full Hermano - Had Zero Game is a four-word run with the VI Field Guide''s and PowerPyx''s sentences. IGN''s Strall Randy name is left out, since the guides disagree on the inscription; the soccer ball (IGN, gta.wiki) and the potted plant (IGN) mark the grave. (2026-12-04)'
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-club-de-futbol/
+            title: "VI Field Guide: Vice City Club De Futbol cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-vice-city-club-de-futbol-collectible-card-set-locations/
+            title: "PowerPyx: Vice City Club De Futbol card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Vice_City_Club_de_Futbol_Soccer_Card_Locations
+            title: "IGN: all Vice City Club de Futbol soccer card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-04
+      - id: cards-futbol-25
+        area: vice-dale-county
+        section: "Vice City Club De Futbol"
+        location: "#25 Sue Prettyman: northern Southside's SW 13th St. Outside the blue house: low blue wall's top, by the front door."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Southside, the low blue wall by the front door of a blue house in the north of the district: the VI Field Guide (outside a blue house in the north of Southside, on top of the low blue wall by the front door), PowerPyx (on a small blue wall next to the blue house) and IGN (on top of a small blue wall next to the entrance of a blue house on SW 13th St in northern Southside). gta.wiki has a Vice City pin that reads to the right of the front door, next to a stack of magazines (a different object, one source), and two Sue Prettyman pins in Key Lento (on the roof of a clinic in a yellow lockbox; in a yellow box near a Nine1Nine card) that read as yellow-box loot: all three are left out, since the three tier-A guides agree. Southside has no area of its own, so the row sits on Vice-Dale County. PowerPyx files it under Vice-Dale County. This is the Standard card (IGN), White in PowerPyx. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. Line (owner ruling 5, 2026-12-04): leaves out the size word (small, PowerPyx and IGN) and gta.wiki's right-of-the-door pin with the magazines, which the note above leaves out. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-club-de-futbol/
+            title: "VI Field Guide: Vice City Club De Futbol cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-vice-city-club-de-futbol-collectible-card-set-locations/
+            title: "PowerPyx: Vice City Club De Futbol card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Vice_City_Club_de_Futbol_Soccer_Card_Locations
+            title: "IGN: all Vice City Club de Futbol soccer card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-04
+      - id: cards-futbol-30
+        area: vice-dale-county
+        section: "Vice City Club De Futbol"
+        location: "#30 Badge: Balsero's south, NW 25th Pl meeting NW 26th St. Blue corner house: check the bedroom's bedside table."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Balsero, the bedside table in the bedroom of a blue house on a street corner in the south of the district: the VI Field Guide (the card on the bedside table in the bedroom), PowerPyx (on the bedside table in a bedroom of the blue house) and IGN (on a nightstand next to a bed in a bedroom of a blue house on the corner of NW 25th Pl and NW 26th St in southern Balsero). gta.wiki's Badge (Dusty Pink) pin under Vice City has no description. Balsero has no area of its own, so the row sits on Vice-Dale County, as Corkers 20 and Pounders 16 do. This is the Pink card (VI Field Guide, PowerPyx; Dusty Pink in IGN). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-club-de-futbol/
+            title: "VI Field Guide: Vice City Club De Futbol cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-vice-city-club-de-futbol-collectible-card-set-locations/
+            title: "PowerPyx: Vice City Club De Futbol card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Vice_City_Club_de_Futbol_Soccer_Card_Locations
+            title: "IGN: all Vice City Club de Futbol soccer card locations"
+            accessed: 2026-12-04
+      - id: cards-futbol-10
+        area: ambrosia
+        section: "Vice City Club De Futbol"
+        location: "#10 Ellie Burke: Maple Ln, western Ambrosia. American-themed red house, political signs outside; bedroom bookshelf, second shelf up."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Ambrosia, a bookshelf in the bedroom of a red house with lots of political signs outside, in west Ambrosia: the VI Field Guide, PowerPyx (a bookshelf in the bedroom of the red house with lots of political signage outside) and IGN (the second shelf from the bottom of a bookshelf in a red house on Maple Ln in western Ambrosia); gta.wiki has an Ellie Burke pin in Ambrosia (inside the American-themed house, colour not stated) that fits it. This is the Silver card (VI Field Guide, PowerPyx, IGN). Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide files Kelly County under Chapter 2 but no source ties the card to a mission, as with the reading material's Ambrosia rows). Line (owner ruling 5, 2026-12-04): leaves out the quantity (lots of) before the political signs; American-themed is gta.wiki's pin text, which the note above ties to this card. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-club-de-futbol/
+            title: "VI Field Guide: Vice City Club De Futbol cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-vice-city-club-de-futbol-collectible-card-set-locations/
+            title: "PowerPyx: Vice City Club De Futbol card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Vice_City_Club_de_Futbol_Soccer_Card_Locations
+            title: "IGN: all Vice City Club de Futbol soccer card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-04
+      - id: cards-futbol-03
+        area: port-gellhorn
+        section: "Vice City Club De Futbol"
+        location: "#03 Ayokunumi Kasimu: Gellhorn Ave, western Port Gellhorn. Scruffy football field's easternmost bleachers: top bench, right end, beside a backpack."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Port Gellhorn, the top of the easternmost bleachers of a scruffy football field on the west side of town, the card beside a backpack: the VI Field Guide, PowerPyx and IGN (the top bleacher of the east-most bleacher of the raggedy field in western Port Gellhorn, next to a backpack), Push Square (on Gellhorn Ave in western Port Gellhorn, the top step of the bleachers, next to a backpack) and gta.wiki (an unnamed Futbol pin in Port Gellhorn: in the stands, next to a bag at the top right). The guides call it a rucksack (VI Field Guide, PowerPyx) or a backpack (IGN, Push Square). This is the Standard card (IGN), White in PowerPyx. Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide files Kelly County under Chapter 2 but no source ties the card to a mission, as with the reading material's Ambrosia rows). Line (owner ruling 5, 2026-12-04): uses the backpack wording (IGN, Push Square) for the VI Field Guide's and PowerPyx's rucksack, and the right end is gta.wiki's top right; nothing locating is left out. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-club-de-futbol/
+            title: "VI Field Guide: Vice City Club De Futbol cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-vice-city-club-de-futbol-collectible-card-set-locations/
+            title: "PowerPyx: Vice City Club De Futbol card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Vice_City_Club_de_Futbol_Soccer_Card_Locations
+            title: "IGN: all Vice City Club de Futbol soccer card locations"
+            accessed: 2026-12-04
+          - url: https://www.pushsquare.com/guides/gta-6-vice-city-club-de-futbol-card-locations
+            title: "Push Square: Vice City Club de Futbol card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-04
+      - id: cards-futbol-05
+        area: belville
+        section: "Vice City Club De Futbol"
+        location: "#05 Oskar Wolff: Caravel Ct mansion, eastern Belville. Front yard: metal grate beside the football goal."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Belville, a metal grate in the front yard of a mansion on the east side of town, next to a football goal: the VI Field Guide, PowerPyx (in the front garden of one of the houses, next to a football goal) and IGN (a grate in the yard of a mansion next to a soccer goal on Caravel Ct in eastern Belville). CONFLICT (place, no change to the gate): gta.wiki's Oskar Wolff (Teal) pin is filed under Waning Sands (no description); both are Leonard County and the gate is the same, but the area differs (Belville against Leonard County), so the row follows the three tier-A guides on Belville. CONFLICT (colour, no change to the row): PowerPyx says White, IGN and gta.wiki Teal, and the VI Field Guide names none; Oskar Wolff's other two cards are Silver (4) and Pink (6), so Teal is the likelier. Belville is open from the start. Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Leonard County under Chapter 3, but no source ties the card to a mission, and the reading material's and POIs' Leonard and Lummox rows use this gate. Card 5 is one of two Belville cards (5 and 12, VI Field Guide). (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-club-de-futbol/
+            title: "VI Field Guide: Vice City Club De Futbol cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-vice-city-club-de-futbol-collectible-card-set-locations/
+            title: "PowerPyx: Vice City Club De Futbol card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Vice_City_Club_de_Futbol_Soccer_Card_Locations
+            title: "IGN: all Vice City Club de Futbol soccer card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-04
+      - id: cards-futbol-12
+        area: belville
+        section: "Vice City Club De Futbol"
+        location: "#12 Ellie Burke: Caledonia Blvd, western Belville, Ammu-Nation nearby. Round behind the yellow house: back porch's wooden steps down."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Belville, the wooden steps down from the back porch of a yellow house near the Ammu-Nation on the west side of town: the VI Field Guide (behind a yellow house near the Ammu-Nation; the card on the wooden steps down from the back porch), PowerPyx (on the small wooden steps on the back porch of the house near the Ammu-Nation) and IGN (on the stairs coming down from the back patio of a yellow house on Caledonia Blvd in western Belville). CONFLICT (gate): gta.wiki's Ellie Burke (Dusty Pink) pin is filed under Ambrosia (no description), which would put it in Gone Fishing's counties; the three tier-A guides agree on Belville and the Ammu-Nation, so the row follows them (as Manatees 6). The Ambrosia Ellie Burke pin with text (the American-themed house) fits card 10. Belville is open from the start. This is the Pink card (VI Field Guide, PowerPyx; Dusty Pink in IGN, gta.wiki). Card 12 is one of two Belville cards (5 and 12, VI Field Guide). Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Leonard County under Chapter 3, but no source ties the card to a mission, and the reading material's and POIs' Leonard and Lummox rows use this gate. Line (owner ruling 5, 2026-12-04): leaves out PowerPyx's size word (small) for the steps. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-club-de-futbol/
+            title: "VI Field Guide: Vice City Club De Futbol cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-vice-city-club-de-futbol-collectible-card-set-locations/
+            title: "PowerPyx: Vice City Club De Futbol card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Vice_City_Club_de_Futbol_Soccer_Card_Locations
+            title: "IGN: all Vice City Club de Futbol soccer card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-04
+      - id: cards-futbol-19
+        area: leonard-county
+        section: "Vice City Club De Futbol"
+        location: "#19 Emma Croydon: Mamey Cir, southern Waning Sands. A house's garage: card rests on top of the drawers."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Waning Sands, a set of drawers in the garage of a house in the south of the town: the VI Field Guide (on top of a set of drawers), PowerPyx (on top of some drawers in the garage), IGN (on top of a toolbox in the garage of a house on Mamey Cir in southern Waning Sands) and gta.wiki (a Waning Sands pin: in the garage). The object differs (drawers in the VI Field Guide and PowerPyx, a toolbox in IGN). Waning Sands has no area of its own, so the row sits on Leonard County, as the Narcos, Pounders and Manatees Waning Sands rows do. This is the Silver card (VI Field Guide, PowerPyx, IGN). Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Leonard County under Chapter 3, but no source ties the card to a mission, and the reading material's and POIs' Leonard and Lummox rows use this gate. Line (owner ruling 5, 2026-12-04): follows the drawers (the VI Field Guide, PowerPyx) over IGN's toolbox. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-club-de-futbol/
+            title: "VI Field Guide: Vice City Club De Futbol cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-vice-city-club-de-futbol-collectible-card-set-locations/
+            title: "PowerPyx: Vice City Club De Futbol card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Vice_City_Club_de_Futbol_Soccer_Card_Locations
+            title: "IGN: all Vice City Club de Futbol soccer card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-04
+      - id: cards-futbol-28
+        area: lummox-county
+        section: "Vice City Club De Futbol"
+        location: "#28 Badge: Tallaloko's lakeside campground, west shore. Walk into a cabin's living room: bookshelf, bottom shelf, TV to its right."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Tallaloko, the bottom shelf left of the TV in the living room of a cabin at the campground on the west shore of the lake: the VI Field Guide (a cabin at the campground on the west shore of the lake in Tallaloko; the card on the bottom shelf to the left of the TV), PowerPyx (on the bottom of the shelf left of the TV in the house) and IGN (on the bottom shelf of a bookshelf in the living room of a cabin in the campgrounds west of Lake Tallaloko). gta.wiki's Badge (Gold) pin (Leonida) has no description. Tallaloko has no area of its own, so the row sits on Lummox County, as Corkers 7 does. This is the Gold card (VI Field Guide, PowerPyx, IGN). Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Lummox County under Chapter 2, but no source ties the card to a mission, and the reading material's and POIs' Leonard and Lummox rows use this gate. Line (owner ruling 5, 2026-12-04): the bookshelf is IGN's; the lakeside campground on the west shore is the VI Field Guide's west shore of the lake and IGN's west of Lake Tallaloko. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-club-de-futbol/
+            title: "VI Field Guide: Vice City Club De Futbol cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-vice-city-club-de-futbol-collectible-card-set-locations/
+            title: "PowerPyx: Vice City Club De Futbol card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Vice_City_Club_de_Futbol_Soccer_Card_Locations
+            title: "IGN: all Vice City Club de Futbol soccer card locations"
+            accessed: 2026-12-04
+      - id: cards-futbol-27
+        area: mount-kalaga
+        section: "Vice City Club De Futbol"
+        location: "#27 Badge: Mount Kalaga's trails, near the top. Open wooden hut: ladder up to the loft, at a wall's foot."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Mount Kalaga National Park, the loft of an open wooden hut near the top of the mountain, the card at the foot of the wall: the VI Field Guide (climb the ladder into the loft), PowerPyx (up the ladder into the attic of the open wooden building; the guide writes attack) and IGN (at the base of a wall in the loft of an open building along the trails up the mountain). gta.wiki has no Silver Badge pin. This is the Silver card (VI Field Guide, PowerPyx, IGN). Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Lummox County under Chapter 2, but no source ties the card to a mission, and the reading material's and POIs' Leonard and Lummox rows use this gate. Line (owner ruling 5, 2026-12-04): names Mount Kalaga without National Park: the park's full name is a four-word run with PowerPyx's and IGN's sentences. Ladder up to the loft is the VI Field Guide's climb. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-club-de-futbol/
+            title: "VI Field Guide: Vice City Club De Futbol cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-vice-city-club-de-futbol-collectible-card-set-locations/
+            title: "PowerPyx: Vice City Club De Futbol card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Vice_City_Club_de_Futbol_Soccer_Card_Locations
+            title: "IGN: all Vice City Club de Futbol soccer card locations"
+            accessed: 2026-12-04
       - id: cards-corkers-01
         area: vice-city
         section: "Los Santos Corkers"
