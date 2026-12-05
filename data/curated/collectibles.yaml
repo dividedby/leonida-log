@@ -1188,7 +1188,7 @@ sets:
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
-          note: "Rockridge, the southwest corner of the roof of the parking garage by Fleeca Field, the Manatees' stadium: the VI Field Guide, PowerPyx and IGN (on top of the railing in that corner) agree; gta.wiki's pin for the card carries no description. gta.wiki also has three other Jacob Schneeman pins (a Key Lento tower box beside a sniper rifle, a yellow lockbox on a tower, a yellow box outside a Hamlet house) that read as yellow-box finds; the three tier-A guides agree on the garage, so they are left out. The VI Field Guide files Rockridge under Vice City and PowerPyx under Vice-Dale County; the gate is the same. This is the White card (PowerPyx), Standard in IGN. Card 3 is the other Rockridge card at Fleeca Field. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. (2026-12-04)"
+          note: "Rockridge, the southwest corner of the roof of the parking garage by Fleeca Field, the Manatees' stadium: the VI Field Guide, PowerPyx and IGN (on top of the railing in that corner) agree; gta.wiki's pin for the card carries no description. gta.wiki also has three other Jacob Schneeman pins (a Key Lento tower box beside a sniper rifle, a yellow lockbox on a tower, a yellow box outside a Hamlet house) that read as yellow-box finds; the three tier-A guides agree on the garage, so they are left out. CONFLICT (copy, for the owner): a fourth gta.wiki pin, Jacob Schneeman (Standard) under Key Lento, reads as a loose card, not a yellow box (in the same room as a Nine1Nine card, through the building's open back door); no other guide lists a Key Lento copy, so the row stays on the three tier-A guides' Rockridge garage. The VI Field Guide files Rockridge under Vice City and PowerPyx under Vice-Dale County; the gate is the same. This is the White card (PowerPyx), Standard in IGN. Card 3 is the other Rockridge card at Fleeca Field. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. (2026-12-04)"
         sources:
           - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-manatees/
             title: "VI Field Guide: Vice City Manatees cards"
@@ -1226,11 +1226,11 @@ sets:
       - id: cards-manatees-09
         area: vice-city
         section: "Vice City Manatees"
-        location: "#09 Tusi Taufua: Grand Majestic Gym, Tequesta. Cross its floor to the far side's kitchenette near the lobby; bookshelf."
+        location: "#09 Tusi Taufua: Tequesta's Grand Majestic Gym. Bookshelf at the far-side kitchenette by the lobby, facing the Fitness Room."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
-          note: "Tequesta, inside the Grand Majestic Gym building, in the kitchen on the far side of the gym's floor: the VI Field Guide and PowerPyx (no object named), IGN (a bookshelf next to the kitchenette across from the Fitness Room by the lobby of the Grand Majestic Aparthotel) and gta.wiki (a Vice City pin: near the pool table across from the gym). Tequesta has no area of its own, so the row sits on Vice City, as the Flamingos and Narcos Tequesta rows do. CONFLICT (name, no change to the row): Tusi Taufua in the VI Field Guide, PowerPyx and gta.wiki, Junior Taufua in IGN. No colour is named by the VI Field Guide or PowerPyx; IGN lists it as Dusty Pink. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. Line (owner ruling 5, 2026-12-04): leaves out IGN's Fitness Room across from the kitchenette: with the gym floor, the far side, the lobby and the bookshelf, no wording that adds it fits the 20-word cap. (2026-12-04)"
+          note: "Tequesta, inside the Grand Majestic Gym building, in the kitchen on the far side of the gym's floor: the VI Field Guide and PowerPyx (no object named), IGN (a bookshelf next to the kitchenette across from the Fitness Room by the lobby of the Grand Majestic Aparthotel) and gta.wiki (a Vice City pin: near the pool table across from the gym). Tequesta has no area of its own, so the row sits on Vice City, as the Flamingos and Narcos Tequesta rows do. CONFLICT (name, no change to the row): Tusi Taufua in the VI Field Guide, PowerPyx and gta.wiki, Junior Taufua in IGN. No colour is named by the VI Field Guide or PowerPyx; IGN lists it as Dusty Pink. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. (2026-12-04)"
         sources:
           - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-manatees/
             title: "VI Field Guide: Vice City Manatees cards"
@@ -1331,7 +1331,7 @@ sets:
       - id: cards-manatees-11
         area: vice-dale-county
         section: "Vice City Manatees"
-        location: "#11 John Morgan: Casanova Island, Rialto Cswy. Cream villa's garage; walk to the back: a framed jersey holds the card."
+        location: "#11 John Morgan: Casanova Island, Rialto Cswy. Creme villa's garage; walk to the back: a framed jersey holds the card."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -1349,7 +1349,7 @@ sets:
       - id: cards-manatees-12
         area: vice-dale-county
         section: "Vice City Manatees"
-        location: "#12 John Morgan: Casanova Island, Rialto Cswy. Cream villa's garage; walk to the back: a framed jersey holds the card."
+        location: "#12 John Morgan: Casanova Island, Rialto Cswy. Creme villa's garage; walk to the back: a framed jersey holds the card."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -1367,7 +1367,7 @@ sets:
       - id: cards-manatees-15
         area: vice-dale-county
         section: "Vice City Manatees"
-        location: "#15 Anthony Ross: Vespucci Island's western waterfront, Neptune Cir. Cream mansion's pink garage; card on a shelf."
+        location: "#15 Anthony Ross: Vespucci Island's western waterfront, Neptune Cir. Walk into the creme mansion's pink garage; card's on a shelf."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -1431,7 +1431,7 @@ sets:
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
-          note: "Ambrosia, the back room of the house full of American football memorabilia, the card on a shelf: the VI Field Guide and PowerPyx, and IGN (on top of a middle shelf in the corner of the back office of a white house on Reservoir St in northeastern Ambrosia near Lake Leonida). gta.wiki has no pin for this card. This is the Bronze card (VI Field Guide, PowerPyx, IGN). Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide files Kelly County under Chapter 2 but no source ties the card to a mission, as with the reading material's Ambrosia rows). Line (owner ruling 5, 2026-12-04): leaves out the town name, Ambrosia (the row's area, written as the town's northeast), because every wording that keeps it with Reservoir St, Lake Leonida, the white house and the back office's middle corner shelf overlaps IGN's sentence at 0.6 or more, or passes 20 words. (2026-12-04)"
+          note: "Ambrosia, the back room of the house full of American football memorabilia, the card on a shelf: the VI Field Guide and PowerPyx, and IGN (on top of a middle shelf in the corner of the back office of a white house on Reservoir St in northeastern Ambrosia near Lake Leonida). gta.wiki has a pin (as Malik Rivers) under Ambrosia that agrees: in the house, on a shelf in the trophy and sports room, entered through the back door. This is the Bronze card (VI Field Guide, PowerPyx, IGN). Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide files Kelly County under Chapter 2 but no source ties the card to a mission, as with the reading material's Ambrosia rows). Line (owner ruling 5, 2026-12-04): leaves out the town name, Ambrosia (the row's area, written as the town's northeast), because every wording that keeps it with Reservoir St, Lake Leonida, the white house and the back office's middle corner shelf overlaps IGN's sentence at 0.6 or more, or passes 20 words. It also leaves out gta.wiki's back-door entry: with the street, the lake, the house, the back office and the shelf, adding it passes 20 words. (2026-12-04)"
         sources:
           - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-manatees/
             title: "VI Field Guide: Vice City Manatees cards"
@@ -1441,6 +1441,9 @@ sets:
             accessed: 2026-12-04
           - url: https://www.ign.com/wikis/gta-6/All_Vice_City_Manatees_Football_Card_Locations
             title: "IGN: all Vice City Manatees football card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
             accessed: 2026-12-04
       - id: cards-manatees-23
         area: ambrosia
@@ -1512,7 +1515,7 @@ sets:
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
-          note: "East Lummox County, the notice board at the entrance of the Overkeel Boatyard & Marina building: the VI Field Guide, PowerPyx and IGN (the side of a corkboard in the entryway, on the eastern coast of East Lummox County). gta.wiki has no pin for this card. East Lummox County has no area of its own, so the row sits on Lummox County. CONFLICT (name, no change to the row): the VI Field Guide and PowerPyx call the card Tusi Taufua, IGN Junior Taufua; the row follows the two guides. This is the Silver card (VI Field Guide, PowerPyx, IGN). Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Lummox County under Chapter 2, but no source ties the card to a mission, and the reading material's and POIs' Leonard and Lummox rows use this gate. (2026-12-04)"
+          note: "East Lummox County, the notice board at the entrance of the Overkeel Boatyard & Marina building: the VI Field Guide, PowerPyx and IGN (the side of a corkboard in the entryway, on the eastern coast of East Lummox County). gta.wiki has a Silver Taufua pin under Leonida that agrees: on the corkboard at the entrance to the boatyard. East Lummox County has no area of its own, so the row sits on Lummox County. CONFLICT (name, no change to the row): the VI Field Guide and PowerPyx call the card Tusi Taufua, IGN Junior Taufua; the row follows the two guides. This is the Silver card (VI Field Guide, PowerPyx, IGN). Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Lummox County under Chapter 2, but no source ties the card to a mission, and the reading material's and POIs' Leonard and Lummox rows use this gate. (2026-12-04)"
         sources:
           - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-manatees/
             title: "VI Field Guide: Vice City Manatees cards"
@@ -1522,6 +1525,9 @@ sets:
             accessed: 2026-12-04
           - url: https://www.ign.com/wikis/gta-6/All_Vice_City_Manatees_Football_Card_Locations
             title: "IGN: all Vice City Manatees football card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
             accessed: 2026-12-04
       - id: cards-manatees-08
         area: grayson

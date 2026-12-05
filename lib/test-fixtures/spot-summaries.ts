@@ -998,6 +998,7 @@ export const SPOT_SUMMARY_LINES: Record<string, string[]> = {
     "Key Lento pin (name given as Jacob Snowman): at the tower, in a box next to the sniper rifle, climb the ladders (gta.wiki).",
     "Leonida pin: Jacob Schneeman card, top of the tower, in a yellow lockbox (gta.wiki).",
     "Hamlet pin: Jacob Schneeman card, in a yellow box outside the house (gta.wiki).",
+    "Key Lento pin: Jacob Schneeman (Standard), in the room that also holds a Nine1Nine card; the building's back door is open (gta.wiki).",
   ],
   "cards-manatees-03": [
     "Rockridge: under a bench on the skybridge between the stadium and the train station (VIFG).",
@@ -1088,6 +1089,7 @@ export const SPOT_SUMMARY_LINES: Record<string, string[]> = {
     "do the two Rockridge cards, and the three Ambrosia cards, each in one trip (VIFG).",
     "Ambrosia: in a house full of American football memorabilia, on a shelf in the back room of the house (PowerPyx).",
     "On top of a middle shelf in the corner of the back office in a white house on Reservoir St in northeastern Ambrosia near Lake Leonida (IGN).",
+    "Ambrosia pin (named Malik Rivers): inside the house, a shelf in the trophy and sports room; go in by the back door (gta.wiki).",
   ],
   "cards-manatees-23": [
     "Ambrosia: on the electrical box at the top of the radio tower (VIFG).",
@@ -1121,6 +1123,7 @@ export const SPOT_SUMMARY_LINES: Record<string, string[]> = {
     "Tusi Taufua is three cards, 7, 8 and 9, one per colour (VIFG).",
     "East Lummox County: on a noticeboard at the entrance to the Overkeel Boatyard & Marina building (PowerPyx).",
     "On the side of a corkboard in the entryway into the Overkeel Boatyard & Marina on the eastern coast of East Lummox County (IGN).",
+    "Leonida pin: Tusi Taufua (Silver), on the corkboard at the boatyard's entrance (gta.wiki).",
   ],
   "cards-manatees-08": [
     "Grayson: on a shelf in the garage of a house (VIFG).",
