@@ -41,7 +41,7 @@ sets:
     visible_after_mission: gone-fishing
     evidence:
       basis: two-sources
-      note: 'The game counts sets (18 sets, 480 cards; 15 sets are the game''s 100% and any 3 earn Don''t Touch My Deck; gta.wiki, VI Field Guide, KeenGamer), so the spots are grouped by set and the set counts in sections (owner ruling 2026-12-03, option A, by set): each card''s section is its set''s name, rows within a set run along the map by place, and people browse by place on the Map''s area sheets. Sets land whole, one or two per PR, because a sections-counted set is complete once all 18 sections exist; until then the set keeps its hand counter, and a data test holds each listed section to exactly its set''s card count. Listed so far: Vice City Flamingos (24), Vice City Narcos (24), Vice City Manatees (24), Vice City Club De Futbol (30), Liberty City Swingers (24), Los Santos Corkers (24), Los Santos Panic (24), Los Santos Pounders (24), Backyard Wrestling (12) and Delights Dancers (18). Spot ids are cards-<stem>-NN with NN the card''s in-game number (Progress, Collections, Collectible Cards; VI Field Guide and PowerPyx agree); the stems still to come are penetrators, wrath, antm, jack-of-hearts, nine1nine, ratface, right-wing and ed-comics. A card with two copies counts once, so its row names the permanent copy. gta.wiki says the sets unlock after Gone Fishing; VI Field Guide says from Chapter 1 with no mission named. "From the start" is read as the first free-roam mission. Sold cards stay counted. None of the Starlet Motel''s three Chapter 2 cards is missable: Vicki (Delights 1) has a later copy on a Southside rooftop (IGN, Push Square; owner ruling 2026-12-04, reversing the 2026-12-03 reading that the motel copy was her only one, as the VI Field Guide and PowerPyx say), and Victor Maravilla (Corkers 2) and Bryson Powers (Narcos 1) are second copies with permanent ones elsewhere (VI Field Guide, PowerPyx, gta.wiki).'
+      note: 'The game counts sets (18 sets, 480 cards; 15 sets are the game''s 100% and any 3 earn Don''t Touch My Deck; gta.wiki, VI Field Guide, KeenGamer), so the spots are grouped by set and the set counts in sections (owner ruling 2026-12-03, option A, by set): each card''s section is its set''s name, rows within a set run along the map by place, and people browse by place on the Map''s area sheets. Sets land whole, one or two per PR, because a sections-counted set is complete once all 18 sections exist; until then the set keeps its hand counter, and a data test holds each listed section to exactly its set''s card count. Listed so far: Vice City Flamingos (24), Vice City Narcos (24), Vice City Manatees (24), Vice City Club De Futbol (30), Liberty City Swingers (24), Liberty City Penetrators (24), Los Santos Corkers (24), Los Santos Panic (24), Los Santos Pounders (24), Backyard Wrestling (12) and Delights Dancers (18). Spot ids are cards-<stem>-NN with NN the card''s in-game number (Progress, Collections, Collectible Cards; VI Field Guide and PowerPyx agree); the stems still to come are wrath, antm, jack-of-hearts, nine1nine, ratface, right-wing and ed-comics. A card with two copies counts once, so its row names the permanent copy. gta.wiki says the sets unlock after Gone Fishing; VI Field Guide says from Chapter 1 with no mission named. "From the start" is read as the first free-roam mission. Sold cards stay counted. None of the Starlet Motel''s three Chapter 2 cards is missable: Vicki (Delights 1) has a later copy on a Southside rooftop (IGN, Push Square; owner ruling 2026-12-04, reversing the 2026-12-03 reading that the motel copy was her only one, as the VI Field Guide and PowerPyx say), and Victor Maravilla (Corkers 2) and Bryson Powers (Narcos 1) are second copies with permanent ones elsewhere (VI Field Guide, PowerPyx, gta.wiki).'
     sources:
       - url: https://gta.wiki/w/Collectible_Card_Sets
         title: "gta.wiki: Collectible Card Sets"
@@ -2717,6 +2717,465 @@ sets:
           - url: https://www.ign.com/wikis/gta-6/All_Liberty_City_Swingers_Baseball_Card_Locations
             title: "IGN: all Liberty City Swingers baseball card locations"
             accessed: 2026-12-04
+      - id: cards-penetrators-12
+        area: key-lento
+        section: "Liberty City Penetrators"
+        location: "#12 Remy Herbert: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Key Lento, the fenced basketball court behind the Crastenburg hotel on Surfside Dr, the card on the ground by a bag: the VI Field Guide (a fenced court behind the hotel on Surfside Dr, on the ground in a corner), PowerPyx (near a bag, inside the basketball court), IGN (on the ground next to a white backpack in a small court behind the resort, on the southern coast of Key Lento), Push Square (number 12; the basketball cage just east of the Poolside Bar on Surfside Dr, on the floor next to the discarded backpack) and gta.wiki (near a bag, inside the basketball court) agree. The hotel is the Crastenburg Hotel (VI Field Guide, Push Square) or the Crastenburg Key Lento Resort (IGN); it has no POI row. This is the Orange card (VI Field Guide, PowerPyx), Bright Orange in IGN. Number 12 is Push Square's (the VI Field Guide's Orange Remy Herbert entry prints none) and matches PowerPyx's list order. Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1). (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/
+            title: "VI Field Guide: collectible cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-liberty-city-penetrators-collectible-card-set-locations/
+            title: "PowerPyx: Liberty City Penetrators card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Liberty_City_Penetrators_Basketball_Card_Locations
+            title: "IGN: all Liberty City Penetrators basketball card locations"
+            accessed: 2026-12-05
+          - url: https://www.pushsquare.com/guides/gta-6-liberty-city-penetrators-card-locations
+            title: "Push Square: Liberty City Penetrators card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-penetrators-24
+        area: leonida-keys
+        section: "Liberty City Penetrators"
+        location: "#24 Noah Marcus: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "The Riquezas Keys, the top of a lookout tower: the VI Field Guide (the island with the radar dome, the rusty lookout tower, the card at the top), PowerPyx (filed under Mariana County at Mile Zero Air Station: the top of the tower), IGN (underneath a blue chair on top of a lonesome tower near the western coast of the southernmost island of the Riquezas Keys) and gta.wiki (a Leonida pin: at the top of the tower) agree. No source ties the tower to a mission. The Riquezas Keys have no area of their own, so the row sits on Leonida Keys. This is the Gold card (VI Field Guide, PowerPyx, IGN). Number 24 is its place in PowerPyx's list (the VI Field Guide's Gold entry prints none). Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1). (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/
+            title: "VI Field Guide: collectible cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-liberty-city-penetrators-collectible-card-set-locations/
+            title: "PowerPyx: Liberty City Penetrators card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Liberty_City_Penetrators_Basketball_Card_Locations
+            title: "IGN: all Liberty City Penetrators basketball card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-penetrators-11
+        area: capri
+        section: "Liberty City Penetrators"
+        location: "#11 Remy Herbert: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Capri, the garage with the home gym at a tan villa on Clovis Way: PowerPyx (in the garage with the gym) and IGN (on top of the counter in the garage containing a home gym of a tan villa on Clovis Way in northwestern Capri), with gta.wiki's Capri pin (in the garage with the gym, on the countertop in the back right corner) matching by text; the pin's Standard label differs from the Navy Blue colour. Capri has its own area. This is the Blue card (PowerPyx), Navy Blue in IGN; gta.wiki's pin says Standard. Number 11: its place in PowerPyx's list, which follows the in-game menu; the numbers the VI Field Guide and Push Square print (7, 8, 10, 12, 13 and 21) agree with that order. Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1). (2026-12-05)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-liberty-city-penetrators-collectible-card-set-locations/
+            title: "PowerPyx: Liberty City Penetrators card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Liberty_City_Penetrators_Basketball_Card_Locations
+            title: "IGN: all Liberty City Penetrators basketball card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-penetrators-17
+        area: capri
+        section: "Liberty City Penetrators"
+        location: "#17 Lev Volkov: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Capri, the detached home-gym garage in front of a large villa on the peninsula northwest of Capri: PowerPyx (inside the garage) and IGN (on the corner of the counter inside the detached garage containing a home gym); gta.wiki's Capri pin says on the shelf to the left of all the supplements, a different object in the same garage, so the row follows IGN's counter. Capri has its own area. This is the Silver card (PowerPyx, IGN). Number 17: its place in PowerPyx's list, which follows the in-game menu; the numbers the VI Field Guide and Push Square print (7, 8, 10, 12, 13 and 21) agree with that order. Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1). (2026-12-05)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-liberty-city-penetrators-collectible-card-set-locations/
+            title: "PowerPyx: Liberty City Penetrators card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Liberty_City_Penetrators_Basketball_Card_Locations
+            title: "IGN: all Liberty City Penetrators basketball card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-penetrators-02
+        area: watson-bay
+        section: "Liberty City Penetrators"
+        location: "#02 Wenyen Deng: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Watson Bay, the platform over the water: PowerPyx (behind the building, below the Sports Bar sign) and IGN (on top of an electrical box in the corner of the platform over the water between Yellow Jack Sports Bar and a small shed behind the ATM on Longship Dr, in southwestern Watson Bay); gta.wiki's Wenyen Deng (Standard) pin in Watson Bay has no text. gta.wiki's Port Gellhorn pin, 'in a yellow box next to the wrecked white pickup', reads as yellow-box loot and is left out. Yellow Jack Sports Bar has no POI row. This is the Standard card (IGN, gta.wiki). Number 2: its place in PowerPyx's list, which follows the in-game menu; the numbers the VI Field Guide and Push Square print (7, 8, 10, 12, 13 and 21) agree with that order. Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1). (2026-12-05)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-liberty-city-penetrators-collectible-card-set-locations/
+            title: "PowerPyx: Liberty City Penetrators card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Liberty_City_Penetrators_Basketball_Card_Locations
+            title: "IGN: all Liberty City Penetrators basketball card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-penetrators-16
+        area: la-perle
+        section: "Liberty City Penetrators"
+        location: "#16 Lev Volkov: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "La Perle, the TV room of an apartment in the Imperial Plaza on NW 9th Ave: PowerPyx (the third apartment on the second floor) and IGN (on the second lowest shelf next to the TV inside the fourth apartment on the third floor, facing southeast), with gta.wiki's Vice City pin (second floor, next to the TV) agreeing on the floor with PowerPyx and on the TV with IGN. The floor and unit split (second floor against third) does not change the place or the gate. CONFLICT (gate): PowerPyx alone says to break into the apartment; IGN and gta.wiki give no break-in, and one tier-A break-in claim is below the bar. The row takes no break-in and Welcome to Vice City; a break-in would gate it at First Impressions as a safe bound. La Perle has its own area. This is the Bronze card (PowerPyx, IGN). Number 16: its place in PowerPyx's list, which follows the in-game menu; the numbers the VI Field Guide and Push Square print (7, 8, 10, 12, 13 and 21) agree with that order. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. (2026-12-05)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-liberty-city-penetrators-collectible-card-set-locations/
+            title: "PowerPyx: Liberty City Penetrators card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Liberty_City_Penetrators_Basketball_Card_Locations
+            title: "IGN: all Liberty City Penetrators basketball card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-penetrators-19
+        area: salton
+        section: "Liberty City Penetrators"
+        location: "#19 Demario Richardson: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Salton, the farthest east of the storage garages off SW 7th Ave: PowerPyx (the rightmost garage, on the shelf) and IGN (on top of a middle shelf on the side wall of the farthest east storage container, in southern Salton); gta.wiki's Vice City pin (Bronze) has no text. CONFLICT (gate): PowerPyx alone says to break into the garage; IGN describes the container with no break-in, and one tier-A break-in claim is below the bar. The row takes no break-in and Welcome to Vice City; a break-in would gate it at First Impressions as a safe bound. Salton has its own area. This is the Bronze card (PowerPyx, IGN, gta.wiki). Number 19: its place in PowerPyx's list, which follows the in-game menu; the numbers the VI Field Guide and Push Square print (7, 8, 10, 12, 13 and 21) agree with that order. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. (2026-12-05)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-liberty-city-penetrators-collectible-card-set-locations/
+            title: "PowerPyx: Liberty City Penetrators card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Liberty_City_Penetrators_Basketball_Card_Locations
+            title: "IGN: all Liberty City Penetrators basketball card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-penetrators-04
+        area: little-cuba
+        section: "Liberty City Penetrators"
+        location: "#04 Lamont Berry: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Little Cuba, the kitchen fridge of the blue and white house on Northbrook Dr: PowerPyx (on the fridge) and IGN (on the side of a fridge in the kitchen); gta.wiki's Lamont Berry (Standard) pin under Vice City has no text. CONFLICT (gate): PowerPyx alone says to break into the house; IGN describes the same kitchen with no break-in, and one tier-A break-in claim is below the bar. The row takes no break-in and Welcome to Vice City; a break-in would gate it at First Impressions as a safe bound (Snap Gun, as Corkers 10). gta.wiki's Leonida pin, 'the top of the antenna inside a yellow toolbox', reads as loot and is left out. This is the Standard card (IGN, gta.wiki). Number 4: its place in PowerPyx's list, which follows the in-game menu; the numbers the VI Field Guide and Push Square print (7, 8, 10, 12, 13 and 21) agree with that order. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. (2026-12-05)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-liberty-city-penetrators-collectible-card-set-locations/
+            title: "PowerPyx: Liberty City Penetrators card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Liberty_City_Penetrators_Basketball_Card_Locations
+            title: "IGN: all Liberty City Penetrators basketball card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-penetrators-10
+        area: little-cuba
+        section: "Liberty City Penetrators"
+        location: "#10 Remy Herbert: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Little Cuba, the enterable second-floor apartment east of the Fast Cash pawn shop: the VI Field Guide (the building east of Fast Cash, the flat you can enter on the second floor) and PowerPyx (directly east of Fast Cash, an enterable apartment on the second floor); IGN puts it in the second apartment from the left on the second floor of the El Lado Soleado Condominiums on NW 3rd Ave in central Little Cuba, on a table in front of a gaming setup. gta.wiki's Vice City pin (Silver) says the second floor of the motel, on the dresser in the back room: the object and the building name differ, the floor and the place do not, so there is no gate effect. Little Cuba has its own area. This is the Silver card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 10 is the VI Field Guide's and matches PowerPyx's list order. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/
+            title: "VI Field Guide: collectible cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-liberty-city-penetrators-collectible-card-set-locations/
+            title: "PowerPyx: Liberty City Penetrators card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Liberty_City_Penetrators_Basketball_Card_Locations
+            title: "IGN: all Liberty City Penetrators basketball card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-penetrators-01
+        area: vice-city
+        section: "Liberty City Penetrators"
+        location: "#01 Asher Rodriguez: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Tequesta, the top level of a parking garage: PowerPyx (the parking deck of the Fleeca bank building) and IGN (the ledge surrounding the top level of the parking garage, next to a parking kiosk, under the Vice Seven Condominiums building on SW 4th St); the VI Field Guide and Push Square have no entry and gta.wiki's Vice City (Standard) pin has no text. The two guides name different buildings for what reads as one garage. CONFLICT (place and gate): gta.wiki also has a Key Lento pin labelled Asher Rodriguez (Rookie), 'at the top of the Badger R&D Tower', a colour label no other source uses and the only source for that place; a Key Lento copy would gate at Gone Fishing. The row follows the two tier-A guides and gta.wiki's own Vice City pin; the Badger pin may be a second copy, and the owner found a Delights card at that tower, so it is worth a ruling. Tequesta has no area of its own, so the row sits on Vice City. This is the Standard card (IGN, gta.wiki). Number 1: its place in PowerPyx's list, which follows the in-game menu; the numbers the VI Field Guide and Push Square print (7, 8, 10, 12, 13 and 21) agree with that order. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. (2026-12-05)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-liberty-city-penetrators-collectible-card-set-locations/
+            title: "PowerPyx: Liberty City Penetrators card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Liberty_City_Penetrators_Basketball_Card_Locations
+            title: "IGN: all Liberty City Penetrators basketball card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-penetrators-07
+        area: vice-city
+        section: "Liberty City Penetrators"
+        location: "#07 Alexander Avain: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Crosstown, the third-floor (top-floor) apartment above a Kitty Litter lab: the VI Field Guide and PowerPyx (an apartment block west of Jack of Hearts, on the third floor, directly above one of the Kitty Litter labs Tyrone sends you to) and IGN (on the ground in a small closet between the bathroom and the bedroom in apartment 204, top floor of the orange and white apartment complex on Mirimar Dr in northern Crosstown); gta.wiki's Vice City pin (inside a room on the third floor) matches the floor. The lab is a landmark under the card, not a requirement: no source says the lab mission must be done. Take Out Kitty Litter is an optional mission that opens after Here, Kitty Kitty, later than this row, and Tyrone is a main mission and Crosstown Traffic another, so a line must name none of them (nor Crosstown). Crosstown has no area of its own, so the row sits on Vice City (as Manatees 13). This is the Silver card (VI Field Guide, PowerPyx, IGN). Number 7 is the VI Field Guide's and matches PowerPyx's list order. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/
+            title: "VI Field Guide: collectible cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-liberty-city-penetrators-collectible-card-set-locations/
+            title: "PowerPyx: Liberty City Penetrators card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Liberty_City_Penetrators_Basketball_Card_Locations
+            title: "IGN: all Liberty City Penetrators basketball card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-penetrators-13
+        area: vice-city
+        section: "Liberty City Penetrators"
+        location: "#13 Rion Yapa: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Crosstown, the sneaker-box garage under the highway: the VI Field Guide (under the highway west of Down Town Pawn, a garage stacked with sneaker boxes) and PowerPyx (west of Down Town Pawn, a garage full of sneaker boxes underneath the highway) agree; IGN names the same garage as the Lock 'N' Store Self Storage garage under the I-97 bridge in western Crosstown, the card next to a magazine on the middle shelf of a storage rack behind the garage door into storage unit #10 (IGN mentions the door, not a break-in); gta.wiki's Vice City pin says in the garage under the bridge. Crosstown is part of a main mission title (Crosstown Traffic) gated later than this row, so a line must not name it. Crosstown has no area of its own, so the row sits on Vice City. This is the Silver card (VI Field Guide, PowerPyx, IGN). Number 13 is the VI Field Guide's and matches PowerPyx's list order. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/
+            title: "VI Field Guide: collectible cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-liberty-city-penetrators-collectible-card-set-locations/
+            title: "PowerPyx: Liberty City Penetrators card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Liberty_City_Penetrators_Basketball_Card_Locations
+            title: "IGN: all Liberty City Penetrators basketball card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-penetrators-23
+        area: vice-city
+        section: "Liberty City Penetrators"
+        location: "#23 Noah Marcus: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Tequesta Retreat, a table on a room's patio: PowerPyx (on a table in the tent) and IGN (on the corner of an outdoor table under a gazebo on the patio of a room next to the roundabout heading into the Lotus Two building on Bayside Dr, in the northern corner of the retreat); gta.wiki's Vice City Noah Marcus pin has no text or colour and may be this card or card 22. The shelter is a tent in one and a gazebo in the other. Tequesta Retreat has no area of its own, so the row sits on Vice City. This is the Silver card (PowerPyx, IGN). Number 23: its place in PowerPyx's list, which follows the in-game menu; the numbers the VI Field Guide and Push Square print (7, 8, 10, 12, 13 and 21) agree with that order. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. (2026-12-05)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-liberty-city-penetrators-collectible-card-set-locations/
+            title: "PowerPyx: Liberty City Penetrators card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Liberty_City_Penetrators_Basketball_Card_Locations
+            title: "IGN: all Liberty City Penetrators basketball card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-penetrators-09
+        area: vice-beach
+        section: "Liberty City Penetrators"
+        location: "#09 Alexander Avain: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Ocean Beach, under the couch outside apartment 16: PowerPyx (the second floor of the apartment complex, below the couch outside room 16) and IGN (underneath an outdoor couch on the second-floor balcony in front of apartment 16 in the blue and white apartment complex on the corner of Harborside Ave and Huevo St); gta.wiki's Vice Beach pin (Bright Orange) has no text. Ocean Beach has no area of its own, so the row sits on Vice Beach. Ocean Beach is also a main mission title, gated later than this row, so a line must not name it. This is the Orange card (PowerPyx), Bright Orange in IGN and gta.wiki. Number 9: its place in PowerPyx's list, which follows the in-game menu; the numbers the VI Field Guide and Push Square print (7, 8, 10, 12, 13 and 21) agree with that order. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. (2026-12-05)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-liberty-city-penetrators-collectible-card-set-locations/
+            title: "PowerPyx: Liberty City Penetrators card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Liberty_City_Penetrators_Basketball_Card_Locations
+            title: "IGN: all Liberty City Penetrators basketball card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-penetrators-14
+        area: vice-beach
+        section: "Liberty City Penetrators"
+        location: "#14 Rion Yapa: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Penmarch Isle, the back entrance of the hospital building: PowerPyx (on the backside of the building next to the employee entrance) and IGN (underneath a blue chair at the back entrance to the Hawthorne Wing of the St. Vitus Medical Center); gta.wiki's Vice Beach pin (Navy Blue) has no text. PowerPyx files Penmarch Isle under Vice Beach. Penmarch Isle has no area of its own, so the row sits on Vice Beach. This is the Blue card (PowerPyx), Navy Blue in IGN and gta.wiki. Number 14: its place in PowerPyx's list, which follows the in-game menu; the numbers the VI Field Guide and Push Square print (7, 8, 10, 12, 13 and 21) agree with that order. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. (2026-12-05)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-liberty-city-penetrators-collectible-card-set-locations/
+            title: "PowerPyx: Liberty City Penetrators card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Liberty_City_Penetrators_Basketball_Card_Locations
+            title: "IGN: all Liberty City Penetrators basketball card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-penetrators-18
+        area: vice-beach
+        section: "Liberty City Penetrators"
+        location: "#18 Lev Volkov: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Leaf Links, the basketball court on a mansion's front lawn on Delamore Dr: PowerPyx (on the basketball court) and IGN (underneath a folding chair in a basketball court in the front lawn of a mansion on the southeastern section of Delamore Dr, across from the Leaf Links); gta.wiki's Vice Beach pin (Gold: on the basketball court near the chair, the piece of paper on the floor) matches. Leaf Links has no area of its own, so the row sits on Vice Beach. This is the Gold card (PowerPyx, IGN, gta.wiki). Number 18: its place in PowerPyx's list, which follows the in-game menu; the numbers the VI Field Guide and Push Square print (7, 8, 10, 12, 13 and 21) agree with that order. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. (2026-12-05)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-liberty-city-penetrators-collectible-card-set-locations/
+            title: "PowerPyx: Liberty City Penetrators card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Liberty_City_Penetrators_Basketball_Card_Locations
+            title: "IGN: all Liberty City Penetrators basketball card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-penetrators-20
+        area: vice-beach
+        section: "Liberty City Penetrators"
+        location: "#20 Demario Richardson: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Ocean Beach, the roof of the large commercial building on Thompson Ave: PowerPyx (the roof of the Alpha Sports building) and IGN (under a folding chair next to the roof access door, on top of the large commercial building); gta.wiki's Vice Beach pin (Silver) has no text. The Alpha Sports shops are POIs gated Welcome to Vice City, the row's own gate. Ocean Beach has no area of its own, so the row sits on Vice Beach; it is also a main mission title gated later than this row, so a line must not name it. This is the Silver card (PowerPyx, IGN, gta.wiki). Number 20: its place in PowerPyx's list, which follows the in-game menu; the numbers the VI Field Guide and Push Square print (7, 8, 10, 12, 13 and 21) agree with that order. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. (2026-12-05)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-liberty-city-penetrators-collectible-card-set-locations/
+            title: "PowerPyx: Liberty City Penetrators card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Liberty_City_Penetrators_Basketball_Card_Locations
+            title: "IGN: all Liberty City Penetrators basketball card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-penetrators-08
+        area: hamlet
+        section: "Liberty City Penetrators"
+        location: "#08 Alexander Avain: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Hamlet, the back room of the LTD store: the VI Field Guide and PowerPyx (the back room of the LTD Food Mart), IGN (the employee break room in the back of the LTD gas station on Cicada Ave) and gta.wiki (a Hamlet pin: the service station's employee-only area). Hamlet has its own area. This is the Blue card (VI Field Guide, PowerPyx), Navy Blue in IGN. Number 8 is the VI Field Guide's and matches PowerPyx's list order. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/
+            title: "VI Field Guide: collectible cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-liberty-city-penetrators-collectible-card-set-locations/
+            title: "PowerPyx: Liberty City Penetrators card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Liberty_City_Penetrators_Basketball_Card_Locations
+            title: "IGN: all Liberty City Penetrators basketball card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-penetrators-06
+        area: vice-dale-county
+        section: "Liberty City Penetrators"
+        location: "#06 Taylor Blanc: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Southside, the Xero gas station's back office: PowerPyx (in the gas station office) and IGN (on a desk in front of a purple-screening computer in the back office of the Xero gas station on SW 3rd Ave), with gta.wiki's Vice City pin (in the gas station office) matching. gta.wiki's Key Lento (in a yellow box), Leonida (a yellow case behind the car in a garage, code 2727 for one member) and Capri (in a case) pins read as loot and are left out. Southside has no area of its own and the VI Field Guide files it under Vice-Dale County, so the row sits on Vice-Dale County (as the Flamingos, Corkers and Delights Southside rows). This is the Standard card (IGN, gta.wiki). Number 6: its place in PowerPyx's list, which follows the in-game menu; the numbers the VI Field Guide and Push Square print (7, 8, 10, 12, 13 and 21) agree with that order. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. (2026-12-05)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-liberty-city-penetrators-collectible-card-set-locations/
+            title: "PowerPyx: Liberty City Penetrators card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Liberty_City_Penetrators_Basketball_Card_Locations
+            title: "IGN: all Liberty City Penetrators basketball card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-penetrators-22
+        area: vice-dale-county
+        section: "Liberty City Penetrators"
+        location: "#22 Noah Marcus: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Vespucci Island, the pool table in a garage: PowerPyx (on the pool table inside the garage) and IGN (in a folder on top of a pool table inside the garage of a yellow mansion on the east coast of the island); gta.wiki's Leonida pin (in the garage) may be this card or card 23 and is not relied on. PowerPyx files Vespucci Island under Vice Beach; the VI Field Guide files it under Vice-Dale County, where the Manatees 15 and Swingers 22 rows sit, and the gate is the same, so the row sits on Vice-Dale County and the split is no conflict. This is the Bronze card (PowerPyx, IGN). Number 22: its place in PowerPyx's list, which follows the in-game menu; the numbers the VI Field Guide and Push Square print (7, 8, 10, 12, 13 and 21) agree with that order. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. (2026-12-05)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-liberty-city-penetrators-collectible-card-set-locations/
+            title: "PowerPyx: Liberty City Penetrators card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Liberty_City_Penetrators_Basketball_Card_Locations
+            title: "IGN: all Liberty City Penetrators basketball card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-penetrators-21
+        area: port-gellhorn
+        section: "Liberty City Penetrators"
+        location: "#21 Demario Richardson: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Port Gellhorn, the back storage room of Buck's pawn shop on Orchard Ave: the VI Field Guide and PowerPyx (inside Buck's Jewelry & Pawn, on a shelf in the back room), IGN (the middle shelf of a storage cabinet in the back storage room of Buck's Pawn Shop, in southern Port Gellhorn), Push Square (number 21; the storeroom at the back, on the shelf to the right) and gta.wiki (a Demario Richardson Signed Card pin in Port Gellhorn: in the storage room in the back, on the shelf). CONFLICT (gate): Push Square says to find the garage door to the storeroom and break in, and gta.wiki's pin says 'Rob the Pawn shop'; the VI Field Guide, PowerPyx and IGN say nothing of a break-in. Push Square alone doesn't move the gate and 'rob' is not a break-in tool, so the row takes no break-in and Gone Fishing; a Snap Gun break-in would gate it at First Impressions as a safe bound. This is the Gold card (VI Field Guide, PowerPyx, IGN). Number 21 is the VI Field Guide's and Push Square's and matches PowerPyx's list order. Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide files Kelly County under Chapter 2 but no source ties the card to a mission, as with the reading material's Ambrosia rows). (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/
+            title: "VI Field Guide: collectible cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-liberty-city-penetrators-collectible-card-set-locations/
+            title: "PowerPyx: Liberty City Penetrators card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Liberty_City_Penetrators_Basketball_Card_Locations
+            title: "IGN: all Liberty City Penetrators basketball card locations"
+            accessed: 2026-12-05
+          - url: https://www.pushsquare.com/guides/gta-6-liberty-city-penetrators-card-locations
+            title: "Push Square: Liberty City Penetrators card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-penetrators-05
+        area: belville
+        section: "Liberty City Penetrators"
+        location: "#05 Dimitri Petrov: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Belville, the bleachers beside the basketball courts in the park: PowerPyx (on the bleachers by the basketball court) and IGN (on top of the lowest seat of the southernmost bleachers next to the two basketball courts, in northern Belville), with gta.wiki's Leonida pin (on the bleachers by the basketball court) matching. gta.wiki's other Dimitri Petrov pins (Key Lento and Port Gellhorn yellow boxes, a Vice City roof by a ladder near food carts) read as loot or unclear and are left out; the Vice City roof pin would keep the same gate. This is the Standard card (IGN). Number 5: its place in PowerPyx's list, which follows the in-game menu; the numbers the VI Field Guide and Push Square print (7, 8, 10, 12, 13 and 21) agree with that order. Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Leonard County under Chapter 3, but no source ties the card to a mission, and the reading material's and POIs' Leonard and Lummox rows use this gate. (2026-12-05)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-liberty-city-penetrators-collectible-card-set-locations/
+            title: "PowerPyx: Liberty City Penetrators card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Liberty_City_Penetrators_Basketball_Card_Locations
+            title: "IGN: all Liberty City Penetrators basketball card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-penetrators-03
+        area: leonard-county
+        section: "Liberty City Penetrators"
+        location: "#03 D'Angelou Miles: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Waning Sands, the top-floor balcony at the back of a tan waterfront house on Catalan Blvd: PowerPyx (on a chair on the third-floor balcony) and IGN (on top of an outdoor L-shaped couch on the top-floor balcony in the back); gta.wiki's D'Angelou Miles (Standard) pin in Waning Sands has no text. The object differs (chair against L-shaped couch) and the balcony does not. gta.wiki's Lob Dunks card pin for Angelou Miles in Leonida ('in a box up top, near the other card, two cards here') reads as yellow-box loot and is left out. Waning Sands has no area of its own, so the row sits on Leonard County, as the Pounders and Flamingos Waning Sands rows do. This is the Standard card (IGN, gta.wiki). Number 3: its place in PowerPyx's list, which follows the in-game menu; the numbers the VI Field Guide and Push Square print (7, 8, 10, 12, 13 and 21) agree with that order. Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Leonard County under Chapter 3, but no source ties the card to a mission, and the reading material's and POIs' Leonard and Lummox rows use this gate. (2026-12-05)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-liberty-city-penetrators-collectible-card-set-locations/
+            title: "PowerPyx: Liberty City Penetrators card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Liberty_City_Penetrators_Basketball_Card_Locations
+            title: "IGN: all Liberty City Penetrators basketball card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-penetrators-15
+        area: leonard-county
+        section: "Liberty City Penetrators"
+        location: "#15 Rion Yapa: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Waning Sands, by the water on the eastern island's southern tip: PowerPyx (by the pavilion near the water) and IGN (on top of the stone ledge over the water next to a ladder and a gazebo on the southern tip of the eastern island); gta.wiki's Leonida pin (Bright Orange) has no text. The structure is a pavilion in one and a gazebo in the other. Waning Sands has no area of its own, so the row sits on Leonard County (as Pounders 2). This is the Orange card (PowerPyx), Bright Orange in IGN and gta.wiki. Number 15: its place in PowerPyx's list, which follows the in-game menu; the numbers the VI Field Guide and Push Square print (7, 8, 10, 12, 13 and 21) agree with that order. Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Leonard County under Chapter 3, but no source ties the card to a mission, and the reading material's and POIs' Leonard and Lummox rows use this gate. (2026-12-05)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-liberty-city-penetrators-collectible-card-set-locations/
+            title: "PowerPyx: Liberty City Penetrators card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Liberty_City_Penetrators_Basketball_Card_Locations
+            title: "IGN: all Liberty City Penetrators basketball card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
       - id: cards-corkers-01
         area: vice-city
         section: "Los Santos Corkers"
