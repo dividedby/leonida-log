@@ -2318,11 +2318,11 @@ sets:
       - id: cards-swingers-17
         area: capri
         section: "Liberty City Swingers"
-        location: "#17 Blake Balls: northwest Capri's Clovis Way, pink house. Its garage (no alarm): card on the wall cabinet's second shelf."
+        location: "#17 Blake Balls: northwest Capri's Clovis Way, pink house. Garage (no alarm): card on the wall storage cabinet's second shelf."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
-          note: "Capri, the garage of a pink house on Clovis Way in the northwest of the town, the card on the second shelf of a storage cabinet on the wall: PowerPyx (on a shelf in the garage), IGN (the second shelf of the storage cabinet on the wall of the garage) and gta.wiki (a Capri pin, labelled Blake Balls (Purple): on a shelf in the garage, no alarm). The colour label differs: PowerPyx and IGN call this card Silver and the place agrees. This is the Silver card (PowerPyx, IGN). Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1). Line (owner ruling 5, 2026-12-04): leaves out storage from IGN's storage cabinet: with it the line shares 0.61 of its content words with IGN's sentence. The no-alarm note is gta.wiki's. (2026-12-04)"
+          note: "Capri, the garage of a pink house on Clovis Way in the northwest of the town, the card on the second shelf of a storage cabinet on the wall: PowerPyx (on a shelf in the garage), IGN (the second shelf of the storage cabinet on the wall of the garage) and gta.wiki (a Capri pin, labelled Blake Balls (Purple): on a shelf in the garage, no alarm). The colour label differs: PowerPyx and IGN call this card Silver and the place agrees. This is the Silver card (PowerPyx, IGN). Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1). Line (owner ruling 5, 2026-12-04): nothing locating is left out. The no-alarm note is gta.wiki's. (2026-12-04)"
         sources:
           - url: https://www.powerpyx.com/gta-6-liberty-city-swingers-collectible-card-set-locations/
             title: "PowerPyx: Liberty City Swingers card set locations"
@@ -2369,7 +2369,7 @@ sets:
       - id: cards-swingers-02
         area: watson-bay
         section: "Liberty City Swingers"
-        location: "#02 Garth Buxton: off Seabell Ave: waterfront mobile home painted red and white. Check under its porch chair; card waits."
+        location: "#02 Garth Buxton: off Seabell Ave, waterfront mobile home painted red and white. Check under its porch chair; card waits."
         visible_after_mission: gone-fishing
         evidence:
           basis: best-guess
@@ -2565,7 +2565,7 @@ sets:
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
-          note: "Vespucci Island, the garage of a large creme villa on the southern waterfront of Neptune Cir, the card on top of a plastic drawer system by a trash bag: PowerPyx (in the garage next to a trash bag) and IGN (on top of a plastic drawer system in the messy garage of a large creme-colored villa); gta.wiki has an Ichiro Yamada pin in Leonida (in the garage, no colour), which fits this card or card 24 and is not relied on. Vespucci Island has no area of its own and the VI Field Guide files it under Vice-Dale County, so the row sits on Vice-Dale County (as Manatees 15 and Pounders 21). IGN's villa on Neptune Cir may be the creme mansion of Manatees 15 (a garage on the western waterfront there). This is the Bronze card (PowerPyx, IGN). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. Line (owner ruling 5, 2026-12-04): leaves out IGN's describing and size words (messy, large) and says creme for creme-colored; Vespucci Island is PowerPyx's, Vespucci Beach IGN's. Atop is IGN's on top of. (2026-12-04)"
+          note: "Vespucci Island, the garage of a large creme villa on the southern waterfront of Neptune Cir, the card on top of a plastic drawer system by a trash bag: PowerPyx (in the garage next to a trash bag) and IGN (on top of a plastic drawer system in the messy garage of a large creme-colored villa); gta.wiki has an Ichiro Yamada pin in Leonida (in the garage, no colour), which fits this card or card 24 and is not relied on. Vespucci Island has no area of its own and the VI Field Guide files it under Vice-Dale County, so the row sits on Vice-Dale County (as Manatees 15 and Pounders 21). IGN's villa on Neptune Cir may be the creme mansion of Manatees 15 (a garage on the western waterfront there). This is the Bronze card (PowerPyx, IGN). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. Line (owner ruling 5, 2026-12-04): leaves out IGN's describing and size words (messy, large) and says creme for creme-colored and drawers for drawer system; Vespucci Island is PowerPyx's, Vespucci Beach IGN's. Atop is IGN's on top of. (2026-12-04)"
         sources:
           - url: https://www.powerpyx.com/gta-6-liberty-city-swingers-collectible-card-set-locations/
             title: "PowerPyx: Liberty City Swingers card set locations"
@@ -2655,7 +2655,7 @@ sets:
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
-          note: "Belville, the garage of a white villa at the cul-de-sac at the end of Caravel Ct in the east of the town, the card on the counter in the corner: PowerPyx (inside the garage; if the garage is blocked, destroy the stuff with a car) and IGN (the counter in the corner of the garage, eastern Belville). gta.wiki's Mario Rugama pin (Navy Blue) is filed under Waning Sands with no description: both are Leonard County and the gate is the same, but the area differs, so the row follows the two tier-A guides on Belville. This is the Navy Blue card (PowerPyx, IGN). Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Leonard County under Chapter 3, but no source ties the card to a mission, and the reading material's and POIs' Leonard and Lummox rows use this gate. Line (owner ruling 5, 2026-12-04): nothing locating is left out; the car for a blocked garage is PowerPyx's. (2026-12-04)"
+          note: "Belville, the garage of a white villa at the cul-de-sac at the end of Caravel Ct in the east of the town, the card on the counter in the corner: PowerPyx (inside the garage; if the garage is blocked, destroy the stuff with a car) and IGN (the counter in the corner of the garage, eastern Belville). gta.wiki's Mario Rugama pin (Navy Blue) is filed under Waning Sands with no description: both are Leonard County and the gate is the same, but the area differs, so the row follows the two tier-A guides on Belville. This is the Navy Blue card (PowerPyx, IGN). Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Leonard County under Chapter 3, but no source ties the card to a mission, and the reading material's and POIs' Leonard and Lummox rows use this gate. Line (owner ruling 5, 2026-12-04): nothing locating is left out (IGN's at the end of Caravel Ct is carried by cul-de-sac); the car for a blocked garage is PowerPyx's. (2026-12-04)"
         sources:
           - url: https://www.powerpyx.com/gta-6-liberty-city-swingers-collectible-card-set-locations/
             title: "PowerPyx: Liberty City Swingers card set locations"
