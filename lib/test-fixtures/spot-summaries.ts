@@ -3356,7 +3356,7 @@ export const SPOT_SUMMARY_LINES: Record<string, string[]> = {
     "Crosstown, Vice City: On the third floor of a building north of the freeway, on a chest of drawers (VIFG).",
     "Crosstown – On the third floor of a three-storey building just north of the freeway in Crosstown, sitting on a chest of drawers (PowerPyx).",
     "On top of a cabinet on the highest level of a staircase in the back of the abandoned Marbelle Hotel on NW 8th St in southern Crosstown (IGN).",
-    "You can find the Death of Swallow (Purple) card at the Marbelle Hotel in Crosstown, Vice City, where the haunted hotel mission begins (Push Square).",
+    "The Purple card is at the Marbelle Hotel in Crosstown, Vice City, where the haunted hotel mission begins (Push Square).",
     "Enter the hotel through the back and take the stairs up (Push Square).",
     "When the door swings open, don't go through it and instead follow the corridor around to the chest of drawers, where the collectible card is found (Push Square).",
     "Vice City pin, with no colour label, with the text: At the desk on the second floor (gta.wiki).",
