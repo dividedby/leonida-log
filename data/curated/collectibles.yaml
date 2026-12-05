@@ -41,7 +41,7 @@ sets:
     visible_after_mission: gone-fishing
     evidence:
       basis: two-sources
-      note: 'The game counts sets (18 sets, 480 cards; 15 sets are the game''s 100% and any 3 earn Don''t Touch My Deck; gta.wiki, VI Field Guide, KeenGamer), so the spots are grouped by set and the set counts in sections (owner ruling 2026-12-03, option A, by set): each card''s section is its set''s name, rows within a set run along the map by place, and people browse by place on the Map''s area sheets. Sets land whole, one or two per PR, because a sections-counted set is complete once all 18 sections exist; until then the set keeps its hand counter, and a data test holds each listed section to exactly its set''s card count. Listed so far: Vice City Flamingos (24), Vice City Narcos (24), Vice City Manatees (24), Vice City Club De Futbol (30), Liberty City Swingers (24), Liberty City Penetrators (24), Liberty City Wrath (24), Los Santos Corkers (24), Los Santos Panic (24), Los Santos Pounders (24), Backyard Wrestling (12), America''s Next Top Hooker (24), Delights Dancers (18), Jack of Hearts Dancers (36) and Nine1Nine Dancers (36). Spot ids are cards-<stem>-NN with NN the card''s in-game number (Progress, Collections, Collectible Cards; VI Field Guide and PowerPyx agree); the stems still to come are ratface, right-wing and ed-comics. A card with two copies counts once, so its row names the permanent copy. gta.wiki says the sets unlock after Gone Fishing; VI Field Guide says from Chapter 1 with no mission named. "From the start" is read as the first free-roam mission. Sold cards stay counted. None of the Starlet Motel''s three Chapter 2 cards is missable: Vicki (Delights 1) has a later copy on a Southside rooftop (IGN, Push Square; owner ruling 2026-12-04, reversing the 2026-12-03 reading that the motel copy was her only one, as the VI Field Guide and PowerPyx say), and Victor Maravilla (Corkers 2) and Bryson Powers (Narcos 1) are second copies with permanent ones elsewhere (VI Field Guide, PowerPyx, gta.wiki).'
+      note: 'The game counts sets (18 sets, 480 cards; 15 sets are the game''s 100% and any 3 earn Don''t Touch My Deck; gta.wiki, VI Field Guide, KeenGamer), so the spots are grouped by set and the set counts in sections (owner ruling 2026-12-03, option A, by set): each card''s section is its set''s name, rows within a set run along the map by place, and people browse by place on the Map''s area sheets. Sets land whole, one or two per PR, because a sections-counted set is complete once all 18 sections exist; until then the set keeps its hand counter, and a data test holds each listed section to exactly its set''s card count. Listed so far: Vice City Flamingos (24), Vice City Narcos (24), Vice City Manatees (24), Vice City Club De Futbol (30), Liberty City Swingers (24), Liberty City Penetrators (24), Liberty City Wrath (24), Los Santos Corkers (24), Los Santos Panic (24), Los Santos Pounders (24), Backyard Wrestling (12), America''s Next Top Hooker (24), Delights Dancers (18), Jack of Hearts Dancers (36), Nine1Nine Dancers (36) and The Legends of Ratface (36). Spot ids are cards-<stem>-NN with NN the card''s in-game number (Progress, Collections, Collectible Cards; VI Field Guide and PowerPyx agree); the stems still to come are right-wing and ed-comics. A card with two copies counts once, so its row names the permanent copy. gta.wiki says the sets unlock after Gone Fishing; VI Field Guide says from Chapter 1 with no mission named. "From the start" is read as the first free-roam mission. Sold cards stay counted. None of the Starlet Motel''s three Chapter 2 cards is missable: Vicki (Delights 1) has a later copy on a Southside rooftop (IGN, Push Square; owner ruling 2026-12-04, reversing the 2026-12-03 reading that the motel copy was her only one, as the VI Field Guide and PowerPyx say), and Victor Maravilla (Corkers 2) and Bryson Powers (Narcos 1) are second copies with permanent ones elsewhere (VI Field Guide, PowerPyx, gta.wiki).'
     sources:
       - url: https://gta.wiki/w/Collectible_Card_Sets
         title: "gta.wiki: Collectible Card Sets"
@@ -7639,6 +7639,777 @@ sets:
             accessed: 2026-12-05
           - url: https://gta.wiki/w/Collectible_Card_Sets
             title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-ratface-27
+        area: key-lento
+        section: "The Legends of Ratface"
+        location: "#27 Wokester: placeholder."
+        visible_after_mission: gear-up
+        evidence:
+          basis: safe-bound
+          note: "Key Lento, on a white bench along the side of The Wonder Whale (the VI Field Guide: a clothing shop, the northeast side; PowerPyx and IGN: a souvenir store or shop), the card on the bench: the VI Field Guide, PowerPyx, IGN (on the end of a white bench against the side of the shop on the Sunbelt Hwy in southern Key Lento) and Push Square (a white bench at the Sand Crab Cafe next to The Wonder Whale) agree. gta.wiki's pin (labelled Wokester (Blue), Key Lento) has no text. Shop-type difference (place unchanged): clothing shop (VI Field Guide) against souvenir store or shop (PowerPyx, IGN). This is the Blue card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 27: PowerPyx prints it as Card 27 and the VI Field Guide as 27, Push Square as #27; IGN's name and colour match. Gate: Gear Up, a safe bound (owner ruling on Nine1Nine card 4, 2026-12-05: a card beside a later-gated POI takes that POI's gate when its detail names it): the card is on a bench along the side of The Wonder Whale, a clothing shop POI gated Gear Up (Key Lento shops open with Gear Up in our data); no source ties the card to a mission or shows the shop open earlier, so Gear Up is the latest plausible reading even though the set's own gate is Gone Fishing. Wrath 11 does not cover it (the card is outside the shop). If the owner prefers Gone Fishing, the line must not name the shop. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/ratface/
+            title: "VI Field Guide: The Legends of Ratface cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-the-legends-of-ratface-collectible-card-set-locations/
+            title: "PowerPyx: The Legends of Ratface card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Legends_of_Ratface_Comic_Card_Locations
+            title: "IGN: all Legends of Ratface comic card locations"
+            accessed: 2026-12-05
+          - url: https://www.pushsquare.com/guides/gta-6-the-legends-of-ratface-card-locations
+            title: "Push Square: The Legends of Ratface card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-ratface-30
+        area: key-lento
+        section: "The Legends of Ratface"
+        location: "#30 Death of Swallow: placeholder."
+        visible_after_mission: first-impressions
+        evidence:
+          basis: safe-bound
+          note: "Key Lento, the yellow house with crime scene tape on Surfside Dr in the southeast, break in, the card on the floor beside the smashed shelving unit in the dining area behind the kitchen: the VI Field Guide and Push Square (break in with your Snap Gun, on the floor next to a smashed up shelving unit in the dining room behind the kitchen) agree, PowerPyx puts it inside a beach house on the eastern coast, on the floor in front of a knocked over shelf, and says the house is alarmed, and IGN puts it on the ground underneath a disheveled bookshelf on the side of the kitchen inside a yellow house on the coast, cordoned off as a crime scene, on Surfside Dr in southeastern Key Lento. gta.wiki's pins (Death of Swallow (Blue): on the floor in front of the fallen bookshelf; an unlabelled one: on the floor of the living room, by a shelf) agree on the house. Break-in: the VI Field Guide (tier A) and Push Square (Snap Gun) say to break in; PowerPyx (alarmed) and IGN (crime scene) name none. A tier-A claim with corroboration meets the bar (Wrath 19, owner ruling 2026-12-05); a single tier-A claim alone would not (Penetrators 4, 16 and 19). This is the Blue card (VI Field Guide, PowerPyx, IGN, Push Square, gta.wiki). Number 30: PowerPyx prints it as Card 30 and the VI Field Guide as 30, Push Square as #30; IGN's name and colour match. Gate: First Impressions, a safe bound: breaking in is the way in (the VI Field Guide and Push Square name the Snap Gun), the Snap Gun, a lockpicking tool, comes from Yasmani's Jewelry Jobs (gta.wiki), a strand that opens after First Impressions in our data, so First Impressions is the latest plausible reading even though the VI Field Guide lists Mariana County under Chapter 1 (safe bound, as Corkers 10 and 16); no source ties the card to a mission. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/ratface/
+            title: "VI Field Guide: The Legends of Ratface cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-the-legends-of-ratface-collectible-card-set-locations/
+            title: "PowerPyx: The Legends of Ratface card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Legends_of_Ratface_Comic_Card_Locations
+            title: "IGN: all Legends of Ratface comic card locations"
+            accessed: 2026-12-05
+          - url: https://www.pushsquare.com/guides/gta-6-the-legends-of-ratface-card-locations
+            title: "Push Square: The Legends of Ratface card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-ratface-35
+        area: leonida-keys
+        section: "The Legends of Ratface"
+        location: "#35 Silver Age Betrayal: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Bobcat Bight, the public beach toilets in the north, the card on the toilet in the women's room: the VI Field Guide and PowerPyx agree, and IGN puts it inside the women's bathroom in a small seaside parking lot on the end of a side road off Loggerhead Rd next to Bobcat Bight in the northern edge of Bobcat Key. gta.wiki's pin (labelled Silver Age Betrayal, Leonida) says on the toilet in the women's restroom. Bobcat Bight and Bobcat Key have no area of their own, so the row sits on Leonida Keys (as Wrath 17 and Jack of Hearts 35). This is the Maroon card (VI Field Guide, PowerPyx, IGN). Number 35: PowerPyx prints it as Card 35 and the VI Field Guide as 35; IGN's name and colour match. Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1); no source ties the card to a mission. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/ratface/
+            title: "VI Field Guide: The Legends of Ratface cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-the-legends-of-ratface-collectible-card-set-locations/
+            title: "PowerPyx: The Legends of Ratface card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Legends_of_Ratface_Comic_Card_Locations
+            title: "IGN: all Legends of Ratface comic card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-ratface-02
+        area: capri
+        section: "The Legends of Ratface"
+        location: "#02 Ratface: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Capri, in the backyard of a house in the northwest of town, the card on top of a fancy dog house: the VI Field Guide and PowerPyx agree, and IGN puts it on a dog bed on the roof of a dog house in the backyard of a large, yellow villa in the cul-de-sac of Coconut Cove Ct in western Capri. gta.wiki's pin (labelled The Vermin Vigilante, a name no guide uses, Capri) has the text on top of the doghouse, a miniature mansion, and reads as this card's pin; it matches the guides and is not relied on. Detail difference (place and gate unchanged): dog house (VI Field Guide, PowerPyx) against a dog bed on its roof (IGN). This is the Maroon card (VI Field Guide, PowerPyx, IGN). Number 2: PowerPyx prints it as Card 2 and the VI Field Guide as 2; IGN's name and colour match. Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1); no source ties the card to a mission. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/ratface/
+            title: "VI Field Guide: The Legends of Ratface cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-the-legends-of-ratface-collectible-card-set-locations/
+            title: "PowerPyx: The Legends of Ratface card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Legends_of_Ratface_Comic_Card_Locations
+            title: "IGN: all Legends of Ratface comic card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-ratface-21
+        area: capri
+        section: "The Legends of Ratface"
+        location: "#21 The Ratster: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Capri, in the staff break room of the LTD Food Mart, the card on top of the microwave: the VI Field Guide and PowerPyx agree, IGN puts it on top of the microwave in the employee break room in the back of the LTD gas station on Vela Rota Dr in northern Capri, and gta.wiki's pin (labelled Ratster (Blue), Capri) says in the staff-only area of the LTD Food Mart - Capri, on top of a microwave. No source says to break in. Detail difference (place and gate unchanged): food mart (VI Field Guide, PowerPyx, gta.wiki) against IGN's gas station. This is the Blue card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 21: PowerPyx prints it as Card 21 and the VI Field Guide as 21; IGN's name and colour match. Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1); no source ties the card to a mission. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/ratface/
+            title: "VI Field Guide: The Legends of Ratface cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-the-legends-of-ratface-collectible-card-set-locations/
+            title: "PowerPyx: The Legends of Ratface card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Legends_of_Ratface_Comic_Card_Locations
+            title: "IGN: all Legends of Ratface comic card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-ratface-05
+        area: mariana-county
+        section: "The Legends of Ratface"
+        location: "#05 Diddler: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Mariana County, the watchtower in the cornfield north of Nehrling River, the card sitting on the wall: the VI Field Guide and PowerPyx agree, and IGN puts it on the corner of the railing at the top of the watchtower over the corn maze off Terrapin Rd east of Capri. gta.wiki's pin (labelled Diddler (Maroon)) sits in Capri with no text. Nehrling River is not an area, so the row sits on Mariana County, the county the VI Field Guide and PowerPyx give; IGN's Capri and the pin's Capri are the same county and gate. Place and detail difference (gate unchanged): Nehrling River (VI Field Guide, PowerPyx) against east of Capri (IGN) and gta.wiki's Capri pin; the wall (VI Field Guide, PowerPyx) against the corner of the railing (IGN). This is the Maroon card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 5: PowerPyx prints it as Card 5 and the VI Field Guide as 5; IGN's name and colour match. Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1); no source ties the card to a mission. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/ratface/
+            title: "VI Field Guide: The Legends of Ratface cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-the-legends-of-ratface-collectible-card-set-locations/
+            title: "PowerPyx: The Legends of Ratface card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Legends_of_Ratface_Comic_Card_Locations
+            title: "IGN: all Legends of Ratface comic card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-ratface-14
+        area: mariana-county
+        section: "The Legends of Ratface"
+        location: "#14 Captain Kreuks: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Corsair Key, a roadside toilet block, the women's side, the card on the soap dispenser: the VI Field Guide, PowerPyx and IGN (on the coast between the boat launch and Ocean Sound Rd in central Corsair Key) agree. gta.wiki's pin (labelled Captain Kreuks, Leonida) says in the women's public bathroom. Corsair Key has no area of its own and no source files it under the Keys region, so the row sits on Mariana County (as Manatees 16). This is the Maroon card (VI Field Guide, PowerPyx, IGN). IGN spells the name Captain Krueks. Number 14: PowerPyx prints it as Card 14 and the VI Field Guide as 14; IGN's name and colour match. Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1); no source ties the card to a mission. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/ratface/
+            title: "VI Field Guide: The Legends of Ratface cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-the-legends-of-ratface-collectible-card-set-locations/
+            title: "PowerPyx: The Legends of Ratface card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Legends_of_Ratface_Comic_Card_Locations
+            title: "IGN: all Legends of Ratface comic card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-ratface-31
+        area: mariana-county
+        section: "The Legends of Ratface"
+        location: "#31 Disastrous Duo: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Mariana County, the campsite north of Nehrling River, the card on the balcony at the back of Cabin 2: the VI Field Guide and PowerPyx agree, and IGN puts it on top of the railing of the back patio behind the #2 building in the campgrounds off Terrapin Rd in the northwestern corner of North Mariana County. gta.wiki's pin (labelled Disastrous Duo (Purple)) sits in Capri with no text. Nehrling River is not an area, so the row sits on Mariana County. Detail difference (place and gate unchanged): the balcony (VI Field Guide, PowerPyx) against the railing of the back patio (IGN); gta.wiki's pin says Capri. This is the Purple card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 31: PowerPyx prints it as Card 31 and the VI Field Guide as 31; IGN's name and colour match. Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1); no source ties the card to a mission. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/ratface/
+            title: "VI Field Guide: The Legends of Ratface cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-the-legends-of-ratface-collectible-card-set-locations/
+            title: "PowerPyx: The Legends of Ratface card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Legends_of_Ratface_Comic_Card_Locations
+            title: "IGN: all Legends of Ratface comic card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-ratface-08
+        area: watson-bay
+        section: "The Legends of Ratface"
+        location: "#08 iFred: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Watson Bay, behind a house in the north of town, the card inside the window of a play castle: the VI Field Guide (a children's play castle) and PowerPyx agree, and IGN puts it on the windowsill of a small, rabbit castle in the backyard of the white house containing the Unidentified Animal Pen (UAP) on Kingston Rd in northern Watson Bay. gta.wiki's pin (labelled Ifred, Watson Bay) says by the rabbit hutch. Detail difference (place and gate unchanged): a play castle (VI Field Guide, PowerPyx) against a small, rabbit castle (IGN) or a rabbit hutch (gta.wiki's pin). This is the Maroon card (VI Field Guide, PowerPyx, IGN). Number 8: PowerPyx prints it as Card 8 and the VI Field Guide as 8; IGN's name and colour match. Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1); no source ties the card to a mission. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/ratface/
+            title: "VI Field Guide: The Legends of Ratface cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-the-legends-of-ratface-collectible-card-set-locations/
+            title: "PowerPyx: The Legends of Ratface card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Legends_of_Ratface_Comic_Card_Locations
+            title: "IGN: all Legends of Ratface comic card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-ratface-26
+        area: watson-bay
+        section: "The Legends of Ratface"
+        location: "#26 Wokester: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Watson Bay, the staff-only room of Randy's Big Gas Mart, the card in an open filing cabinet: the VI Field Guide, PowerPyx (inside an open file cabinet) and IGN (inside a filing cabinet in a hallway through the employee-only section in the back, on Seabell Ave in southern Watson Bay) agree. gta.wiki's pin (labelled Wokester (Maroon), Watson Bay) has no text. Break-in difference: PowerPyx alone says break through to the staff only area; the VI Field Guide and IGN name none, so it is a walk-in (a single tier-A break-in claim against tier-A silence is not a break-in, Penetrators 4, 16 and 19, and a shop's staff area needs no tool). This is the Maroon card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 26: PowerPyx prints it as Card 26 and the VI Field Guide as 26; IGN's name and colour match. Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1); no source ties the card to a mission. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/ratface/
+            title: "VI Field Guide: The Legends of Ratface cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-the-legends-of-ratface-collectible-card-set-locations/
+            title: "PowerPyx: The Legends of Ratface card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Legends_of_Ratface_Comic_Card_Locations
+            title: "IGN: all Legends of Ratface comic card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-ratface-34
+        area: watson-bay
+        section: "The Legends of Ratface"
+        location: "#34 Silver Age Betrayal: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Watson Bay, a house on the east side of town, the card on top of a chest freezer in the garage: the VI Field Guide and PowerPyx agree (PowerPyx says to break into the garage), and IGN puts it on top of a chest freezer in the room below the blue house off Buckeye Rd. gta.wiki's pin (labelled Silver Age Betrayal (Purple), Watson Bay) says in the garage. Break-in difference: PowerPyx alone says break into the garage; the VI Field Guide, IGN and gta.wiki name none, so it is a walk-in (a single tier-A break-in claim against tier-A silence is not a break-in, Penetrators 4, 16 and 19). This is the Purple card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 34: PowerPyx prints it as Card 34 and the VI Field Guide as 34; IGN's name and colour match. Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1); no source ties the card to a mission. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/ratface/
+            title: "VI Field Guide: The Legends of Ratface cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-the-legends-of-ratface-collectible-card-set-locations/
+            title: "PowerPyx: The Legends of Ratface card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Legends_of_Ratface_Comic_Card_Locations
+            title: "IGN: all Legends of Ratface comic card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-ratface-03
+        area: grassrivers
+        section: "The Legends of Ratface"
+        location: "#03 Ratface: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Gullet Marsh, Marshland Animal Park west of Hamlet, in front of one of the exhibits: the VI Field Guide and PowerPyx agree, and IGN puts it on a ledge behind an animal feed coin machine next to the Burmese Python exhibit in the center of the park in northern Gullet Marsh. gta.wiki's unlabelled Hamlet pin (text: in front of the enclosure next to the panther cage) is read as this card's by place and is not relied on. Gullet Marsh is not an area, so the row sits on Grassrivers, as Jack of Hearts 10 did for the Gullet Marsh and Pelican Valley area. Detail difference (place and gate unchanged): the exhibit (VI Field Guide, PowerPyx) against IGN's ledge behind a coin machine by the python exhibit. This is the Blue card (VI Field Guide, PowerPyx, IGN). Number 3: PowerPyx prints it as Card 3 and the VI Field Guide as 3; IGN's name and colour match. Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1); no source ties the card to a mission. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/ratface/
+            title: "VI Field Guide: The Legends of Ratface cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-the-legends-of-ratface-collectible-card-set-locations/
+            title: "PowerPyx: The Legends of Ratface card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Legends_of_Ratface_Comic_Card_Locations
+            title: "IGN: all Legends of Ratface comic card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-ratface-13
+        area: la-perle
+        section: "The Legends of Ratface"
+        location: "#13 Captain Kreuks: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "La Perle, behind a house with a table tennis table in the yard, the card on the back doorstep: the VI Field Guide and PowerPyx agree, and IGN puts it on the step up the back door of the blue and teal house on NW 11th Pl in southwestern La Perle. gta.wiki's pin (labelled Captain Krueks (Purple), Vice City) has no text. PowerPyx files it under Vice-Dale County; the gate is the same. This is the Purple card (VI Field Guide, PowerPyx, IGN, gta.wiki). IGN spells the name Captain Krueks. Number 13: PowerPyx prints it as Card 13 and the VI Field Guide as 13; IGN's name and colour match. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start; no source ties the card to a mission. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/ratface/
+            title: "VI Field Guide: The Legends of Ratface cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-the-legends-of-ratface-collectible-card-set-locations/
+            title: "PowerPyx: The Legends of Ratface card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Legends_of_Ratface_Comic_Card_Locations
+            title: "IGN: all Legends of Ratface comic card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-ratface-15
+        area: la-perle
+        section: "The Legends of Ratface"
+        location: "#15 Captain Kreuks: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "La Perle, the roof of a derelict parking garage, the card sitting on a low wall: PowerPyx, IGN (in the northeastern corner of the ledge on the roof of the abandoned parking garage on Del Rio Blvd) and gta.wiki's pin (labelled Captain Kreuks (Blue); the rooftop of the multistorey building, on the wall in the north-east corner, a radio playing) agree; the VI Field Guide says the top floor of a half-built building with vagrants below, right north of TWA Ponya Tattoo. PowerPyx files it under Vice-Dale County; the gate is the same. Detail difference (place and gate unchanged): the VI Field Guide's half-built building and top floor against the parking garage roof of PowerPyx, IGN and gta.wiki; the row follows the three. This is the Blue card (VI Field Guide, PowerPyx, IGN, gta.wiki). IGN spells the name Captain Krueks. Number 15: PowerPyx prints it as Card 15 and the VI Field Guide as 15; IGN's name and colour match. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start; no source ties the card to a mission. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/ratface/
+            title: "VI Field Guide: The Legends of Ratface cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-the-legends-of-ratface-collectible-card-set-locations/
+            title: "PowerPyx: The Legends of Ratface card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Legends_of_Ratface_Comic_Card_Locations
+            title: "IGN: all Legends of Ratface comic card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-ratface-25
+        area: la-perle
+        section: "The Legends of Ratface"
+        location: "#25 Wokester: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "La Perle, in the back storeroom of Ruth & Tamar's Market, the card on pallets under a shelf: the VI Field Guide, PowerPyx (sitting on some pallets beneath a storage shelf) and IGN (underneath a storage shelf on top of a wood pallet in the storage room behind the market on Del Rio Blvd) agree. PowerPyx files it under Vice-Dale County; the gate is the same. gta.wiki's pin (labelled Wokester (Purple), Vice City) says inside the garage (open it), on the middle storage shelf; three tier-A guides outvote it, so it is recorded here only. Detail difference (place and gate unchanged): the market's storeroom (three guides) against gta.wiki's pin text, a garage with a middle storage shelf (a lone pin outvoted, owner precedent Penetrators 1). This is the Purple card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 25: PowerPyx prints it as Card 25 and the VI Field Guide as 25; IGN's name and colour match. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start; no source ties the card to a mission. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/ratface/
+            title: "VI Field Guide: The Legends of Ratface cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-the-legends-of-ratface-collectible-card-set-locations/
+            title: "PowerPyx: The Legends of Ratface card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Legends_of_Ratface_Comic_Card_Locations
+            title: "IGN: all Legends of Ratface comic card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-ratface-17
+        area: salton
+        section: "The Legends of Ratface"
+        location: "#17 Swallow: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Salton, upstairs at the metro station, the card on the fire alarm next to the lift: the VI Field Guide and PowerPyx (sitting on the fire alarm next to the elevator) agree, and IGN puts it tucked behind a fire alarm next to the elevator in the Vice City Airport Village train station in western Salton. gta.wiki's pin (labelled Swallow (Maroon), Vice City) has no text. PowerPyx files it under Vice-Dale County; the gate is the same. Detail difference (place and gate unchanged): on the fire alarm (VI Field Guide, PowerPyx) against tucked behind it (IGN). This is the Maroon card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 17: PowerPyx prints it as Card 17 and the VI Field Guide as 17; IGN's name and colour match. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start; no source ties the card to a mission. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/ratface/
+            title: "VI Field Guide: The Legends of Ratface cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-the-legends-of-ratface-collectible-card-set-locations/
+            title: "PowerPyx: The Legends of Ratface card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Legends_of_Ratface_Comic_Card_Locations
+            title: "IGN: all Legends of Ratface comic card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-ratface-18
+        area: salton
+        section: "The Legends of Ratface"
+        location: "#18 Swallow: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Salton, in the south of the district, at the barbecue area of the Juliet Terrance Apartments: the VI Field Guide and PowerPyx agree, and IGN puts it on top of a picnic table on the front patio on the south side of the building on SW 6th St in southern Salton. gta.wiki's pin (labelled Swallow (Blue), Vice City) says first floor, on the picnic tables outside. PowerPyx files it under Vice-Dale County; the gate is the same. This is the Blue card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 18: PowerPyx prints it as Card 18 and the VI Field Guide as 18; IGN's name and colour match. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start; no source ties the card to a mission. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/ratface/
+            title: "VI Field Guide: The Legends of Ratface cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-the-legends-of-ratface-collectible-card-set-locations/
+            title: "PowerPyx: The Legends of Ratface card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Legends_of_Ratface_Comic_Card_Locations
+            title: "IGN: all Legends of Ratface comic card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-ratface-11
+        area: stockyard
+        section: "The Legends of Ratface"
+        location: "#11 Illuminaughty: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Stockyard, on the roof next to Dr Froogal, leaning against a wall, up the ladder in the alley: the VI Field Guide and PowerPyx agree, and IGN puts it on a ledge on top of the roof of a corner building under a "What is... out there!?" mural next to a gnome on the corner of NE 5th Ave and Coral Ave. gta.wiki''s pin (labelled Illuminaughty (Maroon), Vice City) has no text. PowerPyx files it under Vice-Dale County; the gate is the same. This is the Maroon card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 11: PowerPyx prints it as Card 11 and the VI Field Guide as 11; IGN''s name and colour match. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start; no source ties the card to a mission. (2026-12-05)'
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/ratface/
+            title: "VI Field Guide: The Legends of Ratface cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-the-legends-of-ratface-collectible-card-set-locations/
+            title: "PowerPyx: The Legends of Ratface card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Legends_of_Ratface_Comic_Card_Locations
+            title: "IGN: all Legends of Ratface comic card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-ratface-09
+        area: downtown-vice-city
+        section: "The Legends of Ratface"
+        location: "#09 iFred: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Downtown, the roof of a small building by the Ferris wheel at Vice Dock, up a ladder at the back: the VI Field Guide and PowerPyx agree, and IGN puts it on the ledge at the edge of the roof of the maintenance building next to Tamarro Spritz and the Dock Ring at the docks in eastern Downtown. gta.wiki's pin (labelled iFred (Blue), Vice City) has no text. PowerPyx files it under Vice-Dale County; the gate is the same. Downtown is the Downtown Vice City area. This is the Blue card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 9: PowerPyx prints it as Card 9 and the VI Field Guide as 9; IGN's name and colour match. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start; no source ties the card to a mission. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/ratface/
+            title: "VI Field Guide: The Legends of Ratface cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-the-legends-of-ratface-collectible-card-set-locations/
+            title: "PowerPyx: The Legends of Ratface card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Legends_of_Ratface_Comic_Card_Locations
+            title: "IGN: all Legends of Ratface comic card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-ratface-04
+        area: vice-city
+        section: "The Legends of Ratface"
+        location: "#04 Diddler: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Crosstown, up a ladder to the billboard walkway behind Cell Phone Zone: the VI Field Guide and PowerPyx (on the gantry of a billboard) agree, and IGN puts it on the corner of the catwalk surrounding the billboard on the corner of NE 2nd Ave and NE 9th St. gta.wiki's pin (labelled Diddler (Purple), Vice City) has no text. PowerPyx files it under Vice-Dale County; the gate is the same. Crosstown is not an area, so the row sits on Vice City. This is the Purple card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 4: PowerPyx prints it as Card 4 and the VI Field Guide as 4; IGN's name and colour match. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start; no source ties the card to a mission. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/ratface/
+            title: "VI Field Guide: The Legends of Ratface cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-the-legends-of-ratface-collectible-card-set-locations/
+            title: "PowerPyx: The Legends of Ratface card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Legends_of_Ratface_Comic_Card_Locations
+            title: "IGN: all Legends of Ratface comic card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-ratface-24
+        area: vice-city
+        section: "The Legends of Ratface"
+        location: "#24 Todd Lang: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Tequesta, in the Xero Gas food mart, the card in a nook in the back left corner through the staff door: the VI Field Guide and PowerPyx agree (PowerPyx says to break through the staff only door; the VI Field Guide says to go through it), and IGN puts it on top of a stool in the maintenance closet in the back of the Xero gas station on Bayside Dr in northwestern Tequesta. gta.wiki's pin (labelled Todd Lang, Vice City) says in the store backroom. PowerPyx files it under Vice-Dale County; the gate is the same. Tequesta is not an area, so the row sits on Vice City. Break-in difference: PowerPyx says break through the staff only door and the VI Field Guide says go through it; one tier-A guide saying break in against another saying walk in is a walk-in (Manatees 17, owner precedent), and it is a shop's staff door, so there is no break-in gate. This is the Blue card (VI Field Guide, PowerPyx, IGN). IGN prints it as Todd, without Lang. Number 24: PowerPyx prints it as Card 24 and the VI Field Guide as 24; IGN's name and colour match. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start; no source ties the card to a mission. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/ratface/
+            title: "VI Field Guide: The Legends of Ratface cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-the-legends-of-ratface-collectible-card-set-locations/
+            title: "PowerPyx: The Legends of Ratface card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Legends_of_Ratface_Comic_Card_Locations
+            title: "IGN: all Legends of Ratface comic card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-ratface-28
+        area: vice-city
+        section: "The Legends of Ratface"
+        location: "#28 Death of Swallow: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Crosstown, a chest of drawers on the third floor of a building north of the freeway: the VI Field Guide and PowerPyx (a three-storey building) agree, and IGN puts it on top of a cabinet on the highest level of a staircase in the back of the abandoned Marbelle Hotel on NW 8th St in southern Crosstown, which Push Square also names (enter through the back and take the stairs up; follow the corridor around to the chest of drawers; the hotel is where the haunted hotel mission begins). gta.wiki's pin (labelled Death of Swallow, Vice City, mapped by elimination) says at the desk on the second floor. PowerPyx files it under Vice-Dale County; the gate is the same. Crosstown is not an area, so the row sits on Vice City. Detail difference (place and gate unchanged): an unnamed third-floor building (VI Field Guide, PowerPyx) against the Marbelle Hotel's stairs (IGN, Push Square), and gta.wiki's second-floor desk; the hotel is not in our POIs or missions, and no source ties the card to a mission (Push Square only says the haunted hotel mission begins there). This is the Purple card (VI Field Guide, PowerPyx, IGN, Push Square). Number 28: PowerPyx prints it as Card 28 and the VI Field Guide as 28, Push Square as #28; IGN's name and colour match. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start; no source ties the card to a mission. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/ratface/
+            title: "VI Field Guide: The Legends of Ratface cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-the-legends-of-ratface-collectible-card-set-locations/
+            title: "PowerPyx: The Legends of Ratface card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Legends_of_Ratface_Comic_Card_Locations
+            title: "IGN: all Legends of Ratface comic card locations"
+            accessed: 2026-12-05
+          - url: https://www.pushsquare.com/guides/gta-6-the-legends-of-ratface-card-locations
+            title: "Push Square: The Legends of Ratface card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-ratface-36
+        area: vice-beach
+        section: "The Legends of Ratface"
+        location: "#36 Silver Age Betrayal: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Ocean Beach, the staff break room at the back of the LTD Food Mart, the card on the microwave: the VI Field Guide, PowerPyx and IGN (on top of the microwave in the employee break room in the back of the LTD gas station on Seaview Blvd) agree. gta.wiki's pin (labelled Silver Age Betrayal (Blue), Vice Beach) has no text. PowerPyx files it under Vice-Dale County; the gate is the same. Ocean Beach is part of Vice Beach, so the row sits there. Detail difference (place and gate unchanged): food mart (VI Field Guide, PowerPyx) against IGN's gas station. This is the Blue card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 36: PowerPyx prints it as Card 36 and the VI Field Guide as 36; IGN's name and colour match. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start; no source ties the card to a mission. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/ratface/
+            title: "VI Field Guide: The Legends of Ratface cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-the-legends-of-ratface-collectible-card-set-locations/
+            title: "PowerPyx: The Legends of Ratface card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Legends_of_Ratface_Comic_Card_Locations
+            title: "IGN: all Legends of Ratface comic card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-ratface-12
+        area: hamlet
+        section: "The Legends of Ratface"
+        location: "#12 Illuminaughty: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Hamlet, the leftmost (IGN: western most) two-storey block of apartments, the card on a fridge in a flat's kitchen: the VI Field Guide and PowerPyx (on the fridge door) agree, and IGN puts it on the side of a fridge in the kitchen of the second apartment from the left on the second floor of the western most block of red apartments on Formosa Ave in central Hamlet. gta.wiki's pin (labelled Illuminaughty, Hamlet) says on the fridge in the kitchen, upstairs. Detail difference (place and gate unchanged): north of town on the map (VI Field Guide, PowerPyx) against central Hamlet (IGN). This is the Blue card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 12: PowerPyx prints it as Card 12 and the VI Field Guide as 12; IGN's name and colour match. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start; no source ties the card to a mission. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/ratface/
+            title: "VI Field Guide: The Legends of Ratface cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-the-legends-of-ratface-collectible-card-set-locations/
+            title: "PowerPyx: The Legends of Ratface card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Legends_of_Ratface_Comic_Card_Locations
+            title: "IGN: all Legends of Ratface comic card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-ratface-06
+        area: vice-dale-county
+        section: "The Legends of Ratface"
+        location: "#06 Diddler: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Gloriana Key, under the run-down bleachers by the water, the card inside an open storage shutter: the VI Field Guide, PowerPyx and IGN (on the ground in front of a storage locker underneath the bleachers overlooking the bay) agree, and Push Square puts it on the western side of the Aqua Stadium (hop the fence on the western side, beneath the bleachers, an open storage locker on the right, the card on the floor). gta.wiki has a pin labelled Diddler (Blue) with no text and one labelled The Diddler with text (the bottom level behind the seating, a small dark alley, under a half-open metal garage door on the east side); neither is relied on. Gloriana Key is not an area, so the row sits on Vice-Dale County. Detail difference (place and gate unchanged): Push Square's western side against gta.wiki's east side. This is the Blue card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 6: PowerPyx prints it as Card 6 and the VI Field Guide as 6, Push Square as #6; IGN's name and colour match. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start; no source ties the card to a mission. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/ratface/
+            title: "VI Field Guide: The Legends of Ratface cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-the-legends-of-ratface-collectible-card-set-locations/
+            title: "PowerPyx: The Legends of Ratface card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Legends_of_Ratface_Comic_Card_Locations
+            title: "IGN: all Legends of Ratface comic card locations"
+            accessed: 2026-12-05
+          - url: https://www.pushsquare.com/guides/gta-6-the-legends-of-ratface-card-locations
+            title: "Push Square: The Legends of Ratface card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-ratface-07
+        area: vice-dale-county
+        section: "The Legends of Ratface"
+        location: "#07 iFred: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Balsero, inside a trailer, the card on a shelf at the foot of the bed: the VI Field Guide and PowerPyx agree, and IGN puts it on the middle shelf of a small bookshelf in the corner of the bedroom in a red mobile home on NW 21st Pl in southwestern Balsero. gta.wiki's pin (labelled iFred (Purple), Vice City) has no text. Balsero is not an area, so the row sits on Vice-Dale County. This is the Purple card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 7: PowerPyx prints it as Card 7 and the VI Field Guide as 7; IGN's name and colour match. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start; no source ties the card to a mission. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/ratface/
+            title: "VI Field Guide: The Legends of Ratface cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-the-legends-of-ratface-collectible-card-set-locations/
+            title: "PowerPyx: The Legends of Ratface card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Legends_of_Ratface_Comic_Card_Locations
+            title: "IGN: all Legends of Ratface comic card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-ratface-29
+        area: vice-dale-county
+        section: "The Legends of Ratface"
+        location: "#29 Death of Swallow: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Southside, inside the green house with an alarm, the card on a cabinet just past the back door: the VI Field Guide and PowerPyx (an alarmed green house) agree, and IGN puts it inside a folder on a cabinet in the living room of a green house on SW 9th Ave, cordoned off as a crime scene, in northern Southside. gta.wiki's pin (labelled Death of Swallow (Maroon), Vice City) says break into the house: in the main room. Southside is not an area, so the row sits on Vice-Dale County. Break-in difference: gta.wiki's pin alone says break into the house; the three tier-A guides name no break-in (the alarm or crime scene tape only), so it is a walk-in (a lone pin outvoted, Penetrators 1). This is the Maroon card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 29: PowerPyx prints it as Card 29 and the VI Field Guide as 29; IGN's name and colour match. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start; no source ties the card to a mission. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/ratface/
+            title: "VI Field Guide: The Legends of Ratface cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-the-legends-of-ratface-collectible-card-set-locations/
+            title: "PowerPyx: The Legends of Ratface card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Legends_of_Ratface_Comic_Card_Locations
+            title: "IGN: all Legends of Ratface comic card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-ratface-33
+        area: ambrosia
+        section: "The Legends of Ratface"
+        location: "#33 Disastrous Duo: placeholder."
+        visible_after_mission: ambulance-chaser
+        evidence:
+          basis: safe-bound
+          note: "Ambrosia, the Spaceship House, up on top of the lunar lander: the VI Field Guide and PowerPyx agree (climb up), and IGN puts it on top of a ledge next to the orb on the lander on the top of the house on Cedar St in western Ambrosia. gta.wiki's pin (labelled Disastrous Duo, Ambrosia) says at the top of the spaceship house. This is the Blue card (VI Field Guide, PowerPyx, IGN). Number 33: PowerPyx prints it as Card 33 and the VI Field Guide as 33; IGN's name and colour match. Gate: Ambulance Chaser, a safe bound (owner precedents Wrath 11 and the Nine1Nine card 4 ruling: a card in, on or beside a later-gated POI takes that POI's gate): the card is on top of the lander on the Spaceship house, a POI gated Ambulance Chaser (Kelly County opens as the base in Chapter 2 with that mission in our data); no source ties the card to a mission or shows the house reachable earlier, so Ambulance Chaser is the latest plausible reading even though the set's Kelly gate is Gone Fishing. The card is on top of the house, not inside it. If the owner prefers Gone Fishing, the line must not name the house. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/ratface/
+            title: "VI Field Guide: The Legends of Ratface cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-the-legends-of-ratface-collectible-card-set-locations/
+            title: "PowerPyx: The Legends of Ratface card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Legends_of_Ratface_Comic_Card_Locations
+            title: "IGN: all Legends of Ratface comic card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-ratface-16
+        area: port-gellhorn
+        section: "The Legends of Ratface"
+        location: "#16 Swallow: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Port Gellhorn, a trailer home in the west of town, the card near the TV: the VI Field Guide and PowerPyx agree, IGN puts it on top of a cassette tape display shelf in the living room of a red mobile home on the river off Gellhorn Ave in western Port Gellhorn, and Push Square agrees (the trailer with the huge satellite on its roof in the trailer park in western Port Gellhorn; just inside the front door, on a shelf in the right corner of the room). gta.wiki's pin (labelled Swallow, Port Gellhorn) says on the shelves in the living room. This is the Purple card (VI Field Guide, PowerPyx, IGN). Number 16: PowerPyx prints it as Card 16 and the VI Field Guide as 16, Push Square as #16; IGN's name and colour match. Gate: Gone Fishing, the set's own: no source ties the card to a mission, gta.wiki unlocks the set then, and the earlier card sets' Kelly rows use it even though the VI Field Guide files Kelly County under Chapter 2. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/ratface/
+            title: "VI Field Guide: The Legends of Ratface cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-the-legends-of-ratface-collectible-card-set-locations/
+            title: "PowerPyx: The Legends of Ratface card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Legends_of_Ratface_Comic_Card_Locations
+            title: "IGN: all Legends of Ratface comic card locations"
+            accessed: 2026-12-05
+          - url: https://www.pushsquare.com/guides/gta-6-the-legends-of-ratface-card-locations
+            title: "Push Square: The Legends of Ratface card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-ratface-19
+        area: kelly-county
+        section: "The Legends of Ratface"
+        location: "#19 The Ratster: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Buckskin Swamp, the top of the big watchtower in the middle of the swamp, the card on the railing: the VI Field Guide (between the binoculars), IGN (next to an alligator statue in northern Buckskin Swamp) and Push Square (the large lookout tower; climb the stairs; on the railing behind the Leonida alligator mascot) agree, PowerPyx says it sits on the fence and that you need an airboat to get here (no other source does; not a gate). gta.wiki has two Ratster pins at the tower (Leonida; the western side next to a can and a rock; the top floor next to the meditation spot) and a third with no text; not relied on. Buckskin Swamp has no area of its own, so the row sits on Kelly County. Detail difference (place and gate unchanged): railing (VI Field Guide, IGN, Push Square) against PowerPyx's fence, and PowerPyx's airboat claim, which no other source makes. This is the Purple card (VI Field Guide, PowerPyx, IGN). Number 19: PowerPyx prints it as Card 19 and the VI Field Guide as 19, Push Square as #19; IGN's name and colour match. Gate: Gone Fishing, the set's own: no source ties the card to a mission, gta.wiki unlocks the set then, and the earlier card sets' Kelly rows use it even though the VI Field Guide files Kelly County under Chapter 2. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/ratface/
+            title: "VI Field Guide: The Legends of Ratface cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-the-legends-of-ratface-collectible-card-set-locations/
+            title: "PowerPyx: The Legends of Ratface card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Legends_of_Ratface_Comic_Card_Locations
+            title: "IGN: all Legends of Ratface comic card locations"
+            accessed: 2026-12-05
+          - url: https://www.pushsquare.com/guides/gta-6-the-legends-of-ratface-card-locations
+            title: "Push Square: The Legends of Ratface card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-ratface-32
+        area: kelly-county
+        section: "The Legends of Ratface"
+        location: "#32 Disastrous Duo: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Kelly County, Capri Sound, on the beach north of Capri, the card next to an old sofa: the VI Field Guide and PowerPyx agree, and IGN puts it in the sand next to a crate and a lone couch on the beach on the far western edge of South Kelly County. gta.wiki's pin (labelled Disastrous Duo, Capri) says on a side table by a couch. Capri Sound is not an area, so the row sits on Kelly County. Detail difference (place and gate unchanged): the pin says Capri; the three tier-A guides say Kelly County. This is the Maroon card (VI Field Guide, PowerPyx, IGN). Number 32: PowerPyx prints it as Card 32 and the VI Field Guide as 32; IGN's name and colour match. Gate: Gone Fishing, the set's own: no source ties the card to a mission, gta.wiki unlocks the set then, and the earlier card sets' Kelly rows use it even though the VI Field Guide files Kelly County under Chapter 2. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/ratface/
+            title: "VI Field Guide: The Legends of Ratface cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-the-legends-of-ratface-collectible-card-set-locations/
+            title: "PowerPyx: The Legends of Ratface card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Legends_of_Ratface_Comic_Card_Locations
+            title: "IGN: all Legends of Ratface comic card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-ratface-10
+        area: belville
+        section: "The Legends of Ratface"
+        location: "#10 Illuminaughty: placeholder."
+        visible_after_mission: first-impressions
+        evidence:
+          basis: safe-bound
+          note: "Belville, in the garage of a house in the northern/northwestern row, the card on the board (a bulletin board, IGN: the side of a corkboard in a conspiracy theorist's garage of a creme colored house for sale on Grace Ave): the three guides agree, and the VI Field Guide places the house on the northern row of houses west of Andy's house. The VI Field Guide (a garage you can break into) and PowerPyx (break open the garage) both say to break in; IGN names no break-in. gta.wiki's pin (labelled Illuminaughty, Leonida) says on the board near the computers. Detail difference (place and gate unchanged): the board on the right-hand side (VI Field Guide), the bulletin board (PowerPyx), the side of a corkboard (IGN), the board near the computers (gta.wiki). This is the Purple card (VI Field Guide, PowerPyx, IGN). Number 10: PowerPyx prints it as Card 10 and the VI Field Guide as 10; IGN's name and colour match. Gate: First Impressions, a safe bound: breaking in is the way in (the VI Field Guide and PowerPyx), the Snap Gun, a lockpicking tool, comes from Yasmani's Jewelry Jobs (gta.wiki), a strand that opens after First Impressions in our data, and no source names the tool for this door, so First Impressions is the latest plausible reading even though the VI Field Guide lists Leonard County under Chapter 3 (safe bound, as Corkers 10 and 16); no source ties the card to a mission. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/ratface/
+            title: "VI Field Guide: The Legends of Ratface cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-the-legends-of-ratface-collectible-card-set-locations/
+            title: "PowerPyx: The Legends of Ratface card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Legends_of_Ratface_Comic_Card_Locations
+            title: "IGN: all Legends of Ratface comic card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-ratface-22
+        area: leonard-county
+        section: "The Legends of Ratface"
+        location: "#22 Todd Lang: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Richard Barebone State Park, at the top of the lookout tower at the south end of the beach, by a bench: the VI Field Guide and PowerPyx (sitting next to a bench) agree, and IGN puts it on the ground at the top of the observation tower under a bench on the southern beach. gta.wiki's pin (labelled Todd Lang, Leonida) says on the bench at the top of the wooden structure with the beach view. The park is not an area, so the row sits on Leonard County. Detail difference (place and gate unchanged): by (VI Field Guide), next to (PowerPyx), under (IGN) or on (gta.wiki's pin) a bench. This is the Purple card (VI Field Guide, PowerPyx, IGN). IGN prints it as Todd, without Lang. Number 22: PowerPyx prints it as Card 22 and the VI Field Guide as 22; IGN's name and colour match. Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Leonard County under Chapter 3, but no source ties the card to a mission, and the earlier card sets' Leonard rows use this gate. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/ratface/
+            title: "VI Field Guide: The Legends of Ratface cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-the-legends-of-ratface-collectible-card-set-locations/
+            title: "PowerPyx: The Legends of Ratface card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Legends_of_Ratface_Comic_Card_Locations
+            title: "IGN: all Legends of Ratface comic card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-ratface-23
+        area: leonard-county
+        section: "The Legends of Ratface"
+        location: "#23 Todd Lang: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Waning Sands, in the pool house of a villa, the card on the floor beside the sofa: the VI Field Guide and PowerPyx (the outdoor pool room, next to a couch) agree, and IGN puts it underneath a side table in the screened-in porch containing a pool in the back of a large, white villa on Fairview Dr. gta.wiki's pin (labelled Todd (Maroon), Waning Sands) has no text. Waning Sands is not an area, so the row sits on Leonard County. Detail difference (place and gate unchanged): the floor beside the sofa (VI Field Guide, PowerPyx) against IGN's underneath a side table. This is the Maroon card (VI Field Guide, PowerPyx, IGN, gta.wiki). IGN prints it as Todd, without Lang. Number 23: PowerPyx prints it as Card 23 and the VI Field Guide as 23; IGN's name and colour match. Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Leonard County under Chapter 3, but no source ties the card to a mission, and the earlier card sets' Leonard rows use this gate. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/ratface/
+            title: "VI Field Guide: The Legends of Ratface cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-the-legends-of-ratface-collectible-card-set-locations/
+            title: "PowerPyx: The Legends of Ratface card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Legends_of_Ratface_Comic_Card_Locations
+            title: "IGN: all Legends of Ratface comic card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-ratface-01
+        area: lummox-county
+        section: "The Legends of Ratface"
+        location: "#01 Ratface: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Lummox County, Lake Tallaloko, behind a house full of cats, the card on a cat tree: the VI Field Guide and PowerPyx agree, and IGN puts it on a ledge going up a tree used for cats in the backyard of a blue, patriotic house on the corner of Tidewater Dr and Tallaloko Lake Rd in southern East Lummox County. gta.wiki's pin (labelled Ratface (Purple), Leonida) has no text. Lake Tallaloko is not an area, so the row sits on Lummox County. This is the Purple card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 1: PowerPyx prints it as Card 1 and the VI Field Guide as 1; IGN's name and colour match. Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Lummox County under Chapter 2, but no source ties the card to a mission, and the earlier card sets' Lummox rows use this gate. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/ratface/
+            title: "VI Field Guide: The Legends of Ratface cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-the-legends-of-ratface-collectible-card-set-locations/
+            title: "PowerPyx: The Legends of Ratface card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Legends_of_Ratface_Comic_Card_Locations
+            title: "IGN: all Legends of Ratface comic card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-ratface-20
+        area: lummox-county
+        section: "The Legends of Ratface"
+        location: "#20 The Ratster: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Lummox County, just east of Lake Tallaloko by the drainage outflow, the card on a raised area: the VI Field Guide and PowerPyx (slightly east of the lake, drainage runoff, upstairs on the ground) agree, and IGN puts it underneath a blue chair next to a maintenance building over the sewer access door in southern East Lummox County. gta.wiki has no pin labelled for this card (an unassigned Ratster pin, Leonida, has no text). Lake Tallaloko is not an area, so the row sits on Lummox County. Detail difference (place and gate unchanged): a raised area (VI Field Guide, PowerPyx's upstairs on the ground) against IGN's blue chair by a maintenance building. This is the Maroon card (VI Field Guide, PowerPyx, IGN). Number 20: PowerPyx prints it as Card 20 and the VI Field Guide as 20; IGN's name and colour match. Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Lummox County under Chapter 2, but no source ties the card to a mission, and the earlier card sets' Lummox rows use this gate. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/ratface/
+            title: "VI Field Guide: The Legends of Ratface cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-the-legends-of-ratface-collectible-card-set-locations/
+            title: "PowerPyx: The Legends of Ratface card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Legends_of_Ratface_Comic_Card_Locations
+            title: "IGN: all Legends of Ratface comic card locations"
             accessed: 2026-12-05
   - id: waink-locations
     name: WAiNK locations
