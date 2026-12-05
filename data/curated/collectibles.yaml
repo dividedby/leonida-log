@@ -41,7 +41,7 @@ sets:
     visible_after_mission: gone-fishing
     evidence:
       basis: two-sources
-      note: 'The game counts sets (18 sets, 480 cards; 15 sets are the game''s 100% and any 3 earn Don''t Touch My Deck; gta.wiki, VI Field Guide, KeenGamer), so the spots are grouped by set and the set counts in sections (owner ruling 2026-12-03, option A, by set): each card''s section is its set''s name, rows within a set run along the map by place, and people browse by place on the Map''s area sheets. Sets land whole, one or two per PR, because a sections-counted set is complete once all 18 sections exist; until then the set keeps its hand counter, and a data test holds each listed section to exactly its set''s card count. Listed so far: Vice City Flamingos (24), Vice City Narcos (24), Vice City Manatees (24), Vice City Club De Futbol (30), Liberty City Swingers (24), Liberty City Penetrators (24), Liberty City Wrath (24), Los Santos Corkers (24), Los Santos Panic (24), Los Santos Pounders (24), Backyard Wrestling (12) and Delights Dancers (18). Spot ids are cards-<stem>-NN with NN the card''s in-game number (Progress, Collections, Collectible Cards; VI Field Guide and PowerPyx agree); the stems still to come are antm, jack-of-hearts, nine1nine, ratface, right-wing and ed-comics. A card with two copies counts once, so its row names the permanent copy. gta.wiki says the sets unlock after Gone Fishing; VI Field Guide says from Chapter 1 with no mission named. "From the start" is read as the first free-roam mission. Sold cards stay counted. None of the Starlet Motel''s three Chapter 2 cards is missable: Vicki (Delights 1) has a later copy on a Southside rooftop (IGN, Push Square; owner ruling 2026-12-04, reversing the 2026-12-03 reading that the motel copy was her only one, as the VI Field Guide and PowerPyx say), and Victor Maravilla (Corkers 2) and Bryson Powers (Narcos 1) are second copies with permanent ones elsewhere (VI Field Guide, PowerPyx, gta.wiki).'
+      note: 'The game counts sets (18 sets, 480 cards; 15 sets are the game''s 100% and any 3 earn Don''t Touch My Deck; gta.wiki, VI Field Guide, KeenGamer), so the spots are grouped by set and the set counts in sections (owner ruling 2026-12-03, option A, by set): each card''s section is its set''s name, rows within a set run along the map by place, and people browse by place on the Map''s area sheets. Sets land whole, one or two per PR, because a sections-counted set is complete once all 18 sections exist; until then the set keeps its hand counter, and a data test holds each listed section to exactly its set''s card count. Listed so far: Vice City Flamingos (24), Vice City Narcos (24), Vice City Manatees (24), Vice City Club De Futbol (30), Liberty City Swingers (24), Liberty City Penetrators (24), Liberty City Wrath (24), Los Santos Corkers (24), Los Santos Panic (24), Los Santos Pounders (24), Backyard Wrestling (12), America''s Next Top Hooker (24) and Delights Dancers (18). Spot ids are cards-<stem>-NN with NN the card''s in-game number (Progress, Collections, Collectible Cards; VI Field Guide and PowerPyx agree); the stems still to come are jack-of-hearts, nine1nine, ratface, right-wing and ed-comics. A card with two copies counts once, so its row names the permanent copy. gta.wiki says the sets unlock after Gone Fishing; VI Field Guide says from Chapter 1 with no mission named. "From the start" is read as the first free-roam mission. Sold cards stay counted. None of the Starlet Motel''s three Chapter 2 cards is missable: Vicki (Delights 1) has a later copy on a Southside rooftop (IGN, Push Square; owner ruling 2026-12-04, reversing the 2026-12-03 reading that the motel copy was her only one, as the VI Field Guide and PowerPyx say), and Victor Maravilla (Corkers 2) and Bryson Powers (Narcos 1) are second copies with permanent ones elsewhere (VI Field Guide, PowerPyx, gta.wiki).'
     sources:
       - url: https://gta.wiki/w/Collectible_Card_Sets
         title: "gta.wiki: Collectible Card Sets"
@@ -5189,6 +5189,510 @@ sets:
           - url: https://gta.wiki/w/Collectible_Card_Sets
             title: "gta.wiki: Collectible Card Sets"
             accessed: 2026-12-03
+      - id: cards-antm-14
+        area: key-lento
+        section: "America's Next Top Hooker"
+        location: "#14 Drake (Silver): island off southeast Key Lento, the beach's north end campsite: chair, tent, magazine; card in the sand."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Key Lento, a small island off the coast, the card by a chair at a campsite: the VI Field Guide (a campsite, beside the sun lounger), PowerPyx (head out to the small island from the beach: next to a camping chair, tucked inside a magazine), IGN (embedded in the sand next to a chair and a tent on an island southeast of Key Lento), Push Square (the small island east of Key Lento, a tent and deck chair on the northern end of the beach, the card on the floor next to a magazine) and gta.wiki's Leonida pin (next to the chair by the campfire, near the tents). The sources differ on the island's direction (southeast in IGN, east in Push Square, just off the coast in the VI Field Guide) and on the object beside the card (sun lounger, camping chair, chair and tent, deck chair); the island and the place are the same. Key Lento has its own area. This is the Silver card (VI Field Guide, PowerPyx, IGN, gta.wiki). Push Square's number (#14) matches. Number 14: PowerPyx prints it as Card 14 and the VI Field Guide as 14; IGN's name and colour match. Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1 and ties none of the set's spots to a chapter). Line (owner ruling 5, 2026-12-05): leaves out small (a size word), the VI Field Guide's just off the coast, and gta.wiki's campfire (pin text, not relied on). Southeast is IGN's (Push Square's east); the beach's north end is Push Square's northern end of the beach; in the sand is IGN's embedded in the sand; chair and tent are IGN's and Push Square's (the VI Field Guide's sun lounger, PowerPyx's camping chair); the magazine is PowerPyx's and Push Square's, and they split on where the card is: tucked inside it (PowerPyx) or next to it (Push Square); the line lists the magazine with the chair and tent and says neither. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/americas-next-top-hooker/
+            title: "VI Field Guide: America's Next Top Hooker cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-americas-next-top-hooker-collectible-card-set-locations/
+            title: "PowerPyx: America's Next Top Hooker card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_America%27s_Next_Top_Hooker_Novelty_Card_Locations
+            title: "IGN: all America's Next Top Hooker novelty card locations"
+            accessed: 2026-12-05
+          - url: https://www.pushsquare.com/guides/gta-6-americas-next-top-hooker-card-locations
+            title: "Push Square: America's Next Top Hooker card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-antm-18
+        area: leonida-keys
+        section: "America's Next Top Hooker"
+        location: "#18 Beverly (Gold): north Riquezas Keys, a small island. Card on the sand beside its single chair."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "The Riquezas Keys, a small island in the north, the card on the sand by a lone chair: the VI Field Guide (on the ground next to a sun lounger), PowerPyx (Leonida Keys, a small island, on the sand next to a single camping chair) and IGN (on the sand next to the lonesome chair on a small island in northern Riquezas Keys). gta.wiki's unnamed Beverly pin in Leonida (right next to a chair) fits this card or card 16 and is not relied on. The Riquezas Keys have no area of their own, so the row sits on Leonida Keys (as Penetrators 24). This is the Gold card (VI Field Guide, PowerPyx, IGN). Number 18: PowerPyx prints it as Card 18 and the VI Field Guide as 18; IGN's name and colour match. Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1 and ties none of the set's spots to a chapter). Line (owner ruling 5, 2026-12-05): leaves out on the ground (the line says IGN's and PowerPyx's sand). North is the VI Field Guide's northern part and IGN's northern; single chair is PowerPyx's single camping chair (IGN's lonesome chair, the VI Field Guide's sun lounger). (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/americas-next-top-hooker/
+            title: "VI Field Guide: America's Next Top Hooker cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-americas-next-top-hooker-collectible-card-set-locations/
+            title: "PowerPyx: America's Next Top Hooker card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_America%27s_Next_Top_Hooker_Novelty_Card_Locations
+            title: "IGN: all America's Next Top Hooker novelty card locations"
+            accessed: 2026-12-05
+      - id: cards-antm-12
+        area: capri
+        section: "America's Next Top Hooker"
+        location: "#12 Kalisha (Gold): southeast Capri's water tower. Climb its ladders to the very top: card beside a cushion and magazines."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Capri, the top of the water tower, reached by ladders from its foot, the card by a cushion and magazines: the VI Field Guide (a cushion and a few magazines), PowerPyx and IGN (on top of the Capri water tower in southeastern Capri), with gta.wiki's unnamed Capri pin matching (on top of the highest point). The VI Field Guide counts it among the set's climbs. Capri has its own area. This is the Gold card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 12: PowerPyx prints it as Card 12 and the VI Field Guide as 12; IGN's name and colour match. Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1 and ties none of the set's spots to a chapter). Line (owner ruling 5, 2026-12-05): leaves out the VI Field Guide's and PowerPyx's foot (base) of the tower: with it the line runs past 20 words. Southeast is IGN's southeastern; climb the ladders to the very top is the VI Field Guide's and PowerPyx's; cushion and magazines are theirs (the VI Field Guide's a few magazines: few is left out, as a size word). (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/americas-next-top-hooker/
+            title: "VI Field Guide: America's Next Top Hooker cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-americas-next-top-hooker-collectible-card-set-locations/
+            title: "PowerPyx: America's Next Top Hooker card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_America%27s_Next_Top_Hooker_Novelty_Card_Locations
+            title: "IGN: all America's Next Top Hooker novelty card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-antm-09
+        area: mariana-county
+        section: "America's Next Top Hooker"
+        location: "#09 Boris (Gold): Grassrivers' northeast, NW 3rd Ave: abandoned docks. Perimeter fence's white building: entrance ledge, up a few steps."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "North Mariana County, the small white building by the perimeter fence in the large abandoned dock area northeast of Grassrivers, the card on the ledge at its entrance: the VI Field Guide and PowerPyx (a small flight of steps at the building's entrance); IGN says a ledge at the entrance of a small building in an abandoned lot off NW 3rd Ave in southeastern North Mariana County. gta.wiki's Hamlet Gold pin has no text and sits in a Vice-Dale town; three tier-A guides put the card in Mariana County, so the lone pin is outvoted and goes in the note only (as Penetrators 1, owner precedent 2026-12-05). North Mariana County has no area of its own, so the row sits on Mariana County (as Swingers 10). This is the Gold card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 9: PowerPyx prints it as Card 9 and the VI Field Guide as 9; IGN's name and colour match. Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1 and ties none of the set's spots to a chapter). Line (owner ruling 5, 2026-12-05): leaves out large (the large dock area) and small (the small white building), both size words, IGN's abandoned lot and southeastern North Mariana County (the line names the VI Field Guide's and PowerPyx's docks northeast of Grassrivers): with southeastern North Mariana County the line runs to 21 words. NW 3rd Ave is IGN's; white building by the perimeter fence, the few steps and the entrance ledge are the VI Field Guide's and PowerPyx's. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/americas-next-top-hooker/
+            title: "VI Field Guide: America's Next Top Hooker cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-americas-next-top-hooker-collectible-card-set-locations/
+            title: "PowerPyx: America's Next Top Hooker card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_America%27s_Next_Top_Hooker_Novelty_Card_Locations
+            title: "IGN: all America's Next Top Hooker novelty card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-antm-20
+        area: grassrivers
+        section: "America's Next Top Hooker"
+        location: "#20 Angel (Silver): Big Pine, behind Dome Depot: walled-off roofless block by gas cylinders. Climb in; floor, by a chair."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Grassrivers, behind the Dome Depot buildings in Big Pine, a small roofless block by gas cylinders that you climb into, the card on the floor by a chair: the VI Field Guide and PowerPyx (the building's open top; on the floor next to a chair); IGN says on the ground under a chair in a small, walled-off electrical area on the side of the road behind the Dome Depot structures. The exact words differ on the chair (under in IGN, next to in the others) and on the enclosure (roofless block, rectangular building, walled-off electrical area); the place is the same. gta.wiki's Leonida Silver pin has no text. Grassrivers has its own area. This is the Silver card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 20: PowerPyx prints it as Card 20 and the VI Field Guide as 20; IGN's name and colour match. Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1 and ties none of the set's spots to a chapter). Line (owner ruling 5, 2026-12-05): leaves out the town (PowerPyx's Grassrivers, the row's own area), small (a size word), PowerPyx's rectangular, IGN's electrical, side of the road and under (the line says by a chair, as the VI Field Guide and PowerPyx put it next to one), and buildings from behind the Dome Depot buildings: with any of them the line runs past 20 words. Walled-off is IGN's; roofless block, gas cylinders and climb in are the VI Field Guide's and PowerPyx's. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/americas-next-top-hooker/
+            title: "VI Field Guide: America's Next Top Hooker cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-americas-next-top-hooker-collectible-card-set-locations/
+            title: "PowerPyx: America's Next Top Hooker card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_America%27s_Next_Top_Hooker_Novelty_Card_Locations
+            title: "IGN: all America's Next Top Hooker novelty card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-antm-24
+        area: grassrivers
+        section: "America's Next Top Hooker"
+        location: "#24 Sapphire (Gold): concrete tower west of the road. Climb its broken ladder from a vehicle: top ledge, flashlight, cooler."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Grassrivers, the top ledge of the concrete tower whose side ladder is broken at the bottom: drive or pull a vehicle up beside the tower, stand on it and climb the ladders, the card by a flashlight (torch) and a cooler (cool box): the VI Field Guide, PowerPyx (which files it under Grasslands, a slip for Grassrivers) and IGN (on top of the stone tower on the west side of the road on a small ledge in central Grassrivers), with gta.wiki's Leonida Gold pin matching (on top of the tower: stand on a vehicle to reach the broken ladder). The VI Field Guide counts it among the set's climbs. Grassrivers has its own area. This is the Gold card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 24: PowerPyx prints it as Card 24 and the VI Field Guide as 24; IGN's name and colour match. Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1 and ties none of the set's spots to a chapter). Line (owner ruling 5, 2026-12-05): leaves out the town with IGN's central (central Grassrivers, the row's own area), IGN's stone (the line says the VI Field Guide's and PowerPyx's concrete), side (side ladder) and stand on it: with central Grassrivers or side the line runs past 20 words. West of the road is IGN's west side of the road; the broken ladder climbed from a parked vehicle is the VI Field Guide's, PowerPyx's and gta.wiki's; top ledge, flashlight and cooler are the VI Field Guide's (PowerPyx's torch and cool box). (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/americas-next-top-hooker/
+            title: "VI Field Guide: America's Next Top Hooker cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-americas-next-top-hooker-collectible-card-set-locations/
+            title: "PowerPyx: America's Next Top Hooker card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_America%27s_Next_Top_Hooker_Novelty_Card_Locations
+            title: "IGN: all America's Next Top Hooker novelty card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-antm-02
+        area: vice-city
+        section: "America's Next Top Hooker"
+        location: '#02 Chastity: Decor District, Stockyard Speedshop''s northeast. A robotic voice says "Daddy": neon garage, back table, by a laptop.'
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "The Decor District, a neon-lit garage full of robots northeast of Stockyard Speedshop, the card on a table at the back: the VI Field Guide and PowerPyx, with gta.wiki's two Vice City pins matching (in a warehouse, follow the robotic voice saying Daddy inside, next to a laptop; inside the warehouse, next to the computer, marked a second spot for this card). CONFLICT (place; the gate doesn't change): IGN puts it in eastern Salton, under a mannequin's hand on a red trash can in front of the Lusting Sensations club on Westbrook Dr. The row follows the VI Field Guide, PowerPyx and gta.wiki's pins (Vice City, two tier-A guides and the pins against one); IGN's Salton spot is recorded here only, and it may be the other copy (gta.wiki's pin says second spot for this card), and no source says either copy is lost, so the row makes no missable claim. Two tier-A guides against IGN's place follow the two (Narcos 5, owner ruling 2026-12-04), so no new ruling is needed. gta.wiki's other Chastity pins (a Key Lento toolbox beside a jet ski, a Key Lento mailbox, a Port Gellhorn garage yellow box) read as yellow-box loot and are left out. The Decor District has no area of its own, so the row sits on Vice City (as Futbol 15 and Panic 20). Stockyard Speedshop is a POI gated Welcome to Vice City, the same as this row. This is the Standard card (IGN, gta.wiki). Number 2: PowerPyx prints it as Card 2 and the VI Field Guide as 2; IGN's name and colour match. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. Line (owner ruling 5, 2026-12-05): leaves out lit (neon-lit), full of robots (the line says gta.wiki's robotic voice) and gta.wiki's follow and inside (follow the voice inside): with them the line shares 0.6 or more of its content words with PowerPyx's sentence or runs past 20 words. Decor District is the VI Field Guide's and PowerPyx's. Stockyard Speedshop's northeast is the VI Field Guide's and PowerPyx's northeast of Stockyard Speedshop; the robotic voice saying Daddy and the laptop are gta.wiki's Vice City pin text, which the row relies on; back table is their table at the back. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/americas-next-top-hooker/
+            title: "VI Field Guide: America's Next Top Hooker cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-americas-next-top-hooker-collectible-card-set-locations/
+            title: "PowerPyx: America's Next Top Hooker card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_America%27s_Next_Top_Hooker_Novelty_Card_Locations
+            title: "IGN: all America's Next Top Hooker novelty card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-antm-04
+        area: vice-city
+        section: "America's Next Top Hooker"
+        location: "#04 Diego: north Tequesta, South Vice Ave: riverside bridge control tower. Ground floor: find the magazine by a folding chair."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Tequesta, the ground floor of the bridge control tower, the card by a folding chair with a magazine: the VI Field Guide and PowerPyx (a fold-up chair and a magazine); IGN says the card is slipped inside a magazine on the bottom floor of the bridge control tower next to the river, on South Vice Ave in northern Tequesta (a difference in the object, not the place). gta.wiki's Vice City Standard pin has no text. The VI Field Guide files Tequesta under Vice City and PowerPyx under Vice-Dale County; the gate is the same. Tequesta has no area of its own, so the row sits on Vice City (as Flamingos 23 and Narcos 5). This is the Standard card (IGN, gta.wiki). Number 4: PowerPyx prints it as Card 4 and the VI Field Guide as 4; IGN's name and colour match. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. Line (owner ruling 5, 2026-12-05): leaves out PowerPyx's fold-up (the line says the VI Field Guide's folding) and IGN's slipped inside (the line says find the magazine, which holds both the VI Field Guide's card with a magazine and IGN's card inside one). North Tequesta and South Vice Ave are IGN's; riverside is IGN's next to the river; ground floor is the VI Field Guide's and PowerPyx's (IGN's bottom floor). (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/americas-next-top-hooker/
+            title: "VI Field Guide: America's Next Top Hooker cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-americas-next-top-hooker-collectible-card-set-locations/
+            title: "PowerPyx: America's Next Top Hooker card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_America%27s_Next_Top_Hooker_Novelty_Card_Locations
+            title: "IGN: all America's Next Top Hooker novelty card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-antm-05
+        area: vice-city
+        section: "America's Next Top Hooker"
+        location: "#05 Skyla: Tequesta's Velvet Palm motel. Walk up to the reception entrance; card hides there, under the pink chair."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Tequesta, the Velvet Palm Executive Motel, under the pink chair at the way into reception: the VI Field Guide, PowerPyx and IGN (under a pink chair at the entrance to the reception area of the motel on SW 4th Ave). gta.wiki's Key Lento pin (on top of the building, in a yellow box) reads as yellow-box loot and is left out, and its Vice City Skyla pin has no text. The VI Field Guide files Tequesta under Vice City and PowerPyx under Vice-Dale County; the gate is the same. Tequesta has no area of its own, so the row sits on Vice City. This is the Standard card (IGN). Number 5: PowerPyx prints it as Card 5 and the VI Field Guide as 5; IGN's name and colour match. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. Line (owner ruling 5, 2026-12-05): leaves out Executive from the motel's name (Velvet Palm Executive Motel is a 4-word run with every guide) and IGN's SW 4th Ave: with SW 4th Ave the line runs past 20 words and shares 0.61 of its content words with a research note. Reception entrance is PowerPyx's; under the pink chair is all three guides'. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/americas-next-top-hooker/
+            title: "VI Field Guide: America's Next Top Hooker cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-americas-next-top-hooker-collectible-card-set-locations/
+            title: "PowerPyx: America's Next Top Hooker card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_America%27s_Next_Top_Hooker_Novelty_Card_Locations
+            title: "IGN: all America's Next Top Hooker novelty card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-antm-01
+        area: vice-beach
+        section: "America's Next Top Hooker"
+        location: "#01 Kalvyn: Atlantic Ave's Harmony Plaza building. Card sits on its lower central roof."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Ocean Beach, the center of the lower roof of the Harmony Plaza building on Atlantic Ave: IGN (on top of the center, lower roof of the Harmony Plaza building on Atlantic Ave in southern Ocean Beach) and gta.wiki's Vice Beach Standard pin (on the lower central roof of the Harmony Plaza building in Vice Beach). CONFLICT (place; the gate doesn't change): the VI Field Guide says card 1 has no fixed spot, only yellow boxes (random loot) and lists the other 23; PowerPyx gives the rooftop of Big House Storage Inc in Crosstown, in a small phone box beside the stairwell door, with an alternate in a yellow box on the north side of an enterable building directly west of Roval Jewelry in the Decor District; gta.wiki has two more Kalvyn pins elsewhere (a Key Lento yellow box at the R&D tower, and a Vice Beach Underdog pin on a ladder platform by a garden gnome). The row follows IGN and gta.wiki's pin, the only fixed roof spot with two sources, and is best-guess (owner ruling 2026-12-05: Harmony Plaza, Welcome to Vice City); the VI Field Guide's loot-only reading and PowerPyx's Crosstown phone box and Decor District yellow box are recorded here only. Ocean Beach has no area of its own, so the row sits on Vice Beach; Ocean Beach and Crosstown are also main mission titles, gated later than this row, so a line must not name them. This is the Standard card (IGN, gta.wiki). Number 1: PowerPyx prints it as Card 1; the VI Field Guide prints no entry for it; IGN's name matches. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. Line (owner ruling 5, 2026-12-05): leaves out the district and IGN's southern (southern Ocean Beach: Ocean Beach is a main mission gated later than this row), the town (gta.wiki's Vice Beach, the row's own area) and on top of (sits on carries it). Lower central roof is gta.wiki's (IGN's center, lower roof); Atlantic Ave and Harmony Plaza are IGN's and gta.wiki's. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/americas-next-top-hooker/
+            title: "VI Field Guide: America's Next Top Hooker cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-americas-next-top-hooker-collectible-card-set-locations/
+            title: "PowerPyx: America's Next Top Hooker card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_America%27s_Next_Top_Hooker_Novelty_Card_Locations
+            title: "IGN: all America's Next Top Hooker novelty card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-antm-06
+        area: vice-beach
+        section: "America's Next Top Hooker"
+        location: "#06 Bambi: Harborside Ave, Ciao Mangione! restaurant. Alley behind it: top of the short steps, ledge beside a chair."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Ocean Beach, the alley behind the Ciao Mangione! restaurant, the card at the top of a short flight of steps beside a chair: the VI Field Guide, PowerPyx (a flight of small steps next to a chair) and IGN (on a ledge at the top of a staircase in the alley behind the restaurant on Harborside Ave in western Ocean Beach). gta.wiki's Hamlet pin (in the only open storage unit: the box next to the locked door at the back) reads as yellow-box loot and is left out. PowerPyx files it under Vice-Dale County, Vice Beach; the VI Field Guide under Vice Beach; the gate is the same. Ocean Beach has no area of its own, so the row sits on Vice Beach; Ocean Beach is also a main mission title, gated later than this row, so a line must not name it. This is the Standard card (IGN). Number 6: PowerPyx prints it as Card 6 and the VI Field Guide as 6; IGN's name and colour match. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. Line (owner ruling 5, 2026-12-05): leaves out the district and IGN's western (western Ocean Beach: Ocean Beach is a main mission gated later than this row) and the town (PowerPyx's Vice Beach, the row's own area). Harborside Ave and the ledge are IGN's; the alley behind the restaurant is all three guides'; the short steps are the VI Field Guide's short set of steps (IGN's staircase, PowerPyx's small steps); a chair beside is the VI Field Guide's and PowerPyx's. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/americas-next-top-hooker/
+            title: "VI Field Guide: America's Next Top Hooker cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-americas-next-top-hooker-collectible-card-set-locations/
+            title: "PowerPyx: America's Next Top Hooker card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_America%27s_Next_Top_Hooker_Novelty_Card_Locations
+            title: "IGN: all America's Next Top Hooker novelty card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-antm-07
+        area: vice-beach
+        section: "America's Next Top Hooker"
+        location: "#07 Boris (Bronze): northwest Washington Beach, Atlantic Ave Xero gas station. Staff area, back room: mattress, fridge and microwave beside."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Washington Beach, the Xero gas station in its northwest, the back room through the staff area, the card on the mattress by the fridge and microwave: the VI Field Guide, PowerPyx (the Xero fuel station, northwest of Washington Beach; on top of a mattress next to a fridge and microwave) and IGN (on top of a dirty mattress in the employee breakroom in the back of the 247 market and Xero gas station on Atlantic Ave in northern Washington Beach). gta.wiki's Vice Beach Bronze pin has no text. PowerPyx files it under Vice-Dale County; the gate is the same. Washington Beach is not an area, so the row sits on Vice Beach. This is the Bronze card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 7: PowerPyx prints it as Card 7 and the VI Field Guide as 7; IGN's name and colour match. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. Line (owner ruling 5, 2026-12-05): leaves out IGN's dirty (dirty mattress), employee breakroom (the line says the VI Field Guide's and PowerPyx's back room) and 247 market: with them the line runs past 20 words. Northwest is the VI Field Guide's and PowerPyx's (IGN's northern); Atlantic Ave is IGN's; staff area is the VI Field Guide's and PowerPyx's; fridge and microwave are theirs. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/americas-next-top-hooker/
+            title: "VI Field Guide: America's Next Top Hooker cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-americas-next-top-hooker-collectible-card-set-locations/
+            title: "PowerPyx: America's Next Top Hooker card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_America%27s_Next_Top_Hooker_Novelty_Card_Locations
+            title: "IGN: all America's Next Top Hooker novelty card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-antm-17
+        area: vice-dale-county
+        section: "America's Next Top Hooker"
+        location: "#17 Beverly (Silver): Farmers Walk, south of the airport. Abandoned house; barn-shaped garage behind: racks' second shelf, among cardboard boxes."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "South of the airport, the small garage behind an abandoned house, the card on the second shelf of the racking among cardboard boxes: the VI Field Guide (VCIA) and PowerPyx (south of VC International Airport; next to some cardboard boxes). IGN puts the same kind of spot in the barn-shaped detached garage behind an abandoned house on Farmers Walk in northwestern Bluegrass, on the second shelf of a storage cabinet against the wall: a different name for the area (Bluegrass, Farmers Walk, which the Pounders 22 row files under Hamlet) and a cabinet against racks, with the garage, the abandoned house and the second shelf the same. The two names and the object are noted, the gate is the same, and the row follows the VI Field Guide and PowerPyx. gta.wiki's Leonida Silver pin has no text. VCIA is a part of Vice-Dale County with no area of its own, so the row sits on Vice-Dale County (as Narcos 14); VCIA is also the start of a main mission title (VCIA Takedown), gated later than this row, so a line must not name VCIA. This is the Silver card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 17: PowerPyx prints it as Card 17 and the VI Field Guide as 17; IGN's name and colour match. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. Line (owner ruling 5, 2026-12-05): leaves out small and IGN's detached and northwestern Bluegrass, and VC International (the line says the airport), and IGN's storage cabinet against the wall (the line says the VI Field Guide's and PowerPyx's racks): with Bluegrass the line runs past 20 words. Farmers Walk is IGN's; south of the airport is the VI Field Guide's and PowerPyx's; barn-shaped is IGN's; second shelf is all three; cardboard boxes are theirs. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/americas-next-top-hooker/
+            title: "VI Field Guide: America's Next Top Hooker cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-americas-next-top-hooker-collectible-card-set-locations/
+            title: "PowerPyx: America's Next Top Hooker card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_America%27s_Next_Top_Hooker_Novelty_Card_Locations
+            title: "IGN: all America's Next Top Hooker novelty card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-antm-21
+        area: vice-dale-county
+        section: "America's Next Top Hooker"
+        location: "#21 Angel (Gold): central Catalan Island mansion. Park by the garage and house's covered walkway, climb: roof railing, beer can."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Catalan Island, the roof of the mansion in the center of the island, reached by parking a vehicle beside the covered walkway between the garage and the house, climbing onto the vehicle, the walkway and the roof, the card on the roof railing by a beer can: the VI Field Guide and PowerPyx, and IGN (on top of the railing on the roof of a large mansion in the center of Catalan Island). gta.wiki's Leonida Gold pin has no text. The VI Field Guide counts it among the set's climbs. Catalan Island has no area of its own, so the row sits on Vice-Dale County (as Manatees 21 and Wrath 19). A vehicle is the way up, not a mission or tool, so the area gate stands. This is the Gold card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 21: PowerPyx prints it as Card 21 and the VI Field Guide as 21; IGN's name and colour match. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. Line (owner ruling 5, 2026-12-05): leaves out large, PowerPyx's grounds, and the vehicle and walkway steps (the line says park and climb): with them the line runs past 20 words. Central is IGN's center of Catalan Island; the garage and house's covered walkway is the VI Field Guide's and PowerPyx's covered walkway between the garage and the house; roof railing is all three guides'; beer can is the VI Field Guide's and PowerPyx's. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/americas-next-top-hooker/
+            title: "VI Field Guide: America's Next Top Hooker cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-americas-next-top-hooker-collectible-card-set-locations/
+            title: "PowerPyx: America's Next Top Hooker card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_America%27s_Next_Top_Hooker_Novelty_Card_Locations
+            title: "IGN: all America's Next Top Hooker novelty card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-antm-22
+        area: ambrosia
+        section: "America's Next Top Hooker"
+        location: "#22 Sapphire (Bronze): west Ambrosia, Sycamore Ave: red farmhouse. Basement bedroom through the back opening: bedside cabinet by its lamp."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Ambrosia, the basement of a large red farmhouse, reached through the opening at the back, the card on the bedside cabinet by a lamp: the VI Field Guide, PowerPyx and IGN (on top of an end table next to the bed in the basement bedroom of a large red farmhouse on Sycamore Ave in western Ambrosia), with gta.wiki's Ambrosia pin matching (in the basement, next to the bed). The opening is an open way in, not a break-in (no source says one). Ambrosia has its own area. This is the Bronze card (VI Field Guide, PowerPyx, IGN). Number 22: PowerPyx prints it as Card 22 and the VI Field Guide as 22; IGN's name and colour match. Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide files Kelly County under Chapter 2 but ties none of the set's spots to a chapter or mission, as with the reading material's Ambrosia rows). Line (owner ruling 5, 2026-12-05): leaves out large (a size word) and IGN's end table next to the bed (the line says the VI Field Guide's and PowerPyx's bedside cabinet). West Ambrosia and Sycamore Ave are IGN's; basement bedroom is IGN's; through the back opening is the VI Field Guide's in through the opening at the back; lamp is the VI Field Guide's (PowerPyx's lampshade). (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/americas-next-top-hooker/
+            title: "VI Field Guide: America's Next Top Hooker cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-americas-next-top-hooker-collectible-card-set-locations/
+            title: "PowerPyx: America's Next Top Hooker card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_America%27s_Next_Top_Hooker_Novelty_Card_Locations
+            title: "IGN: all America's Next Top Hooker novelty card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-antm-19
+        area: port-gellhorn
+        section: "America's Next Top Hooker"
+        location: "#19 Angel (Bronze): Port Gellhorn: find the Sandbars' northernmost island. Blue Shell oyster bar: closed shutters, ledge in front."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Port Gellhorn, a small island with the Blue Shell Oyster Farms oyster bar kiosk, the card on the ledge by its closed shutters: the VI Field Guide (a small island off Port Gellhorn; the ledge in front of the kiosk's closed shutters), PowerPyx (on a small island, a kiosk called Blue Shell Oyster Farms oyster bar; the ledge next to the closed shutters) and IGN (on top of the ledge in front of the kiosk on the northernmost island of the Sandbars). gta.wiki has no Bronze Angel pin; its unnamed-colour Angel pin in Leonida (on the deck) fits this card or card 21 and is not relied on. Port Gellhorn has its own area. This is the Bronze card (VI Field Guide, PowerPyx, IGN). Number 19: PowerPyx prints it as Card 19 and the VI Field Guide as 19; IGN's name and colour match. Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide files Kelly County under Chapter 2 but ties none of the set's spots to a chapter or mission, as with the reading material's Ambrosia rows). Line (owner ruling 5, 2026-12-05): leaves out Oyster Farms from the bar's name (Blue Shell Oyster Farms is a 4-word run with every guide; the line says Blue Shell oyster bar), kiosk, small and on top of: with kiosk the line shares 0.61 of its content words with PowerPyx's sentence. The Sandbars' northernmost island is IGN's (find carries the VI Field Guide's and PowerPyx's island off Port Gellhorn); closed shutters are the VI Field Guide's and PowerPyx's; ledge in front is the VI Field Guide's and IGN's. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/americas-next-top-hooker/
+            title: "VI Field Guide: America's Next Top Hooker cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-americas-next-top-hooker-collectible-card-set-locations/
+            title: "PowerPyx: America's Next Top Hooker card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_America%27s_Next_Top_Hooker_Novelty_Card_Locations
+            title: "IGN: all America's Next Top Hooker novelty card locations"
+            accessed: 2026-12-05
+      - id: cards-antm-03
+        area: kelly-county
+        section: "America's Next Top Hooker"
+        location: "#03 Crystal: SR-27, North Kelly County. Walk into the red barn's bathroom; look on the floor by the toilet."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "North Kelly County, the bathroom of the large red barn north of the Thrillbilly Mud Club, the card on the floor beside the toilet: the VI Field Guide, PowerPyx and IGN (on the ground in the bathroom inside the large red barn building in the lot near SR-27 in North Kelly County), with gta.wiki's unnamed Leonida pin matching (in the bathroom next to toilet). gta.wiki's other Crystal pins (a bumper car with a gnome, the Newlyweds' House in Port Gellhorn, a yellow box on a roof in Vice Beach, a Port Gellhorn yellow loot box at the top of a tower, and a Port Gellhorn pin with no text) read as loot or other copies and are left out. North Kelly County has no area of its own, so the row sits on Kelly County (as Pounders 23). The Thrillbilly Mud Club is a POI gated Afternoon Delight, later than this row, so a line must not name it (the guides use it as the landmark). This is the Standard card (IGN). Number 3: PowerPyx prints it as Card 3 and the VI Field Guide as 3; IGN's name and colour match. Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide files Kelly County under Chapter 2 but ties none of the set's spots to a chapter or mission, as with the reading material's Ambrosia rows). Line (owner ruling 5, 2026-12-05): leaves out the Thrillbilly Mud Club (the VI Field Guide's and PowerPyx's north of it: the POI is gated later than this row), IGN's lot (the lot near SR-27) and near, and large (a size word): with the lot the line shares 0.6 of its content words with IGN's sentence. North Kelly County and SR-27 are IGN's; on the floor by the toilet is the VI Field Guide's beside the toilet and PowerPyx's next to the toilet (IGN's on the ground). (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/americas-next-top-hooker/
+            title: "VI Field Guide: America's Next Top Hooker cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-americas-next-top-hooker-collectible-card-set-locations/
+            title: "PowerPyx: America's Next Top Hooker card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_America%27s_Next_Top_Hooker_Novelty_Card_Locations
+            title: "IGN: all America's Next Top Hooker novelty card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-antm-13
+        area: kelly-county
+        section: "America's Next Top Hooker"
+        location: "#13 Drake (Bronze): Three Needles, Moonstone Hwy, east Manifest Canyon. Walk into the men's restroom; card waits inside."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Manifest Canyon, the men's restroom at the Three Needles Recreational Area, northwest of the Thrillbilly Mud Club: the VI Field Guide, PowerPyx and IGN (inside the men's bathroom at the area near the Moonstone Hwy in eastern Manifest Canyon), with gta.wiki's Leonida Bronze pin matching (in the bathroom). Manifest Canyon has no area of its own, so the row sits on Kelly County (as Pounders 23). The Thrillbilly Mud Club is a POI gated Afternoon Delight, later than this row, so a line must not name it. This is the Bronze card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 13: PowerPyx prints it as Card 13 and the VI Field Guide as 13; IGN's name and colour match. Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide files Kelly County under Chapter 2 but ties none of the set's spots to a chapter or mission, as with the reading material's Ambrosia rows). Line (owner ruling 5, 2026-12-05): leaves out Recreational Area from the place's name (Three Needles Recreational Area is a 4-word run with every guide), the Thrillbilly Mud Club (northwest of it in the VI Field Guide and PowerPyx: the POI is gated later than this row) and IGN's near. East Manifest Canyon and Moonstone Hwy are IGN's; men's restroom is the VI Field Guide's (PowerPyx's and IGN's men's bathroom). (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/americas-next-top-hooker/
+            title: "VI Field Guide: America's Next Top Hooker cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-americas-next-top-hooker-collectible-card-set-locations/
+            title: "PowerPyx: America's Next Top Hooker card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_America%27s_Next_Top_Hooker_Novelty_Card_Locations
+            title: "IGN: all America's Next Top Hooker novelty card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-antm-16
+        area: belville
+        section: "America's Next Top Hooker"
+        location: "#16 Beverly (Bronze): west Belville, above the burning fields: climb to the top of the tall communications tower; fallen chair."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Belville, the top of the tall communications tower above the burning fields, the card beside a fallen chair: the VI Field Guide, PowerPyx and IGN (on top of a cell tower next to a fallen chair above the burning fields in western Belville). gta.wiki's Ambrosia pin for Beverly (at the top of the tower, no colour) is a lone pin outvoted by three tier-A guides, so it goes in the note only (as Penetrators 1, owner precedent 2026-12-05). The VI Field Guide counts it among the set's climbs. Belville has its own area. This is the Bronze card (VI Field Guide, PowerPyx, IGN). Number 16: PowerPyx prints it as Card 16 and the VI Field Guide as 16; IGN's name and colour match. Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Lummox County under Chapter 2 and Leonard County under Chapter 3, but no source ties the card to a mission, and the reading material's and POIs' Leonard and Lummox rows use this gate. Line (owner ruling 5, 2026-12-05): leaves out next to (next to a fallen chair: the line ends on the fallen chair, which marks the spot) and PowerPyx's large (a size word; the line says the VI Field Guide's tall). Above the burning fields is IGN's; west is IGN's western; tall communications tower is the VI Field Guide's (IGN's cell tower); fallen chair is PowerPyx's and IGN's (the VI Field Guide's tipped over). (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/americas-next-top-hooker/
+            title: "VI Field Guide: America's Next Top Hooker cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-americas-next-top-hooker-collectible-card-set-locations/
+            title: "PowerPyx: America's Next Top Hooker card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_America%27s_Next_Top_Hooker_Novelty_Card_Locations
+            title: "IGN: all America's Next Top Hooker novelty card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-antm-08
+        area: millport
+        section: "America's Next Top Hooker"
+        location: "#08 Boris (Silver): south Millport, Chestnut Dr. Industrial tank, big and empty: climb in; card on a metal latch."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Millport, inside the big empty industrial tank, the card on a metal latch: the VI Field Guide, PowerPyx (climb inside the large empty industrial tank and on top of a metal latch) and IGN (on top of a metal latch inside a big empty tank on Chestnut Dr in southern Millport). gta.wiki's Leonida Silver pin has no text. The VI Field Guide lists it among the cards inside an empty tank. Millport has its own area. This is the Silver card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 8: PowerPyx prints it as Card 8 and the VI Field Guide as 8; IGN's name and colour match. Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Lummox County under Chapter 2 and Leonard County under Chapter 3, but no source ties the card to a mission, and the reading material's and POIs' Leonard and Lummox rows use this gate. Line (owner ruling 5, 2026-12-05): leaves out on top of (the line says on). South Millport and Chestnut Dr are IGN's; big and empty industrial tank is the VI Field Guide's and PowerPyx's; climb in is theirs; metal latch is all three guides'. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/americas-next-top-hooker/
+            title: "VI Field Guide: America's Next Top Hooker cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-americas-next-top-hooker-collectible-card-set-locations/
+            title: "PowerPyx: America's Next Top Hooker card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_America%27s_Next_Top_Hooker_Novelty_Card_Locations
+            title: "IGN: all America's Next Top Hooker novelty card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-antm-11
+        area: lummox-county
+        section: "America's Next Top Hooker"
+        location: "#11 Kalisha (Silver): Bonanza's southwest shore, west coast. Concrete dock: walk to its end; card on the metal anchor hitch."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Bonanza, the end of a dock on the shore southwest of the town, the card on a metal anchor hitch: the VI Field Guide and PowerPyx (at the end of a dock, southwest of Bonanza) and IGN (on top of a metal anchor hitch at the end of a concrete dock off the western coast of Bonanza; the hitch is IGN's only). gta.wiki's Leonida Silver pin has no text. Bonanza has no area of its own, so the row sits on Lummox County (as Delights 9). This is the Silver card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 11: PowerPyx prints it as Card 11 and the VI Field Guide as 11; IGN's name and colour match. Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Lummox County under Chapter 2 and Leonard County under Chapter 3, but no source ties the card to a mission, and the reading material's and POIs' Leonard and Lummox rows use this gate. Line (owner ruling 5, 2026-12-05): leaves out on top of (the line says on). Southwest shore is the VI Field Guide's shore southwest of Bonanza; west coast is IGN's western coast; concrete dock and metal anchor hitch are IGN's; the end of the dock is all three guides'. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/americas-next-top-hooker/
+            title: "VI Field Guide: America's Next Top Hooker cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-americas-next-top-hooker-collectible-card-set-locations/
+            title: "PowerPyx: America's Next Top Hooker card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_America%27s_Next_Top_Hooker_Novelty_Card_Locations
+            title: "IGN: all America's Next Top Hooker novelty card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-antm-15
+        area: lummox-county
+        section: "America's Next Top Hooker"
+        location: "#15 Drake (Gold): Moreau's MacAlister Gold Mine. Step into the rundown building and look on its wooden workbench."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Moreau, the run-down building at the MacAlister Gold Mine, the card on the wooden workbench: the VI Field Guide, PowerPyx and IGN (on top of a wooden workbench inside a rundown house in the MacAlister Gold Mine). gta.wiki has a Leonida pin labelled Player's Player of the Year card: Drake with the text in the building at the gold mine, which fits this card under a wrong set label. Moreau has no area of its own, so the row sits on Lummox County (as Corkers 4). This is the Gold card (VI Field Guide, PowerPyx, IGN). Number 15: PowerPyx prints it as Card 15 and the VI Field Guide as 15; IGN's name and colour match. Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Lummox County under Chapter 2 and Leonard County under Chapter 3, but no source ties the card to a mission, and the reading material's and POIs' Leonard and Lummox rows use this gate. Line (owner ruling 5, 2026-12-05): leaves out on top of (the line says on). Rundown building is the VI Field Guide's and PowerPyx's run-down building (IGN's rundown house); wooden workbench is all three guides'. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/americas-next-top-hooker/
+            title: "VI Field Guide: America's Next Top Hooker cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-americas-next-top-hooker-collectible-card-set-locations/
+            title: "PowerPyx: America's Next Top Hooker card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_America%27s_Next_Top_Hooker_Novelty_Card_Locations
+            title: "IGN: all America's Next Top Hooker novelty card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-antm-23
+        area: lummox-county
+        section: "America's Next Top Hooker"
+        location: "#23 Sapphire (Silver): Moreau's MacAlister Gold Mine. A landslide crushed a red car there: open its trunk."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Moreau, the trunk of the red car crushed by a landslide: the VI Field Guide (open the trunk), PowerPyx (in the boot) and IGN (in the trunk of a car crushed under a landslide in the MacAlister Gold Mine in Moreau), with gta.wiki's Leonida pin matching (in the trunk of a red car crushed by rocks). Moreau has no area of its own, so the row sits on Lummox County (as Corkers 4). This is the Silver card (VI Field Guide, PowerPyx, IGN). Number 23: PowerPyx prints it as Card 23 and the VI Field Guide as 23; IGN's name and colour match. Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Lummox County under Chapter 2 and Leonard County under Chapter 3, but no source ties the card to a mission, and the reading material's and POIs' Leonard and Lummox rows use this gate. Line (owner ruling 5, 2026-12-05): nothing locating is left out. The landslide-crushed red car is the VI Field Guide's and PowerPyx's; trunk is the VI Field Guide's and IGN's (PowerPyx's boot). There is the mine: without it the line shares 0.62 of its content words with IGN's sentence. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/americas-next-top-hooker/
+            title: "VI Field Guide: America's Next Top Hooker cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-americas-next-top-hooker-collectible-card-set-locations/
+            title: "PowerPyx: America's Next Top Hooker card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_America%27s_Next_Top_Hooker_Novelty_Card_Locations
+            title: "IGN: all America's Next Top Hooker novelty card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-antm-10
+        area: mount-kalaga
+        section: "America's Next Top Hooker"
+        location: "#10 Kalisha (Bronze): east Mount Kalaga, Forest Mill Rd woods. Find the camp: card lies on a sleeping bag."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Mount Kalaga National Park, a small camp in the woods near Forest Mill Rd, the card on a sleeping bag: the VI Field Guide, PowerPyx, IGN (in eastern Mount Kalaga National Park) and gta.wiki's Leonida Bronze pin (a sleeping bag at a camp in the woods of the park). Push Square puts the card on a mattress with a heart-shaped pillow in the lovers area just south-east of the Kalaga Reservoir, a difference in the object against four sources; the row follows the sleeping bag. Push Square's number (#10) matches. Mount Kalaga has its own area. This is the Bronze card (VI Field Guide, PowerPyx, Push Square, IGN, gta.wiki). Number 10: PowerPyx prints it as Card 10 and the VI Field Guide as 10; IGN's name and colour match. Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Lummox County under Chapter 2 and Leonard County under Chapter 3, but no source ties the card to a mission, and the reading material's and POIs' Leonard and Lummox rows use this gate. Line (owner ruling 5, 2026-12-05): leaves out small (a size word), on top of (lies on carries it), near, and National Park from the park's name (Mount Kalaga is the row's own area). East is IGN's eastern; Forest Mill Rd and the woods are all three guides'. Push Square's lovers' area mattress is recorded above. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/americas-next-top-hooker/
+            title: "VI Field Guide: America's Next Top Hooker cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-americas-next-top-hooker-collectible-card-set-locations/
+            title: "PowerPyx: America's Next Top Hooker card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_America%27s_Next_Top_Hooker_Novelty_Card_Locations
+            title: "IGN: all America's Next Top Hooker novelty card locations"
+            accessed: 2026-12-05
+          - url: https://www.pushsquare.com/guides/gta-6-americas-next-top-hooker-card-locations
+            title: "Push Square: America's Next Top Hooker card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
       - id: cards-delights-04
         area: key-lento
         section: "Delights Dancers"
