@@ -1142,11 +1142,11 @@ sets:
       - id: cards-manatees-14
         area: grassrivers
         section: "Vice City Manatees"
-        location: "#14 Anthony Ross: western Grassrivers marsh. Wooden fishing hut, a swamp outpost; card in a magazine by the toilet."
+        location: "#14 Anthony Ross: Grassrivers marsh. Wooden fishing hut, a swamp outpost; card in a magazine by the toilet."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
-          note: "Grassrivers, a small wooden fishing hut out in the Pelican Valley marsh: the VI Field Guide and PowerPyx, and IGN (a magazine next to the toilet on a small swamp outpost in western Pelican Valley, a different object). gta.wiki has an Anthony Ross pin with no colour (a little house with a tent nearby whose occupant attacks on approach) that is read as this card by elimination and is not relied on. Pelican Valley sits in the Grassrivers area in our data (the Pelican Valley Observation Tower POI). This is the Green card (VI Field Guide, PowerPyx, IGN). Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1). Line (owner ruling 5, 2026-12-04): leaves out the size word (small) for the hut and the marsh's name, Pelican Valley, which is part of a POI gated later than this row (Pelican Valley Observation Tower, Gear Up). (2026-12-04)"
+          note: "Grassrivers, a small wooden fishing hut out in the Pelican Valley marsh: the VI Field Guide and PowerPyx, and IGN (a magazine next to the toilet on a small swamp outpost in western Pelican Valley, a different object). gta.wiki has an Anthony Ross pin with no colour (a little house with a tent nearby whose occupant attacks on approach) that is read as this card by elimination and is not relied on. Pelican Valley sits in the Grassrivers area in our data (the Pelican Valley Observation Tower POI). This is the Green card (VI Field Guide, PowerPyx, IGN). Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1). Line (owner ruling 5, 2026-12-04): leaves out the size word (small) for the hut and the marsh's name, Pelican Valley, which is part of a POI gated later than this row (Pelican Valley Observation Tower, Gear Up). It also leaves out IGN's western, which qualifies Pelican Valley rather than Grassrivers, so it would misplace the card without the later-gated name. (2026-12-04)"
         sources:
           - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-manatees/
             title: "VI Field Guide: Vice City Manatees cards"
@@ -1247,11 +1247,11 @@ sets:
       - id: cards-manatees-13
         area: vice-city
         section: "Vice City Manatees"
-        location: "#13 Anthony Ross: NE 10th St's New Avalon Apartments, middle floor. Apartment 108, baskets outside: break in; kitchen fridge's side."
+        location: "#13 Anthony Ross: NE 10th St's New Avalon: break into middle floor's centre apartment, 108, baskets outside; kitchen fridge's side."
         visible_after_mission: first-impressions
         evidence:
           basis: safe-bound
-          note: "Crosstown, a break-in to apartment 108 on the middle floor of the complex, the card on the fridge: the VI Field Guide and PowerPyx (both say to break in), IGN (the side of the fridge in the kitchen of the centre apartment with clothes baskets out front, second floor of the New Avalon Apartment complex on NE 10th St in northeastern Crosstown, no break-in mentioned) and gta.wiki (a Vice City pin: the second floor, on the fridge). Crosstown has no area of its own, so the row sits on Vice City. The VI Field Guide files Crosstown under Vice City and PowerPyx under Vice-Dale County; the area gate is the same. This is the Silver card (VI Field Guide, PowerPyx, IGN). Gate: breaking in is the way in, the Snap Gun, a lockpicking tool, comes from Yasmani's Jewelry Jobs (gta.wiki), a strand that opens after First Impressions in our data, and no source names the tool for this door, so First Impressions is the latest plausible reading (safe bound, as Corkers 10 and 16 and Narcos 12). Line (owner ruling 5, 2026-12-04): leaves out the district name, Crosstown, because a later main mission, Crosstown Traffic, carries it in its title; the street and the complex place the card. Line (owner ruling 5, 2026-12-04): also leaves out IGN's district qualifier (northeastern) and the word clothes for the baskets out front: with the street, the complex, the floor, the flat number, the baskets, the break-in and the fridge, the line is at the 20-word cap. (2026-12-04)"
+          note: "Crosstown, a break-in to apartment 108 on the middle floor of the complex, the card on the fridge: the VI Field Guide and PowerPyx (both say to break in), IGN (the side of the fridge in the kitchen of the centre apartment with clothes baskets out front, second floor of the New Avalon Apartment complex on NE 10th St in northeastern Crosstown, no break-in mentioned) and gta.wiki (a Vice City pin: the second floor, on the fridge). Crosstown has no area of its own, so the row sits on Vice City. The VI Field Guide files Crosstown under Vice City and PowerPyx under Vice-Dale County; the area gate is the same. This is the Silver card (VI Field Guide, PowerPyx, IGN). Gate: breaking in is the way in, the Snap Gun, a lockpicking tool, comes from Yasmani's Jewelry Jobs (gta.wiki), a strand that opens after First Impressions in our data, and no source names the tool for this door, so First Impressions is the latest plausible reading (safe bound, as Corkers 10 and 16 and Narcos 12). Line (owner ruling 5, 2026-12-04): leaves out the district name, Crosstown, because a later main mission, Crosstown Traffic, carries it in its title; the street and the complex place the card. Line (owner ruling 5, 2026-12-04): also leaves out IGN's district qualifier (northeastern) and the word clothes for the baskets out front: with the street, the complex, the floor, the flat number, the baskets, the break-in and the fridge, the line is at the 20-word cap. It also leaves out the word Apartments from the complex's name, New Avalon Apartments, so the centre apartment on that floor fits the 20-word cap. (2026-12-04)"
         sources:
           - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-manatees/
             title: "VI Field Guide: Vice City Manatees cards"
@@ -1388,11 +1388,11 @@ sets:
       - id: cards-manatees-21
         area: vice-dale-county
         section: "Vice City Manatees"
-        location: "#21 Dominic Brizzolato: Vice City Oceanarium, Catalan Key. Round pool: the shark's open mouth hides a turtle holding the card."
+        location: "#21 Dominic Brizzolato: Vice City Oceanarium, Catalan Key. Round pool room: peer in the shark's mouth; turtle holds the card."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
-          note: "Catalan Key, inside the shark's mouth at the round pool of the Vice City Oceanarium, the card on a turtle: the VI Field Guide and PowerPyx, and IGN (underneath the turtle sign on the wall in the shark mouth of the live exhibiting room). gta.wiki's pin has no description and is not cited. Catalan Key has no area of its own, so the row sits on Vice-Dale County (as the Courtland Park Stadium POI does). This is the Gold card (VI Field Guide, PowerPyx, IGN). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. Line (owner ruling 5, 2026-12-04): follows the VI Field Guide and PowerPyx on the object (a turtle inside the shark's mouth) and leaves out IGN's turtle sign on the wall, which conflicts with it. (2026-12-04)"
+          note: "Catalan Key, inside the shark's mouth at the round pool of the Vice City Oceanarium, the card on a turtle: the VI Field Guide and PowerPyx, and IGN (underneath the turtle sign on the wall in the shark mouth of the live exhibiting room). gta.wiki's pin has no description and is not cited. Catalan Key has no area of its own, so the row sits on Vice-Dale County (as the Courtland Park Stadium POI does). This is the Gold card (VI Field Guide, PowerPyx, IGN). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. Line (owner ruling 5, 2026-12-04): follows the VI Field Guide and PowerPyx on the object (a turtle inside the shark's mouth) and leaves out IGN's turtle sign on the wall, which conflicts with it. Line (owner ruling 5, 2026-12-04): leaves out IGN's name for the room, the live exhibiting room (it keeps room): every wording that keeps the full name overlaps IGN's or the VI Field Guide's sentence at 0.6 or more, or runs to 21 words. (2026-12-04)"
         sources:
           - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-manatees/
             title: "VI Field Guide: Vice City Manatees cards"
@@ -1427,7 +1427,7 @@ sets:
       - id: cards-manatees-22
         area: ambrosia
         section: "Vice City Manatees"
-        location: "#22 Maleek Rivers: Reservoir St by Lake Leonida, town's northeast. Football memorabilia fan's white house: back office corner, middle shelf."
+        location: "#22 Maleek Rivers: Reservoir St by Lake Leonida, town's northeast. White house of football memorabilia: back office corner, middle shelf."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
