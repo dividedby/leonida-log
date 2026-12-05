@@ -41,7 +41,7 @@ sets:
     visible_after_mission: gone-fishing
     evidence:
       basis: two-sources
-      note: 'The game counts sets (18 sets, 480 cards; 15 sets are the game''s 100% and any 3 earn Don''t Touch My Deck; gta.wiki, VI Field Guide, KeenGamer), so the spots are grouped by set and the set counts in sections (owner ruling 2026-12-03, option A, by set): each card''s section is its set''s name, rows within a set run along the map by place, and people browse by place on the Map''s area sheets. Sets land whole, one or two per PR, because a sections-counted set is complete once all 18 sections exist; until then the set keeps its hand counter, and a data test holds each listed section to exactly its set''s card count. Listed so far: Vice City Flamingos (24), Vice City Narcos (24), Vice City Manatees (24), Vice City Club De Futbol (30), Liberty City Swingers (24), Liberty City Penetrators (24), Liberty City Wrath (24), Los Santos Corkers (24), Los Santos Panic (24), Los Santos Pounders (24), Backyard Wrestling (12), America''s Next Top Hooker (24) and Delights Dancers (18). Spot ids are cards-<stem>-NN with NN the card''s in-game number (Progress, Collections, Collectible Cards; VI Field Guide and PowerPyx agree); the stems still to come are jack-of-hearts, nine1nine, ratface, right-wing and ed-comics. A card with two copies counts once, so its row names the permanent copy. gta.wiki says the sets unlock after Gone Fishing; VI Field Guide says from Chapter 1 with no mission named. "From the start" is read as the first free-roam mission. Sold cards stay counted. None of the Starlet Motel''s three Chapter 2 cards is missable: Vicki (Delights 1) has a later copy on a Southside rooftop (IGN, Push Square; owner ruling 2026-12-04, reversing the 2026-12-03 reading that the motel copy was her only one, as the VI Field Guide and PowerPyx say), and Victor Maravilla (Corkers 2) and Bryson Powers (Narcos 1) are second copies with permanent ones elsewhere (VI Field Guide, PowerPyx, gta.wiki).'
+      note: 'The game counts sets (18 sets, 480 cards; 15 sets are the game''s 100% and any 3 earn Don''t Touch My Deck; gta.wiki, VI Field Guide, KeenGamer), so the spots are grouped by set and the set counts in sections (owner ruling 2026-12-03, option A, by set): each card''s section is its set''s name, rows within a set run along the map by place, and people browse by place on the Map''s area sheets. Sets land whole, one or two per PR, because a sections-counted set is complete once all 18 sections exist; until then the set keeps its hand counter, and a data test holds each listed section to exactly its set''s card count. Listed so far: Vice City Flamingos (24), Vice City Narcos (24), Vice City Manatees (24), Vice City Club De Futbol (30), Liberty City Swingers (24), Liberty City Penetrators (24), Liberty City Wrath (24), Los Santos Corkers (24), Los Santos Panic (24), Los Santos Pounders (24), Backyard Wrestling (12), America''s Next Top Hooker (24), Delights Dancers (18) and Jack of Hearts Dancers (36). Spot ids are cards-<stem>-NN with NN the card''s in-game number (Progress, Collections, Collectible Cards; VI Field Guide and PowerPyx agree); the stems still to come are nine1nine, ratface, right-wing and ed-comics. A card with two copies counts once, so its row names the permanent copy. gta.wiki says the sets unlock after Gone Fishing; VI Field Guide says from Chapter 1 with no mission named. "From the start" is read as the first free-roam mission. Sold cards stay counted. None of the Starlet Motel''s three Chapter 2 cards is missable: Vicki (Delights 1) has a later copy on a Southside rooftop (IGN, Push Square; owner ruling 2026-12-04, reversing the 2026-12-03 reading that the motel copy was her only one, as the VI Field Guide and PowerPyx say), and Victor Maravilla (Corkers 2) and Bryson Powers (Narcos 1) are second copies with permanent ones elsewhere (VI Field Guide, PowerPyx, gta.wiki).'
     sources:
       - url: https://gta.wiki/w/Collectible_Card_Sets
         title: "gta.wiki: Collectible Card Sets"
@@ -6080,6 +6080,789 @@ sets:
           - url: https://www.pushsquare.com/guides/gta-6-delights-dancers-card-locations
             title: "Push Square: Delights Dancers card locations"
             accessed: 2026-12-04
+      - id: cards-jack-of-hearts-24
+        area: leonida-keys
+        section: "Jack of Hearts Dancers"
+        location: "#24 MonaLi$a: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Abismo Key, a small island off it (south in PowerPyx, southeast in IGN and Push Square), the card on the ground beside a chair (a sun lounger in the VI Field Guide, a beach chair in PowerPyx, a lone chair near a beached boat in IGN, a deck chair beside a boat in Push Square), by boat, seaplane or jet ski: the four agree on the island. IGN says under the chair, the others beside or next to it. gta.wiki's Gold pin (Leonida) has no text. Abismo Key has no area of its own, so the row sits on the Leonida Keys. This is the Gold card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 24: PowerPyx prints it as Card 24 and the VI Field Guide as 24, Push Square as #24; IGN's name and colour match. Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1); no source ties the card to a mission. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/jack-of-hearts/
+            title: "VI Field Guide: Jack of Hearts Dancers cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-jack-of-hearts-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Jack of Hearts Dancers card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Jack_of_Hearts_Dancers_Card_Locations
+            title: "IGN: all Jack of Hearts Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://www.pushsquare.com/guides/gta-6-jack-of-hearts-dancers-card-locations
+            title: "Push Square: Jack of Hearts Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-jack-of-hearts-32
+        area: leonida-keys
+        section: "Jack of Hearts Dancers"
+        location: "#32 Pricilla Pace: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "The central island of the Permit Keys, a small library box on its northern beach by wooden huts, the card on its ledge (IGN; Push Square: inside the little wooden library hatch on the outside of a hut; PowerPyx: sitting on a wooden stand in a small community), by boat or seaplane. The VI Field Guide says next to the little pier at the Beach Party Site on the same island. Same island and gate; the row follows IGN, Push Square and PowerPyx. gta.wiki's Silver pin (Leonida) has no text. The Permit Keys have no area of their own, so the row sits on the Leonida Keys. This is the Silver card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 32: PowerPyx prints it as Card 32 and the VI Field Guide as 32, Push Square as #32; IGN's name and colour match. Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1); no source ties the card to a mission. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/jack-of-hearts/
+            title: "VI Field Guide: Jack of Hearts Dancers cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-jack-of-hearts-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Jack of Hearts Dancers card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Jack_of_Hearts_Dancers_Card_Locations
+            title: "IGN: all Jack of Hearts Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://www.pushsquare.com/guides/gta-6-jack-of-hearts-dancers-card-locations
+            title: "Push Square: Jack of Hearts Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-jack-of-hearts-35
+        area: leonida-keys
+        section: "Jack of Hearts Dancers"
+        location: "#35 Jada Watts: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Bobcat Key, the south beach, the card in the sand in front of a garden gnome (IGN: a gnome fishing inside a beach chair toilet): the VI Field Guide, PowerPyx and IGN agree. gta.wiki's Silver pin sits in Watson Bay with no text; three tier-A guides outvote it, it is not relied on, and the gate is the same either way. Bobcat Key has no area of its own, so the row sits on the Leonida Keys. This is the Silver card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 35: PowerPyx prints it as Card 35 and the VI Field Guide as 35; IGN's name and colour match. Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1); no source ties the card to a mission. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/jack-of-hearts/
+            title: "VI Field Guide: Jack of Hearts Dancers cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-jack-of-hearts-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Jack of Hearts Dancers card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Jack_of_Hearts_Dancers_Card_Locations
+            title: "IGN: all Jack of Hearts Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-jack-of-hearts-11
+        area: capri
+        section: "Jack of Hearts Dancers"
+        location: "#11 Brianna Blue: placeholder."
+        visible_after_mission: first-impressions
+        evidence:
+          basis: safe-bound
+          note: "Capri, the Xero gas station in the south (southeastern Capri on the corner of US-183 and South Cunningham Dr in IGN), the card pinned to the notice board (PowerPyx: bulletin board; IGN: the side of a corkboard) in the staff room at the back, through a door you kick open: the VI Field Guide (kick in the staff room door) and PowerPyx (kick open the door); IGN doesn't mention the door. gta.wiki's Purple pin (Capri) has no text. PowerPyx prints the name as Briana Blue; every other source has Brianna Blue. This is the Purple card (VI Field Guide, IGN, gta.wiki; Purple (printed 'Briana Blue') in PowerPyx). Number 11: PowerPyx prints it as Card 11 and the VI Field Guide as 11; IGN's name and colour match. Gate: First Impressions, a safe bound: breaking in is the way in (VI Field Guide, PowerPyx; two tier-A guides, IGN silent), the Snap Gun, a lockpicking tool, comes from Yasmani's Jewelry Jobs (gta.wiki), a strand that opens after First Impressions in our data, and no source names the tool for this door, so First Impressions is the latest plausible reading even though the VI Field Guide files Mariana County under Chapter 1 (safe bound, as Flamingos 9, Corkers 10 and 16 and Narcos 12). Both guides word it as kicking the door open, not a tool; the break-in reading is kept because no source says the door opens without one (flagged for the lead). (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/jack-of-hearts/
+            title: "VI Field Guide: Jack of Hearts Dancers cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-jack-of-hearts-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Jack of Hearts Dancers card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Jack_of_Hearts_Dancers_Card_Locations
+            title: "IGN: all Jack of Hearts Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-jack-of-hearts-33
+        area: capri
+        section: "Jack of Hearts Dancers"
+        location: "#33 Pricilla Pace: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Capri, the water tower behind the building just north of Tortoise Lake, the card on top after climbing both ladders (the VI Field Guide and PowerPyx); IGN has the tower coming out of the back of the Leonida Brewing Company warehouse between Sweetbay Rd and the train tracks. The three agree on the tower. gta.wiki's Gold pin (Capri) has no text. This is the Gold card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 33: PowerPyx prints it as Card 33 and the VI Field Guide as 33; IGN's name and colour match. Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1); no source ties the card to a mission. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/jack-of-hearts/
+            title: "VI Field Guide: Jack of Hearts Dancers cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-jack-of-hearts-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Jack of Hearts Dancers card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Jack_of_Hearts_Dancers_Card_Locations
+            title: "IGN: all Jack of Hearts Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-jack-of-hearts-01
+        area: mariana-county
+        section: "Jack of Hearts Dancers"
+        location: "#01 Kadisha: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "North Mariana County, Breakwater Quarry, inside an abandoned train carriage in the southern part (just south of the quarry in the VI Field Guide), IGN adding that it stands by the tracks next to a backpack: the VI Field Guide, PowerPyx and IGN agree. gta.wiki's Deep Red pin (Leonida) has no text. Breakwater Quarry and North Mariana County are not areas, so the row sits on Mariana County. This is the Red card (VI Field Guide, PowerPyx; Deep Red in IGN, gta.wiki). Number 1: PowerPyx prints it as Card 1 and the VI Field Guide as 1; IGN's name and colour match. Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1); no source ties the card to a mission. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/jack-of-hearts/
+            title: "VI Field Guide: Jack of Hearts Dancers cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-jack-of-hearts-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Jack of Hearts Dancers card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Jack_of_Hearts_Dancers_Card_Locations
+            title: "IGN: all Jack of Hearts Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-jack-of-hearts-10
+        area: grassrivers
+        section: "Jack of Hearts Dancers"
+        location: "#10 Brianna Blue: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Grassrivers, a small island in the far west of the Gullet Marsh and Pelican Valley area (northwestern Pelican Valley in IGN and Push Square), a shed (the northern, square building in the VI Field Guide) with the card on a shelf at the back: the VI Field Guide, PowerPyx, IGN and Push Square agree. PowerPyx and Push Square say to come by boat or seaplane (Push Square: dock at the island and follow the path to its north). gta.wiki's Deep Red pin (Leonida) has no text. This is the Red card (VI Field Guide, PowerPyx; Deep Red in IGN, gta.wiki). Number 10: PowerPyx prints it as Card 10 and the VI Field Guide as 10, Push Square as #10; IGN's name and colour match. Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1); no source ties the card to a mission. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/jack-of-hearts/
+            title: "VI Field Guide: Jack of Hearts Dancers cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-jack-of-hearts-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Jack of Hearts Dancers card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Jack_of_Hearts_Dancers_Card_Locations
+            title: "IGN: all Jack of Hearts Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://www.pushsquare.com/guides/gta-6-jack-of-hearts-dancers-card-locations
+            title: "Push Square: Jack of Hearts Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-jack-of-hearts-30
+        area: bayside
+        section: "Jack of Hearts Dancers"
+        location: "#30 Vanessa: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Bayside, Uncle Jack's Liquor (IGN: on the corner of Velo Fino Dr and Catalan Blvd), the card in the safe in the back office, code 7869: the VI Field Guide, PowerPyx and IGN agree, and IGN adds that the combination comes from robbing the store or the safe opens with sticky bombs. The VI Field Guide and PowerPyx add that the back door (PowerPyx: one you can break in) lets you in without alerting the staff; that is optional, not the way in. gta.wiki's Gold pin (Vice City) has no text. PowerPyx files it under Vice-Dale County; the gate is the same. Bayside is an area, so the row sits on it. This is the Gold card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 30: PowerPyx prints it as Card 30 and the VI Field Guide as 30; IGN's name and colour match. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too). The code is sourced by all three tier-A guides and robbing a store safe needs no tool (owner precedent Manatees 19), so the safe adds no gate and the optional back door is not the way in. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/jack-of-hearts/
+            title: "VI Field Guide: Jack of Hearts Dancers cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-jack-of-hearts-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Jack of Hearts Dancers card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Jack_of_Hearts_Dancers_Card_Locations
+            title: "IGN: all Jack of Hearts Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-jack-of-hearts-07
+        area: la-perle
+        section: "Jack of Hearts Dancers"
+        location: "#07 Christel: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "La Perle, the roof of an apartment block: the VI Field Guide (the block where Tyrone lives, in the southwest part), PowerPyx (a large orange apartment building, by some lawn chairs; take any external stairwell all the way up, or land a helicopter) and IGN (Imperial Plaza apartments on NW 9th Ave, on top of the railing on the roof). The three agree on a La Perle apartment roof; the details are one source each. gta.wiki's Deep Red pin (Vice City) has no text. PowerPyx files it under Vice-Dale County; the gate is the same. Tyrone is also a main mission title (Tyrone), gated later than this row, so a line must not name him. This is the Red card (VI Field Guide, PowerPyx; Deep Red in IGN, gta.wiki). Number 7: PowerPyx prints it as Card 7 and the VI Field Guide as 7; IGN's name and colour match. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/jack-of-hearts/
+            title: "VI Field Guide: Jack of Hearts Dancers cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-jack-of-hearts-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Jack of Hearts Dancers card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Jack_of_Hearts_Dancers_Card_Locations
+            title: "IGN: all Jack of Hearts Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-jack-of-hearts-03
+        area: salton
+        section: "Jack of Hearts Dancers"
+        location: "#03 Kadisha: placeholder."
+        visible_after_mission: first-impressions
+        evidence:
+          basis: safe-bound
+          note: "Salton, a house under the freeway whose door you break open, the card on a mattress inside: the VI Field Guide and PowerPyx (both say to break the door open); IGN puts it on a dirty mattress in the bedroom of a red mobile home on SW 19th St under the US-35 ramp in eastern VCIA and doesn't mention a break-in. gta.wiki's Pink pin (Vice City) has no text. PowerPyx files it under Vice-Dale County; the gate is the same. Salton is an area, so the row sits on it. VCIA is a main mission title (VCIA Takedown), gated later than this row, so a line must not name it. This is the Pink card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 3: PowerPyx prints it as Card 3 and the VI Field Guide as 3; IGN's name and colour match. Gate: First Impressions, a safe bound: breaking in is the way in (VI Field Guide, PowerPyx; two tier-A guides, IGN silent), the Snap Gun, a lockpicking tool, comes from Yasmani's Jewelry Jobs (gta.wiki), a strand that opens after First Impressions in our data, and no source names the tool for this door, so First Impressions is the latest plausible reading even though the VI Field Guide files Vice City under Chapter 3 (safe bound, as Flamingos 9, Corkers 10 and 16 and Narcos 12). (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/jack-of-hearts/
+            title: "VI Field Guide: Jack of Hearts Dancers cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-jack-of-hearts-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Jack of Hearts Dancers card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Jack_of_Hearts_Dancers_Card_Locations
+            title: "IGN: all Jack of Hearts Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-jack-of-hearts-09
+        area: salton
+        section: "Jack of Hearts Dancers"
+        location: "#09 Christel: placeholder."
+        visible_after_mission: first-impressions
+        evidence:
+          basis: safe-bound
+          note: "Salton, the Ron Stop'n'Snack gas station (IGN: the RON gas station on NW 15th Ave in northern Salton), the card on the toilet in the staff bathroom at the back, through a staff door you break open: the VI Field Guide and PowerPyx (both say to break open the staff door); IGN (on top of the toilet seat) doesn't mention a break-in. gta.wiki's Pink pin (Vice City) has no text. PowerPyx files it under Vice-Dale County; the gate is the same. Salton is an area, so the row sits on it. This is the Pink card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 9: PowerPyx prints it as Card 9 and the VI Field Guide as 9; IGN's name and colour match. Gate: First Impressions, a safe bound: breaking in is the way in (VI Field Guide, PowerPyx; two tier-A guides, IGN silent), the Snap Gun, a lockpicking tool, comes from Yasmani's Jewelry Jobs (gta.wiki), a strand that opens after First Impressions in our data, and no source names the tool for this door, so First Impressions is the latest plausible reading even though the VI Field Guide files Vice City under Chapter 3 (safe bound, as Flamingos 9, Corkers 10 and 16 and Narcos 12). (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/jack-of-hearts/
+            title: "VI Field Guide: Jack of Hearts Dancers cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-jack-of-hearts-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Jack of Hearts Dancers card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Jack_of_Hearts_Dancers_Card_Locations
+            title: "IGN: all Jack of Hearts Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-jack-of-hearts-29
+        area: salton
+        section: "Jack of Hearts Dancers"
+        location: "#29 Vanessa: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Salton, the roof of a tall apartment building west of Tequesta, the card by a lawn chair, reached by the lift from the ground floor or a helicopter (the VI Field Guide and PowerPyx); IGN names the building (Juliet Terrance Apartments on SW 8th Ave in southern Salton) and puts the card on the small ledge round the highest roof. The three agree on a tall Salton apartment roof; the chair and the ledge are one source each. gta.wiki's Silver pin (Vice City) has no text. PowerPyx files it under Vice-Dale County; the gate is the same. Salton is an area, so the row sits on it. This is the Silver card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 29: PowerPyx prints it as Card 29 and the VI Field Guide as 29; IGN's name and colour match. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/jack-of-hearts/
+            title: "VI Field Guide: Jack of Hearts Dancers cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-jack-of-hearts-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Jack of Hearts Dancers card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Jack_of_Hearts_Dancers_Card_Locations
+            title: "IGN: all Jack of Hearts Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-jack-of-hearts-16
+        area: rockridge
+        section: "Jack of Hearts Dancers"
+        location: "#16 Jemila: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Rockridge, the roof of Lisette's Food Store, reached by the stairs at the back and over the fence: the VI Field Guide and PowerPyx agree. IGN gives the railing of the upper balcony right above the store's sign on NW 10th Ave; the place and gate are the same. gta.wiki's Deep Red pin (Vice City) has no text. PowerPyx files it under Vice-Dale County; the gate is the same. Rockridge is an area, so the row sits on it. This is the Red card (VI Field Guide, PowerPyx; Deep Red in IGN, gta.wiki). Number 16: PowerPyx prints it as Card 16 and the VI Field Guide as 16; IGN's name and colour match. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/jack-of-hearts/
+            title: "VI Field Guide: Jack of Hearts Dancers cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-jack-of-hearts-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Jack of Hearts Dancers card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Jack_of_Hearts_Dancers_Card_Locations
+            title: "IGN: all Jack of Hearts Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-jack-of-hearts-05
+        area: vice-city
+        section: "Jack of Hearts Dancers"
+        location: "#05 Kelly: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Tequesta, on top of shipping containers: west of the Vice Seven Condominiums and the two C-shaped motel buildings west of them (the VI Field Guide), next to a freeway with the card taken from a crate (PowerPyx), on a stack of red containers by the I-97 bridge on the Tequesta and Salton border with the card under a chair (IGN). The three agree on the containers; the crate and the chair are one source each. gta.wiki's Purple pin (Vice City) has no text. PowerPyx files it under Vice-Dale County; the gate is the same. Tequesta has no area of its own, so the row sits on Vice City. This is the Purple card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 5: PowerPyx prints it as Card 5 and the VI Field Guide as 5; IGN's name and colour match. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/jack-of-hearts/
+            title: "VI Field Guide: Jack of Hearts Dancers cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-jack-of-hearts-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Jack of Hearts Dancers card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Jack_of_Hearts_Dancers_Card_Locations
+            title: "IGN: all Jack of Hearts Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-jack-of-hearts-18
+        area: vice-city
+        section: "Jack of Hearts Dancers"
+        location: "#18 Jemila: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Peacock Bay, the roof of a three-storey apartment building (IGN: the yellow L-shaped one on SW 5th Ave in the west), the card by a lawn chair (IGN: on top of the railing), the ladder on the far (PowerPyx: opposite) corner or a helicopter landing: the VI Field Guide, PowerPyx and IGN agree. gta.wiki's Pink pin (Vice City) has no text. PowerPyx files it under Vice-Dale County; the gate is the same. Peacock Bay has no area of its own, so the row sits on Vice City. This is the Pink card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 18: PowerPyx prints it as Card 18 and the VI Field Guide as 18; IGN's name and colour match. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/jack-of-hearts/
+            title: "VI Field Guide: Jack of Hearts Dancers cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-jack-of-hearts-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Jack of Hearts Dancers card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Jack_of_Hearts_Dancers_Card_Locations
+            title: "IGN: all Jack of Hearts Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-jack-of-hearts-08
+        area: vice-beach
+        section: "Jack of Hearts Dancers"
+        location: "#08 Christel: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Ocean Beach, the roof of the Sixth & Harper Food Court building: take the lift or elevator to Parking Level 4, then the stairs right beside it, the card on the ground (the VI Field Guide and PowerPyx); IGN has it under a chair over the elevators on the roof of the Sixth & Harper building on the corner of Shorefront Ave and Seaview Blvd. The three agree on the roof; the ground and the chair differ. gta.wiki's Purple pin (Vice Beach) has no text. PowerPyx files it under Vice-Dale County; the gate is the same. Ocean Beach has no area of its own, so the row sits on Vice Beach; Ocean Beach is also a main mission title, gated later than this row, so a line must not name it. This is the Purple card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 8: PowerPyx prints it as Card 8 and the VI Field Guide as 8; IGN's name and colour match. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/jack-of-hearts/
+            title: "VI Field Guide: Jack of Hearts Dancers cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-jack-of-hearts-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Jack of Hearts Dancers card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Jack_of_Hearts_Dancers_Card_Locations
+            title: "IGN: all Jack of Hearts Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-jack-of-hearts-17
+        area: vice-beach
+        section: "Jack of Hearts Dancers"
+        location: "#17 Jemila: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Ocean Beach, Fairbanks Pharmacy: the outside staircase leads up to the back room upstairs (the VI Field Guide and PowerPyx); IGN has the card on the ground under an electrical box in the room at the top of the staircase behind the pharmacy. The three agree. gta.wiki's Purple pin (Vice Beach) has no text. PowerPyx files it under Vice-Dale County; the gate is the same. Ocean Beach has no area of its own, so the row sits on Vice Beach; Ocean Beach is also a main mission title, gated later than this row, so a line must not name it. This is the Purple card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 17: PowerPyx prints it as Card 17 and the VI Field Guide as 17; IGN's name and colour match. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/jack-of-hearts/
+            title: "VI Field Guide: Jack of Hearts Dancers cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-jack-of-hearts-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Jack of Hearts Dancers card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Jack_of_Hearts_Dancers_Card_Locations
+            title: "IGN: all Jack of Hearts Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-jack-of-hearts-19
+        area: vice-dale-county
+        section: "Jack of Hearts Dancers"
+        location: "#19 Zaria RI RI Luckett: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Balsero, the top of a billboard, climbing two ladders (the VI Field Guide and PowerPyx); IGN puts it on the corner of the catwalk surrounding the billboard over the Bare With Me Gentleman's Club and SR-25. The three agree on the billboard. gta.wiki's Bronze pin sits in Vice City with no text; three tier-A guides outvote it, and it is not relied on. Balsero has no area of its own, so the row sits on Vice-Dale County. This is the Bronze card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 19: PowerPyx prints it as Card 19 and the VI Field Guide as 19; IGN's name and colour match. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/jack-of-hearts/
+            title: "VI Field Guide: Jack of Hearts Dancers cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-jack-of-hearts-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Jack of Hearts Dancers card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Jack_of_Hearts_Dancers_Card_Locations
+            title: "IGN: all Jack of Hearts Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-jack-of-hearts-02
+        area: port-gellhorn
+        section: "Jack of Hearts Dancers"
+        location: "#02 Kadisha: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Gellhorn, a small garage west of the Starlet Motel (IGN: an abandoned garage off Butternut Rd in northern Gellhorn), the card on a window ledge (the VI Field Guide and PowerPyx; IGN's windowsill): the VI Field Guide, PowerPyx and IGN agree. gta.wiki's Purple pin sits in Port Gellhorn with no text. The VI Field Guide adds that two Kelly cards stand by the Starlet Motel (2 and 36) to do while you live there in Chapter 2; it marks none missable. Gellhorn is Port Gellhorn's alias, so the row sits on Port Gellhorn. The Starlet Motel is gated later than this row (What's in the Bag), so a line must not name it. This is the Purple card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 2: PowerPyx prints it as Card 2 and the VI Field Guide as 2; IGN's name and colour match. Gate: Gone Fishing, the set's own: no source ties the card to a mission, gta.wiki unlocks the set then, and the earlier card sets' Kelly rows use it even though the VI Field Guide files Kelly County under Chapter 2. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/jack-of-hearts/
+            title: "VI Field Guide: Jack of Hearts Dancers cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-jack-of-hearts-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Jack of Hearts Dancers card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Jack_of_Hearts_Dancers_Card_Locations
+            title: "IGN: all Jack of Hearts Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-jack-of-hearts-04
+        area: port-gellhorn
+        section: "Jack of Hearts Dancers"
+        location: "#04 Kelly: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Port Gellhorn, a pink trailer in the north (on a side road off Gellhorn Ave in IGN, on the dirt track west of it in Push Square), the card in a drawer in the bedroom: the VI Field Guide, PowerPyx, IGN and Push Square agree. The colour splits (pink in the VI Field Guide and PowerPyx, pink and white in Push Square, red and white in IGN) and so does the drawer (an open drawer in the VI Field Guide and PowerPyx, the bottom drawer of a dresser in IGN and Push Square); neither changes the place or gate. gta.wiki's Deep Red pin (Port Gellhorn) has no text. This is the Red card (VI Field Guide, PowerPyx; Deep Red in IGN, gta.wiki). Number 4: PowerPyx prints it as Card 4 and the VI Field Guide as 4, Push Square as #4; IGN's name and colour match. Gate: Gone Fishing, the set's own: no source ties the card to a mission, gta.wiki unlocks the set then, and the earlier card sets' Kelly rows use it even though the VI Field Guide files Kelly County under Chapter 2. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/jack-of-hearts/
+            title: "VI Field Guide: Jack of Hearts Dancers cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-jack-of-hearts-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Jack of Hearts Dancers card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Jack_of_Hearts_Dancers_Card_Locations
+            title: "IGN: all Jack of Hearts Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://www.pushsquare.com/guides/gta-6-jack-of-hearts-dancers-card-locations
+            title: "Push Square: Jack of Hearts Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-jack-of-hearts-20
+        area: port-gellhorn
+        section: "Jack of Hearts Dancers"
+        location: "#20 Zaria RI RI Luckett: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Port Gellhorn, inside an abandoned yellow train carriage by the tracks: the VI Field Guide and PowerPyx (just north of Moses's shop), IGN (in the corner, next to a backpack, in southern Port Gellhorn) and Push Square (west of US-9, on the floor at the closed end) agree on the carriage. gta.wiki's Silver pin (Port Gellhorn) has no text. Moses's shop is gated later than this row (Daily Driver; Moses is also a main mission title), so a line must not name Moses. This is the Silver card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 20: PowerPyx prints it as Card 20 and the VI Field Guide as 20, Push Square as #20; IGN's name and colour match. Gate: Gone Fishing, the set's own: no source ties the card to a mission, gta.wiki unlocks the set then, and the earlier card sets' Kelly rows use it even though the VI Field Guide files Kelly County under Chapter 2. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/jack-of-hearts/
+            title: "VI Field Guide: Jack of Hearts Dancers cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-jack-of-hearts-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Jack of Hearts Dancers card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Jack_of_Hearts_Dancers_Card_Locations
+            title: "IGN: all Jack of Hearts Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://www.pushsquare.com/guides/gta-6-jack-of-hearts-dancers-card-locations
+            title: "Push Square: Jack of Hearts Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-jack-of-hearts-27
+        area: port-gellhorn
+        section: "Jack of Hearts Dancers"
+        location: "#27 Lexi Campbell: placeholder."
+        visible_after_mission: safe-word
+        evidence:
+          basis: safe-bound
+          note: "Port Gellhorn, the storage building (a side building's storage room in IGN, the graffiti-covered building by the big cinema screen in Push Square) at the Gellhorn Drive-In (IGN, Push Square: on Gellhorn Ave, central Port Gellhorn), the card inside a safe you break open: the VI Field Guide, PowerPyx, IGN and Push Square agree. No source gives a code. Push Square alone adds a Snap Gun break-in to the building and the door on the left inside, the safe on the desk by the equipment; as a Push Square-only break-in it is not stated and doesn't move the gate. gta.wiki's Gold pin (Port Gellhorn) has no text. This is the Gold card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 27: PowerPyx prints it as Card 27 and the VI Field Guide as 27, Push Square as #27; IGN's name and colour match. Gate: Safe Word, the mission that teaches safecracking (the Cartel Heist items' practice safe), since the card is in a safe and no source gives its code or shows it opening earlier, so Safe Word is the latest plausible reading (safe bound, as Corkers 24); Port Gellhorn itself is open from the start. Push Square's Snap Gun break-in to the building would be First Impressions, earlier than Safe Word, so it changes nothing. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/jack-of-hearts/
+            title: "VI Field Guide: Jack of Hearts Dancers cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-jack-of-hearts-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Jack of Hearts Dancers card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Jack_of_Hearts_Dancers_Card_Locations
+            title: "IGN: all Jack of Hearts Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://www.pushsquare.com/guides/gta-6-jack-of-hearts-dancers-card-locations
+            title: "Push Square: Jack of Hearts Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-jack-of-hearts-34
+        area: port-gellhorn
+        section: "Jack of Hearts Dancers"
+        location: "#34 Jada Watts: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Port Gellhorn, a house in the west of town, the card on the bedside table (IGN: the end table next to the bed; Push Square: next to the bed, to the right of the entrance), the house alarmed so you grab it and leave before the police arrive (the VI Field Guide and PowerPyx): the four agree on the house. IGN says Pennwort St and Push Square Bastion St; the street is not settled. gta.wiki's Bronze pin (Port Gellhorn) has no text. This is the Bronze card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 34: PowerPyx prints it as Card 34 and the VI Field Guide as 34, Push Square as #34; IGN's name and colour match. Gate: Gone Fishing, the set's own: no source ties the card to a mission, gta.wiki unlocks the set then, and the earlier card sets' Kelly rows use it even though the VI Field Guide files Kelly County under Chapter 2. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/jack-of-hearts/
+            title: "VI Field Guide: Jack of Hearts Dancers cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-jack-of-hearts-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Jack of Hearts Dancers card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Jack_of_Hearts_Dancers_Card_Locations
+            title: "IGN: all Jack of Hearts Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://www.pushsquare.com/guides/gta-6-jack-of-hearts-dancers-card-locations
+            title: "Push Square: Jack of Hearts Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-jack-of-hearts-36
+        area: port-gellhorn
+        section: "Jack of Hearts Dancers"
+        location: "#36 Jada Watts: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Gellhorn, the big radio tower south of the Starlet Motel (IGN: next to CR 62 in eastern Gellhorn), the card in a corner at the very top, climbing every ladder: the VI Field Guide, PowerPyx and IGN agree. The VI Field Guide adds that two Kelly cards stand by the Starlet Motel (2 and 36) to do while you live there in Chapter 2; it marks none missable. gta.wiki's Gold pin (Leonida) has no text. Gellhorn is Port Gellhorn's alias, so the row sits on Port Gellhorn. The Starlet Motel is gated later than this row (What's in the Bag), so a line must not name it. This is the Gold card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 36: PowerPyx prints it as Card 36 and the VI Field Guide as 36; IGN's name and colour match. Gate: Gone Fishing, the set's own: no source ties the card to a mission, gta.wiki unlocks the set then, and the earlier card sets' Kelly rows use it even though the VI Field Guide files Kelly County under Chapter 2. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/jack-of-hearts/
+            title: "VI Field Guide: Jack of Hearts Dancers cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-jack-of-hearts-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Jack of Hearts Dancers card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Jack_of_Hearts_Dancers_Card_Locations
+            title: "IGN: all Jack of Hearts Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-jack-of-hearts-14
+        area: kelly-county
+        section: "Jack of Hearts Dancers"
+        location: "#14 Malena: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Buckskin Swamp, the radio tower on the east side of the swamp, the card at the top of a spiral staircase: the VI Field Guide and PowerPyx agree. gta.wiki's Purple pin (Leonida) has no text. CONFLICT (place; area only, the gate is the same; owner precedent Narcos 5, no ruling needed): IGN puts it in front of a door at the top of the spiral staircase up the building under the cell tower next to Hickory Rd in southeastern Emerald Springs, on the Emerald Springs area; the row follows the VI Field Guide and PowerPyx, so it sits on Kelly County (Buckskin Swamp has no area of its own). This is the Purple card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 14: PowerPyx prints it as Card 14 and the VI Field Guide as 14; IGN's name and colour match. Gate: Gone Fishing, the set's own: no source ties the card to a mission, gta.wiki unlocks the set then, and the earlier card sets' Kelly rows use it even though the VI Field Guide files Kelly County under Chapter 2. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/jack-of-hearts/
+            title: "VI Field Guide: Jack of Hearts Dancers cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-jack-of-hearts-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Jack of Hearts Dancers card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Jack_of_Hearts_Dancers_Card_Locations
+            title: "IGN: all Jack of Hearts Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-jack-of-hearts-22
+        area: kelly-county
+        section: "Jack of Hearts Dancers"
+        location: "#22 MonaLi$a: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "South Kelly County, the roadside public toilets, inside the men's room, the card on top of the toilet: the VI Field Guide and PowerPyx agree; IGN has the male bathroom on the side of the trails through southern South Kelly County. gta.wiki's Bronze pin (Leonida) has no text. South Kelly County is not an area, so the row sits on Kelly County. This is the Bronze card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 22: PowerPyx prints it as Card 22 and the VI Field Guide as 22; IGN's name and colour match. Gate: Gone Fishing, the set's own: no source ties the card to a mission, gta.wiki unlocks the set then, and the earlier card sets' Kelly rows use it even though the VI Field Guide files Kelly County under Chapter 2. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/jack-of-hearts/
+            title: "VI Field Guide: Jack of Hearts Dancers cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-jack-of-hearts-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Jack of Hearts Dancers card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Jack_of_Hearts_Dancers_Card_Locations
+            title: "IGN: all Jack of Hearts Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-jack-of-hearts-26
+        area: kelly-county
+        section: "Jack of Hearts Dancers"
+        location: "#26 Lexi Campbell: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Buckskin Swamp, the abandoned Cougar's Cave Adult Store (IGN: on Cargo Rd), the card on the desk in the office behind the counter (IGN: the corner of the desk in the private room): the VI Field Guide, PowerPyx and IGN agree. gta.wiki's Silver pin sits in Vice City with no text; three tier-A guides outvote it, and it is not relied on. Buckskin Swamp has no area of its own, so the row sits on Kelly County. This is the Silver card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 26: PowerPyx prints it as Card 26 and the VI Field Guide as 26; IGN's name and colour match. Gate: Gone Fishing, the set's own: no source ties the card to a mission, gta.wiki unlocks the set then, and the earlier card sets' Kelly rows use it even though the VI Field Guide files Kelly County under Chapter 2. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/jack-of-hearts/
+            title: "VI Field Guide: Jack of Hearts Dancers cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-jack-of-hearts-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Jack of Hearts Dancers card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Jack_of_Hearts_Dancers_Card_Locations
+            title: "IGN: all Jack of Hearts Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-jack-of-hearts-06
+        area: belville
+        section: "Jack of Hearts Dancers"
+        location: "#06 Kelly: placeholder."
+        visible_after_mission: first-impressions
+        evidence:
+          basis: safe-bound
+          note: "Belville, the Xero gas station on Caledonia Blvd in the south, the card on the ground in the staff bathroom at the back, next to the toilet: the VI Field Guide (force the staff door), PowerPyx (break open the staff door) and IGN (the employee bathroom, no break-in mentioned). gta.wiki's Pink pin (Leonida) has no text. Belville is an area, so the row sits on it. This is the Pink card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 6: PowerPyx prints it as Card 6 and the VI Field Guide as 6; IGN's name and colour match. Gate: First Impressions, a safe bound: breaking in is the way in (VI Field Guide, PowerPyx; two tier-A guides, IGN silent), the Snap Gun, a lockpicking tool, comes from Yasmani's Jewelry Jobs (gta.wiki), a strand that opens after First Impressions in our data, and no source names the tool for this door, so First Impressions is the latest plausible reading even though the VI Field Guide files Leonard County under Chapter 3 (safe bound, as Flamingos 9, Corkers 10 and 16 and Narcos 12). (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/jack-of-hearts/
+            title: "VI Field Guide: Jack of Hearts Dancers cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-jack-of-hearts-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Jack of Hearts Dancers card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Jack_of_Hearts_Dancers_Card_Locations
+            title: "IGN: all Jack of Hearts Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-jack-of-hearts-13
+        area: belville
+        section: "Jack of Hearts Dancers"
+        location: "#13 Malena: placeholder."
+        visible_after_mission: first-impressions
+        evidence:
+          basis: safe-bound
+          note: "Belville, a yellow house with mannequins on the corner of Prosperity St and Grace Ave in the west, the card on a desk in the bedroom (IGN: a workbench, under a mannequin's hand; Push Square: the workshop on the north side, under a prosthetic hand): the VI Field Guide, PowerPyx, IGN and Push Square agree on the house. gta.wiki's Deep Red pin (Leonida) has no text. Belville is an area, so the row sits on it. CONFLICT (break-in; owner precedent Wrath 19, no ruling needed unless the lead reads PowerPyx's backdoor as a walk-in): the VI Field Guide says to break into the house and Push Square to break in through the back from the garden, so a tier-A claim plus corroboration sets the break-in; PowerPyx says to access the house via the backdoor (no break-in word) and IGN is silent. This is the Red card (VI Field Guide, PowerPyx, Push Square; Deep Red in IGN, gta.wiki). Number 13: PowerPyx prints it as Card 13 and the VI Field Guide as 13, Push Square as #13; IGN's name and colour match. Gate: First Impressions, a safe bound (owner precedent Wrath 19: a tier-A break-in claim plus corroboration meets the bar): the VI Field Guide says to break in and Push Square corroborates, the Snap Gun, a lockpicking tool, comes from Yasmani's Jewelry Jobs (gta.wiki), a strand that opens after First Impressions in our data, and no source names the tool for this door, so First Impressions is the latest plausible reading even though the VI Field Guide files Leonard County under Chapter 3 (safe bound, as Flamingos 9 and Corkers 10 and 16). (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/jack-of-hearts/
+            title: "VI Field Guide: Jack of Hearts Dancers cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-jack-of-hearts-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Jack of Hearts Dancers card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Jack_of_Hearts_Dancers_Card_Locations
+            title: "IGN: all Jack of Hearts Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://www.pushsquare.com/guides/gta-6-jack-of-hearts-dancers-card-locations
+            title: "Push Square: Jack of Hearts Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-jack-of-hearts-21
+        area: leonard-county
+        section: "Jack of Hearts Dancers"
+        location: "#21 Zaria RI RI Luckett: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Little Hardin Island, the beach at the southwest tip, reached by boat or seaplane (the VI Field Guide and PowerPyx); IGN has the card embedded in the sand next to a lone chair on the coast of the small peninsula off the bottom of the island. The three agree. gta.wiki's Gold pin (Leonida) has no text. The island has no area of its own, so the row sits on Leonard County. This is the Gold card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 21: PowerPyx prints it as Card 21 and the VI Field Guide as 21; IGN's name and colour match. Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Leonard County under Chapter 3, but no source ties the card to a mission, and the earlier card sets' Leonard rows use this gate. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/jack-of-hearts/
+            title: "VI Field Guide: Jack of Hearts Dancers cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-jack-of-hearts-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Jack of Hearts Dancers card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Jack_of_Hearts_Dancers_Card_Locations
+            title: "IGN: all Jack of Hearts Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-jack-of-hearts-25
+        area: leonard-county
+        section: "Jack of Hearts Dancers"
+        location: "#25 Lexi Campbell: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "North Leonard County, a bunker at the edge of the county near a treehouse, the card on a mattress inside (the VI Field Guide and PowerPyx); IGN has an underground bunker in the woods on the border of North Leonard County and Mount Kalaga National Park, on a dirty mattress in the corner. The three agree on the bunker; Mount Kalaga is IGN's border word only (the gate is the same). gta.wiki's Bronze pin (Leonida) has no text. North Leonard County is not an area, so the row sits on Leonard County. This is the Bronze card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 25: PowerPyx prints it as Card 25 and the VI Field Guide as 25; IGN's name and colour match. Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Leonard County under Chapter 3, but no source ties the card to a mission, and the earlier card sets' Leonard rows use this gate. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/jack-of-hearts/
+            title: "VI Field Guide: Jack of Hearts Dancers cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-jack-of-hearts-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Jack of Hearts Dancers card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Jack_of_Hearts_Dancers_Card_Locations
+            title: "IGN: all Jack of Hearts Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-jack-of-hearts-28
+        area: leonard-county
+        section: "Jack of Hearts Dancers"
+        location: "#28 Vanessa: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "North Leonard County, an outhouse, the card on a shelf (the VI Field Guide and PowerPyx); IGN has the outhouse shed on the corner of a farm lot in the north of the county, on top of a shelf on the wall. The three agree. gta.wiki's Bronze pin (Leonida) has no text. North Leonard County is not an area, so the row sits on Leonard County. This is the Bronze card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 28: PowerPyx prints it as Card 28 and the VI Field Guide as 28; IGN's name and colour match. Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Leonard County under Chapter 3, but no source ties the card to a mission, and the earlier card sets' Leonard rows use this gate. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/jack-of-hearts/
+            title: "VI Field Guide: Jack of Hearts Dancers cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-jack-of-hearts-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Jack of Hearts Dancers card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Jack_of_Hearts_Dancers_Card_Locations
+            title: "IGN: all Jack of Hearts Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-jack-of-hearts-12
+        area: lummox-county
+        section: "Jack of Hearts Dancers"
+        location: "#12 Brianna Blue: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Moreau, Outlaw's Hut north of the town: get in through the basement and climb the ladder up into the hut (the VI Field Guide and PowerPyx). IGN gives a destroyed cabin off Rockledge Rd in northern Moreau with the card in a magazine under a chair in the corner, which may be the same building; it says nothing of a basement or ladder, and the two guides name no object. Same area and gate either way. gta.wiki's Pink pin (Leonida) has no text. Moreau has no area of its own, so the row sits on Lummox County. This is the Pink card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 12: PowerPyx prints it as Card 12 and the VI Field Guide as 12; IGN's name and colour match. Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Lummox County under Chapter 2, but no source ties the card to a mission, and the earlier card sets' Lummox rows use this gate. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/jack-of-hearts/
+            title: "VI Field Guide: Jack of Hearts Dancers cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-jack-of-hearts-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Jack of Hearts Dancers card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Jack_of_Hearts_Dancers_Card_Locations
+            title: "IGN: all Jack of Hearts Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-jack-of-hearts-23
+        area: lummox-county
+        section: "Jack of Hearts Dancers"
+        location: "#23 MonaLi$a: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "The Featherstone Islands, a wrecked (IGN: beached and rusted) cargo ship off the coast, the card on top, at the control room (the VI Field Guide and PowerPyx) or on the very top level next to a backpack on the northern coast of the southeastern island (IGN): the three agree. The VI Field Guide lists it among the three water spots needing a boat or seaplane. gta.wiki's Silver pin (Leonida) has no text. The islands have no area of their own, so the row sits on Lummox County. This is the Silver card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 23: PowerPyx prints it as Card 23 and the VI Field Guide as 23; IGN's name and colour match. Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Lummox County under Chapter 2, but no source ties the card to a mission, and the earlier card sets' Lummox rows use this gate. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/jack-of-hearts/
+            title: "VI Field Guide: Jack of Hearts Dancers cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-jack-of-hearts-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Jack of Hearts Dancers card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Jack_of_Hearts_Dancers_Card_Locations
+            title: "IGN: all Jack of Hearts Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-jack-of-hearts-31
+        area: lummox-county
+        section: "Jack of Hearts Dancers"
+        location: "#31 Pricilla Pace: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Dawson Dam, the back (PowerPyx: rear) porch of a house north of the dam: the VI Field Guide and PowerPyx agree. IGN has the edge of the porch railing of a worn down pink house off Sassafrass Rd; the porch is the same, the place differs (below). gta.wiki's Bronze pin (Leonida) has no text. Dawson Dam has no area of its own, so the row sits on Lummox County. CONFLICT (place; area only, the gate is the same; owner precedent Narcos 5, no ruling needed): IGN files the house under northeastern Mount Kalaga National Park, on the Mount Kalaga area; the row follows the VI Field Guide and PowerPyx. This is the Bronze card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 31: PowerPyx prints it as Card 31 and the VI Field Guide as 31; IGN's name and colour match. Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Lummox County under Chapter 2, but no source ties the card to a mission, and the earlier card sets' Lummox rows use this gate. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/jack-of-hearts/
+            title: "VI Field Guide: Jack of Hearts Dancers cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-jack-of-hearts-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Jack of Hearts Dancers card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Jack_of_Hearts_Dancers_Card_Locations
+            title: "IGN: all Jack of Hearts Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-jack-of-hearts-15
+        area: mount-kalaga
+        section: "Jack of Hearts Dancers"
+        location: "#15 Malena: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Mount Kalaga National Park, the lookout (fire watch) tower north of Rusty Willis Jr. Hunting Supplies on Forest Mill Rd, the card inside at the top just left of the door (a ledge on the wall in IGN, the window ledge in PowerPyx): the VI Field Guide, IGN and Push Square agree on the park, and the VI Field Guide and Push Square on the shop, road and door. gta.wiki's Pink pin (Leonida) has no text. The VI Field Guide adds that it may be another colour of the Belville card; that is not relied on. CONFLICT (place; outvoted 3 to 1, the gate is the same): PowerPyx files the tower under Dawson Dam; the row follows the VI Field Guide, IGN and Push Square. This is the Pink card (VI Field Guide, PowerPyx, IGN, Push Square, gta.wiki). Number 15: PowerPyx prints it as Card 15 and the VI Field Guide as 15, Push Square as #15; IGN's name and colour match. Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Lummox County under Chapter 2, but no source ties the card to a mission, and the earlier card sets' Lummox rows use this gate. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/jack-of-hearts/
+            title: "VI Field Guide: Jack of Hearts Dancers cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-jack-of-hearts-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Jack of Hearts Dancers card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Jack_of_Hearts_Dancers_Card_Locations
+            title: "IGN: all Jack of Hearts Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://www.pushsquare.com/guides/gta-6-jack-of-hearts-dancers-card-locations
+            title: "Push Square: Jack of Hearts Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
   - id: waink-locations
     name: WAiNK locations
     group: collections
