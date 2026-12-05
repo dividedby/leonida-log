@@ -41,7 +41,7 @@ sets:
     visible_after_mission: gone-fishing
     evidence:
       basis: two-sources
-      note: 'The game counts sets (18 sets, 480 cards; 15 sets are the game''s 100% and any 3 earn Don''t Touch My Deck; gta.wiki, VI Field Guide, KeenGamer), so the spots are grouped by set and the set counts in sections (owner ruling 2026-12-03, option A, by set): each card''s section is its set''s name, rows within a set run along the map by place, and people browse by place on the Map''s area sheets. Sets land whole, one or two per PR, because a sections-counted set is complete once all 18 sections exist; until then the set keeps its hand counter, and a data test holds each listed section to exactly its set''s card count. Listed so far: Vice City Flamingos (24), Vice City Narcos (24), Vice City Manatees (24), Vice City Club De Futbol (30), Liberty City Swingers (24), Liberty City Penetrators (24), Liberty City Wrath (24), Los Santos Corkers (24), Los Santos Panic (24), Los Santos Pounders (24), Backyard Wrestling (12), America''s Next Top Hooker (24), Delights Dancers (18) and Jack of Hearts Dancers (36). Spot ids are cards-<stem>-NN with NN the card''s in-game number (Progress, Collections, Collectible Cards; VI Field Guide and PowerPyx agree); the stems still to come are nine1nine, ratface, right-wing and ed-comics. A card with two copies counts once, so its row names the permanent copy. gta.wiki says the sets unlock after Gone Fishing; VI Field Guide says from Chapter 1 with no mission named. "From the start" is read as the first free-roam mission. Sold cards stay counted. None of the Starlet Motel''s three Chapter 2 cards is missable: Vicki (Delights 1) has a later copy on a Southside rooftop (IGN, Push Square; owner ruling 2026-12-04, reversing the 2026-12-03 reading that the motel copy was her only one, as the VI Field Guide and PowerPyx say), and Victor Maravilla (Corkers 2) and Bryson Powers (Narcos 1) are second copies with permanent ones elsewhere (VI Field Guide, PowerPyx, gta.wiki).'
+      note: 'The game counts sets (18 sets, 480 cards; 15 sets are the game''s 100% and any 3 earn Don''t Touch My Deck; gta.wiki, VI Field Guide, KeenGamer), so the spots are grouped by set and the set counts in sections (owner ruling 2026-12-03, option A, by set): each card''s section is its set''s name, rows within a set run along the map by place, and people browse by place on the Map''s area sheets. Sets land whole, one or two per PR, because a sections-counted set is complete once all 18 sections exist; until then the set keeps its hand counter, and a data test holds each listed section to exactly its set''s card count. Listed so far: Vice City Flamingos (24), Vice City Narcos (24), Vice City Manatees (24), Vice City Club De Futbol (30), Liberty City Swingers (24), Liberty City Penetrators (24), Liberty City Wrath (24), Los Santos Corkers (24), Los Santos Panic (24), Los Santos Pounders (24), Backyard Wrestling (12), America''s Next Top Hooker (24), Delights Dancers (18), Jack of Hearts Dancers (36) and Nine1Nine Dancers (36). Spot ids are cards-<stem>-NN with NN the card''s in-game number (Progress, Collections, Collectible Cards; VI Field Guide and PowerPyx agree); the stems still to come are ratface, right-wing and ed-comics. A card with two copies counts once, so its row names the permanent copy. gta.wiki says the sets unlock after Gone Fishing; VI Field Guide says from Chapter 1 with no mission named. "From the start" is read as the first free-roam mission. Sold cards stay counted. None of the Starlet Motel''s three Chapter 2 cards is missable: Vicki (Delights 1) has a later copy on a Southside rooftop (IGN, Push Square; owner ruling 2026-12-04, reversing the 2026-12-03 reading that the motel copy was her only one, as the VI Field Guide and PowerPyx say), and Victor Maravilla (Corkers 2) and Bryson Powers (Narcos 1) are second copies with permanent ones elsewhere (VI Field Guide, PowerPyx, gta.wiki).'
     sources:
       - url: https://gta.wiki/w/Collectible_Card_Sets
         title: "gta.wiki: Collectible Card Sets"
@@ -6859,6 +6859,783 @@ sets:
             accessed: 2026-12-05
           - url: https://www.pushsquare.com/guides/gta-6-jack-of-hearts-dancers-card-locations
             title: "Push Square: Jack of Hearts Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-nine1nine-01
+        area: key-lento
+        section: "Nine1Nine Dancers"
+        location: "#01 Aimie (Pink): inside northern Key Lento's Rusty Anchor bar. Men's room: the card sits atop the toilet."
+        visible_after_mission: swamped
+        evidence:
+          basis: safe-bound
+          note: "Key Lento, inside The Rusty Anchor bar, the card on the toilet in the men's room: the VI Field Guide, PowerPyx and IGN agree (IGN: northern Key Lento) and Push Square matches on the toilet but calls the bar The Rusty Bucket, with a Captain's Log Room. gta.wiki's pin (labelled Amie (Pink), Key Lento) has no text. Name difference (detail, not place or gate): Push Square alone says Rusty Bucket; the row follows the three tier-A guides. This is the Pink card (VI Field Guide, PowerPyx, IGN, gta.wiki). gta.wiki spells the name Amie. Number 1: PowerPyx prints it as Card 1 and the VI Field Guide as 1, Push Square as #1; IGN's name and colour match. Gate: Swamped, a safe bound (owner precedent Wrath 11: a card inside a later-gated POI takes that POI's gate): the card is inside The Rusty Anchor, a POI gated Swamped (the optional mission Ring the Bell, open from Swamped, sends the player there); no source ties the card to a mission or shows the bar open earlier, so Swamped is the latest plausible reading even though the VI Field Guide opens Mariana County in Chapter 1. If the owner prefers the set's Gone Fishing, the line must not name the bar (as Delights 4's Badger R&D Tower). Line (owner ruling 5, 2026-12-05): leaves out Push Square's Captain's Log Room and toilet stall: Push Square alone names that room and calls the bar The Rusty Bucket (recorded above), so the line follows the three tier-A guides' men's room and doesn't equate the two rooms; it also leaves out PowerPyx's and IGN's bathroom and on top of (men's room and atop carry them). Inside is the three guides'; the bar and northern are IGN's; the men's room is the VI Field Guide's. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/nine1nine-dancers/
+            title: "VI Field Guide: Nine1Nine Dancers cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-nine1nine-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Nine1Nine Dancers card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Nine1Nine_Dancers_Card_Locations
+            title: "IGN: all Nine1Nine Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://www.pushsquare.com/guides/gta-6-nine1nine-dancers-card-locations
+            title: "Push Square: Nine1Nine Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-nine1nine-17
+        area: key-lento
+        section: "Nine1Nine Dancers"
+        location: "#17 Georgia (Purple): central Key Lento's Steven Strachan Construction, Sunbelt Hwy. Back door; storage room's back, by a green container."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Key Lento, Steven Strachan Construction on the Sunbelt Hwy, in through the back door, the card at the back of the room: the VI Field Guide and Push Square (next to a green container), PowerPyx (in the rear, on a shelf, naming it Steven Construction and the card Georgina) and IGN (a stack of boxes in the storage room behind the building, central Key Lento) agree on the building. gta.wiki's pin (labelled Georgia (Purple), Key Lento) has no text; another pin's text puts a yellow box in the same building. Key Lento is an area, so the row sits on it. Detail difference (place and gate unchanged): green container (VI Field Guide, Push Square), shelf (PowerPyx), stack of boxes (IGN); the row follows the container. This is the Purple card (VI Field Guide, PowerPyx, IGN, gta.wiki). PowerPyx prints the name Georgina. Number 17: PowerPyx prints it as Card 17 and the VI Field Guide as 17, Push Square as #17; IGN's name and colour match. Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1); no source ties the card to a mission. Line (owner ruling 5, 2026-12-05): leaves out PowerPyx's shelf and IGN's stack of boxes (the VI Field Guide and Push Square say by a green container; the line follows them and the note records the rest), IGN's behind the building and the VI Field Guide's and Push Square's in (go in the back door: back door carries it): with behind the building the line runs past 20 words. Central Key Lento is IGN's; Steven Strachan Construction on Sunbelt Hwy is the VI Field Guide's and Push Square's; the back door is the VI Field Guide's and Push Square's; the storage room is IGN's; the back of the room is the VI Field Guide's and Push Square's. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/nine1nine-dancers/
+            title: "VI Field Guide: Nine1Nine Dancers cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-nine1nine-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Nine1Nine Dancers card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Nine1Nine_Dancers_Card_Locations
+            title: "IGN: all Nine1Nine Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://www.pushsquare.com/guides/gta-6-nine1nine-dancers-card-locations
+            title: "Push Square: Nine1Nine Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-nine1nine-20
+        area: leonida-keys
+        section: "Nine1Nine Dancers"
+        location: "#20 Jesenia (Silver): Permit Keys, just north: jet ski to a boat party's sandbar. Card on the pink umbrella's table."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Out on the water just north of the Permit Keys, at a group of boats having a party, the card on a table under a pink umbrella, reached by jet ski: the VI Field Guide and Push Square agree, IGN (a table under an umbrella on a sandbar surrounded by boats off the northern coast of the Permit Keys) and PowerPyx (a low tide bar north of some islands, a pink table) match on the place. gta.wiki's pin (labelled Jesenia (Silver), Leonida) has no text. The Permit Keys are not an area; Leonida Keys, the Keys region, is the finest slug, so the row sits on it. Detail difference (place and gate unchanged): the pink umbrella (VI Field Guide, Push Square) against a pink table (PowerPyx); the row follows the umbrella. This is the Silver card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 20: PowerPyx prints it as Card 20 and the VI Field Guide as 20, Push Square as #20; IGN's name and colour match. Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1); no source ties the card to a mission. Line (owner ruling 5, 2026-12-05): leaves out under (the VI Field Guide's table under the pink umbrella: the umbrella's table carries it), IGN's off the northern coast and surrounded by boats, PowerPyx's low tide bar and pink table (the line follows the VI Field Guide's and Push Square's pink umbrella), Push Square's people and the VI Field Guide's out on the water (the jet ski carries it). Just north of Permit Keys is the VI Field Guide's; the jet ski is the VI Field Guide's and Push Square's; the boat party is the VI Field Guide's and Push Square's; the sandbar is IGN's. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/nine1nine-dancers/
+            title: "VI Field Guide: Nine1Nine Dancers cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-nine1nine-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Nine1Nine Dancers card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Nine1Nine_Dancers_Card_Locations
+            title: "IGN: all Nine1Nine Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://www.pushsquare.com/guides/gta-6-nine1nine-dancers-card-locations
+            title: "Push Square: Nine1Nine Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-nine1nine-02
+        area: capri
+        section: "Nine1Nine Dancers"
+        location: "#02 Aimie (Purple): Vela Rota Dr, northwest Capri. Colorful painted house: climb its wall's low part; back balcony's outdoor bed."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Capri, the balcony at the back of a colourful painted house, reached by climbing the low part of the wall: the VI Field Guide and PowerPyx agree, and IGN puts it on an outdoor bed on the balcony of a colourful house on Vela Rota Dr in northwestern Capri. gta.wiki's pin (labelled Amie (Purple), Capri) has no text. Capri is an area, so the row sits on it. This is the Purple card (VI Field Guide, PowerPyx, IGN, gta.wiki). gta.wiki spells the name Amie. Number 2: PowerPyx prints it as Card 2 and the VI Field Guide as 2; IGN's name and colour match. Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1); no source ties the card to a mission. Line (owner ruling 5, 2026-12-05): leaves out the VI Field Guide's brightly (brightly painted) and IGN's on top of (on top of an outdoor bed): with either the line runs past 20 words. Vela Rota Dr and northwest are IGN's; colorful is PowerPyx's and IGN's and painted the VI Field Guide's and PowerPyx's; the wall's low part is the VI Field Guide's (PowerPyx's lower section); the back balcony is the three guides'; the outdoor bed is IGN's. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/nine1nine-dancers/
+            title: "VI Field Guide: Nine1Nine Dancers cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-nine1nine-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Nine1Nine Dancers card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Nine1Nine_Dancers_Card_Locations
+            title: "IGN: all Nine1Nine Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-nine1nine-23
+        area: capri
+        section: "Nine1Nine Dancers"
+        location: "#23 Clarissa (Silver): Capri's northwest peninsula, the yellow villa. In its garage, on a shelf."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Capri, in the garage of an upmarket house, on a shelf: the VI Field Guide and PowerPyx agree, and IGN puts it next to a magazine on the counter of the garage of a yellow villa on the northwestern peninsula. gta.wiki's pin (labelled Clarissa (Silver), Capri) has no text. Capri is an area, so the row sits on it. Detail difference (place and gate unchanged): shelf (VI Field Guide, PowerPyx) against counter (IGN); the row follows the shelf. This is the Silver card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 23: PowerPyx prints it as Card 23 and the VI Field Guide as 23; IGN's name and colour match. Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1); no source ties the card to a mission. Line (owner ruling 5, 2026-12-05): leaves out the VI Field Guide's upmarket and PowerPyx's fancy (yellow villa is IGN's) and IGN's counter next to a magazine (the VI Field Guide and PowerPyx say a shelf, recorded above). Capri's northwest peninsula and the yellow villa are IGN's; the garage and the shelf are the VI Field Guide's and PowerPyx's. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/nine1nine-dancers/
+            title: "VI Field Guide: Nine1Nine Dancers cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-nine1nine-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Nine1Nine Dancers card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Nine1Nine_Dancers_Card_Locations
+            title: "IGN: all Nine1Nine Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-nine1nine-24
+        area: grassrivers
+        section: "Nine1Nine Dancers"
+        location: "#24 Clarissa (Gold): Big Pine's Leonida Industrial Services. Ladder up the tower; card sits beside a red chair up top."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Big Pine, Grassrivers, at Leonida Industrial Services: climb the long ladder up the big tower; the card is by a red chair at the top: the VI Field Guide and PowerPyx agree, and IGN puts it under a lawn chair on the edge of the upper roof of the Leonida Industrial Services factory in the western section of the Breakwater Quarry in North Mariana County. gta.wiki's pin (labelled Clarissa (Gold), Leonida) has no text. Grassrivers is an area, so the row sits on it. CONFLICT (place; outvoted 2 to 1, the gate is the same, as Jack of Hearts 15): IGN puts the factory in the Breakwater Quarry, not Big Pine; the row follows the VI Field Guide and PowerPyx, so it sits on Grassrivers, not Mariana County. This is the Gold card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 24: PowerPyx prints it as Card 24 and the VI Field Guide as 24; IGN's name and colour match. Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1); no source ties the card to a mission. Line (owner ruling 5, 2026-12-05): leaves out Grassrivers (the VI Field Guide's place label, the row's own area), the VI Field Guide's big and PowerPyx's large (size words for the tower), long (a size word for the ladder), PowerPyx's climb (ladder up carries it) and IGN's place (the Breakwater Quarry factory's upper roof, recorded above): with Grassrivers the line runs past 20 words, and with long or big the line shares 0.6 or more of its content words with PowerPyx's sentence. Big Pine, Leonida Industrial Services, the tower, the ladder and the red chair at the top are the VI Field Guide's and PowerPyx's, beside for by and near. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/nine1nine-dancers/
+            title: "VI Field Guide: Nine1Nine Dancers cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-nine1nine-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Nine1Nine Dancers card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Nine1Nine_Dancers_Card_Locations
+            title: "IGN: all Nine1Nine Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-nine1nine-16
+        area: la-perle
+        section: "Nine1Nine Dancers"
+        location: "#16 Georgia (Pink): NW 11th St, Zenon's Pawn Shop across the street. Run-down house's middle: mattress, inside its sleeping bag."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "La Perle, a run-down house across the street from Zenon's Pawn Shop, the card on a mattress: the VI Field Guide and PowerPyx agree, and IGN puts it in a sleeping bag on a mattress in the middle of a rundown house at NW 11th St and NW 11th Pl in southern La Perle. gta.wiki's pin (labelled Georgia (Pink), Vice City) has no text. PowerPyx files it under Vice-Dale County; the gate is the same. La Perle is an area, so the row sits on it. This is the Pink card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 16: PowerPyx prints it as Card 16 and the VI Field Guide as 16; IGN's name and colour match. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start; no source ties the card to a mission. Line (owner ruling 5, 2026-12-05): leaves out the district (IGN's southern La Perle; the row's own area), IGN's NW 11th Pl (corner of NW 11th St and NW 11th Pl) and tucked: with the district or NW 11th Pl the line runs past 20 words. NW 11th St, the middle of the house, the mattress and the sleeping bag are IGN's; Zenon's Pawn Shop across the street is the VI Field Guide's (PowerPyx's across from); run-down is the VI Field Guide's and IGN's. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/nine1nine-dancers/
+            title: "VI Field Guide: Nine1Nine Dancers cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-nine1nine-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Nine1Nine Dancers card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Nine1Nine_Dancers_Card_Locations
+            title: "IGN: all Nine1Nine Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-nine1nine-31
+        area: salton
+        section: "Nine1Nine Dancers"
+        location: "#31 Louise (Bronze): Salton's Westbrook Dr. Derelict building over a courtyard: stairs, a ladder; card on the top roof's edge."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Salton, on the roof of a derelict building, reached by stairs and then a ladder: the VI Field Guide and PowerPyx agree, and IGN puts it on the edge of the top roof of an abandoned building over a courtyard on Westbrook Dr in eastern Salton. gta.wiki's pin (labelled Louise (Bronze), Vice City) has no text. PowerPyx files it under Vice-Dale County; the gate is the same. Salton is an area, so the row sits on it. This is the Bronze card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 31: PowerPyx prints it as Card 31 and the VI Field Guide as 31; IGN's name and colour match. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start; no source ties the card to a mission. Line (owner ruling 5, 2026-12-05): leaves out the district qualifier (IGN's eastern Salton) and IGN's abandoned (derelict is the VI Field Guide's and PowerPyx's): with eastern the line shares 0.6 or more of its content words with IGN's sentence (0.62). Westbrook Dr, the courtyard and the top roof's edge are IGN's; the stairs and the ladder are the VI Field Guide's and PowerPyx's. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/nine1nine-dancers/
+            title: "VI Field Guide: Nine1Nine Dancers cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-nine1nine-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Nine1Nine Dancers card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Nine1Nine_Dancers_Card_Locations
+            title: "IGN: all Nine1Nine Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-nine1nine-13
+        area: rockridge
+        section: "Nine1Nine Dancers"
+        location: "#13 Lenora (Pink): northeast Rockridge, Rialto Cswy. Three-storey block, top floor apartment 21: on a table by a moving box."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Rockridge, a top-floor apartment (apartment 21 in IGN) of a three-storey apartment block, the card on a table: the VI Field Guide, PowerPyx and IGN agree (IGN: next to a moving box and writing on the wall, the colourful complex on Rialto Cswy in northeastern Rockridge). gta.wiki's pin (labelled Lenora (Pink), Vice City) has no text. PowerPyx files it under Vice-Dale County; the gate is the same. Rockridge is an area, so the row sits on it. This is the Pink card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 13: PowerPyx prints it as Card 13 and the VI Field Guide as 13; IGN's name and colour match. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start; no source ties the card to a mission. Line (owner ruling 5, 2026-12-05): leaves out IGN's color (color apartment complex) and writing on the wall: with either the line shares 0.6 or more of its content words with IGN's sentence, and with both it runs past 20 words. Northeast Rockridge, Rialto Cswy, apartment 21 and the moving box are IGN's; three-storey block is the VI Field Guide's (PowerPyx's 3-storey apartment building; apartment 21 carries apartment); on the table is the three guides'; the top floor and the table are the three guides'. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/nine1nine-dancers/
+            title: "VI Field Guide: Nine1Nine Dancers cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-nine1nine-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Nine1Nine Dancers card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Nine1Nine_Dancers_Card_Locations
+            title: "IGN: all Nine1Nine Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-nine1nine-22
+        area: little-cuba
+        section: "Nine1Nine Dancers"
+        location: "#22 Clarissa (Bronze): NW 3rd Ave's oddly shaped yellow apartment block. Lift up to the roof; by two lawn chairs."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Little Cuba, on the roof of an oddly shaped apartment block by the sun loungers, the lift or elevator going all the way up: the VI Field Guide and PowerPyx agree, and IGN puts it next to two lawn chairs on the roof of the yellow apartment building on NW 3rd Ave in southern Little Cuba. gta.wiki's pin (labelled Clarissa (Bronze), Vice City) has no text. PowerPyx files it under Vice-Dale County; the gate is the same. Little Cuba is an area, so the row sits on it. This is the Bronze card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 22: PowerPyx prints it as Card 22 and the VI Field Guide as 22; IGN's name and colour match. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start; no source ties the card to a mission. Line (owner ruling 5, 2026-12-05): leaves out the district (IGN's southern Little Cuba; the row's own area), the VI Field Guide's all the way up and its sun loungers (PowerPyx's lounge chairs; the line names IGN's two lawn chairs): with the district the line runs past 20 words. NW 3rd Ave, yellow, the roof and the two lawn chairs are IGN's; oddly shaped and the apartment block are the VI Field Guide's; the lift is the VI Field Guide's (PowerPyx's elevator). (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/nine1nine-dancers/
+            title: "VI Field Guide: Nine1Nine Dancers cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-nine1nine-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Nine1Nine Dancers card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Nine1Nine_Dancers_Card_Locations
+            title: "IGN: all Nine1Nine Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-nine1nine-14
+        area: vice-city
+        section: "Nine1Nine Dancers"
+        location: "#14 Lenora (Purple): northern Tequesta, SW 4th Ave's Food & Pharmacy. Up the car park entrance stairs; top railing."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Tequesta, up the stairs beside the car park entrance of the Food & Pharmacy: the VI Field Guide and PowerPyx agree, and IGN puts it on the railing at the top of the stairs to the side door behind the Basix Food & Pharmacy building on SW 4th Ave in northern Tequesta. gta.wiki's pin (labelled Lenora (Purple), Vice City) has no text. PowerPyx files it under Vice-Dale County; the gate is the same. Tequesta is not an area, so the row sits on Vice City. This is the Purple card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 14: PowerPyx prints it as Card 14 and the VI Field Guide as 14; IGN's name and colour match. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start; no source ties the card to a mission. Line (owner ruling 5, 2026-12-05): leaves out IGN's Basix (Basix Food & Pharmacy), its side door behind the building and on the railing as a relation (top railing carries it), and the VI Field Guide's beside (car park entrance stairs carries it): with Basix or the side door behind the building the line shares 0.6 or more of its content words with IGN's sentence. Northern Tequesta and SW 4th Ave are IGN's; Food & Pharmacy is the VI Field Guide's and PowerPyx's; the car park entrance stairs are the VI Field Guide's (PowerPyx's parking entrance); the top railing is IGN's. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/nine1nine-dancers/
+            title: "VI Field Guide: Nine1Nine Dancers cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-nine1nine-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Nine1Nine Dancers card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Nine1Nine_Dancers_Card_Locations
+            title: "IGN: all Nine1Nine Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-nine1nine-15
+        area: vice-city
+        section: "Nine1Nine Dancers"
+        location: "#15 Lenora (Red): Tequesta Retreat by Bayside Dr. Saint Malo I's yellow couch, out front: card sits on top."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Tequesta Retreat, on a yellow couch at the Saint Malo I Condominiums: the VI Field Guide (outside), PowerPyx (in front of) and IGN (at the base, near Bayside Dr) agree. gta.wiki's pin (labelled Lenora (Deep Red), Vice City) has no text. PowerPyx files it under Vice-Dale County; the gate is the same. Tequesta Retreat is not an area, so the row sits on Vice City. This is the Red card (VI Field Guide, PowerPyx; Deep Red in IGN, gta.wiki). Number 15: PowerPyx prints it as Card 15 and the VI Field Guide as 15; IGN's name and colour match. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start; no source ties the card to a mission. Line (owner ruling 5, 2026-12-05): leaves out Condominiums (part of the 4-word name Saint Malo I Condominiums) and IGN's near (by Bayside Dr). Out front stands for the VI Field Guide's outside, PowerPyx's in front of and IGN's at the base of; on top of the yellow couch is IGN's; Tequesta Retreat and Bayside Dr are IGN's, Tequesta Retreat also the VI Field Guide's and PowerPyx's. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/nine1nine-dancers/
+            title: "VI Field Guide: Nine1Nine Dancers cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-nine1nine-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Nine1Nine Dancers card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Nine1Nine_Dancers_Card_Locations
+            title: "IGN: all Nine1Nine Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-nine1nine-25
+        area: vice-city
+        section: "Nine1Nine Dancers"
+        location: "#25 Meghan (Bronze): Vice City Pawn, upstairs. Alarmed side storage room: the card sits on the shelving unit's second shelf."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Crosstown, upstairs in Vice City Pawn, on a shelf in the alarmed storage room: the VI Field Guide and PowerPyx agree, and IGN puts it on the second shelf of a shelving unit in the upper storage room at the side of the shop, off NE 3rd Ave. gta.wiki's pin (labelled Meghan (Bronze), Vice City) has no text. PowerPyx files it under Vice-Dale County; the gate is the same. Crosstown is not an area, so the row sits on Vice City. The storage room is alarmed (VI Field Guide, PowerPyx), but no source says to break in or names a tool, so the row has no break-in gate. This is the Bronze card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 25: PowerPyx prints it as Card 25 and the VI Field Guide as 25; IGN's name and colour match. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start; no source ties the card to a mission. Line (owner ruling 5, 2026-12-05): leaves out IGN's off NE 3rd Ave, upper and shop, and the district (Crosstown, which is part of the later-gated main mission Crosstown Traffic): with NE 3rd Ave the line shares 0.6 or more of its content words with IGN's sentence and runs past 20 words. Vice City Pawn is the three guides'; upstairs and alarmed are the VI Field Guide's and PowerPyx's; the side storage room, the shelving unit and the second shelf are IGN's. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/nine1nine-dancers/
+            title: "VI Field Guide: Nine1Nine Dancers cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-nine1nine-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Nine1Nine Dancers card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Nine1Nine_Dancers_Card_Locations
+            title: "IGN: all Nine1Nine Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-nine1nine-30
+        area: vice-city
+        section: "Nine1Nine Dancers"
+        location: "#30 Serena (Gold): Peacock Estates' southernmost gated mansion, Palladia Ln. Beware the security guards; detached garage of mannequins: its counter."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Peacock Estates, in the garage of the southernmost estate: the VI Field Guide and Push Square (the southernmost house, in the south of Peacock Bay, security guards about, the card on the work surface at the back) agree, PowerPyx puts it on a shelf in the garage of a gated mansion, and IGN on the counter at the side of a detached garage full of mannequins on Palladia Ln in the southern part of the estates. gta.wiki's pin (labelled Serena (Gold), Vice City) has no text. PowerPyx files it under Vice-Dale County; the gate is the same. Peacock Estates is not an area, so the row sits on Vice City. The VI Field Guide notes one of Randy's wish-list cars is parked in the garage; that is a car mention, not a mission tie, and Randy's Wish List is an optional mission gated later than this row, so a line must not name it. This is the Gold card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 30: PowerPyx prints it as Card 30 and the VI Field Guide as 30, Push Square as #30; IGN's name and colour match. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start; no source ties the card to a mission. Line (owner ruling 5, 2026-12-05): leaves out the VI Field Guide's car in the garage (one of the cars for Randy's Wish List, an optional mission gated later than this row) and the surface's place (IGN's counter on the side, PowerPyx's shelf, Push Square's work surface at the back: the line names IGN's counter with no side) Push Square's south of Peacock Bay and IGN's on (on the counter; its counter carries it): with on the side, Peacock Bay or on the line runs past 20 words. Peacock Estates and the southernmost mansion are the VI Field Guide's and Push Square's (Push Square's southernmost house); Palladia Ln, detached and the mannequins are IGN's; gated is PowerPyx's; beware the security guards is Push Square's. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/nine1nine-dancers/
+            title: "VI Field Guide: Nine1Nine Dancers cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-nine1nine-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Nine1Nine Dancers card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Nine1Nine_Dancers_Card_Locations
+            title: "IGN: all Nine1Nine Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://www.pushsquare.com/guides/gta-6-nine1nine-dancers-card-locations
+            title: "Push Square: Nine1Nine Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-nine1nine-35
+        area: vice-city
+        section: "Nine1Nine Dancers"
+        location: "#35 Julia (Silver): northern Peacock Bay's Bounty Plaza, SW 5th Ave. Spiral staircase, Employees Only, up to the upper balcony."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Peacock Bay, on the upper balcony of Bounty Plaza Mall, up the spiral staircase marked Employees Only: the VI Field Guide and PowerPyx agree, and IGN puts it on the railing of the overlook on the roof of the Bounty Plaza on SW 5th Ave in northern Peacock Bay. gta.wiki's pin (labelled Julia (Silver), Vice City) has no text. PowerPyx files it under Vice-Dale County; the gate is the same. Peacock Bay is not an area, so the row sits on Vice City. Detail difference (place and gate unchanged): upper balcony (VI Field Guide, PowerPyx) against the roof overlook's railing (IGN); the row follows the balcony. This is the Silver card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 35: PowerPyx prints it as Card 35 and the VI Field Guide as 35; IGN's name and colour match. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start; no source ties the card to a mission. Line (owner ruling 5, 2026-12-05): leaves out Mall (the VI Field Guide's and PowerPyx's Bounty Plaza Mall; the Bounty Plaza is IGN's) and the VI Field Guide's marked (marked Employees Only), and IGN's spot (the railing of the roof overlook; the line follows the upper balcony, recorded above): with Mall the line runs past 20 words, and at 20 words (without up) it shares 0.6 or more of its content words with PowerPyx's sentence. Northern Peacock Bay and SW 5th Ave are IGN's; the spiral staircase, Employees Only and the upper balcony are the VI Field Guide's and PowerPyx's. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/nine1nine-dancers/
+            title: "VI Field Guide: Nine1Nine Dancers cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-nine1nine-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Nine1Nine Dancers card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Nine1Nine_Dancers_Card_Locations
+            title: "IGN: all Nine1Nine Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-nine1nine-36
+        area: vice-beach
+        section: "Nine1Nine Dancers"
+        location: "#36 Julia (Gold): Huevo St apartments. Alley ladder up, then down onto an apartment's patio; card beside some magazines."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Ocean Beach, Ocean Beach Apartments: climb the ladder in the alley, then drop onto an apartment patio; the card is next to some magazines: the VI Field Guide and PowerPyx agree, and IGN puts it between two magazines next to a bed on the middle rooftop courtyard of the building on Huevo St. gta.wiki's pin (labelled Julia (Gold), Vice Beach) has no text. PowerPyx files it under Vice-Dale County; the gate is the same. Ocean Beach is not an area, so the row sits on Vice Beach. Ocean Beach is also a main mission title, gated later than this row, so a line must not name it. Detail difference (place and gate unchanged): apartment patio (VI Field Guide, PowerPyx) against the middle rooftop courtyard (IGN); the row follows the patio. This is the Gold card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 36: PowerPyx prints it as Card 36 and the VI Field Guide as 36; IGN's name and colour match. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start; no source ties the card to a mission. Line (owner ruling 5, 2026-12-05): leaves out the building's name and the district (Ocean Beach Apartments and Ocean Beach: Ocean Beach is a main mission gated later than this row), the VI Field Guide's and PowerPyx's climb (ladder up carries it), alleyway and IGN's spot (the middle rooftop courtyard, between two magazines next to a bed; recorded above). Huevo St is IGN's; the alley ladder, dropping onto an apartment's patio and some magazines are the VI Field Guide's and PowerPyx's, beside for next to. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/nine1nine-dancers/
+            title: "VI Field Guide: Nine1Nine Dancers cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-nine1nine-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Nine1Nine Dancers card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Nine1Nine_Dancers_Card_Locations
+            title: "IGN: all Nine1Nine Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-nine1nine-19
+        area: vice-dale-county
+        section: "Nine1Nine Dancers"
+        location: "#19 Jesenia (Bronze): northeast Balsero, SR-120 testing lot. Atop its big water tank AC-2C, by a plastic chair."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Balsero, on top of a big water tank next to a plastic chair: the VI Field Guide and PowerPyx agree, and IGN puts it underneath a lawn chair on top of tank AC-2C in the Vice-Dale County Water Analysis and Testing lot on SR-120 in northeastern Balsero. gta.wiki's pin (labelled Jesenia (Bronze), Vice City) has no text. Balsero is not an area, so the row sits on Vice-Dale County. This is the Bronze card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 19: PowerPyx prints it as Card 19 and the VI Field Guide as 19; IGN's name and colour match. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start; no source ties the card to a mission. Line (owner ruling 5, 2026-12-05): leaves out the lot's name (IGN's Vice-Dale County Water Analysis and Testing lot; with it the line runs past 20 words) and the chair's relation and kind (the VI Field Guide's and PowerPyx's next to or by a plastic chair, IGN's underneath a lawn chair: the line follows the two). Northeast Balsero, SR-120, the testing lot and AC-2C are IGN's; big is the VI Field Guide's; atop the water tank is the three guides' on top of. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/nine1nine-dancers/
+            title: "VI Field Guide: Nine1Nine Dancers cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-nine1nine-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Nine1Nine Dancers card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Nine1Nine_Dancers_Card_Locations
+            title: "IGN: all Nine1Nine Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-nine1nine-21
+        area: vice-dale-county
+        section: "Nine1Nine Dancers"
+        location: "#21 Jesenia (Gold): Vespucci Island's northwest coast, the modern mansion. Upstairs games room: atop the TV stand, by the receiver."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Vespucci Island, upstairs in the games room of a luxury house: the VI Field Guide and PowerPyx agree, and IGN puts it on the TV stand next to the receiver on the second floor of a modern mansion on the northwestern coast. gta.wiki's pin (labelled Jesenia (Gold), Leonida) has no text. Vespucci Island is not an area, so the row sits on Vice-Dale County. This is the Gold card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 21: PowerPyx prints it as Card 21 and the VI Field Guide as 21; IGN's name and colour match. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start; no source ties the card to a mission. Line (owner ruling 5, 2026-12-05): leaves out the VI Field Guide's luxury and PowerPyx's fancy (modern mansion is IGN's) and IGN's second floor (upstairs is the VI Field Guide's and PowerPyx's; with second floor the line runs past 20 words). The northwest coast, atop the TV stand (on top of) and the receiver are IGN's, by for next to; the games room is the VI Field Guide's (PowerPyx's gaming room). (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/nine1nine-dancers/
+            title: "VI Field Guide: Nine1Nine Dancers cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-nine1nine-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Nine1Nine Dancers card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Nine1Nine_Dancers_Card_Locations
+            title: "IGN: all Nine1Nine Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-nine1nine-33
+        area: vice-dale-county
+        section: "Nine1Nine Dancers"
+        location: "#33 Louise (Gold): southern Balsero, NW 15th Ave. Merlin's Palace Casino roof: northern tower parapet, card beside a sniper rifle."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Balsero, on the roof of Merlin's Palace Casino next to a sniper rifle: the VI Field Guide and PowerPyx agree, and IGN puts it on the parapet of the northern tower over the casino on NW 15th Ave in southern Balsero. gta.wiki's pin (labelled Louise (Gold), Vice City) has no text. Balsero is not an area, so the row sits on Vice-Dale County. This is the Gold card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 33: PowerPyx prints it as Card 33 and the VI Field Guide as 33; IGN's name and colour match. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start; no source ties the card to a mission. Line (owner ruling 5, 2026-12-05): leaves out IGN's over (the northern tower over the casino) and on (on the parapet): with them the line runs past 20 words. Southern Balsero, NW 15th Ave, the northern tower and the parapet are IGN's; Merlin's Palace Casino is the three guides'; the roof and the sniper rifle are the VI Field Guide's and PowerPyx's, beside for next to. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/nine1nine-dancers/
+            title: "VI Field Guide: Nine1Nine Dancers cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-nine1nine-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Nine1Nine Dancers card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Nine1Nine_Dancers_Card_Locations
+            title: "IGN: all Nine1Nine Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-nine1nine-04
+        area: port-gellhorn
+        section: "Nine1Nine Dancers"
+        location: "#04 Braelynn (Pink): Gellhorn Raceway's Xero Gas billboard by the track. Behind it, under a bong on a ledge."
+        visible_after_mission: ambulance-chaser
+        evidence:
+          basis: safe-bound
+          note: 'Gellhorn Raceway, behind the Xero Gas billboard next to the raceway track: the VI Field Guide and PowerPyx agree (both: a helicopter is the easiest way up), and IGN puts it underneath a bong on a ledge behind the Xero Gas sign on one of the racetracks in southwestern Gellhorn. gta.wiki''s pin (labelled Braelynn (Pink), Leonida) has no text. Gellhorn Raceway is not an area; Port Gellhorn (alias Gellhorn) is the finest area sourced (IGN), so the row sits on it. The raceway is the POI Gellhorn International Raceway, gated Ambulance Chaser, later than the set''s Kelly gate; owner ruling 2026-12-05 ("From Ambulance Chaser"): the row takes the raceway''s gate, as Wrath 11 (a card at a later-gated POI takes its gate), so the line may name the raceway. This is the Pink card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 4: PowerPyx prints it as Card 4 and the VI Field Guide as 4; IGN''s name and colour match. Gate: Ambulance Chaser, safe-bound: the raceway POI''s gate, the latest plausible (ADR 0008); no source ties the card to a mission. Line (owner ruling 5, 2026-12-05): leaves out the district (IGN''s southwestern Gellhorn; the row''s own area, with its qualifier), International (the POI''s full name; Gellhorn Raceway is the three guides'' name) and the helicopter (the VI Field Guide''s and PowerPyx''s easiest way up, not needed): with the district the line runs past 20 words. The Xero Gas billboard and the track are the VI Field Guide''s and PowerPyx''s (IGN''s sign on one of the racetracks); behind it is the three guides''; the bong and the ledge are IGN''s. (2026-12-05)'
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/nine1nine-dancers/
+            title: "VI Field Guide: Nine1Nine Dancers cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-nine1nine-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Nine1Nine Dancers card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Nine1Nine_Dancers_Card_Locations
+            title: "IGN: all Nine1Nine Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-nine1nine-07
+        area: port-gellhorn
+        section: "Nine1Nine Dancers"
+        location: "#07 Chrissie (Pink): Uncle Jack's Liquor, east on Baywood Rd: open red trailer; down the back of the corner armchair."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Port Gellhorn, a trailer (red mobile home in IGN) on Baywood Rd, the card tucked into an armchair: the VI Field Guide, IGN and Push Square agree on Baywood Rd; the VI Field Guide and Push Square put it east of Uncle Jack's Liquor with the door already open; IGN says the chair cushion in the corner. PowerPyx says a chair in a trailer home north of Dunk's. gta.wiki's pin (labelled Chrissie (Pink), Port Gellhorn) has no text. Port Gellhorn is an area, so the row sits on it. CONFLICT (detail; place and gate unchanged, outvoted 3 to 1): PowerPyx's landmark is Dunk's, the other three have Uncle Jack's Liquor or Baywood Rd; the row follows the three. Dunk's is part of the optional mission title Dunk's Robbery Tips (gated Breakfast Run), so a line must not name it. This is the Pink card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 7: PowerPyx prints it as Card 7 and the VI Field Guide as 7, Push Square as #7; IGN's name and colour match. Gate: Gone Fishing, the set's own: no source ties the card to a mission, gta.wiki unlocks the set then, and the earlier card sets' Kelly rows use it even though the VI Field Guide files Kelly County under Chapter 2. Line (owner ruling 5, 2026-12-05): leaves out the town (Port Gellhorn, the row's own area), PowerPyx's north of Dunk's (Dunk's is part of the name of Dunk's Robbery Tips, gated later than this row), IGN's mobile home (trailer is the VI Field Guide's), tucked into the cushion, and the VI Field Guide's pushed and Push Square's stuffed (down the back carries them) and in front of the wind (Push Square's text as printed, cut off): with the town or that phrase the line runs past 20 words. Uncle Jack's Liquor and east are the VI Field Guide's and Push Square's; Baywood Rd is the VI Field Guide's, IGN's and Push Square's; open is the VI Field Guide's and Push Square's; red and the corner are IGN's; the armchair is the VI Field Guide's and Push Square's. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/nine1nine-dancers/
+            title: "VI Field Guide: Nine1Nine Dancers cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-nine1nine-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Nine1Nine Dancers card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Nine1Nine_Dancers_Card_Locations
+            title: "IGN: all Nine1Nine Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://www.pushsquare.com/guides/gta-6-nine1nine-dancers-card-locations
+            title: "Push Square: Nine1Nine Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-nine1nine-03
+        area: kelly-county
+        section: "Nine1Nine Dancers"
+        location: "#03 Aimie (Red): on the dock in Buckskin Swamp's middle; card sits beside a few tents."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Kelly County, Buckskin Swamp, in the middle of the swamp: the VI Field Guide and PowerPyx put it on a small dock beside (VI Field Guide) or near (PowerPyx) some tents; IGN puts it on a bench seat in a small picnic area in the middle of the swamp. gta.wiki's pin (labelled Amie (Deep Red), Leonida) has no text. Buckskin Swamp is not an area, so the row sits on Kelly County. CONFLICT (detail; place and gate unchanged, outvoted 2 to 1): the row follows the VI Field Guide and PowerPyx, the dock by the tents. This is the Red card (VI Field Guide, PowerPyx; Deep Red in IGN, gta.wiki). gta.wiki spells the name Amie. Number 3: PowerPyx prints it as Card 3 and the VI Field Guide as 3; IGN's name and colour match. Gate: Gone Fishing, the set's own: no source ties the card to a mission, gta.wiki unlocks the set then, and the earlier card sets' Kelly rows use it even though the VI Field Guide files Kelly County under Chapter 2. Line (owner ruling 5, 2026-12-05): leaves out the VI Field Guide's small (a size word, small dock), out (out in the middle) and PowerPyx's near some tents (beside is the VI Field Guide's), and IGN's spot (a bench seat in a small picnic area, recorded above): with small the line shares 0.6 or more of its content words with the VI Field Guide's sentence. The dock, the middle of the swamp and a few tents are the VI Field Guide's and PowerPyx's. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/nine1nine-dancers/
+            title: "VI Field Guide: Nine1Nine Dancers cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-nine1nine-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Nine1Nine Dancers card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Nine1Nine_Dancers_Card_Locations
+            title: "IGN: all Nine1Nine Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-nine1nine-06
+        area: kelly-county
+        section: "Nine1Nine Dancers"
+        location: "#06 Braelynn (Red): North Kelly County's Hoffman Observatory. Car scrap to the platform, climb in; wooden platform by old magazines."
+        visible_after_mission: ambulance-chaser
+        evidence:
+          basis: safe-bound
+          note: "Kelly County, North Kelly County, inside the Hoffman Observatory: climb the car scrap outside to the platform above and go in; the card is on the wooden platform beside old magazines. The VI Field Guide, PowerPyx, IGN (top floor of the abandoned observatory, a magazine beside it, on a dirt road) and Push Square (the same route, in the western part of North Kelly County) agree. gta.wiki's pin (labelled Braelynn (Deep Red), Leonida) has no text. North Kelly County is not an area, so the row sits on Kelly County. This is the Red card (VI Field Guide, PowerPyx; Deep Red in IGN, gta.wiki). Number 6: PowerPyx prints it as Card 6 and the VI Field Guide as 6, Push Square as #6; IGN's name and colour match. Gate: Ambulance Chaser, a safe bound (owner precedent Wrath 11: a card inside a later-gated POI takes that POI's gate): the card is inside the Hoffman Observatory, a POI gated Ambulance Chaser (Kelly County opens as the base in Chapter 2 with that mission in our data); no source ties the card to a mission or shows the observatory reachable earlier, so Ambulance Chaser is the latest plausible reading. If the owner prefers the set's Gone Fishing, the line must not name the observatory. Line (owner ruling 5, 2026-12-05): leaves out IGN's abandoned, top floor and the side of a dirt road, Push Square's western, metal (metal platform), walk around, drop inside and on the floor, the VI Field Guide's on the outside (the car scrap), above (the platform above) and on (on the wooden platform), and up (car scrap to the platform carries the climb): with any of them the line runs past 20 words. North Kelly County is Push Square's and IGN's; the car scrap is the VI Field Guide's (PowerPyx's car, Push Square's scraps of a car); the platform is the VI Field Guide's and Push Square's (PowerPyx's catwalk); climb in is PowerPyx's climb inside; the wooden platform and old magazines are the VI Field Guide's (Push Square's discarded magazines, IGN's a magazine). (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/nine1nine-dancers/
+            title: "VI Field Guide: Nine1Nine Dancers cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-nine1nine-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Nine1Nine Dancers card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Nine1Nine_Dancers_Card_Locations
+            title: "IGN: all Nine1Nine Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://www.pushsquare.com/guides/gta-6-nine1nine-dancers-card-locations
+            title: "Push Square: Nine1Nine Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-nine1nine-08
+        area: kelly-county
+        section: "Nine1Nine Dancers"
+        location: "#08 Chrissie (Purple): Manifest Canyon, by the railroad tracks. Cave system through the mountain, deep inside: card by some rope."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Kelly County, Manifest Canyon, inside a cave system: the VI Field Guide (deep in the cave system in the canyon) and PowerPyx put it next to some rope; IGN puts it next to a crate in a small camp in a cave through the mountain near the railroad tracks. gta.wiki's pin (labelled Chrissie (Purple), Leonida) has no text. Manifest Canyon is not an area, so the row sits on Kelly County. CONFLICT (detail; place and gate unchanged, outvoted 2 to 1): rope (VI Field Guide, PowerPyx) against crate in a camp (IGN); the row follows the rope. This is the Purple card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 8: PowerPyx prints it as Card 8 and the VI Field Guide as 8; IGN's name and colour match. Gate: Gone Fishing, the set's own: no source ties the card to a mission, gta.wiki unlocks the set then, and the earlier card sets' Kelly rows use it even though the VI Field Guide files Kelly County under Chapter 2. Line (owner ruling 5, 2026-12-05): leaves out IGN's crate in a small camp (the VI Field Guide and PowerPyx say rope, recorded above) and near (by the railroad tracks). Manifest Canyon is the three guides'; the cave system is the VI Field Guide's and PowerPyx's; through the mountain and the railroad tracks are IGN's; deep is the VI Field Guide's and inside PowerPyx's; some rope is the VI Field Guide's and PowerPyx's, by for next to. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/nine1nine-dancers/
+            title: "VI Field Guide: Nine1Nine Dancers cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-nine1nine-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Nine1Nine Dancers card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Nine1Nine_Dancers_Card_Locations
+            title: "IGN: all Nine1Nine Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-nine1nine-12
+        area: kelly-county
+        section: "Nine1Nine Dancers"
+        location: "#12 Lavinia (Red): Draper Refinery, northern Draper Island. Its Engineering Maintenance building: card sits on the office desk."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Kelly County, Draper Island, at Draper Refinery, on a desk in the Engineering Maintenance building: the VI Field Guide, PowerPyx and IGN (the office of the Xero Draper Refinery Engineering Maintenance warehouse, northern Draper Island) agree. gta.wiki's pin (labelled Lavinia (Deep Red)) sits under Port Gellhorn with no text; it is outvoted and goes in this note only. Draper Island is not an area, so the row sits on Kelly County. This is the Red card (VI Field Guide, PowerPyx; Deep Red in IGN, gta.wiki). Number 12: PowerPyx prints it as Card 12 and the VI Field Guide as 12; IGN's name and colour match. Gate: Gone Fishing, the set's own: no source ties the card to a mission, gta.wiki unlocks the set then, and the earlier card sets' Kelly rows use it even though the VI Field Guide files Kelly County under Chapter 2. Line (owner ruling 5, 2026-12-05): leaves out IGN's Xero (Xero Draper Refinery), warehouse (building is the VI Field Guide's) and on top of (sits on carries it): with Xero and warehouse the line shares 0.6 or more of its content words with IGN's sentence, and on top of runs it past 20 words. Draper Refinery is the three guides'; northern Draper Island is IGN's; Engineering Maintenance is the three guides'; the office is IGN's; the desk is the three guides'. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/nine1nine-dancers/
+            title: "VI Field Guide: Nine1Nine Dancers cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-nine1nine-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Nine1Nine Dancers card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Nine1Nine_Dancers_Card_Locations
+            title: "IGN: all Nine1Nine Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-nine1nine-27
+        area: kelly-county
+        section: "Nine1Nine Dancers"
+        location: "#27 Meghan (Gold): South Kelly County, US-183's median. Look up: atop the three-sided billboard there."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "South Kelly County, on top of the three-sided (triangular in PowerPyx) King Gator billboard in the middle of the highway: the VI Field Guide and PowerPyx agree, and IGN puts it on top of the tower in the median of US-183 behind the King Gator Adventure Golf sign. gta.wiki's pin (labelled Meghan (Gold), Leonida) has no text. South Kelly County is not an area, so the row sits on Kelly County. King Gator Adventure Golf is a POI gated Welcome to Vice City, later than this row, so a line must not name it in full. This is the Gold card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 27: PowerPyx prints it as Card 27 and the VI Field Guide as 27; IGN's name and colour match. Gate: Gone Fishing, the set's own: no source ties the card to a mission, gta.wiki unlocks the set then, and the earlier card sets' Kelly rows use it even though the VI Field Guide files Kelly County under Chapter 2. Line (owner ruling 5, 2026-12-05): leaves out the billboard's name (King Gator, part of the name of King Gator Adventure Golf, a POI gated later than this row), IGN's tower behind the sign and the VI Field Guide's and PowerPyx's middle of the highway (median carries it). South Kelly County is the VI Field Guide's and PowerPyx's; US-183's median is IGN's; look up and three-sided are the VI Field Guide's (PowerPyx's triangular). (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/nine1nine-dancers/
+            title: "VI Field Guide: Nine1Nine Dancers cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-nine1nine-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Nine1Nine Dancers card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Nine1Nine_Dancers_Card_Locations
+            title: "IGN: all Nine1Nine Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-nine1nine-34
+        area: kelly-county
+        section: "Nine1Nine Dancers"
+        location: "#34 Julia (Bronze): Wild Hog Airfield's power room, by the control tower. Card: right side floor, beside a folding chair."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Kelly County, Wild Hog Airfield, the power room next to the control tower: the VI Field Guide and PowerPyx agree, IGN puts it on the ground next to a magazine in a small shack beside the air traffic control tower, Push Square in the small cabin next to the lookout tower on the floor by a folded chair, and gta.wiki's table (the only Nine1Nine table row with text) in a small building below the tower, next to a folding chair on the right side of the room when entering. gta.wiki's pin (labelled Julia (Bronze)) sits under Port Gellhorn with no text. Wild Hog Point is not an area, so the row sits on Kelly County. This is the Bronze card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 34: PowerPyx prints it as Card 34 and the VI Field Guide as 34, Push Square as #34; IGN's name and colour match. Gate: Gone Fishing, the set's own: no source ties the card to a mission, gta.wiki unlocks the set then, and the earlier card sets' Kelly rows use it even though the VI Field Guide files Kelly County under Chapter 2. Line (owner ruling 5, 2026-12-05): leaves out Wild Hog Point, gta.wiki's below and IGN's and gta.wiki's air traffic (the VI Field Guide's, PowerPyx's and IGN's next to the control tower: by), IGN's small shack, Push Square's small cabin, IGN's magazine, on (on the floor or ground) and gta.wiki's when entering: with the magazine or Wild Hog Point the line runs past 20 words or shares 0.6 or more of its content words with gta.wiki's table text. Wild Hog Airfield is the five sources'; the power room is the VI Field Guide's and PowerPyx's; the floor is Push Square's (IGN's ground); the right side and the folding chair are gta.wiki's table text (Push Square's folded chair). (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/nine1nine-dancers/
+            title: "VI Field Guide: Nine1Nine Dancers cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-nine1nine-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Nine1Nine Dancers card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Nine1Nine_Dancers_Card_Locations
+            title: "IGN: all Nine1Nine Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://www.pushsquare.com/guides/gta-6-nine1nine-dancers-card-locations
+            title: "Push Square: Nine1Nine Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-nine1nine-26
+        area: leonard-county
+        section: "Nine1Nine Dancers"
+        location: "#26 Meghan (Silver): walk to Vinewood Beach's southern tip; by the wharf, the card lies near a mattress."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Leonard County, the southern tip of the beach beside the wharf, near a mattress: the VI Field Guide and PowerPyx (both Vinewood Beach) agree, and IGN puts it next to a mattress under a gnome beside the southern seawall in the southeastern corner of the Waning Sands. gta.wiki's pin (labelled Meghan (Silver), Leonida) has no text. Vinewood Beach and the Waning Sands are not areas, so the row sits on Leonard County. CONFLICT (place name; outvoted 2 to 1, area and gate the same): Vinewood Beach (VI Field Guide, PowerPyx) against the Waning Sands (IGN); the row follows Vinewood Beach. This is the Silver card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 26: PowerPyx prints it as Card 26 and the VI Field Guide as 26; IGN's name and colour match. Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Leonard County under Chapter 3, but no source ties the card to a mission, and the earlier card sets' Leonard rows use this gate. Line (owner ruling 5, 2026-12-05): leaves out PowerPyx's point (the VI Field Guide's southern tip carries it) and IGN's place (the Waning Sands, its seawall and the gnome, recorded above). Vinewood Beach, the southern tip, the wharf and the mattress are the VI Field Guide's and PowerPyx's, by for beside. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/nine1nine-dancers/
+            title: "VI Field Guide: Nine1Nine Dancers cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-nine1nine-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Nine1Nine Dancers card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Nine1Nine_Dancers_Card_Locations
+            title: "IGN: all Nine1Nine Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-nine1nine-32
+        area: leonard-county
+        section: "Nine1Nine Dancers"
+        location: "#32 Louise (Silver): Lake Leonida's southeast, by the dock. Public toilet block, men's room: atop the toilet with the gnome."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Lake Leonida, the toilet in the men's room of a public toilet block: the VI Field Guide and PowerPyx agree, and IGN puts it on the toilet with the gnome in the men's bathroom of the small rest area near the dock, in the southeastern part of Lake Leonida in northern Belville. gta.wiki's pin (labelled Louise (Silver), Leonida) has no text. Lake Leonida is not an area and only IGN names Belville, so the row sits on Leonard County, which all three agree on. This is the Silver card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 32: PowerPyx prints it as Card 32 and the VI Field Guide as 32; IGN's name and colour match. Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Leonard County under Chapter 3, but no source ties the card to a mission, and the earlier card sets' Leonard rows use this gate. Line (owner ruling 5, 2026-12-05): leaves out IGN's northern Belville (the VI Field Guide and PowerPyx say Lake Leonida only; recorded above; with it the line runs past 20 words), small rest area and near (by the dock). Lake Leonida's southeast and the dock are IGN's; the public toilet block is the VI Field Guide's (PowerPyx's public bathroom); the men's room is the VI Field Guide's and PowerPyx's; atop the toilet and the gnome are IGN's on top of the toilet with the gnome. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/nine1nine-dancers/
+            title: "VI Field Guide: Nine1Nine Dancers cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-nine1nine-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Nine1Nine Dancers card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Nine1Nine_Dancers_Card_Locations
+            title: "IGN: all Nine1Nine Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-nine1nine-05
+        area: millport
+        section: "Nine1Nine Dancers"
+        location: "#05 Braelynn (Purple): Millport, off Bear Hollow Dr. Destroyed church, upstairs: the card lies by a mattress."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Millport, upstairs in a ruined building next to a mattress: the VI Field Guide (run-down building) and PowerPyx (derelict building) agree, and IGN names it a destroyed church off Bear Hollow Dr and says top floor. gta.wiki's pin (labelled Braelynn (Purple), Leonida) has no text. Millport is an area, so the row sits on it. This is the Purple card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 5: PowerPyx prints it as Card 5 and the VI Field Guide as 5; IGN's name and colour match. Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Lummox County under Chapter 2, but no source ties the card to a mission, and the earlier card sets' Lummox rows use this gate. Line (owner ruling 5, 2026-12-05): leaves out the VI Field Guide's run-down and PowerPyx's derelict (destroyed church is IGN's), IGN's top floor (upstairs is the VI Field Guide's and PowerPyx's; with top floor the line shares 0.6 or more of its content words with IGN's sentence) and next to (by is PowerPyx's). Millport and off Bear Hollow Dr are IGN's; the mattress is the three guides'. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/nine1nine-dancers/
+            title: "VI Field Guide: Nine1Nine Dancers cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-nine1nine-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Nine1Nine Dancers card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Nine1Nine_Dancers_Card_Locations
+            title: "IGN: all Nine1Nine Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-nine1nine-10
+        area: millport
+        section: "Nine1Nine Dancers"
+        location: "#10 Lavinia (Pink): Chestnut Dr's abandoned grocery. Back ladder, drop through the roof into the moonshine lab; atop a barrel."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Millport, a hidden moonshine lab built onto an abandoned grocery store, reached by the ladder at the back and a drop through the roof: the VI Field Guide and PowerPyx agree; IGN puts it on a barrel in the back room of the abandoned Lotto, Beer, Groceries gas station at Chestnut Dr and Forest Mill Rd. gta.wiki's pin (labelled Lavinia (Pink), Leonida) has no text. Millport is an area, so the row sits on it. This is the Pink card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 10: PowerPyx prints it as Card 10 and the VI Field Guide as 10; IGN's name and colour match. Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Lummox County under Chapter 2, but no source ties the card to a mission, and the earlier card sets' Lummox rows use this gate. Line (owner ruling 5, 2026-12-05): leaves out the town (Millport, the row's own area), IGN's Forest Mill Rd (corner of Chestnut Dr and Forest Mill Rd), its Lotto, Beer, Groceries gas station name and back room, the VI Field Guide's and PowerPyx's hidden (hidden moonshine lab) and built onto or attached to, and on top of (atop carries it): with Forest Mill Rd the line runs past 20 words. Chestnut Dr is IGN's; the abandoned grocery is the VI Field Guide's and PowerPyx's; the back ladder and dropping through the roof are the VI Field Guide's and PowerPyx's; the barrel is IGN's. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/nine1nine-dancers/
+            title: "VI Field Guide: Nine1Nine Dancers cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-nine1nine-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Nine1Nine Dancers card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Nine1Nine_Dancers_Card_Locations
+            title: "IGN: all Nine1Nine Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-nine1nine-18
+        area: millport
+        section: "Nine1Nine Dancers"
+        location: "#18 Georgia (Red): Millport, beside Forest Mill Rd. White trailer home's front deck by the door: under a lawn chair."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Millport, on the deck of a trailer home: the VI Field Guide and PowerPyx agree, and IGN puts it underneath a lawn chair on the front patio by the door of a white mobile home on Forest Mill Rd. gta.wiki's pin (labelled Georgia (Deep Red), Leonida) has no text. Millport is an area, so the row sits on it. This is the Red card (VI Field Guide, PowerPyx; Deep Red in IGN, gta.wiki). Number 18: PowerPyx prints it as Card 18 and the VI Field Guide as 18; IGN's name and colour match. Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Lummox County under Chapter 2, but no source ties the card to a mission, and the earlier card sets' Lummox rows use this gate. Line (owner ruling 5, 2026-12-05): leaves out IGN's mobile home (trailer home is the VI Field Guide's and PowerPyx's), patio (deck is the VI Field Guide's and PowerPyx's) and next to (by the door). Millport and Forest Mill Rd are IGN's (on the side of); white, front, the door and under a lawn chair are IGN's. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/nine1nine-dancers/
+            title: "VI Field Guide: Nine1Nine Dancers cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-nine1nine-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Nine1Nine Dancers card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Nine1Nine_Dancers_Card_Locations
+            title: "IGN: all Nine1Nine Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-nine1nine-29
+        area: grayson
+        section: "Nine1Nine Dancers"
+        location: "#29 Serena (Silver): Grayson, the beach to its southwest. Atop a brown leather chair beside a fridge."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Grayson, on the beach west of Huck's Pump N Go, on a chair beside a fridge: the VI Field Guide and PowerPyx agree, and IGN puts it on a brown leather chair on the beach southwest of Grayson. gta.wiki's pin (labelled Serena (Silver), Leonida) carries the text Located on the La-Z-Boy chair, which fits the chair. Grayson is an area, so the row sits on it. This is the Silver card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 29: PowerPyx prints it as Card 29 and the VI Field Guide as 29; IGN's name and colour match. Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Lummox County under Chapter 2, but no source ties the card to a mission, and the earlier card sets' Lummox rows use this gate. Line (owner ruling 5, 2026-12-05): leaves out the VI Field Guide's and PowerPyx's landmark (west of Huck's Pump N Go, a 4-word name). The beach to Grayson's southwest is IGN's beach southwest of Grayson (the VI Field Guide's and PowerPyx's Grayson beach); atop (on top of) the brown leather chair is IGN's; beside a fridge is the VI Field Guide's (PowerPyx's next to). gta.wiki's pin text (the La-Z-Boy chair) is not relied on. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/nine1nine-dancers/
+            title: "VI Field Guide: Nine1Nine Dancers cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-nine1nine-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Nine1Nine Dancers card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Nine1Nine_Dancers_Card_Locations
+            title: "IGN: all Nine1Nine Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-nine1nine-09
+        area: lummox-county
+        section: "Nine1Nine Dancers"
+        location: "#09 Chrissie (Red): MacAlister Gold Mine, Moreau. Walk in: by a pool of water, card lies on a beach towel."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Lummox County, Moreau, inside the MacAlister Gold Mine: the VI Field Guide and PowerPyx put it on a beach towel beside a small pool of water; IGN puts it on a red blanket among trash in a cave through the mountain in the mine. gta.wiki's pin (labelled Chrissie (Deep Red), Leonida) has no text. Moreau is not an area, so the row sits on Lummox County. CONFLICT (detail; place and gate unchanged, outvoted 2 to 1): beach towel by water (VI Field Guide, PowerPyx) against red blanket among trash (IGN); the row follows the towel. This is the Red card (VI Field Guide, PowerPyx; Deep Red in IGN, gta.wiki). Number 9: PowerPyx prints it as Card 9 and the VI Field Guide as 9; IGN's name and colour match. Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Lummox County under Chapter 2, but no source ties the card to a mission, and the earlier card sets' Lummox rows use this gate. Line (owner ruling 5, 2026-12-05): leaves out the VI Field Guide's small (a size word, small pool), PowerPyx's sitting and body of water, IGN's red blanket among trash (recorded above) and IGN's cave through the mountain (with it the line runs past 20 words). Walk in is the VI Field Guide's and PowerPyx's inside; Moreau and the MacAlister Gold Mine are the three guides'; the pool of water and the beach towel are the VI Field Guide's, by for beside. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/nine1nine-dancers/
+            title: "VI Field Guide: Nine1Nine Dancers cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-nine1nine-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Nine1Nine Dancers card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Nine1Nine_Dancers_Card_Locations
+            title: "IGN: all Nine1Nine Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-nine1nine-11
+        area: lummox-county
+        section: "Nine1Nine Dancers"
+        location: "#11 Lavinia (Purple): southern Moreau, derailed train in the river. Red carriage: shoot the planks off its hole; shelf inside."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Lummox County, Moreau, on a shelf inside the red carriage of a derailed train: the VI Field Guide, PowerPyx and IGN (a red, crashed train car in the river near the railroad tracks in southern Moreau) agree. The VI Field Guide and PowerPyx say wooden planks block the way in (shoot them away; PowerPyx adds pushing the barrel stack over); that needs a gun or the barrels, not a break-in tool. gta.wiki's pin (labelled Lavinia (Purple), Leonida) has no text. Moreau is not an area, so the row sits on Lummox County. This is the Purple card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 11: PowerPyx prints it as Card 11 and the VI Field Guide as 11; IGN's name and colour match. Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Lummox County under Chapter 2, but no source ties the card to a mission, and the earlier card sets' Lummox rows use this gate. Line (owner ruling 5, 2026-12-05): leaves out IGN's crashed and near the railroad tracks, the VI Field Guide's wooden (wooden planks) PowerPyx's other way in (pushing the barrel stack) and on (on a shelf; shelf inside carries it): with the tracks, wooden, the barrel stack or on the line runs past 20 words. Southern Moreau and the river are IGN's; the derailed train and the red carriage are the VI Field Guide's and PowerPyx's; shooting the planks off the hole is the VI Field Guide's; the shelf inside is the three guides'. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/nine1nine-dancers/
+            title: "VI Field Guide: Nine1Nine Dancers cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-nine1nine-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Nine1Nine Dancers card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Nine1Nine_Dancers_Card_Locations
+            title: "IGN: all Nine1Nine Dancers card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-nine1nine-28
+        area: mount-kalaga
+        section: "Nine1Nine Dancers"
+        location: "#28 Serena (Bronze): Kalaga Reservoir, off Forest Mill Rd. Blue couch outside the red barn; card in front of it."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Mount Kalaga National Park, by a red barn at the Kalaga Reservoir, in front of a blue couch: the VI Field Guide and PowerPyx agree, and IGN puts it on the ground next to a blue couch outside a large, run-down barn off Forest Mill Rd in eastern Mount Kalaga National Park. gta.wiki's pin (labelled Serena (Bronze), Leonida) has no text. Mount Kalaga National Park is an area, so the row sits on it. This is the Bronze card (VI Field Guide, PowerPyx, IGN, gta.wiki). Number 28: PowerPyx prints it as Card 28 and the VI Field Guide as 28; IGN's name and colour match. Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Lummox County under Chapter 2, but no source ties the card to a mission, and the earlier card sets' Lummox rows use this gate. Line (owner ruling 5, 2026-12-05): leaves out the area and IGN's eastern (eastern Mount Kalaga National Park, the row's own area), IGN's large, run-down and on the ground: with any of them the line runs past 20 words. Kalaga Reservoir is the VI Field Guide's and PowerPyx's; off Forest Mill Rd and outside are IGN's; red barn and in front of the blue couch are the VI Field Guide's and PowerPyx's. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/nine1nine-dancers/
+            title: "VI Field Guide: Nine1Nine Dancers cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-nine1nine-dancers-collectible-card-set-locations/
+            title: "PowerPyx: Nine1Nine Dancers card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Nine1Nine_Dancers_Card_Locations
+            title: "IGN: all Nine1Nine Dancers card locations"
             accessed: 2026-12-05
           - url: https://gta.wiki/w/Collectible_Card_Sets
             title: "gta.wiki: Collectible Card Sets"
