@@ -1082,7 +1082,7 @@ sets:
       - id: cards-manatees-16
         area: mariana-county
         section: "Vice City Manatees"
-        location: "#16 Georgie Macklerath: Corsair Key, the bay's northeast. Dock house on a wooden platform; upper deck, northwest, under lawn chairs."
+        location: "#16 Georgie Macklerath: northeastern Corsair Key. Dock house on a wooden platform, bay's centre; upper deck, northwest, under lawn chairs."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
@@ -1142,7 +1142,7 @@ sets:
       - id: cards-manatees-14
         area: grassrivers
         section: "Vice City Manatees"
-        location: "#14 Anthony Ross: western Grassrivers marsh. Wooden fishing hut with a hostile owner; card in a magazine by the toilet."
+        location: "#14 Anthony Ross: western Grassrivers marsh. Wooden fishing hut, a swamp outpost; card in a magazine by the toilet."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
@@ -1251,7 +1251,7 @@ sets:
         visible_after_mission: first-impressions
         evidence:
           basis: safe-bound
-          note: "Crosstown, a break-in to apartment 108 on the middle floor of the complex, the card on the fridge: the VI Field Guide and PowerPyx (both say to break in), IGN (the side of the fridge in the kitchen of the centre apartment with clothes baskets out front, second floor of the New Avalon Apartment complex on NE 10th St in northeastern Crosstown, no break-in mentioned) and gta.wiki (a Vice City pin: the second floor, on the fridge). Crosstown has no area of its own, so the row sits on Vice City. The VI Field Guide files Crosstown under Vice City and PowerPyx under Vice-Dale County; the area gate is the same. This is the Silver card (VI Field Guide, PowerPyx, IGN). Gate: breaking in is the way in, the Snap Gun, a lockpicking tool, comes from Yasmani's Jewelry Jobs (gta.wiki), a strand that opens after First Impressions in our data, and no source names the tool for this door, so First Impressions is the latest plausible reading (safe bound, as Corkers 10 and 16 and Narcos 12). Line (owner ruling 5, 2026-12-04): leaves out the district name, Crosstown, because a later main mission, Crosstown Traffic, carries it in its title; the street and the complex place the card. (2026-12-04)"
+          note: "Crosstown, a break-in to apartment 108 on the middle floor of the complex, the card on the fridge: the VI Field Guide and PowerPyx (both say to break in), IGN (the side of the fridge in the kitchen of the centre apartment with clothes baskets out front, second floor of the New Avalon Apartment complex on NE 10th St in northeastern Crosstown, no break-in mentioned) and gta.wiki (a Vice City pin: the second floor, on the fridge). Crosstown has no area of its own, so the row sits on Vice City. The VI Field Guide files Crosstown under Vice City and PowerPyx under Vice-Dale County; the area gate is the same. This is the Silver card (VI Field Guide, PowerPyx, IGN). Gate: breaking in is the way in, the Snap Gun, a lockpicking tool, comes from Yasmani's Jewelry Jobs (gta.wiki), a strand that opens after First Impressions in our data, and no source names the tool for this door, so First Impressions is the latest plausible reading (safe bound, as Corkers 10 and 16 and Narcos 12). Line (owner ruling 5, 2026-12-04): leaves out the district name, Crosstown, because a later main mission, Crosstown Traffic, carries it in its title; the street and the complex place the card. Line (owner ruling 5, 2026-12-04): also leaves out IGN's district qualifier (northeastern) and the word clothes for the baskets out front: with the street, the complex, the floor, the flat number, the baskets, the break-in and the fridge, the line is at the 20-word cap. (2026-12-04)"
         sources:
           - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-manatees/
             title: "VI Field Guide: Vice City Manatees cards"
@@ -1289,11 +1289,11 @@ sets:
       - id: cards-manatees-24
         area: vice-beach
         section: "Vice City Manatees"
-        location: "#24 Maleek Rivers: Vice Beach's southernmost storage unit, by the sand. Forklift (northwest side) shifts pallets; filing cabinet safe, 02605."
+        location: "#24 Maleek Rivers: Vice Beach's southernmost storage unit. Forklift (northwest side) shifts the garage door's pallets; filing cabinet safe, 02605."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
-          note: "Vice Beach, a safe on a filing cabinet behind a garage door blocked by pallets: the VI Field Guide and PowerPyx (the code, 02605; move the pallets with the forklift on the northwest side of the building, or keep ramming them with a car), IGN (a safe on a filing cabinet in the southernmost storage unit near the beach in southern Ocean Beach, no code) and gta.wiki (a Vice Beach pin: move the crates with the pallet jack to get into the garage). The code is sourced and the way in needs no tool, so the row is not gated Safe Word (as Narcos 22). Ocean Beach is also the title of a main mission (later than this row's gate), so the line must not name it; the row takes Vice Beach. PowerPyx files Ocean Beach under Vice-Dale County. This is the Gold card (VI Field Guide, PowerPyx, IGN). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. Line (owner ruling 5, 2026-12-04): leaves out the district name the guides use, Ocean Beach, which is a later main mission's title; southern is kept as the southernmost unit. (2026-12-04)"
+          note: "Vice Beach, a safe on a filing cabinet behind a garage door blocked by pallets: the VI Field Guide and PowerPyx (the code, 02605; move the pallets with the forklift on the northwest side of the building, or keep ramming them with a car), IGN (a safe on a filing cabinet in the southernmost storage unit near the beach in southern Ocean Beach, no code) and gta.wiki (a Vice Beach pin: move the crates with the pallet jack to get into the garage). The code is sourced and the way in needs no tool, so the row is not gated Safe Word (as Narcos 22). Ocean Beach is also the title of a main mission (later than this row's gate), so the line must not name it; the row takes Vice Beach. PowerPyx files Ocean Beach under Vice-Dale County. This is the Gold card (VI Field Guide, PowerPyx, IGN). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. Line (owner ruling 5, 2026-12-04): leaves out the district name the guides use, Ocean Beach, which is a later main mission's title, and IGN's near the beach: the unit is placed as Vice Beach's southernmost, and with the forklift, its side, the garage door's pallets, the filing cabinet and the code, the line is at the 20-word cap. (2026-12-04)"
         sources:
           - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-manatees/
             title: "VI Field Guide: Vice City Manatees cards"
@@ -1526,11 +1526,11 @@ sets:
       - id: cards-manatees-08
         area: grayson
         section: "Vice City Manatees"
-        location: "#08 Tusi Taufua: Grayson, the old house by SR-45. Garage under an open overhang; second-lowest shelf of the shelving unit."
+        location: "#08 Tusi Taufua: Grayson. A house on SR-45: walk under its open overhang garage; check the shelving unit's second-lowest shelf."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
-          note: "Grayson, a shelf in the garage of a house: the VI Field Guide and PowerPyx, and IGN (the second shelf from the bottom of a shelving unit in the open overhang of the aged house on the side of SR-45). gta.wiki's Green pin has no description and is not cited. CONFLICT (name, no change to the row): Tusi Taufua in the VI Field Guide and PowerPyx, Junior Taufua in IGN. This is the Green card (VI Field Guide, PowerPyx, IGN). Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Lummox County under Chapter 2, but no source ties the card to a mission, and the reading material's and POIs' Leonard and Lummox rows use this gate. (2026-12-04)"
+          note: "Grayson, a shelf in the garage of a house: the VI Field Guide and PowerPyx, and IGN (the second shelf from the bottom of a shelving unit in the open overhang of the aged house on the side of SR-45). gta.wiki's Green pin has no description and is not cited. CONFLICT (name, no change to the row): Tusi Taufua in the VI Field Guide and PowerPyx, Junior Taufua in IGN. This is the Green card (VI Field Guide, PowerPyx, IGN). Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Lummox County under Chapter 2, but no source ties the card to a mission, and the reading material's and POIs' Leonard and Lummox rows use this gate. Line (owner ruling 5, 2026-12-04): leaves out IGN's word for the house's age (aged), a describing word rather than a locating detail, because with it the line overlaps IGN's sentence at 0.6 or more. (2026-12-04)"
         sources:
           - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-manatees/
             title: "VI Field Guide: Vice City Manatees cards"
