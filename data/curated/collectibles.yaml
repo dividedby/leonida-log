@@ -1103,11 +1103,11 @@ sets:
       - id: cards-manatees-05
         area: capri
         section: "Vice City Manatees"
-        location: "#05 Gouwan Marcus: southeastern Capri, by the Jackals' athletics field. Climb the colourful water tower; under the railing, near chairs."
+        location: "#05 Gouwan Marcus: southeastern Capri, by the Jackals' athletics field. Colourful water tower's top edge, under the railing near chairs."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
-          note: "Capri, the top of the colourful water tower, by the chairs at the railing: the VI Field Guide and PowerPyx (above or overlooking the athletics field), IGN (the edge on top of the large water tank under the railing, next to the Capri City Jackals stadium in southeastern Capri) and gta.wiki (a Capri pin: on top of the round roof, by the chairs). A second gta.wiki Gouwan Marcus pin under Port Gellhorn (a box on the ground in a white warehouse) reads as a yellow-box find and is left out. This is the White card (PowerPyx), Standard in IGN. Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1). Line (owner ruling 5, 2026-12-04): shortens IGN's Capri City Jackals stadium to the Jackals' athletics field: the full name takes the line past 20 words with the tower, the railing and the chairs. (2026-12-04)"
+          note: "Capri, the top of the colourful water tower, by the chairs at the railing: the VI Field Guide and PowerPyx (above or overlooking the athletics field), IGN (the edge on top of the large water tank under the railing, next to the Capri City Jackals stadium in southeastern Capri) and gta.wiki (a Capri pin: on top of the round roof, by the chairs). A second gta.wiki Gouwan Marcus pin under Port Gellhorn (a box on the ground in a white warehouse) reads as a yellow-box find and is left out. This is the White card (PowerPyx), Standard in IGN. Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1). Line (owner ruling 5, 2026-12-04): shortens IGN's Capri City Jackals stadium to the Jackals' athletics field: the full name is a four-word run with IGN's sentence and takes the line past 20 words with the tower, its top edge, the railing and the chairs. It also leaves out IGN's size word (large) for the tank. (2026-12-04)"
         sources:
           - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-manatees/
             title: "VI Field Guide: Vice City Manatees cards"
@@ -1226,7 +1226,7 @@ sets:
       - id: cards-manatees-09
         area: vice-city
         section: "Vice City Manatees"
-        location: "#09 Tusi Taufua: Tequesta's Grand Majestic Gym. Bookshelf at the far-side kitchenette by the lobby, facing the Fitness Room."
+        location: "#09 Tusi Taufua: Tequesta's Grand Majestic Gym: cross the gym floor; far-side kitchenette by the lobby, bookshelf facing Fitness Room."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -1268,11 +1268,11 @@ sets:
       - id: cards-manatees-19
         area: vice-beach
         section: "Vice City Manatees"
-        location: "#19 Dominic Brizzolato: 247 store, Indigo St at Atlantic Ave. Back room's larger safe: 1739 (back door) or rob it."
+        location: "#19 Dominic Brizzolato: Vice Beach's 247, Indigo St at Atlantic Ave. Back room safe: 1739 (back door) or rob it."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
-          note: "Vice Beach, the safe in the back room of the 247 store on the corner of Indigo St and Atlantic Ave: the VI Field Guide, PowerPyx and IGN (a unique combination from robbing the 247, no number), and gta.wiki (a Vice Beach pin: the larger safe in the back room of the shop). The VI Field Guide and PowerPyx give the code, 1739, through the back door, or the robbery. The code is sourced, so the row is not gated Safe Word (as Narcos 22). No tool is named for the back door (VIFG: slip in; PowerPyx: break in), and robbing the store needs no tool, so the row keeps the area gate rather than First Impressions (owner ruling 2026-12-04). Ocean Beach is also the title of a main mission (later than this row's gate), so the line must not name it; the row takes Vice Beach. PowerPyx files Ocean Beach under Vice-Dale County. This is the Bronze card (VI Field Guide, PowerPyx, IGN). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. Line (owner ruling 5, 2026-12-04): leaves out the district name the guides use, Ocean Beach, which is a later main mission's title. (2026-12-04)"
+          note: "Vice Beach, the safe in the back room of the 247 store on the corner of Indigo St and Atlantic Ave: the VI Field Guide, PowerPyx and IGN (a unique combination from robbing the 247, no number), and gta.wiki (a Vice Beach pin: the larger safe in the back room of the shop). The VI Field Guide and PowerPyx give the code, 1739, through the back door, or the robbery. The code is sourced, so the row is not gated Safe Word (as Narcos 22). No tool is named for the back door (VIFG: slip in; PowerPyx: break in), and robbing the store needs no tool, so the row keeps the area gate rather than First Impressions (owner ruling 2026-12-04). Ocean Beach is also the title of a main mission (later than this row's gate), so the line must not name it; the row takes Vice Beach. PowerPyx files Ocean Beach under Vice-Dale County. This is the Bronze card (VI Field Guide, PowerPyx, IGN). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. Line (owner ruling 5, 2026-12-04): leaves out the district name the guides use, Ocean Beach, which is a later main mission's title, and gta.wiki's size word (larger) for the safe, for the 20-word cap. (2026-12-04)"
         sources:
           - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-manatees/
             title: "VI Field Guide: Vice City Manatees cards"
