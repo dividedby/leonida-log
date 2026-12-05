@@ -545,11 +545,11 @@ sets:
       - id: cards-narcos-02
         area: key-lento
         section: "Vice City Narcos"
-        location: "#02 Carl Kasey: placeholder."
+        location: "#02 Carl Kasey: Surfside Dr, eastern Key Lento. Beachside public basketball court; card among bags by the picnic bench."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
-          note: "Key Lento, the public basketball court on the coast, the card by the bench or on the ground beside it: the VI Field Guide (the picnic bench right next to the court by the beach), PowerPyx (amongst some bags under the bench next to the court), IGN (between a park bench and the court in the Key Lento Public Park on the east coast), Push Square (on the ground by a backpack near a picnic table next to the court on Surfside Dr, just southeast of Billie's Key Lento Gift Shop) and gta.wiki (on the ground next to shoes and a bag by the court). The object differs by guide (bench, bags beneath it, the ground beside it); the court is the constant. Billie's Key Lento Gift Shop (POI billies-key-lento-gift-shop) is gated Gear Up, later than this row, so the line must not name it. This is the Standard card (IGN), White in PowerPyx. Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1). (2026-12-04)"
+          note: "Key Lento, the public basketball court on the coast, the card by the bench or on the ground beside it: the VI Field Guide (the picnic bench right next to the court by the beach), PowerPyx (amongst some bags under the bench next to the court), IGN (between a park bench and the court in the Key Lento Public Park on the east coast), Push Square (on the ground by a backpack near a picnic table next to the court on Surfside Dr, just southeast of Billie's Key Lento Gift Shop) and gta.wiki (on the ground next to shoes and a bag by the court). The object differs by guide (bench, bags beneath it, the ground beside it); the court is the constant. Billie's Key Lento Gift Shop (POI billies-key-lento-gift-shop) is gated Gear Up, later than this row, so the line must not name it. This is the Standard card (IGN), White in PowerPyx. Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1). Line (owner ruling 5, 2026-12-04): leaves out IGN's park name, Key Lento Public Park, because the four-word name is a four-word run with IGN's sentence and no wording keeps it; the beach and the court place the card. Billie's gift shop is left out as later-gated. (2026-12-04)"
         sources:
           - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-narcos/
             title: "VI Field Guide: Vice City Narcos cards"
@@ -569,7 +569,7 @@ sets:
       - id: cards-narcos-09
         area: capri
         section: "Vice City Narcos"
-        location: "#09 Kyle Lewicki: placeholder."
+        location: "#09 Kyle Lewicki: West Mariana Ave, central Capri. Hair by Clair's back stairs; table where Antheia meets This Grace Boutique."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
@@ -590,11 +590,11 @@ sets:
       - id: cards-narcos-17
         area: capri
         section: "Vice City Narcos"
-        location: "#17 Dylan Ezequiel Mack Jr.: placeholder."
+        location: "#17 Dylan Ezequiel Mack Jr.: Azalea St, southeastern Capri. Fumigated house, purple and orange tent; living room TV stand."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
-          note: "Capri, the house wrapped in a purple and orange fumigation tent, the card on the TV stand in front of the TV: the VI Field Guide and PowerPyx (both warn that the air inside is poisonous, so be quick), IGN (the house being fumigated on Azalea St in southeastern Capri) and gta.wiki (a Capri pin: the living room, next to the TV). The VI Field Guide notes the poison: get in and out fast. This is the Silver card (VI Field Guide, PowerPyx, IGN). Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1). (2026-12-04)"
+          note: "Capri, the house wrapped in a purple and orange fumigation tent, the card on the TV stand in front of the TV: the VI Field Guide and PowerPyx (both warn that the air inside is poisonous, so be quick), IGN (the house being fumigated on Azalea St in southeastern Capri) and gta.wiki (a Capri pin: the living room, next to the TV). The VI Field Guide notes the poison: get in and out fast. This is the Silver card (VI Field Guide, PowerPyx, IGN). Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1). Line (owner ruling 5, 2026-12-04): leaves out the warning that the air inside hurts (not a locating detail) because the 20-word cap leaves no room after the street, the tent and the TV stand. (2026-12-04)"
         sources:
           - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-narcos/
             title: "VI Field Guide: Vice City Narcos cards"
@@ -611,7 +611,7 @@ sets:
       - id: cards-narcos-20
         area: watson-bay
         section: "Vice City Narcos"
-        location: "#20 Nicky McVee: placeholder."
+        location: "#20 Nicky McVee: Watson Bay, Seabell Ave near downtown. Enter the small blue house quickly, alarm ringing; kitchen fridge, side."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
@@ -632,7 +632,7 @@ sets:
       - id: cards-narcos-22
         area: watson-bay
         section: "Vice City Narcos"
-        location: "#22 Leroy Rook: placeholder."
+        location: "#22 Leroy Rook: Royal Bay Marina beside Watson Bay's river. Climb to the second-floor office; the safe opens with 0135."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
@@ -653,7 +653,7 @@ sets:
       - id: cards-narcos-08
         area: bayside
         section: "Vice City Narcos"
-        location: "#08 Kyle Lewicki: placeholder."
+        location: "#08 Kyle Lewicki: Bayside's coastal Dynamix Fitness gym. Back southwest hallway; purple cushioned bench at the shower entrance."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -674,7 +674,7 @@ sets:
       - id: cards-narcos-03
         area: la-perle
         section: "Vice City Narcos"
-        location: "#03 Branko Roncevic: placeholder."
+        location: "#03 Branko Roncevic: south La Perle. Red house's porch opposite NW 9th Ave's bus stop; walk up, check the railing."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -695,7 +695,7 @@ sets:
       - id: cards-narcos-06
         area: downtown-vice-city
         section: "Vice City Narcos"
-        location: "#06 Christoph Schulz: placeholder."
+        location: "#06 Christoph Schulz: Sahara Arena, northeastern Downtown. Eris's second floor: through the door past fitting rooms; staff cabinet's middle shelf."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -716,7 +716,7 @@ sets:
       - id: cards-narcos-11
         area: downtown-vice-city
         section: "Vice City Narcos"
-        location: "#11 Beck R. Heffer: placeholder."
+        location: "#11 Beck R. Heffer: northern Downtown, Courthouse train station. Climb the steps; western bench's edge, in the row of seats."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -737,11 +737,11 @@ sets:
       - id: cards-narcos-13
         area: downtown-vice-city
         section: "Vice City Narcos"
-        location: "#13 Otis Adams: placeholder."
+        location: "#13 Otis Adams: west side, NE 1st St meets SW 1st St. CBA Independent's south storage room: open locker 13."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
-          note: "Downtown, the storage room of the CBA Independent construction site, the card in a locker: the VI Field Guide and PowerPyx (the storage room on the south side of the site) and IGN (locker 13 in the storage room at the back of the site, on the corner of NE 1st St and SW 1st St in western Downtown). gta.wiki has no pin for this card. This is the Silver card (VI Field Guide, PowerPyx, IGN). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. (2026-12-04)"
+          note: "Downtown, the storage room of the CBA Independent construction site, the card in a locker: the VI Field Guide and PowerPyx (the storage room on the south side of the site) and IGN (locker 13 in the storage room at the back of the site, on the corner of NE 1st St and SW 1st St in western Downtown). gta.wiki has no pin for this card. This is the Silver card (VI Field Guide, PowerPyx, IGN). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. Line (owner ruling 5, 2026-12-04): leaves out the town name, Downtown (the row's area; western stays as the west side), and the word construction for the site: every wording that keeps them with both streets, the storage room and locker 13 overlaps IGN's sentence at 0.6 or more, or passes 20 words. (2026-12-04)"
         sources:
           - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-narcos/
             title: "VI Field Guide: Vice City Narcos cards"
@@ -755,11 +755,11 @@ sets:
       - id: cards-narcos-16
         area: downtown-vice-city
         section: "Vice City Narcos"
-        location: "#16 Dylan Ezequiel Mack Jr.: placeholder."
+        location: "#16 Dylan Ezequiel Mack Jr.: Sahara Arena, northeastern Downtown. Centre of the arena; base of the basketball hoop sculpture."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
-          note: "Downtown, the middle of Sahara Arena, the card at the foot or base of the big basketball hoop sculpture: the VI Field Guide, PowerPyx, IGN (the base of the large sculpture in the centre of the arena, northeastern Downtown) and gta.wiki (a Vice City pin, the same words) agree. The name is spelled Eequiel by the VI Field Guide and PowerPyx and Ezequiel by IGN and gta.wiki; the row uses Ezequiel. The Sahara Arena POI is gated Welcome to Vice City, the same as this row. This is the Bronze card (VI Field Guide, PowerPyx, IGN). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. (2026-12-04)"
+          note: "Downtown, the middle of Sahara Arena, the card at the foot or base of the big basketball hoop sculpture: the VI Field Guide, PowerPyx, IGN (the base of the large sculpture in the centre of the arena, northeastern Downtown) and gta.wiki (a Vice City pin, the same words) agree. The name is spelled Eequiel by the VI Field Guide and PowerPyx and Ezequiel by IGN and gta.wiki; the row uses Ezequiel. The Sahara Arena POI is gated Welcome to Vice City, the same as this row. This is the Bronze card (VI Field Guide, PowerPyx, IGN). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. Line (owner ruling 5, 2026-12-04): leaves out the size word (big, large) for the sculpture. (2026-12-04)"
         sources:
           - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-narcos/
             title: "VI Field Guide: Vice City Narcos cards"
@@ -776,11 +776,11 @@ sets:
       - id: cards-narcos-05
         area: vice-city
         section: "Vice City Narcos"
-        location: "#05 Antoine Bello: placeholder."
+        location: "#05 Antoine Bello: Tequesta's I-97 flyover. Green bench between the basketball courts below; card by a white bag under it."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
-          note: "Tequesta, under the flyover with two basketball courts, the card next to a white bag under a green bench: the VI Field Guide and PowerPyx, with gta.wiki's pin under Vice City (on the basketball court, next to a white backpack and a green bench) agreeing on the objects. CONFLICT (place): IGN describes the same flyover and courts (a backpack resting against a bench between two courts, under the I-97 bridge) but puts them in southeastern Salton, not Tequesta. The row follows the VI Field Guide and PowerPyx; Tequesta has no area of its own, so the row sits on Vice City (Salton would be area salton; the gate is the same either way). gta.wiki also has an Antoine Bello pin under Key Lento on a rooftop in a yellow box; it reads as loot and is not used. This is the Standard card (IGN), White in PowerPyx. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. (2026-12-04)"
+          note: "Tequesta, under the flyover with two basketball courts, the card next to a white bag under a green bench: the VI Field Guide and PowerPyx, with gta.wiki's pin under Vice City (on the basketball court, next to a white backpack and a green bench) agreeing on the objects. CONFLICT (place): IGN describes the same flyover and courts (a backpack resting against a bench between two courts, under the I-97 bridge) but puts them in southeastern Salton, not Tequesta. The row follows the VI Field Guide and PowerPyx; Tequesta has no area of its own, so the row sits on Vice City (Salton would be area salton; the gate is the same either way). gta.wiki also has an Antoine Bello pin under Key Lento on a rooftop in a yellow box; it reads as loot and is not used. This is the Standard card (IGN), White in PowerPyx. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. Line (owner ruling 5, 2026-12-04): leaves out the count of courts (two), a size-type word; the courts under the flyover stay. (2026-12-04)"
         sources:
           - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-narcos/
             title: "VI Field Guide: Vice City Narcos cards"
@@ -797,7 +797,7 @@ sets:
       - id: cards-narcos-19
         area: vice-city
         section: "Vice City Narcos"
-        location: "#19 Nicky McVee: placeholder."
+        location: "#19 Nicky McVee: SW 9th St, Peacock Bay. Ladder onto The Ortega Rooms' rear roof; white folding chair, underneath."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -818,11 +818,11 @@ sets:
       - id: cards-narcos-01
         area: vice-beach
         section: "Vice City Narcos"
-        location: "#01 Bryson Powers: placeholder."
+        location: "#01 Bryson Powers: southern Washington Beach, Vice Beach. Step inside the lifeguard hut; the card lies on its table."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
-          note: "Vice Beach, a lifeguard hut on the beach, the card inside: the VI Field Guide (on the table inside the hut), PowerPyx (on a table inside the lifeguard hut), IGN (wedged in a magazine on a ledge in the lifeguard booth on the beach in southern Washington Beach) and gta.wiki (a Vice Beach pin: in the lifeguard hut). This is the permanent copy and the row names it. A second copy lies in the Starlet Motel laundry room (gta.wiki: on the right-hand washer, and a Port Gellhorn pin calling it a second spot; Push Square: on a laundry unit along the back wall, through the laundry-room door past the two palm trees in the parking lot) and is lost after Chapter 2, so the card is not missable. This matches the motel-cards item (data/curated/items/checking-out.yaml), which already names the lifeguard hut as the later copy, so the item is unchanged. CONFLICT (minor, no change to the row): Push Square calls the motel copy missable after Chapter 2 and lists no other copy (its Narcos page is a work in progress with five cards); the VI Field Guide, PowerPyx, IGN and gta.wiki name the hut and the VI Field Guide marks no Narcos card missable, so the row follows them. Washington Beach is not an area, so the row takes Vice Beach. This is the Standard card (IGN), White in PowerPyx. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. (2026-12-04)"
+          note: "Vice Beach, a lifeguard hut on the beach, the card inside: the VI Field Guide (on the table inside the hut), PowerPyx (on a table inside the lifeguard hut), IGN (wedged in a magazine on a ledge in the lifeguard booth on the beach in southern Washington Beach) and gta.wiki (a Vice Beach pin: in the lifeguard hut). This is the permanent copy and the row names it. A second copy lies in the Starlet Motel laundry room (gta.wiki: on the right-hand washer, and a Port Gellhorn pin calling it a second spot; Push Square: on a laundry unit along the back wall, through the laundry-room door past the two palm trees in the parking lot) and is lost after Chapter 2, so the card is not missable. This matches the motel-cards item (data/curated/items/checking-out.yaml), which already names the lifeguard hut as the later copy, so the item is unchanged. CONFLICT (minor, no change to the row): Push Square calls the motel copy missable after Chapter 2 and lists no other copy (its Narcos page is a work in progress with five cards); the VI Field Guide, PowerPyx, IGN and gta.wiki name the hut and the VI Field Guide marks no Narcos card missable, so the row follows them. Washington Beach is not an area, so the row takes Vice Beach. This is the Standard card (IGN), White in PowerPyx. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. Line (owner ruling 5, 2026-12-04): follows the VI Field Guide and PowerPyx on the object (the table inside the hut) and leaves out IGN's magazine on a ledge, which conflicts with it. (2026-12-04)"
         sources:
           - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-narcos/
             title: "VI Field Guide: Vice City Narcos cards"
@@ -842,7 +842,7 @@ sets:
       - id: cards-narcos-15
         area: vice-beach
         section: "Vice City Narcos"
-        location: "#15 Otis Adams: placeholder."
+        location: "#15 Otis Adams: Bonita Ct, southeastern Washington Beach. Pink apartment building, second-floor balcony; card rests atop its railing."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -863,7 +863,7 @@ sets:
       - id: cards-narcos-18
         area: vice-beach
         section: "Vice City Narcos"
-        location: "#18 Dylan Ezequiel Mack Jr.: placeholder."
+        location: "#18 Dylan Ezequiel Mack Jr.: Washington Beach's Amphitrite: southwest spiral stairs, ladders, highest roof; a book by the electrical box."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -884,11 +884,11 @@ sets:
       - id: cards-narcos-21
         area: vice-beach
         section: "Vice City Narcos"
-        location: "#21 Nicky McVee: placeholder."
+        location: "#21 Nicky McVee: Harborside Ave. Beach Rose Apartments' rooftop court: card by a red gym bag under the centre basket."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
-          note: "Vice Beach, the basketball court on the roof of the Beach Rose Apartments, the card next to a red bag: the VI Field Guide and PowerPyx (listed under Ocean Beach), IGN (a red gym bag underneath the centre basket, the building on Harborside Ave in Ocean Beach) and gta.wiki (a Vice Beach pin: the rooftop basketball courts). Ocean Beach is also the title of a main mission (later than this row's gate), so the line must not name it; the row takes Vice Beach. The VI Field Guide lists it among the basketball-court cards. This is the Gold card (VI Field Guide, PowerPyx, IGN). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. (2026-12-04)"
+          note: "Vice Beach, the basketball court on the roof of the Beach Rose Apartments, the card next to a red bag: the VI Field Guide and PowerPyx (listed under Ocean Beach), IGN (a red gym bag underneath the centre basket, the building on Harborside Ave in Ocean Beach) and gta.wiki (a Vice Beach pin: the rooftop basketball courts). Ocean Beach is also the title of a main mission (later than this row's gate), so the line must not name it; the row takes Vice Beach. The VI Field Guide lists it among the basketball-court cards. This is the Gold card (VI Field Guide, PowerPyx, IGN). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. Line (owner ruling 5, 2026-12-04): leaves out the town name, Vice Beach (the row's area), because the line with it overlaps IGN's sentence at 0.6 or more or passes 20 words; the guides' district name, Ocean Beach, is a later main mission's title and is not used. (2026-12-04)"
         sources:
           - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-narcos/
             title: "VI Field Guide: Vice City Narcos cards"
@@ -905,11 +905,11 @@ sets:
       - id: cards-narcos-10
         area: hamlet
         section: "Vice City Narcos"
-        location: "#10 Beck R. Heffer: placeholder."
+        location: "#10 Beck R. Heffer: Palmetto Ave at Cicada Ave. Climb Te Invito's rear ladder; roof, arch ledge above the entrance."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
-          note: "Hamlet, the arch on the roof of Te Invito, the card on its ledge, reached by a ladder round the back: the VI Field Guide and PowerPyx (the ladder round the back) and IGN (the ledge of the arch in the tower above the entrance to Te Invito, on the corner of Palmetto Ave and Cicada Ave); gta.wiki's pin says only on top of the building. PowerPyx files Hamlet under Mariana County, a slip: areas.yaml and the VI Field Guide put Hamlet in Vice-Dale County, so the row takes the Vice City gate. No tool is needed, only the climb. This is the Silver card (VI Field Guide, PowerPyx, IGN). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. (2026-12-04)"
+          note: "Hamlet, the arch on the roof of Te Invito, the card on its ledge, reached by a ladder round the back: the VI Field Guide and PowerPyx (the ladder round the back) and IGN (the ledge of the arch in the tower above the entrance to Te Invito, on the corner of Palmetto Ave and Cicada Ave); gta.wiki's pin says only on top of the building. PowerPyx files Hamlet under Mariana County, a slip: areas.yaml and the VI Field Guide put Hamlet in Vice-Dale County, so the row takes the Vice City gate. No tool is needed, only the climb. This is the Silver card (VI Field Guide, PowerPyx, IGN). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. Line (owner ruling 5, 2026-12-04): leaves out the town name, Hamlet (the row's area), and IGN's tower over the entrance: with the streets, the ladder, the roof and the arch ledge, no wording that adds the tower fits the 20-word cap. (2026-12-04)"
         sources:
           - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-narcos/
             title: "VI Field Guide: Vice City Narcos cards"
@@ -926,7 +926,7 @@ sets:
       - id: cards-narcos-14
         area: vice-dale-county
         section: "Vice City Narcos"
-        location: "#14 Otis Adams: placeholder."
+        location: "#14 Otis Adams: Vice City airport, central terminal. A black chair stands against the wall; card on its seat."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -947,7 +947,7 @@ sets:
       - id: cards-narcos-23
         area: vice-dale-county
         section: "Vice City Narcos"
-        location: "#23 Leroy Rook: placeholder."
+        location: "#23 Leroy Rook: Calderone Ave, southern Vice-Dale. Apollo Aggregates' warehouse: check inner offices; safe rests on a corner filing cabinet."
         visible_after_mission: safe-word
         evidence:
           basis: safe-bound
@@ -968,11 +968,11 @@ sets:
       - id: cards-narcos-07
         area: port-gellhorn
         section: "Vice City Narcos"
-        location: "#07 Kyle Lewicki: placeholder."
+        location: "#07 Kyle Lewicki: Washburn Ave, Port Gellhorn. Climb the basketball courts' southernmost bleachers; card waits up top."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
-          note: "Port Gellhorn, the basketball courts: the VI Field Guide and PowerPyx (the southernmost bleacher), IGN (the top seat of the southernmost bleacher next to the courts off Washburn Ave), Push Square (the bleachers at the back of the court on Gellhorn Ave) and gta.wiki (on the wooden bench by the fence at the court). IGN and Push Square name different streets, Washburn Ave and Gellhorn Ave. The VI Field Guide lists it among the basketball-court cards. This is the Silver card (VI Field Guide, PowerPyx, IGN). Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide files Kelly County under Chapter 2 but no source ties the card to a mission, as with the reading material's Port Gellhorn and Ambrosia rows). (2026-12-04)"
+          note: "Port Gellhorn, the basketball courts: the VI Field Guide and PowerPyx (the southernmost bleacher), IGN (the top seat of the southernmost bleacher next to the courts off Washburn Ave), Push Square (the bleachers at the back of the court on Gellhorn Ave) and gta.wiki (on the wooden bench by the fence at the court). IGN and Push Square name different streets, Washburn Ave and Gellhorn Ave. The VI Field Guide lists it among the basketball-court cards. This is the Silver card (VI Field Guide, PowerPyx, IGN). Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide files Kelly County under Chapter 2 but no source ties the card to a mission, as with the reading material's Port Gellhorn and Ambrosia rows). Line (owner ruling 5, 2026-12-04): names Washburn Ave (IGN) and leaves out Push Square's Gellhorn Ave, which disagrees with it. (2026-12-04)"
         sources:
           - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-narcos/
             title: "VI Field Guide: Vice City Narcos cards"
@@ -992,11 +992,11 @@ sets:
       - id: cards-narcos-12
         area: port-gellhorn
         section: "Vice City Narcos"
-        location: "#12 Beck R. Heffer: placeholder."
+        location: "#12 Beck R. Heffer: Port Gellhorn's southeast, I-404. Powell's lumber warehouse: find the office; corkboard's corner, above the PC."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
-          note: "Port Gellhorn, the office of the Powell's Construction & Lumber Supply warehouse on I-404, the card on a corkboard above the computer: the VI Field Guide, PowerPyx (above a PC) and Push Square (above the computer; through the staff-only corridor at the back, the office on the left), IGN (the corner of a corkboard behind a monitor, in southeastern Port Gellhorn) and gta.wiki (a notice board in the staff area). CONFLICT (gate): Push Square says to break into the office and gta.wiki says the door is alarm-secured; the VI Field Guide, PowerPyx and IGN mention no break-in. Push Square is B-C and gta.wiki B, below the bar for a break-in against three tier-A guides that say nothing, so the row follows the tier-A side: no break-in, and the Snap Gun gate (First Impressions, safe-bound) is not used. PowerPyx files Port Gellhorn under Leonard County, a slip. This is the Orange card (VI Field Guide, PowerPyx, IGN). Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide files Kelly County under Chapter 2 but no source ties the card to a mission, as with the reading material's Port Gellhorn and Ambrosia rows). (2026-12-04)"
+          note: "Port Gellhorn, the office of the Powell's Construction & Lumber Supply warehouse on I-404, the card on a corkboard above the computer: the VI Field Guide, PowerPyx (above a PC) and Push Square (above the computer; through the staff-only corridor at the back, the office on the left), IGN (the corner of a corkboard behind a monitor, in southeastern Port Gellhorn) and gta.wiki (a notice board in the staff area). CONFLICT (gate): Push Square says to break into the office and gta.wiki says the door is alarm-secured; the VI Field Guide, PowerPyx and IGN mention no break-in. Push Square is B-C and gta.wiki B, below the bar for a break-in against three tier-A guides that say nothing, so the row follows the tier-A side: no break-in, and the Snap Gun gate (First Impressions, safe-bound) is not used. PowerPyx files Port Gellhorn under Leonard County, a slip. This is the Orange card (VI Field Guide, PowerPyx, IGN). Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide files Kelly County under Chapter 2 but no source ties the card to a mission, as with the reading material's Port Gellhorn and Ambrosia rows). Line (owner ruling 5, 2026-12-04): shortens the business name, Powell's Construction & Lumber Supply, to Powell's lumber warehouse, because the full name is a four-word run with IGN's sentence and no wording keeps it. (2026-12-04)"
         sources:
           - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-narcos/
             title: "VI Field Guide: Vice City Narcos cards"
@@ -1016,7 +1016,7 @@ sets:
       - id: cards-narcos-24
         area: belville
         section: "Vice City Narcos"
-        location: "#24 Leroy Rook: placeholder."
+        location: "#24 Leroy Rook: southern Belville's Harmony Dr. Search the large cream house's bedroom closet; safe sits up on its shelf."
         visible_after_mission: safe-word
         evidence:
           basis: safe-bound
@@ -1037,7 +1037,7 @@ sets:
       - id: cards-narcos-04
         area: leonard-county
         section: "Vice City Narcos"
-        location: "#04 Andre Stevenson: placeholder."
+        location: "#04 Andre Stevenson: Waning Sands' outdoor mall. Baller World's frontage has a statue on basketballs; check behind, beneath the mannequins."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
