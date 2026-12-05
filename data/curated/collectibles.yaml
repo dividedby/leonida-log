@@ -41,7 +41,7 @@ sets:
     visible_after_mission: gone-fishing
     evidence:
       basis: two-sources
-      note: 'The game counts sets (18 sets, 480 cards; 15 sets are the game''s 100% and any 3 earn Don''t Touch My Deck; gta.wiki, VI Field Guide, KeenGamer), so the spots are grouped by set and the set counts in sections (owner ruling 2026-12-03, option A, by set): each card''s section is its set''s name, rows within a set run along the map by place, and people browse by place on the Map''s area sheets. Sets land whole, one or two per PR, because a sections-counted set is complete once all 18 sections exist; until then the set keeps its hand counter, and a data test holds each listed section to exactly its set''s card count. Listed so far: Vice City Flamingos (24), Vice City Narcos (24), Vice City Manatees (24), Vice City Club De Futbol (30), Liberty City Swingers (24), Liberty City Penetrators (24), Los Santos Corkers (24), Los Santos Panic (24), Los Santos Pounders (24), Backyard Wrestling (12) and Delights Dancers (18). Spot ids are cards-<stem>-NN with NN the card''s in-game number (Progress, Collections, Collectible Cards; VI Field Guide and PowerPyx agree); the stems still to come are wrath, antm, jack-of-hearts, nine1nine, ratface, right-wing and ed-comics. A card with two copies counts once, so its row names the permanent copy. gta.wiki says the sets unlock after Gone Fishing; VI Field Guide says from Chapter 1 with no mission named. "From the start" is read as the first free-roam mission. Sold cards stay counted. None of the Starlet Motel''s three Chapter 2 cards is missable: Vicki (Delights 1) has a later copy on a Southside rooftop (IGN, Push Square; owner ruling 2026-12-04, reversing the 2026-12-03 reading that the motel copy was her only one, as the VI Field Guide and PowerPyx say), and Victor Maravilla (Corkers 2) and Bryson Powers (Narcos 1) are second copies with permanent ones elsewhere (VI Field Guide, PowerPyx, gta.wiki).'
+      note: 'The game counts sets (18 sets, 480 cards; 15 sets are the game''s 100% and any 3 earn Don''t Touch My Deck; gta.wiki, VI Field Guide, KeenGamer), so the spots are grouped by set and the set counts in sections (owner ruling 2026-12-03, option A, by set): each card''s section is its set''s name, rows within a set run along the map by place, and people browse by place on the Map''s area sheets. Sets land whole, one or two per PR, because a sections-counted set is complete once all 18 sections exist; until then the set keeps its hand counter, and a data test holds each listed section to exactly its set''s card count. Listed so far: Vice City Flamingos (24), Vice City Narcos (24), Vice City Manatees (24), Vice City Club De Futbol (30), Liberty City Swingers (24), Liberty City Penetrators (24), Liberty City Wrath (24), Los Santos Corkers (24), Los Santos Panic (24), Los Santos Pounders (24), Backyard Wrestling (12) and Delights Dancers (18). Spot ids are cards-<stem>-NN with NN the card''s in-game number (Progress, Collections, Collectible Cards; VI Field Guide and PowerPyx agree); the stems still to come are antm, jack-of-hearts, nine1nine, ratface, right-wing and ed-comics. A card with two copies counts once, so its row names the permanent copy. gta.wiki says the sets unlock after Gone Fishing; VI Field Guide says from Chapter 1 with no mission named. "From the start" is read as the first free-roam mission. Sold cards stay counted. None of the Starlet Motel''s three Chapter 2 cards is missable: Vicki (Delights 1) has a later copy on a Southside rooftop (IGN, Push Square; owner ruling 2026-12-04, reversing the 2026-12-03 reading that the motel copy was her only one, as the VI Field Guide and PowerPyx say), and Victor Maravilla (Corkers 2) and Bryson Powers (Narcos 1) are second copies with permanent ones elsewhere (VI Field Guide, PowerPyx, gta.wiki).'
     sources:
       - url: https://gta.wiki/w/Collectible_Card_Sets
         title: "gta.wiki: Collectible Card Sets"
@@ -3175,6 +3175,459 @@ sets:
             accessed: 2026-12-05
           - url: https://gta.wiki/w/Collectible_Card_Sets
             title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-wrath-03
+        area: key-lento
+        section: "Liberty City Wrath"
+        location: "#03 Dartanyon Pearson: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Key Lento, a white waterfront house on Sunset Dr, the card by the TV in the living room: PowerPyx (next to the TV in the living room), IGN (on a shelf underneath the TV inside the white waterfront house on Sunset Dr in southwestern Key Lento) and Push Square (number 3; inside the white beach house on Sunset Dr, a few houses down from the Christmas House, in the living room beneath the television) agree; gta.wiki's Key Lento pin says inside, upstairs, and the VI Field Guide says the shelf over the fireplace in a house in the north of Key Lento. CONFLICT (position; the place and gate don't change): the VI Field Guide's fireplace and north against the TV and southwest of PowerPyx, IGN and Push Square, and gta.wiki's upstairs against the living room; the row follows PowerPyx, IGN and Push Square. Break-in: the VI Field Guide alone says it counts as a break-in; PowerPyx, IGN, Push Square and gta.wiki describe going inside with none, and one tier-A break-in claim against tier-A silence is not a break-in (Penetrators 4, 16 and 19, owner precedent 2026-12-05), so the row takes no break-in; a Snap Gun break-in would gate it at First Impressions as a safe bound. Sunset is a main mission's title gated later than this row, so a line must not name Sunset Dr. Key Lento has its own area. This is the Standard card (IGN). Number 3 is the VI Field Guide's and Push Square's and matches PowerPyx's list order. Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1). (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/
+            title: "VI Field Guide: collectible cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-liberty-city-wrath-collectible-card-set-locations/
+            title: "PowerPyx: Liberty City Wrath card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Liberty_City_Wrath_Football_Card_Locations
+            title: "IGN: all Liberty City Wrath football card locations"
+            accessed: 2026-12-05
+          - url: https://www.pushsquare.com/guides/gta-6-liberty-city-wrath-card-locations
+            title: "Push Square: Liberty City Wrath card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-wrath-17
+        area: leonida-keys
+        section: "Liberty City Wrath"
+        location: "#17 B'ryan Barnett: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Bobcat Key, the ledge outside the window of a burger food truck by the beach parking lot on Loggerhead Rd: PowerPyx (on the food truck; filed under Mariana County as Bobcat Bight) and IGN (on the ledge outside the window of the Perry's Famous Wide Burgers food truck next to the parking lot to the beach on Loggerhead Rd in northern Bobcat Key). gta.wiki's B'ryan Barnett (Silver) pin sits in Capri with no text, away from the Keys, and is outvoted by the two tier-A guides, so it is recorded here only. The guides spell the place Bobcat Bight and Bobcat Key. Bobcat Key has no area of its own, so the row sits on Leonida Keys. This is the Silver card (PowerPyx, IGN, gta.wiki). Number 17: its place in PowerPyx's list, which follows the in-game menu; the numbers the VI Field Guide (2, 3, 4, 11 and 20) and Push Square (3 and 4) print agree with that order. Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1). (2026-12-05)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-liberty-city-wrath-collectible-card-set-locations/
+            title: "PowerPyx: Liberty City Wrath card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Liberty_City_Wrath_Football_Card_Locations
+            title: "IGN: all Liberty City Wrath football card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-wrath-07
+        area: capri
+        section: "Liberty City Wrath"
+        location: "#07 Christian Yee: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "Capri, the top level of the bleachers on the east side of the Jackals' football field off US-183: IGN (on the highest level of the bleachers on the eastern side of the Jackal's football field off of US-183 in southeastern Capri) and gta.wiki's Christian Yee (Silver) pin, which sits in Capri with no text; PowerPyx files the card under Vice Beach, Ocean Beach, at the top of the spectator stand, with no landmark (its entry for card 1 in Belville has the same wording). CONFLICT (place and gate): Capri (Mariana County, Gone Fishing) against Ocean Beach (Vice Beach, Welcome to Vice City). The two tier-A guides split one to one, the VI Field Guide and Push Square have no entry, and gta.wiki's text-less Capri pin sides with IGN, so the row follows IGN and the pin and is best-guess for an owner ruling; the Vice Beach reading would gate it at Welcome to Vice City. The Jackals' field also holds Futbol 5's row (southeastern Capri). Ocean Beach is also a main mission title, gated later than a Gone Fishing row, so a line must not name it. Capri has its own area. This is the Silver card (PowerPyx, IGN, gta.wiki). Number 7: its place in PowerPyx's list, which follows the in-game menu; the numbers the VI Field Guide (2, 3, 4, 11 and 20) and Push Square (3 and 4) print agree with that order. Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1). (2026-12-05)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-liberty-city-wrath-collectible-card-set-locations/
+            title: "PowerPyx: Liberty City Wrath card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Liberty_City_Wrath_Football_Card_Locations
+            title: "IGN: all Liberty City Wrath football card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-wrath-24
+        area: watson-bay
+        section: "Liberty City Wrath"
+        location: "#24 Thien Trinh: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Watson Bay, the top of the tower on The Bitehouse's roof: PowerPyx (at the top of the tower on The Bitehouse roof) and IGN (on the ledge of the glass on top of the tallest tower on the water of the Bitehouse restaurant on Longship Dr in western Watson Bay), with gta.wiki's Watson Bay pin (Gold: at the top of the tower on the north end of The Bitehouse roof) matching. The Bitehouse has no POI row. Watson Bay has its own area. This is the Gold card (PowerPyx, IGN, gta.wiki). Number 24: its place in PowerPyx's list, which follows the in-game menu; the numbers the VI Field Guide (2, 3, 4, 11 and 20) and Push Square (3 and 4) print agree with that order. Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1). (2026-12-05)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-liberty-city-wrath-collectible-card-set-locations/
+            title: "PowerPyx: Liberty City Wrath card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Liberty_City_Wrath_Football_Card_Locations
+            title: "IGN: all Liberty City Wrath football card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-wrath-02
+        area: la-perle
+        section: "Liberty City Wrath"
+        location: "#02 Alvin Orlowski: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "La Perle, the bookshelf at the entrance of apartment 16, top floor of a yellow apartment complex east of the Drip Drops clothing store: the VI Field Guide (the top-floor apartment just east of the Drip Drops clothing store), PowerPyx (a top floor apartment directly east of the Drip Drops clothing store) and IGN (on the third shelf from the bottom of a bookshelf against the wall at the entrance to apartment 16 on the third floor of the yellow apartment complex off Mirimar Dr), with gta.wiki's Vice City pin (third floor, room 16) matching. gta.wiki's Key Lento pin, 'inside the building, in front of the garage, in a yellow box', reads as yellow-box loot and is left out. Drip Drops is a POI gated Welcome to Vice City, the row's own gate. La Perle has its own area. This is the Standard card (IGN). Number 2 is the VI Field Guide's and matches PowerPyx's list order. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/
+            title: "VI Field Guide: collectible cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-liberty-city-wrath-collectible-card-set-locations/
+            title: "PowerPyx: Liberty City Wrath card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Liberty_City_Wrath_Football_Card_Locations
+            title: "IGN: all Liberty City Wrath football card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-wrath-06
+        area: salton
+        section: "Liberty City Wrath"
+        location: "#06 Tayson Briggs: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Salton, the back second-floor patio of a liquor store: PowerPyx (on the terrace) and IGN (on the stone railing around the back, second floor patio of the Partytown U.S.A. liquor store on the corner of SW 17th St and SW 7th Ave in southern Salton); gta.wiki's Vice City pin (Standard) has no text. PowerPyx's terrace names no building, so the match rests on terrace and patio reading as one. Salton has its own area. This is the Standard card (IGN, gta.wiki). Number 6: its place in PowerPyx's list, which follows the in-game menu; the numbers the VI Field Guide (2, 3, 4, 11 and 20) and Push Square (3 and 4) print agree with that order. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. (2026-12-05)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-liberty-city-wrath-collectible-card-set-locations/
+            title: "PowerPyx: Liberty City Wrath card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Liberty_City_Wrath_Football_Card_Locations
+            title: "IGN: all Liberty City Wrath football card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-wrath-18
+        area: rockridge
+        section: "Liberty City Wrath"
+        location: "#18 B'ryan Barnett: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Rockridge, the sign or billboard above the corner of NW 9th St and NW 5th St: PowerPyx (on top of the Alpha Sports sign) and gta.wiki's Vice City pin (Gold: on top of the Alpha Sports sign) agree; IGN (on the corner of the catwalk surrounding the billboard on the corner of NW 9th St and NW 5th St in central Rockridge) names a billboard with a catwalk where the others say a sign, and no source says the billboard is Alpha Sports'. The two are read as one spot (the place and gate don't change); the line may give both words. The Alpha Sports shops are POIs gated Welcome to Vice City, the row's own gate. Rockridge has its own area. This is the Gold card (PowerPyx, IGN, gta.wiki). Number 18: its place in PowerPyx's list, which follows the in-game menu; the numbers the VI Field Guide (2, 3, 4, 11 and 20) and Push Square (3 and 4) print agree with that order. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. (2026-12-05)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-liberty-city-wrath-collectible-card-set-locations/
+            title: "PowerPyx: Liberty City Wrath card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Liberty_City_Wrath_Football_Card_Locations
+            title: "IGN: all Liberty City Wrath football card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-wrath-05
+        area: vice-city
+        section: "Liberty City Wrath"
+        location: "#05 Bruce Goosen: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Port Vice City, inside a fire station: IGN (on top of a uniform shelving unit on the corner in the staff hallway behind reception at the Vice-Dale County Fire Rescue Station No. 35 on Gulf St in central Port Vice City) and PowerPyx (in the changing room, Port Vice City, no building named). The two agree on the town only: the changing room and the staff hallway's shelving unit may be one place or two, and no other source settles it, so the row is best-guess and follows IGN's named building. gta.wiki's Bruce Goosen pins are a Key Lento one, 'inside the garage, in a yellow box' (loot, left out), and a Leonida pin (Standard) with no text. Port Vice City has no area of its own, so the row sits on Vice City. This is the Standard card (IGN, gta.wiki). Number 5: its place in PowerPyx's list, which follows the in-game menu; the numbers the VI Field Guide (2, 3, 4, 11 and 20) and Push Square (3 and 4) print agree with that order. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. (2026-12-05)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-liberty-city-wrath-collectible-card-set-locations/
+            title: "PowerPyx: Liberty City Wrath card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Liberty_City_Wrath_Football_Card_Locations
+            title: "IGN: all Liberty City Wrath football card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-wrath-12
+        area: vice-city
+        section: "Liberty City Wrath"
+        location: "#12 Anthony Poke II: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Peacock Bay, the stairs by the driveway of a villa: PowerPyx (on the stairs next to the driveway) and IGN (on top of the steps leading up the villa on the U-shaped driveway off Emory Ave in southwestern Peacock Bay), with gta.wiki's Vice City pin (Navy Blue: on the stairs next to the driveway) matching. Peacock Bay has no area of its own, so the row sits on Vice City. This is the Blue card (PowerPyx), Navy Blue in IGN and gta.wiki. Number 12: its place in PowerPyx's list, which follows the in-game menu; the numbers the VI Field Guide (2, 3, 4, 11 and 20) and Push Square (3 and 4) print agree with that order. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. (2026-12-05)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-liberty-city-wrath-collectible-card-set-locations/
+            title: "PowerPyx: Liberty City Wrath card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Liberty_City_Wrath_Football_Card_Locations
+            title: "IGN: all Liberty City Wrath football card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-wrath-16
+        area: vice-city
+        section: "Liberty City Wrath"
+        location: "#16 B'ryan Barnett: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Crosstown, the roof of the Cappa Appliance building on NE 4th Ave, by a chair: PowerPyx (on the rooftop next to a chair) and IGN (underneath a chair next to the roof access door on top of the Cappa Appliance building on NE 4th Ave in northern Crosstown); gta.wiki's Vice City pin (Bronze) has no text. Crosstown is part of a main mission title (Crosstown Traffic) gated later than this row, so a line must not name it. Crosstown has no area of its own, so the row sits on Vice City. This is the Bronze card (PowerPyx, IGN, gta.wiki). Number 16: its place in PowerPyx's list, which follows the in-game menu; the numbers the VI Field Guide (2, 3, 4, 11 and 20) and Push Square (3 and 4) print agree with that order. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. (2026-12-05)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-liberty-city-wrath-collectible-card-set-locations/
+            title: "PowerPyx: Liberty City Wrath card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Liberty_City_Wrath_Football_Card_Locations
+            title: "IGN: all Liberty City Wrath football card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-wrath-21
+        area: vice-city
+        section: "Liberty City Wrath"
+        location: "#21 Robbie Stine: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Crosstown, the safe in the bedroom of the house with the dog, at the end of the corridor: PowerPyx (inside the house with the dog, in a safe in the bedroom at the end of the corridor) and gta.wiki's Vice City pin (inside the house with the dog, in a safe, code 6961); IGN (inside a safe on top of a dresser in the corner of the bedroom inside a brown and tan camper under the I-97 bridge on the border of Crosstown and La Perle) names a camper and a dresser where the others say a house, a split on the building's name that leaves the place alone. Code: PowerPyx says it changes every game and is on a sticky note in the house near the kitchen door (or open the safe with explosives); gta.wiki gives a fixed 6961; IGN gives none. The code's source is stated and the way in needs no tool, so the row is not gated Safe Word (as Narcos 22 and Manatees 19 and 24) and follows PowerPyx's sticky note; the 6961 against a changing code is recorded here only. Crosstown is part of a main mission title (Crosstown Traffic) gated later than this row, so a line must not name it. Crosstown has no area of its own, so the row sits on Vice City. This is the Gold card (PowerPyx, IGN). Number 21: its place in PowerPyx's list, which follows the in-game menu; the numbers the VI Field Guide (2, 3, 4, 11 and 20) and Push Square (3 and 4) print agree with that order. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. (2026-12-05)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-liberty-city-wrath-collectible-card-set-locations/
+            title: "PowerPyx: Liberty City Wrath card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Liberty_City_Wrath_Football_Card_Locations
+            title: "IGN: all Liberty City Wrath football card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-wrath-09
+        area: vice-beach
+        section: "Liberty City Wrath"
+        location: "#09 Christian Yee: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Ocean Beach, under the second staircase in the alley behind a red and white apartment building on Spirea Ln: PowerPyx (in the alley between the buildings, up the stairs, under the second staircase) and IGN (underneath a staircase between two landings going up to the second floor in the back of the red and white apartment building on Spirea Ln in Ocean Beach); gta.wiki's Vice Beach pin (Navy Blue) has no text. Ocean Beach has no area of its own, so the row sits on Vice Beach. Ocean Beach is also a main mission title, gated later than this row, so a line must not name it. This is the Blue card (PowerPyx), Navy Blue in IGN and gta.wiki. Number 9: its place in PowerPyx's list, which follows the in-game menu; the numbers the VI Field Guide (2, 3, 4, 11 and 20) and Push Square (3 and 4) print agree with that order. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. (2026-12-05)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-liberty-city-wrath-collectible-card-set-locations/
+            title: "PowerPyx: Liberty City Wrath card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Liberty_City_Wrath_Football_Card_Locations
+            title: "IGN: all Liberty City Wrath football card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-wrath-10
+        area: vice-beach
+        section: "Liberty City Wrath"
+        location: "#10 Anthony Poke II: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Washington Beach, inside the lifeguard hut on the northeastern beach: PowerPyx (inside the lifeguard hut) and IGN (on the counter of the lifeguard building on the northeastern beach in Washington Beach), with gta.wiki's Vice Beach pin (Silver: inside the orange/red lifeguard hut) matching. Washington Beach is not an area or a Vice Beach alias, so the row sits on Vice Beach. This is the Silver card (PowerPyx, IGN, gta.wiki). Number 10: its place in PowerPyx's list, which follows the in-game menu; the numbers the VI Field Guide (2, 3, 4, 11 and 20) and Push Square (3 and 4) print agree with that order. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. (2026-12-05)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-liberty-city-wrath-collectible-card-set-locations/
+            title: "PowerPyx: Liberty City Wrath card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Liberty_City_Wrath_Football_Card_Locations
+            title: "IGN: all Liberty City Wrath football card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-wrath-11
+        area: vice-beach
+        section: "Liberty City Wrath"
+        location: "#11 Anthony Poke II: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Washington Beach on Oldby Island, the upstairs hallway of Ajax Gym, the card on a board: the VI Field Guide (a board in the upstairs hallway; through the door behind the treadmills and up the stairs from the weights area, or from the roof through Lucia's private room once the story opens it), PowerPyx (the upper hallway, on a board; the same two ways in) and IGN (on the side of a corkboard inside the staff hallway through the door behind the treadmills on the third floor of the Ajax Gym on Vickery Dr on Oldby Island), with gta.wiki's Vice Beach pin matching (4th, top floor: behind the treadmills a door leads to a corridor; the card between the first two doors, on the poster or bulletin board). The floor is counted two ways: the third floor (IGN) against the fourth, top floor (gta.wiki); the VI Field Guide and PowerPyx say upstairs and upper. CONFLICT (gate; a tension in our data, not between sources): Ajax Gym is a POI gated Making Gainz (the VI Field Guide ties the gym to that mission, where Lucia trains there, and no source shows the membership bought earlier), while the tier-A walk-in route (the door behind the treadmills) names no mission and no membership. The row takes Welcome to Vice City on the walk-in route; a Making Gainz gate would follow the POI and the story-opened private room. A line must not name Ajax Gym while the POI is gated later. Washington Beach is not an area, so the row sits on Vice Beach. This is the Red card (VI Field Guide, PowerPyx), Deep Red in IGN. Number 11 is the VI Field Guide's and matches PowerPyx's list order. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/
+            title: "VI Field Guide: collectible cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-liberty-city-wrath-collectible-card-set-locations/
+            title: "PowerPyx: Liberty City Wrath card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Liberty_City_Wrath_Football_Card_Locations
+            title: "IGN: all Liberty City Wrath football card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-wrath-13
+        area: vice-beach
+        section: "Liberty City Wrath"
+        location: "#13 James Bowery: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Ocean Beach, a door on the back balcony of the Greenwood Tower South apartments on Shore Ct: PowerPyx (up a few sets of stairs, next to the glass door) and IGN (underneath a chair next to a door on the back balcony on the first level of apartments of the Greenwood Tower South on Shore Ct in Ocean Beach), with gta.wiki's Vice Beach pin (Silver: up a few flights of stairs, next to the glass door) matching PowerPyx. The height is split: a few flights up (PowerPyx, gta.wiki) against the first level of apartments (IGN); the door and the balcony agree and the place doesn't change. Ocean Beach has no area of its own, so the row sits on Vice Beach. Ocean Beach is also a main mission title, gated later than this row, so a line must not name it. This is the Silver card (PowerPyx, IGN, gta.wiki). Number 13: its place in PowerPyx's list, which follows the in-game menu; the numbers the VI Field Guide (2, 3, 4, 11 and 20) and Push Square (3 and 4) print agree with that order. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. (2026-12-05)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-liberty-city-wrath-collectible-card-set-locations/
+            title: "PowerPyx: Liberty City Wrath card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Liberty_City_Wrath_Football_Card_Locations
+            title: "IGN: all Liberty City Wrath football card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-wrath-08
+        area: hamlet
+        section: "Liberty City Wrath"
+        location: "#08 Christian Yee: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Hamlet, the bulletin board in the back of the 247 store: the VI Field Guide (in the back of the 247 store in Hamlet, pinned to the bulletin board), IGN (on the corner of the corkboard in the storage room in the back of the 247 on the corner of Emory Ave and US-82 in eastern Hamlet) and gta.wiki (a Hamlet pin: in the back of the grocery store, pinned on the bulletin board) agree; PowerPyx has the same entry (in the back of the grocery store, pinned on the bulletin board) under Vice Beach, Ocean Beach. CONFLICT (place; same gate): Hamlet (the VI Field Guide, IGN, gta.wiki) against Ocean Beach (PowerPyx); the row follows the three, and both places take Welcome to Vice City, so the gate doesn't change. Hamlet has its own area. This is the Red card (VI Field Guide, PowerPyx), Deep Red in IGN. Number 8: its place in PowerPyx's list, which follows the in-game menu; the VI Field Guide's entry prints no number (a dot), and the numbers it and Push Square print for other cards (2, 3, 4, 11 and 20; 3 and 4) agree with that order. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/
+            title: "VI Field Guide: collectible cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-liberty-city-wrath-collectible-card-set-locations/
+            title: "PowerPyx: Liberty City Wrath card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Liberty_City_Wrath_Football_Card_Locations
+            title: "IGN: all Liberty City Wrath football card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-wrath-04
+        area: vice-dale-county
+        section: "Liberty City Wrath"
+        location: "#04 Armando Ibarra Jr.: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Gloriana Key, the desk by the laptop in the lifeguard station on the southern beach: the VI Field Guide (at the lifeguard station in the south of Gloriana Key, on the desk beside the laptop), PowerPyx (on the desk in the lifeguard tower), IGN (on top of a desk next to a laptop in the lifeguard station on the southern beach of the Gloriana key) and Push Square (number 4; the lifeguard station in southern Gloriana Key, on the desk next to the laptop) agree. gta.wiki's Gloriana Key pin has no text, and its Key Lento pins ('outside in the yellow phone box, next to the sniper' and 'inside a yellow toolbox') read as loot and are left out. The building is a station (VI Field Guide, IGN, Push Square) or a tower (PowerPyx). Gloriana Key has no area of its own, so the row sits on Vice-Dale County (as Wrestling 2 and Futbol 7). This is the Standard card (IGN). Number 4 is the VI Field Guide's and Push Square's and matches PowerPyx's list order. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/
+            title: "VI Field Guide: collectible cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-liberty-city-wrath-collectible-card-set-locations/
+            title: "PowerPyx: Liberty City Wrath card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Liberty_City_Wrath_Football_Card_Locations
+            title: "IGN: all Liberty City Wrath football card locations"
+            accessed: 2026-12-05
+          - url: https://www.pushsquare.com/guides/gta-6-liberty-city-wrath-card-locations
+            title: "Push Square: Liberty City Wrath card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-wrath-14
+        area: vice-dale-county
+        section: "Liberty City Wrath"
+        location: "#14 James Bowery: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Southside, the park bench by the pond off El Joven Blvd: PowerPyx (next to the bench, on the ground) and IGN (underneath a park bench on the northwestern section of a pond off El Joven Blvd in northeastern Southside), with gta.wiki's Vice City pin (Deep Red: on the bench) differing on the object's relation (on the bench against on the ground beneath or beside it). Southside has no area of its own and the VI Field Guide files it under Vice-Dale County, so the row sits on Vice-Dale County (as the Flamingos, Corkers and Delights Southside rows). This is the Deep Red card (PowerPyx, IGN, gta.wiki). Number 14: its place in PowerPyx's list, which follows the in-game menu; the numbers the VI Field Guide (2, 3, 4, 11 and 20) and Push Square (3 and 4) print agree with that order. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. (2026-12-05)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-liberty-city-wrath-collectible-card-set-locations/
+            title: "PowerPyx: Liberty City Wrath card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Liberty_City_Wrath_Football_Card_Locations
+            title: "IGN: all Liberty City Wrath football card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-wrath-19
+        area: vice-dale-county
+        section: "Liberty City Wrath"
+        location: "#19 Robbie Stine: placeholder."
+        visible_after_mission: first-impressions
+        evidence:
+          basis: safe-bound
+          note: "Catalan Key, the table (IGN: a workbench) in the garage of a white modern mansion off Ocean Sound Rd on the southern peninsula: PowerPyx (break into the garage, the card on the table), gta.wiki's Leonida Robbie Stine pin (break in through the garage door; it is on the table) and IGN (on top of a workbench in the garage of a white, modern mansion off Ocean Sound Rd in the southern peninsula of Catalan Key), which names no break-in. Break-in: PowerPyx (tier A) and gta.wiki's pin corroborate each other while IGN is silent; two corroborating sources may set a break-in (Narcos 12, owner ruling 2026-12-04), so the row takes it; one tier-A claim alone would not (Penetrators 4, 16 and 19). Catalan Key has no area of its own, so the row sits on Vice-Dale County (as Manatees 21). This is the Bronze card (PowerPyx, IGN). Number 19: its place in PowerPyx's list, which follows the in-game menu; the numbers the VI Field Guide (2, 3, 4, 11 and 20) and Push Square (3 and 4) print agree with that order. Gate: breaking in is the way in, the Snap Gun, a lockpicking tool, comes from Yasmani's Jewelry Jobs (gta.wiki), a strand that opens after First Impressions in our data, and no source names the tool for this door, so First Impressions is the latest plausible reading (safe bound, as Corkers 10 and 16). Catalan Key itself would take Welcome to Vice City. (2026-12-05)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-liberty-city-wrath-collectible-card-set-locations/
+            title: "PowerPyx: Liberty City Wrath card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Liberty_City_Wrath_Football_Card_Locations
+            title: "IGN: all Liberty City Wrath football card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-wrath-23
+        area: port-gellhorn
+        section: "Liberty City Wrath"
+        location: "#23 Thien Trinh: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Gellhorn, the railing of the front porch of a large blue farmhouse near US-183: PowerPyx (Kelly County, Gellhorn, on the terrace) and IGN (on top of the railing surrounding the front porch of a large, blue farmhouse near US-183 in eastern Gellhorn); gta.wiki's Thien Trinh (Silver) pin sits at Leonida with no text. Terrace and porch are read as one. Gellhorn is Port Gellhorn's alias, so the row sits on Port Gellhorn. This is the Silver card (PowerPyx, IGN, gta.wiki). Number 23: its place in PowerPyx's list, which follows the in-game menu; the numbers the VI Field Guide (2, 3, 4, 11 and 20) and Push Square (3 and 4) print agree with that order. Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide files Kelly County under Chapter 2 but no source ties the card to a mission, as with the reading material's Ambrosia rows). (2026-12-05)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-liberty-city-wrath-collectible-card-set-locations/
+            title: "PowerPyx: Liberty City Wrath card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Liberty_City_Wrath_Football_Card_Locations
+            title: "IGN: all Liberty City Wrath football card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-wrath-01
+        area: belville
+        section: "Liberty City Wrath"
+        location: "#01 Atonga Alaalatoa: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Belville, the top of the spectator stand at Priscilla Kenedy Field on Discovery St: PowerPyx (Leonard County, Belville, at the top of the spectator stand) and IGN (on top of the highest seat on the northern bleachers surrounding Priscilla Kenedy Field on Discovery St in southwestern Belville), with gta.wiki's Leonida pin (Standard: top row of the stands, next to the backpack) matching. gta.wiki's Vice City Atonga pin, 'Star Rookie card', names no place and is not relied on. The field has no POI row. Belville has its own area. This is the Standard card (IGN, gta.wiki). Number 1: its place in PowerPyx's list, which follows the in-game menu; the numbers the VI Field Guide (2, 3, 4, 11 and 20) and Push Square (3 and 4) print agree with that order. Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Leonard County under Chapter 3, but no source ties the card to a mission, and the reading material's and POIs' Leonard and Lummox rows use this gate. (2026-12-05)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-liberty-city-wrath-collectible-card-set-locations/
+            title: "PowerPyx: Liberty City Wrath card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Liberty_City_Wrath_Football_Card_Locations
+            title: "IGN: all Liberty City Wrath football card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-wrath-15
+        area: leonard-county
+        section: "Liberty City Wrath"
+        location: "#15 James Bowery: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Waning Sands, the hot tub of a white and gray house on Mamey Cir: PowerPyx (on the hot tub in the garden) and IGN (on top of a closed hot tub on the back patio of a white and gray house on the southern side of Mamey Cir); gta.wiki's Waning Sands pin (Navy Blue) has no text. The garden and the back patio are read as one. Waning Sands has no area of its own, so the row sits on Leonard County (as the Pounders and Flamingos Waning Sands rows do). This is the Blue card (PowerPyx), Navy Blue in IGN and gta.wiki. Number 15: its place in PowerPyx's list, which follows the in-game menu; the numbers the VI Field Guide (2, 3, 4, 11 and 20) and Push Square (3 and 4) print agree with that order. Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Leonard County under Chapter 3, but no source ties the card to a mission, and the reading material's and POIs' Leonard and Lummox rows use this gate. (2026-12-05)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-liberty-city-wrath-collectible-card-set-locations/
+            title: "PowerPyx: Liberty City Wrath card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Liberty_City_Wrath_Football_Card_Locations
+            title: "IGN: all Liberty City Wrath football card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-wrath-22
+        area: grayson
+        section: "Liberty City Wrath"
+        location: "#22 Thien Trinh: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Grayson, a gravestone in the graveyard in front of a rundown church off SR-45: PowerPyx (on a grave, next to a football) and IGN (leaning against a nameless gravestone in the graveyard in front of the rundown church off SR-45), with gta.wiki's unlabelled Leonida pin (on a grave, next to a football) matching PowerPyx; the pin has no name or colour and is read as this card by its text. Grayson has its own area. This is the Bronze card (PowerPyx, IGN). Number 22: its place in PowerPyx's list, which follows the in-game menu; the numbers the VI Field Guide (2, 3, 4, 11 and 20) and Push Square (3 and 4) print agree with that order. Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Lummox County under Chapter 2, but no source ties the card to a mission, and the reading material's and POIs' Leonard and Lummox rows use this gate. (2026-12-05)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-liberty-city-wrath-collectible-card-set-locations/
+            title: "PowerPyx: Liberty City Wrath card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Liberty_City_Wrath_Football_Card_Locations
+            title: "IGN: all Liberty City Wrath football card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-wrath-20
+        area: mount-kalaga
+        section: "Liberty City Wrath"
+        location: "#20 Robbie Stine: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Mount Kalaga National Park, the office up a ladder on the building with the smokestack: the VI Field Guide (south of the 247 Gas in West Kalaga stands a building with a smokestack; climb the ladder to the office), PowerPyx (south of 247 Gas, West Kalaga, in an office up a ladder on the building with the smokestack) and IGN (on the corner of a desk in an office at the top of a ladder above the Stone Hills Sawmill building near the dirt road off Forest Mill Rd in northern Mount Kalaga National Park). The anchors differ (south of the 247 Gas against northern Mount Kalaga, the smokestack building against the sawmill) and the office up the ladder agrees, so the place and gate don't change. gta.wiki has no pin for this card. Mount Kalaga has its own area. This is the Silver card (VI Field Guide, PowerPyx, IGN). Number 20 is the VI Field Guide's and matches PowerPyx's list order. Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Lummox County under Chapter 2, but no source ties the card to a mission, and the reading material's and POIs' Leonard and Lummox rows use this gate. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/
+            title: "VI Field Guide: collectible cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-liberty-city-wrath-collectible-card-set-locations/
+            title: "PowerPyx: Liberty City Wrath card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Liberty_City_Wrath_Football_Card_Locations
+            title: "IGN: all Liberty City Wrath football card locations"
             accessed: 2026-12-05
       - id: cards-corkers-01
         area: vice-city
