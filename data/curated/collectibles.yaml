@@ -41,7 +41,7 @@ sets:
     visible_after_mission: gone-fishing
     evidence:
       basis: two-sources
-      note: 'The game counts sets (18 sets, 480 cards; 15 sets are the game''s 100% and any 3 earn Don''t Touch My Deck; gta.wiki, VI Field Guide, KeenGamer), so the spots are grouped by set and the set counts in sections (owner ruling 2026-12-03, option A, by set): each card''s section is its set''s name, rows within a set run along the map by place, and people browse by place on the Map''s area sheets. Sets land whole, one or two per PR, because a sections-counted set is complete once all 18 sections exist; until then the set keeps its hand counter, and a data test holds each listed section to exactly its set''s card count. Listed so far: Vice City Flamingos (24), Vice City Narcos (24), Los Santos Corkers (24), Los Santos Panic (24), Los Santos Pounders (24), Backyard Wrestling (12) and Delights Dancers (18). Spot ids are cards-<stem>-NN with NN the card''s in-game number (Progress, Collections, Collectible Cards; VI Field Guide and PowerPyx agree); the stems still to come are manatees, futbol, swingers, penetrators, wrath, antm, jack-of-hearts, nine1nine, ratface, right-wing and ed-comics. A card with two copies counts once, so its row names the permanent copy. gta.wiki says the sets unlock after Gone Fishing; VI Field Guide says from Chapter 1 with no mission named. "From the start" is read as the first free-roam mission. Sold cards stay counted. None of the Starlet Motel''s three Chapter 2 cards is missable: Vicki (Delights 1) has a later copy on a Southside rooftop (IGN, Push Square; owner ruling 2026-12-04, reversing the 2026-12-03 reading that the motel copy was her only one, as the VI Field Guide and PowerPyx say), and Victor Maravilla (Corkers 2) and Bryson Powers (Narcos 1) are second copies with permanent ones elsewhere (VI Field Guide, PowerPyx, gta.wiki).'
+      note: 'The game counts sets (18 sets, 480 cards; 15 sets are the game''s 100% and any 3 earn Don''t Touch My Deck; gta.wiki, VI Field Guide, KeenGamer), so the spots are grouped by set and the set counts in sections (owner ruling 2026-12-03, option A, by set): each card''s section is its set''s name, rows within a set run along the map by place, and people browse by place on the Map''s area sheets. Sets land whole, one or two per PR, because a sections-counted set is complete once all 18 sections exist; until then the set keeps its hand counter, and a data test holds each listed section to exactly its set''s card count. Listed so far: Vice City Flamingos (24), Vice City Narcos (24), Vice City Manatees (24), Los Santos Corkers (24), Los Santos Panic (24), Los Santos Pounders (24), Backyard Wrestling (12) and Delights Dancers (18). Spot ids are cards-<stem>-NN with NN the card''s in-game number (Progress, Collections, Collectible Cards; VI Field Guide and PowerPyx agree); the stems still to come are futbol, swingers, penetrators, wrath, antm, jack-of-hearts, nine1nine, ratface, right-wing and ed-comics. A card with two copies counts once, so its row names the permanent copy. gta.wiki says the sets unlock after Gone Fishing; VI Field Guide says from Chapter 1 with no mission named. "From the start" is read as the first free-roam mission. Sold cards stay counted. None of the Starlet Motel''s three Chapter 2 cards is missable: Vicki (Delights 1) has a later copy on a Southside rooftop (IGN, Push Square; owner ruling 2026-12-04, reversing the 2026-12-03 reading that the motel copy was her only one, as the VI Field Guide and PowerPyx say), and Victor Maravilla (Corkers 2) and Bryson Powers (Narcos 1) are second copies with permanent ones elsewhere (VI Field Guide, PowerPyx, gta.wiki).'
     sources:
       - url: https://gta.wiki/w/Collectible_Card_Sets
         title: "gta.wiki: Collectible Card Sets"
@@ -1054,6 +1054,498 @@ sets:
             accessed: 2026-12-04
           - url: https://gta.wiki/w/Collectible_Card_Sets
             title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-04
+      - id: cards-manatees-17
+        area: key-lento
+        section: "Vice City Manatees"
+        location: "#17 Georgie Macklerath: eastern Key Lento, Surfside Dr. Sunflowers mark the yellow waterfront house; upper level kitchen, fridge's side. Hurry."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Key Lento, the fridge in the kitchen of a yellow waterfront house on Surfside Dr: the VI Field Guide, PowerPyx, IGN (the side of the fridge, eastern Key Lento), Push Square (the yellow house decorated with sunflowers, attached to the fridge; its Manatees page is a work in progress with this one card) and gta.wiki (a Key Lento pin: on the fridge inside the house). CONFLICT (gate): PowerPyx says to break into the beach house on the upper level, while the VI Field Guide says you walk in and get reported for trespassing, and IGN, Push Square and gta.wiki are silent; owner ruling 2026-12-04: a walk-in, so no break-in and the set's gate (the line's hurry is the trespass report). This is the Silver card (VI Field Guide, PowerPyx, IGN). Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1). (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-manatees/
+            title: "VI Field Guide: Vice City Manatees cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-vice-city-manatees-collectible-card-set-locations/
+            title: "PowerPyx: Vice City Manatees card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Vice_City_Manatees_Football_Card_Locations
+            title: "IGN: all Vice City Manatees football card locations"
+            accessed: 2026-12-04
+          - url: https://www.pushsquare.com/guides/gta-6-vice-city-manatees-card-locations
+            title: "Push Square: Vice City Manatees card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-04
+      - id: cards-manatees-16
+        area: mariana-county
+        section: "Vice City Manatees"
+        location: "#16 Georgie Macklerath: northeastern Corsair Key. Dock house on a wooden platform, bay's centre; upper deck, northwest, under lawn chairs."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Corsair Key, the large wooden platform with buildings out in the bay, the card under some chairs on the northwest of the upper deck: the VI Field Guide and PowerPyx, and IGN (the upper patio between two lawn chairs of the house on the dock in the middle of the bay, in the northeastern section of Corsair Key) and gta.wiki (a Georgie Macklerath pin, colour not stated: the terrace deck of the big house on the water, by the boat dock). Corsair Key has no area of its own and no source files it under the Keys region, so the row sits on Mariana County (the county the VI Field Guide gives). PowerPyx spells the name George. This is the Bronze card (VI Field Guide, PowerPyx, IGN). Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1). (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-manatees/
+            title: "VI Field Guide: Vice City Manatees cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-vice-city-manatees-collectible-card-set-locations/
+            title: "PowerPyx: Vice City Manatees card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Vice_City_Manatees_Football_Card_Locations
+            title: "IGN: all Vice City Manatees football card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-04
+      - id: cards-manatees-05
+        area: capri
+        section: "Vice City Manatees"
+        location: "#05 Gouwan Marcus: southeastern Capri, by the Jackals' athletics field. Colourful water tower's top edge, under the railing near chairs."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Capri, the top of the colourful water tower, by the chairs at the railing: the VI Field Guide and PowerPyx (above or overlooking the athletics field), IGN (the edge on top of the large water tank under the railing, next to the Capri City Jackals stadium in southeastern Capri) and gta.wiki (a Capri pin: on top of the round roof, by the chairs). A second gta.wiki Gouwan Marcus pin under Port Gellhorn (a box on the ground in a white warehouse) reads as a yellow-box find and is left out. This is the White card (PowerPyx), Standard in IGN. Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1). Line (owner ruling 5, 2026-12-04): shortens IGN's Capri City Jackals stadium to the Jackals' athletics field: the full name is a four-word run with IGN's sentence and takes the line past 20 words with the tower, its top edge, the railing and the chairs. It also leaves out IGN's size word (large) for the tank. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-manatees/
+            title: "VI Field Guide: Vice City Manatees cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-vice-city-manatees-collectible-card-set-locations/
+            title: "PowerPyx: Vice City Manatees card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Vice_City_Manatees_Football_Card_Locations
+            title: "IGN: all Vice City Manatees football card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-04
+      - id: cards-manatees-20
+        area: mariana-county
+        section: "Vice City Manatees"
+        location: "#20 Dominic Brizzolato: north Mariana County's Nehrling River construction site. Follow one cabin's hallway through; desk waits at its end."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "North Mariana County, a desk in one of the cabins of a construction site: the VI Field Guide, PowerPyx and IGN (on top of a desk at the end of a hallway in a modular building near the Nehrling River). gta.wiki's pin has no description and is not cited. North Mariana County has no area of its own, so the row sits on Mariana County. This is the Silver card (VI Field Guide, PowerPyx, IGN). Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1). (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-manatees/
+            title: "VI Field Guide: Vice City Manatees cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-vice-city-manatees-collectible-card-set-locations/
+            title: "PowerPyx: Vice City Manatees card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Vice_City_Manatees_Football_Card_Locations
+            title: "IGN: all Vice City Manatees football card locations"
+            accessed: 2026-12-04
+      - id: cards-manatees-14
+        area: grassrivers
+        section: "Vice City Manatees"
+        location: "#14 Anthony Ross: Grassrivers marsh. Wooden fishing hut, a swamp outpost; card in a magazine by the toilet."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Grassrivers, a small wooden fishing hut out in the Pelican Valley marsh: the VI Field Guide and PowerPyx, and IGN (a magazine next to the toilet on a small swamp outpost in western Pelican Valley, a different object). gta.wiki has an Anthony Ross pin with no colour (a little house with a tent nearby whose occupant attacks on approach) that is read as this card by elimination and is not relied on. Pelican Valley sits in the Grassrivers area in our data (the Pelican Valley Observation Tower POI). This is the Green card (VI Field Guide, PowerPyx, IGN). Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1). Line (owner ruling 5, 2026-12-04): leaves out the size word (small) for the hut and the marsh's name, Pelican Valley, which is part of a POI gated later than this row (Pelican Valley Observation Tower, Gear Up). It also leaves out IGN's western, which qualifies Pelican Valley rather than Grassrivers, so it would misplace the card without the later-gated name. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-manatees/
+            title: "VI Field Guide: Vice City Manatees cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-vice-city-manatees-collectible-card-set-locations/
+            title: "PowerPyx: Vice City Manatees card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Vice_City_Manatees_Football_Card_Locations
+            title: "IGN: all Vice City Manatees football card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-04
+      - id: cards-manatees-04
+        area: la-perle
+        section: "Vice City Manatees"
+        location: "#04 Ali Zeidan: La Perle's centre, NW 12th St. Break into the yellow house; lounge wall by clock and calendar."
+        visible_after_mission: first-impressions
+        evidence:
+          basis: safe-bound
+          note: "La Perle, a house you break into, the card on the living room wall by a clock and a calendar: the VI Field Guide and PowerPyx (both say to break in), IGN (the wall next to the calendar in the living room of a yellow house on NW 12th St in central La Perle, no break-in mentioned) and gta.wiki (a Vice City pin: hanging on the wall inside the house). This is the White card (PowerPyx), Standard in IGN. Gate: breaking in is the way in, the Snap Gun, a lockpicking tool, comes from Yasmani's Jewelry Jobs (gta.wiki), a strand that opens after First Impressions in our data, and no source names the tool for this door, so First Impressions is the latest plausible reading (safe bound, as Corkers 10 and 16 and Narcos 12). (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-manatees/
+            title: "VI Field Guide: Vice City Manatees cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-vice-city-manatees-collectible-card-set-locations/
+            title: "PowerPyx: Vice City Manatees card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Vice_City_Manatees_Football_Card_Locations
+            title: "IGN: all Vice City Manatees football card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-04
+      - id: cards-manatees-01
+        area: rockridge
+        section: "Vice City Manatees"
+        location: "#01 Jacob Schneeman: Rockridge. Drive up the parking garage beside Fleeca Field; roof's southwest corner, card atop the railing."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Rockridge, the southwest corner of the roof of the parking garage by Fleeca Field, the Manatees' stadium: the VI Field Guide, PowerPyx and IGN (on top of the railing in that corner) agree; gta.wiki's pin for the card carries no description. gta.wiki also has three other Jacob Schneeman pins (a Key Lento tower box beside a sniper rifle, a yellow lockbox on a tower, a yellow box outside a Hamlet house) that read as yellow-box finds; the three tier-A guides agree on the garage, so they are left out. A fourth gta.wiki pin, Jacob Schneeman (Standard) under Key Lento, reads as a loose card, not a yellow box (in the same room as a Nine1Nine card, through the building's open back door): an unconfirmed single-source copy, below the evidence bar, so the row stays on the three tier-A guides' Rockridge garage (lead's ruling 2026-12-04). The VI Field Guide files Rockridge under Vice City and PowerPyx under Vice-Dale County; the gate is the same. This is the White card (PowerPyx), Standard in IGN. Card 3 is the other Rockridge card at Fleeca Field. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-manatees/
+            title: "VI Field Guide: Vice City Manatees cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-vice-city-manatees-collectible-card-set-locations/
+            title: "PowerPyx: Vice City Manatees card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Vice_City_Manatees_Football_Card_Locations
+            title: "IGN: all Vice City Manatees football card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-04
+      - id: cards-manatees-03
+        area: rockridge
+        section: "Vice City Manatees"
+        location: "#03 Reggie Pierce: Rockridge. Glass skybridge from Fleeca Field over to the train station, Central Line; under a bench."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Rockridge, under a bench on the skybridge between the Manatees' stadium and the train station: the VI Field Guide, PowerPyx and IGN (an above-ground walkway between Fleeca Field and Manatees Stadium Central Line Train Station). gta.wiki's pin says on a bench in the glass walkway, and a second Reggie Pierce pin under Port Gellhorn has no text; the tier-A guides agree, so the row follows them. The VI Field Guide files Rockridge under Vice City and PowerPyx under Vice-Dale County; the gate is the same. This is the White card (PowerPyx), Standard in IGN. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. Line (owner ruling 5, 2026-12-04): shortens IGN's station name, Manatees Stadium Central Line Train Station, to the train station on the Central Line, because the full name is a four-word run with IGN's sentence and no wording keeps it. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-manatees/
+            title: "VI Field Guide: Vice City Manatees cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-vice-city-manatees-collectible-card-set-locations/
+            title: "PowerPyx: Vice City Manatees card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Vice_City_Manatees_Football_Card_Locations
+            title: "IGN: all Vice City Manatees football card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-04
+      - id: cards-manatees-09
+        area: vice-city
+        section: "Vice City Manatees"
+        location: "#09 Tusi Taufua: Tequesta's Grand Majestic Gym: cross the gym floor; far-side kitchenette by the lobby, bookshelf facing Fitness Room."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Tequesta, inside the Grand Majestic Gym building, in the kitchen on the far side of the gym's floor: the VI Field Guide and PowerPyx (no object named), IGN (a bookshelf next to the kitchenette across from the Fitness Room by the lobby of the Grand Majestic Aparthotel) and gta.wiki (a Vice City pin: near the pool table across from the gym). Tequesta has no area of its own, so the row sits on Vice City, as the Flamingos and Narcos Tequesta rows do. CONFLICT (name, no change to the row): Tusi Taufua in the VI Field Guide, PowerPyx and gta.wiki, Junior Taufua in IGN. No colour is named by the VI Field Guide or PowerPyx; IGN lists it as Dusty Pink. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-manatees/
+            title: "VI Field Guide: Vice City Manatees cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-vice-city-manatees-collectible-card-set-locations/
+            title: "PowerPyx: Vice City Manatees card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Vice_City_Manatees_Football_Card_Locations
+            title: "IGN: all Vice City Manatees football card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-04
+      - id: cards-manatees-13
+        area: vice-city
+        section: "Vice City Manatees"
+        location: "#13 Anthony Ross: NE 10th St's New Avalon: break into middle floor's centre apartment, 108, baskets outside; kitchen fridge's side."
+        visible_after_mission: first-impressions
+        evidence:
+          basis: safe-bound
+          note: "Crosstown, a break-in to apartment 108 on the middle floor of the complex, the card on the fridge: the VI Field Guide and PowerPyx (both say to break in), IGN (the side of the fridge in the kitchen of the centre apartment with clothes baskets out front, second floor of the New Avalon Apartment complex on NE 10th St in northeastern Crosstown, no break-in mentioned) and gta.wiki (a Vice City pin: the second floor, on the fridge). Crosstown has no area of its own, so the row sits on Vice City. The VI Field Guide files Crosstown under Vice City and PowerPyx under Vice-Dale County; the area gate is the same. This is the Silver card (VI Field Guide, PowerPyx, IGN). Gate: breaking in is the way in, the Snap Gun, a lockpicking tool, comes from Yasmani's Jewelry Jobs (gta.wiki), a strand that opens after First Impressions in our data, and no source names the tool for this door, so First Impressions is the latest plausible reading (safe bound, as Corkers 10 and 16 and Narcos 12). Line (owner ruling 5, 2026-12-04): leaves out the district name, Crosstown, because a later main mission, Crosstown Traffic, carries it in its title; the street and the complex place the card. Line (owner ruling 5, 2026-12-04): also leaves out IGN's district qualifier (northeastern) and the word clothes for the baskets out front: with the street, the complex, the floor, the flat number, the baskets, the break-in and the fridge, the line is at the 20-word cap. It also leaves out the word Apartments from the complex's name, New Avalon Apartments, so the centre apartment on that floor fits the 20-word cap. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-manatees/
+            title: "VI Field Guide: Vice City Manatees cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-vice-city-manatees-collectible-card-set-locations/
+            title: "PowerPyx: Vice City Manatees card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Vice_City_Manatees_Football_Card_Locations
+            title: "IGN: all Vice City Manatees football card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-04
+      - id: cards-manatees-19
+        area: vice-beach
+        section: "Vice City Manatees"
+        location: "#19 Dominic Brizzolato: Vice Beach's 247, Indigo St at Atlantic Ave. Back room safe: 1739 (back door) or rob it."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Vice Beach, the safe in the back room of the 247 store on the corner of Indigo St and Atlantic Ave: the VI Field Guide, PowerPyx and IGN (a unique combination from robbing the 247, no number), and gta.wiki (a Vice Beach pin: the larger safe in the back room of the shop). The VI Field Guide and PowerPyx give the code, 1739, through the back door, or the robbery. The code is sourced, so the row is not gated Safe Word (as Narcos 22). No tool is named for the back door (VIFG: slip in; PowerPyx: break in), and robbing the store needs no tool, so the row keeps the area gate rather than First Impressions (owner ruling 2026-12-04). Ocean Beach is also the title of a main mission (later than this row's gate), so the line must not name it; the row takes Vice Beach. PowerPyx files Ocean Beach under Vice-Dale County. This is the Bronze card (VI Field Guide, PowerPyx, IGN). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. Line (owner ruling 5, 2026-12-04): leaves out the district name the guides use, Ocean Beach, which is a later main mission's title, and gta.wiki's size word (larger) for the safe, for the 20-word cap. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-manatees/
+            title: "VI Field Guide: Vice City Manatees cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-vice-city-manatees-collectible-card-set-locations/
+            title: "PowerPyx: Vice City Manatees card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Vice_City_Manatees_Football_Card_Locations
+            title: "IGN: all Vice City Manatees football card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-04
+      - id: cards-manatees-24
+        area: vice-beach
+        section: "Vice City Manatees"
+        location: "#24 Maleek Rivers: Vice Beach's southernmost storage unit. Forklift (northwest side) shifts the garage door's pallets; filing cabinet safe, 02605."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Vice Beach, a safe on a filing cabinet behind a garage door blocked by pallets: the VI Field Guide and PowerPyx (the code, 02605; move the pallets with the forklift on the northwest side of the building, or keep ramming them with a car), IGN (a safe on a filing cabinet in the southernmost storage unit near the beach in southern Ocean Beach, no code) and gta.wiki (a Vice Beach pin: move the crates with the pallet jack to get into the garage). The code is sourced and the way in needs no tool, so the row is not gated Safe Word (as Narcos 22). Ocean Beach is also the title of a main mission (later than this row's gate), so the line must not name it; the row takes Vice Beach. PowerPyx files Ocean Beach under Vice-Dale County. This is the Gold card (VI Field Guide, PowerPyx, IGN). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. Line (owner ruling 5, 2026-12-04): leaves out the district name the guides use, Ocean Beach, which is a later main mission's title, and IGN's near the beach: the unit is placed as Vice Beach's southernmost, and with the forklift, its side, the garage door's pallets, the filing cabinet and the code, the line is at the 20-word cap. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-manatees/
+            title: "VI Field Guide: Vice City Manatees cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-vice-city-manatees-collectible-card-set-locations/
+            title: "PowerPyx: Vice City Manatees card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Vice_City_Manatees_Football_Card_Locations
+            title: "IGN: all Vice City Manatees football card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-04
+      - id: cards-manatees-02
+        area: vice-dale-county
+        section: "Vice City Manatees"
+        location: "#02 Manniken Stills: Riverbend Rd, West Vice-Dale's south. Construction site beside Pay 'n' Spray's lot; reception cabin kitchen, corkboard side."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "West Vice-Dale County, the reception cabin of a construction site, the card pinned to a corkboard in the kitchen: the VI Field Guide and PowerPyx, and IGN (the side of a corkboard in a modular building on a construction site off Riverbend Rd, leading to the Pay 'N' Spray, in southern West Vice-Dale County); gta.wiki's pin has no description and files it under Vice City. West Vice-Dale County has no area of its own, so the row sits on Vice-Dale County. This is the White card (PowerPyx), Standard in IGN. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-manatees/
+            title: "VI Field Guide: Vice City Manatees cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-vice-city-manatees-collectible-card-set-locations/
+            title: "PowerPyx: Vice City Manatees card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Vice_City_Manatees_Football_Card_Locations
+            title: "IGN: all Vice City Manatees football card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-04
+      - id: cards-manatees-11
+        area: vice-dale-county
+        section: "Vice City Manatees"
+        location: "#11 John Morgan: Casanova Island, Rialto Cswy. Creme villa's garage; walk to the back: a framed jersey holds the card."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Casanova Island, the garage of the mansion, the card on a framed jersey: the VI Field Guide and PowerPyx (cards 11 and 12 are the same spot), and IGN (the corner of a poster on the ground at the back of the garage of a large creme villa on Rialto Cswy, a different object). The island has no area of its own and the VI Field Guide files it under Vice-Dale County, so the row sits on Vice-Dale County (as Pounders 21). Card 12 is the other card at this spot. This is the Green card (VI Field Guide, PowerPyx, IGN). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. Line (owner ruling 5, 2026-12-04): follows the VI Field Guide and PowerPyx on the object (a framed jersey) and leaves out IGN's poster resting on the ground, which conflicts with it. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-manatees/
+            title: "VI Field Guide: Vice City Manatees cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-vice-city-manatees-collectible-card-set-locations/
+            title: "PowerPyx: Vice City Manatees card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Vice_City_Manatees_Football_Card_Locations
+            title: "IGN: all Vice City Manatees football card locations"
+            accessed: 2026-12-04
+      - id: cards-manatees-12
+        area: vice-dale-county
+        section: "Vice City Manatees"
+        location: "#12 John Morgan: Casanova Island, Rialto Cswy. Creme villa's garage; walk to the back: a framed jersey holds the card."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Casanova Island, the garage of the mansion, the card on the same framed jersey as card 11: the VI Field Guide and PowerPyx, and IGN (the corner of a poster on the ground at the back of the garage of a large creme villa on Rialto Cswy, a different object). The island has no area of its own and the VI Field Guide files it under Vice-Dale County, so the row sits on Vice-Dale County (as Pounders 21). This is the Pink card (VI Field Guide, PowerPyx), Dusty Pink in IGN. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. Line (owner ruling 5, 2026-12-04): follows the VI Field Guide and PowerPyx on the object (a framed jersey) and leaves out IGN's poster resting on the ground, which conflicts with it. Cards 11 and 12 share one spot, so their lines differ only in the card. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-manatees/
+            title: "VI Field Guide: Vice City Manatees cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-vice-city-manatees-collectible-card-set-locations/
+            title: "PowerPyx: Vice City Manatees card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Vice_City_Manatees_Football_Card_Locations
+            title: "IGN: all Vice City Manatees football card locations"
+            accessed: 2026-12-04
+      - id: cards-manatees-15
+        area: vice-dale-county
+        section: "Vice City Manatees"
+        location: "#15 Anthony Ross: Vespucci Island's western waterfront, Neptune Cir. Walk into the creme mansion's pink garage; card's on a shelf."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Vespucci Island, the garage of the mansion, the card on a shelf: the VI Field Guide and PowerPyx (a car may also sit in the garage), IGN (the counter of the pink garage in the large creme villa on Neptune Cir on the western waterfront) and gta.wiki (a Dusty Pink pin: in the garage, behind the cars). The island has no area of its own and the VI Field Guide files it under Vice-Dale County, so the row sits on Vice-Dale County (as reading material 25). This is the Pink card (VI Field Guide, PowerPyx), Dusty Pink in IGN and gta.wiki. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. Line (owner ruling 5, 2026-12-04): follows the VI Field Guide and PowerPyx on the object (a shelf) and leaves out IGN's counter and gta.wiki's behind the cars, which conflict with it. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-manatees/
+            title: "VI Field Guide: Vice City Manatees cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-vice-city-manatees-collectible-card-set-locations/
+            title: "PowerPyx: Vice City Manatees card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Vice_City_Manatees_Football_Card_Locations
+            title: "IGN: all Vice City Manatees football card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-04
+      - id: cards-manatees-21
+        area: vice-dale-county
+        section: "Vice City Manatees"
+        location: "#21 Dominic Brizzolato: Vice City Oceanarium, Catalan Key. Round pool room: peer in the shark's mouth; turtle holds the card."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Catalan Key, inside the shark's mouth at the round pool of the Vice City Oceanarium, the card on a turtle: the VI Field Guide and PowerPyx, and IGN (underneath the turtle sign on the wall in the shark mouth of the live exhibiting room). gta.wiki's pin has no description and is not cited. Catalan Key has no area of its own, so the row sits on Vice-Dale County (as the Courtland Park Stadium POI does). This is the Gold card (VI Field Guide, PowerPyx, IGN). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. Line (owner ruling 5, 2026-12-04): follows the VI Field Guide and PowerPyx on the object (a turtle inside the shark's mouth) and leaves out IGN's turtle sign on the wall, which conflicts with it. Line (owner ruling 5, 2026-12-04): leaves out IGN's name for the room, the live exhibiting room (it keeps room): every wording that keeps the full name overlaps IGN's or the VI Field Guide's sentence at 0.6 or more, or runs to 21 words. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-manatees/
+            title: "VI Field Guide: Vice City Manatees cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-vice-city-manatees-collectible-card-set-locations/
+            title: "PowerPyx: Vice City Manatees card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Vice_City_Manatees_Football_Card_Locations
+            title: "IGN: all Vice City Manatees football card locations"
+            accessed: 2026-12-04
+      - id: cards-manatees-18
+        area: ambrosia
+        section: "Vice City Manatees"
+        location: "#18 Georgie Macklerath: Ambrosia's western edge. Light blue house; walk into its detached garage: wall board, near a calendar."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Ambrosia, a garage wall next to a calendar: the VI Field Guide and PowerPyx, IGN (on top of a piece of wood on the wall of the detached garage of a light blue house to the west just outside Ambrosia) and gta.wiki (an Ambrosia pin: in the garage, by the wall). This is the Gold card (VI Field Guide, PowerPyx, IGN). Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide files Kelly County under Chapter 2 but no source ties the card to a mission, as with the reading material's Ambrosia rows). (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-manatees/
+            title: "VI Field Guide: Vice City Manatees cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-vice-city-manatees-collectible-card-set-locations/
+            title: "PowerPyx: Vice City Manatees card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Vice_City_Manatees_Football_Card_Locations
+            title: "IGN: all Vice City Manatees football card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-04
+      - id: cards-manatees-22
+        area: ambrosia
+        section: "Vice City Manatees"
+        location: "#22 Maleek Rivers: Reservoir St by Lake Leonida, town's northeast. White house of football memorabilia: back office corner, middle shelf."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Ambrosia, the back room of the house full of American football memorabilia, the card on a shelf: the VI Field Guide and PowerPyx, and IGN (on top of a middle shelf in the corner of the back office of a white house on Reservoir St in northeastern Ambrosia near Lake Leonida). gta.wiki has a pin (as Malik Rivers) under Ambrosia that agrees: in the house, on a shelf in the trophy and sports room, entered through the back door. This is the Bronze card (VI Field Guide, PowerPyx, IGN). Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide files Kelly County under Chapter 2 but no source ties the card to a mission, as with the reading material's Ambrosia rows). Line (owner ruling 5, 2026-12-04): leaves out the town name, Ambrosia (the row's area, written as the town's northeast), because every wording that keeps it with Reservoir St, Lake Leonida, the white house and the back office's middle corner shelf overlaps IGN's sentence at 0.6 or more, or passes 20 words. It also leaves out gta.wiki's back-door entry: with the street, the lake, the house, the back office and the shelf, adding it passes 20 words. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-manatees/
+            title: "VI Field Guide: Vice City Manatees cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-vice-city-manatees-collectible-card-set-locations/
+            title: "PowerPyx: Vice City Manatees card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Vice_City_Manatees_Football_Card_Locations
+            title: "IGN: all Vice City Manatees football card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-04
+      - id: cards-manatees-23
+        area: ambrosia
+        section: "Vice City Manatees"
+        location: "#23 Maleek Rivers: north Ambrosia's Reservoir St. Scale Vital Lines Telecommunications' radio tower; card's on the electrical box up there."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Ambrosia, the electrical box at the top of the radio tower: the VI Field Guide and PowerPyx, IGN (a radio tower above the Vital Lines Telecommunications building off Reservoir St in northern Ambrosia) and gta.wiki (an Ambrosia pin with no description). This is the Silver card (VI Field Guide, PowerPyx, IGN, gta.wiki). Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide files Kelly County under Chapter 2 but no source ties the card to a mission, as with the reading material's Ambrosia rows). (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-manatees/
+            title: "VI Field Guide: Vice City Manatees cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-vice-city-manatees-collectible-card-set-locations/
+            title: "PowerPyx: Vice City Manatees card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Vice_City_Manatees_Football_Card_Locations
+            title: "IGN: all Vice City Manatees football card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-04
+      - id: cards-manatees-06
+        area: belville
+        section: "Vice City Manatees"
+        location: "#06 Delord Nathan Alford: northwestern Belville's Wash House, SR-27, Thirsty Wolf's southern neighbour. Roof hatch down; back room shelf, corner."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Belville, the old laundromat in an empty strip mall south of The Thirsty Wolf, reached from the roof through a hatch, the card on a shelf in the back room where a dog barks: the VI Field Guide and PowerPyx (the number on that shelf opens the reinforced safe) and IGN (the corner of the shelf in the storage room of the Wash House, through the hole in the roof, on SR-27 in northwestern Belville). CONFLICT (gate, no change to the row): gta.wiki's pin (roof entry, barking dog) is filed under Ambrosia and a second pin under Capri (on a shelf), which would put it in Gone Fishing's counties; the three tier-A guides agree on Belville and The Thirsty Wolf, which our data places there, so the row follows them. No tool is needed, only the climb. Not a break-in in any source. Belville is open from the start. No colour is named. Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Leonard County under Chapter 3, but no source ties the card to a mission, and the reading material's and POIs' Leonard and Lummox rows use this gate. Line (owner ruling 5, 2026-12-04): leaves out that the Wash House is an empty laundromat in a strip mall (its name, SR-27 and The Thirsty Wolf place it) and the barking dog in the back room (not a locating detail), for the 20-word cap. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-manatees/
+            title: "VI Field Guide: Vice City Manatees cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-vice-city-manatees-collectible-card-set-locations/
+            title: "PowerPyx: Vice City Manatees card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Vice_City_Manatees_Football_Card_Locations
+            title: "IGN: all Vice City Manatees football card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-04
+      - id: cards-manatees-10
+        area: leonard-county
+        section: "Vice City Manatees"
+        location: "#10 John Morgan: central Mamey Cir, southern Waning Sands. Third condo up from the row's bottom; north patio, sliding door."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Waning Sands, the patio on the north side of the third house from the bottom of the row of condos: the VI Field Guide and PowerPyx, and IGN (the side patio of a condo next to the sliding door, in the centre of Mamey Cir in southern Waning Sands); gta.wiki's Waning Sands pin carries no description. Waning Sands has no area of its own, so the row sits on Leonard County, as the Narcos and Pounders Waning Sands rows do. This is the Silver card (VI Field Guide, PowerPyx, IGN, gta.wiki). Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Leonard County under Chapter 3, but no source ties the card to a mission, and the reading material's and POIs' Leonard and Lummox rows use this gate. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-manatees/
+            title: "VI Field Guide: Vice City Manatees cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-vice-city-manatees-collectible-card-set-locations/
+            title: "PowerPyx: Vice City Manatees card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Vice_City_Manatees_Football_Card_Locations
+            title: "IGN: all Vice City Manatees football card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-04
+      - id: cards-manatees-07
+        area: lummox-county
+        section: "Vice City Manatees"
+        location: "#07 Tusi Taufua: east Lummox coast. Overkeel Boatyard & Marina's entrance: card on the noticeboard's side."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "East Lummox County, the notice board at the entrance of the Overkeel Boatyard & Marina building: the VI Field Guide, PowerPyx and IGN (the side of a corkboard in the entryway, on the eastern coast of East Lummox County). gta.wiki has a Silver Taufua pin under Leonida that agrees: on the corkboard at the entrance to the boatyard. East Lummox County has no area of its own, so the row sits on Lummox County. CONFLICT (name, no change to the row): the VI Field Guide and PowerPyx call the card Tusi Taufua, IGN Junior Taufua; the row follows the two guides. This is the Silver card (VI Field Guide, PowerPyx, IGN). Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Lummox County under Chapter 2, but no source ties the card to a mission, and the reading material's and POIs' Leonard and Lummox rows use this gate. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-manatees/
+            title: "VI Field Guide: Vice City Manatees cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-vice-city-manatees-collectible-card-set-locations/
+            title: "PowerPyx: Vice City Manatees card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Vice_City_Manatees_Football_Card_Locations
+            title: "IGN: all Vice City Manatees football card locations"
+            accessed: 2026-12-04
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-04
+      - id: cards-manatees-08
+        area: grayson
+        section: "Vice City Manatees"
+        location: "#08 Tusi Taufua: Grayson. A house on SR-45: walk under its open overhang garage; check the shelving unit's second-lowest shelf."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Grayson, a shelf in the garage of a house: the VI Field Guide and PowerPyx, and IGN (the second shelf from the bottom of a shelving unit in the open overhang of the aged house on the side of SR-45). gta.wiki's Green pin has no description and is not cited. CONFLICT (name, no change to the row): Tusi Taufua in the VI Field Guide and PowerPyx, Junior Taufua in IGN. This is the Green card (VI Field Guide, PowerPyx, IGN). Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Lummox County under Chapter 2, but no source ties the card to a mission, and the reading material's and POIs' Leonard and Lummox rows use this gate. Line (owner ruling 5, 2026-12-04): leaves out IGN's word for the house's age (aged), a describing word rather than a locating detail, because with it the line overlaps IGN's sentence at 0.6 or more. (2026-12-04)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-manatees/
+            title: "VI Field Guide: Vice City Manatees cards"
+            accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-vice-city-manatees-collectible-card-set-locations/
+            title: "PowerPyx: Vice City Manatees card set locations"
+            accessed: 2026-12-04
+          - url: https://www.ign.com/wikis/gta-6/All_Vice_City_Manatees_Football_Card_Locations
+            title: "IGN: all Vice City Manatees football card locations"
             accessed: 2026-12-04
       - id: cards-corkers-18
         area: capri
