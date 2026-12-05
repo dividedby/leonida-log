@@ -2300,11 +2300,11 @@ sets:
       - id: cards-swingers-05
         area: leonida-keys
         section: "Liberty City Swingers"
-        location: "#05 Christian Delgado: placeholder."
+        location: "#05 Christian Delgado: Shoeless Keys coast, the recreation area by the docks. Card sits atop the green lockers' stack."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
-          note: "The Shoeless Keys, on top of the stack of green lockers in a small recreation area next to the docks on the coast: PowerPyx (on top of the green lockers), IGN (the top of a stack of lockers in the recreation area) and gta.wiki (a Key Lento pin: on top of the green lockers). The Shoeless Keys have no area of their own and no source names a finer one than the Keys (gta.wiki's pin region is Key Lento), so the row sits on Leonida Keys, as the Flamingos Abismo Key row does. This is the Standard card (IGN). Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1). (2026-12-04)"
+          note: "The Shoeless Keys, on top of the stack of green lockers in a small recreation area next to the docks on the coast: PowerPyx (on top of the green lockers), IGN (the top of a stack of lockers in the recreation area) and gta.wiki (a Key Lento pin: on top of the green lockers). The Shoeless Keys have no area of their own and no source names a finer one than the Keys (gta.wiki's pin region is Key Lento), so the row sits on Leonida Keys, as the Flamingos Abismo Key row does. This is the Standard card (IGN). Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1). Line (owner ruling 5, 2026-12-04): leaves out IGN's size word (small) for the recreation area. (2026-12-04)"
         sources:
           - url: https://www.powerpyx.com/gta-6-liberty-city-swingers-collectible-card-set-locations/
             title: "PowerPyx: Liberty City Swingers card set locations"
@@ -2318,11 +2318,11 @@ sets:
       - id: cards-swingers-17
         area: capri
         section: "Liberty City Swingers"
-        location: "#17 Blake Balls: placeholder."
+        location: "#17 Blake Balls: Clovis Way's pink house, northwestern Capri. Enter its garage (no alarm); card on the wall's second shelf."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
-          note: "Capri, the garage of a pink house on Clovis Way in the northwest of the town, the card on the second shelf of a storage cabinet on the wall: PowerPyx (on a shelf in the garage), IGN (the second shelf of the storage cabinet on the wall of the garage) and gta.wiki (a Capri pin, labelled Blake Balls (Purple): on a shelf in the garage, no alarm). The colour label differs: PowerPyx and IGN call this card Silver and the place agrees. This is the Silver card (PowerPyx, IGN). Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1). (2026-12-04)"
+          note: "Capri, the garage of a pink house on Clovis Way in the northwest of the town, the card on the second shelf of a storage cabinet on the wall: PowerPyx (on a shelf in the garage), IGN (the second shelf of the storage cabinet on the wall of the garage) and gta.wiki (a Capri pin, labelled Blake Balls (Purple): on a shelf in the garage, no alarm). The colour label differs: PowerPyx and IGN call this card Silver and the place agrees. This is the Silver card (PowerPyx, IGN). Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1). Line (owner ruling 5, 2026-12-04): leaves out IGN's storage cabinet: with it the line shares 0.6 or more of its content words with IGN's sentence. The no-alarm note is gta.wiki's. (2026-12-04)"
         sources:
           - url: https://www.powerpyx.com/gta-6-liberty-city-swingers-collectible-card-set-locations/
             title: "PowerPyx: Liberty City Swingers card set locations"
@@ -2336,11 +2336,11 @@ sets:
       - id: cards-swingers-21
         area: capri
         section: "Liberty City Swingers"
-        location: "#21 Lalo Velasco: placeholder."
+        location: "#21 Lalo Velasco: Ravella Dr, the beach's first house eastward, a waterfront villa. Garage: back wall's second shelf."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
-          note: "Capri, the garage of the first house east of the beach, the card on a shelf: the VI Field Guide and PowerPyx (the garage of the first house to the east of the beach, on a shelf) and IGN (the second shelf of a storage cabinet on the back wall of the garage in a large waterfront villa on Ravella Dr in southern Capri); gta.wiki's Lalo Velasco (Gold) pin under Capri has no description. This is the Gold card (VI Field Guide, PowerPyx, IGN, gta.wiki). Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1). (2026-12-04)"
+          note: "Capri, the garage of the first house east of the beach, the card on a shelf: the VI Field Guide and PowerPyx (the garage of the first house to the east of the beach, on a shelf) and IGN (the second shelf of a storage cabinet on the back wall of the garage in a large waterfront villa on Ravella Dr in southern Capri); gta.wiki's Lalo Velasco (Gold) pin under Capri has no description. This is the Gold card (VI Field Guide, PowerPyx, IGN, gta.wiki). Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1). Line (owner ruling 5, 2026-12-04): leaves out the town and its qualifier (southern Capri, the row's own area), IGN's storage cabinet and its size word (large): with them the line shares 0.6 or more of its content words with IGN's sentence. The beach's first house eastward is the VI Field Guide's and PowerPyx's first house east of the beach. (2026-12-04)"
         sources:
           - url: https://vifieldguide.com/collectibles/collectible-cards/
             title: "VI Field Guide: collectible cards"
@@ -2354,7 +2354,7 @@ sets:
       - id: cards-swingers-10
         area: mariana-county
         section: "Liberty City Swingers"
-        location: "#10 Duke King: placeholder."
+        location: "#10 Duke King: Breakwater Quarry's centre, North Mariana County. Smallest building there, a modular one: card on the filing cabinet."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
@@ -2369,11 +2369,11 @@ sets:
       - id: cards-swingers-02
         area: watson-bay
         section: "Liberty City Swingers"
-        location: "#02 Garth Buxton: placeholder."
+        location: "#02 Garth Buxton: Seabell Ave's waterfront mobile home, painted red and white. Check under its porch chair; card waits there."
         visible_after_mission: gone-fishing
         evidence:
           basis: best-guess
-          note: "Watson Bay, under a chair on the porch of a red and white waterfront mobile home off Seabell Ave: IGN, with gta.wiki's unnamed Liberty City Swingers pin in Watson Bay (on the porch of the first house) as the only corroboration, so the row is best-guess. CONFLICT (place and gate, ruling needed): PowerPyx puts the card in a phone box on the back of the Cellerica warehouse in Belville (the large building east of Brilliant Cuts jewelry store), visited during Puff Puff Pass, which would gate it at Welcome to Vice City or later; the row follows IGN and gta.wiki (Watson Bay, Gone Fishing) as the majority, and the owner can rule. gta.wiki's four Garth Buxton pins elsewhere (a Key Lento cell tower yellow phone box, the Port Gellhorn tower, a Vice City portable toilet, a Leonida garage lockbox) read as yellow-box loot or unplaced and are left out; the two guides may be describing two copies. This is the Standard card (IGN). Puff Puff Pass is an optional mission that opens later than this row and Cellerica is in the optional mission Pay the Cellerica Fee, so a line must name neither. Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1). (2026-12-04)"
+          note: "Watson Bay, under a chair on the porch of a red and white waterfront mobile home off Seabell Ave: IGN, with gta.wiki's unnamed Liberty City Swingers pin in Watson Bay (on the porch of the first house) as the only corroboration, so the row is best-guess. CONFLICT (place and gate, ruling needed): PowerPyx puts the card in a phone box on the back of the Cellerica warehouse in Belville (the large building east of Brilliant Cuts jewelry store), visited during Puff Puff Pass, which would gate it at Welcome to Vice City or later; the row follows IGN and gta.wiki (Watson Bay, Gone Fishing) as the majority, and the owner can rule. gta.wiki's four Garth Buxton pins elsewhere (a Key Lento cell tower yellow phone box, the Port Gellhorn tower, a Vice City portable toilet, a Leonida garage lockbox) read as yellow-box loot or unplaced and are left out; the two guides may be describing two copies. This is the Standard card (IGN). Puff Puff Pass is an optional mission that opens later than this row and Cellerica is in the optional mission Pay the Cellerica Fee, so a line must name neither. Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1). Line (owner ruling 5, 2026-12-04): leaves out the town (Watson Bay, the row's own area) and IGN's off before Seabell Ave: with them the line shares 0.6 or more of its content words with IGN's sentence or runs past 20 words. Under is IGN's underneath. (2026-12-04)"
         sources:
           - url: https://www.powerpyx.com/gta-6-liberty-city-swingers-collectible-card-set-locations/
             title: "PowerPyx: Liberty City Swingers card set locations"
@@ -2387,11 +2387,11 @@ sets:
       - id: cards-swingers-15
         area: watson-bay
         section: "Liberty City Swingers"
-        location: "#15 Christian Freeman: placeholder."
+        location: "#15 Christian Freeman: Longship Dr's blue apartment building, southwest Watson Bay. Back alley behind it: ledge under the privacy wall."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
-          note: "Watson Bay, the back alley behind a blue apartment building on Longship Dr in the southwest of the town: PowerPyx (in the back alley of the houses) and IGN (on top of a ledge underneath the privacy wall behind the blue apartment building); gta.wiki's Christian Freeman (Navy Blue) pin in Watson Bay has no description. This is the Navy Blue card (PowerPyx, IGN, gta.wiki). Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1). (2026-12-04)"
+          note: "Watson Bay, the back alley behind a blue apartment building on Longship Dr in the southwest of the town: PowerPyx (in the back alley of the houses) and IGN (on top of a ledge underneath the privacy wall behind the blue apartment building); gta.wiki's Christian Freeman (Navy Blue) pin in Watson Bay has no description. This is the Navy Blue card (PowerPyx, IGN, gta.wiki). Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1). Line (owner ruling 5, 2026-12-04): leaves out PowerPyx's houses (the back alley of the houses): IGN's blue apartment building stands for them. (2026-12-04)"
         sources:
           - url: https://www.powerpyx.com/gta-6-liberty-city-swingers-collectible-card-set-locations/
             title: "PowerPyx: Liberty City Swingers card set locations"
@@ -2402,11 +2402,11 @@ sets:
       - id: cards-swingers-01
         area: downtown-vice-city
         section: "Liberty City Swingers"
-        location: "#01 Juan Carlos Garcia: placeholder."
+        location: "#01 Juan Carlos Garcia: Downtown bus stop, North Vice Ave - A. Card lies on the ground beside the bench."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
-          note: "Downtown, the ground beside the bench at the bus stop named North Vice Ave - A: IGN (the stop and Downtown) and PowerPyx (next to the bench at the bus station); gta.wiki has a Juan Carlos Garcia (Standard) pin under Vice City with no description. CONFLICT (place and gate, ruling needed): PowerPyx files the card under Mariana County with no town, which would gate it at Gone Fishing, while IGN and gta.wiki put it in Vice City; the row follows IGN and gta.wiki (Downtown Vice City, Welcome to Vice City) and the owner can rule. Downtown has its own area. This is the Standard card (IGN). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. (2026-12-04)"
+          note: "Downtown, the ground beside the bench at the bus stop named North Vice Ave - A: IGN (the stop and Downtown) and PowerPyx (next to the bench at the bus station); gta.wiki has a Juan Carlos Garcia (Standard) pin under Vice City with no description. CONFLICT (place and gate, ruling needed): PowerPyx files the card under Mariana County with no town, which would gate it at Gone Fishing, while IGN and gta.wiki put it in Vice City; the row follows IGN and gta.wiki (Downtown Vice City, Welcome to Vice City) and the owner can rule. Downtown has its own area. This is the Standard card (IGN). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. Line (owner ruling 5, 2026-12-04): follows IGN on the place (the North Vice Ave - A bus stop in Downtown, with gta.wiki's Vice City pin); bus stop is IGN's word for PowerPyx's bus station. (2026-12-04)"
         sources:
           - url: https://www.powerpyx.com/gta-6-liberty-city-swingers-collectible-card-set-locations/
             title: "PowerPyx: Liberty City Swingers card set locations"
@@ -2420,11 +2420,11 @@ sets:
       - id: cards-swingers-14
         area: downtown-vice-city
         section: "Liberty City Swingers"
-        location: "#14 Christian Freeman: placeholder."
+        location: "#14 Christian Freeman: western Downtown's Vice Civic Center metro. Top floor, south side: card on a bench's edge."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
-          note: "Downtown, the Vice Civic Center train station: PowerPyx (on a seat on the very top floor of the metro) and IGN (on the edge of a bench on the southern side of the station, in western Downtown); gta.wiki's Christian Freeman (Deep Red) pin under Vice City has no description. Downtown has its own area. This is the Deep Red card (PowerPyx, IGN, gta.wiki). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. (2026-12-04)"
+          note: "Downtown, the Vice Civic Center train station: PowerPyx (on a seat on the very top floor of the metro) and IGN (on the edge of a bench on the southern side of the station, in western Downtown); gta.wiki's Christian Freeman (Deep Red) pin under Vice City has no description. Downtown has its own area. This is the Deep Red card (PowerPyx, IGN, gta.wiki). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. Line (owner ruling 5, 2026-12-04): the metro is PowerPyx's word for IGN's train station; it follows IGN's bench edge over PowerPyx's seat, with PowerPyx's top floor and IGN's south side. (2026-12-04)"
         sources:
           - url: https://www.powerpyx.com/gta-6-liberty-city-swingers-collectible-card-set-locations/
             title: "PowerPyx: Liberty City Swingers card set locations"
@@ -2435,7 +2435,7 @@ sets:
       - id: cards-swingers-23
         area: vice-city
         section: "Liberty City Swingers"
-        location: "#23 Ichiro Yamada: placeholder."
+        location: "#23 Ichiro Yamada: Port Vice City, Terminal E on Gulf St, the island's northwest end. Baggage room: central wooden table."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
@@ -2456,11 +2456,11 @@ sets:
       - id: cards-swingers-04
         area: vice-beach
         section: "Liberty City Swingers"
-        location: "#04 Seo-Jun Kim: placeholder."
+        location: "#04 Seo-Jun Kim: Hummingbird Park's northwest corner. Climb the baseball stands' tall stairs to the catwalk; magazine under a chair."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
-          note: "Ocean Beach, the baseball stands in the northwest corner of Hummingbird Park, up the tall flight of stairs to the top: the VI Field Guide (its map lists only this card and Lalo Velasco's Gold card of the set), PowerPyx (up the tall set of stairs on top) and IGN (inside a magazine underneath a chair on the catwalk above the bleachers of the Hummingbird Park Baseball Stadium, in the northwestern corner of the park). gta.wiki's Seo-Jun Kim pin is under Capri (the worktop at the back right of a half open garage): left out, since the three tier-A guides agree on Ocean Beach. Ocean Beach has no area of its own, so the row sits on Vice Beach. PowerPyx files it under Vice Beach. Ocean Beach is also a main mission title (Ocean Beach), gated later than this row, so the line must not name it. This is the Standard card (IGN). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. (2026-12-04)"
+          note: "Ocean Beach, the baseball stands in the northwest corner of Hummingbird Park, up the tall flight of stairs to the top: the VI Field Guide (its map lists only this card and Lalo Velasco's Gold card of the set), PowerPyx (up the tall set of stairs on top) and IGN (inside a magazine underneath a chair on the catwalk above the bleachers of the Hummingbird Park Baseball Stadium, in the northwestern corner of the park). gta.wiki's Seo-Jun Kim pin is under Capri (the worktop at the back right of a half open garage): left out, since the three tier-A guides agree on Ocean Beach. Ocean Beach has no area of its own, so the row sits on Vice Beach. PowerPyx files it under Vice Beach. Ocean Beach is also a main mission title (Ocean Beach), gated later than this row, so the line must not name it. This is the Standard card (IGN). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. Line (owner ruling 5, 2026-12-04): names neither Vice Beach (the row's own area) nor the Ocean Beach district, a later main mission title. IGN's Hummingbird Park Baseball Stadium is carried by Hummingbird Park and the baseball stands: the full name is a four-word run. The catwalk above the bleachers is IGN's, the tall stairs the VI Field Guide's and PowerPyx's; the card is inside the magazine (IGN). (2026-12-04)"
         sources:
           - url: https://vifieldguide.com/collectibles/collectible-cards/
             title: "VI Field Guide: collectible cards"
@@ -2477,11 +2477,11 @@ sets:
       - id: cards-swingers-06
         area: vice-beach
         section: "Liberty City Swingers"
-        location: "#06 Steven Kendricks: placeholder."
+        location: "#06 Steven Kendricks: Atlantic Ave's Wheeler Apartments. Head up to the roof; in the highest overlook tower, a windowsill."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
-          note: "Ocean Beach, inside the highest overlook tower on a rooftop (the Wheeler Apartments on Atlantic Ave), the card on a windowsill: PowerPyx (on the rooftop, inside a small tower) and IGN (the highest overlook tower, a windowsill of the Wheeler Apartments). VI Field Guide has no entry. gta.wiki's Steven Kendricks pins (Hamlet, almost at the very top of the tower; Key Lento, in a yellow box on the terrace) disagree on place or read as loot, and the two guides agree, so both are left out; the Hamlet pin would not change the gate. Ocean Beach has no area of its own, so the row sits on Vice Beach. Ocean Beach is also a main mission title gated later than this row, so the line must not name it. This is the Standard card (IGN). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. (2026-12-04)"
+          note: "Ocean Beach, inside the highest overlook tower on a rooftop (the Wheeler Apartments on Atlantic Ave), the card on a windowsill: PowerPyx (on the rooftop, inside a small tower) and IGN (the highest overlook tower, a windowsill of the Wheeler Apartments). VI Field Guide has no entry. gta.wiki's Steven Kendricks pins (Hamlet, almost at the very top of the tower; Key Lento, in a yellow box on the terrace) disagree on place or read as loot, and the two guides agree, so both are left out; the Hamlet pin would not change the gate. Ocean Beach has no area of its own, so the row sits on Vice Beach. Ocean Beach is also a main mission title gated later than this row, so the line must not name it. This is the Standard card (IGN). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. Line (owner ruling 5, 2026-12-04): names neither Vice Beach (the row's own area) nor the Ocean Beach district, a later main mission title, and leaves out PowerPyx's size word (small) for the tower; the highest overlook tower and the windowsill are IGN's. (2026-12-04)"
         sources:
           - url: https://www.powerpyx.com/gta-6-liberty-city-swingers-collectible-card-set-locations/
             title: "PowerPyx: Liberty City Swingers card set locations"
@@ -2495,11 +2495,11 @@ sets:
       - id: cards-swingers-08
         area: vice-beach
         section: "Liberty City Swingers"
-        location: "#08 Mario Rugama: placeholder."
+        location: "#08 Mario Rugama: Washington Beach, northwest Oldby Island's Vineyard Dr. Behind Sole Bros: middle roof, chair beside its door."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
-          note: "Oldby Island in Washington Beach, the middle roof behind the Sole Bros Discount Footwear store on Vineyard Dr, by a chair: PowerPyx (on the roof next to a chair, filed under Washington Beach) and IGN (on the middle roof underneath a chair next to the roof access door, in the northwestern corner of Oldby Island); gta.wiki has a Mario Rugama (Deep Red) pin under Vice Beach with no description. The two names agree: the VI Field Guide lists Oldby Island under Washington Beach (Futbol 4). Neither has an area of its own, so the row sits on Vice Beach. This is the Deep Red card (PowerPyx, IGN, gta.wiki). Chair: next to (PowerPyx) or underneath (IGN). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. (2026-12-04)"
+          note: "Oldby Island in Washington Beach, the middle roof behind the Sole Bros Discount Footwear store on Vineyard Dr, by a chair: PowerPyx (on the roof next to a chair, filed under Washington Beach) and IGN (on the middle roof underneath a chair next to the roof access door, in the northwestern corner of Oldby Island); gta.wiki has a Mario Rugama (Deep Red) pin under Vice Beach with no description. The two names agree: the VI Field Guide lists Oldby Island under Washington Beach (Futbol 4). Neither has an area of its own, so the row sits on Vice Beach. This is the Deep Red card (PowerPyx, IGN, gta.wiki). Chair: next to (PowerPyx) or underneath (IGN). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. Line (owner ruling 5, 2026-12-04): leaves out IGN's Discount Footwear store after Sole Bros, access before the roof door and corner (northwestern corner): with them the line runs past 20 words or shares 0.6 or more of its content words with IGN's sentence. It stays neutral between IGN's under the chair and PowerPyx's next to it, and names neither Vice Beach (the row's own area) nor Ocean Beach. (2026-12-04)"
         sources:
           - url: https://www.powerpyx.com/gta-6-liberty-city-swingers-collectible-card-set-locations/
             title: "PowerPyx: Liberty City Swingers card set locations"
@@ -2510,11 +2510,11 @@ sets:
       - id: cards-swingers-20
         area: vice-beach
         section: "Liberty City Swingers"
-        location: "#20 Lalo Velasco: placeholder."
+        location: "#20 Lalo Velasco: Shore Dr's Atlantis Hotel. Back alley black door, then one floor up: outdoor hallway, half wall's corner."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
-          note: "Ocean Beach, the outdoor hallway between rooms of the Atlantis Hotel on Shore Dr, the card on the corner of a half wall: PowerPyx (the first floor; enter from the back alley through the black door and go up) and IGN (the second floor); gta.wiki's Lalo Velasco (Silver) pin under Vice Beach has no description. The floor number differs (first against second) and probably means the floor above the ground. Ocean Beach has no area of its own, so the row sits on Vice Beach, and it is also a main mission title gated later than this row, so the line must not name it. This is the Silver card (PowerPyx, IGN, gta.wiki). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. (2026-12-04)"
+          note: "Ocean Beach, the outdoor hallway between rooms of the Atlantis Hotel on Shore Dr, the card on the corner of a half wall: PowerPyx (the first floor; enter from the back alley through the black door and go up) and IGN (the second floor); gta.wiki's Lalo Velasco (Silver) pin under Vice Beach has no description. The floor number differs (first against second) and probably means the floor above the ground. Ocean Beach has no area of its own, so the row sits on Vice Beach, and it is also a main mission title gated later than this row, so the line must not name it. This is the Silver card (PowerPyx, IGN, gta.wiki). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. Line (owner ruling 5, 2026-12-04): leaves out the hallway's between rooms (PowerPyx, IGN): with it the line runs past 20 words. One floor up is PowerPyx's first floor and IGN's second. It names neither Vice Beach (the row's own area) nor Ocean Beach. (2026-12-04)"
         sources:
           - url: https://www.powerpyx.com/gta-6-liberty-city-swingers-collectible-card-set-locations/
             title: "PowerPyx: Liberty City Swingers card set locations"
@@ -2525,11 +2525,11 @@ sets:
       - id: cards-swingers-12
         area: hamlet
         section: "Liberty City Swingers"
-        location: "#12 Duke King: placeholder."
+        location: "#12 Duke King: Pollo Diablo, off Palmetto Ave, eastern Hamlet. On its roof: the AC unit with chairs beside."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
-          note: "Hamlet, the roof of the Pollo Diablo building off Palmetto Ave in the east of the town: PowerPyx and gta.wiki (on the roof, on the air-conditioning unit by the chairs) and IGN (on top of an electrical box on the roof); the object differs, the roof does not, and two sources against one put it on the AC unit by the chairs. PowerPyx files Hamlet under Mariana County, a slip: Hamlet is Vice-Dale County. This is the Navy Blue card (PowerPyx, IGN, gta.wiki). Hamlet has its own area. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. (2026-12-04)"
+          note: "Hamlet, the roof of the Pollo Diablo building off Palmetto Ave in the east of the town: PowerPyx and gta.wiki (on the roof, on the air-conditioning unit by the chairs) and IGN (on top of an electrical box on the roof); the object differs, the roof does not, and two sources against one put it on the AC unit by the chairs. PowerPyx files Hamlet under Mariana County, a slip: Hamlet is Vice-Dale County. This is the Navy Blue card (PowerPyx, IGN, gta.wiki). Hamlet has its own area. Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. Line (owner ruling 5, 2026-12-04): follows the AC unit (PowerPyx, gta.wiki) over IGN's electrical box. (2026-12-04)"
         sources:
           - url: https://www.powerpyx.com/gta-6-liberty-city-swingers-collectible-card-set-locations/
             title: "PowerPyx: Liberty City Swingers card set locations"
@@ -2543,11 +2543,11 @@ sets:
       - id: cards-swingers-03
         area: vice-dale-county
         section: "Liberty City Swingers"
-        location: "#03 Ricardo Zamudio: placeholder."
+        location: "#03 Ricardo Zamudio: Tisha-Wocka's flea market, southwestern Balsero, east end. Just inside: desk beside the radio, against the wall."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
-          note: "Balsero, the Tisha-Wocka Flea Market: PowerPyx (the desk beside the radio as you enter the market), IGN (a wooden table against the wall in the eastern end of the market, southwestern Balsero) and gta.wiki (a Vice City pin: the desk beside the radio as you enter the market); the object differs (desk against table), the place does not. gta.wiki's Key Lento pin (in a box on top of the highest roof) reads as yellow-box loot and is left out. Balsero has no area of its own, so the row sits on Vice-Dale County, as the Flamingos, Corkers and Pounders Balsero rows do. This is the Standard card (IGN). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. (2026-12-04)"
+          note: "Balsero, the Tisha-Wocka Flea Market: PowerPyx (the desk beside the radio as you enter the market), IGN (a wooden table against the wall in the eastern end of the market, southwestern Balsero) and gta.wiki (a Vice City pin: the desk beside the radio as you enter the market); the object differs (desk against table), the place does not. gta.wiki's Key Lento pin (in a box on top of the highest roof) reads as yellow-box loot and is left out. Balsero has no area of its own, so the row sits on Vice-Dale County, as the Flamingos, Corkers and Pounders Balsero rows do. This is the Standard card (IGN). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. Line (owner ruling 5, 2026-12-04): follows the desk beside the radio just inside (PowerPyx, gta.wiki) over IGN's wooden table, and keeps IGN's east end and the wall. It names the market as Tisha-Wocka's flea market: the full Tisha-Wocka Flea Market is a four-word run with IGN's sentence. (2026-12-04)"
         sources:
           - url: https://www.powerpyx.com/gta-6-liberty-city-swingers-collectible-card-set-locations/
             title: "PowerPyx: Liberty City Swingers card set locations"
@@ -2561,11 +2561,11 @@ sets:
       - id: cards-swingers-22
         area: vice-dale-county
         section: "Liberty City Swingers"
-        location: "#22 Ichiro Yamada: placeholder."
+        location: "#22 Ichiro Yamada: Vespucci Island, Neptune Cir's southern waterfront. Creme villa's garage: plastic drawers beside a trash bag."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
-          note: "Vespucci Island, the garage of a large creme villa on the southern waterfront of Neptune Cir, the card on top of a plastic drawer system by a trash bag: PowerPyx (in the garage next to a trash bag) and IGN (on top of a plastic drawer system in the messy garage of a large creme-colored villa); gta.wiki has an Ichiro Yamada pin in Leonida (in the garage, no colour), which fits this card or card 24 and is not relied on. Vespucci Island has no area of its own and the VI Field Guide files it under Vice-Dale County, so the row sits on Vice-Dale County (as Manatees 15 and Pounders 21). IGN's villa on Neptune Cir may be the creme mansion of Manatees 15 (a garage on the western waterfront there). This is the Bronze card (PowerPyx, IGN). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. (2026-12-04)"
+          note: "Vespucci Island, the garage of a large creme villa on the southern waterfront of Neptune Cir, the card on top of a plastic drawer system by a trash bag: PowerPyx (in the garage next to a trash bag) and IGN (on top of a plastic drawer system in the messy garage of a large creme-colored villa); gta.wiki has an Ichiro Yamada pin in Leonida (in the garage, no colour), which fits this card or card 24 and is not relied on. Vespucci Island has no area of its own and the VI Field Guide files it under Vice-Dale County, so the row sits on Vice-Dale County (as Manatees 15 and Pounders 21). IGN's villa on Neptune Cir may be the creme mansion of Manatees 15 (a garage on the western waterfront there). This is the Bronze card (PowerPyx, IGN). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. Line (owner ruling 5, 2026-12-04): leaves out IGN's describing and size words (messy, large) and says creme for creme-colored; Vespucci Island is PowerPyx's, Vespucci Beach IGN's. (2026-12-04)"
         sources:
           - url: https://www.powerpyx.com/gta-6-liberty-city-swingers-collectible-card-set-locations/
             title: "PowerPyx: Liberty City Swingers card set locations"
@@ -2579,11 +2579,11 @@ sets:
       - id: cards-swingers-11
         area: ambrosia
         section: "Liberty City Swingers"
-        location: "#11 Duke King: placeholder."
+        location: "#11 Duke King: Lakewood Way's brick biker house, Ambrosia. Garage: counter on the wall, beside an orange baseball cap."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
-          note: "Ambrosia, the garage of a brick biker house on Lakewood Way, the card on top of the counter on the wall: PowerPyx (inside the garage) and IGN (the counter on the wall of the garage of a brick biker house), with gta.wiki's Duke King pin (Ambrosia: in the garage, next to an orange baseball cap; no colour given) matching the place. PowerPyx files Ambrosia under Leonard County, a slip: its own Blake Balls Gold entry says Kelly County and Ambrosia is Kelly County. This is the Deep Red card (PowerPyx, IGN). Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide files Kelly County under Chapter 2 but no source ties the card to a mission, as with the reading material's Ambrosia rows). (2026-12-04)"
+          note: "Ambrosia, the garage of a brick biker house on Lakewood Way, the card on top of the counter on the wall: PowerPyx (inside the garage) and IGN (the counter on the wall of the garage of a brick biker house), with gta.wiki's Duke King pin (Ambrosia: in the garage, next to an orange baseball cap; no colour given) matching the place. PowerPyx files Ambrosia under Leonard County, a slip: its own Blake Balls Gold entry says Kelly County and Ambrosia is Kelly County. This is the Deep Red card (PowerPyx, IGN). Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide files Kelly County under Chapter 2 but no source ties the card to a mission, as with the reading material's Ambrosia rows). Line (owner ruling 5, 2026-12-04): the orange baseball cap is gta.wiki's pin text, which the note above ties to this card. (2026-12-04)"
         sources:
           - url: https://www.powerpyx.com/gta-6-liberty-city-swingers-collectible-card-set-locations/
             title: "PowerPyx: Liberty City Swingers card set locations"
@@ -2597,11 +2597,11 @@ sets:
       - id: cards-swingers-18
         area: ambrosia
         section: "Liberty City Swingers"
-        location: "#18 Blake Balls: placeholder."
+        location: "#18 Blake Balls: Maple Ln, blue and white house in Krever ads. Second bedroom, right side: dresser corner, suitcase beside."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
-          note: "Ambrosia, the bedroom of a blue and white house covered in Buddy Krever ads on Maple Ln in the west of the town, the card on the corner of a dresser next to a suitcase: PowerPyx (the blue house covered in Buddy Krever ads, the second bedroom on the right side), IGN (the corner of a dresser next to a suitcase in the bedroom of a white and blue, pro-Krever house) and gta.wiki (an Ambrosia pin: the blue house covered in Buddy Krever ads, one of the bedrooms). This is the Gold card (PowerPyx, IGN). Buddy? is an optional mission that opens later than this row, so the line must not name Buddy Krever. Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide files Kelly County under Chapter 2 but no source ties the card to a mission, as with the reading material's Ambrosia rows). (2026-12-04)"
+          note: "Ambrosia, the bedroom of a blue and white house covered in Buddy Krever ads on Maple Ln in the west of the town, the card on the corner of a dresser next to a suitcase: PowerPyx (the blue house covered in Buddy Krever ads, the second bedroom on the right side), IGN (the corner of a dresser next to a suitcase in the bedroom of a white and blue, pro-Krever house) and gta.wiki (an Ambrosia pin: the blue house covered in Buddy Krever ads, one of the bedrooms). This is the Gold card (PowerPyx, IGN). Buddy? is an optional mission that opens later than this row, so the line must not name Buddy Krever. Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide files Kelly County under Chapter 2 but no source ties the card to a mission, as with the reading material's Ambrosia rows). Line (owner ruling 5, 2026-12-04): leaves out the town and its qualifier (western Ambrosia, the row's own area): with them the line runs past 20 words. It says Krever ads without Buddy, the name of a later optional mission (Buddy?). (2026-12-04)"
         sources:
           - url: https://www.powerpyx.com/gta-6-liberty-city-swingers-collectible-card-set-locations/
             title: "PowerPyx: Liberty City Swingers card set locations"
@@ -2615,11 +2615,11 @@ sets:
       - id: cards-swingers-19
         area: ambrosia
         section: "Liberty City Swingers"
-        location: "#19 Lalo Velasco: placeholder."
+        location: "#19 Lalo Velasco: Spruce Ln's mobile home, painted red and white. Card sits in a folder atop the TV's dresser."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
-          note: "Ambrosia, the living room of a red and white mobile home on Spruce Ln in the west of the town, the card in a folder on the dresser holding up the TV: PowerPyx (right next to the TV), IGN (the folder on top of the dresser holding up the TV) and gta.wiki (an Ambrosia pin: by the TV). PowerPyx files Ambrosia under Leonard County, a slip: Ambrosia is Kelly County. This is the Bronze card (PowerPyx, IGN). Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide files Kelly County under Chapter 2 but no source ties the card to a mission, as with the reading material's Ambrosia rows). (2026-12-04)"
+          note: "Ambrosia, the living room of a red and white mobile home on Spruce Ln in the west of the town, the card in a folder on the dresser holding up the TV: PowerPyx (right next to the TV), IGN (the folder on top of the dresser holding up the TV) and gta.wiki (an Ambrosia pin: by the TV). PowerPyx files Ambrosia under Leonard County, a slip: Ambrosia is Kelly County. This is the Bronze card (PowerPyx, IGN). Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide files Kelly County under Chapter 2 but no source ties the card to a mission, as with the reading material's Ambrosia rows). Line (owner ruling 5, 2026-12-04): leaves out the town and its qualifier (western Ambrosia, the row's own area) and IGN's living room: with the room the line runs to 21 words. The TV's dresser is IGN's dresser holding up the TV. (2026-12-04)"
         sources:
           - url: https://www.powerpyx.com/gta-6-liberty-city-swingers-collectible-card-set-locations/
             title: "PowerPyx: Liberty City Swingers card set locations"
@@ -2633,11 +2633,11 @@ sets:
       - id: cards-swingers-13
         area: port-gellhorn
         section: "Liberty City Swingers"
-        location: "#13 Christian Freeman: placeholder."
+        location: "#13 Christian Freeman: drive-in sign, Gellhorn Ave at I-404. Second ladder to the top 'Flea Market' walkway; ground, chair beside."
         visible_after_mission: gone-fishing
         evidence:
           basis: two-sources
-          note: "Port Gellhorn, the top-most catwalk of the Gellhorn Drive-In sign: PowerPyx (on top of the Gellhorn Sign), IGN (the top-most catwalk up the side of the sign, on the corner of I-404 and Gellhorn Ave) and Push Square (number 13; the walkway of the abandoned drive-in sign next to the I-404; the second ladder up to the higher walkway where it says Flea Market, the card on the ground next to a chair); gta.wiki's Christian Freeman pin in Port Gellhorn has no description. This is the Silver card (PowerPyx, IGN). Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide files Kelly County under Chapter 2 but no source ties the card to a mission, as with the reading material's Ambrosia rows). (2026-12-04)"
+          note: "Port Gellhorn, the top-most catwalk of the Gellhorn Drive-In sign: PowerPyx (on top of the Gellhorn Sign), IGN (the top-most catwalk up the side of the sign, on the corner of I-404 and Gellhorn Ave) and Push Square (number 13; the walkway of the abandoned drive-in sign next to the I-404; the second ladder up to the higher walkway where it says Flea Market, the card on the ground next to a chair); gta.wiki's Christian Freeman pin in Port Gellhorn has no description. This is the Silver card (PowerPyx, IGN). Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide files Kelly County under Chapter 2 but no source ties the card to a mission, as with the reading material's Ambrosia rows). Line (owner ruling 5, 2026-12-04): leaves out the town (Port Gellhorn, the row's own area), Gellhorn from IGN's Gellhorn Drive-In sign (a four-word run with IGN's sentence) and Push Square's abandoned (a describing word); I-404 at Gellhorn Ave is IGN's corner. (2026-12-04)"
         sources:
           - url: https://www.powerpyx.com/gta-6-liberty-city-swingers-collectible-card-set-locations/
             title: "PowerPyx: Liberty City Swingers card set locations"
@@ -2651,11 +2651,11 @@ sets:
       - id: cards-swingers-09
         area: belville
         section: "Liberty City Swingers"
-        location: "#09 Mario Rugama: placeholder."
+        location: "#09 Mario Rugama: eastern Belville, white villa where Caravel Ct ends. Garage corner counter; a car clears any blockage."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
-          note: "Belville, the garage of a white villa at the cul-de-sac at the end of Caravel Ct in the east of the town, the card on the counter in the corner: PowerPyx (inside the garage; if the garage is blocked, destroy the stuff with a car) and IGN (the counter in the corner of the garage, eastern Belville). gta.wiki's Mario Rugama pin (Navy Blue) is filed under Waning Sands with no description: both are Leonard County and the gate is the same, but the area differs, so the row follows the two tier-A guides on Belville. This is the Navy Blue card (PowerPyx, IGN). Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Leonard County under Chapter 3, but no source ties the card to a mission, and the reading material's and POIs' Leonard and Lummox rows use this gate. (2026-12-04)"
+          note: "Belville, the garage of a white villa at the cul-de-sac at the end of Caravel Ct in the east of the town, the card on the counter in the corner: PowerPyx (inside the garage; if the garage is blocked, destroy the stuff with a car) and IGN (the counter in the corner of the garage, eastern Belville). gta.wiki's Mario Rugama pin (Navy Blue) is filed under Waning Sands with no description: both are Leonard County and the gate is the same, but the area differs, so the row follows the two tier-A guides on Belville. This is the Navy Blue card (PowerPyx, IGN). Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Leonard County under Chapter 3, but no source ties the card to a mission, and the reading material's and POIs' Leonard and Lummox rows use this gate. Line (owner ruling 5, 2026-12-04): leaves out IGN's cul-de-sac: where Caravel Ct ends places the villa. (2026-12-04)"
         sources:
           - url: https://www.powerpyx.com/gta-6-liberty-city-swingers-collectible-card-set-locations/
             title: "PowerPyx: Liberty City Swingers card set locations"
@@ -2669,11 +2669,11 @@ sets:
       - id: cards-swingers-24
         area: leonard-county
         section: "Liberty City Swingers"
-        location: "#24 Ichiro Yamada: placeholder."
+        location: "#24 Ichiro Yamada: southern Waning Sands, Mamey Cir's corner house. Walk into its garage; card sits on the couch there."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
-          note: "Waning Sands, the garage of a large house on the corner of Mamey Cir in the south of the town, the card on the couch: PowerPyx (in the garage on the couch) and IGN (on top of a couch in the garage), with gta.wiki's unlabelled Collectible Card (Gold) pin under Waning Sands (in the garage, on the couch) matching by text and colour. Waning Sands has no area of its own, so the row sits on Leonard County, as the Pounders and Flamingos Waning Sands rows do. This is the Gold card (PowerPyx, IGN). Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Leonard County under Chapter 3, but no source ties the card to a mission, and the reading material's and POIs' Leonard and Lummox rows use this gate. (2026-12-04)"
+          note: "Waning Sands, the garage of a large house on the corner of Mamey Cir in the south of the town, the card on the couch: PowerPyx (in the garage on the couch) and IGN (on top of a couch in the garage), with gta.wiki's unlabelled Collectible Card (Gold) pin under Waning Sands (in the garage, on the couch) matching by text and colour. Waning Sands has no area of its own, so the row sits on Leonard County, as the Pounders and Flamingos Waning Sands rows do. This is the Gold card (PowerPyx, IGN). Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Leonard County under Chapter 3, but no source ties the card to a mission, and the reading material's and POIs' Leonard and Lummox rows use this gate. Line (owner ruling 5, 2026-12-04): leaves out IGN's size word (large). (2026-12-04)"
         sources:
           - url: https://www.powerpyx.com/gta-6-liberty-city-swingers-collectible-card-set-locations/
             title: "PowerPyx: Liberty City Swingers card set locations"
@@ -2687,11 +2687,11 @@ sets:
       - id: cards-swingers-07
         area: millport
         section: "Liberty City Swingers"
-        location: "#07 Mario Rugama: placeholder."
+        location: "#07 Mario Rugama: US-628's Xero gas station, Millport. North side, outside: card sits on a table or bench."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
-          note: "Millport, outside the Xero gas station on its north side: PowerPyx (outside the gas station, on a table), IGN (on top of a bench on the northern side of the Xero gas station on US-628) and gta.wiki (a Mario Rugama pin in Leonida: at the gas station, north side); the object differs (table against bench), the place does not. Millport has its own area. This is the Silver card (PowerPyx, IGN). Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Lummox County under Chapter 2, but no source ties the card to a mission, and the reading material's and POIs' Leonard and Lummox rows use this gate. (2026-12-04)"
+          note: "Millport, outside the Xero gas station on its north side: PowerPyx (outside the gas station, on a table), IGN (on top of a bench on the northern side of the Xero gas station on US-628) and gta.wiki (a Mario Rugama pin in Leonida: at the gas station, north side); the object differs (table against bench), the place does not. Millport has its own area. This is the Silver card (PowerPyx, IGN). Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Lummox County under Chapter 2, but no source ties the card to a mission, and the reading material's and POIs' Leonard and Lummox rows use this gate. Line (owner ruling 5, 2026-12-04): stays neutral between PowerPyx's table and IGN's bench. (2026-12-04)"
         sources:
           - url: https://www.powerpyx.com/gta-6-liberty-city-swingers-collectible-card-set-locations/
             title: "PowerPyx: Liberty City Swingers card set locations"
@@ -2705,11 +2705,11 @@ sets:
       - id: cards-swingers-16
         area: lummox-county
         section: "Liberty City Swingers"
-        location: "#16 Blake Balls: placeholder."
+        location: "#16 Blake Balls: Lake Tallaloko's east side: a front-yard basketball hoop's base, or a gray house's back entrance shoe rack."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: best-guess
-          note: "Tallaloko, East Lummox County: PowerPyx (at the base of the basketball hoop, in the front yard, not the backyard) and IGN (on top of a shoe rack in the back entrance of a gray house on the east side of Lake Tallaloko). CONFLICT (position, ruling needed): the two tier-A guides agree on the town but describe two different spots (the hoop in a front yard against a shoe rack at a back entrance), and no third source (the VI Field Guide has no entry, gta.wiki no pin) settles it, so the row is best-guess and the line should state the town and say no more than both support. Tallaloko has no area of its own, so the row sits on Lummox County, as Corkers 7 and Futbol 28 do. This is the Bronze card (PowerPyx, IGN). Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Lummox County under Chapter 2, but no source ties the card to a mission, and the reading material's and POIs' Leonard and Lummox rows use this gate. (2026-12-04)"
+          note: "Tallaloko, East Lummox County: PowerPyx (at the base of the basketball hoop, in the front yard, not the backyard) and IGN (on top of a shoe rack in the back entrance of a gray house on the east side of Lake Tallaloko). CONFLICT (position, ruling needed): the two tier-A guides agree on the town but describe two different spots (the hoop in a front yard against a shoe rack at a back entrance), and no third source (the VI Field Guide has no entry, gta.wiki no pin) settles it, so the row is best-guess and the line should state the town and say no more than both support. Tallaloko has no area of its own, so the row sits on Lummox County, as Corkers 7 and Futbol 28 do. This is the Bronze card (PowerPyx, IGN). Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Lummox County under Chapter 2, but no source ties the card to a mission, and the reading material's and POIs' Leonard and Lummox rows use this gate. Line (owner ruling 5, 2026-12-04): gives both sources' spots, since they disagree (PowerPyx's front-yard basketball hoop, IGN's gray house's back entrance shoe rack); it leaves out PowerPyx's town (Tallaloko) and the county (East Lummox County, the row's own area). (2026-12-04)"
         sources:
           - url: https://www.powerpyx.com/gta-6-liberty-city-swingers-collectible-card-set-locations/
             title: "PowerPyx: Liberty City Swingers card set locations"
