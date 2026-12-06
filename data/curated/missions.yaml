@@ -1560,7 +1560,7 @@ missions:
     character: jason
     opens_after: bumper-to-bumper
     closes_at: never
-    note: Jason only. Yago texts a few in-game days after Bumper to Bumper, and the job starts at the back door of El Rincon Notorio. It still comes if you missed the timed race against him, though it can take a while. You get Yago's car at the end; store or register it straight away, because players who lost it first (a crash, the water, a random event) couldn't get it back.
+    note: Jason only. Yago texts a few in-game days after Bumper to Bumper, and the job starts at the back door of El Rincon Notorio. It still comes if you missed the timed race against him, though it can take a while. You get Yago's car at the end; store or register it straight away, because a car lost before then (a crash, the water, a random event) can't be got back.
     aliases:
       - "Back Up Yago"
     area: little-cuba
