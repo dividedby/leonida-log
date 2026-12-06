@@ -1618,7 +1618,7 @@ missions:
     character: both
     opens_after: credit-check
     closes_at: the-cartel-heist
-    note: Once the jewelry job and Credit Check are done, Yasmani marks three full ATMs. They stay full for about one in-game day, so start as soon as the tip arrives. Letting it lapse blocks nothing else. All three pay about $30,000 to $40,000.
+    note: Once the jewelry job and Credit Check are done, Yasmani marks three full ATMs. They stay full for about one in-game day, so start as soon as the tip arrives. Letting it lapse blocks nothing else. Together the three pay about $30,000 to $40,000.
     evidence:
       basis: two-sources
       note: "Opener: PowerPyx ('Complete Yasmani's Jewelry Jobs & Credit Check') and VI Field Guide's side-contacts guide (possible copy). The jewelry job itself opens earlier than Credit Check, so credit-check is the later and therefore used anchor (ADR 0008, latest plausible visibility). Window: PowerPyx, Game8 JP 844660 give 1 in-game day and GameWith 583812 gives 2 to 3, so the shorter figure is used. The timer isn't tied to a main mission, so the end of Chapter 3 is a structural outer bound. Reward per PowerPyx. Round 9 (r7sf-official-datamine#8)."
