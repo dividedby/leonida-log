@@ -13,11 +13,19 @@ const base: CounterRowView = {
   completionTarget: null,
   trophy: null,
   ticks: { completion: null, trophy: null },
+  complete: false,
+  oldCount: null,
+  href: null,
 };
 
-function render(row: Partial<CounterRowView> = {}): HTMLElement {
+function render(
+  row: Partial<CounterRowView> = {},
+  showName?: boolean,
+): HTMLElement {
   return parse(
-    renderToStaticMarkup(<CounterRow {...base} {...row} action={vi.fn()} />),
+    renderToStaticMarkup(
+      <CounterRow {...base} {...row} showName={showName} action={vi.fn()} />,
+    ),
   );
 }
 
@@ -180,5 +188,150 @@ describe("CounterRow", () => {
     expect(bar?.querySelector("div")?.getAttribute("style")).toBe(
       "width:50.0%",
     );
+  });
+
+  describe("a complete set (ADR 0023)", () => {
+    it("shows a read-only count with the same bar and ticks, and no stepper or number field", () => {
+      const root = render({
+        complete: true,
+        found: 9,
+        ticks: { completion: 9, trophy: null },
+      });
+      expect(root.text).toContain("9 of 18 found");
+      expect(root.querySelectorAll("button")).toHaveLength(0);
+      expect(root.querySelectorAll("form")).toHaveLength(0);
+      expect(root.querySelectorAll("details")).toHaveLength(0);
+      expect(root.querySelectorAll("input")).toHaveLength(0);
+      const bar = root.querySelector('[role="progressbar"]');
+      expect(bar?.getAttribute("aria-valuenow")).toBe("9");
+      expect(bar?.querySelectorAll("i")).toHaveLength(1);
+    });
+
+    it("keeps the targets line", () => {
+      expect(render({ complete: true, completionTarget: 15 }).text).toContain(
+        "100% at 15",
+      );
+    });
+  });
+
+  describe("a set counted in sections", () => {
+    it("says its unit after the count, complete or not, and in the labels that state it", () => {
+      const done = render({
+        name: "Kenton sets",
+        found: 0,
+        total: 7,
+        unit: "sets",
+        complete: true,
+      });
+      expect(done.text).toContain("0 of 7 sets");
+      expect(done.text).not.toContain("found");
+      expect(
+        done.querySelector('[role="progressbar"]')?.getAttribute("aria-label"),
+      ).toBe("Kenton sets: 0 of 7 sets");
+      const open = render({
+        name: "Kenton sets",
+        found: 2,
+        total: 7,
+        unit: "sets",
+      });
+      expect(open.text).toContain("2 of 7 sets");
+      expect(open.querySelector("summary")?.getAttribute("aria-label")).toBe(
+        "Kenton sets, 2 of 7 sets. Enter a number",
+      );
+    });
+
+    it("says a set's own unit the same way", () => {
+      const done = render({
+        name: "Meditation spots",
+        found: 3,
+        total: 18,
+        unit: "meditations",
+        complete: true,
+      });
+      expect(done.text).toContain("3 of 18 meditations");
+      expect(done.text).not.toContain("found");
+      expect(
+        done.querySelector('[role="progressbar"]')?.getAttribute("aria-label"),
+      ).toBe("Meditation spots: 3 of 18 meditations");
+    });
+
+    it("leaves a spots set as it was", () => {
+      expect(render({ complete: true }).text).toContain("5 of 18 found");
+      expect(render().text).toContain("5 of 18");
+      expect(render().text).not.toContain("18 sets");
+    });
+  });
+
+  describe("on the set's own page (no name line)", () => {
+    const targets = {
+      completionTarget: 15,
+      trophy: { name: "You WAiNKer!", target: 10 },
+    };
+
+    it("leaves the name and the count to the hero: a complete set is the bar and its targets", () => {
+      const root = render(
+        {
+          ...targets,
+          complete: true,
+          found: 9,
+          ticks: { completion: 9, trophy: 5 },
+        },
+        false,
+      );
+      expect(root.text).not.toContain("Card sets");
+      expect(root.text).not.toContain("9 of 18");
+      expect(root.text).toContain("100% at 15 · Trophy at 10 · You WAiNKer!");
+      expect(root.querySelectorAll("button")).toHaveLength(0);
+      const bar = root.querySelector('[role="progressbar"]');
+      expect(bar?.getAttribute("aria-valuenow")).toBe("9");
+      expect(bar?.querySelectorAll("i")).toHaveLength(2);
+    });
+
+    it("has no text at all for a complete set without targets, only the bar", () => {
+      const root = render({ complete: true, found: 9 }, false);
+      expect(root.text).toBe("");
+      expect(root.querySelector('[role="progressbar"]')).not.toBeNull();
+    });
+
+    it("keeps a partial set's stepper and bar, still named for assistive tech", () => {
+      const root = render({ found: 5 }, false);
+      expect(root.text).not.toContain("Card sets");
+      expect(root.text).not.toContain("5 of 18");
+      expect(posted(byLabel(root, "One more Card sets"))).toEqual({
+        id: "card-sets",
+        found: "6",
+      });
+      expect(root.querySelector("details > summary")?.text).toBe("5");
+      expect(
+        root.querySelector('[role="progressbar"]')?.getAttribute("aria-label"),
+      ).toBe("Card sets: 5 of 18");
+    });
+
+    it("is the full row by default", () => {
+      expect(render({}, undefined).text).toContain("5 of 18");
+      expect(render({}, true).text).toContain("Card sets");
+    });
+  });
+
+  describe("a set with a page", () => {
+    it("links the name to the page, for a partial and a complete set alike, and keeps the stepper on a partial one", () => {
+      const partial = render({ href: "/more/collections/card-sets" });
+      expect(partial.querySelector("a")?.getAttribute("href")).toBe(
+        "/more/collections/card-sets",
+      );
+      expect(partial.querySelector("a")?.text).toBe("Card sets");
+      expect(byLabel(partial, "One more Card sets")).toBeDefined();
+      const complete = render({
+        complete: true,
+        href: "/more/collections/card-sets",
+      });
+      expect(complete.querySelector("a")?.getAttribute("href")).toBe(
+        "/more/collections/card-sets",
+      );
+    });
+
+    it("has no link without a page", () => {
+      expect(render().querySelectorAll("a")).toHaveLength(0);
+    });
   });
 });

@@ -1,7 +1,7 @@
 # 16. Collectible counters: a Collections screen under More, curated sets, a stored found count
 
 Date: 2026-11-29
-Status: Accepted. Extends [ADR 0002](0002-spoiler-gating-by-current-mission.md): see Extends.
+Status: Accepted. Extends [ADR 0002](0002-spoiler-gating-by-current-mission.md): see Extends. Amended 2026-12-03 by [ADR 0023](0023-collectible-spots.md): a complete set's count is its ticked visible spots, a write to it is rejected, and a set's name is searchable through its visible spots.
 
 ## Context
 

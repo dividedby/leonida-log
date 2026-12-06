@@ -10,6 +10,7 @@ import {
   poiTexts,
   profileTexts,
   romanceTexts,
+  spotTexts,
   trainingTexts,
   trophyCountIssues,
   trophyTexts,
@@ -21,8 +22,13 @@ import {
   collectibleTrophyNameLeaks,
 } from "./collectible-text";
 import { gateOptionals, safeToLeave } from "./gates";
+import { areaSheetLockWords } from "./map-text";
 import { areaTextLeaks } from "./area-text";
-import { descriptionLeaks, descriptionNearCopies } from "./description-text";
+import {
+  descriptionLeaks,
+  descriptionNearCopies,
+  missionSearchTextLeaks,
+} from "./description-text";
 import {
   itemChapterNameLeaks,
   itemMissionTitleLeaks,
@@ -53,6 +59,14 @@ import {
   romanceMissionTitleLeaks,
   romanceTrophyNameLeaks,
 } from "./romance-text";
+import { sourceNameLeaks } from "./source-text";
+import {
+  spotChapterNameLeaks,
+  spotMissionTitleLeaks,
+  spotNearCopies,
+  spotPoiNameLeaks,
+  spotTrophyNameLeaks,
+} from "./spot-text";
 import { trainingMissionTitleLeaks } from "./training-text";
 import {
   trophyChapterNameLeaks,
@@ -60,6 +74,7 @@ import {
   trophyNearCopies,
 } from "./trophy-text";
 import { MISSION_DESCRIPTION_LINES } from "./test-fixtures/mission-descriptions";
+import { SPOT_SUMMARY_LINES } from "./test-fixtures/spot-summaries";
 import { TROPHY_DESCRIPTION_LINES } from "./test-fixtures/trophy-descriptions";
 
 /** Confidence wording is background only, never rendered (ADR 0008). */
@@ -167,6 +182,16 @@ describe("real curated data", () => {
 
     it("names no mission, chapter, area, item, optional mission, POI, trophy or set a reader of the chapter's title list could not already see", () => {
       expect(descriptionLeaks(data)).toEqual([]);
+    });
+
+    it("gives Clean Up After Donnie its in-game objective as an alias (owner, 2026-12-04)", () => {
+      expect(
+        data.missions.find((m) => m.slug === "clean-up-after-donnie")?.aliases,
+      ).toEqual(["Find Donnie's Package"]);
+    });
+
+    it("names, in a main mission's description or alias, nothing hidden at that mission (ADR 0020, amended 2026-12-04)", () => {
+      expect(missionSearchTextLeaks(data)).toEqual([]);
     });
 
     it("has no description with confidence wording", () => {
@@ -392,6 +417,12 @@ describe("real curated data", () => {
     expect(itemTitleLeaks(data)).toEqual([]);
   });
 
+  // ADR 0008 (note 2026-12-03): rendered text states facts plainly and never
+  // names a guide site or player; names live in sources, evidence and comments.
+  it("no rendered curated text names a source or attributes a fact to guides or players", () => {
+    expect(sourceNameLeaks(data)).toEqual([]);
+  });
+
   // The rule matches whole-word titles, so a short or repeated one would
   // match unrelated text or hide which item a leak names.
   it("item titles are unique and specific enough for the text rule", () => {
@@ -408,9 +439,10 @@ describe("real curated data", () => {
   });
 
   it("no gate lost entry names a mission (the app shows it as a countdown)", () => {
-    const titles = [...data.missions, ...data.optionalMissions].map(
-      (m) => m.title,
-    );
+    const titles = [
+      ...data.missions.flatMap((m) => [m.title, ...(m.aliases ?? [])]),
+      ...data.optionalMissions.map((m) => m.title),
+    ];
     const leaks: string[] = [];
     for (const gate of data.gates) {
       for (const entry of gate.lost) {
@@ -804,7 +836,13 @@ describe("real curated data", () => {
     const order = new Map(data.missions.map((m) => [m.slug, m.order]));
     const raw = parse(
       readFileSync(path.join(CURATED_DIR, "collectibles.yaml"), "utf8"),
-    ) as { sets: { id: string; evidence?: { note?: string } }[] };
+    ) as {
+      sets: {
+        id: string;
+        evidence?: { note?: string };
+        spots?: { id: string; evidence?: { note?: string } }[];
+      }[];
+    };
 
     it("lists the fourteen counted sets, grouped in the screen's order", () => {
       expect(sets.map((s) => [s.group, s.id])).toEqual([
@@ -945,6 +983,106 @@ describe("real curated data", () => {
       }
     });
 
+    // ADR 0023: collectible spots, checked on every spot in the real data.
+    describe("spots (ADR 0023)", () => {
+      const spots = sets.flatMap((s) => s.spots ?? []);
+      const rawSpots = raw.sets.flatMap((s) => s.spots ?? []);
+
+      it("cites at least one https source on every spot", () => {
+        for (const spot of spots) {
+          expect(spot.sources.length, spot.id).toBeGreaterThan(0);
+          for (const source of spot.sources) {
+            expect(source.url, spot.id).toMatch(/^https:\/\//);
+          }
+        }
+      });
+
+      it("keeps evidence out of the parsed data", () => {
+        expect(JSON.stringify(spots)).not.toContain('"evidence"');
+      });
+
+      it("carries an evidence note on every spot in the file", () => {
+        expect(rawSpots.map((p) => p.id)).toEqual(spots.map((p) => p.id));
+        for (const spot of rawSpots) {
+          expect(
+            spot.evidence?.note?.trim().length ?? 0,
+            spot.id,
+          ).toBeGreaterThan(0);
+        }
+      });
+
+      // ADR 0002, 0008, 0010, 0014, 0018, 0023: the text rules run over each
+      // spot's location, read at the spot's own gate.
+      it("no location names an area, an item title, a mission, a chapter, a hidden trophy or a hidden POI before it is visible", () => {
+        const own = (leaks: string[]) =>
+          leaks.filter((l) => l.startsWith("spot "));
+        expect(own(areaTextLeaks(data))).toEqual([]);
+        expect(own(itemTitleLeaks(data))).toEqual([]);
+        expect(spotMissionTitleLeaks(data)).toEqual([]);
+        expect(spotChapterNameLeaks(data)).toEqual([]);
+        expect(spotTrophyNameLeaks(data)).toEqual([]);
+        expect(spotPoiNameLeaks(data)).toEqual([]);
+      });
+
+      it("no location names a source or attributes a fact to guides or players", () => {
+        expect(
+          sourceNameLeaks(data).filter((l) => l.startsWith("spot ")),
+        ).toEqual([]);
+      });
+
+      it("has no confidence wording in any location", () => {
+        for (const t of spotTexts(sets)) {
+          expect(t.text, t.where).not.toMatch(DOUBT);
+        }
+      });
+
+      it("has a location that is not a near copy of the research run's summary lines", () => {
+        const ids = new Set(spots.map((p) => p.id));
+        expect(
+          Object.keys(SPOT_SUMMARY_LINES).filter((id) => !ids.has(id)),
+        ).toEqual([]);
+        expect(spotNearCopies(data, SPOT_SUMMARY_LINES)).toEqual([]);
+      });
+    });
+
+    // The card sets count in sections (ADR 0023), and a sections-counted set is
+    // complete once it has `total` sections. A set listed part-way must not look
+    // done, so each card set lands whole: a section holds exactly its set's cards.
+    it("lists every card set that appears with all of its cards, and no other section", () => {
+      const cardsInSet: Record<string, number> = {
+        "Vice City Flamingos": 24,
+        "Vice City Narcos": 24,
+        "Vice City Manatees": 24,
+        "Vice City Club De Futbol": 30,
+        "Liberty City Swingers": 24,
+        "Liberty City Penetrators": 24,
+        "Liberty City Wrath": 24,
+        "Los Santos Corkers": 24,
+        "Los Santos Panic": 24,
+        "Los Santos Pounders": 24,
+        "Backyard Wrestling": 12,
+        "America's Next Top Hooker": 24,
+        "Delights Dancers": 18,
+        "Jack of Hearts Dancers": 36,
+        "Nine1Nine Dancers": 36,
+        "The Legends of Ratface": 36,
+        "Right Wing: America's Hero": 36,
+        "Ed Comics Universe": 36,
+      };
+      const listed = new Map<string, number>();
+      const cardSets = byId.get("card-sets");
+      expect(cardSets).toBeDefined();
+      for (const spot of cardSets?.spots ?? []) {
+        const section = spot.section ?? "";
+        listed.set(section, (listed.get(section) ?? 0) + 1);
+      }
+      expect(Object.fromEntries(listed)).toEqual(
+        Object.fromEntries(
+          Object.entries(cardsInSet).filter(([section]) => listed.has(section)),
+        ),
+      );
+    });
+
     it("says 'VI Field Guide only' in the evidence of each set that rests on it alone", () => {
       const only = raw.sets
         .filter((s) => s.evidence?.note?.includes("VI Field Guide only"))
@@ -955,6 +1093,12 @@ describe("real curated data", () => {
         "basketball-hoops",
       ]);
     });
+  });
+
+  // ADR 0010, 0023: the map shows no LockedRow and no locked count, so no text
+  // an area sheet prints may say "unlock" or "locked".
+  it("has no text on the map or an area sheet that says unlock or locked", () => {
+    expect(areaSheetLockWords(data)).toEqual([]);
   });
 
   describe("romance.yaml and criminal-profile.yaml (ADR 0019)", () => {
@@ -1058,10 +1202,10 @@ describe("real curated data", () => {
       expect(all).toMatch(/level 3/i);
       expect(all).toMatch(/permanent/i);
       expect(all).toMatch(/criminal partners/i);
-      // The one ending line is VGC's, attributed, and names none.
+      // The one ending line says "can", names no source and no ending.
       const ending = lines.filter((l) => /ending/i.test(l));
       expect(ending).toHaveLength(1);
-      expect(ending[0]).toMatch(/^VGC also says /);
+      expect(ending[0]).toMatch(/^Neglect can also lock you out of /);
       expect(ending[0]).toMatch(/\bone ending\b/);
     });
 

@@ -39,12 +39,12 @@ function form(id: unknown, found: unknown): FormData {
 const counts = () => Object.fromEntries(state.repo.collectibleCounts());
 
 describe("setCollectibleCount", () => {
-  it("writes a visible set's count and refreshes only the Collections screen and More", async () => {
+  it("writes a visible set's count and refreshes only the Collections screen, a set's page and More", async () => {
     await setCollectibleCount(form("s1", "12"));
     expect(counts()).toEqual({ s1: 12 });
     expect(
       revalidatePath.mock.calls.map((call) => call.join(" ")).sort(),
-    ).toEqual(["/more", "/more/collections"]);
+    ).toEqual(["/more", "/more/collections", "/more/collections/[id] page"]);
   });
 
   it("takes 0 and the total, and a repeated submit leaves the same row", async () => {

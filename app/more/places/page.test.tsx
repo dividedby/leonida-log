@@ -309,41 +309,51 @@ describe("/more/places leak sweep", () => {
     (_name, data) => {
       state.data = data;
       const leaks: string[] = [];
+      // Each mission twice: found marks every POI, hidden and service ones
+      // too, and an orphan, so each egg shows by name; unfound marks none, so
+      // each egg shows its spoiler bar.
+      const visitStates = {
+        found: new Set([...data.pois.map((p) => p.id), "orphan-poi"]),
+        unfound: new Set<string>(),
+      };
       for (const mission of data.missions) {
         state.current = mission.slug;
-        // A mark on every POI, hidden and service ones too, and an orphan.
-        state.visits = new Set([...data.pois.map((p) => p.id), "orphan-poi"]);
-        const markup = render();
-        const view = placesView(data, mission.slug, state.visits);
+        for (const [visited, visits] of Object.entries(visitStates)) {
+          state.visits = visits;
+          const markup = render();
+          const view = placesView(data, mission.slug, state.visits);
 
-        // One checkbox per visible discovery POI, and a row for every other visible POI.
-        expect(
-          markup.match(/type="checkbox"/g) ?? [],
-          mission.slug,
-        ).toHaveLength(view.header.visible);
-        expect(view.header.found, mission.slug).toBe(view.header.visible);
+          // One checkbox per visible discovery POI, and a row for every other visible POI.
+          expect(
+            markup.match(/type="checkbox"/g) ?? [],
+            `${mission.slug} (${visited})`,
+          ).toHaveLength(view.header.visible);
+          expect(view.header.found, `${mission.slug} (${visited})`).toBe(
+            visited === "found" ? view.header.visible : 0,
+          );
 
-        const shownText = [
-          ...visibleTextAt(data, mission.slug),
-          ...view.sections.flatMap((s) => [
-            s.title,
-            ...(s.locked ? [s.locked.unlockTitle] : []),
-            ...s.rows.flatMap((r) => [
-              r.id,
-              r.name,
-              r.description ?? "",
-              r.detail ?? "",
-              r.area?.name ?? "",
+          const shownText = [
+            ...visibleTextAt(data, mission.slug),
+            ...view.sections.flatMap((s) => [
+              s.title,
+              ...(s.locked ? [s.locked.unlockTitle] : []),
+              ...s.rows.flatMap((r) => [
+                r.id,
+                r.name,
+                r.description ?? "",
+                r.detail ?? "",
+                r.area?.name ?? "",
+              ]),
             ]),
-          ]),
-        ]
-          .filter((t) => t !== "")
-          .join("\n");
-        for (const [kind, text] of bannedAt(data, mission.slug)) {
-          // Hidden text that repeats an allowed name is no leak.
-          if (text === "" || shownText.includes(text)) continue;
-          if (markup.includes(escaped(text))) {
-            leaks.push(`${mission.slug}: ${kind} ${text}`);
+          ]
+            .filter((t) => t !== "")
+            .join("\n");
+          for (const [kind, text] of bannedAt(data, mission.slug)) {
+            // Hidden text that repeats an allowed name is no leak.
+            if (text === "" || shownText.includes(text)) continue;
+            if (markup.includes(escaped(text))) {
+              leaks.push(`${mission.slug} (${visited}): ${kind} ${text}`);
+            }
           }
         }
       }

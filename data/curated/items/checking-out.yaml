@@ -15,7 +15,7 @@
 # Motel magazine: the cover reads Children of Wizard Wang on screen (Cavaliers
 # Gaming footage, round 5 cross-check); PowerPyx and Game Checklists shorten it to
 # Wizard Wang, which is likely the collectible-list label.
-# Motel cards: three (Vicki, Victor Maravilla, Bryson Powers). KeenGamer says three outright and names the Bryson Powers laundry-room spot; Vandal counts three; VI Field Guide's route lists Bryson Powers as a second copy (round 9, #56). VI Field Guide's missables FAQ counts only the two missable cards, because Bryson Powers also sits in the Vice Beach lifeguard hut (PowerPyx; VI Field Guide matches, counted once), so there is no conflict and no demotion. gta.wiki map data is not used (its api.php is disallowed by robots.txt).
+# Motel cards: three cards stand (Vicki, Victor Maravilla, Bryson Powers): Vice, Beebom and Jacob Fox's first-hand video description say three and gta.wiki's map pins a motel Bryson Powers copy; VI Field Guide's missables page counts two and PowerPyx lists only Vicki as missable, which a second copy left off a list doesn't contradict. Settled 2026-12-03 in the card-sets PR: Victor Maravilla and Bryson Powers are second copies with permanent ones in the open world, and only Vicki can be lost. Reversed 2026-12-04 by owner ruling: Vicki's row (Delights Dancers 1) names her Southside rooftop copy (IGN, Push Square), so all three cards have later copies and none is lost with the motel (see the item's evidence note). Round 9 (#56) adds KeenGamer (three cards, Bryson Powers on the laundry-room washer), Vandal (three) and VI Field Guide's 100% route (Bryson Powers as a second copy in the laundry room).
 # Kingpin Bowling: the three valuables and code 0300 are two-source (IGN, Game8 JP) and match the owner's own play. VI Field Guide's sticky-bomb advice comes from PowerPyx and is contradicted by IGN and Game8 JP (a code opens the safe), so the code is given and the bomb is optional. The cutoff is unsourced, so the item stays best-guess with no lost_at.
 # Spoiler rule (ADR 0002, 2026-11-26): text never names a later mission;
 # cutoffs live in lost_at_mission.
@@ -38,7 +38,7 @@ items:
     evidence:
       basis: safe-bound
       note: "IGN says the $15,000 isn't necessary and only makes the mission unlock sooner; the stricter reading is kept. No source says the money is spent."
-    how_to: "Banking $15,000 is the in-game Prepare for Vice City objective, and Checking Out won't start until you have it and have finished every other main mission (PowerPyx, gtabase, gta6bugs). Bank it in your BuckMe checking account: guides say it has to be banked rather than carried, and pocket cash is lost if you die or get arrested."
+    how_to: "Banking $15,000 is the in-game Prepare for Vice City objective, and Checking Out won't start until you have it and have finished every other main mission. Bank it in your BuckMe checking account: it has to be banked rather than carried, and pocket cash is lost if you die or get arrested."
     location: The BuckMe app.
     sources:
       - url: https://www.gtabase.com/gta-6/missions/checking-out
@@ -66,7 +66,7 @@ items:
     evidence:
       basis: explicit-source
       note: "IGN names only the last mission before Checking Out."
-    how_to: "Checking Out also waits for every other available main mission in the chapter, per PowerPyx and gtabase. Money alone won't trigger it. Once the last of them is done, Cal's text comes a few in-game hours later (IGN)."
+    how_to: "Checking Out also waits for every other available main mission in the chapter. Money alone won't trigger it. Once the last of them is done, Cal's text comes a few in-game hours later."
     sources:
       - url: https://www.gtabase.com/gta-6/missions/checking-out
         title: "gtabase: Checking Out mission"
@@ -86,16 +86,17 @@ items:
     category: Collectibles
     before_gate: checking-out
     visible_after_mission: ambulance-chaser
-    lost_at_mission: checking-out
     verified: true
     evidence:
       basis: two-sources
-      note: "Three cards: KeenGamer says three and puts Bryson Powers on the laundry room washing machine (Leonida Streets copies it); Vandal counts three motel cards that can also be found elsewhere; VI Field Guide's 100% route lists Bryson Powers as a second copy in the laundry room. VI Field Guide's missables FAQ and PowerPyx count two because they list only the missable cards: Bryson Powers also sits on the table in the Vice Beach lifeguard hut (PowerPyx; VI Field Guide matches, counted once). Vice, Beebom and Jacob Fox's video description ('all five' = 3 cards + 2 magazines) agree. Victor Maravilla: Vice says 'in the fridge'; PowerPyx, Beebom, VI Field Guide and Leonida Streets put it on the fridge door. Round 9 (i56-motel-third-card, #56)."
-    how_to: The Starlet Motel holds three collectible cards, Vicki, Victor Maravilla and Bryson Powers, plus two magazines, Help Me, Help You, Help Me and Children of Wizard Wang (the cover reads this on screen; some guides shorten it to Wizard Wang). The motel stops being your home at the gate. IGN lists an open-world copy of each card, so the motel cards aren't your only chance at the sets; take the magazines and cards while you can.
+      note: 'Count of cards: Vice and Beebom (same item order and wording, published a day apart, so not confirmed independent of each other) and Jacob Fox''s first-hand video description (''all five'' = 3 cards + 2 magazines; footage not checked) put three cards in the motel, and gta.wiki''s card map pins a Bryson Powers copy there (laundry room, right-hand washer, ''second spot for this card''). VI Field Guide''s missables page counts two cards (Vicki, Victor Maravilla), PowerPyx''s set pages list only Vicki as missable, and neither lists a motel Bryson Powers; a second copy left off a missables list does not contradict the three-card count, so three stands (2026-12-03). Victor Maravilla: a duplicate. The fridge copy is a second spot for Los Santos Corkers 2 (VI Field Guide, gta.wiki, Push Square), whose permanent copy is a bench in Ambrosia (VI Field Guide, PowerPyx, IGN); Vice says ''in the fridge''; PowerPyx, Beebom, VI Field Guide and Leonida Streets put it on the fridge door. Bryson Powers: a duplicate. Vice City Narcos 1 lies permanently in a lifeguard hut on Vice Beach (VI Field Guide, PowerPyx, IGN, gta.wiki, which calls the motel copy a second spot). Vicki: Delights Dancers 1. VI Field Guide and PowerPyx put it only in the motel office bathroom, unreachable after Chapter 2, and gta.wiki''s motel pin says the same; IGN''s Delights page and Push Square list a second Vicki on the highest apartment roof at SW 10th Ave and SW 11th St in Southside (under a chair), and gta.wiki has an unlabelled Vice City pin for it. Settled 2026-12-03: Vicki was treated as the only copy and the one loss. Reversed 2026-12-04 by owner ruling: the Southside rooftop copy is real, so Vicki''s set row (cards-delights-01) names it and the motel office copy is an earlier copy lost with the motel, like Victor Maravilla''s and Bryson Powers''s. The count stays three, and the how_to no longer names a card to take. The two magazines also have permanent copies elsewhere (reading-14 in Stockyard, reading-31 in Belville), so every pickup here has a later copy. Owner ruling 2026-12-04 ("Keep, no deadline"): the item stays as optional early copies with no lost_at_mission and no ''take them while you can''; before_gate stays because the schema requires it. Round 9 (#56) adds to the three-card count: KeenGamer says three and puts Bryson Powers on the laundry room washing machine (Leonida Streets copies it), Vandal counts three motel cards that can also be found elsewhere, and VI Field Guide''s 100% route lists Bryson Powers as a second copy in the laundry room.'
+    how_to: "The Starlet Motel holds three collectible cards, Vicki, Victor Maravilla and Bryson Powers, plus two magazines, Help Me, Help You, Help Me and Children of Wizard Wang (the cover reads this on screen; also called Wizard Wang). All five are optional early copies. Each also turns up later in the open world: Vicki on a Southside rooftop, Victor Maravilla on a bench by Ambrosia's baseball field, Bryson Powers in a lifeguard hut on Vice Beach, Children of Wizard Wang in a Stockyard clothes shop and Help Me, Help You, Help Me in a Belville house. Nothing is lost when the motel stops being your home."
     location: Starlet Motel. Vicki is on the office bathroom floor by the toilet, Victor Maravilla is pinned to the communal kitchen fridge door, and Bryson Powers is on top of the laundry room washing machine. The magazines are at reception and on the cafeteria counter by the window.
     aliases:
       - "Los Santos Corkers"
       - "Delights Dancers"
+    collections:
+      - card-sets
     poi: starlet-motel
     sources:
       - url: https://www.vice.com/en/article/gta-6-chapter-2-length-missions-missables/
@@ -137,6 +138,18 @@ items:
       - url: https://www.ign.com/wikis/gta-6/All_Los_Santos_Corkers_Baseball_Card_Locations
         title: "IGN: all Los Santos Corkers baseball card locations"
         accessed: "2026-11-25"
+      - url: https://vifieldguide.com/collectibles/collectible-cards/delights-dancers/
+        title: "VI Field Guide: Delights Dancers cards"
+        accessed: "2026-12-03"
+      - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-narcos/
+        title: "VI Field Guide: Vice City Narcos cards"
+        accessed: "2026-12-03"
+      - url: https://www.powerpyx.com/gta-6-vice-city-narcos-collectible-card-set-locations/
+        title: "PowerPyx: Vice City Narcos card set locations"
+        accessed: "2026-12-03"
+      - url: https://gta.wiki/w/Collectible_Card_Sets
+        title: "gta.wiki: Collectible Card Sets"
+        accessed: "2026-12-03"
       - url: https://www.gtabase.com/gta-6/missions/checking-out
         title: "gtabase: Checking Out mission"
         accessed: "2026-11-25"
@@ -237,7 +250,7 @@ items:
     evidence:
       basis: best-guess
       note: "PowerPyx and gtabase say the cooldown between sales is about 1-2 minutes, GazzaMontana says a few seconds and HarmNone about 5 minutes; nobody timed it or said whether it is real or in-game time."
-    how_to: "Steal cars with no tracker and sell them to Moses. Pay varies a lot with the car: the scan card shows the sell value, such as $1,150 for an Imponte '77 Phoenix and $7,645 for a Vapid Firebug Dominator (GazzaMontana's footage), while typical early cars are worth only around $400 (HarmNone) and GTABoom gives $1,000 to $3,000. Expect a cooldown of a minute or two between sales. Take them from the main road in Port Gellhorn rather than near his garage. It's slow for big money but fine for reaching $15,000."
+    how_to: "Steal cars with no tracker and sell them to Moses. Pay varies a lot with the car: the scan card shows the sell value, such as $1,150 for an Imponte '77 Phoenix and $7,645 for a Vapid Firebug Dominator. Most early cars fetch only around $400, better ones $1,000 to $3,000. Expect a cooldown of a minute or two between sales. Take them from the main road in Port Gellhorn rather than near his garage. It's slow for big money but fine for reaching $15,000."
     location: Moses' auto shop, Port Gellhorn.
     poi: moses-auto-shop
     sources:
@@ -266,7 +279,7 @@ items:
     before_gate: checking-out
     visible_after_mission: girls-trip
     verified: true
-    how_to: Pay the $5 waiver and play the Market Range Beginner challenge. It takes about five seconds, gives Focus every time and repeats if you pick Quit on the results screen. Finishing or quitting a range challenge raises Focus permanently, by at least 4% according to Polygon. There are 12 challenges across the two ranges and 42 golds in all. Focus never decays.
+    how_to: Pay the $5 waiver and play the Market Range Beginner challenge. It takes about five seconds, gives Focus every time and repeats if you pick Quit on the results screen. Finishing or quitting a range challenge raises Focus permanently, by at least 4%. There are 12 challenges across the two ranges and 42 golds in all. Focus never decays.
     location: Rodgers Ranch & Shooting Range, north-east edge of Port Gellhorn.
     area: port-gellhorn
     sources:
@@ -301,7 +314,7 @@ items:
     before_gate: checking-out
     visible_after_mission: coffee-break
     verified: true
-    how_to: "Partner workouts unlock once you can switch characters freely, after Coffee Break. When your partner follows you into a gym workout they finish their own automatically, so both characters train at once; How to Video Game saw this for Strength and Cardio. The Personal Best trophy needs maximum Strength on both characters, and working out together is the efficient route, not a requirement."
+    how_to: "Partner workouts unlock once you can switch characters freely, after Coffee Break. When your partner follows you into a gym workout they finish their own automatically, so both characters train at once, for Strength and Cardio. The Personal Best trophy needs maximum Strength on both characters, and working out together is the efficient route, not a requirement."
     sources:
       - url: https://www.polygon.com/gta-6-fitness-app-gym-health-focus-stamina/
         title: "Polygon: GTA 6 fitness app, gym, health, Focus and stamina"
@@ -325,7 +338,7 @@ items:
     before_gate: checking-out
     visible_after_mission: daily-driver
     verified: true
-    how_to: "Moses only registers cars with no tracker. Get the car resprayed at his shop, then register it. The first registration is free; KeenGamer says later ones cost a fee based on the car's value. To keep more cars you need an empty garage slot: buy garages in the Real Estate app, the cheapest at about $4,000. Cars with a standard tracker can be cleaned elsewhere, but only later in the story. Registered cars stay yours after the gate, but they start the next chapter in the Port Gellhorn impound: collect them once the town's heat dies down, or have Scooter Bros Premium fetch one, which uses all three free daily drop-offs (GamesRadar team test; KeenGamer and Rare Thief say they carry over)."
+    how_to: "Moses only registers cars with no tracker. Get the car resprayed at his shop, then register it. The first registration is free; later ones cost a fee based on the car's value. To keep more cars you need an empty garage slot: buy garages in the Real Estate app, the cheapest at about $4,000. Cars with a standard tracker can be cleaned elsewhere, but only later in the story. Registered cars stay yours after the gate, but they start the next chapter in the Port Gellhorn impound: collect them once the town's heat dies down, or have Scooter Bros Premium fetch one, which uses all three free daily drop-offs."
     location: Moses' auto shop, Port Gellhorn.
     poi: moses-auto-shop
     sources:
@@ -370,7 +383,7 @@ items:
     evidence:
       basis: safe-bound
       note: "Six-plus Reddit players say the optional mission dropped off the map and objectives partway through Chapter 2 before they did it; two place it right after Veteran Hunted, which opens after Afternoon Delight, and one ties it to Afternoon Delight being offered. No report names the exact trigger, so the earliest plausible cutoff is used (ADR 0008). The shop itself stays robbable. GameStar and PowerPyx's blanket rule said it could be done later; the reports override that for the mission. No source gives a cash amount."
-    how_to: "It's a robbery rather than a stranger job, offered around Coffee Break, and Eurogamer says it pays plenty of cash and unique gear, which helps toward the $15,000. Take it as soon as it shows: players report the job vanishing from the map and objectives partway through the chapter. If it does, you can still rob the shop as an ordinary robbery (it still shows on the map's robbery filter), but you lose the mission's scenes."
+    how_to: "It's a robbery rather than a stranger job, offered around Coffee Break, and it pays plenty of cash and unique gear, which helps toward the $15,000. Take it as soon as it shows: the job can vanish from the map and objectives partway through the chapter. If it does, you can still rob the shop as an ordinary robbery (it still shows on the map's robbery filter), but you lose the mission's scenes."
     location: Avery Pawn Shop.
     area: port-gellhorn
     sources:
@@ -404,8 +417,8 @@ items:
     verified: false
     evidence:
       basis: best-guess
-      note: "Not lost at Checking Out: PowerPyx, Game8 JP, GameWith and IGN say the Kingpin alley comes back later. No source affirms the job after the story, so no lost_at is set. Valuables: IGN (editor played it) and Game8 JP both name the Crowex Octane 'Orca' watch and cash in the safe (PowerPyx calls the watch a Style collectible), and the owner's own play (first-hand) confirms the three valuables. IGN and Game8 JP say a code opens the safe without a bomb; the value 0300 is from Game8 JP (The Click agrees), matching the Reddit 'PERFECT' hint. The sticky-bomb wording comes from PowerPyx and VI Field Guide (a possible copy of PowerPyx) and is contradicted by IGN and Game8 JP. No source gives a cash amount."
-    how_to: "It's a robbery rather than a stranger job, offered around Coffee Break, and Eurogamer says it pays plenty of cash and unique gear, which helps toward the $15,000. Kingpin Bowling is a Kolt & Associates operation with three key valuables. The Crowex Octane 'Orca' luxury watch (a Style collectible) sits on a small corner table in the south-east room beside the lanes. The Gutterball Moreland 850 lies on the north-east pool table. The safe is in the small north-east office, through the Storage door by the staff counter. It holds cash: key in 0300, or blow it with a sticky bomb from Ammu-Nation, though the blast burns some of the cash. Taking all three earns the Let's Go Bowling trophy, which pops shortly after you drive away. Anything you leave behind can be collected later: PowerPyx says the alley can be hit again in Chapter 3 after a cooldown. One player reports a roof hatch that drops you near the safe."
+      note: "Not lost at Checking Out: PowerPyx, Game8 JP, GameWith and IGN say the Kingpin alley comes back later. No source affirms the job after the story, so no lost_at is set. Valuables: IGN (editor played it) and Game8 JP both name the Crowex Octane 'Orca' watch and cash in the safe (PowerPyx calls the watch a Style collectible), and the owner's own play (first-hand) confirms the three valuables. IGN and Game8 JP say a code opens the safe without a bomb; the value 0300 is from Game8 JP (The Click agrees), matching the Reddit 'PERFECT' hint. The sticky-bomb wording comes from PowerPyx and VI Field Guide (a possible copy of PowerPyx) and is contradicted by IGN and Game8 JP. The roof hatch near the safe is one player's report and the Chapter 3 return after a cooldown is PowerPyx's alone, so the text states them plainly but only as tips. No source gives a cash amount."
+    how_to: "It's a robbery rather than a stranger job, offered around Coffee Break, and it pays plenty of cash and unique gear, which helps toward the $15,000. Kingpin Bowling is a Kolt & Associates operation with three key valuables. The Crowex Octane 'Orca' luxury watch (a Style collectible) sits on a small corner table in the south-east room beside the lanes. The Gutterball Moreland 850 lies on the north-east pool table. The safe is in the small north-east office, through the Storage door by the staff counter. It holds cash: key in 0300, or blow it with a sticky bomb from Ammu-Nation, though the blast burns some of the cash. Taking all three earns the Let's Go Bowling trophy, which pops shortly after you drive away. Anything you leave behind can be collected later: the alley can be hit again in Chapter 3 after a cooldown. A roof hatch also drops you near the safe."
     location: Kingpin Bowling Alley.
     area: port-gellhorn
     sources:
@@ -450,7 +463,7 @@ items:
     evidence:
       basis: explicit-source
       note: "IGN calls it the Paradise RV Park garage; Tech4Gamers puts it in Grassrivers, Mariana County, about a day later."
-    how_to: "After Billy's Thrillbillies job, Wyman texts and marks a garage on the map. Collect the buggy there; Rockstar's edition text says it's kept at the Paradise Garage in Watson Bay."
+    how_to: "After Billy's Thrillbillies job, Wyman texts and marks a garage on the map. Collect the buggy there. It's kept at the Paradise Garage in Watson Bay."
     location: "The garage marked on the map; Paradise Garage, Watson Bay."
     aliases:
       - "Vapid Dominator Buggy"

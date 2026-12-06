@@ -83,10 +83,17 @@ const ARTICLES = new Set(["a", "an", "the"]);
  */
 function words(text: string): string[] {
   // One form for money: "$100,000" and "100k" both become 100000.
+  // An apostrophe joins its word ("Chicky's" is one word, not "chicky s").
   const plain = text
+    .replace(/(\w)['’](\w)/g, "$1$2")
     .replace(/(\d),(?=\d{3}\b)/g, "$1")
     .replace(/\b(\d+)k\b/gi, "$1000");
-  const normalized = normalizeAreaName(plain);
+  // Hyphens already split ("north-east"); split the joined compass words the
+  // same way so "northeast" and "north-east" are the same two words.
+  const normalized = normalizeAreaName(plain).replace(
+    /\b(north|south)(east|west)\b/g,
+    "$1 $2",
+  );
   if (normalized === "") return [];
   const out: string[] = [];
   for (const raw of normalized.split(" ")) {
@@ -187,6 +194,40 @@ export function contentOverlap(
   return { shared, ratio: own.size === 0 ? 0 : shared / own.size };
 }
 
+/** Abbreviations whose full stop doesn't end a sentence ("Main St. north"). */
+const ABBREVIATIONS = new Set([
+  "st",
+  "dr",
+  "no",
+  "mr",
+  "mrs",
+  "ms",
+  "jr",
+  "sr",
+  "mt",
+  "ft",
+  "ave",
+  "blvd",
+  "rd",
+  "ct",
+  "vs",
+]);
+
+/** A line's sentences: split after ".", "!" or "?" and a space, not after an abbreviation. */
+function sentences(line: string): string[] {
+  const out: string[] = [];
+  for (const part of line.split(/(?<=[.!?])\s+/)) {
+    const last = out[out.length - 1];
+    const word = last?.match(/(\w+)\.$/)?.[1]?.toLowerCase();
+    if (word !== undefined && ABBREVIATIONS.has(word)) {
+      out[out.length - 1] = `${last} ${part}`;
+    } else {
+      out.push(part);
+    }
+  }
+  return out;
+}
+
 /**
  * The near-copy rule (the one #75 applied by hand): a text is a near copy of a
  * description line when they share a run of NEAR_COPY_RUN words, when a text of
@@ -195,22 +236,32 @@ export function contentOverlap(
  * are in the line in any order, which catches reorders and one-word swaps.
  * `lines` maps a text's id to the description lines to compare it with. Shared
  * by trophy requirements and mission descriptions (lib/description-text.ts).
+ *
+ * With `perSentence` (spot lines, owner ruling 2026-12-04) the run and inside
+ * checks still read the whole line, but the overlap ratio reads each of the
+ * line's sentences alone: a short how-to shares most of its facts with a long
+ * entry, and only a copy of one sentence is a copy.
  */
 export function nearCopies(
   texts: { id: string; text: string }[],
   lines: Record<string, string[]>,
+  options: { perSentence?: boolean } = {},
 ): { id: string; line: string }[] {
   const copies: { id: string; line: string }[] = [];
   for (const { id, text } of texts) {
     const own = words(text).length;
     for (const line of lines[id] ?? []) {
       const run = longestSharedRun(text, line);
-      const overlap = contentOverlap(text, line);
+      const overlaps = (options.perSentence ? sentences(line) : [line]).map(
+        (part) => contentOverlap(text, part),
+      );
       if (
         run >= NEAR_COPY_RUN ||
         (run === own && run >= 3) ||
-        (overlap.shared >= NEAR_COPY_OVERLAP_MIN &&
-          overlap.ratio >= NEAR_COPY_OVERLAP)
+        overlaps.some(
+          (o) =>
+            o.shared >= NEAR_COPY_OVERLAP_MIN && o.ratio >= NEAR_COPY_OVERLAP,
+        )
       ) {
         copies.push({ id, line });
       }

@@ -15,8 +15,9 @@ export const dynamic = "force-dynamic";
 /**
  * The Collections screen (ADR 0016). A set past the current mission is only a
  * count in its group's LockedRow, and the counts are over visible sets, so the
- * header never gives the total of all sets early. The tab title stays the app
- * default and never names a set.
+ * header never gives the total of all sets early. A set that lists spots links
+ * to its page and, once complete, counts its ticked spots (ADR 0023). The tab
+ * title stays the app default and never names a set.
  */
 export default function Collections() {
   const repo = getRepository();
@@ -27,6 +28,7 @@ export default function Collections() {
     getCurated(),
     currentMission,
     repo.collectibleCounts(),
+    repo.checkedItemIds(),
   );
 
   return (

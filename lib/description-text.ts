@@ -83,6 +83,103 @@ export function descriptionLeaks(data: CuratedData): string[] {
 }
 
 /**
+ * The texts of a main mission that search matches and a result shows once the
+ * mission is reached (ADR 0020, amended 2026-12-04): its description and each
+ * alias on its own, so a phrase never spans two aliases.
+ */
+function missionSearchTexts(m: Mission): string[] {
+  return [
+    ...(m.description === null ? [] : [m.description]),
+    ...(m.aliases ?? []),
+  ];
+}
+
+/**
+ * Every place where a main mission's description or alias names something
+ * hidden at that mission's own position, which is the earliest search can show
+ * it: a later main mission (its title or an alias), an optional mission that
+ * opens later, a chapter whose first mission is later, and an area, item, POI,
+ * trophy or collectible set that is not yet visible. The description rule
+ * above is stricter (it reads from the first mission), so this one adds the
+ * aliases, which a mission's own chapter may not need to hide.
+ */
+export function missionSearchTextLeaks(data: CuratedData): string[] {
+  const orderOf = missionOrderOf(data);
+  const leaks: string[] = [];
+  const namesAny = (text: string, names: string[]) =>
+    names.some((n) => namesTitle(text, n));
+  for (const m of data.missions) {
+    for (const text of missionSearchTexts(m)) {
+      const where = `mission ${m.slug}`;
+      for (const other of data.missions) {
+        if (
+          other.order > m.order &&
+          namesAny(text, [other.title, ...(other.aliases ?? [])])
+        ) {
+          leaks.push(`${where} names mission ${other.slug}`);
+        }
+      }
+      for (const o of data.optionalMissions) {
+        if (
+          o.opensOrder > m.order &&
+          namesAny(text, [o.title, ...(o.aliases ?? [])])
+        ) {
+          leaks.push(`${where} names optional ${o.slug}`);
+        }
+      }
+      for (const c of data.chapters) {
+        const first = data.missions.find((x) => x.chapter === c.slug);
+        if (
+          first !== undefined &&
+          first.order > m.order &&
+          namesTitle(text, c.title)
+        ) {
+          leaks.push(`${where} names chapter ${c.slug}`);
+        }
+      }
+      for (const a of data.areas) {
+        if (orderOf(a.visible_after_mission) > m.order && namesArea(text, a)) {
+          leaks.push(`${where} names area ${a.slug}`);
+        }
+      }
+      for (const i of data.items) {
+        if (
+          orderOf(i.visible_after_mission) > m.order &&
+          namesAny(text, [i.title, ...(i.aliases ?? [])])
+        ) {
+          leaks.push(`${where} names item ${i.id}`);
+        }
+      }
+      for (const p of data.pois) {
+        if (
+          orderOf(p.visible_after_mission) > m.order &&
+          namesAny(text, [p.name, ...(p.aliases ?? [])])
+        ) {
+          leaks.push(`${where} names poi ${p.id}`);
+        }
+      }
+      for (const t of data.trophies) {
+        if (
+          orderOf(t.visible_after_mission) > m.order &&
+          namesTitle(text, t.name)
+        ) {
+          leaks.push(`${where} names trophy ${t.id}`);
+        }
+      }
+      for (const s of data.collectibles) {
+        if (
+          orderOf(s.visible_after_mission) > m.order &&
+          namesTitle(text, s.name)
+        ) {
+          leaks.push(`${where} names set ${s.id}`);
+        }
+      }
+    }
+  }
+  return leaks;
+}
+
+/**
  * Every description that is a near copy of one of its `lines` (keyed by
  * mission slug), by the trophy requirement rule (lib/trophy-text.ts).
  */

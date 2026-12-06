@@ -2,7 +2,9 @@ import { CATEGORIES, type CuratedData } from "../curated";
 import {
   closesIn,
   isAreaVisible,
+  isMissionReached,
   isPoiVisible,
+  isSpotVisible,
   isTickable,
   isTrainingVisible,
   isVisible,
@@ -17,11 +19,14 @@ import {
  * their titles are replaced, so no code path can read a hidden title from the
  * reference. Gates after the next one keep their mission and order, but their
  * `lost` entries and sources are replaced too: only the next gate's list is ever
- * shown. The slugs of later missions and unreached chapters are renamed too
+ * shown. A later mission also loses its description and aliases, which search
+ * reads for a reached mission only (ADR 0020, amended 2026-12-04). The slugs of later missions and unreached chapters are renamed too
  * (`mission-12`, `chapter-3`), everywhere they appear, because the real slugs
  * are the titles in kebab case. Trophies and training, which search does not
- * read, are emptied, and so are the collectible sets (ADR 0016), Romance and
- * the Criminal profile (ADR 0019), which search does not read either. Points
+ * read, are emptied, and so are Romance and the Criminal profile (ADR 0019),
+ * which search does not read either. Collectible sets (ADR 0016) are read only
+ * through their spots (ADR 0023): a set stays only while it is visible and has
+ * a visible spot, and keeps those spots alone. Points
  * of interest are searched (ADR 0020): the visible ones stay (reached
  * `visible_after_mission` and a reached area) with a later `lost_at_mission`
  * renamed like the other later slugs, and the hidden ones are removed. The
@@ -52,21 +57,24 @@ export function withoutHidden(data: CuratedData, current: string): CuratedData {
       .filter((c) => c.order > chapterAt)
       .map((c): [string, string] => [c.slug, `chapter-${c.order}`]),
   ]);
+  const reachedArea = (slug: string | undefined) =>
+    slug === undefined || reached(areaGate.get(slug) ?? "");
   const r = (slug: string) => renamed.get(slug) ?? slug;
   const rOpt = (slug: string | undefined) =>
     slug === undefined ? undefined : r(slug);
   return {
     ...data,
-    missions: data.missions.map((m) =>
-      m.order <= at
-        ? m
-        : {
-            ...m,
-            slug: r(m.slug),
-            chapter: r(m.chapter),
-            title: `Mission ${m.order}`,
-          },
-    ),
+    missions: data.missions.map((m) => {
+      if (m.order <= at) return m;
+      return {
+        ...m,
+        aliases: undefined,
+        slug: r(m.slug),
+        chapter: r(m.chapter),
+        title: `Mission ${m.order}`,
+        description: null,
+      };
+    }),
     chapters: data.chapters.map((c) =>
       c.order <= chapterAt
         ? c
@@ -111,7 +119,17 @@ export function withoutHidden(data: CuratedData, current: string): CuratedData {
           reached(areaGate.get(p.area) ?? ""),
       )
       .map((p) => ({ ...p, lost_at_mission: rOpt(p.lost_at_mission) })),
-    collectibles: [],
+    collectibles: data.collectibles
+      .filter((s) => reached(s.visible_after_mission) && reachedArea(s.area))
+      .map((s) => ({
+        ...s,
+        spots: (s.spots ?? []).filter(
+          (p) =>
+            reached(p.visible_after_mission) &&
+            reached(areaGate.get(p.area) ?? ""),
+        ),
+      }))
+      .filter((s) => s.spots.length > 0),
     romance: {
       levels: [],
       raises: [],
@@ -172,6 +190,20 @@ function laterGateFrom(data: CuratedData, at: number): number {
 /** A slug as typed both ways: `moses-car-sales` and `moses car sales`. */
 const forms = (slug: string) => [slug, slug.replace(/-/g, " ")];
 
+/**
+ * The section labels no visible spot carries at `mission`, from the gates
+ * alone: a label shared with a visible spot is shown, so not a leak.
+ */
+function hiddenSections(data: CuratedData, mission: string): string[] {
+  const hidden = new Set<string>();
+  const shown = new Set<string>();
+  for (const spot of data.collectibles.flatMap((s) => s.spots ?? [])) {
+    if (spot.section === undefined) continue;
+    (isSpotVisible(data, mission, spot.id) ? shown : hidden).add(spot.section);
+  }
+  return [...hidden].filter((label) => !shown.has(label));
+}
+
 const NONSENSE = ["qzxjv", "zzzz zzzz", "xyzzy plugh"];
 const COMMON = ["the", "car", "a", "e", "to do", "o"];
 
@@ -209,6 +241,17 @@ export function leakQueries(data: CuratedData, current: string): string[] {
         data.areas.find((a) => a.slug === p.area)!.visible_after_mission,
       ) > at,
   );
+  // Hidden by its own gate, its area's or its set's, as isSpotVisible reads all three.
+  const hiddenSpots = data.collectibles.flatMap((s) =>
+    (s.spots ?? []).filter(
+      (p) =>
+        orderOf(s.visible_after_mission) > at ||
+        orderOf(p.visible_after_mission) > at ||
+        orderOf(
+          data.areas.find((a) => a.slug === p.area)!.visible_after_mission,
+        ) > at,
+    ),
+  );
   const later = data.missions.filter((m) => m.order > at);
   const isLater = (mission: string) =>
     data.missions.find((m) => m.slug === mission)!.order > at;
@@ -237,7 +280,14 @@ export function leakQueries(data: CuratedData, current: string): string[] {
       ...forms(a.slug),
     ]),
     ...hiddenSets.flatMap((s) => [s.name, ...forms(s.id)]),
-    ...later.flatMap((m) => [m.title, ...forms(m.slug)]),
+    ...hiddenSpots.flatMap((p) => [p.location, ...forms(p.id)]),
+    ...hiddenSections(data, current),
+    ...later.flatMap((m) => [
+      m.title,
+      ...(m.description === null ? [] : [m.description]),
+      ...(m.aliases ?? []),
+      ...forms(m.slug),
+    ]),
     ...unreached.flatMap((c) => [c.title, ...forms(c.slug)]),
     ...data.gates
       .filter((g) => g.order > laterGateFrom(data, at))
@@ -265,11 +315,12 @@ export function leakQueries(data: CuratedData, current: string): string[] {
   ].filter((q) => q.trim() !== "");
 }
 
-/** Ids from a mix of hidden and visible entries, as ticks left from an earlier position. */
+/** Ids from a mix of hidden and visible entries (spots included), as ticks left from an earlier position. */
 export function mixedChecked(data: CuratedData): Set<string> {
   const ids = [
     ...data.items.map((i) => i.id),
     ...data.optionalMissions.map((o) => o.slug),
+    ...data.collectibles.flatMap((s) => (s.spots ?? []).map((p) => p.id)),
   ];
   return new Set(ids.filter((_, index) => index % 3 !== 1));
 }
@@ -287,10 +338,11 @@ export function mixedFound(data: CuratedData): Set<string> {
 
 /**
  * The titles and names a page must not carry at `mission`, as [kind, text]
- * pairs: later missions, hidden items and unopened optional missions (title
+ * pairs: later missions (title, description and aliases), hidden items and unopened optional missions (title
  * and aliases), unreached areas (name and aliases), unreached chapters, hidden collectible sets (name
  * and id, hyphenated and spaced), hidden POIs (name, aliases, description, id
- * hyphenated and spaced) and hidden Romance and Criminal profile entries (level
+ * hyphenated and spaced), hidden collectible spots (location, id hyphenated and
+ * spaced), the section labels no visible spot carries (kind "section") and hidden Romance and Criminal profile entries (level
  * names and summaries, raise and lower text, stakes lines, tier moves and
  * effects, and each id hyphenated and spaced); a stakes block past its
  * lost_at_mission is hidden again. Unlike `withoutHidden`, this
@@ -308,7 +360,11 @@ export function bannedAt(
   return [
     ...data.missions
       .filter((m) => m.order > current.order)
-      .map((m): [string, string] => ["mission", m.title]),
+      .flatMap((m) =>
+        [m.title, m.description ?? "", ...(m.aliases ?? [])]
+          .filter((t) => t !== "")
+          .map((t): [string, string] => ["mission", t]),
+      ),
     ...data.items
       .filter((i) => !isVisible(data, i, mission))
       .flatMap((i) =>
@@ -341,6 +397,16 @@ export function bannedAt(
       .flatMap((s) =>
         [s.name, ...forms(s.id)].map((t): [string, string] => ["set", t]),
       ),
+    ...data.collectibles
+      .flatMap((s) => s.spots ?? [])
+      .filter((p) => !isSpotVisible(data, mission, p.id))
+      .flatMap((p) =>
+        [p.location, ...forms(p.id)].map((t): [string, string] => ["spot", t]),
+      ),
+    ...hiddenSections(data, mission).map((t): [string, string] => [
+      "section",
+      t,
+    ]),
     ...data.pois
       .filter((p) => !isPoiVisible(data, p, mission))
       .flatMap((p) =>
@@ -368,14 +434,17 @@ export function bannedAt(
 
 /**
  * The text a page may carry at `mission`, from the gates alone and not from
- * `searchView`: visible items' title, how-to and location, opened optional
+ * `searchView`: reached main missions' title and description, visible items' title, how-to and location, opened optional
  * missions, reached areas and their aliases, visible POIs' name and description,
- * and the fixed headings. A banned string inside one of these is visible, not
- * a leak. Item, optional mission and POI aliases are not listed: the results
+ * visible spots' location, section and their set's name, and the fixed headings. A
+ * banned string inside one of these is visible, not a leak. Item, optional mission, main mission and POI aliases are not listed: the results
  * page never shows one (ADR 0020).
  */
 export function visibleTextAt(data: CuratedData, mission: string): string[] {
   return [
+    ...data.missions
+      .filter((m) => isMissionReached(data, m, mission))
+      .flatMap((m) => [m.title, m.description ?? ""]),
     ...data.items
       .filter((i) => isVisible(data, i, mission))
       .flatMap((i) => [i.title, i.how_to, i.location ?? ""]),
@@ -388,6 +457,11 @@ export function visibleTextAt(data: CuratedData, mission: string): string[] {
     ...data.pois
       .filter((p) => isPoiVisible(data, p, mission))
       .flatMap((p) => [p.name, p.description ?? ""]),
+    ...data.collectibles.flatMap((s) =>
+      (s.spots ?? [])
+        .filter((p) => isSpotVisible(data, mission, p.id))
+        .flatMap((p) => [p.location, s.name, p.section ?? ""]),
+    ),
     ...CATEGORIES,
     "Optional missions",
   ].filter((s) => s !== "");

@@ -8,10 +8,16 @@ import {
   MAX_QUERY_LENGTH,
   missKey,
   normalizeQuery,
+  searchMatch,
+  searchRender,
   searchView,
   type SearchView,
 } from "./search";
-import { type FixtureRaw } from "./test-fixtures/curated";
+import {
+  addSections,
+  addSpots,
+  type FixtureRaw,
+} from "./test-fixtures/curated";
 import {
   bannedAt,
   leakQueries,
@@ -78,6 +84,37 @@ function searchRaw(): FixtureRaw {
   entries(pois, "lm1").aliases = ["Quiet Spot"];
   entries(pois, "p2").aliases = ["Sweat Cave"];
   entries(pois, "ee1").aliases = ["Secret Tune Spot"];
+  // Main missions (ADR 0020, amended 2026-12-04): m1 and m2 are a parallel
+  // group, so m2 is later than m1 though they can be played in either order.
+  // At m3 the reached ones are m1 to m3; m4 is later in the opened chapter, m5
+  // and m7 are in a chapter not yet reached.
+  const mains = raw.missions.missions;
+  Object.assign(entries(mains, "m1"), {
+    description: "Open the boatyard gate before dawn.",
+    aliases: ["Gate Duty"],
+    parallel_group: "opening-pair",
+  });
+  Object.assign(entries(mains, "m2"), {
+    description: "Meet the courier at the old pier.",
+    aliases: ["Courier Run"],
+    parallel_group: "opening-pair",
+  });
+  Object.assign(entries(mains, "m3"), {
+    description: "Fetch the crate from the ferry.",
+    aliases: ["Crate Duty"],
+  });
+  Object.assign(entries(mains, "m4"), {
+    description: "Follow the foreman across the salt flats.",
+    aliases: ["Salt Flat Chase"],
+  });
+  Object.assign(entries(mains, "m5"), {
+    description: "Deliver the parcel to the quarry office.",
+    aliases: ["Quarry Errand"],
+  });
+  Object.assign(entries(mains, "m7"), {
+    description: "Escort the singer through the festival.",
+    aliases: ["Festival Escort"],
+  });
   return raw;
 }
 
@@ -90,6 +127,7 @@ const rowIds = (view: SearchView) =>
   view.groups.flatMap((g) => g.rows.map((r) => r.id));
 const areaSlugs = (view: SearchView) => view.areas.map((a) => a.slug);
 const poiIds = (view: SearchView) => view.pois.map((p) => p.id);
+const missionTitles = (view: SearchView) => view.missions.map((m) => m.title);
 
 describe("normalizeQuery", () => {
   it.each([
@@ -162,7 +200,10 @@ describe("searchView matching", () => {
         .filter((slug) => areaSlugs(view).includes(slug)),
     );
     expect(view.count).toBe(
-      view.areas.length + view.pois.length + rowIds(view).length,
+      view.areas.length +
+        view.pois.length +
+        view.missions.length +
+        rowIds(view).length,
     );
   });
 
@@ -234,6 +275,8 @@ describe("searchView matching", () => {
         areas: [],
         pois: [],
         groups: [],
+        spots: [],
+        missions: [],
       });
     }
     // Once reached, the same entries are found.
@@ -323,6 +366,8 @@ describe("searchView aliases (ADR 0020)", () => {
         areas: [],
         pois: [],
         groups: [],
+        spots: [],
+        missions: [],
       });
       expect(rowIds(searchView(fixture, late, none, q))).toEqual([id]);
     },
@@ -392,6 +437,8 @@ describe("searchView POIs (ADR 0020)", () => {
         areas: [],
         pois: [],
         groups: [],
+        spots: [],
+        missions: [],
       });
     }
   });
@@ -421,7 +468,10 @@ describe("searchView POIs (ADR 0020)", () => {
     const view = searchView(fixture, "m3", none, "o");
     expect(view.pois.length).toBeGreaterThan(0);
     expect(view.count).toBe(
-      view.areas.length + view.pois.length + rowIds(view).length,
+      view.areas.length +
+        view.pois.length +
+        view.missions.length +
+        rowIds(view).length,
     );
   });
 
@@ -460,6 +510,152 @@ describe("searchView POIs (ADR 0020)", () => {
   });
 });
 
+describe("searchView main missions (ADR 0020, amended 2026-12-04)", () => {
+  // The search fixture's main missions: m1 and m2 are one parallel group, m3 is
+  // the gate. Reached at m3: m1 to m3. m4 is later in the opened chapter; m5
+  // and m7 are in a chapter not yet reached.
+
+  it.each([
+    ["title", "mission m2"],
+    ["description", "courier pier"],
+    ["alias", "courier run"],
+  ])(
+    "matches a reached mission by its %s, as title and description",
+    (_n, q) => {
+      const view = searchView(fixture, "m3", none, q);
+      expect(missionTitles(view)).toEqual(["Mission m2"]);
+      expect(view.missions[0].description).toBe(
+        "Meet the courier at the old pier.",
+      );
+      expect(view.count).toBe(1);
+      expect(view.areas).toEqual([]);
+      expect(view.groups).toEqual([]);
+    },
+  );
+
+  it("matches the current mission, and shows no alias on its row", () => {
+    const view = searchView(fixture, "m3", none, "crate duty");
+    expect(view.missions).toEqual([
+      {
+        order: 3,
+        title: "Mission m3",
+        description: "Fetch the crate from the ferry.",
+      },
+    ]);
+    expect(JSON.stringify(view.missions)).not.toMatch(/crate duty/i);
+  });
+
+  it("lists matches in story order, and counts them in the header", () => {
+    const view = searchView(fixture, "m3", none, "the");
+    expect(view.missions.map((m) => m.order)).toEqual([1, 2, 3]);
+    expect(view.count).toBe(
+      view.areas.length +
+        view.pois.length +
+        view.missions.length +
+        rowIds(view).length,
+    );
+  });
+
+  it("ANDs the words across a mission's title, description and aliases", () => {
+    expect(
+      missionTitles(searchView(fixture, "m3", none, "m2 courier")),
+    ).toEqual(["Mission m2"]);
+    expect(searchView(fixture, "m3", none, "m1 courier").count).toBe(0);
+  });
+
+  it("gives a reached mission with no description a title-only row", () => {
+    const bareRaw = treeRaw();
+    delete bareRaw.missions.missions.find((m) => m.slug === "m2")!.description;
+    const bare = parseCurated(bareRaw);
+    expect(searchView(bare, "m3", none, "mission m2").missions).toEqual([
+      { order: 2, title: "Mission m2", description: null },
+    ]);
+  });
+
+  it.each([
+    [
+      "a later mission in the same parallel group, by title",
+      "m1",
+      "mission m2",
+    ],
+    ["its description", "m1", "courier pier"],
+    ["its alias", "m1", "courier run"],
+    ["the next mission, by alias", "m2", "crate duty"],
+    [
+      "a later mission in the opened chapter, by description",
+      "m3",
+      "salt flats",
+    ],
+    ["its alias", "m3", "salt flat chase"],
+    ["a mission in a chapter not yet reached, by title", "m3", "mission m5"],
+    ["its description", "m3", "quarry office"],
+    ["its alias", "m3", "quarry errand"],
+    ["the last mission's alias", "m4", "festival escort"],
+  ])("does not match %s at %s: %j", (_n, current, q) => {
+    expect(searchView(fixture, current, none, q)).toEqual({
+      query: q,
+      count: 0,
+      areas: [],
+      pois: [],
+      groups: [],
+      spots: [],
+      missions: [],
+    });
+  });
+
+  it("finds a mission's alias once it is reached, and at every position after", () => {
+    for (const [current, alias] of [
+      ["m1", "gate duty"],
+      ["m2", "courier run"],
+      ["m4", "salt flat chase"],
+      ["m5", "quarry errand"],
+      ["m8", "festival escort"],
+    ]) {
+      expect(searchView(fixture, current, none, alias).missions).toHaveLength(
+        1,
+      );
+    }
+    // A later mission stays unmatched at every position before it.
+    for (const current of ["m1", "m2", "m3", "m4", "m5", "m6"]) {
+      expect(searchView(fixture, current, none, "festival escort").count).toBe(
+        0,
+      );
+    }
+  });
+
+  it("finds the real clean-up mission by the in-game objective once reached, not before", () => {
+    const query = "find donnie's package";
+    const view = searchView(real, "clean-up-after-donnie", none, query);
+    expect(view.missions).toEqual([
+      {
+        order: expect.any(Number),
+        title: "Clean Up After Donnie",
+        description:
+          "A package Donnie is waiting on has gone missing by the river, and Jason has to track it down.",
+      },
+    ]);
+    expect(view.count).toBe(1);
+    // buck-me is before it in the list and in its parallel group: not reached.
+    expect(searchView(real, "buck-me", none, query).count).toBe(0);
+    expect(searchView(real, "coming-home", none, "donnies package").count).toBe(
+      0,
+    );
+    expect(
+      searchView(real, "down-to-earth", none, query).missions,
+    ).toHaveLength(1);
+  });
+
+  it("does not match a mission by its chapter's name", () => {
+    expect(searchView(fixture, "m3", none, "first chapter").missions).toEqual(
+      [],
+    );
+    expect(
+      searchView(real, "clean-up-after-donnie", none, "just like paradise")
+        .missions,
+    ).toEqual([]);
+  });
+});
+
 describe("searchView empty and capped queries", () => {
   it.each(["", "   ", "?! - .", "\n\t"])("%j gives an empty view", (query) => {
     expect(searchView(fixture, "m3", none, query)).toEqual({
@@ -468,6 +664,8 @@ describe("searchView empty and capped queries", () => {
       areas: [],
       pois: [],
       groups: [],
+      spots: [],
+      missions: [],
     });
   });
 
@@ -481,24 +679,40 @@ describe("searchView empty and capped queries", () => {
   });
 });
 
+type Pass = [checked: Set<string>, found: Set<string>, mode: SpoilerMode];
+
+/**
+ * Every mission and leak query on the full data and on the data with nothing
+ * hidden, under each pass of ticks, found marks and spoiler mode. A query
+ * matches once per data set and renders once per pass: the match reads none of
+ * the three.
+ */
+function leakPasses(data: CuratedData, passes: Pass[]): string[] {
+  const failures: string[] = [];
+  for (const { slug: current } of data.missions) {
+    const trimmed = withoutHidden(data, current);
+    for (const query of new Set(leakQueries(data, current))) {
+      const full = searchMatch(data, current, query);
+      const bare = searchMatch(trimmed, current, query);
+      for (const [checked, found, mode] of passes) {
+        const a = searchRender(data, current, full, checked, found, mode);
+        const b = searchRender(trimmed, current, bare, checked, found, mode);
+        if (!isDeepStrictEqual(a, b)) {
+          failures.push(`${current}: ${JSON.stringify(query)} (${mode})`);
+        }
+      }
+    }
+  }
+  return failures;
+}
+
 function leaks(
   data: CuratedData,
   checked: Set<string>,
   found: Set<string>,
   mode: SpoilerMode,
 ): string[] {
-  const failures: string[] = [];
-  for (const { slug: current } of data.missions) {
-    const trimmed = withoutHidden(data, current);
-    for (const query of new Set(leakQueries(data, current))) {
-      const full = searchView(data, current, checked, query, found, mode);
-      const bare = searchView(trimmed, current, checked, query, found, mode);
-      if (!isDeepStrictEqual(full, bare)) {
-        failures.push(`${current}: ${JSON.stringify(query)} (${mode})`);
-      }
-    }
-  }
-  return failures;
+  return leakPasses(data, [[checked, found, mode]]);
 }
 
 describe("search is no oracle (ADR 0015)", () => {
@@ -542,9 +756,21 @@ describe("search is no oracle (ADR 0015)", () => {
               slug: slugOf(m.slug),
               chapter: slugOf(m.chapter),
               title: `Mission ${m.order}`,
+              description: null,
+              aliases: undefined,
             },
       ),
     );
+    // A reached mission keeps its description and aliases, a later one has
+    // neither (ADR 0020, amended 2026-12-04).
+    expect(trimmed.missions[0]).toMatchObject({
+      description: "Open the boatyard gate before dawn.",
+      aliases: ["Gate Duty"],
+    });
+    for (const later of trimmed.missions.filter((m) => m.order > 3)) {
+      expect(later.description).toBeNull();
+      expect(later).not.toHaveProperty("aliases", expect.anything());
+    }
     expect(trimmed.chapters.map((c) => [c.slug, c.title])).toEqual(
       fixture.chapters.map((c) =>
         c.order <= reachedChapter
@@ -831,17 +1057,275 @@ describe("search is no oracle (ADR 0015)", () => {
     (_n, data) => {
       // Ticks and found marks that also hold hidden ids, and none at all,
       // in both spoiler modes.
-      for (const [checked, found] of [
-        [mixedChecked(data), mixedFound(data)],
-        [none, none],
-      ]) {
-        for (const mode of ["safe", "open"] as const) {
-          expect(leaks(data, checked, found, mode)).toEqual([]);
-        }
-      }
+      const mixed = [mixedChecked(data), mixedFound(data)] as const;
+      expect(
+        leakPasses(data, [
+          [...mixed, "safe"],
+          [...mixed, "open"],
+          [none, none, "safe"],
+          [none, none, "open"],
+        ]),
+      ).toEqual([]);
     },
-    // Sweeps every mission of the real data twice; about 5 s on CI, more
-    // under a loaded local run.
+    // Sweeps every mission and leak query of the real data once per data set
+    // and renders four passes from each match: about 4 s locally (69 s before
+    // the match was shared and the gating memoised), about 8 s with the spot
+    // count tripled. The limit is headroom for a loaded runner.
     120_000,
   );
+});
+
+describe("searchView spots (ADR 0023)", () => {
+  // addSpots on the search fixture: at m6 every spot shows. sp1-01 "Behind the
+  // old cannery, beneath a pier crane." (r1), sp1-02 "...flooded storm drain..."
+  // (m3, r1), sp1-03 "...reef shelf..." (m5, r2), sp1-04 "...jetty..." (m6, d1);
+  // sp2-01 (m2) and sp2-02 (m4) in r1; sp3 (m5) in r2.
+  const spotsFixture = parseCurated(addSpots(searchRaw()));
+  const spotIds = (view: SearchView) =>
+    view.spots.map((g) => [g.id, g.rows.map((r) => r.id)]);
+
+  it("matches a visible spot on its location, as a row under its set", () => {
+    const view = searchView(spotsFixture, "m6", none, "cannery");
+    expect(view.spots).toEqual([
+      {
+        id: "sp1",
+        name: "Set sp1",
+        href: "/more/collections/sp1",
+        done: 0,
+        total: 1,
+        rows: [
+          {
+            id: "sp1-01",
+            location: "Behind the old cannery, beneath a pier crane.",
+            checked: false,
+            area: { slug: "r1", name: "Region One" },
+          },
+        ],
+      },
+    ]);
+    expect(view.count).toBe(1);
+    expect(view.groups).toEqual([]);
+  });
+
+  it("matches every visible spot of a set on the set's name, grouped by set in collectibles order", () => {
+    expect(spotIds(searchView(spotsFixture, "m6", none, "set sp"))).toEqual([
+      ["sp1", ["sp1-01", "sp1-02", "sp1-03", "sp1-04"]],
+      ["sp2", ["sp2-01", "sp2-02"]],
+      ["sp3", ["sp3-01", "sp3-02"]],
+    ]);
+    expect(spotIds(searchView(spotsFixture, "m6", none, "set sp2"))).toEqual([
+      ["sp2", ["sp2-01", "sp2-02"]],
+    ]);
+  });
+
+  it("ANDs the words across a spot's location and its set's name", () => {
+    expect(spotIds(searchView(spotsFixture, "m6", none, "sp1 jetty"))).toEqual([
+      ["sp1", ["sp1-04"]],
+    ]);
+    expect(searchView(spotsFixture, "m6", none, "sp2 jetty").spots).toEqual([]);
+  });
+
+  it("counts ticked matches as done, and the spots in the header count", () => {
+    const view = searchView(
+      spotsFixture,
+      "m6",
+      new Set(["sp1-01", "sp1-04", "a"]),
+      "set sp1",
+    );
+    expect(view.spots[0]).toMatchObject({ done: 2, total: 4 });
+    expect(view.spots[0].rows.map((r) => r.checked)).toEqual([
+      true,
+      false,
+      false,
+      true,
+    ]);
+    const all = searchView(spotsFixture, "m6", none, "o");
+    expect(all.count).toBe(
+      all.areas.length +
+        all.pois.length +
+        all.missions.length +
+        all.groups.reduce((n, g) => n + g.rows.length, 0) +
+        all.spots.reduce((n, g) => n + g.rows.length, 0),
+    );
+    expect(all.spots.length).toBeGreaterThan(0);
+  });
+
+  it("leaves a spot hidden by its own gate, its area or its set unmatched, ticked or not", () => {
+    const everything = mixedChecked(spotsFixture);
+    for (const [mission, query] of [
+      ["m2", "storm drain"],
+      ["m4", "reef shelf"],
+      ["m5", "jetty"],
+      ["m4", "set sp3"],
+      ["m4", "quarry gate"],
+      ["m1", "bowling alley"],
+    ]) {
+      expect(
+        searchView(spotsFixture, mission, everything, query),
+        query,
+      ).toEqual({
+        query,
+        count: 0,
+        areas: [],
+        pois: [],
+        groups: [],
+        spots: [],
+        missions: [],
+      });
+    }
+    expect(spotIds(searchView(spotsFixture, "m5", none, "reef shelf"))).toEqual(
+      [["sp1", ["sp1-03"]]],
+    );
+  });
+
+  it("does not match a spot by its area's name", () => {
+    expect(searchView(spotsFixture, "m6", none, "district one").spots).toEqual(
+      [],
+    );
+  });
+
+  it("withoutHidden keeps a visible set's visible spots only, and no set without one", () => {
+    // At m3: sp1 shows sp1-01 and sp1-02; sp2 shows sp2-01 (sp2-02 is m4);
+    // sp3 is hidden until m5. s1 to s6 list no spots.
+    const trimmed = withoutHidden(spotsFixture, "m3");
+    expect(
+      trimmed.collectibles.map((s) => [s.id, s.spots?.map((p) => p.id)]),
+    ).toEqual([
+      ["sp1", ["sp1-01", "sp1-02"]],
+      ["sp2", ["sp2-01"]],
+    ]);
+    const text = JSON.stringify(trimmed);
+    for (const hidden of ["sp1-03", "sp1-04", "sp2-02", "sp3", "reef shelf"]) {
+      expect(text).not.toContain(hidden);
+    }
+    // A spot hidden only by its area stays out, though its own gate is reached.
+    const early = structuredClone(spotsFixture);
+    early.collectibles.find(
+      (s) => s.id === "sp1",
+    )!.spots![2].visible_after_mission = "m1";
+    expect(
+      withoutHidden(early, "m3").collectibles[0].spots?.map((p) => p.id),
+    ).toEqual(["sp1-01", "sp1-02"]);
+  });
+
+  it("probes every hidden spot's location and id, and no visible spot's", () => {
+    const queries = leakQueries(spotsFixture, "m3");
+    for (const probe of [
+      "Along the reef shelf past the red buoy.",
+      "sp1-03",
+      "sp1 03",
+      "Under the jetty, facing the open water.",
+      "Hanging above the marina fuel dock.",
+      // A spot of a hidden set.
+      "Carved into the west quarry gate.",
+      "sp3-01",
+      "Set sp3",
+    ]) {
+      expect(queries).toContain(probe);
+    }
+    for (const visible of [
+      "Behind the old cannery, beneath a pier crane.",
+      "sp1-01",
+      "Inside the flooded storm drain below the overpass.",
+      "sp2 01",
+    ]) {
+      expect(queries).not.toContain(visible);
+    }
+  });
+
+  it("bans every hidden spot's location and id on a page, and no visible spot's", () => {
+    const banned = bannedAt(spotsFixture, "m3");
+    expect(banned).toEqual(
+      expect.arrayContaining([
+        ["spot", "Along the reef shelf past the red buoy."],
+        ["spot", "sp1-03"],
+        ["spot", "sp1 04"],
+        ["spot", "Carved into the west quarry gate."],
+        ["spot", "sp3-02"],
+      ]),
+    );
+    const spotTexts = banned.filter(([k]) => k === "spot").map(([, t]) => t);
+    expect(spotTexts).not.toContain("sp1-01");
+    expect(spotTexts).not.toContain(
+      "Behind the old cannery, beneath a pier crane.",
+    );
+    expect(bannedAt(spotsFixture, "m7").filter(([k]) => k === "spot")).toEqual(
+      [],
+    );
+  });
+
+  it("on the fixture with spots, full data equals data with every hidden thing removed", () => {
+    for (const [checked, found] of [
+      [mixedChecked(spotsFixture), mixedFound(spotsFixture)],
+      [
+        new Set(
+          spotsFixture.collectibles
+            .flatMap((s) => s.spots ?? [])
+            .map((p) => p.id),
+        ),
+        none,
+      ],
+      [none, none],
+    ]) {
+      expect(leaks(spotsFixture, checked, found, "safe")).toEqual([]);
+    }
+  });
+
+  it("the comparison sees a difference: a reference missing a visible spot gives another view", () => {
+    // Canary: if the swap were dead, every equality above would be vacuous.
+    const trimmed = withoutHidden(spotsFixture, "m3");
+    const missing = {
+      ...trimmed,
+      collectibles: trimmed.collectibles.map((s) => ({
+        ...s,
+        spots: s.spots?.filter((p) => p.id !== "sp1-01"),
+      })),
+    };
+    expect(
+      isDeepStrictEqual(
+        searchView(trimmed, "m3", none, "cannery"),
+        searchView(missing, "m3", none, "cannery"),
+      ),
+    ).toBe(false);
+  });
+});
+
+describe("searchView sections (ADR 0023 amendment)", () => {
+  // addSections on the search fixture: Harbour Quay Zone is sec1-01 and
+  // sec1-03 (m2), Foghorn Reach sec1-02 (m3) and sec1-04 (m4), Zephyr Hollow
+  // Annex sec1-05 (m5).
+  const sectioned = parseCurated(addSections(searchRaw()));
+
+  it("probes the label of every section with no visible spot, and no visible section's", () => {
+    const queries = leakQueries(sectioned, "m3");
+    expect(queries).toContain("Zephyr Hollow Annex");
+    expect(queries).not.toContain("Harbour Quay Zone");
+    // Foghorn Reach shows at m3 through sec1-02, though sec1-04 is hidden.
+    expect(queries).not.toContain("Foghorn Reach");
+    expect(leakQueries(sectioned, "m1")).toEqual(
+      expect.arrayContaining([
+        "Harbour Quay Zone",
+        "Foghorn Reach",
+        "Zephyr Hollow Annex",
+      ]),
+    );
+  });
+
+  it("full data equals data with every hidden thing removed, sections included", () => {
+    for (const [checked, found] of [
+      [mixedChecked(sectioned), mixedFound(sectioned)],
+      [none, none],
+    ]) {
+      expect(leaks(sectioned, checked, found, "safe")).toEqual([]);
+    }
+  });
+
+  it("matches a visible spot by its section and a hidden one not at all", () => {
+    expect(
+      searchView(sectioned, "m3", none, "foghorn reach").spots.map((g) =>
+        g.rows.map((r) => r.id),
+      ),
+    ).toEqual([["sec1-02"]]);
+    expect(searchView(sectioned, "m3", none, "zephyr hollow").count).toBe(0);
+  });
 });

@@ -23,4 +23,11 @@ describe("lockedLabel", () => {
   ])("for a group's hidden sets, count $count", ({ count, expected }) => {
     expect(lockedLabel(count, "Afternoon Delight", "sets")).toBe(expected);
   });
+
+  it.each([
+    { count: 1, expected: "1 more spot unlocks after Afternoon Delight" },
+    { count: 3, expected: "3 more spots unlock after Afternoon Delight" },
+  ])("for a set's hidden spots, count $count", ({ count, expected }) => {
+    expect(lockedLabel(count, "Afternoon Delight", "spots")).toBe(expected);
+  });
 });

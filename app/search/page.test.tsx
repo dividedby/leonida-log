@@ -4,7 +4,15 @@ import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { parseCurated, type CuratedData } from "@/lib/curated";
 import { loadCurated } from "@/lib/curated-load";
 import { isPoiVisible, isVisible } from "@/lib/gates";
-import { MAX_QUERY_LENGTH, missKey, searchView } from "@/lib/search";
+import {
+  MAX_QUERY_LENGTH,
+  missKey,
+  searchMatch,
+  searchRender,
+  searchView,
+  type SearchMatch,
+  type SearchView,
+} from "@/lib/search";
 import { fixtureRaw } from "@/lib/test-fixtures/curated";
 import {
   bannedAt,
@@ -74,10 +82,13 @@ const smalls = (markup: string) =>
     (m) => m[1],
   );
 const headings = (markup: string) =>
-  [...markup.matchAll(/<h2 class="[^"]*">([^<]*)<\/h2>/g)].map((m) => m[1]);
+  [...markup.matchAll(/<h2 class="[^"]*">(.*?)<\/h2>/g)].map((m) =>
+    // A spot set's heading is a link to its page (ADR 0023).
+    m[1].replace(/<[^>]+>/g, ""),
+  );
 
 const NOTE =
-  "Search looks through the checklist, the optional missions you&#x27;ve opened, the places and areas you&#x27;ve reached.";
+  "Search looks through the checklist, the optional missions you&#x27;ve opened, the story missions, places, collectible spots and areas you&#x27;ve reached.";
 
 // Early enough that few areas are reached, late enough that the Keys are.
 const MISSION = "ambulance-chaser";
@@ -136,6 +147,8 @@ describe("/search", () => {
     expect(headings(markup)).toEqual([
       "Areas",
       "Places",
+      ...view.spots.map((s) => s.name),
+      ...(view.missions.length > 0 ? ["Story missions"] : []),
       ...view.groups.map((g) => g.label),
     ]);
     expect(markup).toContain(`>Areas</h2><span class="`);
@@ -156,8 +169,10 @@ describe("/search", () => {
     const rows = view.groups.flatMap((g) => g.rows);
     // Discovery POIs carry the found checkbox too.
     const discovery = view.pois.filter((p) => p.found !== undefined);
+    // So do collectible spots (ADR 0023).
+    const spotRows = view.spots.flatMap((s) => s.rows);
     expect(markup.match(/type="checkbox"/g)).toHaveLength(
-      rows.length + discovery.length,
+      rows.length + discovery.length + spotRows.length,
     );
   });
 
@@ -300,6 +315,89 @@ describe("/search", () => {
       expect(withoutEcho(markup, "secret tune")).not.toContain(
         "Secret Tune Spot",
       );
+    });
+  });
+
+  describe("story missions (ADR 0020, amended 2026-12-04)", () => {
+    const OBJECTIVE = "find donnie's package";
+
+    it("lists a reached mission found by its in-game objective as plain text: its title and line, no link, no checkbox", async () => {
+      state.current = "clean-up-after-donnie";
+      const view = searchView(real, state.current, state.checked, OBJECTIVE);
+      expect(view.missions).toHaveLength(1);
+      const markup = await render(OBJECTIVE);
+      const root = parse(markup);
+
+      expect(headings(markup)).toEqual(["Story missions"]);
+      expect(markup).toMatch(
+        />Story missions<\/h2><span class="[^"]*">1<\/span>/,
+      );
+      expect(smalls(markup)).toEqual(["Map", "1 match"]);
+      const section = root.querySelector(
+        'section[aria-label="Story missions"]',
+      );
+      expect(section?.text).toContain("Clean Up After Donnie");
+      expect(section?.text).toContain(
+        "A package Donnie is waiting on has gone missing by the river, and Jason has to track it down.",
+      );
+      // There is no mission page: nothing to follow, nothing to tick.
+      expect(section?.querySelectorAll("a")).toHaveLength(0);
+      expect(section?.querySelectorAll("input")).toHaveLength(0);
+      // The alias is search-only: it is not on the page apart from the echoed query.
+      const body = markup
+        .replace(`value="${escaped(OBJECTIVE)}"`, "")
+        .toLowerCase();
+      expect(body).not.toContain("find donnie");
+      expect(markup).not.toContain("Nothing you");
+    });
+
+    it("sits after the places and spots and before the checklist groups", async () => {
+      state.current = "ambulance-chaser";
+      const view = searchView(real, state.current, state.checked, "jason");
+      expect(view.missions.length, "a mission matches").toBeGreaterThan(0);
+      expect(view.groups.length, "a row matches").toBeGreaterThan(0);
+      const markup = await render("jason");
+      expect(markup.indexOf('aria-label="Story missions"')).toBeLessThan(
+        markup.indexOf(`aria-label="${view.groups[0].label}"`),
+      );
+      expect(smalls(markup)).toEqual(["Map", `${view.count} matches`]);
+    });
+
+    it.each([
+      ["buck-me", "the other mission of its parallel group, which comes first"],
+      ["coming-home", "the mission before the group"],
+    ])("shows nothing for the objective at %s: %s", async (current) => {
+      state.current = current;
+      const markup = await render(OBJECTIVE);
+      expect(headings(markup)).toEqual([]);
+      expect(markup).toContain(
+        "Nothing you&#x27;ve reached matches “find donnie&#x27;s package”.",
+      );
+      expect(markup).not.toContain("Clean Up After Donnie");
+    });
+
+    it("renders a later mission's title and description nowhere, in its chapter or past it", async () => {
+      state.current = "coming-home";
+      const at = real.missions.find((m) => m.slug === "coming-home")!.order;
+      const later = real.missions.filter(
+        (m) => m.order > at && m.description !== null,
+      );
+      expect(later.length).toBeGreaterThan(0);
+      for (const m of later) {
+        for (const query of [m.title, m.description as string]) {
+          const markup = await render(query);
+          // A reached mission may share the query's words; it never shows the later one.
+          const start = markup.indexOf('aria-label="Story missions"');
+          const section =
+            start < 0
+              ? ""
+              : markup.slice(start, markup.indexOf("</section>", start));
+          expect(section, query).not.toContain(escaped(m.title));
+          expect(section, query).not.toContain(
+            escaped(m.description as string),
+          );
+        }
+      }
     });
   });
 
@@ -510,10 +608,73 @@ describe("/search leaks nothing past the current mission", () => {
     async () => {
       const checked = mixedChecked(real);
       // Stored found marks that also hold hidden POI ids, as ticks do.
-      const visits = mixedFound(real);
+      const mixed = mixedFound(real);
+      // And a pass with no POI found, so every easter egg shows its spoiler
+      // bar at every mission and query, not just the unfound third of the mix.
+      const visitPasses = [mixed, new Set<string>()];
       const leaks: string[] = [];
-      let renders = 0;
+      let pagesChecked = 0;
       let checkboxPages = 0;
+
+      // The page's markup is a function of the SearchView it is given and
+      // nothing else (it reads no other state), so a page is rendered once per
+      // distinct view: a query whose results are the same at two missions
+      // shares one render. The key is the view's full serialisation, not a
+      // hash, so two views that differ can't share a key. Every hit counts as a
+      // page checked against its own mission's banned list; every
+      // CHECK_EVERY-th hit is rendered again and must equal the cached markup,
+      // which fails the test if the page ever reads more than the view. So
+      // where the full and bare views are equal the bare page is the cached
+      // full page, and full-vs-bare proves only that the views match; a leak
+      // the page added on its own would be caught by the banned scan or the
+      // re-render check.
+      const CHECK_EVERY = 100;
+      const rendered = new Map<
+        string,
+        { html: string; body: number; hasCheckbox: boolean }
+      >();
+      // The distinct cut bodies, numbered: a body is scanned once per mission.
+      const bodies: string[] = [];
+      const segments: string[][] = [];
+      const bodyIds = new Map<string, number>();
+      let hits = 0;
+      const renderOnce = async (
+        view: SearchView,
+        renderNow: () => Promise<string>,
+        failures: string[],
+      ) => {
+        const key = JSON.stringify(view);
+        const hit = rendered.get(key);
+        if (hit !== undefined) {
+          if (++hits % CHECK_EVERY === 0 && (await renderNow()) !== hit.html) {
+            failures.push(`render cache: same view, different page for ${key}`);
+          }
+          return hit;
+        }
+        const html = await renderNow();
+        // The echoed query is the one thing the page repeats from the visitor:
+        // the input's value and the no-match sentence. Only those two spots
+        // are cut, so a result row that names the query's own text still shows.
+        // The page echoes the query cut at 100 characters, as searchView does.
+        const echo = escaped(
+          [...view.query].slice(0, MAX_QUERY_LENGTH).join(""),
+        );
+        const body = html
+          .replace(`value="${echo}"`, "")
+          .replace(`matches “${echo}”.`, "");
+        let id = bodyIds.get(body);
+        if (id === undefined) {
+          id = bodies.push(body) - 1;
+          bodyIds.set(body, id);
+        }
+        const entry = {
+          html,
+          body: id,
+          hasCheckbox: html.includes('type="checkbox"'),
+        };
+        rendered.set(key, entry);
+        return entry;
+      };
 
       // Canary: dropping one visible matching item from the reference must
       // show. If it doesn't, the data swap is dead and every equality is vacuous.
@@ -525,7 +686,7 @@ describe("/search leaks nothing past the current mission", () => {
         items: reference.items.filter((i) => i.id !== visibleItem?.id),
       };
       state.checked = checked;
-      state.visits = visits;
+      state.visits = mixed;
       state.data = real;
       const withItem = await render(visibleItem?.title);
       state.data = missing;
@@ -545,38 +706,76 @@ describe("/search leaks nothing past the current mission", () => {
       for (const mission of real.missions) {
         state.current = mission.slug;
         state.checked = checked;
-        state.visits = visits;
         const ref = withoutHidden(real, mission.slug);
-        const banned = bannedAt(real, mission.slug);
         const visibleText = visibleTextAt(real, mission.slug);
+        // Hidden text that no visible text contains, escaped once per mission
+        // rather than once per render.
+        const banned = bannedAt(real, mission.slug)
+          .filter(([, text]) => !visibleText.some((s) => s.includes(text)))
+          .map(([kind, text]) => [kind, text, escaped(text)] as const);
+        // Most queries match nothing and render the same body once the echo is
+        // cut, so the banned texts a body carries are scanned once per body and
+        // recorded again for each query that renders it. A body is scanned by
+        // its segments between "<" and ">": an escaped text holds neither, so
+        // it can only match inside one segment, and a segment shared by many
+        // bodies (a row, a tag) is scanned once per mission.
+        const carried = new Map<number, (typeof banned)[number][]>();
+        const inSegment = new Map<string, (typeof banned)[number][]>();
+        const scan = (id: number) => {
+          const seen = new Set<(typeof banned)[number]>();
+          for (const segment of (segments[id] ??= bodies[id].split(/[<>]/))) {
+            let hit = inSegment.get(segment);
+            if (hit === undefined) {
+              hit = banned.filter(([, , html]) => segment.includes(html));
+              inSegment.set(segment, hit);
+            }
+            for (const entry of hit) seen.add(entry);
+          }
+          return banned.filter((entry) => seen.has(entry));
+        };
 
         for (const query of new Set(leakQueries(real, mission.slug))) {
-          state.data = real;
-          const markup = await render(query);
-          state.data = ref;
-          const bare = await render(query);
-          renders += 2;
-          if (markup.includes('type="checkbox"')) checkboxPages++;
-          if (markup !== bare) {
-            leaks.push(`${mission.slug}: differs on "${query}"`);
-          }
-          // The echoed query is the one thing the page repeats from the visitor:
-          // the input's value and the no-match sentence. Only those two spots
-          // are cut, so a result row that names the query's own text still shows.
-          // The page echoes the query cut at 100 characters, as searchView does.
-          const echo = escaped([...query].slice(0, MAX_QUERY_LENGTH).join(""));
-          const body = markup
-            .replace(`value="${echo}"`, "")
-            .replace(`matches “${echo}”.`, "");
-          for (const [kind, text] of banned) {
-            if (visibleText.some((s) => s.includes(text))) continue;
-            if (body.includes(escaped(text))) {
-              leaks.push(`${mission.slug}: ${kind} "${text}" for "${query}"`);
+          // The match reads no found marks, so it is made once per data set and
+          // rendered once per found state, as lib/search.test.ts does.
+          const fullMatch = searchMatch(real, mission.slug, query);
+          const bareMatch = searchMatch(ref, mission.slug, query);
+          for (const visits of visitPasses) {
+            state.visits = visits;
+            const where = `${mission.slug}${visits === mixed ? "" : " (none found)"}`;
+            const page = async (data: CuratedData, match: SearchMatch) => {
+              state.data = data;
+              return renderOnce(
+                searchRender(
+                  data,
+                  mission.slug,
+                  match,
+                  checked,
+                  visits,
+                  state.spoilerMode,
+                ),
+                () => render(query),
+                leaks,
+              );
+            };
+            const markup = await page(real, fullMatch);
+            const bare = await page(ref, bareMatch);
+            pagesChecked += 2;
+            if (markup.hasCheckbox) checkboxPages++;
+            if (markup.html !== bare.html) {
+              leaks.push(`${where}: differs on "${query}"`);
+            }
+            let found = carried.get(markup.body);
+            if (found === undefined) {
+              found = scan(markup.body);
+              carried.set(markup.body, found);
+            }
+            for (const [kind, text] of found) {
+              leaks.push(`${where}: ${kind} "${text}" for "${query}"`);
             }
           }
         }
       }
-      expect(renders).toBeGreaterThan(10_000);
+      expect(pagesChecked).toBeGreaterThan(10_000);
       // Some queries must reach result rows, or the comparison sees only the
       // no-match page.
       expect(checkboxPages).toBeGreaterThan(0);

@@ -129,6 +129,8 @@ describe("longestSharedRun", () => {
     ["Launder $250,000 now", "launder $250k", 2],
     ["Spend $100,000 in shops", "spend 100k in shops", 4],
     ["Kill 5 in ONE focus!", "five kills in one Focus use", 3],
+    ["go north-east of Key Lento", "Go northeast of key lento", 6],
+    ["inside Chicky's Tiki Bar", "inside Chicky’s Tiki Bar", 4],
     ["one two three", "three two one", 1],
     ["alpha beta", "gamma delta", 0],
     ["", "anything", 0],

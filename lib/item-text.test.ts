@@ -252,6 +252,15 @@ describe("itemMissionTitleLeaks", () => {
     expect(itemMissionTitleLeaks(parseCurated(raw))).toEqual([]);
   });
 
+  it("flags a later main mission's alias, as it does its title (ADR 0020, amended 2026-12-04)", () => {
+    const raw = fixtureRaw();
+    raw.missions.missions[4].aliases = ["The Quarry Errand"];
+    raw.itemFiles.m3.items[0].how_to = "Not before the Quarry Errand.";
+    expect(itemMissionTitleLeaks(parseCurated(raw))).toEqual([
+      "a names The Quarry Errand",
+    ]);
+  });
+
   it("flags the extra titles it is given", () => {
     const raw = fixtureRaw();
     raw.itemFiles.m3.items[0].aliases = ["Honest Abe"];

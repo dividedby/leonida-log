@@ -2411,7 +2411,7 @@ pois:
     kind: easter-egg
     visible_after_mission: welcome-to-vice-city
     area: vice-beach
-    description: The locked last door on the second-floor walkway of Trinity Apartments, Washington Island, with clues to a TV serial killer.
+    description: The last door on the second-floor walkway of Trinity Apartments, Washington Island, with clues to a TV serial killer.
     aliases:
       - "Dexter"
     evidence:

@@ -26,7 +26,7 @@ beforeEach(() => {
 });
 
 describe("setItemChecked", () => {
-  it("refreshes the trophies and Romance screens and every trophy detail page along with the rest", async () => {
+  it("refreshes the trophies, Romance and Collections screens, every trophy detail page and set page along with the rest", async () => {
     const form = new FormData();
     form.set("id", real.items[0].id);
     form.set("checked", "true");
@@ -40,6 +40,9 @@ describe("setItemChecked", () => {
         "/more/trophies",
         "/more/trophies/[id] page",
         "/more/romance",
+        "/more/collections",
+        "/more/collections/[id] page",
+        "/more",
         "/map layout",
         "/search",
       ]),

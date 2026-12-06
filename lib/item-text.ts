@@ -6,6 +6,7 @@ import {
   poiTexts,
   profileTexts,
   romanceTexts,
+  spotTexts,
   trainingTexts,
   trophyTexts,
   type CuratedData,
@@ -28,6 +29,11 @@ export function namesTitle(text: string, title: string): boolean {
   );
 }
 
+/** A main mission's names: its title and its aliases (ADR 0020, amended 2026-12-04). */
+export function missionNames(m: { title: string; aliases?: string[] }) {
+  return [m.title, ...(m.aliases ?? [])];
+}
+
 /**
  * Every place where curated text names an item's title earlier than the item
  * is visible. The earliest mission each kind of text can show at is the same
@@ -42,6 +48,7 @@ export function namesTitle(text: string, title: string): boolean {
  *    (ADR 0018, ADR 0020),
  *  - trophy name and requirement: its visible_after_mission (ADR 0014),
  *  - collectible set name: its visible_after_mission (ADR 0016),
+ *  - collectible spot location: the spot's own visible_after_mission (ADR 0023),
  *  - Romance level name/summary, raise and lower text and stakes lines, and
  *    Criminal profile tier moves/effects: the entry's visible_after_mission
  *    (ADR 0019).
@@ -96,6 +103,9 @@ export function itemTitleLeaks(data: CuratedData): string[] {
   for (const t of collectibleTexts(data.collectibles)) {
     check(t.where, t.text, orderOf(t.visibleAfter));
   }
+  for (const t of spotTexts(data.collectibles)) {
+    check(t.where, t.text, orderOf(t.visibleAfter));
+  }
   for (const t of romanceTexts(data.romance)) {
     check(t.where, t.text, orderOf(t.visibleAfter));
   }
@@ -107,8 +117,8 @@ export function itemTitleLeaks(data: CuratedData): string[] {
 
 /**
  * Every item text (title, how_to, location and each alias, ADR 0020) that
- * contains the title of a main mission after the item's visible_after_mission,
- * except the item's own gate, or one of `extra` (off-list objective titles the
+ * contains the title or an alias of a main mission after the item's
+ * visible_after_mission, except the item's own gate, or one of `extra` (off-list objective titles the
  * data tests add). A plain substring of the normalised text, stricter than the
  * whole-word rules above.
  */
@@ -123,7 +133,7 @@ export function itemMissionTitleLeaks(
     const banned = [
       ...data.missions
         .filter((m) => m.order > visible && m.slug !== item.before_gate)
-        .map((m) => m.title),
+        .flatMap(missionNames),
       ...extra,
     ];
     for (const text of itemTexts(item)) {
@@ -164,8 +174,8 @@ export function itemOptionalNameLeaks(data: CuratedData): string[] {
 
 /**
  * Every optional mission text (title, note and each alias, ADR 0020) that
- * contains the title of a main mission after its `opens_after` anchor, except
- * the first gate at or after its `closes_at` (the mission it is bound to), or
+ * contains the title or an alias of a main mission after its `opens_after`
+ * anchor, except the first gate at or after its `closes_at` (the mission it is bound to), or
  * one of `extra`.
  */
 export function optionalMissionTitleLeaks(
@@ -180,7 +190,7 @@ export function optionalMissionTitleLeaks(
     const banned = [
       ...data.missions
         .filter((m) => m.order > o.opensOrder && m.slug !== gate?.mission)
-        .map((m) => m.title),
+        .flatMap(missionNames),
       ...extra,
     ];
     for (const text of optionalTexts(o)) {
@@ -337,7 +347,7 @@ export function missionTitleLeaks(
       if (
         m.order > showsAt &&
         m.slug !== t.ownGate &&
-        namesTitle(t.text, m.title)
+        missionNames(m).some((name) => namesTitle(t.text, name))
       ) {
         leaks.push(`${t.where} names mission ${m.slug}`);
       }

@@ -73,6 +73,14 @@ describe("collectibleChapterNameLeaks", () => {
     );
   });
 
+  it("flags a unit naming a chapter before it starts, as it does a name", () => {
+    const raw = fixtureRaw();
+    raw.collectibles.sets[0].unit = "second chapter";
+    expect(collectibleChapterNameLeaks(parseCurated(raw))).toContain(
+      "set s1 names chapter second-chapter",
+    );
+  });
+
   it.each([
     {
       name: "a chapter once it starts",

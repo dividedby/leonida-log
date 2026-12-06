@@ -230,6 +230,129 @@ export function groupMissions(
   }
 }
 
+function spot(
+  id: string,
+  area: string,
+  visibleAfter: string,
+  location: string,
+  extra: Obj = {},
+): Obj {
+  return {
+    id,
+    area,
+    location,
+    visible_after_mission: visibleAfter,
+    sources: [source],
+    evidence: { basis: "best-guess", note: "Latest plausible mission." },
+    ...extra,
+  };
+}
+
+/**
+ * Gives the fixture collectible spots (ADR 0023) by adding three sets; the
+ * default fixture has none, so a test that needs spots asks for them.
+ *  - sp1 "Set sp1" (exploration, total 4, m1): a complete set. sp1-01 (m1, r1)
+ *    shows early, sp1-02 (m3, r1) is gated to a later mission, sp1-03 (m5, r2)
+ *    and sp1-04 (m6, district d1) sit in areas that open later.
+ *  - sp2 "Set sp2" (collections, total 6, m2): a partial set with two spots,
+ *    sp2-01 (m2, r1) and sp2-02 (m4, r1).
+ *  - sp3 "Set sp3" (activities, total 2, m5): complete and itself hidden until
+ *    m5; sp3-01 (m5, r2) and sp3-02 (m6, r2).
+ * Each location is distinct text no other fixture field repeats, so a page
+ * that carries a hidden one is found by it.
+ */
+export function addSpots(raw: FixtureRaw): FixtureRaw {
+  raw.collectibles.sets.push(
+    set("sp1", "exploration", 4, "m1", {
+      spots: [
+        spot(
+          "sp1-01",
+          "r1",
+          "m1",
+          "Behind the old cannery, beneath a pier crane.",
+        ),
+        spot(
+          "sp1-02",
+          "r1",
+          "m3",
+          "Inside the flooded storm drain below the overpass.",
+        ),
+        spot("sp1-03", "r2", "m5", "Along the reef shelf past the red buoy."),
+        spot("sp1-04", "d1", "m6", "Under the jetty, facing the open water."),
+      ],
+    }),
+    set("sp2", "collections", 6, "m2", {
+      spots: [
+        spot("sp2-01", "r1", "m2", "On the roof of the closed bowling alley."),
+        spot("sp2-02", "r1", "m4", "Hanging above the marina fuel dock."),
+      ],
+    }),
+    set("sp3", "activities", 2, "m5", {
+      spots: [
+        spot("sp3-01", "r2", "m5", "Carved into the west quarry gate."),
+        spot("sp3-02", "r2", "m6", "Sprayed on the stadium ticket office."),
+      ],
+    }),
+  );
+  return raw;
+}
+
+/** The fixture with spots (see `addSpots`), parsed. */
+export function spotData(): CuratedData {
+  return parseCurated(addSpots(fixtureRaw()));
+}
+
+/**
+ * `addSpots` plus a sectioned set counted in sections, and related
+ * collections (ADR 0023, amendment 2026-12-03):
+ *  - sec1 "Set sec1" (exploration, total 3, counts sections, m2): sec1-01 (m2,
+ *    r1) and sec1-03 (m2, r1) in "Harbour Quay Zone"; sec1-02 (m3, r1) and
+ *    sec1-04 (m4, r1) in "Foghorn Reach", so that section is partly hidden
+ *    until m4; sec1-05 (m5, r2) alone in "Zephyr Hollow Annex", wholly hidden
+ *    until m5. Three sections, so the set is complete. Listed in an order that
+ *    interleaves the first two sections.
+ *  - item a (visible m1) relates to sec1 (m2) and sp3 (m5): both open after
+ *    it. Optional o1 (opens m1) relates to sp1 (a page), s2 (visible, lists no
+ *    spots, so no page) and sp3 (m5).
+ */
+export function addSections(raw: FixtureRaw): FixtureRaw {
+  addSpots(raw);
+  raw.collectibles.sets.push(
+    set("sec1", "exploration", 3, "m2", {
+      counts: "sections",
+      spots: [
+        spot("sec1-01", "r1", "m2", "Beside the quay bollards at low tide.", {
+          section: "Harbour Quay Zone",
+        }),
+        spot("sec1-02", "r1", "m3", "Under the foghorn platform stairs.", {
+          section: "Foghorn Reach",
+        }),
+        spot("sec1-03", "r1", "m2", "Atop the ferry ticket hut roof.", {
+          section: "Harbour Quay Zone",
+        }),
+        spot("sec1-04", "r1", "m4", "Behind the foghorn generator shed.", {
+          section: "Foghorn Reach",
+        }),
+        spot("sec1-05", "r2", "m5", "Inside the hollow past the viaduct.", {
+          section: "Zephyr Hollow Annex",
+        }),
+      ],
+    }),
+  );
+  const itemA = raw.itemFiles.m3.items.find((i) => i.id === "a");
+  if (!itemA) throw new Error("no fixture item a");
+  itemA.collections = ["sec1", "sp3"];
+  const o1 = raw.missions.missions.find((m) => m.slug === "o1");
+  if (!o1) throw new Error("no fixture optional o1");
+  o1.collections = ["sp1", "s2", "sp3"];
+  return raw;
+}
+
+/** The fixture with sections and related collections (see `addSections`), parsed. */
+export function sectionData(): CuratedData {
+  return parseCurated(addSections(fixtureRaw()));
+}
+
 /**
  * Valid raw curated input: 2 chapters, 8 main missions (m1-m4, m5-m8), gates
  * at m3 and m7, a description on m2 ("An opening job.") and m6 ("A job in

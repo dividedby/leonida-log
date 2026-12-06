@@ -7,7 +7,8 @@ import { isTickable } from "@/lib/gates";
 import { getCurated, getRepository } from "@/lib/server/data";
 
 /**
- * Ticks or unticks a row. Takes the FormData ChecklistRow submits: `id` and
+ * Ticks or unticks a row (an item, optional mission, challenge, trophy or
+ * collectible spot). Takes the FormData ChecklistRow submits: `id` and
  * `checked` ("true" or "false"). Errors are generic: they can reach the client.
  */
 export async function setItemChecked(formData: FormData): Promise<void> {
@@ -34,6 +35,11 @@ export async function setItemChecked(formData: FormData): Promise<void> {
   revalidatePath("/map", "layout");
   // A result row ticks from the search page (ADR 0015).
   revalidatePath("/search");
+  // A collectible spot's tick (ADR 0023): its set's page and the counts that
+  // derive from it on the Collections screen and More.
+  revalidatePath("/more/collections");
+  revalidatePath("/more/collections/[id]", "page");
+  revalidatePath("/more");
 }
 
 /**
