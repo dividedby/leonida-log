@@ -9987,7 +9987,24 @@ sets:
     visible_after_mission: welcome-to-vice-city
     evidence:
       basis: best-guess
-      note: VI Field Guide only for the timing, which puts the Vice City, Vice Beach and Vice-Dale items from Chapter 3, whose first mission is Welcome to Vice City. PowerPyx confirms 112 in 11 types, Vice City only, and that it counts toward no trophy and not the 100%. Whether Vice City can be reached sooner is not covered by any source.
+      note: >-
+        VI Field Guide only for the timing, which puts the Vice City, Vice Beach and Vice-Dale items from Chapter 3,
+        whose first mission is Welcome to Vice City. PowerPyx confirms 112 in 11 types and that the set counts toward
+        no trophy and not the 100%; the VI Field Guide puts every piece in Vice City, Vice Beach or the Vice-Dale
+        districts around them (PowerPyx's "Vice City only" was too narrow: 35 pieces are in Vice Beach, 6 in
+        Vice-Dale County and 2 are unplaced). Whether Vice City can be reached sooner is not covered by any source.
+        The 112 pieces come in 11 object types (Mattresses 10, Tires 8, Wheels 9, Fridges 9, Armchairs 7, TVs 8,
+        Containers 15, Cones 13, Buckets 11, Pallets 13, Chairs 9), each its own sub-entry under Progress,
+        Collections, Ahol Street Art, so each spot's `section` is its type. The game counts pieces (the scan toast
+        reads "Ahol Street Art 19 / 112": allthings.how and The Click, cited on the spots), so the set counts spots: `total: 112`, no
+        `counts` and no `unit`. Owner rulings (2026-12-06): 1 pieces, by type (sections, spots counted); 2 street
+        as best-guess (a street or landmark goes in a line only where The Click and a tier-C map site, gtaboss or
+        allthings.how, agree on it; otherwise the line has the district and the object); 3 three PRs (Vice Beach,
+        Vice-Dale and the 2 unplaced; then Downtown, La Perle, Crosstown and Tequesta; then the rest of Vice City);
+        4 a district with no area of its own takes the finest existing area (Ocean Beach and Washington Beach take
+        Vice Beach, Southside and Balsero take Vice-Dale County). Ocean Beach is a main mission title gated after
+        Welcome to Vice City, so no line names it. Listed so far: Vice Beach, Vice-Dale and 2 unplaced (43 of 112);
+        Vice City follows in two PRs. Until all 112 are listed the set keeps its hand counter.
     sources:
       - url: https://www.powerpyx.com/gta-6-all-ahol-street-art-locations-geographies-of-trash/
         title: "PowerPyx: all Ahol street art locations"
@@ -9998,6 +10015,1018 @@ sets:
       - url: https://www.powerpyx.com/gta-6-collectible-guide/
         title: "PowerPyx: GTA 6 collectible guide"
         accessed: 2026-11-29
+    spots:
+      - id: street-art-mattress-62
+        area: vice-beach
+        section: "Mattresses"
+        location: "Mattress 62: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Mattress 62, Ocean Beach: PowerPyx (number 9 on its mattress page), the VI Field Guide and allthings.how print the same in-game name; the district is Ocean Beach in all three. The Click (tier X, a PowerPyx-chain copy): "Ocean Beach: Shore Court; narrow passage between apartments". gtaboss: its row id ahol-street-art-mattress-62 carries the in-game number, and that row is its pin "Ahol Mattress 64: Básica Living Bar" (Vice Beach, Vice-Dale County). gtaboss numbers its pins itself (that is the number after its type name), so only the row id ties a pin to a piece. No street or landmark agrees: no gtaboss or allthings.how entry shares a business, landmark or street name with The Click''s entry for this piece. Owner ruling 2 (2026-12-06): a street or landmark goes in the line only where The Click and a tier-C map site agree, so the line takes the district and the object only. Area: Ocean Beach and Washington Beach have no area of their own, so the row takes Vice Beach, the finest existing area (owner ruling 4, 2026-12-06). Gate: Welcome to Vice City, which opens Vice City (the card sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. The piece is outdoors at street level and no source describes a break-in. Later-gated names in the sources for this row, never named in its line: Ocean Beach (a main mission title, number 60 of 91; Welcome to Vice City is number 34). No POI or mission named in the sources for this row is gated later than it. Line: a placeholder until phase 2 (Mattress 62: placeholder). (2026-12-06)'
+        sources:
+          - url: https://vifieldguide.com/collectibles/ahol-street-art/
+            title: "VI Field Guide: Ahol street art"
+            accessed: 2026-12-06
+          - url: https://www.powerpyx.com/gta-6-all-ahol-mattress-scan-locations/
+            title: "PowerPyx: all Ahol mattress scan locations"
+            accessed: 2026-12-06
+          - url: https://allthings.how/gta-6-ahol-street-art-locations/
+            title: "allthings.how: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+          - url: https://www.theclick.gg/gta-6-ahol-street-art-locations/
+            title: "The Click: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+          - url: https://www.gtaboss.gg/gta-6/collectibles/ahol-street-art
+            title: "gtaboss: GTA 6 Ahol street art locations and map tracker"
+            accessed: 2026-12-06
+      - id: street-art-mattress-74
+        area: vice-beach
+        section: "Mattresses"
+        location: "Mattress 74: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: 'Mattress 74, Ocean Beach: PowerPyx (number 10 on its mattress page), the VI Field Guide and allthings.how print the same in-game name; the district is Ocean Beach in all three. The Click (tier X, a PowerPyx-chain copy): "Ocean Beach: Cirque de Cuisine rear alley, Fig Street". gtaboss: its row id ahol-street-art-mattress-74 carries the in-game number, and that row is its pin "Ahol Mattress 66: Cirque de Cuisine" (Vice Beach, Vice-Dale County). gtaboss numbers its pins itself (that is the number after its type name), so only the row id ties a pin to a piece. Street detail: The Click and gtaboss agree on Cirque de Cuisine. Method: row id ahol-street-art-mattress-74 carries the in-game number; same type, same district (Vice Beach) and a shared business name (Cirque de Cuisine). Only The Click gives the rear alley and Fig Street, which is not agreed and stays out of the line. Basis best-guess, as the underwater landmark ruling (ADR 0023 amendment): street or landmark detail rests on The Click (tier X) and gtaboss (tier C) agreeing; the name and district rest on PowerPyx and the VI Field Guide. Area: Ocean Beach and Washington Beach have no area of their own, so the row takes Vice Beach, the finest existing area (owner ruling 4, 2026-12-06). Gate: Welcome to Vice City, which opens Vice City (the card sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. The piece is outdoors at street level and no source describes a break-in. Later-gated names in the sources for this row, never named in its line: Ocean Beach (a main mission title, number 60 of 91; Welcome to Vice City is number 34). No POI or mission named in the sources for this row is gated later than it. Line: a placeholder until phase 2 (Mattress 74: placeholder). (2026-12-06)'
+        sources:
+          - url: https://vifieldguide.com/collectibles/ahol-street-art/
+            title: "VI Field Guide: Ahol street art"
+            accessed: 2026-12-06
+          - url: https://www.powerpyx.com/gta-6-all-ahol-mattress-scan-locations/
+            title: "PowerPyx: all Ahol mattress scan locations"
+            accessed: 2026-12-06
+          - url: https://allthings.how/gta-6-ahol-street-art-locations/
+            title: "allthings.how: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+          - url: https://www.theclick.gg/gta-6-ahol-street-art-locations/
+            title: "The Click: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+          - url: https://www.gtaboss.gg/gta-6/collectibles/ahol-street-art
+            title: "gtaboss: GTA 6 Ahol street art locations and map tracker"
+            accessed: 2026-12-06
+      - id: street-art-mattress-133
+        area: vice-dale-county
+        section: "Mattresses"
+        location: "Mattress 133: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Mattress 133, Southside: PowerPyx (number 1 on its mattress page), the VI Field Guide and allthings.how print the same in-game name; the district is Southside in all three. The Click (tier X, a PowerPyx-chain copy): "Southside: Violet Villas gate, SW 3rd Avenue". gtaboss: its row id ahol-street-art-mattress-133 carries the in-game number, and that row is its pin "Ahol Mattress 67: Discount Liquors" (Vice City, Vice-Dale County). gtaboss numbers its pins itself (that is the number after its type name), so only the row id ties a pin to a piece. No street or landmark agrees: no gtaboss or allthings.how entry shares a business, landmark or street name with The Click''s entry for this piece. Owner ruling 2 (2026-12-06): a street or landmark goes in the line only where The Click and a tier-C map site agree, so the line takes the district and the object only. Area: Southside and Balsero have no area of their own, so the row takes Vice-Dale County, the finest existing area (owner ruling 4, 2026-12-06). Gate: Welcome to Vice City, which opens Vice City (the card sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. The piece is outdoors at street level and no source describes a break-in. No POI or mission named in the sources for this row is gated later than it. Line: a placeholder until phase 2 (Mattress 133: placeholder). (2026-12-06)'
+        sources:
+          - url: https://vifieldguide.com/collectibles/ahol-street-art/
+            title: "VI Field Guide: Ahol street art"
+            accessed: 2026-12-06
+          - url: https://www.powerpyx.com/gta-6-all-ahol-mattress-scan-locations/
+            title: "PowerPyx: all Ahol mattress scan locations"
+            accessed: 2026-12-06
+          - url: https://allthings.how/gta-6-ahol-street-art-locations/
+            title: "allthings.how: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+          - url: https://www.theclick.gg/gta-6-ahol-street-art-locations/
+            title: "The Click: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+          - url: https://www.gtaboss.gg/gta-6/collectibles/ahol-street-art
+            title: "gtaboss: GTA 6 Ahol street art locations and map tracker"
+            accessed: 2026-12-06
+      - id: street-art-mattress-433
+        area: vice-dale-county
+        section: "Mattresses"
+        location: "Mattress 433: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Mattress 433, Balsero: PowerPyx (number 3 on its mattress page), the VI Field Guide and allthings.how print the same in-game name; the district is Balsero in all three. The Click (tier X, a PowerPyx-chain copy): "Salton: SW 6th Avenue; multicoloured building facing parking bay". gtaboss: its row id ahol-street-art-mattress-433 carries the in-game number, and that row is its pin "Ahol Mattress 73: Marbles, Salton" (Vice City, Vice-Dale County). gtaboss numbers its pins itself (that is the number after its type name), so only the row id ties a pin to a piece. No street or landmark agrees: no gtaboss or allthings.how entry shares a business, landmark or street name with The Click''s entry for this piece. Owner ruling 2 (2026-12-06): a street or landmark goes in the line only where The Click and a tier-C map site agree, so the line takes the district and the object only. CONFLICT: district: Balsero (the in-game label: VIFG, PowerPyx, allthings.how) against Salton (The Click, which says the label names a neighbouring district; gtaboss''s pin for the same row id is Marbles, Salton). The row follows: the in-game label (Balsero, area Vice-Dale County), per the spec''s rule that a label in this PR''s districts keeps the piece in this PR. The lead may move the row to Salton in PR 2: The Click and gtaboss, two non-tier-A sources, agree on Salton. Area: Southside and Balsero have no area of their own, so the row takes Vice-Dale County, the finest existing area (owner ruling 4, 2026-12-06). Gate: Welcome to Vice City, which opens Vice City (the card sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. The piece is outdoors at street level and no source describes a break-in. No POI or mission named in the sources for this row is gated later than it. Line: a placeholder until phase 2 (Mattress 433: placeholder). (2026-12-06)'
+        sources:
+          - url: https://vifieldguide.com/collectibles/ahol-street-art/
+            title: "VI Field Guide: Ahol street art"
+            accessed: 2026-12-06
+          - url: https://www.powerpyx.com/gta-6-all-ahol-mattress-scan-locations/
+            title: "PowerPyx: all Ahol mattress scan locations"
+            accessed: 2026-12-06
+          - url: https://allthings.how/gta-6-ahol-street-art-locations/
+            title: "allthings.how: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+          - url: https://www.theclick.gg/gta-6-ahol-street-art-locations/
+            title: "The Click: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+          - url: https://www.gtaboss.gg/gta-6/collectibles/ahol-street-art
+            title: "gtaboss: GTA 6 Ahol street art locations and map tracker"
+            accessed: 2026-12-06
+      - id: street-art-tires-140
+        area: vice-dale-county
+        section: "Tires"
+        location: "Tires 140: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: 'Tires 140, Vice-Dale County: PowerPyx (number 2 on its tire page), the VI Field Guide and allthings.how print the same in-game name; VIFG lists it in its Vice City and Vice-Dale group, with no neighbourhood; PowerPyx and allthings.how say Vice-Dale County. The Click (tier X, a PowerPyx-chain copy): "Airport: Arrow forecourt vacant lot, Bayside Drive / El Joven Boulevard". gtaboss: its row id ahol-street-art-tires-140 carries the in-game number, and that row is its pin "Ahol Tires 89: Arrow Gas, VCIA" (Vice-Dale County). gtaboss numbers its pins itself (that is the number after its type name), so only the row id ties a pin to a piece. Street detail: The Click and gtaboss agree on the Arrow gas station at the airport. Method: row id ahol-street-art-tires-140 carries the in-game number; same type, and a shared business name (Arrow, a gas station) at the airport. Only The Click gives the forecourt, the vacant lot, Bayside Drive and El Joven Boulevard, which is not agreed and stays out of the line. Basis best-guess, as the underwater landmark ruling (ADR 0023 amendment): street or landmark detail rests on The Click (tier X) and gtaboss (tier C) agreeing; the name and district rest on PowerPyx and the VI Field Guide. Area: the airport and the unplaced Vice-Dale label have no area of their own, so the row sits on Vice-Dale County, as the card rows at the airport do (owner ruling 4, 2026-12-06). Gate: Welcome to Vice City, which opens Vice City (the card sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. The piece is outdoors at street level and no source describes a break-in. Later-gated names in the sources for this row, never named in its line: VCIA (inside the main mission title VCIA Takedown, number 82 of 91). No POI or mission named in the sources for this row is gated later than it. Line: a placeholder until phase 2 (Tires 140: placeholder). (2026-12-06)'
+        sources:
+          - url: https://vifieldguide.com/collectibles/ahol-street-art/
+            title: "VI Field Guide: Ahol street art"
+            accessed: 2026-12-06
+          - url: https://www.powerpyx.com/gta-6-all-ahol-tire-scan-locations/
+            title: "PowerPyx: all Ahol tire scan locations"
+            accessed: 2026-12-06
+          - url: https://allthings.how/gta-6-ahol-street-art-locations/
+            title: "allthings.how: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+          - url: https://www.theclick.gg/gta-6-ahol-street-art-locations/
+            title: "The Click: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+          - url: https://www.gtaboss.gg/gta-6/collectibles/ahol-street-art
+            title: "gtaboss: GTA 6 Ahol street art locations and map tracker"
+            accessed: 2026-12-06
+      - id: street-art-tires-188
+        area: vice-beach
+        section: "Tires"
+        location: "Tires 188: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: 'Tires 188, Vice Beach: PowerPyx (number 8 on its tire page), the VI Field Guide and allthings.how print the same in-game name; VIFG says Around Vice Beach; PowerPyx and allthings.how say Vice Beach. The Click (tier X, a PowerPyx-chain copy): "Ocean Beach: Beach Rose apartments rear parking, Portside Lane / Harborside Avenue". gtaboss: its row id ahol-street-art-tires-188 carries the in-game number, and that row is its pin "Ahol Tires 90: Beach Rose Apartments Poolside Bar (South)" (Vice Beach, Vice-Dale County). gtaboss numbers its pins itself (that is the number after its type name), so only the row id ties a pin to a piece. Street detail: The Click and gtaboss agree on the Beach Rose apartments. Method: row id ahol-street-art-tires-188 carries the in-game number; same type, same district (Vice Beach) and a shared landmark name (Beach Rose Apartments). Only The Click gives the rear parking, Portside Lane and Harborside Avenue; gtaboss labels the complex''s poolside bar (South), The Click its rear parking, so the match is on the complex, not the spot within it, which is not agreed and stays out of the line. Borderline match, flagged for the lead. Basis best-guess, as the underwater landmark ruling (ADR 0023 amendment): street or landmark detail rests on The Click (tier X) and gtaboss (tier C) agreeing; the name and district rest on PowerPyx and the VI Field Guide. Area: Ocean Beach and Washington Beach have no area of their own, so the row takes Vice Beach, the finest existing area (owner ruling 4, 2026-12-06). Gate: Welcome to Vice City, which opens Vice City (the card sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. The piece is outdoors at street level and no source describes a break-in. Later-gated names in the sources for this row, never named in its line: Ocean Beach (a main mission title, number 60 of 91; Welcome to Vice City is number 34). No POI or mission named in the sources for this row is gated later than it. Line: a placeholder until phase 2 (Tires 188: placeholder). (2026-12-06)'
+        sources:
+          - url: https://vifieldguide.com/collectibles/ahol-street-art/
+            title: "VI Field Guide: Ahol street art"
+            accessed: 2026-12-06
+          - url: https://www.powerpyx.com/gta-6-all-ahol-tire-scan-locations/
+            title: "PowerPyx: all Ahol tire scan locations"
+            accessed: 2026-12-06
+          - url: https://allthings.how/gta-6-ahol-street-art-locations/
+            title: "allthings.how: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+          - url: https://www.theclick.gg/gta-6-ahol-street-art-locations/
+            title: "The Click: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+          - url: https://www.gtaboss.gg/gta-6/collectibles/ahol-street-art
+            title: "gtaboss: GTA 6 Ahol street art locations and map tracker"
+            accessed: 2026-12-06
+      - id: street-art-fridge-25
+        area: vice-beach
+        section: "Fridges"
+        location: "Fridge 25: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Fridge 25, Ocean Beach: PowerPyx (number 9 on its fridge page), the VI Field Guide and allthings.how print the same in-game name; the district is Ocean Beach in all three. The Click (tier X, a PowerPyx-chain copy): "Ocean Beach: Hoochie Mama''s delivery yard, Atlantic Avenue". allthings.how also gives a free-text description: At Fridge 25 in Ocean Beach, look for the sparkle on the top corner of a green dumpster. The pause map places it in Ocean Beach, on the block just south of Oldby Island. Ocean Beach (on a green dumpster in the service alley just south of Oldby Island) gtaboss: its row id ahol-street-art-fridge-25 carries the in-game number, and that row is its pin "Ahol Fridge 51: Larry’s Lagoon" (Vice Beach, Vice-Dale County). gtaboss numbers its pins itself (that is the number after its type name), so only the row id ties a pin to a piece. No street or landmark agrees: The Click: Hoochie Mama''s delivery yard on Atlantic Avenue; allthings.how: a service alley just south of Oldby Island, on a green dumpster; gtaboss: Larry''s Lagoon. No shared business, landmark or street name among the three.. Owner ruling 2 (2026-12-06): a street or landmark goes in the line only where The Click and a tier-C map site agree, so the line takes the district and the object only. Area: Ocean Beach and Washington Beach have no area of their own, so the row takes Vice Beach, the finest existing area (owner ruling 4, 2026-12-06). Gate: Welcome to Vice City, which opens Vice City (the card sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. The piece is outdoors at street level and no source describes a break-in. Later-gated names in the sources for this row, never named in its line: Ocean Beach (a main mission title, number 60 of 91; Welcome to Vice City is number 34). Larry''s Lagoon: a POI gated Welcome to Vice City, the row''s own gate, so no later gate applies. Line: a placeholder until phase 2 (Fridge 25: placeholder). (2026-12-06)'
+        sources:
+          - url: https://vifieldguide.com/collectibles/ahol-street-art/
+            title: "VI Field Guide: Ahol street art"
+            accessed: 2026-12-06
+          - url: https://www.powerpyx.com/gta-6-all-ahol-fridge-scan-locations/
+            title: "PowerPyx: all Ahol fridge scan locations"
+            accessed: 2026-12-06
+          - url: https://allthings.how/gta-6-ahol-street-art-locations/
+            title: "allthings.how: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+          - url: https://www.theclick.gg/gta-6-ahol-street-art-locations/
+            title: "The Click: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+          - url: https://www.gtaboss.gg/gta-6/collectibles/ahol-street-art
+            title: "gtaboss: GTA 6 Ahol street art locations and map tracker"
+            accessed: 2026-12-06
+      - id: street-art-fridge-49
+        area: vice-dale-county
+        section: "Fridges"
+        location: "Fridge 49: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Fridge 49, Balsero: PowerPyx (number 4 on its fridge page), the VI Field Guide and allthings.how print the same in-game name; the district is Balsero in all three. The Click (tier X, a PowerPyx-chain copy): "Balsero: Logan''s Machine Shop power pole, NW 17th Street". gtaboss: its row id ahol-street-art-fridge-49 carries the in-game number, and that row is its pin "Ahol Fridge 52: Jackson Firearms" (Vice City, Vice-Dale County). gtaboss numbers its pins itself (that is the number after its type name), so only the row id ties a pin to a piece. No street or landmark agrees: no gtaboss or allthings.how entry shares a business, landmark or street name with The Click''s entry for this piece. Owner ruling 2 (2026-12-06): a street or landmark goes in the line only where The Click and a tier-C map site agree, so the line takes the district and the object only. Area: Southside and Balsero have no area of their own, so the row takes Vice-Dale County, the finest existing area (owner ruling 4, 2026-12-06). Gate: Welcome to Vice City, which opens Vice City (the card sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. The piece is outdoors at street level and no source describes a break-in. Jackson Firearms: a POI gated Welcome to Vice City, the row''s own gate, so no later gate applies. Line: a placeholder until phase 2 (Fridge 49: placeholder). (2026-12-06)'
+        sources:
+          - url: https://vifieldguide.com/collectibles/ahol-street-art/
+            title: "VI Field Guide: Ahol street art"
+            accessed: 2026-12-06
+          - url: https://www.powerpyx.com/gta-6-all-ahol-fridge-scan-locations/
+            title: "PowerPyx: all Ahol fridge scan locations"
+            accessed: 2026-12-06
+          - url: https://allthings.how/gta-6-ahol-street-art-locations/
+            title: "allthings.how: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+          - url: https://www.theclick.gg/gta-6-ahol-street-art-locations/
+            title: "The Click: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+          - url: https://www.gtaboss.gg/gta-6/collectibles/ahol-street-art
+            title: "gtaboss: GTA 6 Ahol street art locations and map tracker"
+            accessed: 2026-12-06
+      - id: street-art-fridge-53
+        area: vice-beach
+        section: "Fridges"
+        location: "Fridge 53: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Fridge 53, Ocean Beach: PowerPyx (number 8 on its fridge page), the VI Field Guide and allthings.how print the same in-game name; the district is Ocean Beach in all three. The Click (tier X, a PowerPyx-chain copy): "Ocean Beach: courtyard near Trinity Theater and Lickety Split". gtaboss: its row id ahol-street-art-fridge-53 carries the in-game number, and that row is its pin "Ahol Fridge 53: Ferruccio Tucci, Ocean Beach 2" (Vice Beach, Vice-Dale County). gtaboss numbers its pins itself (that is the number after its type name), so only the row id ties a pin to a piece. No street or landmark agrees: no gtaboss or allthings.how entry shares a business, landmark or street name with The Click''s entry for this piece. Owner ruling 2 (2026-12-06): a street or landmark goes in the line only where The Click and a tier-C map site agree, so the line takes the district and the object only. Area: Ocean Beach and Washington Beach have no area of their own, so the row takes Vice Beach, the finest existing area (owner ruling 4, 2026-12-06). Gate: Welcome to Vice City, which opens Vice City (the card sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. The piece is outdoors at street level and no source describes a break-in. Later-gated names in the sources for this row, never named in its line: Ocean Beach (a main mission title, number 60 of 91; Welcome to Vice City is number 34). Ferruccio Tucci: a POI gated Welcome to Vice City, the row''s own gate, so no later gate applies. Line: a placeholder until phase 2 (Fridge 53: placeholder). (2026-12-06)'
+        sources:
+          - url: https://vifieldguide.com/collectibles/ahol-street-art/
+            title: "VI Field Guide: Ahol street art"
+            accessed: 2026-12-06
+          - url: https://www.powerpyx.com/gta-6-all-ahol-fridge-scan-locations/
+            title: "PowerPyx: all Ahol fridge scan locations"
+            accessed: 2026-12-06
+          - url: https://allthings.how/gta-6-ahol-street-art-locations/
+            title: "allthings.how: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+          - url: https://www.theclick.gg/gta-6-ahol-street-art-locations/
+            title: "The Click: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+          - url: https://www.gtaboss.gg/gta-6/collectibles/ahol-street-art
+            title: "gtaboss: GTA 6 Ahol street art locations and map tracker"
+            accessed: 2026-12-06
+      - id: street-art-fridge-207
+        area: vice-beach
+        section: "Fridges"
+        location: "Fridge 207: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Fridge 207, Ocean Beach: PowerPyx (number 3 on its fridge page), the VI Field Guide and allthings.how print the same in-game name; the district is Ocean Beach in all three. The Click (tier X, a PowerPyx-chain copy): "Salton: residential alley west of Westbrook Drive". gtaboss: its row id ahol-street-art-fridge-207 carries the in-game number, and that row is its pin "Ahol Fridge 57: Liquor Store" (Vice City, Vice-Dale County). gtaboss numbers its pins itself (that is the number after its type name), so only the row id ties a pin to a piece. No street or landmark agrees: no gtaboss or allthings.how entry shares a business, landmark or street name with The Click''s entry for this piece. Owner ruling 2 (2026-12-06): a street or landmark goes in the line only where The Click and a tier-C map site agree, so the line takes the district and the object only. CONFLICT: district: Ocean Beach (the in-game label: VIFG, PowerPyx, allthings.how) against Salton (The Click, which says the label names a neighbouring district); gtaboss''s pin for the same row id is a Liquor Store listed under Vice City, not Vice Beach. The row follows: the in-game label (Ocean Beach, area Vice Beach), per the spec''s rule that a label in this PR''s districts keeps the piece in this PR. The lead may move the row to Salton in PR 2: The Click and gtaboss, two non-tier-A sources, both place it outside Vice Beach. Area: Ocean Beach and Washington Beach have no area of their own, so the row takes Vice Beach, the finest existing area (owner ruling 4, 2026-12-06). Gate: Welcome to Vice City, which opens Vice City (the card sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. The piece is outdoors at street level and no source describes a break-in. Later-gated names in the sources for this row, never named in its line: Ocean Beach (a main mission title, number 60 of 91; Welcome to Vice City is number 34). No POI or mission named in the sources for this row is gated later than it. Line: a placeholder until phase 2 (Fridge 207: placeholder). (2026-12-06)'
+        sources:
+          - url: https://vifieldguide.com/collectibles/ahol-street-art/
+            title: "VI Field Guide: Ahol street art"
+            accessed: 2026-12-06
+          - url: https://www.powerpyx.com/gta-6-all-ahol-fridge-scan-locations/
+            title: "PowerPyx: all Ahol fridge scan locations"
+            accessed: 2026-12-06
+          - url: https://allthings.how/gta-6-ahol-street-art-locations/
+            title: "allthings.how: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+          - url: https://www.theclick.gg/gta-6-ahol-street-art-locations/
+            title: "The Click: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+          - url: https://www.gtaboss.gg/gta-6/collectibles/ahol-street-art
+            title: "gtaboss: GTA 6 Ahol street art locations and map tracker"
+            accessed: 2026-12-06
+      - id: street-art-armchair-11
+        area: vice-beach
+        section: "Armchairs"
+        location: "Armchair 11: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Armchair 11, Ocean Beach: PowerPyx (number 5 on its armchair page), the VI Field Guide and allthings.how print the same in-game name; the district is Ocean Beach in all three. The Click (tier X, a PowerPyx-chain copy): "Ocean Beach: New Shores apartments rear parking, Indigo Street". gtaboss: its row id ahol-street-art-armchair-11 carries the in-game number, and that row is its pin "Ahol Armchair 3: 247, Ocean Beach" (Vice Beach, Vice-Dale County). gtaboss numbers its pins itself (that is the number after its type name), so only the row id ties a pin to a piece. No street or landmark agrees: The Click: New Shores apartments, Indigo Street; gtaboss: a 247 store in Ocean Beach. No shared name (a 247 sits at Indigo Street and Atlantic Avenue in the repo''s earlier Vice Beach rows, a circumstance, not a shared name, so not counted).. Owner ruling 2 (2026-12-06): a street or landmark goes in the line only where The Click and a tier-C map site agree, so the line takes the district and the object only. Area: Ocean Beach and Washington Beach have no area of their own, so the row takes Vice Beach, the finest existing area (owner ruling 4, 2026-12-06). Gate: Welcome to Vice City, which opens Vice City (the card sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. The piece is outdoors at street level and no source describes a break-in. Later-gated names in the sources for this row, never named in its line: Ocean Beach (a main mission title, number 60 of 91; Welcome to Vice City is number 34). No POI or mission named in the sources for this row is gated later than it. Line: a placeholder until phase 2 (Armchair 11: placeholder). (2026-12-06)'
+        sources:
+          - url: https://vifieldguide.com/collectibles/ahol-street-art/
+            title: "VI Field Guide: Ahol street art"
+            accessed: 2026-12-06
+          - url: https://www.powerpyx.com/gta-6-all-ahol-armchairs-scan-locations/
+            title: "PowerPyx: all Ahol armchair scan locations"
+            accessed: 2026-12-06
+          - url: https://allthings.how/gta-6-ahol-street-art-locations/
+            title: "allthings.how: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+          - url: https://www.theclick.gg/gta-6-ahol-street-art-locations/
+            title: "The Click: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+          - url: https://www.gtaboss.gg/gta-6/collectibles/ahol-street-art
+            title: "gtaboss: GTA 6 Ahol street art locations and map tracker"
+            accessed: 2026-12-06
+      - id: street-art-armchair-205
+        area: vice-beach
+        section: "Armchairs"
+        location: "Armchair 205: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Armchair 205, Ocean Beach: PowerPyx (number 7 on its armchair page), the VI Field Guide and allthings.how print the same in-game name; the district is Ocean Beach in all three. The Click (tier X, a PowerPyx-chain copy): "Ocean Beach: Maritime Court apartments, Harborside Avenue cul-de-sac". allthings.how also gives a free-text description: Armchair 205 sits in a back alley on the west side of Ocean Beach, behind the waterfront hotels and a short walk north of the big park. On the map it’s across the water from Casanova Island. Look for an orange-brown armchair sprayed with teal and blue paint against the alley wall, between blue wheelie bins and a green dumpster with "NO PARKING" painted on it. gtaboss: its row id ahol-street-art-armchair-205 carries the in-game number, and that row is its pin "Ahol Armchair 4: Homeslice, Ocean Beach (North)" (Vice Beach, Vice-Dale County). gtaboss numbers its pins itself (that is the number after its type name), so only the row id ties a pin to a piece. No street or landmark agrees: The Click: Maritime Court apartments, Harborside Avenue cul-de-sac; allthings.how: a back alley on the west side of the district behind the waterfront hotels; gtaboss: Homeslice (north). No shared business, landmark or street name.. Owner ruling 2 (2026-12-06): a street or landmark goes in the line only where The Click and a tier-C map site agree, so the line takes the district and the object only. Area: Ocean Beach and Washington Beach have no area of their own, so the row takes Vice Beach, the finest existing area (owner ruling 4, 2026-12-06). Gate: Welcome to Vice City, which opens Vice City (the card sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. The piece is outdoors at street level and no source describes a break-in. Later-gated names in the sources for this row, never named in its line: Ocean Beach (a main mission title, number 60 of 91; Welcome to Vice City is number 34). No POI or mission named in the sources for this row is gated later than it. Line: a placeholder until phase 2 (Armchair 205: placeholder). (2026-12-06)'
+        sources:
+          - url: https://vifieldguide.com/collectibles/ahol-street-art/
+            title: "VI Field Guide: Ahol street art"
+            accessed: 2026-12-06
+          - url: https://www.powerpyx.com/gta-6-all-ahol-armchairs-scan-locations/
+            title: "PowerPyx: all Ahol armchair scan locations"
+            accessed: 2026-12-06
+          - url: https://allthings.how/gta-6-ahol-street-art-locations/
+            title: "allthings.how: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+          - url: https://www.theclick.gg/gta-6-ahol-street-art-locations/
+            title: "The Click: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+          - url: https://www.gtaboss.gg/gta-6/collectibles/ahol-street-art
+            title: "gtaboss: GTA 6 Ahol street art locations and map tracker"
+            accessed: 2026-12-06
+      - id: street-art-armchair-251
+        area: vice-beach
+        section: "Armchairs"
+        location: "Armchair 251: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Armchair 251, Ocean Beach: PowerPyx (number 6 on its armchair page), the VI Field Guide and allthings.how print the same in-game name; the district is Ocean Beach in all three. The Click (tier X, a PowerPyx-chain copy): "Ocean Beach: Blue Hamlet alley, D Street". gtaboss: no pin could be tied to this piece (no row id carries its number, and no unnumbered pin shares a name with The Click''s entry). No street or landmark agrees: no gtaboss or allthings.how entry shares a business, landmark or street name with The Click''s entry for this piece. Owner ruling 2 (2026-12-06): a street or landmark goes in the line only where The Click and a tier-C map site agree, so the line takes the district and the object only. Area: Ocean Beach and Washington Beach have no area of their own, so the row takes Vice Beach, the finest existing area (owner ruling 4, 2026-12-06). Gate: Welcome to Vice City, which opens Vice City (the card sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. The piece is outdoors at street level and no source describes a break-in. Later-gated names in the sources for this row, never named in its line: Ocean Beach (a main mission title, number 60 of 91; Welcome to Vice City is number 34). No POI or mission named in the sources for this row is gated later than it. Line: a placeholder until phase 2 (Armchair 251: placeholder). (2026-12-06)'
+        sources:
+          - url: https://vifieldguide.com/collectibles/ahol-street-art/
+            title: "VI Field Guide: Ahol street art"
+            accessed: 2026-12-06
+          - url: https://www.powerpyx.com/gta-6-all-ahol-armchairs-scan-locations/
+            title: "PowerPyx: all Ahol armchair scan locations"
+            accessed: 2026-12-06
+          - url: https://allthings.how/gta-6-ahol-street-art-locations/
+            title: "allthings.how: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+          - url: https://www.theclick.gg/gta-6-ahol-street-art-locations/
+            title: "The Click: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+      - id: street-art-tv-121
+        area: vice-beach
+        section: "TVs"
+        location: "TV 121: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'TV 121, Washington Beach: PowerPyx (number 8 on its TV page), the VI Field Guide and allthings.how print the same in-game name; the district is Washington Beach in all three. The Click (tier X, a PowerPyx-chain copy): "Washington Island: Caliber Watches & Jewelry rear maintenance area, Oleander Boulevard". gtaboss: no pin could be tied to this piece (no row id carries its number, and no unnumbered pin shares a name with The Click''s entry). No street or landmark agrees: no gtaboss or allthings.how entry shares a business, landmark or street name with The Click''s entry for this piece. Owner ruling 2 (2026-12-06): a street or landmark goes in the line only where The Click and a tier-C map site agree, so the line takes the district and the object only. CONFLICT: district name: Washington Beach (VIFG, PowerPyx, allthings.how) against Washington Island (The Click); both are in Vice Beach. The row follows: Washington Beach (tier A); area Vice Beach either way. Area: Ocean Beach and Washington Beach have no area of their own, so the row takes Vice Beach, the finest existing area (owner ruling 4, 2026-12-06). Gate: Welcome to Vice City, which opens Vice City (the card sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. The piece is outdoors at street level and no source describes a break-in. No POI or mission named in the sources for this row is gated later than it. Line: a placeholder until phase 2 (TV 121: placeholder). (2026-12-06)'
+        sources:
+          - url: https://vifieldguide.com/collectibles/ahol-street-art/
+            title: "VI Field Guide: Ahol street art"
+            accessed: 2026-12-06
+          - url: https://www.powerpyx.com/gta-6-all-ahol-tv-scan-locations/
+            title: "PowerPyx: all Ahol TV scan locations"
+            accessed: 2026-12-06
+          - url: https://allthings.how/gta-6-ahol-street-art-locations/
+            title: "allthings.how: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+          - url: https://www.theclick.gg/gta-6-ahol-street-art-locations/
+            title: "The Click: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+      - id: street-art-tv-170
+        area: vice-beach
+        section: "TVs"
+        location: "TV 170: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'TV 170, Washington Beach: PowerPyx (number 5 on its TV page), the VI Field Guide and allthings.how print the same in-game name; the district is Washington Beach in all three. Timing: VIFG (This one may not be there early in the story) and PowerPyx (This TV may not appear earlier in the game) both say the TV may be absent early on; neither names a mission or a time. The row keeps the set''s gate, Welcome to Vice City, and the line needs no timing word. The Click (tier X, a PowerPyx-chain copy): "Ocean Beach: Ring of Fire Chili House alley, Portside Lane". gtaboss: its row id ahol-street-art-tv-170 carries the in-game number, and that row is its pin "Ahol TV 97: Beach Rose Apartments Poolside Bar (South)" (Vice Beach, Vice-Dale County). gtaboss numbers its pins itself (that is the number after its type name), so only the row id ties a pin to a piece. No street or landmark agrees: The Click: the alley by Ring of Fire Chili House on Portside Lane; gtaboss: the Beach Rose Apartments poolside bar (the same pin place as Tires 188, whose Click entry is also on Portside Lane). No shared name for this piece.. Owner ruling 2 (2026-12-06): a street or landmark goes in the line only where The Click and a tier-C map site agree, so the line takes the district and the object only. CONFLICT: district: Washington Beach (VIFG, PowerPyx, allthings.how) against Ocean Beach (The Click); both are in Vice Beach. The row follows: Washington Beach (tier A); area Vice Beach either way. Area: Ocean Beach and Washington Beach have no area of their own, so the row takes Vice Beach, the finest existing area (owner ruling 4, 2026-12-06). Gate: Welcome to Vice City, which opens Vice City (the card sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. The piece is outdoors at street level and no source describes a break-in. Later-gated names in the sources for this row, never named in its line: Ocean Beach (a main mission title, number 60 of 91; Welcome to Vice City is number 34). No POI or mission named in the sources for this row is gated later than it. Line: a placeholder until phase 2 (TV 170: placeholder). (2026-12-06)'
+        sources:
+          - url: https://vifieldguide.com/collectibles/ahol-street-art/
+            title: "VI Field Guide: Ahol street art"
+            accessed: 2026-12-06
+          - url: https://www.powerpyx.com/gta-6-all-ahol-tv-scan-locations/
+            title: "PowerPyx: all Ahol TV scan locations"
+            accessed: 2026-12-06
+          - url: https://allthings.how/gta-6-ahol-street-art-locations/
+            title: "allthings.how: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+          - url: https://www.theclick.gg/gta-6-ahol-street-art-locations/
+            title: "The Click: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+          - url: https://www.gtaboss.gg/gta-6/collectibles/ahol-street-art
+            title: "gtaboss: GTA 6 Ahol street art locations and map tracker"
+            accessed: 2026-12-06
+      - id: street-art-tv-240
+        area: vice-beach
+        section: "TVs"
+        location: "TV 240: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'TV 240, Ocean Beach: PowerPyx (number 7 on its TV page), the VI Field Guide and allthings.how print the same in-game name; the district is Ocean Beach in all three. The Click (tier X, a PowerPyx-chain copy): "Ocean Beach: Prestige Firearms / Leonida National Bank, Barlow Street". gtaboss: no pin could be tied to this piece (no row id carries its number, and no unnumbered pin shares a name with The Click''s entry). Candidate not matched: Ahol Street Art (1) 1: Prestige Firearms, Vice Beach (the pin''s type is not shown, so it is not matched). No street or landmark agrees: The Click: Prestige Firearms / Leonida National Bank on Barlow Street. gtaboss has one pin at Prestige Firearms (Vice Beach) whose type is not shown, so the spec''s type rule cannot match it; recorded as a candidate only. Prestige Firearms is a POI gated Welcome to Vice City, the row''s own gate.. Owner ruling 2 (2026-12-06): a street or landmark goes in the line only where The Click and a tier-C map site agree, so the line takes the district and the object only. Area: Ocean Beach and Washington Beach have no area of their own, so the row takes Vice Beach, the finest existing area (owner ruling 4, 2026-12-06). Gate: Welcome to Vice City, which opens Vice City (the card sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. The piece is outdoors at street level and no source describes a break-in. Later-gated names in the sources for this row, never named in its line: Ocean Beach (a main mission title, number 60 of 91; Welcome to Vice City is number 34). Prestige Firearms: a POI gated Welcome to Vice City, the row''s own gate, so no later gate applies. Line: a placeholder until phase 2 (TV 240: placeholder). (2026-12-06)'
+        sources:
+          - url: https://vifieldguide.com/collectibles/ahol-street-art/
+            title: "VI Field Guide: Ahol street art"
+            accessed: 2026-12-06
+          - url: https://www.powerpyx.com/gta-6-all-ahol-tv-scan-locations/
+            title: "PowerPyx: all Ahol TV scan locations"
+            accessed: 2026-12-06
+          - url: https://allthings.how/gta-6-ahol-street-art-locations/
+            title: "allthings.how: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+          - url: https://www.theclick.gg/gta-6-ahol-street-art-locations/
+            title: "The Click: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+          - url: https://www.gtaboss.gg/gta-6/collectibles/ahol-street-art
+            title: "gtaboss: GTA 6 Ahol street art locations and map tracker"
+            accessed: 2026-12-06
+      - id: street-art-tv-458
+        area: vice-beach
+        section: "TVs"
+        location: "TV 458: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'TV 458, Ocean Beach: PowerPyx (number 6 on its TV page), the VI Field Guide and allthings.how print the same in-game name; the district is Ocean Beach in all three. The Click (tier X, a PowerPyx-chain copy): "Ocean Beach: Hobbs Milford alley, Thompson Court". gtaboss: its row id ahol-street-art-tv-458 carries the in-game number, and that row is its pin "Ahol TV 101: Yuma Taco" (Vice Beach, Vice-Dale County). gtaboss numbers its pins itself (that is the number after its type name), so only the row id ties a pin to a piece. No street or landmark agrees: no gtaboss or allthings.how entry shares a business, landmark or street name with The Click''s entry for this piece. Owner ruling 2 (2026-12-06): a street or landmark goes in the line only where The Click and a tier-C map site agree, so the line takes the district and the object only. Area: Ocean Beach and Washington Beach have no area of their own, so the row takes Vice Beach, the finest existing area (owner ruling 4, 2026-12-06). Gate: Welcome to Vice City, which opens Vice City (the card sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. The piece is outdoors at street level and no source describes a break-in. Later-gated names in the sources for this row, never named in its line: Ocean Beach (a main mission title, number 60 of 91; Welcome to Vice City is number 34). No POI or mission named in the sources for this row is gated later than it. Line: a placeholder until phase 2 (TV 458: placeholder). (2026-12-06)'
+        sources:
+          - url: https://vifieldguide.com/collectibles/ahol-street-art/
+            title: "VI Field Guide: Ahol street art"
+            accessed: 2026-12-06
+          - url: https://www.powerpyx.com/gta-6-all-ahol-tv-scan-locations/
+            title: "PowerPyx: all Ahol TV scan locations"
+            accessed: 2026-12-06
+          - url: https://allthings.how/gta-6-ahol-street-art-locations/
+            title: "allthings.how: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+          - url: https://www.theclick.gg/gta-6-ahol-street-art-locations/
+            title: "The Click: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+          - url: https://www.gtaboss.gg/gta-6/collectibles/ahol-street-art
+            title: "gtaboss: GTA 6 Ahol street art locations and map tracker"
+            accessed: 2026-12-06
+      - id: street-art-container-23
+        area: vice-beach
+        section: "Containers"
+        location: "Container 23: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Container 23, Ocean Beach: PowerPyx (number 9 on its container page), the VI Field Guide and allthings.how print the same in-game name; the district is Ocean Beach in all three. The Click (tier X, a PowerPyx-chain copy): "Ocean Beach: Positano Towers hedge wall, Shore Drive". gtaboss: its row id ahol-street-art-container-23 carries the in-game number, and that row is its pin "Ahol Container 37: Janus Bar" (Vice Beach, Vice-Dale County). gtaboss numbers its pins itself (that is the number after its type name), so only the row id ties a pin to a piece. No street or landmark agrees: no gtaboss or allthings.how entry shares a business, landmark or street name with The Click''s entry for this piece. Owner ruling 2 (2026-12-06): a street or landmark goes in the line only where The Click and a tier-C map site agree, so the line takes the district and the object only. Area: Ocean Beach and Washington Beach have no area of their own, so the row takes Vice Beach, the finest existing area (owner ruling 4, 2026-12-06). Gate: Welcome to Vice City, which opens Vice City (the card sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. The piece is outdoors at street level and no source describes a break-in. Later-gated names in the sources for this row, never named in its line: Ocean Beach (a main mission title, number 60 of 91; Welcome to Vice City is number 34). No POI or mission named in the sources for this row is gated later than it. Line: a placeholder until phase 2 (Container 23: placeholder). (2026-12-06)'
+        sources:
+          - url: https://vifieldguide.com/collectibles/ahol-street-art/
+            title: "VI Field Guide: Ahol street art"
+            accessed: 2026-12-06
+          - url: https://www.powerpyx.com/gta-6-all-ahol-container-scan-locations/
+            title: "PowerPyx: all Ahol container scan locations"
+            accessed: 2026-12-06
+          - url: https://allthings.how/gta-6-ahol-street-art-locations/
+            title: "allthings.how: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+          - url: https://www.theclick.gg/gta-6-ahol-street-art-locations/
+            title: "The Click: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+          - url: https://www.gtaboss.gg/gta-6/collectibles/ahol-street-art
+            title: "gtaboss: GTA 6 Ahol street art locations and map tracker"
+            accessed: 2026-12-06
+      - id: street-art-container-211
+        area: vice-beach
+        section: "Containers"
+        location: "Container 211: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Container 211, Washington Beach: PowerPyx (number 14 on its container page), the VI Field Guide and allthings.how print the same in-game name; the district is Washington Beach in all three. The Click (tier X, a PowerPyx-chain copy): "Washington Beach: Basix rear walkway by SW 4th Street bridge". gtaboss: its row id ahol-street-art-can-211 carries the in-game number, and that row is its pin "Ahol Can 19: Hotel Sapphire Poolside Bar" (Vice Beach, Vice-Dale County); gtaboss files this piece under a type the game does not have (Ahol Can); its row id still carries the in-game number 211. gtaboss numbers its pins itself (that is the number after its type name), so only the row id ties a pin to a piece. No street or landmark agrees: no gtaboss or allthings.how entry shares a business, landmark or street name with The Click''s entry for this piece. Owner ruling 2 (2026-12-06): a street or landmark goes in the line only where The Click and a tier-C map site agree, so the line takes the district and the object only. Area: Ocean Beach and Washington Beach have no area of their own, so the row takes Vice Beach, the finest existing area (owner ruling 4, 2026-12-06). Gate: Welcome to Vice City, which opens Vice City (the card sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. The piece is outdoors at street level and no source describes a break-in. No POI or mission named in the sources for this row is gated later than it. Line: a placeholder until phase 2 (Container 211: placeholder). (2026-12-06)'
+        sources:
+          - url: https://vifieldguide.com/collectibles/ahol-street-art/
+            title: "VI Field Guide: Ahol street art"
+            accessed: 2026-12-06
+          - url: https://www.powerpyx.com/gta-6-all-ahol-container-scan-locations/
+            title: "PowerPyx: all Ahol container scan locations"
+            accessed: 2026-12-06
+          - url: https://allthings.how/gta-6-ahol-street-art-locations/
+            title: "allthings.how: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+          - url: https://www.theclick.gg/gta-6-ahol-street-art-locations/
+            title: "The Click: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+          - url: https://www.gtaboss.gg/gta-6/collectibles/ahol-street-art
+            title: "gtaboss: GTA 6 Ahol street art locations and map tracker"
+            accessed: 2026-12-06
+      - id: street-art-container-241
+        area: vice-beach
+        section: "Containers"
+        location: "Container 241: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Container 241, Washington Beach: PowerPyx (number 15 on its container page), the VI Field Guide and allthings.how print the same in-game name; the district is Washington Beach in all three. The Click (tier X, a PowerPyx-chain copy): "Washington Island: Perfect Arch / Leonida National Bank alley, Oleander Boulevard; ladder". gtaboss: its row id ahol-street-art-container-241 carries the in-game number, and that row is its pin "Ahol Container 39: Pay ''n'' Spray, Washington Beach" (Vice Beach, Vice-Dale County). gtaboss numbers its pins itself (that is the number after its type name), so only the row id ties a pin to a piece. No street or landmark agrees: no gtaboss or allthings.how entry shares a business, landmark or street name with The Click''s entry for this piece. Owner ruling 2 (2026-12-06): a street or landmark goes in the line only where The Click and a tier-C map site agree, so the line takes the district and the object only. CONFLICT: district name: Washington Beach (VIFG, PowerPyx, allthings.how; gtaboss''s pin is also at a Washington Beach Pay ''n'' Spray) against Washington Island (The Click); both are in Vice Beach. The row follows: Washington Beach (tier A); area Vice Beach either way. Area: Ocean Beach and Washington Beach have no area of their own, so the row takes Vice Beach, the finest existing area (owner ruling 4, 2026-12-06). Gate: Welcome to Vice City, which opens Vice City (the card sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. The piece is outdoors at street level and no source describes a break-in. Pay ''n'' Spray: a POI gated Welcome to Vice City, the row''s own gate, so no later gate applies. Line: a placeholder until phase 2 (Container 241: placeholder). (2026-12-06)'
+        sources:
+          - url: https://vifieldguide.com/collectibles/ahol-street-art/
+            title: "VI Field Guide: Ahol street art"
+            accessed: 2026-12-06
+          - url: https://www.powerpyx.com/gta-6-all-ahol-container-scan-locations/
+            title: "PowerPyx: all Ahol container scan locations"
+            accessed: 2026-12-06
+          - url: https://allthings.how/gta-6-ahol-street-art-locations/
+            title: "allthings.how: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+          - url: https://www.theclick.gg/gta-6-ahol-street-art-locations/
+            title: "The Click: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+          - url: https://www.gtaboss.gg/gta-6/collectibles/ahol-street-art
+            title: "gtaboss: GTA 6 Ahol street art locations and map tracker"
+            accessed: 2026-12-06
+      - id: street-art-container-259
+        area: vice-beach
+        section: "Containers"
+        location: "Container 259: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Container 259, Ocean Beach: PowerPyx (number 11 on its container page), the VI Field Guide and allthings.how print the same in-game name; the district is Ocean Beach in all three. The Click (tier X, a PowerPyx-chain copy): "Ocean Beach: Palm Leaf Cafe rear garage, Grape / Fig Street alley". gtaboss: no pin could be tied to this piece (no row id carries its number, and no unnumbered pin shares a name with The Click''s entry). No street or landmark agrees: no gtaboss or allthings.how entry shares a business, landmark or street name with The Click''s entry for this piece. Owner ruling 2 (2026-12-06): a street or landmark goes in the line only where The Click and a tier-C map site agree, so the line takes the district and the object only. Area: Ocean Beach and Washington Beach have no area of their own, so the row takes Vice Beach, the finest existing area (owner ruling 4, 2026-12-06). Gate: Welcome to Vice City, which opens Vice City (the card sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. The piece is outdoors at street level and no source describes a break-in. Later-gated names in the sources for this row, never named in its line: Ocean Beach (a main mission title, number 60 of 91; Welcome to Vice City is number 34). No POI or mission named in the sources for this row is gated later than it. Line: a placeholder until phase 2 (Container 259: placeholder). (2026-12-06)'
+        sources:
+          - url: https://vifieldguide.com/collectibles/ahol-street-art/
+            title: "VI Field Guide: Ahol street art"
+            accessed: 2026-12-06
+          - url: https://www.powerpyx.com/gta-6-all-ahol-container-scan-locations/
+            title: "PowerPyx: all Ahol container scan locations"
+            accessed: 2026-12-06
+          - url: https://allthings.how/gta-6-ahol-street-art-locations/
+            title: "allthings.how: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+          - url: https://www.theclick.gg/gta-6-ahol-street-art-locations/
+            title: "The Click: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+      - id: street-art-container-290
+        area: vice-beach
+        section: "Containers"
+        location: "Container 290: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Container 290, Ocean Beach: PowerPyx (number 10 on its container page), the VI Field Guide and allthings.how print the same in-game name; the district is Ocean Beach in all three. The Click (tier X, a PowerPyx-chain copy): "Ocean Beach: Vice-Dale Health Clinic car park wall, Indigo Street". gtaboss: its row id ahol-street-art-container-290 carries the in-game number, and that row is its pin "Ahol Container 40: 247, Ocean Beach" (Vice Beach, Vice-Dale County). gtaboss numbers its pins itself (that is the number after its type name), so only the row id ties a pin to a piece. No street or landmark agrees: The Click: Vice-Dale Health Clinic car park wall on Indigo Street; gtaboss: a 247 store in Ocean Beach. No shared name (a 247 sits at Indigo Street and Atlantic Avenue in the repo''s earlier Vice Beach rows, a circumstance, not a shared name, so not counted).. Owner ruling 2 (2026-12-06): a street or landmark goes in the line only where The Click and a tier-C map site agree, so the line takes the district and the object only. Area: Ocean Beach and Washington Beach have no area of their own, so the row takes Vice Beach, the finest existing area (owner ruling 4, 2026-12-06). Gate: Welcome to Vice City, which opens Vice City (the card sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. The piece is outdoors at street level and no source describes a break-in. Later-gated names in the sources for this row, never named in its line: Ocean Beach (a main mission title, number 60 of 91; Welcome to Vice City is number 34). No POI or mission named in the sources for this row is gated later than it. Line: a placeholder until phase 2 (Container 290: placeholder). (2026-12-06)'
+        sources:
+          - url: https://vifieldguide.com/collectibles/ahol-street-art/
+            title: "VI Field Guide: Ahol street art"
+            accessed: 2026-12-06
+          - url: https://www.powerpyx.com/gta-6-all-ahol-container-scan-locations/
+            title: "PowerPyx: all Ahol container scan locations"
+            accessed: 2026-12-06
+          - url: https://allthings.how/gta-6-ahol-street-art-locations/
+            title: "allthings.how: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+          - url: https://www.theclick.gg/gta-6-ahol-street-art-locations/
+            title: "The Click: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+          - url: https://www.gtaboss.gg/gta-6/collectibles/ahol-street-art
+            title: "gtaboss: GTA 6 Ahol street art locations and map tracker"
+            accessed: 2026-12-06
+      - id: street-art-container-313
+        area: vice-beach
+        section: "Containers"
+        location: "Container 313: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Container 313, Ocean Beach: PowerPyx (number 12 on its container page), the VI Field Guide and allthings.how print the same in-game name; the district is Ocean Beach in all three. The Click (tier X, a PowerPyx-chain copy): "Ocean Beach: Celosa salon electrical box, Thompson Court", and in its text: Containers 54, 313 and 410 sit on electrical equipment. gtaboss: no pin could be tied to this piece (no row id carries its number, and no unnumbered pin shares a name with The Click''s entry). No street or landmark agrees: no gtaboss or allthings.how entry shares a business, landmark or street name with The Click''s entry for this piece. Owner ruling 2 (2026-12-06): a street or landmark goes in the line only where The Click and a tier-C map site agree, so the line takes the district and the object only. Area: Ocean Beach and Washington Beach have no area of their own, so the row takes Vice Beach, the finest existing area (owner ruling 4, 2026-12-06). Gate: Welcome to Vice City, which opens Vice City (the card sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. The piece is outdoors at street level and no source describes a break-in. Later-gated names in the sources for this row, never named in its line: Ocean Beach (a main mission title, number 60 of 91; Welcome to Vice City is number 34). No POI or mission named in the sources for this row is gated later than it. Line: a placeholder until phase 2 (Container 313: placeholder). (2026-12-06)'
+        sources:
+          - url: https://vifieldguide.com/collectibles/ahol-street-art/
+            title: "VI Field Guide: Ahol street art"
+            accessed: 2026-12-06
+          - url: https://www.powerpyx.com/gta-6-all-ahol-container-scan-locations/
+            title: "PowerPyx: all Ahol container scan locations"
+            accessed: 2026-12-06
+          - url: https://allthings.how/gta-6-ahol-street-art-locations/
+            title: "allthings.how: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+          - url: https://www.theclick.gg/gta-6-ahol-street-art-locations/
+            title: "The Click: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+      - id: street-art-container-474
+        area: vice-beach
+        section: "Containers"
+        location: "Container 474: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Container 474, Washington Beach: PowerPyx (number 13 on its container page), the VI Field Guide and allthings.how print the same in-game name; the district is Washington Beach in all three. The Click (tier X, a PowerPyx-chain copy): "Washington Beach: sand near blue skip, Barlow Street", and in its text: Container 474 is on the beach. gtaboss: its row id ahol-street-art-container-474 carries the in-game number, and that row is its pin "Ahol Container 46: Crystal Beach Club Outdoor Bar" (Vice Beach, Vice-Dale County). gtaboss numbers its pins itself (that is the number after its type name), so only the row id ties a pin to a piece. No street or landmark agrees: no gtaboss or allthings.how entry shares a business, landmark or street name with The Click''s entry for this piece. Owner ruling 2 (2026-12-06): a street or landmark goes in the line only where The Click and a tier-C map site agree, so the line takes the district and the object only. Area: Ocean Beach and Washington Beach have no area of their own, so the row takes Vice Beach, the finest existing area (owner ruling 4, 2026-12-06). Gate: Welcome to Vice City, which opens Vice City (the card sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. The piece is outdoors at street level and no source describes a break-in. No POI or mission named in the sources for this row is gated later than it. Line: a placeholder until phase 2 (Container 474: placeholder). (2026-12-06)'
+        sources:
+          - url: https://vifieldguide.com/collectibles/ahol-street-art/
+            title: "VI Field Guide: Ahol street art"
+            accessed: 2026-12-06
+          - url: https://www.powerpyx.com/gta-6-all-ahol-container-scan-locations/
+            title: "PowerPyx: all Ahol container scan locations"
+            accessed: 2026-12-06
+          - url: https://allthings.how/gta-6-ahol-street-art-locations/
+            title: "allthings.how: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+          - url: https://www.theclick.gg/gta-6-ahol-street-art-locations/
+            title: "The Click: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+          - url: https://www.gtaboss.gg/gta-6/collectibles/ahol-street-art
+            title: "gtaboss: GTA 6 Ahol street art locations and map tracker"
+            accessed: 2026-12-06
+      - id: street-art-cone-162
+        area: vice-beach
+        section: "Cones"
+        location: "Cone 162: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Cone 162, Ocean Beach: PowerPyx (number 13 on its cone page), the VI Field Guide and allthings.how print the same in-game name; the district is Ocean Beach in all three. The Click (tier X, a PowerPyx-chain copy): "Ocean Beach: Accum Tower rear door, Thompson Court". gtaboss: no pin could be tied to this piece (no row id carries its number, and no unnumbered pin shares a name with The Click''s entry). Candidate not matched: Ahol Cone 86: Venus Fitness, Vice Beach (row id safety-cone-060 carries no in-game number, and the pin shares no name with The Click''s entry, so it is not matched). No street or landmark agrees: no gtaboss or allthings.how entry shares a business, landmark or street name with The Click''s entry for this piece. Owner ruling 2 (2026-12-06): a street or landmark goes in the line only where The Click and a tier-C map site agree, so the line takes the district and the object only. Area: Ocean Beach and Washington Beach have no area of their own, so the row takes Vice Beach, the finest existing area (owner ruling 4, 2026-12-06). Gate: Welcome to Vice City, which opens Vice City (the card sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. The piece is outdoors at street level and no source describes a break-in. Later-gated names in the sources for this row, never named in its line: Ocean Beach (a main mission title, number 60 of 91; Welcome to Vice City is number 34). Venus Fitness: a POI gated Welcome to Vice City, the row''s own gate, so no later gate applies. Line: a placeholder until phase 2 (Cone 162: placeholder). (2026-12-06)'
+        sources:
+          - url: https://vifieldguide.com/collectibles/ahol-street-art/
+            title: "VI Field Guide: Ahol street art"
+            accessed: 2026-12-06
+          - url: https://www.powerpyx.com/gta-6-all-ahol-cone-scan-locations/
+            title: "PowerPyx: all Ahol cone scan locations"
+            accessed: 2026-12-06
+          - url: https://allthings.how/gta-6-ahol-street-art-locations/
+            title: "allthings.how: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+          - url: https://www.theclick.gg/gta-6-ahol-street-art-locations/
+            title: "The Click: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+          - url: https://www.gtaboss.gg/gta-6/collectibles/ahol-street-art
+            title: "gtaboss: GTA 6 Ahol street art locations and map tracker"
+            accessed: 2026-12-06
+      - id: street-art-cone-293
+        area: vice-city
+        section: "Cones"
+        location: "Cone 293: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Cone 293, Starfish Island: PowerPyx (number 2 on its cone page), the VI Field Guide and allthings.how print the same in-game name; VIFG lists it in its Vice City and Vice-Dale group with the note On Starfish Island; PowerPyx and allthings.how say Starfish Island. The Click (tier X, a PowerPyx-chain copy): "Tequesta: Ryder Construction, South Vice Avenue / Harbor Sound Drive". gtaboss: its row id ahol-street-art-cone-293 carries the in-game number, and that row is its pin "Ahol Cone 33: Tequesta East Bar" (Vice City, Vice-Dale County). gtaboss numbers its pins itself (that is the number after its type name), so only the row id ties a pin to a piece. No street or landmark agrees: no gtaboss or allthings.how entry shares a business, landmark or street name with The Click''s entry for this piece. Owner ruling 2 (2026-12-06): a street or landmark goes in the line only where The Click and a tier-C map site agree, so the line takes the district and the object only. CONFLICT: place: Starfish Island (VIFG''s note, PowerPyx, allthings.how) against Tequesta (The Click: Ryder Construction on South Vice Avenue / Harbor Sound Drive; gtaboss''s pin for the same row id is Tequesta East Bar, Vice City). The row follows: Starfish Island, the three tier-A guides; area Vice City (Starfish Island has no area, VIFG files the piece under Vice City and Vice-Dale). The lead may move the row to Tequesta in PR 2: The Click and gtaboss, two non-tier-A sources, both say Tequesta. Area: Starfish Island has no area of its own and VIFG files the piece under Vice City and Vice-Dale, so the row takes Vice City (owner ruling 4, 2026-12-06). Gate: Welcome to Vice City, which opens Vice City (the card sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. The piece is outdoors at street level and no source describes a break-in. No POI or mission named in the sources for this row is gated later than it. Line: a placeholder until phase 2 (Cone 293: placeholder). (2026-12-06)'
+        sources:
+          - url: https://vifieldguide.com/collectibles/ahol-street-art/
+            title: "VI Field Guide: Ahol street art"
+            accessed: 2026-12-06
+          - url: https://www.powerpyx.com/gta-6-all-ahol-cone-scan-locations/
+            title: "PowerPyx: all Ahol cone scan locations"
+            accessed: 2026-12-06
+          - url: https://allthings.how/gta-6-ahol-street-art-locations/
+            title: "allthings.how: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+          - url: https://www.theclick.gg/gta-6-ahol-street-art-locations/
+            title: "The Click: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+          - url: https://www.gtaboss.gg/gta-6/collectibles/ahol-street-art
+            title: "gtaboss: GTA 6 Ahol street art locations and map tracker"
+            accessed: 2026-12-06
+      - id: street-art-cone-344
+        area: vice-beach
+        section: "Cones"
+        location: "Cone 344: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Cone 344, Ocean Beach: PowerPyx (number 12 on its cone page), the VI Field Guide and allthings.how print the same in-game name; the district is Ocean Beach in all three. The Click (tier X, a PowerPyx-chain copy): "Ocean Beach: Climax Condominiums construction, Thompson Avenue". gtaboss: its row id ahol-street-art-cone-344 carries the in-game number, and that row is its pin "Ahol Cone 34: LTD Food Mart, Ocean Beach" (Vice Beach, Vice-Dale County). gtaboss numbers its pins itself (that is the number after its type name), so only the row id ties a pin to a piece. No street or landmark agrees: no gtaboss or allthings.how entry shares a business, landmark or street name with The Click''s entry for this piece. Owner ruling 2 (2026-12-06): a street or landmark goes in the line only where The Click and a tier-C map site agree, so the line takes the district and the object only. Area: Ocean Beach and Washington Beach have no area of their own, so the row takes Vice Beach, the finest existing area (owner ruling 4, 2026-12-06). Gate: Welcome to Vice City, which opens Vice City (the card sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. The piece is outdoors at street level and no source describes a break-in. Later-gated names in the sources for this row, never named in its line: Ocean Beach (a main mission title, number 60 of 91; Welcome to Vice City is number 34). No POI or mission named in the sources for this row is gated later than it. Line: a placeholder until phase 2 (Cone 344: placeholder). (2026-12-06)'
+        sources:
+          - url: https://vifieldguide.com/collectibles/ahol-street-art/
+            title: "VI Field Guide: Ahol street art"
+            accessed: 2026-12-06
+          - url: https://www.powerpyx.com/gta-6-all-ahol-cone-scan-locations/
+            title: "PowerPyx: all Ahol cone scan locations"
+            accessed: 2026-12-06
+          - url: https://allthings.how/gta-6-ahol-street-art-locations/
+            title: "allthings.how: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+          - url: https://www.theclick.gg/gta-6-ahol-street-art-locations/
+            title: "The Click: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+          - url: https://www.gtaboss.gg/gta-6/collectibles/ahol-street-art
+            title: "gtaboss: GTA 6 Ahol street art locations and map tracker"
+            accessed: 2026-12-06
+      - id: street-art-cone-395
+        area: vice-dale-county
+        section: "Cones"
+        location: "Cone 395: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Cone 395, Southside: PowerPyx (number 1 on its cone page), the VI Field Guide and allthings.how print the same in-game name; the district is Southside in all three. The Click (tier X, a PowerPyx-chain copy): "Southside: fenced construction site, SW 10th Avenue / SW 11th Street". gtaboss: no pin could be tied to this piece (no row id carries its number, and no unnumbered pin shares a name with The Click''s entry). No street or landmark agrees: no gtaboss or allthings.how entry shares a business, landmark or street name with The Click''s entry for this piece. Owner ruling 2 (2026-12-06): a street or landmark goes in the line only where The Click and a tier-C map site agree, so the line takes the district and the object only. Area: Southside and Balsero have no area of their own, so the row takes Vice-Dale County, the finest existing area (owner ruling 4, 2026-12-06). Gate: Welcome to Vice City, which opens Vice City (the card sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. The piece is outdoors at street level and no source describes a break-in. No POI or mission named in the sources for this row is gated later than it. Line: a placeholder until phase 2 (Cone 395: placeholder). (2026-12-06)'
+        sources:
+          - url: https://vifieldguide.com/collectibles/ahol-street-art/
+            title: "VI Field Guide: Ahol street art"
+            accessed: 2026-12-06
+          - url: https://www.powerpyx.com/gta-6-all-ahol-cone-scan-locations/
+            title: "PowerPyx: all Ahol cone scan locations"
+            accessed: 2026-12-06
+          - url: https://allthings.how/gta-6-ahol-street-art-locations/
+            title: "allthings.how: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+          - url: https://www.theclick.gg/gta-6-ahol-street-art-locations/
+            title: "The Click: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+      - id: street-art-buckets-195
+        area: vice-beach
+        section: "Buckets"
+        location: "Buckets 195: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Buckets 195, Ocean Beach: PowerPyx (number 7 on its bucket page), the VI Field Guide and allthings.how print the same in-game name; the district is Ocean Beach in all three. The Click (tier X, a PowerPyx-chain copy): "Ocean Beach: Palus Developments construction opening, Jasmina Boulevard". gtaboss: its row id ahol-street-art-buckets-195 carries the in-game number, and that row is its pin "Ahol Buckets 14: Lombank, Ocean Beach (South)" (Vice Beach, Vice-Dale County). gtaboss numbers its pins itself (that is the number after its type name), so only the row id ties a pin to a piece. No street or landmark agrees: no gtaboss or allthings.how entry shares a business, landmark or street name with The Click''s entry for this piece. Owner ruling 2 (2026-12-06): a street or landmark goes in the line only where The Click and a tier-C map site agree, so the line takes the district and the object only. Area: Ocean Beach and Washington Beach have no area of their own, so the row takes Vice Beach, the finest existing area (owner ruling 4, 2026-12-06). Gate: Welcome to Vice City, which opens Vice City (the card sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. The piece is outdoors at street level and no source describes a break-in. Later-gated names in the sources for this row, never named in its line: Ocean Beach (a main mission title, number 60 of 91; Welcome to Vice City is number 34). No POI or mission named in the sources for this row is gated later than it. Line: a placeholder until phase 2 (Buckets 195: placeholder). (2026-12-06)'
+        sources:
+          - url: https://vifieldguide.com/collectibles/ahol-street-art/
+            title: "VI Field Guide: Ahol street art"
+            accessed: 2026-12-06
+          - url: https://www.powerpyx.com/gta-6-all-ahol-bucket-scan-locations/
+            title: "PowerPyx: all Ahol bucket scan locations"
+            accessed: 2026-12-06
+          - url: https://allthings.how/gta-6-ahol-street-art-locations/
+            title: "allthings.how: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+          - url: https://www.theclick.gg/gta-6-ahol-street-art-locations/
+            title: "The Click: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+          - url: https://www.gtaboss.gg/gta-6/collectibles/ahol-street-art
+            title: "gtaboss: GTA 6 Ahol street art locations and map tracker"
+            accessed: 2026-12-06
+      - id: street-art-buckets-271
+        area: vice-beach
+        section: "Buckets"
+        location: "Buckets 271: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Buckets 271, Ocean Beach: PowerPyx (number 8 on its bucket page), the VI Field Guide and allthings.how print the same in-game name; the district is Ocean Beach in all three. The Click (tier X, a PowerPyx-chain copy): "Ocean Beach: apartment electrical panel, Huevo Street". gtaboss: no pin could be tied to this piece (no row id carries its number, and no unnumbered pin shares a name with The Click''s entry). No street or landmark agrees: no gtaboss or allthings.how entry shares a business, landmark or street name with The Click''s entry for this piece. Owner ruling 2 (2026-12-06): a street or landmark goes in the line only where The Click and a tier-C map site agree, so the line takes the district and the object only. Area: Ocean Beach and Washington Beach have no area of their own, so the row takes Vice Beach, the finest existing area (owner ruling 4, 2026-12-06). Gate: Welcome to Vice City, which opens Vice City (the card sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. The piece is outdoors at street level and no source describes a break-in. Later-gated names in the sources for this row, never named in its line: Ocean Beach (a main mission title, number 60 of 91; Welcome to Vice City is number 34). No POI or mission named in the sources for this row is gated later than it. Line: a placeholder until phase 2 (Buckets 271: placeholder). (2026-12-06)'
+        sources:
+          - url: https://vifieldguide.com/collectibles/ahol-street-art/
+            title: "VI Field Guide: Ahol street art"
+            accessed: 2026-12-06
+          - url: https://www.powerpyx.com/gta-6-all-ahol-bucket-scan-locations/
+            title: "PowerPyx: all Ahol bucket scan locations"
+            accessed: 2026-12-06
+          - url: https://allthings.how/gta-6-ahol-street-art-locations/
+            title: "allthings.how: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+          - url: https://www.theclick.gg/gta-6-ahol-street-art-locations/
+            title: "The Click: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+      - id: street-art-buckets-274
+        area: vice-beach
+        section: "Buckets"
+        location: "Buckets 274: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: 'Buckets 274, Ocean Beach: PowerPyx (number 10 on its bucket page), the VI Field Guide and allthings.how print the same in-game name; the district is Ocean Beach in all three. The Click (tier X, a PowerPyx-chain copy): "Ocean Beach: Mart Nouveau rear stair landing, Atlantic Court". gtaboss: its row id ahol-street-art-buckets-059 carries no in-game number, and that row is its pin "Ahol Buckets 11: Atlantic Court Garage" (Vice Beach, Vice-Dale County). gtaboss numbers its pins itself (that is the number after its type name), so only the row id ties a pin to a piece. Street detail: The Click and gtaboss agree on Atlantic Court. Method: gtaboss''s row id (ahol-street-art-buckets-059) carries no in-game number, so the pin is matched by type (Buckets), district (Vice Beach) and a shared street name (Atlantic Court), and by elimination: the other three Vice Beach bucket pins carry the numbers 195, 310 and 437, leaving 271 and 274, and only 274 shares a name with the pin. Only The Click gives Mart Nouveau and the rear stair landing; gtaboss labels a garage on the street, The Click a building on it, so the match is on the street name only, which is not agreed and stays out of the line. Borderline match, flagged for the lead. Basis best-guess, as the underwater landmark ruling (ADR 0023 amendment): street or landmark detail rests on The Click (tier X) and gtaboss (tier C) agreeing; the name and district rest on PowerPyx and the VI Field Guide. Area: Ocean Beach and Washington Beach have no area of their own, so the row takes Vice Beach, the finest existing area (owner ruling 4, 2026-12-06). Gate: Welcome to Vice City, which opens Vice City (the card sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. The piece is outdoors at street level and no source describes a break-in. Later-gated names in the sources for this row, never named in its line: Ocean Beach (a main mission title, number 60 of 91; Welcome to Vice City is number 34). No POI or mission named in the sources for this row is gated later than it. Line: a placeholder until phase 2 (Buckets 274: placeholder). (2026-12-06)'
+        sources:
+          - url: https://vifieldguide.com/collectibles/ahol-street-art/
+            title: "VI Field Guide: Ahol street art"
+            accessed: 2026-12-06
+          - url: https://www.powerpyx.com/gta-6-all-ahol-bucket-scan-locations/
+            title: "PowerPyx: all Ahol bucket scan locations"
+            accessed: 2026-12-06
+          - url: https://allthings.how/gta-6-ahol-street-art-locations/
+            title: "allthings.how: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+          - url: https://www.theclick.gg/gta-6-ahol-street-art-locations/
+            title: "The Click: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+          - url: https://www.gtaboss.gg/gta-6/collectibles/ahol-street-art
+            title: "gtaboss: GTA 6 Ahol street art locations and map tracker"
+            accessed: 2026-12-06
+      - id: street-art-buckets-310
+        area: vice-beach
+        section: "Buckets"
+        location: "Buckets 310: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Buckets 310, Ocean Beach: PowerPyx (number 9 on its bucket page), the VI Field Guide and allthings.how print the same in-game name; the district is Ocean Beach in all three. The Click (tier X, a PowerPyx-chain copy): "Ocean Beach: Ava Addair Gallery rear stairs, Grape Street". gtaboss: its row id ahol-street-art-buckets-310 carries the in-game number, and that row is its pin "Ahol Buckets 16: Gabriel Wexler" (Vice Beach, Vice-Dale County). gtaboss numbers its pins itself (that is the number after its type name), so only the row id ties a pin to a piece. No street or landmark agrees: no gtaboss or allthings.how entry shares a business, landmark or street name with The Click''s entry for this piece. Owner ruling 2 (2026-12-06): a street or landmark goes in the line only where The Click and a tier-C map site agree, so the line takes the district and the object only. Area: Ocean Beach and Washington Beach have no area of their own, so the row takes Vice Beach, the finest existing area (owner ruling 4, 2026-12-06). Gate: Welcome to Vice City, which opens Vice City (the card sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. The piece is outdoors at street level and no source describes a break-in. Later-gated names in the sources for this row, never named in its line: Ocean Beach (a main mission title, number 60 of 91; Welcome to Vice City is number 34). No POI or mission named in the sources for this row is gated later than it. Line: a placeholder until phase 2 (Buckets 310: placeholder). (2026-12-06)'
+        sources:
+          - url: https://vifieldguide.com/collectibles/ahol-street-art/
+            title: "VI Field Guide: Ahol street art"
+            accessed: 2026-12-06
+          - url: https://www.powerpyx.com/gta-6-all-ahol-bucket-scan-locations/
+            title: "PowerPyx: all Ahol bucket scan locations"
+            accessed: 2026-12-06
+          - url: https://allthings.how/gta-6-ahol-street-art-locations/
+            title: "allthings.how: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+          - url: https://www.theclick.gg/gta-6-ahol-street-art-locations/
+            title: "The Click: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+          - url: https://www.gtaboss.gg/gta-6/collectibles/ahol-street-art
+            title: "gtaboss: GTA 6 Ahol street art locations and map tracker"
+            accessed: 2026-12-06
+      - id: street-art-buckets-437
+        area: vice-beach
+        section: "Buckets"
+        location: "Buckets 437: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Buckets 437, Washington Beach: PowerPyx (number 11 on its bucket page), the VI Field Guide and allthings.how print the same in-game name; the district is Washington Beach in all three. The Click (tier X, a PowerPyx-chain copy): "Washington Beach: green skip near Hoopla construction, Shorebeach Road". gtaboss: its row id ahol-street-art-buckets-437 carries the in-game number, and that row is its pin "Ahol Buckets 18: Oomph!" (Vice Beach, Vice-Dale County). gtaboss numbers its pins itself (that is the number after its type name), so only the row id ties a pin to a piece. No street or landmark agrees: no gtaboss or allthings.how entry shares a business, landmark or street name with The Click''s entry for this piece. Owner ruling 2 (2026-12-06): a street or landmark goes in the line only where The Click and a tier-C map site agree, so the line takes the district and the object only. Area: Ocean Beach and Washington Beach have no area of their own, so the row takes Vice Beach, the finest existing area (owner ruling 4, 2026-12-06). Gate: Welcome to Vice City, which opens Vice City (the card sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. The piece is outdoors at street level and no source describes a break-in. No POI or mission named in the sources for this row is gated later than it. Line: a placeholder until phase 2 (Buckets 437: placeholder). (2026-12-06)'
+        sources:
+          - url: https://vifieldguide.com/collectibles/ahol-street-art/
+            title: "VI Field Guide: Ahol street art"
+            accessed: 2026-12-06
+          - url: https://www.powerpyx.com/gta-6-all-ahol-bucket-scan-locations/
+            title: "PowerPyx: all Ahol bucket scan locations"
+            accessed: 2026-12-06
+          - url: https://allthings.how/gta-6-ahol-street-art-locations/
+            title: "allthings.how: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+          - url: https://www.theclick.gg/gta-6-ahol-street-art-locations/
+            title: "The Click: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+          - url: https://www.gtaboss.gg/gta-6/collectibles/ahol-street-art
+            title: "gtaboss: GTA 6 Ahol street art locations and map tracker"
+            accessed: 2026-12-06
+      - id: street-art-pallet-50
+        area: vice-dale-county
+        section: "Pallets"
+        location: "Pallet 50: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Pallet 50, Southside: PowerPyx (number 1 on its pallet page), the VI Field Guide and allthings.how print the same in-game name; the district is Southside in all three. The Click (tier X, a PowerPyx-chain copy): "Southside: Cafeteria Sofia, Morale''s mini mall, SW 3rd Avenue / SW 11th Way". gtaboss: its row id ahol-street-art-pallet-50 carries the in-game number, and that row is its pin "Ahol Pallet 76: Xero Car Wash, Southside" (Vice City, Vice-Dale County). gtaboss numbers its pins itself (that is the number after its type name), so only the row id ties a pin to a piece. No street or landmark agrees: no gtaboss or allthings.how entry shares a business, landmark or street name with The Click''s entry for this piece. Owner ruling 2 (2026-12-06): a street or landmark goes in the line only where The Click and a tier-C map site agree, so the line takes the district and the object only. Area: Southside and Balsero have no area of their own, so the row takes Vice-Dale County, the finest existing area (owner ruling 4, 2026-12-06). Gate: Welcome to Vice City, which opens Vice City (the card sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. The piece is outdoors at street level and no source describes a break-in. Xero Car Wash: a POI gated Welcome to Vice City, the row''s own gate, so no later gate applies. Line: a placeholder until phase 2 (Pallet 50: placeholder). (2026-12-06)'
+        sources:
+          - url: https://vifieldguide.com/collectibles/ahol-street-art/
+            title: "VI Field Guide: Ahol street art"
+            accessed: 2026-12-06
+          - url: https://www.powerpyx.com/gta-6-all-ahol-pallet-scan-locations/
+            title: "PowerPyx: all Ahol pallet scan locations"
+            accessed: 2026-12-06
+          - url: https://allthings.how/gta-6-ahol-street-art-locations/
+            title: "allthings.how: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+          - url: https://www.theclick.gg/gta-6-ahol-street-art-locations/
+            title: "The Click: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+          - url: https://www.gtaboss.gg/gta-6/collectibles/ahol-street-art
+            title: "gtaboss: GTA 6 Ahol street art locations and map tracker"
+            accessed: 2026-12-06
+      - id: street-art-pallet-113
+        area: vice-beach
+        section: "Pallets"
+        location: "Pallet 113: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Pallet 113, Ocean Beach: PowerPyx (number 9 on its pallet page), the VI Field Guide and allthings.how print the same in-game name; the district is Ocean Beach in all three. The Click (tier X, a PowerPyx-chain copy): "Ocean Beach: closed 247, Harborside Avenue / Indigo Street". gtaboss: its row id ahol-street-art-pallet-113 carries the in-game number, and that row is its pin "Ahol Pallet 78: Lombank, Ocean Beach (Central)" (Vice Beach, Vice-Dale County). gtaboss numbers its pins itself (that is the number after its type name), so only the row id ties a pin to a piece. No street or landmark agrees: no gtaboss or allthings.how entry shares a business, landmark or street name with The Click''s entry for this piece. Owner ruling 2 (2026-12-06): a street or landmark goes in the line only where The Click and a tier-C map site agree, so the line takes the district and the object only. Area: Ocean Beach and Washington Beach have no area of their own, so the row takes Vice Beach, the finest existing area (owner ruling 4, 2026-12-06). Gate: Welcome to Vice City, which opens Vice City (the card sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. The piece is outdoors at street level and no source describes a break-in. Later-gated names in the sources for this row, never named in its line: Ocean Beach (a main mission title, number 60 of 91; Welcome to Vice City is number 34). No POI or mission named in the sources for this row is gated later than it. Line: a placeholder until phase 2 (Pallet 113: placeholder). (2026-12-06)'
+        sources:
+          - url: https://vifieldguide.com/collectibles/ahol-street-art/
+            title: "VI Field Guide: Ahol street art"
+            accessed: 2026-12-06
+          - url: https://www.powerpyx.com/gta-6-all-ahol-pallet-scan-locations/
+            title: "PowerPyx: all Ahol pallet scan locations"
+            accessed: 2026-12-06
+          - url: https://allthings.how/gta-6-ahol-street-art-locations/
+            title: "allthings.how: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+          - url: https://www.theclick.gg/gta-6-ahol-street-art-locations/
+            title: "The Click: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+          - url: https://www.gtaboss.gg/gta-6/collectibles/ahol-street-art
+            title: "gtaboss: GTA 6 Ahol street art locations and map tracker"
+            accessed: 2026-12-06
+      - id: street-art-pallet-134
+        area: vice-beach
+        section: "Pallets"
+        location: "Pallet 134: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Pallet 134, Ocean Beach: PowerPyx (number 11 on its pallet page), the VI Field Guide and allthings.how print the same in-game name; the district is Ocean Beach in all three. The Click (tier X, a PowerPyx-chain copy): "Ocean Beach: Dominion Hotel west wall, Shore Court". gtaboss: its row id ahol-street-art-pallet-134 carries the in-game number, and that row is its pin "Ahol Pallet 79: The Shores Poolside Bar" (Vice Beach, Vice-Dale County). gtaboss numbers its pins itself (that is the number after its type name), so only the row id ties a pin to a piece. No street or landmark agrees: no gtaboss or allthings.how entry shares a business, landmark or street name with The Click''s entry for this piece. Owner ruling 2 (2026-12-06): a street or landmark goes in the line only where The Click and a tier-C map site agree, so the line takes the district and the object only. Area: Ocean Beach and Washington Beach have no area of their own, so the row takes Vice Beach, the finest existing area (owner ruling 4, 2026-12-06). Gate: Welcome to Vice City, which opens Vice City (the card sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. The piece is outdoors at street level and no source describes a break-in. Later-gated names in the sources for this row, never named in its line: Ocean Beach (a main mission title, number 60 of 91; Welcome to Vice City is number 34). No POI or mission named in the sources for this row is gated later than it. Line: a placeholder until phase 2 (Pallet 134: placeholder). (2026-12-06)'
+        sources:
+          - url: https://vifieldguide.com/collectibles/ahol-street-art/
+            title: "VI Field Guide: Ahol street art"
+            accessed: 2026-12-06
+          - url: https://www.powerpyx.com/gta-6-all-ahol-pallet-scan-locations/
+            title: "PowerPyx: all Ahol pallet scan locations"
+            accessed: 2026-12-06
+          - url: https://allthings.how/gta-6-ahol-street-art-locations/
+            title: "allthings.how: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+          - url: https://www.theclick.gg/gta-6-ahol-street-art-locations/
+            title: "The Click: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+          - url: https://www.gtaboss.gg/gta-6/collectibles/ahol-street-art
+            title: "gtaboss: GTA 6 Ahol street art locations and map tracker"
+            accessed: 2026-12-06
+      - id: street-art-pallet-154
+        area: vice-dale-county
+        section: "Pallets"
+        location: "Pallet 154: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Pallet 154, Southside: PowerPyx (number 2 on its pallet page), the VI Field Guide and allthings.how print the same in-game name; the district is Southside in all three. The Click (tier X, a PowerPyx-chain copy): "Southside: RON north wall, SW 9th Avenue / El Joven Boulevard". gtaboss: its row id ahol-street-art-pallet-154 carries the in-game number, and that row is its pin "Ahol Pallet 80: Southside Gas Station (North)" (Vice City, Vice-Dale County). gtaboss numbers its pins itself (that is the number after its type name), so only the row id ties a pin to a piece. No street or landmark agrees: The Click: RON north wall at SW 9th Avenue / El Joven Boulevard; gtaboss: Southside Gas Station (North). RON is not named by gtaboss, so no shared name (the two may be one gas station, unconfirmed).. Owner ruling 2 (2026-12-06): a street or landmark goes in the line only where The Click and a tier-C map site agree, so the line takes the district and the object only. Area: Southside and Balsero have no area of their own, so the row takes Vice-Dale County, the finest existing area (owner ruling 4, 2026-12-06). Gate: Welcome to Vice City, which opens Vice City (the card sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. The piece is outdoors at street level and no source describes a break-in. No POI or mission named in the sources for this row is gated later than it. Line: a placeholder until phase 2 (Pallet 154: placeholder). (2026-12-06)'
+        sources:
+          - url: https://vifieldguide.com/collectibles/ahol-street-art/
+            title: "VI Field Guide: Ahol street art"
+            accessed: 2026-12-06
+          - url: https://www.powerpyx.com/gta-6-all-ahol-pallet-scan-locations/
+            title: "PowerPyx: all Ahol pallet scan locations"
+            accessed: 2026-12-06
+          - url: https://allthings.how/gta-6-ahol-street-art-locations/
+            title: "allthings.how: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+          - url: https://www.theclick.gg/gta-6-ahol-street-art-locations/
+            title: "The Click: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+          - url: https://www.gtaboss.gg/gta-6/collectibles/ahol-street-art
+            title: "gtaboss: GTA 6 Ahol street art locations and map tracker"
+            accessed: 2026-12-06
+      - id: street-art-pallet-234
+        area: vice-beach
+        section: "Pallets"
+        location: "Pallet 234: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Pallet 234, Ocean Beach: PowerPyx (number 12 on its pallet page), the VI Field Guide and allthings.how print the same in-game name; the district is Ocean Beach in all three. The Click (tier X, a PowerPyx-chain copy): "Ocean Beach: shipping container by Hummingbird Park stadium". gtaboss: its row id ahol-street-art-palette-234 carries the in-game number, and that row is its pin "Ahol Pallet 74: WHS, Ocean Beach" (Vice Beach, Vice-Dale County). gtaboss numbers its pins itself (that is the number after its type name), so only the row id ties a pin to a piece. No street or landmark agrees: no gtaboss or allthings.how entry shares a business, landmark or street name with The Click''s entry for this piece. Owner ruling 2 (2026-12-06): a street or landmark goes in the line only where The Click and a tier-C map site agree, so the line takes the district and the object only. Area: Ocean Beach and Washington Beach have no area of their own, so the row takes Vice Beach, the finest existing area (owner ruling 4, 2026-12-06). Gate: Welcome to Vice City, which opens Vice City (the card sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. The piece is outdoors at street level and no source describes a break-in. Later-gated names in the sources for this row, never named in its line: Ocean Beach (a main mission title, number 60 of 91; Welcome to Vice City is number 34). WHS: a POI gated Welcome to Vice City, the row''s own gate, so no later gate applies. Line: a placeholder until phase 2 (Pallet 234: placeholder). (2026-12-06)'
+        sources:
+          - url: https://vifieldguide.com/collectibles/ahol-street-art/
+            title: "VI Field Guide: Ahol street art"
+            accessed: 2026-12-06
+          - url: https://www.powerpyx.com/gta-6-all-ahol-pallet-scan-locations/
+            title: "PowerPyx: all Ahol pallet scan locations"
+            accessed: 2026-12-06
+          - url: https://allthings.how/gta-6-ahol-street-art-locations/
+            title: "allthings.how: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+          - url: https://www.theclick.gg/gta-6-ahol-street-art-locations/
+            title: "The Click: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+          - url: https://www.gtaboss.gg/gta-6/collectibles/ahol-street-art
+            title: "gtaboss: GTA 6 Ahol street art locations and map tracker"
+            accessed: 2026-12-06
+      - id: street-art-pallet-253
+        area: vice-beach
+        section: "Pallets"
+        location: "Pallet 253: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Pallet 253, Ocean Beach: PowerPyx (number 10 on its pallet page), the VI Field Guide and allthings.how print the same in-game name; the district is Ocean Beach in all three. The Click (tier X, a PowerPyx-chain copy): "Ocean Beach: Cruda y Asi parking, Huevo Street". gtaboss: its row id ahol-street-art-palette-253 carries the in-game number, and that row is its pin "Ahol Pallet 75: Vice Beach Police Department" (Vice Beach, Vice-Dale County). gtaboss numbers its pins itself (that is the number after its type name), so only the row id ties a pin to a piece. No street or landmark agrees: no gtaboss or allthings.how entry shares a business, landmark or street name with The Click''s entry for this piece. Owner ruling 2 (2026-12-06): a street or landmark goes in the line only where The Click and a tier-C map site agree, so the line takes the district and the object only. Area: Ocean Beach and Washington Beach have no area of their own, so the row takes Vice Beach, the finest existing area (owner ruling 4, 2026-12-06). Gate: Welcome to Vice City, which opens Vice City (the card sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. The piece is outdoors at street level and no source describes a break-in. Later-gated names in the sources for this row, never named in its line: Ocean Beach (a main mission title, number 60 of 91; Welcome to Vice City is number 34). No POI or mission named in the sources for this row is gated later than it. Line: a placeholder until phase 2 (Pallet 253: placeholder). (2026-12-06)'
+        sources:
+          - url: https://vifieldguide.com/collectibles/ahol-street-art/
+            title: "VI Field Guide: Ahol street art"
+            accessed: 2026-12-06
+          - url: https://www.powerpyx.com/gta-6-all-ahol-pallet-scan-locations/
+            title: "PowerPyx: all Ahol pallet scan locations"
+            accessed: 2026-12-06
+          - url: https://allthings.how/gta-6-ahol-street-art-locations/
+            title: "allthings.how: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+          - url: https://www.theclick.gg/gta-6-ahol-street-art-locations/
+            title: "The Click: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+          - url: https://www.gtaboss.gg/gta-6/collectibles/ahol-street-art
+            title: "gtaboss: GTA 6 Ahol street art locations and map tracker"
+            accessed: 2026-12-06
+      - id: street-art-pallet-328
+        area: vice-beach
+        section: "Pallets"
+        location: "Pallet 328: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Pallet 328, Ocean Beach: PowerPyx (number 13 on its pallet page), the VI Field Guide and allthings.how print the same in-game name; the district is Ocean Beach in all three. The Click (tier X, a PowerPyx-chain copy): "Ocean Beach: Aruna Apartments cul-de-sac, off Barlow Street; blue container". gtaboss: no pin could be tied to this piece (no row id carries its number, and no unnumbered pin shares a name with The Click''s entry). No street or landmark agrees: no gtaboss or allthings.how entry shares a business, landmark or street name with The Click''s entry for this piece. Owner ruling 2 (2026-12-06): a street or landmark goes in the line only where The Click and a tier-C map site agree, so the line takes the district and the object only. Area: Ocean Beach and Washington Beach have no area of their own, so the row takes Vice Beach, the finest existing area (owner ruling 4, 2026-12-06). Gate: Welcome to Vice City, which opens Vice City (the card sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. The piece is outdoors at street level and no source describes a break-in. Later-gated names in the sources for this row, never named in its line: Ocean Beach (a main mission title, number 60 of 91; Welcome to Vice City is number 34). No POI or mission named in the sources for this row is gated later than it. Line: a placeholder until phase 2 (Pallet 328: placeholder). (2026-12-06)'
+        sources:
+          - url: https://vifieldguide.com/collectibles/ahol-street-art/
+            title: "VI Field Guide: Ahol street art"
+            accessed: 2026-12-06
+          - url: https://www.powerpyx.com/gta-6-all-ahol-pallet-scan-locations/
+            title: "PowerPyx: all Ahol pallet scan locations"
+            accessed: 2026-12-06
+          - url: https://allthings.how/gta-6-ahol-street-art-locations/
+            title: "allthings.how: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+          - url: https://www.theclick.gg/gta-6-ahol-street-art-locations/
+            title: "The Click: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+      - id: street-art-pallet-434
+        area: vice-beach
+        section: "Pallets"
+        location: "Pallet 434: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Pallet 434, Ocean Beach: PowerPyx (number 8 on its pallet page), the VI Field Guide and allthings.how print the same in-game name; the district is Ocean Beach in all three. The Click (tier X, a PowerPyx-chain copy): "Ocean Beach: beach park walkway, second garage door from left". gtaboss: its row id ahol-street-art-palette-434 carries the in-game number, and that row is its pin "Ahol Pallet 85: Acai Dreams VIP Bar" (Vice Beach, Vice-Dale County). gtaboss numbers its pins itself (that is the number after its type name), so only the row id ties a pin to a piece. No street or landmark agrees: no gtaboss or allthings.how entry shares a business, landmark or street name with The Click''s entry for this piece. Owner ruling 2 (2026-12-06): a street or landmark goes in the line only where The Click and a tier-C map site agree, so the line takes the district and the object only. Area: Ocean Beach and Washington Beach have no area of their own, so the row takes Vice Beach, the finest existing area (owner ruling 4, 2026-12-06). Gate: Welcome to Vice City, which opens Vice City (the card sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. The piece is outdoors at street level and no source describes a break-in. Later-gated names in the sources for this row, never named in its line: Ocean Beach (a main mission title, number 60 of 91; Welcome to Vice City is number 34). No POI or mission named in the sources for this row is gated later than it. Line: a placeholder until phase 2 (Pallet 434: placeholder). (2026-12-06)'
+        sources:
+          - url: https://vifieldguide.com/collectibles/ahol-street-art/
+            title: "VI Field Guide: Ahol street art"
+            accessed: 2026-12-06
+          - url: https://www.powerpyx.com/gta-6-all-ahol-pallet-scan-locations/
+            title: "PowerPyx: all Ahol pallet scan locations"
+            accessed: 2026-12-06
+          - url: https://allthings.how/gta-6-ahol-street-art-locations/
+            title: "allthings.how: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+          - url: https://www.theclick.gg/gta-6-ahol-street-art-locations/
+            title: "The Click: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+          - url: https://www.gtaboss.gg/gta-6/collectibles/ahol-street-art
+            title: "gtaboss: GTA 6 Ahol street art locations and map tracker"
+            accessed: 2026-12-06
+      - id: street-art-chair-99
+        area: vice-beach
+        section: "Chairs"
+        location: "Chair 99: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Chair 99, Washington Beach: PowerPyx (number 9 on its chair page), the VI Field Guide and allthings.how print the same in-game name; the district is Washington Beach in all three. The Click (tier X, a PowerPyx-chain copy): "Oldby Island: Fast Eddie''s Pizza green stairs, SW 4th Street". gtaboss: its row id ahol-street-art-folding-chair-063 carries no in-game number, and that row is its pin "Ahol Chair 50: Fleeca, Washington Beach" (Vice Beach, Vice-Dale County). gtaboss numbers its pins itself (that is the number after its type name), so only the row id ties a pin to a piece. No street or landmark agrees: no gtaboss or allthings.how entry shares a business, landmark or street name with The Click''s entry for this piece. Owner ruling 2 (2026-12-06): a street or landmark goes in the line only where The Click and a tier-C map site agree, so the line takes the district and the object only. CONFLICT: district: Washington Beach (VIFG, PowerPyx, allthings.how) against Oldby Island (The Click: Fast Eddie''s Pizza green stairs on SW 4th Street); gtaboss''s only Washington Beach chair pin (by elimination: its row id folding-chair-063 carries no in-game number, and the only other Vice Beach chair pin is Chair 145) is Fleeca, Washington Beach. The row follows: Washington Beach (tier A, and gtaboss by elimination); area Vice Beach. Area: Ocean Beach and Washington Beach have no area of their own, so the row takes Vice Beach, the finest existing area (owner ruling 4, 2026-12-06). Gate: Welcome to Vice City, which opens Vice City (the card sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. The piece is outdoors at street level and no source describes a break-in. No POI or mission named in the sources for this row is gated later than it. Line: a placeholder until phase 2 (Chair 99: placeholder). (2026-12-06)'
+        sources:
+          - url: https://vifieldguide.com/collectibles/ahol-street-art/
+            title: "VI Field Guide: Ahol street art"
+            accessed: 2026-12-06
+          - url: https://www.powerpyx.com/gta-6-all-ahol-chair-scan-locations/
+            title: "PowerPyx: all Ahol chair scan locations"
+            accessed: 2026-12-06
+          - url: https://allthings.how/gta-6-ahol-street-art-locations/
+            title: "allthings.how: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+          - url: https://www.theclick.gg/gta-6-ahol-street-art-locations/
+            title: "The Click: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+          - url: https://www.gtaboss.gg/gta-6/collectibles/ahol-street-art
+            title: "gtaboss: GTA 6 Ahol street art locations and map tracker"
+            accessed: 2026-12-06
+      - id: street-art-chair-145
+        area: vice-beach
+        section: "Chairs"
+        location: "Chair 145: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Chair 145, Ocean Beach: PowerPyx (number 8 on its chair page), the VI Field Guide and allthings.how print the same in-game name; the district is Ocean Beach in all three. The Click (tier X, a PowerPyx-chain copy): "Ocean Beach: Josefina Perfect Image passage beside Dream Shoes, Shorefront Avenue". gtaboss: its row id ahol-street-art-chair-145 carries the in-game number, and that row is its pin "Ahol Chair 23: The Emerald Rooftop Bar" (Vice Beach, Vice-Dale County). gtaboss numbers its pins itself (that is the number after its type name), so only the row id ties a pin to a piece. No street or landmark agrees: no gtaboss or allthings.how entry shares a business, landmark or street name with The Click''s entry for this piece. Owner ruling 2 (2026-12-06): a street or landmark goes in the line only where The Click and a tier-C map site agree, so the line takes the district and the object only. Area: Ocean Beach and Washington Beach have no area of their own, so the row takes Vice Beach, the finest existing area (owner ruling 4, 2026-12-06). Gate: Welcome to Vice City, which opens Vice City (the card sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start. The piece is outdoors at street level and no source describes a break-in. Later-gated names in the sources for this row, never named in its line: Ocean Beach (a main mission title, number 60 of 91; Welcome to Vice City is number 34). No POI or mission named in the sources for this row is gated later than it. Line: a placeholder until phase 2 (Chair 145: placeholder). (2026-12-06)'
+        sources:
+          - url: https://vifieldguide.com/collectibles/ahol-street-art/
+            title: "VI Field Guide: Ahol street art"
+            accessed: 2026-12-06
+          - url: https://www.powerpyx.com/gta-6-all-ahol-chair-scan-locations/
+            title: "PowerPyx: all Ahol chair scan locations"
+            accessed: 2026-12-06
+          - url: https://allthings.how/gta-6-ahol-street-art-locations/
+            title: "allthings.how: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+          - url: https://www.theclick.gg/gta-6-ahol-street-art-locations/
+            title: "The Click: GTA 6 Ahol street art locations"
+            accessed: 2026-12-06
+          - url: https://www.gtaboss.gg/gta-6/collectibles/ahol-street-art
+            title: "gtaboss: GTA 6 Ahol street art locations and map tracker"
+            accessed: 2026-12-06
   - id: cocaine-flamingos
     name: Cocaine flamingos
     group: exploration
