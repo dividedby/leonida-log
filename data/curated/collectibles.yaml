@@ -41,7 +41,7 @@ sets:
     visible_after_mission: gone-fishing
     evidence:
       basis: two-sources
-      note: 'The game counts sets (18 sets, 480 cards; 15 sets are the game''s 100% and any 3 earn Don''t Touch My Deck; gta.wiki, VI Field Guide, KeenGamer), so the spots are grouped by set and the set counts in sections (owner ruling 2026-12-03, option A, by set): each card''s section is its set''s name, rows within a set run along the map by place, and people browse by place on the Map''s area sheets. Sets land whole, one or two per PR, because a sections-counted set is complete once all 18 sections exist; until then the set keeps its hand counter, and a data test holds each listed section to exactly its set''s card count. Listed so far: Vice City Flamingos (24), Vice City Narcos (24), Vice City Manatees (24), Vice City Club De Futbol (30), Liberty City Swingers (24), Liberty City Penetrators (24), Liberty City Wrath (24), Los Santos Corkers (24), Los Santos Panic (24), Los Santos Pounders (24), Backyard Wrestling (12), America''s Next Top Hooker (24), Delights Dancers (18), Jack of Hearts Dancers (36), Nine1Nine Dancers (36), The Legends of Ratface (36) and Right Wing: America''s Hero (36). Spot ids are cards-<stem>-NN with NN the card''s in-game number (Progress, Collections, Collectible Cards; VI Field Guide and PowerPyx agree); the stem still to come is ed-comics. A card with two copies counts once, so its row names the permanent copy. gta.wiki says the sets unlock after Gone Fishing; VI Field Guide says from Chapter 1 with no mission named. "From the start" is read as the first free-roam mission. Sold cards stay counted. None of the Starlet Motel''s three Chapter 2 cards is missable: Vicki (Delights 1) has a later copy on a Southside rooftop (IGN, Push Square; owner ruling 2026-12-04, reversing the 2026-12-03 reading that the motel copy was her only one, as the VI Field Guide and PowerPyx say), and Victor Maravilla (Corkers 2) and Bryson Powers (Narcos 1) are second copies with permanent ones elsewhere (VI Field Guide, PowerPyx, gta.wiki).'
+      note: 'The game counts sets (18 sets, 480 cards; 15 sets are the game''s 100% and any 3 earn Don''t Touch My Deck; gta.wiki, VI Field Guide, KeenGamer), so the spots are grouped by set and the set counts in sections (owner ruling 2026-12-03, option A, by set): each card''s section is its set''s name, rows within a set run along the map by place, and people browse by place on the Map''s area sheets. Sets land whole, one or two per PR, because a sections-counted set is complete once all 18 sections exist, and all 18 are now listed, so the set''s count comes from the sets ticked off rather than a hand counter; a data test holds each section to exactly its set''s card count. All 18 sets are listed: Vice City Flamingos (24), Vice City Narcos (24), Vice City Manatees (24), Vice City Club De Futbol (30), Liberty City Swingers (24), Liberty City Penetrators (24), Liberty City Wrath (24), Los Santos Corkers (24), Los Santos Panic (24), Los Santos Pounders (24), Backyard Wrestling (12), America''s Next Top Hooker (24), Delights Dancers (18), Jack of Hearts Dancers (36), Nine1Nine Dancers (36), The Legends of Ratface (36), Right Wing: America''s Hero (36) and Ed Comics Universe (36). Spot ids are cards-<stem>-NN with NN the card''s in-game number (Progress, Collections, Collectible Cards; VI Field Guide and PowerPyx agree). A card with two copies counts once, so its row names the permanent copy. gta.wiki says the sets unlock after Gone Fishing; VI Field Guide says from Chapter 1 with no mission named. "From the start" is read as the first free-roam mission. Sold cards stay counted. None of the Starlet Motel''s three Chapter 2 cards is missable: Vicki (Delights 1) has a later copy on a Southside rooftop (IGN, Push Square; owner ruling 2026-12-04, reversing the 2026-12-03 reading that the motel copy was her only one, as the VI Field Guide and PowerPyx say), and Victor Maravilla (Corkers 2) and Bryson Powers (Narcos 1) are second copies with permanent ones elsewhere (VI Field Guide, PowerPyx, gta.wiki).'
     sources:
       - url: https://gta.wiki/w/Collectible_Card_Sets
         title: "gta.wiki: Collectible Card Sets"
@@ -9184,6 +9184,774 @@ sets:
             accessed: 2026-12-05
           - url: https://www.ign.com/wikis/gta-6/All_Right_Wing:_America%27s_Hero_Comic_Card_Locations
             title: "IGN: all Right Wing: America's Hero comic card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-ed-comics-34
+        area: key-lento
+        section: "Ed Comics Universe"
+        location: "#34 Right Wing: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Key Lento, on the roof over the pumps at the 247 gas station, reached by climbing at the back of the station and jumping across to the pump canopy: the VI Field Guide and PowerPyx (the ladder behind the Marbles burger chain; jump across the gap; above the fuel bowsers) agree, IGN puts it on top of a wooden board below the large cup sculpture above the 247 gas station on the Sunbelt Hwy in northern Key Lento, and Push Square (the 247 Gas with the big slushy above the pumps; around the side of the Mables, up the ladder, across to the big cup; right next to the cup on some wooden boards) agrees. gta.wiki's pin (labelled Right Wing (Bronze) under the Right Wing: America's Hero set, Key Lento) has the text on the roof of the gas station: jump across to the roof with the giant cup logo, and some weed; it is an Ed Comics card pinned under another set's name, matched by its Bronze label and place, and not relied on. Push Square's map text puts the spot east of the Rusty Anchor (a POI gated Swamped); the card is on a roof east of it, not at it, so the row keeps its gate and a line leaves the Rusty Anchor out (Right Wing 7 reading). Marbles (PowerPyx) and Mables (Push Square) are spellings of one burger chain. This is the Bronze card (VI Field Guide, PowerPyx, IGN, gta.wiki's pin label). Number 34: PowerPyx prints it as Card 34 and the VI Field Guide as 34, Push Square as #34; gta.wiki's table is empty (card numbers 1 to 36 only) and IGN prints no numbers (its name and colour match). Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1); no source ties the card to a mission. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/ed-comics-universe/
+            title: "VI Field Guide: Ed Comics Universe cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/
+            title: "PowerPyx: Ed Comics Universe card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Ed_Universe_Comic_Card_Locations
+            title: "IGN: all Ed Universe comic card locations"
+            accessed: 2026-12-05
+          - url: https://www.pushsquare.com/guides/gta-6-ed-comics-universe-card-locations
+            title: "Push Square: ED Comics Universe card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-ed-comics-28
+        area: leonida-keys
+        section: "Ed Comics Universe"
+        location: "#28 Femi-Nemesis: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Maroon Key, at the top of the rusty observation tower on the road out to the blimp: the VI Field Guide and PowerPyx (on top of a tower overlooking the blimp) agree, IGN puts it on top of a rusted tower next to Aerostat Rd in the middle of Maroon Key, and Push Square (the small lookout tower on Aerostat Rd in the entrance to Maroon Key; the card on the floor next to a chair) agrees. gta.wiki's pin (labelled Femi-Nemesis, Leonida) has the text found on first raised platform / observation tower on road to Blimp. Detail difference (place and gate unchanged): the middle of Maroon Key (IGN) or its entrance (Push Square). Maroon Key has no area of its own, so the row sits on Leonida Keys, as the Flamingos Abismo Key row does. This is the Bronze card (VI Field Guide, PowerPyx, IGN). Number 28: PowerPyx prints it as Card 28 and the VI Field Guide as 28, Push Square as #28; gta.wiki's table is empty (card numbers 1 to 36 only) and IGN prints no numbers (its name and colour match). Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1); no source ties the card to a mission. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/ed-comics-universe/
+            title: "VI Field Guide: Ed Comics Universe cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/
+            title: "PowerPyx: Ed Comics Universe card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Ed_Universe_Comic_Card_Locations
+            title: "IGN: all Ed Universe comic card locations"
+            accessed: 2026-12-05
+          - url: https://www.pushsquare.com/guides/gta-6-ed-comics-universe-card-locations
+            title: "Push Square: ED Comics Universe card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-ed-comics-09
+        area: leonida-keys
+        section: "Ed Comics Universe"
+        location: "#09 Diagnosis: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Shoeless Keys, in a bird's nest on the roof of the Grassrivers Visitor Center, reached only by helicopter: the VI Field Guide (no ladder goes up there) and PowerPyx (no ladders; you will need a helicopter) agree, and IGN puts it inside a large bird's nest on the corner of the upper roof of the Grassrivers Visitor Center. gta.wiki's pin (labelled Diagnosis (Orange), Key Lento) has the text on the roof, in a nest: use a helicopter, or climb the three barrels to get onto the roof; not relied on for the route. The Shoeless Keys have no area of their own, so the row sits on Leonida Keys, as the Swingers Shoeless Keys row does; IGN names the building (Grassrivers Visitor Center) and no area. The only way up is a helicopter (VI Field Guide, PowerPyx; gta.wiki adds climbing three barrels); no source names a mission or an item for it, so the row keeps the area gate, as Futbol 26 did. This is the Orange card (VI Field Guide, PowerPyx, IGN, gta.wiki's pin label). Number 9: PowerPyx prints it as Card 9 and the VI Field Guide as 9; gta.wiki's table is empty (card numbers 1 to 36 only) and IGN prints no numbers (its name and colour match). Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1); no source ties the card to a mission. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/ed-comics-universe/
+            title: "VI Field Guide: Ed Comics Universe cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/
+            title: "PowerPyx: Ed Comics Universe card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Ed_Universe_Comic_Card_Locations
+            title: "IGN: all Ed Universe comic card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-ed-comics-15
+        area: capri
+        section: "Ed Comics Universe"
+        location: "#15 Vaccerine: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Capri, on the roof of Vivi's Vegan Deli & Bakery, the ladder up in the alley with the two food stalls: the VI Field Guide and PowerPyx agree, and IGN puts it on the corner of a small roof of a yellow building behind the Elegance hair salon on South Cunningham Dr in central Capri. gta.wiki's pin (labelled Vaccerine (Orange), Capri) has the text take the ladder to the roof: the card is on the edge of the roof directly across; not relied on. Building difference (place and gate unchanged): Vivi's Vegan Deli & Bakery (VI Field Guide, PowerPyx) against a yellow building behind a hair salon (IGN); the row follows the two tier-A guides. Vivi's Vegan Deli & Bakery is a four-word name (a forced drop for a line). This is the Orange card (VI Field Guide, PowerPyx, IGN, gta.wiki's pin label). Number 15: PowerPyx prints it as Card 15 and the VI Field Guide as 15; gta.wiki's table is empty (card numbers 1 to 36 only) and IGN prints no numbers (its name and colour match). Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1); no source ties the card to a mission. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/ed-comics-universe/
+            title: "VI Field Guide: Ed Comics Universe cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/
+            title: "PowerPyx: Ed Comics Universe card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Ed_Universe_Comic_Card_Locations
+            title: "IGN: all Ed Universe comic card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-ed-comics-14
+        area: mariana-county
+        section: "Ed Comics Universe"
+        location: "#14 Vaccerine: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Tola Bay, inside the shed with the open front behind Lost Mines Souvenirs: the VI Field Guide and PowerPyx (an open shed) agree, and IGN puts it on the second layer of a shelving unit in a small shed behind the Lost Mines Souvenirs store on US-82 in northwestern Grassrivers. gta.wiki's pin (labelled Vaccerine, Capri) has the text in the shed; not relied on. Tola Bay is not an area, and only IGN names a finer area (northwestern Grassrivers), so the row keeps the coarser majority area, Mariana County, and records IGN's (Nine1Nine 32). CONFLICT for the owner, gate only: the shed is behind Lost Mines Souvenirs in all three tier-A guides, and the shop is a POI gated Gear Up, so the Nine1Nine card 4 ruling (a card beside or behind a later-gated POI takes its gate when its detail names it) would put the row at Gear Up; the row stays at the set's Mariana gate and a line that names the shop is not safe without the ruling. This is the Pink card (VI Field Guide, PowerPyx, IGN). Number 14: PowerPyx prints it as Card 14 and the VI Field Guide as 14; gta.wiki's table is empty (card numbers 1 to 36 only) and IGN prints no numbers (its name and colour match). Gate: Gone Fishing, the set's own and the latest plausible reading (gta.wiki unlocks the set then; the VI Field Guide opens Mariana County in Chapter 1); no source ties the card to a mission. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/ed-comics-universe/
+            title: "VI Field Guide: Ed Comics Universe cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/
+            title: "PowerPyx: Ed Comics Universe card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Ed_Universe_Comic_Card_Locations
+            title: "IGN: all Ed Universe comic card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-ed-comics-17
+        area: bayside
+        section: "Ed Comics Universe"
+        location: "#17 Dr. Placebo: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Bayside, on a shelf in the storeroom marked for staff only at the Ron Stop'N'Snack: the VI Field Guide and PowerPyx (in the staff only area) agree, and IGN puts it on the bottom shelf on the wall next to the exit in the back storage room of the RON gas station in northern Bayside. gta.wiki's pin (labelled Dr. Placebo, Vice City) says on the shelf unit inside the gas station office and is matched to this card by the gas station; not relied on. RON is part of the POI RON Car Wash (Bayside), gated Welcome to Vice City, the row's own gate. PowerPyx files it under Vice-Dale County and the VI Field Guide under Vice City; the gate is the same. This is the Pink card (VI Field Guide, PowerPyx, IGN). Number 17: PowerPyx prints it as Card 17 and the VI Field Guide as 17; gta.wiki's table is empty (card numbers 1 to 36 only) and IGN prints no numbers (its name and colour match). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start; no source ties the card to a mission. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/ed-comics-universe/
+            title: "VI Field Guide: Ed Comics Universe cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/
+            title: "PowerPyx: Ed Comics Universe card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Ed_Universe_Comic_Card_Locations
+            title: "IGN: all Ed Universe comic card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-ed-comics-16
+        area: la-perle
+        section: "Ed Comics Universe"
+        location: "#16 Dr. Placebo: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "La Perle, on a shelf in the big garage room on the ground floor of La Perle Coin Laundry, southwest of the La Perle Pay 'n' Spray: the VI Field Guide (the big garage room on the ground floor) and PowerPyx (inside the garage, sitting on a shelf) agree, and IGN puts it on the second shelf from the bottom of a storage shelf in the storage room in the back of the laundry on NW 8th Ave in southern La Perle. gta.wiki has three Dr. Placebo pins in Vice City; this one (labelled Dr. Placebo, Vice City) says on the shelf inside the building, through the back entrance, and is matched to this card by the back room; not relied on. Room difference (place and gate unchanged): the garage (VI Field Guide, PowerPyx) against a storage room in the back (IGN). La Perle Coin Laundry is a four-word name (a forced drop for a line). PowerPyx files it under Vice-Dale County and the VI Field Guide under Vice City; the gate is the same. This is the Blue card (VI Field Guide, PowerPyx; IGN calls it Light Blue). Number 16: PowerPyx prints it as Card 16 and the VI Field Guide as 16; gta.wiki's table is empty (card numbers 1 to 36 only) and IGN prints no numbers (its name and colour match). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start; no source ties the card to a mission. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/ed-comics-universe/
+            title: "VI Field Guide: Ed Comics Universe cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/
+            title: "PowerPyx: Ed Comics Universe card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Ed_Universe_Comic_Card_Locations
+            title: "IGN: all Ed Universe comic card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-ed-comics-30
+        area: la-perle
+        section: "Ed Comics Universe"
+        location: "#30 Femi-Nemesis: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "La Perle, on the roof of the building next to Janjak's Garage, the ladder up inside a San4San gang operation: the VI Field Guide (climb it without being seen) and PowerPyx (a San4San Criminal Operation area; do not be spotted climbing up) agree, and IGN puts it on top of a metal vent on the roof of the shops off NW 11th St in southern La Perle. gta.wiki's pin (labelled Femi-Nemesis, Vice City) has the text on the roof, the ladder on the east side of the building (broken barbed wire on the west side); not relied on. The ladder is inside a San4San gang operation (a gang operation area, not a story mission; no source ties it to a mission or a gate), so the row keeps the area gate. Detail difference (place and gate unchanged): the building next to Janjak's Garage (VI Field Guide, PowerPyx) against the shops off NW 11th St (IGN). PowerPyx files it under Vice-Dale County and the VI Field Guide under Vice City; the gate is the same. This is the Gold card (VI Field Guide, PowerPyx, IGN). Number 30: PowerPyx prints it as Card 30 and the VI Field Guide as 30; gta.wiki's table is empty (card numbers 1 to 36 only) and IGN prints no numbers (its name and colour match). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start; no source ties the card to a mission. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/ed-comics-universe/
+            title: "VI Field Guide: Ed Comics Universe cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/
+            title: "PowerPyx: Ed Comics Universe card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Ed_Universe_Comic_Card_Locations
+            title: "IGN: all Ed Universe comic card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-ed-comics-31
+        area: la-perle
+        section: "Ed Comics Universe"
+        location: "#31 Ratface: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "La Perle, in the big warehouse right west of the La Perle Pay 'n' Spray, the card on a couch against the south wall: the VI Field Guide (the big warehouse; on a couch against the south wall) and PowerPyx (inside the empty building opposite Pay 'n' Spray, sitting on a couch) agree on the couch, and IGN puts it on top of a blue couch against the wall inside the Jeff's Discount Center warehouse on NW 8th Ave in southern La Perle. gta.wiki's pin (labelled RatFace (Bronze), Vice City) has the text inside the abandoned shed, on the left near the wall; not relied on. Detail difference (place and gate unchanged): the guides name the building differently (a big warehouse, an empty building, the Jeff's Discount Center warehouse, an abandoned shed on the pin); the couch is the common object. PowerPyx prints the name as Rat Face. PowerPyx files it under Vice-Dale County and the VI Field Guide under Vice City; the gate is the same. This is the Bronze card (VI Field Guide, PowerPyx, IGN, gta.wiki's pin label). Number 31: PowerPyx prints it as Card 31 (PowerPyx types the name Rat Face) and the VI Field Guide as 31; gta.wiki's table is empty (card numbers 1 to 36 only) and IGN prints no numbers (its name and colour match). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start; no source ties the card to a mission. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/ed-comics-universe/
+            title: "VI Field Guide: Ed Comics Universe cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/
+            title: "PowerPyx: Ed Comics Universe card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Ed_Universe_Comic_Card_Locations
+            title: "IGN: all Ed Universe comic card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-ed-comics-12
+        area: rockridge
+        section: "Ed Comics Universe"
+        location: "#12 Side Effect: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Rockridge, in the Xero Gas food mart, the card on the floor of the staff toilet: the VI Field Guide and PowerPyx agree, and IGN puts it inside the staff bathroom in the back of the Xero gas station on Northbrook Dr. gta.wiki's pin (labelled Side Effect, Vice City) has the text in the bathroom of the employee area. Toilet (VI Field Guide, PowerPyx) and bathroom (IGN, gta.wiki) are wording differences for the same room. PowerPyx files it under Vice-Dale County and the VI Field Guide under Vice City; the gate is the same. This is the Orange card (VI Field Guide, PowerPyx, IGN). Number 12: PowerPyx prints it as Card 12 and the VI Field Guide as 12; gta.wiki's table is empty (card numbers 1 to 36 only) and IGN prints no numbers (its name and colour match). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start; no source ties the card to a mission. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/ed-comics-universe/
+            title: "VI Field Guide: Ed Comics Universe cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/
+            title: "PowerPyx: Ed Comics Universe card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Ed_Universe_Comic_Card_Locations
+            title: "IGN: all Ed Universe comic card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-ed-comics-21
+        area: downtown-vice-city
+        section: "Ed Comics Universe"
+        location: "#21 MR.I: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Downtown, on the roof of the Snakepit, the ladder up at the building's northwest corner behind a broken section of wall: the VI Field Guide and PowerPyx agree, and IGN puts it on the ledge of the roof behind a chair on top of the Snakepit on the corner of NE 1st Ave and NE 6th St in northern Downtown. gta.wiki's pin (labelled MR.I (Orange), Vice City) has no text. PowerPyx files it under Vice-Dale County and the VI Field Guide under Vice City; the gate is the same. This is the Orange card (VI Field Guide, PowerPyx, IGN, gta.wiki's pin label). Number 21: PowerPyx prints it as Card 21 and the VI Field Guide as 21; gta.wiki's table is empty (card numbers 1 to 36 only) and IGN prints no numbers (its name and colour match). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start; no source ties the card to a mission. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/ed-comics-universe/
+            title: "VI Field Guide: Ed Comics Universe cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/
+            title: "PowerPyx: Ed Comics Universe card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Ed_Universe_Comic_Card_Locations
+            title: "IGN: all Ed Universe comic card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-ed-comics-01
+        area: vice-city
+        section: "Ed Comics Universe"
+        location: "#01 Capsule: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Tequesta, on a chess table in the outdoor dining area by the Vice Seven Condominiums Gym: the VI Field Guide (the card lies on a chess table, by the gym) and PowerPyx (on a chess table in an outdoor dining area, near the gym) agree, and IGN puts it in a holder next to a chess board in a small courtyard next to an apartment complex on SW 4th Ave in western Tequesta. gta.wiki's pin (labelled Capsule (Light Blue), Vice City) has the text on the chess table between the buildings. Detail difference (place and gate unchanged): chess table (VI Field Guide, PowerPyx, gta.wiki) against a holder next to a chess board (IGN). Tequesta has no area of its own, so the row sits on Vice City, as the earlier sets' Tequesta rows do. PowerPyx files it under Vice-Dale County and the VI Field Guide under Vice City; the gate is the same. This is the Blue card (VI Field Guide, PowerPyx; IGN calls it Light Blue, as does gta.wiki's pin label). Number 1: PowerPyx prints it as Card 1 and the VI Field Guide as 1; gta.wiki's table is empty (card numbers 1 to 36 only) and IGN prints no numbers (its name and colour match). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start; no source ties the card to a mission. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/ed-comics-universe/
+            title: "VI Field Guide: Ed Comics Universe cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/
+            title: "PowerPyx: Ed Comics Universe card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Ed_Universe_Comic_Card_Locations
+            title: "IGN: all Ed Universe comic card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-ed-comics-07
+        area: vice-city
+        section: "Ed Comics Universe"
+        location: "#07 Diagnosis: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Crosstown, inside a trailer home underneath the highway, the card on the kitchen counter: the VI Field Guide and PowerPyx (the kitchen bench) agree, and IGN puts it on the counter in the kitchen of a mobile home underneath the I-97 bridge on the edge of Bayside and La Perle. gta.wiki's pin (labelled Diagnosis, Vice City) has the text in the trailer; not relied on. Place difference (gate unchanged): Crosstown (VI Field Guide, PowerPyx) against the edge of Bayside and La Perle (IGN). The row follows the two tier-A guides, as Narcos 5 and ANTM 2 did, and sits on Vice City (Crosstown has no area of its own); the other spot may be the same trailer. Counter (VI Field Guide, IGN) or bench (PowerPyx) is a wording difference. PowerPyx files it under Vice-Dale County and the VI Field Guide under Vice City; the gate is the same. This is the Blue card (VI Field Guide, PowerPyx; IGN calls it Light Blue). Number 7: PowerPyx prints it as Card 7 and the VI Field Guide as 7; gta.wiki's table is empty (card numbers 1 to 36 only) and IGN prints no numbers (its name and colour match). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start; no source ties the card to a mission. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/ed-comics-universe/
+            title: "VI Field Guide: Ed Comics Universe cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/
+            title: "PowerPyx: Ed Comics Universe card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Ed_Universe_Comic_Card_Locations
+            title: "IGN: all Ed Universe comic card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-ed-comics-20
+        area: vice-city
+        section: "Ed Comics Universe"
+        location: "#20 MR.I: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Decor District, up on the scaffolding inside the abandoned building that looks out over the big pink pistol sculpture: the VI Field Guide and PowerPyx (on top of some scaffolding in an abandoned building, overlooking a large pink pistol sculpture) agree, and IGN puts it on top of a ledge behind the destroyed wall of a black and white building at the top of a catwalk on the corner of NE 6th Ave and NE 17th St. gta.wiki's pin (labelled Mr. I, Vice City) has the text on top of the wooden scaffolding/staircase. Object difference (place and gate unchanged): scaffolding (VI Field Guide, PowerPyx, gta.wiki) against a ledge behind the destroyed wall at the top of a catwalk (IGN). The Decor District has no area of its own, so the row sits on Vice City, as Futbol 15 does. PowerPyx files it under Vice-Dale County and the VI Field Guide under Vice City; the gate is the same. This is the Pink card (VI Field Guide, PowerPyx, IGN). Number 20: PowerPyx prints it as Card 20 and the VI Field Guide as 20; gta.wiki's table is empty (card numbers 1 to 36 only) and IGN prints no numbers (its name and colour match). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start; no source ties the card to a mission. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/ed-comics-universe/
+            title: "VI Field Guide: Ed Comics Universe cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/
+            title: "PowerPyx: Ed Comics Universe card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Ed_Universe_Comic_Card_Locations
+            title: "IGN: all Ed Universe comic card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-ed-comics-35
+        area: vice-city
+        section: "Ed Comics Universe"
+        location: "#35 Right Wing: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Peacock Bay, in a crate in the alley behind the Wells Rosa store: the VI Field Guide and PowerPyx (the alleyway behind Wells Rosa convenience store) agree, and IGN puts it in a wooden crate in a small opening at the end of an alleyway in a mall behind the Totemica on SW 5th Ave. gta.wiki's pin (labelled Rightwing (Silver), Vice City) has no text. Landmark difference (place and gate unchanged): the Wells Rosa store (VI Field Guide, PowerPyx) against the Totemica in a mall (IGN). Peacock Bay has no area of its own, so the row sits on Vice City. PowerPyx files it under Vice-Dale County and the VI Field Guide under Vice City; the gate is the same. This is the Silver card (VI Field Guide, PowerPyx, IGN, gta.wiki's pin label). Number 35: PowerPyx prints it as Card 35 (PowerPyx types the name Ring Wing) and the VI Field Guide as 35; gta.wiki's table is empty (card numbers 1 to 36 only) and IGN prints no numbers (its name and colour match). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start; no source ties the card to a mission. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/ed-comics-universe/
+            title: "VI Field Guide: Ed Comics Universe cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/
+            title: "PowerPyx: Ed Comics Universe card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Ed_Universe_Comic_Card_Locations
+            title: "IGN: all Ed Universe comic card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-ed-comics-33
+        area: vice-beach
+        section: "Ed Comics Universe"
+        location: "#33 Ratface: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Ocean Beach, at the top of the tower behind the Vice Beach Police building, reached by the lift to Parking 4 and then the ladder: the VI Field Guide (take the lift) and PowerPyx (take the elevator) agree, and IGN puts it at the very top of the radio tower on the roof of the Vice Beach Police station on Harborside Ave. gta.wiki's pin (labelled Ratface (Gold), Vice Beach) has no text. Relation difference (place and gate unchanged): behind the police building (VI Field Guide, PowerPyx) against on the roof of the station (IGN). Ocean Beach is also a main mission title (gated after Welcome to Vice City), so a line may not say Ocean Beach. Ocean Beach has no area of its own, so the row sits on Vice Beach. PowerPyx files it under Vice-Dale County and the VI Field Guide under Vice Beach; the gate is the same. This is the Gold card (VI Field Guide, PowerPyx, IGN, gta.wiki's pin label). Number 33: PowerPyx prints it as Card 33 and the VI Field Guide as 33; gta.wiki's table is empty (card numbers 1 to 36 only) and IGN prints no numbers (its name and colour match). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start; no source ties the card to a mission. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/ed-comics-universe/
+            title: "VI Field Guide: Ed Comics Universe cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/
+            title: "PowerPyx: Ed Comics Universe card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Ed_Universe_Comic_Card_Locations
+            title: "IGN: all Ed Universe comic card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-ed-comics-06
+        area: hamlet
+        section: "Ed Comics Universe"
+        location: "#06 General Surgeon: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Hamlet, in the staff office of the Leonida Truck Stop north of Boone Speedway, the card on a shelf: the VI Field Guide (just north of Boone Speedway; go into the staff office) and PowerPyx (north of Boone Speedway, sitting on a shelf inside the staff office) agree, and IGN puts it on top of a wooden shelf in the office of the Leonida Truck Stop on Palmetto Ave in western Hamlet. gta.wiki's pin (labelled General Surgeon, Hamlet) has the text in the office behind the service station; not relied on. Boone Speedway is a POI gated Welcome to Vice City, the row's own gate, so it is a safe name for a line. This is the Orange card (VI Field Guide, PowerPyx, IGN). Number 6: PowerPyx prints it as Card 6 and the VI Field Guide as 6; gta.wiki's table is empty (card numbers 1 to 36 only) and IGN prints no numbers (its name and colour match). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start; no source ties the card to a mission. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/ed-comics-universe/
+            title: "VI Field Guide: Ed Comics Universe cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/
+            title: "PowerPyx: Ed Comics Universe card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Ed_Universe_Comic_Card_Locations
+            title: "IGN: all Ed Universe comic card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-ed-comics-13
+        area: hamlet
+        section: "Ed Comics Universe"
+        location: "#13 Vaccerine: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Hamlet, on the walkway of the billboard behind the Big Shots gun store, reached by the ladder: the VI Field Guide (behind the gun store; climb the ladder up the billboard) and PowerPyx (on the gantry of a billboard behind Big Shots Ammu-Nation, climb the ladder) agree, and IGN puts it on the corner of the catwalk surrounding the billboard over I-97 in eastern Hamlet. gta.wiki has one Hamlet pin with no set or colour label (Vaccerine) with the text at the top of the Ammu-Nation Ad; matched to this card by place, not relied on. Walkway (VI Field Guide), gantry (PowerPyx) and catwalk corner (IGN) are wording differences. Big Shots is a POI gated Welcome to Vice City, the row's own gate. This is the Blue card (VI Field Guide, PowerPyx; IGN calls it Light Blue). Number 13: PowerPyx prints it as Card 13 and the VI Field Guide as 13; gta.wiki's table is empty (card numbers 1 to 36 only) and IGN prints no numbers (its name and colour match). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start; no source ties the card to a mission. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/ed-comics-universe/
+            title: "VI Field Guide: Ed Comics Universe cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/
+            title: "PowerPyx: Ed Comics Universe card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Ed_Universe_Comic_Card_Locations
+            title: "IGN: all Ed Universe comic card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-ed-comics-26
+        area: hamlet
+        section: "Ed Comics Universe"
+        location: "#26 Funny Bones: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Hamlet, in the staff bathroom of the Globe Oil Food Center: the VI Field Guide and PowerPyx agree, and IGN puts it on the floor inside the staff bathroom in the back of the Globe Oil gas station. gta.wiki's pin (labelled Funny Bones (Pink), Hamlet) has the text on the toilet floor in the shop. Globe Oil Food Center is a four-word name (a forced drop for a line). This is the Pink card (VI Field Guide, PowerPyx, IGN, gta.wiki's pin label). Number 26: PowerPyx prints it as Card 26 and the VI Field Guide as 26; gta.wiki's table is empty (card numbers 1 to 36 only) and IGN prints no numbers (its name and colour match). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start; no source ties the card to a mission. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/ed-comics-universe/
+            title: "VI Field Guide: Ed Comics Universe cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/
+            title: "PowerPyx: Ed Comics Universe card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Ed_Universe_Comic_Card_Locations
+            title: "IGN: all Ed Universe comic card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-ed-comics-32
+        area: hamlet
+        section: "Ed Comics Universe"
+        location: "#32 Ratface: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Hamlet, on the joined-up rooftops behind the Layin' Ink tattoo parlor, reached by the stairs at the back of Valentin's Cuban Cuisine: the VI Field Guide and PowerPyx (the connecting roof; the stairs behind Valentin's) agree, and IGN puts it on the roof behind the half wall over the entrance to the Hamlet Town Hall on Cicada Ave. gta.wiki's pin (labelled RatFace (Silver), Hamlet) has the text next to the chair, on the roof in between Sara's Unisex Salon and Layin' Ink; not relied on. Building difference (place and gate unchanged): the roofs behind Layin' Ink (VI Field Guide, PowerPyx, gta.wiki) against the roof over the Hamlet Town Hall entrance (IGN). Valentin's Cuban Cuisine is a three-word name with a possessive. This is the Silver card (VI Field Guide, PowerPyx, IGN, gta.wiki's pin label). Number 32: PowerPyx prints it as Card 32 and the VI Field Guide as 32; gta.wiki's table is empty (card numbers 1 to 36 only) and IGN prints no numbers (its name and colour match). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start; no source ties the card to a mission. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/ed-comics-universe/
+            title: "VI Field Guide: Ed Comics Universe cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/
+            title: "PowerPyx: Ed Comics Universe card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Ed_Universe_Comic_Card_Locations
+            title: "IGN: all Ed Universe comic card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-ed-comics-04
+        area: vice-dale-county
+        section: "Ed Comics Universe"
+        location: "#04 General Surgeon: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "West Vice-Dale County, in the 247 Gas supermarket, the card pinned to the bulletin board in the staff storage room: the VI Field Guide and PowerPyx agree, and IGN puts it pinned to a corkboard on the wall of the storage garage in the 247 gas station. gta.wiki's pin (labelled General Surgeon, Leonida) has the text in the storage room, on the cork board. Detail difference (place and gate unchanged): staff storage room and bulletin board (VI Field Guide, PowerPyx) against storage garage and corkboard (IGN). West Vice-Dale County is not an area, so the row sits on Vice-Dale County. This is the Blue card (VI Field Guide, PowerPyx; IGN calls it Light Blue). Number 4: PowerPyx prints it as Card 4 and the VI Field Guide as 4; gta.wiki's table is empty (card numbers 1 to 36 only) and IGN prints no numbers (its name and colour match). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start; no source ties the card to a mission. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/ed-comics-universe/
+            title: "VI Field Guide: Ed Comics Universe cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/
+            title: "PowerPyx: Ed Comics Universe card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Ed_Universe_Comic_Card_Locations
+            title: "IGN: all Ed Universe comic card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-ed-comics-18
+        area: vice-dale-county
+        section: "Ed Comics Universe"
+        location: "#18 Dr. Placebo: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "West Vice-Dale County, in a run-down (derelict, abandoned) garage up on a hill near Three Toe Lake, the card on a shelf: the VI Field Guide and PowerPyx agree, and IGN puts it on the second shelf to the bottom of a storage unit in the back of an abandoned garage on top of a hill off Sallow Springs Dr. gta.wiki has no pin that matches this card: of its three Vice City Dr. Placebo pins, two are matched to cards 16 and 17 and the third (on a shelf in the buildings) could be any of the three. West Vice-Dale County is not an area, so the row sits on Vice-Dale County. This is the Orange card (VI Field Guide, PowerPyx, IGN). Number 18: PowerPyx prints it as Card 18 and the VI Field Guide as 18; gta.wiki's table is empty (card numbers 1 to 36 only) and IGN prints no numbers (its name and colour match). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start; no source ties the card to a mission. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/ed-comics-universe/
+            title: "VI Field Guide: Ed Comics Universe cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/
+            title: "PowerPyx: Ed Comics Universe card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Ed_Universe_Comic_Card_Locations
+            title: "IGN: all Ed Universe comic card locations"
+            accessed: 2026-12-05
+      - id: cards-ed-comics-25
+        area: vice-dale-county
+        section: "Ed Comics Universe"
+        location: "#25 Funny Bones: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Balsero, in the kitchen drawer of an abandoned trailer home: the VI Field Guide (open the kitchen drawer) and PowerPyx agree, and IGN puts it in the bottom drawer of a cabinet in the kitchen of a white mobile home on NW 24th Pl in southern Balsero. gta.wiki's pin (labelled Funny Bones (Light Blue), Vice City) has no text. Balsero has no area of its own, so the row sits on Vice-Dale County, as the earlier sets' Balsero rows do. This is the Blue card (VI Field Guide, PowerPyx; IGN calls it Light Blue, as does gta.wiki's pin label). Number 25: PowerPyx prints it as Card 25 and the VI Field Guide as 25; gta.wiki's table is empty (card numbers 1 to 36 only) and IGN prints no numbers (its name and colour match). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start; no source ties the card to a mission. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/ed-comics-universe/
+            title: "VI Field Guide: Ed Comics Universe cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/
+            title: "PowerPyx: Ed Comics Universe card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Ed_Universe_Comic_Card_Locations
+            title: "IGN: all Ed Universe comic card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-ed-comics-08
+        area: vice-dale-county
+        section: "Ed Comics Universe"
+        location: "#08 Diagnosis: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "South Vice-Dale County, on a billboard beside the highway between Hamlet and Southside, the card on the walkway up top, reached by its ladder: the VI Field Guide and PowerPyx (on the gantry; by the highway) agree, and IGN puts it on the corner of the catwalk of the billboard over I-97 in southeastern Bluegrass. gta.wiki's pin (labelled Diagnosis (Pink), Vice City) has no text. Place difference (gate unchanged): between Hamlet and Southside in South Vice-Dale County (VI Field Guide, PowerPyx) against southeastern Bluegrass (IGN); both are Vice-Dale County, so the row sits on Vice-Dale County. Walkway (VI Field Guide), gantry (PowerPyx) and catwalk corner (IGN) are wording differences. This is the Pink card (VI Field Guide, PowerPyx, IGN, gta.wiki's pin label). Number 8: PowerPyx prints it as Card 8 (PowerPyx types the name Diangosis) and the VI Field Guide as 8; gta.wiki's table is empty (card numbers 1 to 36 only) and IGN prints no numbers (its name and colour match). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start; no source ties the card to a mission. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/ed-comics-universe/
+            title: "VI Field Guide: Ed Comics Universe cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/
+            title: "PowerPyx: Ed Comics Universe card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Ed_Universe_Comic_Card_Locations
+            title: "IGN: all Ed Universe comic card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-ed-comics-29
+        area: vice-dale-county
+        section: "Ed Comics Universe"
+        location: "#29 Femi-Nemesis: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "VCIA, inside the trailer southwest of the Pawn City pawn shop that you can walk into, the card on a washing machine: the VI Field Guide (southwest of the pawn shop; the trailer you can walk into) and PowerPyx (inside a trailer home, sitting on a washing machine) agree, and IGN puts it on top of the washing machine in the middle of the green and white mobile home on SW 19th St in eastern VCIA. gta.wiki's pin (labelled Femi-Nemesis (Silver), Vice City) has no text. The airport (VCIA) has no area of its own, so the row sits on Vice-Dale County, as Narcos 14 does. VCIA is also the start of the main mission VCIA Takedown (gated after Welcome to Vice City), so a line may not say VCIA. This is the Silver card (VI Field Guide, PowerPyx, IGN, gta.wiki's pin label). Number 29: PowerPyx prints it as Card 29 and the VI Field Guide as 29; gta.wiki's table is empty (card numbers 1 to 36 only) and IGN prints no numbers (its name and colour match). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start; no source ties the card to a mission. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/ed-comics-universe/
+            title: "VI Field Guide: Ed Comics Universe cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/
+            title: "PowerPyx: Ed Comics Universe card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Ed_Universe_Comic_Card_Locations
+            title: "IGN: all Ed Universe comic card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-ed-comics-36
+        area: vice-dale-county
+        section: "Ed Comics Universe"
+        location: "#36 Right Wing: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "VCIA, on a table inside one of the apartments at Park Apartments by the airport: the VI Field Guide and PowerPyx agree, and IGN puts it on top of the table near the door in an apartment on the first floor of the Park Apartments complex, behind the bench with teddy bears on it, on El Joven Blvd in eastern VCIA. gta.wiki's pin (labelled Rightwing (Gold), Vice City) has no text. The airport (VCIA) has no area of its own, so the row sits on Vice-Dale County, as Narcos 14 does. VCIA is also the start of the main mission VCIA Takedown (gated after Welcome to Vice City), so a line may not say VCIA. This is the Gold card (VI Field Guide, PowerPyx, IGN, gta.wiki's pin label). Number 36: PowerPyx prints it as Card 36 and the VI Field Guide as 36; gta.wiki's table is empty (card numbers 1 to 36 only) and IGN prints no numbers (its name and colour match). Gate: Welcome to Vice City, which opens Vice City (the Kenton sets use it too); Vice City, Vice Beach and Vice-Dale places take it, and the area itself is open from the start; no source ties the card to a mission. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/ed-comics-universe/
+            title: "VI Field Guide: Ed Comics Universe cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/
+            title: "PowerPyx: Ed Comics Universe card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Ed_Universe_Comic_Card_Locations
+            title: "IGN: all Ed Universe comic card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-ed-comics-02
+        area: ambrosia
+        section: "Ed Comics Universe"
+        location: "#02 Capsule: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Ambrosia, inside a trailer home, the card sitting on top of the toilet: the VI Field Guide and PowerPyx agree, and IGN puts it on top of a toilet in the bathroom of a green mobile home on Birch St in western Ambrosia. gta.wiki's pin (labelled Capsule, Ambrosia) has the text on top of the toilet tank. This is the Pink card (VI Field Guide, PowerPyx, IGN). Number 2: PowerPyx prints it as Card 2 and the VI Field Guide as 2; gta.wiki's table is empty (card numbers 1 to 36 only) and IGN prints no numbers (its name and colour match). Gate: Gone Fishing, the set's own: no source ties the card to a mission, gta.wiki unlocks the set then, and the earlier card sets' Kelly rows use it even though the VI Field Guide files Kelly County under Chapter 2. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/ed-comics-universe/
+            title: "VI Field Guide: Ed Comics Universe cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/
+            title: "PowerPyx: Ed Comics Universe card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Ed_Universe_Comic_Card_Locations
+            title: "IGN: all Ed Universe comic card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-ed-comics-05
+        area: port-gellhorn
+        section: "Ed Comics Universe"
+        location: "#05 General Surgeon: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Port Gellhorn, inside a trailer home behind the Dirt Merchants mod shop, the card stuck to the fridge door: the VI Field Guide (behind the shop; stuck to the fridge door) and PowerPyx (on a fridge door inside a trailer home, behind the shop) agree, IGN puts it on the side of a fridge in a green mobile home in the corner of a lot off Orchard Ave, and Push Square (the sky blue trailer in the trailer park south of Orchard Ave and the Dirt Merchants Mod Shop at the southern-most point of Port Gellhorn, on the fridge inside) agrees on the fridge. gta.wiki's pin (labelled General Surgeon, Port Gellhorn) has the text in the trailer to far left; not relied on. Detail difference (place and gate unchanged): the trailer is green (IGN) or sky blue (Push Square). Push Square says the trailer park is marked for one of Dunk's Robbery Tips (an optional mission, opens after Breakfast Run); no tier-A guide says so, and it is not a gate. CONFLICT for the owner, gate only: the card is behind the Dirt Merchants mod shop (VI Field Guide, PowerPyx), a POI gated Ambulance Chaser, so the Nine1Nine card 4 ruling (a card beside or behind a later-gated POI takes its gate when its detail names it) would put the row at Ambulance Chaser; IGN names no shop. The row stays at the set's Kelly gate and a line that names the shop is not safe without the ruling. This is the Pink card (VI Field Guide, PowerPyx, IGN). Number 5: PowerPyx prints it as Card 5 and the VI Field Guide as 5, Push Square as #5; gta.wiki's table is empty (card numbers 1 to 36 only) and IGN prints no numbers (its name and colour match). Gate: Gone Fishing, the set's own: no source ties the card to a mission, gta.wiki unlocks the set then, and the earlier card sets' Kelly rows use it even though the VI Field Guide files Kelly County under Chapter 2. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/ed-comics-universe/
+            title: "VI Field Guide: Ed Comics Universe cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/
+            title: "PowerPyx: Ed Comics Universe card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Ed_Universe_Comic_Card_Locations
+            title: "IGN: all Ed Universe comic card locations"
+            accessed: 2026-12-05
+          - url: https://www.pushsquare.com/guides/gta-6-ed-comics-universe-card-locations
+            title: "Push Square: ED Comics Universe card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-ed-comics-10
+        area: port-gellhorn
+        section: "Ed Comics Universe"
+        location: "#10 Side Effect: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Port Gellhorn, in the bedroom of the enterable trailer in the middle of the trailer area northwest of Dunk's trailer: the VI Field Guide (the trailer in the middle can be entered; the card is in its bedroom) and PowerPyx (in the bedroom of a trailer home, northwest of Dunk's trailer) agree, IGN puts it on top of a dresser against the wall of a bedroom inside a red trailer off Crescent Ct in central Port Gellhorn, and Push Square (a red and white trailer north of Sarena's Bargain Store; in the bedroom area on the right, on top of the chest of drawers) agrees on the bedroom. gta.wiki's pin (labelled Side Effect, Port Gellhorn) has the text in the bedroom of the trailer. Detail differences (place and gate unchanged): the trailer is red (IGN) or red and white (Push Square); the furniture is a dresser (IGN) or a chest of drawers (Push Square). Dunk's is part of the optional mission Dunk's Robbery Tips (opens after Breakfast Run) and Bargain is part of the POI Bargain World (Ambulance Chaser), both gated later than this row, so a line may not name Dunk's trailer or the Bargain Store. This is the Blue card (VI Field Guide, PowerPyx; IGN calls it Light Blue). Number 10: PowerPyx prints it as Card 10 and the VI Field Guide as 10, Push Square as #10; gta.wiki's table is empty (card numbers 1 to 36 only) and IGN prints no numbers (its name and colour match). Gate: Gone Fishing, the set's own: no source ties the card to a mission, gta.wiki unlocks the set then, and the earlier card sets' Kelly rows use it even though the VI Field Guide files Kelly County under Chapter 2. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/ed-comics-universe/
+            title: "VI Field Guide: Ed Comics Universe cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/
+            title: "PowerPyx: Ed Comics Universe card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Ed_Universe_Comic_Card_Locations
+            title: "IGN: all Ed Universe comic card locations"
+            accessed: 2026-12-05
+          - url: https://www.pushsquare.com/guides/gta-6-ed-comics-universe-card-locations
+            title: "Push Square: ED Comics Universe card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-ed-comics-27
+        area: port-gellhorn
+        section: "Ed Comics Universe"
+        location: "#27 Funny Bones: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Port Gellhorn, at the very top of the water tower in the north of the town: the VI Field Guide and PowerPyx (on top of a water tower) agree, IGN puts it on top of the Port Gellhorn water tower under a chair on the northern side of the town off Old Post Rd, and Push Square (the water tower in northern Port Gellhorn; climb to the very top; the card on the ground next to a plastic chair) agrees. gta.wiki's pin (labelled Funny Bones, Port Gellhorn) has the text at the top of the water tower. Detail difference (place and gate unchanged): under a chair (IGN) or on the ground next to a plastic chair (Push Square). This is the Orange card (VI Field Guide, PowerPyx, IGN). Number 27: PowerPyx prints it as Card 27 and the VI Field Guide as 27, Push Square as #27; gta.wiki's table is empty (card numbers 1 to 36 only) and IGN prints no numbers (its name and colour match). Gate: Gone Fishing, the set's own: no source ties the card to a mission, gta.wiki unlocks the set then, and the earlier card sets' Kelly rows use it even though the VI Field Guide files Kelly County under Chapter 2. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/ed-comics-universe/
+            title: "VI Field Guide: Ed Comics Universe cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/
+            title: "PowerPyx: Ed Comics Universe card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Ed_Universe_Comic_Card_Locations
+            title: "IGN: all Ed Universe comic card locations"
+            accessed: 2026-12-05
+          - url: https://www.pushsquare.com/guides/gta-6-ed-comics-universe-card-locations
+            title: "Push Square: ED Comics Universe card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-ed-comics-23
+        area: port-gellhorn
+        section: "Ed Comics Universe"
+        location: "#23 Fornicator: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Gellhorn Raceway, on the beach just west of the raceway, beside a couch: the VI Field Guide (beside a couch) and PowerPyx (west of the raceway, next to a couch) agree, and IGN puts it on the sand near the water next to a couch and a gnome off Pitchpole Rd in western Gellhorn. gta.wiki's pin (labelled The Fornicator, Leonida) has the text next to the couch. Gate: the guides' landmark is the raceway (the POI Gellhorn International Raceway, gated Ambulance Chaser), but the card is on the beach west of it, not at or on the POI, so the owner's POI rule (Ratface 27 and 33, 2026-12-05) does not apply (the Right Wing 7 reading, east of Moses' place; Nine1Nine card 4 was behind a billboard at the track): the row stays at the set's Kelly gate and the line leaves the raceway out. IGN's western Gellhorn is Port Gellhorn (alias Gellhorn), so the row sits on Port Gellhorn, as Nine1Nine 4 does. This is the Pink card (VI Field Guide, PowerPyx, IGN). Number 23: PowerPyx prints it as Card 23 and the VI Field Guide as 23; gta.wiki's table is empty (card numbers 1 to 36 only) and IGN prints no numbers (its name and colour match). Gate: Gone Fishing, the set's own: no source ties the card to a mission, gta.wiki unlocks the set then, and the earlier card sets' Kelly rows use it even though the VI Field Guide files Kelly County under Chapter 2. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/ed-comics-universe/
+            title: "VI Field Guide: Ed Comics Universe cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/
+            title: "PowerPyx: Ed Comics Universe card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Ed_Universe_Comic_Card_Locations
+            title: "IGN: all Ed Universe comic card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-ed-comics-19
+        area: kelly-county
+        section: "Ed Comics Universe"
+        location: "#19 MR.I: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "Buckskin Swamp, on a barrel on the dock east of the Kowaachobee Cafe & Bar: the VI Field Guide and PowerPyx agree, and IGN puts it on top of a barrel in the middle of a bridge out into the swamp near the Omega Pkwy in southern Buckskin Swamp. gta.wiki's pin (labelled MR.I (Light Blue), Leonida) has no text. Structure difference (place and gate unchanged): a dock east of the cafe (VI Field Guide, PowerPyx) against the middle of a bridge near Omega Pkwy (IGN). Gate: the guides' landmark is the Kowaachobee Cafe & Bar (a POI gated Ambulance Chaser), but the card is on a dock east of it, not at or on the POI, so the owner's POI rule (Ratface 27 and 33, 2026-12-05) does not apply (the Right Wing 7 reading, east of Moses' place): the row stays at the set's Kelly gate and the line leaves the cafe out. Buckskin Swamp is not an area, so the row sits on Kelly County. This is the Blue card (VI Field Guide, PowerPyx; IGN calls it Light Blue, as does gta.wiki's pin label). Number 19: PowerPyx prints it as Card 19 and the VI Field Guide as 19; gta.wiki's table is empty (card numbers 1 to 36 only) and IGN prints no numbers (its name and colour match). Gate: Gone Fishing, the set's own: no source ties the card to a mission, gta.wiki unlocks the set then, and the earlier card sets' Kelly rows use it even though the VI Field Guide files Kelly County under Chapter 2. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/ed-comics-universe/
+            title: "VI Field Guide: Ed Comics Universe cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/
+            title: "PowerPyx: Ed Comics Universe card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Ed_Universe_Comic_Card_Locations
+            title: "IGN: all Ed Universe comic card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-ed-comics-22
+        area: kelly-county
+        section: "Ed Comics Universe"
+        location: "#22 Fornicator: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: safe-bound
+          note: "Buckskin Swamp, in the tower at King Gator Adventure Golf that looks down on hole 17: the VI Field Guide and PowerPyx (overlooking Hole 17) agree, and IGN puts it on top of a barrel in a tower in the center of the King Gator Adventure Golf course. gta.wiki's pin (labelled The Fornicator, Leonida) has the text in the tower by hole 17 (the snake pit): take the walkway. This is the Blue card (VI Field Guide, PowerPyx; IGN calls it Light Blue). Number 22: PowerPyx prints it as Card 22 and the VI Field Guide as 22; gta.wiki's table is empty (card numbers 1 to 36 only) and IGN prints no numbers (its name and colour match). Gate: Welcome to Vice City, a safe bound (owner rulings Wrath 11 and Ratface 27 and 33, 2026-12-05: a card at or on a later-gated POI takes that POI's gate; the line may name the POI): the card is inside the tower of the King Gator Adventure Golf course, the POI King Gator Adventure Golf (gated Welcome to Vice City, later than the Kelly set gate Gone Fishing); no source ties the card to a mission or shows the course reachable earlier, so Welcome to Vice City is the latest plausible reading even though the set's Kelly gate is Gone Fishing. Buckskin Swamp is not an area, so the row sits on Kelly County; the POI's own area is Vice-Dale County, which no guide says. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/ed-comics-universe/
+            title: "VI Field Guide: Ed Comics Universe cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/
+            title: "PowerPyx: Ed Comics Universe card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Ed_Universe_Comic_Card_Locations
+            title: "IGN: all Ed Universe comic card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-ed-comics-24
+        area: kelly-county
+        section: "Ed Comics Universe"
+        location: "#24 Fornicator: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: "South Kelly County, outside the Xero Gas food mart, right next to the gumball machine: the VI Field Guide and PowerPyx (sitting next to a gumball machine) agree, and IGN puts it on top of a trash can against the wall next to the side entrance to the Xero gas station in northern South Kelly County. gta.wiki's pin (labelled The Fornicator, Leonida) has the text found on the grey trashcan to the left of the gumball machine next to the petrol station entrance. Detail difference (place and gate unchanged): next to the gumball machine (VI Field Guide, PowerPyx) and on a trash can by the side entrance (IGN, gta.wiki). Xero is part of the POI Xero Car Wash (Welcome to Vice City), gated later than this row, so a line may not say Xero. South Kelly County is not an area, so the row sits on Kelly County. This is the Orange card (VI Field Guide, PowerPyx, IGN). Number 24: PowerPyx prints it as Card 24 and the VI Field Guide as 24; gta.wiki's table is empty (card numbers 1 to 36 only) and IGN prints no numbers (its name and colour match). Gate: Gone Fishing, the set's own: no source ties the card to a mission, gta.wiki unlocks the set then, and the earlier card sets' Kelly rows use it even though the VI Field Guide files Kelly County under Chapter 2. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/ed-comics-universe/
+            title: "VI Field Guide: Ed Comics Universe cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/
+            title: "PowerPyx: Ed Comics Universe card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Ed_Universe_Comic_Card_Locations
+            title: "IGN: all Ed Universe comic card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-ed-comics-03
+        area: belville
+        section: "Ed Comics Universe"
+        location: "#03 Capsule: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Belville, on the low wall of the car park of the public toilets on the east side of the town: the VI Field Guide (on the low wall around their parking area; east side) and PowerPyx (on the low wall in the parking area of some public toilets, east of Belville) agree, and IGN puts it on the concrete barrier separating the sand and the parking lot near the beach in eastern Belville. gta.wiki's pin (labelled Capsule, Leonida) has the text in the parking lot with a bucket and a shovel and is matched to this card by place, not by a label; not relied on. Detail difference (place and gate unchanged): low wall (VI Field Guide, PowerPyx) against a concrete barrier (IGN). This is the Orange card (VI Field Guide, PowerPyx, IGN). Number 3: PowerPyx prints it as Card 3 and the VI Field Guide as 3; gta.wiki's table is empty (card numbers 1 to 36 only) and IGN prints no numbers (its name and colour match). Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Leonard County under Chapter 3, but no source ties the card to a mission, and the earlier card sets' Leonard rows use this gate. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/ed-comics-universe/
+            title: "VI Field Guide: Ed Comics Universe cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/
+            title: "PowerPyx: Ed Comics Universe card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Ed_Universe_Comic_Card_Locations
+            title: "IGN: all Ed Universe comic card locations"
+            accessed: 2026-12-05
+          - url: https://gta.wiki/w/Collectible_Card_Sets
+            title: "gta.wiki: Collectible Card Sets"
+            accessed: 2026-12-05
+      - id: cards-ed-comics-11
+        area: lummox-county
+        section: "Ed Comics Universe"
+        location: "#11 Side Effect: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: "Lake Tallaloko, at Finn's Diner on the east side of the lake, the card lying on the counter: the VI Field Guide and PowerPyx agree, and IGN puts it on top of the ledge in front of the Finn's Diner kiosk next to the closed Tallaloko gas station in southern East Lummox County east of Lake Tallaloko. gta.wiki's pin (labelled Side Effect (Pink), Leonida) has no text. Detail difference (place and gate unchanged): the counter (VI Field Guide, PowerPyx) against the ledge in front of the kiosk (IGN). Lake Tallaloko is not an area, so the row sits on Lummox County, as Right Wing 21 does. This is the Pink card (VI Field Guide, PowerPyx, IGN, gta.wiki's pin label). Number 11: PowerPyx prints it as Card 11 and the VI Field Guide as 11; gta.wiki's table is empty (card numbers 1 to 36 only) and IGN prints no numbers (its name and colour match). Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Lummox County under Chapter 2, but no source ties the card to a mission, and the earlier card sets' Lummox rows use this gate. (2026-12-05)"
+        sources:
+          - url: https://vifieldguide.com/collectibles/collectible-cards/ed-comics-universe/
+            title: "VI Field Guide: Ed Comics Universe cards"
+            accessed: 2026-12-05
+          - url: https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/
+            title: "PowerPyx: Ed Comics Universe card set locations"
+            accessed: 2026-12-05
+          - url: https://www.ign.com/wikis/gta-6/All_Ed_Universe_Comic_Card_Locations
+            title: "IGN: all Ed Universe comic card locations"
             accessed: 2026-12-05
           - url: https://gta.wiki/w/Collectible_Card_Sets
             title: "gta.wiki: Collectible Card Sets"
