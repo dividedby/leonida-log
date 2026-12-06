@@ -3930,13 +3930,6 @@ export const SPOT_SUMMARY_LINES: Record<string, string[]> = {
     "Southside: Violet Villas gate, SW 3rd Avenue (The Click).",
     "Discount Liquors, Vice City, Vice-Dale County (gtaboss).",
   ],
-  "street-art-mattress-433": [
-    "Listed with the mattresses, Balsero (VIFG).",
-    "Balsero, number 3 on the mattress page (PowerPyx).",
-    "Balsero (allthings.how).",
-    "Salton: SW 6th Avenue; multicoloured building facing parking bay (The Click).",
-    "Marbles, Salton, Vice City, Vice-Dale County (gtaboss).",
-  ],
   "street-art-tires-140": [
     "Listed with the tires, Vice City and Vice-Dale (VIFG).",
     "These are in the city, but which neighbourhood each one is in isn't known yet, so they aren't on a county checklist (VIFG).",
@@ -3975,13 +3968,6 @@ export const SPOT_SUMMARY_LINES: Record<string, string[]> = {
     "Ocean Beach (allthings.how).",
     "Ocean Beach: courtyard near Trinity Theater and Lickety Split (The Click).",
     "Ferruccio Tucci, Ocean Beach 2, Vice Beach, Vice-Dale County (gtaboss).",
-  ],
-  "street-art-fridge-207": [
-    "Listed with the fridges, Ocean Beach (VIFG).",
-    "Ocean Beach, number 3 on the fridge page (PowerPyx).",
-    "Ocean Beach (allthings.how).",
-    "Salton: residential alley west of Westbrook Drive (The Click).",
-    "Liquor Store, Vice City, Vice-Dale County (gtaboss).",
   ],
   "street-art-armchair-11": [
     "Listed with the armchairs, Ocean Beach (VIFG).",
@@ -4027,7 +4013,7 @@ export const SPOT_SUMMARY_LINES: Record<string, string[]> = {
     "Ocean Beach, number 7 on the TV page (PowerPyx).",
     "Ocean Beach (allthings.how).",
     "Ocean Beach: Prestige Firearms / Leonida National Bank, Barlow Street (The Click).",
-    "Prestige Firearms, Vice Beach (the pin's type is not shown, so it is not matched) (gtaboss).",
+    "Prestige Firearms, Vice Beach (gtaboss).",
   ],
   "street-art-tv-458": [
     "Listed with the TVs, Ocean Beach (VIFG).",
@@ -4090,16 +4076,7 @@ export const SPOT_SUMMARY_LINES: Record<string, string[]> = {
     "Ocean Beach, number 13 on the cone page (PowerPyx).",
     "Ocean Beach (allthings.how).",
     "Ocean Beach: Accum Tower rear door, Thompson Court (The Click).",
-    "Venus Fitness, Vice Beach (row id safety-cone-060 carries no in-game number, and the pin shares no name with The Click's entry, so it is not matched) (gtaboss).",
-  ],
-  "street-art-cone-293": [
-    "Listed with the cones, Vice City and Vice-Dale (VIFG).",
-    "These are in the city, but which neighbourhood each one is in isn't known yet, so they aren't on a county checklist (VIFG).",
-    "On Starfish Island (VIFG).",
-    "Starfish Island, number 2 on the cone page (PowerPyx).",
-    "Starfish Island (allthings.how).",
-    "Tequesta: Ryder Construction, South Vice Avenue / Harbor Sound Drive (The Click).",
-    "Tequesta East Bar, Vice City, Vice-Dale County (gtaboss).",
+    "Venus Fitness, Vice Beach (gtaboss).",
   ],
   "street-art-cone-344": [
     "Listed with the cones, Ocean Beach (VIFG).",
