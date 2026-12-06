@@ -90,7 +90,8 @@ describe("/more/collections", () => {
 
   it("heads the page More, Collections and the sets at 100% over the visible sets", () => {
     const view = collectionsView(real, "ambulance-chaser", new Map());
-    const first = view.groups[0].rows[0];
+    // A hand-counted set: a complete one reaches 100% from ticks (ADR 0023).
+    const first = view.groups.flatMap((g) => g.rows).find((r) => !r.complete)!;
     state.counts = new Map([[first.id, first.total]]);
     const markup = render();
     expect(markup).toContain(">More<");
@@ -151,8 +152,8 @@ describe("/more/collections", () => {
     const view = collectionsView(real, "ambulance-chaser", new Map());
     const row = view.groups
       .flatMap((g) => g.rows)
-      .find((r) => r.completionTarget !== null)!;
-    expect(row, "a visible set with a 100% target").toBeDefined();
+      .find((r) => r.completionTarget !== null && !r.complete)!;
+    expect(row, "a hand-counted set with a 100% target").toBeDefined();
     state.counts = new Map([[row.id, row.completionTarget!]]);
     const markup = render();
     expect(markup).toContain(`${row.completionTarget} of ${row.total}`);
@@ -216,7 +217,8 @@ describe("/more/collections", () => {
 
   it("posts each stepper the stored count one off, clamped, with the set id", () => {
     const view = collectionsView(real, "ambulance-chaser", new Map());
-    const rows = view.groups.flatMap((g) => g.rows);
+    // Hand-counted sets only: a complete set's count is read-only (ADR 0023).
+    const rows = view.groups.flatMap((g) => g.rows).filter((r) => !r.complete);
     // One at 0, one at the total, the rest in between.
     state.counts = new Map([
       [rows[0].id, 0],
