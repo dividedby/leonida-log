@@ -477,3 +477,35 @@ describe("search matches a spot on its section", () => {
     expect(ids("zephyr hollow", "m5")).toEqual([["sec1", ["sec1-05"]]]);
   });
 });
+
+describe("real data: Card sets with all 18 sets listed (ADR 0023)", () => {
+  const real = loadCurated();
+  const last = real.missions[real.missions.length - 1].slug;
+  const cardSets = real.collectibles.find((s) => s.id === "card-sets");
+
+  it("counts ticked sets, not the hand count: read-only, no partial-list note, 15 for 100% and 3 for the trophy", () => {
+    const view = setPageView(real, last, none, new Map(), "card-sets");
+    // complete means the page shows no stepper and no "More spots are on the way" line
+    expect(view?.counter.complete).toBe(true);
+    expect(view?.subtitle).toBe("0 of 18 sets");
+    expect(view?.counter.ticks).toEqual({ completion: 15, trophy: 3 });
+  });
+
+  it("keeps a saved hand count as the 'You had counted' line until the ticked sets reach it", () => {
+    const counts = new Map([["card-sets", 2]]);
+    expect(
+      setPageView(real, last, none, counts, "card-sets")?.counter.oldCount,
+    ).toBe(2);
+    const sections = [
+      ...new Set((cardSets?.spots ?? []).map((p) => p.section)),
+    ];
+    const ticked = new Set(
+      (cardSets?.spots ?? [])
+        .filter((p) => sections.slice(0, 2).includes(p.section))
+        .map((p) => p.id),
+    );
+    const view = setPageView(real, last, ticked, counts, "card-sets");
+    expect(view?.counter.found).toBe(2);
+    expect(view?.counter.oldCount).toBeNull();
+  });
+});
