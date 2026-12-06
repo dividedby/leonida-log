@@ -240,16 +240,15 @@ describe("real curated data", () => {
     expect(rows("sunset", "party-hard")).toContain("bad-driver");
   });
 
-  it("shows Clock Out and Ring the Bell! while Swamped is current, not before", () => {
+  it("shows Clock Out from Day Release and Ring the Bell! from Swamped, not before", () => {
     const gate = data.gates.find((g) => g.mission === "tourist-trap");
     if (!gate) throw new Error("no gate tourist-trap");
     const rows = (current: string) =>
       gateOptionals(data, gate, current).map((r) => r.mission.slug);
-    expect(rows("swamped")).toEqual(
-      expect.arrayContaining(["clock-out", "ring-the-bell"]),
-    );
-    expect(rows("day-release")).not.toContain("clock-out");
+    expect(rows("day-release")).toContain("clock-out");
     expect(rows("day-release")).not.toContain("ring-the-bell");
+    expect(rows("swamped")).toContain("ring-the-bell");
+    expect(rows("swamped")).not.toContain("clock-out");
   });
 
   it("lists optional strands that never close as safe to leave, from their opening mission", () => {
@@ -280,7 +279,7 @@ describe("real curated data", () => {
     ["company-cars", "the-last-mile-passing-the-torch", true],
     ["another-life", "the-last-mile-passing-the-torch", false],
     ["sunset", "thats-where-the-money-is", true],
-    ["vcia-takedown", "thats-where-the-money-is", false],
+    ["vcia-takedown", "thats-where-the-money-is", true],
   ])(
     "at %s, the never-closing strand %s is safe to leave: %s",
     (current, slug, expected) => {
@@ -293,7 +292,7 @@ describe("real curated data", () => {
     [
       "the-cartel-heist",
       "yasmanis-atm-jobs",
-      "first-impressions",
+      "credit-check",
       "the-cartel-heist",
     ],
     ["sunset", "its-a-date", "photo-shoot", "making-gainz"],

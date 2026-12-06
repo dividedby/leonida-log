@@ -1911,7 +1911,7 @@ pois:
     area: port-gellhorn
     evidence:
       basis: two-sources
-      note: KeenGamer has Jason recover at the motel on US-183 in Port Gellhorn and lose the room after Checking Out; gta.wiki agrees on both ends. The area is Port Gellhorn, as for the pool weights. gta.wiki says the room is had after Discharge Time; the motel-rent item is already open at What's in the Bag, so that is the gate.
+      note: "KeenGamer has Jason recover at the motel on US-183 in Port Gellhorn and lose the room after Checking Out; gta.wiki agrees on both ends, and Game8 JP says the base can't be used afterwards. The safehouse goes but the grounds stay reachable: two first-hand video descriptions (StraightTalk Gaming and Clunkin Facts; footage not checked) and two Reddit threads report the office and communal rooms open in Chapter 3 with the old room locked. Round 9 (2-unverified-items-checking-out#5). The area is Port Gellhorn, as for the pool weights. gta.wiki says the room is had after Discharge Time; the motel-rent item is already open at What's in the Bag, so that is the gate."
     sources:
       - url: https://www.keengamer.com/articles/guides/gta-6-chapter-2-guide-all-missables-and-things-to-do-before-checking-out/
         title: "KeenGamer: Chapter 2 missables"
@@ -1922,6 +1922,21 @@ pois:
       - url: https://gta.wiki/w/Safehouses_in_GTA_VI
         title: "gta.wiki: safehouses"
         accessed: "2026-11-29"
+      - url: https://game8.jp/gta6/843937
+        title: "Game8 JP: Checking Out, the motel base is lost"
+        accessed: "2026-12-03"
+      - url: https://www.youtube.com/watch?v=n9vqAdT_N7g
+        title: "Clunkin Facts (YouTube): Chapter 3 at the Starlet Motel; description read, footage not checked"
+        accessed: "2026-12-03"
+      - url: https://www.youtube.com/shorts/wQrmQFR4pGI
+        title: "StraightTalk Gaming (YouTube): Starlet Motel after Chapter 2; description read, footage not checked"
+        accessed: "2026-12-03"
+      - url: https://redd.it/1yaag2c
+        title: "r/GTAVI: returning to the motel in Chapter 3"
+        accessed: "2026-12-03"
+      - url: https://redd.it/1y7kt12
+        title: "r/grandtheftauto: back at the Starlet Motel mid-Chapter 3"
+        accessed: "2026-12-03"
   - id: ron-car-wash-salton
     name: RON Car Wash
     kind: service
