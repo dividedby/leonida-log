@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, it } from "vitest";
-import { fixtureData } from "../test-fixtures/curated";
+import { fixtureData, spotData } from "../test-fixtures/curated";
 import { openDatabase, type OpenedDatabase } from "./open";
 import {
   createRepository,
@@ -32,6 +32,7 @@ describe("progress", () => {
       currentMission: null,
       spoilerMode: "safe",
       theme: "system",
+      owns: { ultimate: false, "gta-plus": false },
     });
   });
 
@@ -47,6 +48,58 @@ describe("progress", () => {
       currentMission: "m3",
       spoilerMode: "open",
       theme: "dark",
+      owns: { ultimate: false, "gta-plus": false },
+    });
+  });
+
+  it("stores each edition apart and leaves the other settings and the mission alone", () => {
+    const file = dbs.fresh();
+    const first = open(file);
+    first.repo.setCurrentMission("m3");
+    first.repo.setTheme("dark");
+    first.repo.setOwns("ultimate", true);
+    expect(first.repo.getProgress().owns).toEqual({
+      ultimate: true,
+      "gta-plus": false,
+    });
+    first.repo.setOwns("gta-plus", true);
+    first.repo.setOwns("ultimate", false);
+    first.opened.close();
+
+    expect(open(file).repo.getProgress()).toEqual({
+      currentMission: "m3",
+      spoilerMode: "safe",
+      theme: "dark",
+      owns: { ultimate: false, "gta-plus": true },
+    });
+  });
+
+  it("sets an edition before onboarding, keeping the mission null", () => {
+    const { repo } = setup();
+    repo.setOwns("ultimate", true);
+    expect(repo.getProgress()).toMatchObject({
+      currentMission: null,
+      owns: { ultimate: true },
+    });
+  });
+
+  it.each([
+    [
+      "edition",
+      (r: ReturnType<typeof setup>["repo"]) =>
+        r.setOwns("deluxe" as never, true),
+    ],
+    [
+      "ownership",
+      (r: ReturnType<typeof setup>["repo"]) =>
+        r.setOwns("ultimate", "yes" as never),
+    ],
+  ])("rejects an invalid %s without writing", (_name, act) => {
+    const { repo } = setup();
+    expect(() => act(repo)).toThrow(InvalidValueError);
+    expect(repo.getProgress().owns).toEqual({
+      ultimate: false,
+      "gta-plus": false,
     });
   });
 
@@ -171,6 +224,22 @@ describe("setItemChecked", () => {
     expect(repo.checkedItemIds()).toEqual(new Set(["ch2"]));
     repo.setItemChecked("ch2", false);
     expect(repo.checkedItemIds().size).toBe(0);
+  });
+
+  it("ticks a collectible spot's id, and rejects it when the data lists no such spot", () => {
+    const opened = openDatabase(dbs.fresh());
+    connections.push(opened);
+    const withSpots = createRepository(opened.db, spotData());
+    withSpots.setItemChecked("sp1-02", true);
+    expect(withSpots.checkedItemIds()).toEqual(new Set(["sp1-02"]));
+    withSpots.toggleItem("sp3-01");
+    expect(withSpots.checkedItemIds()).toEqual(new Set(["sp1-02", "sp3-01"]));
+    withSpots.setItemChecked("sp1-02", false);
+    expect(withSpots.checkedItemIds()).toEqual(new Set(["sp3-01"]));
+    // The default fixture has no spots, so its repository doesn't know the id.
+    expect(() => setup().repo.setItemChecked("sp1-02", true)).toThrow(
+      UnknownRefError,
+    );
   });
 
   it.each([true, false])("rejects an unknown item (checked=%s)", (checked) => {
@@ -332,5 +401,70 @@ describe("poi visits", () => {
     expect(() => repo.setPoiFound(id, true)).toThrow(UnknownRefError);
     expect(() => repo.setPoiFound(id, false)).toThrow(UnknownRefError);
     expect(repo.poiVisits().size).toBe(0);
+  });
+});
+
+describe("search misses", () => {
+  type Row = { query: string; count: number; last_seen: string };
+  const rows = (opened: OpenedDatabase) =>
+    opened.sqlite
+      .prepare(
+        "select query, count, last_seen from search_misses order by query",
+      )
+      .all() as Row[];
+
+  it("writes the first miss with count 1 and the date", () => {
+    const { repo, opened } = setup();
+    repo.recordSearchMiss("flying car", "2026-12-02");
+    expect(rows(opened)).toEqual([
+      { query: "flying car", count: 1, last_seen: "2026-12-02" },
+    ]);
+  });
+
+  it("counts a repeat and moves last_seen", () => {
+    const { repo, opened } = setup();
+    repo.recordSearchMiss("flying car", "2026-12-02");
+    repo.recordSearchMiss("flying car", "2026-12-05");
+    repo.recordSearchMiss("other", "2026-12-05");
+    expect(rows(opened)).toEqual([
+      { query: "flying car", count: 2, last_seen: "2026-12-05" },
+      { query: "other", count: 1, last_seen: "2026-12-05" },
+    ]);
+  });
+
+  it("blocks a new key at 2,000 rows but still counts an existing one", () => {
+    const { repo, opened } = setup();
+    const insert = opened.sqlite.prepare(
+      "insert into search_misses (query, count, last_seen) values (?, 1, '2026-01-01')",
+    );
+    opened.sqlite.transaction(() => {
+      for (let i = 0; i < 2000; i++) insert.run(`q${i}`);
+    })();
+
+    repo.recordSearchMiss("brand new", "2026-12-02");
+    expect(rows(opened)).toHaveLength(2000);
+    expect(rows(opened).some((r) => r.query === "brand new")).toBe(false);
+
+    repo.recordSearchMiss("q7", "2026-12-02");
+    expect(rows(opened).find((r) => r.query === "q7")).toEqual({
+      query: "q7",
+      count: 2,
+      last_seen: "2026-12-02",
+    });
+    expect(rows(opened)).toHaveLength(2000);
+  });
+
+  it("admits a new key again once a row is gone", () => {
+    const { repo, opened } = setup();
+    const insert = opened.sqlite.prepare(
+      "insert into search_misses (query, count, last_seen) values (?, 1, '2026-01-01')",
+    );
+    opened.sqlite.transaction(() => {
+      for (let i = 0; i < 2000; i++) insert.run(`q${i}`);
+    })();
+    opened.sqlite.exec("delete from search_misses where query = 'q0'");
+    repo.recordSearchMiss("brand new", "2026-12-02");
+    expect(rows(opened)).toHaveLength(2000);
+    expect(rows(opened).some((r) => r.query === "brand new")).toBe(true);
   });
 });

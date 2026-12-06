@@ -4,6 +4,7 @@ import { fixtureRaw, type FixtureRaw } from "./test-fixtures/curated";
 import {
   contentOverlap,
   longestSharedRun,
+  nearCopies,
   trophyChapterNameLeaks,
   trophyMissionTitleLeaks,
   trophyNearCopies,
@@ -128,6 +129,8 @@ describe("longestSharedRun", () => {
     ["Launder $250,000 now", "launder $250k", 2],
     ["Spend $100,000 in shops", "spend 100k in shops", 4],
     ["Kill 5 in ONE focus!", "five kills in one Focus use", 3],
+    ["go north-east of Key Lento", "Go northeast of key lento", 6],
+    ["inside Chicky's Tiki Bar", "inside Chicky’s Tiki Bar", 4],
     ["one two three", "three two one", 1],
     ["alpha beta", "gamma delta", 0],
     ["", "anything", 0],
@@ -234,5 +237,17 @@ describe("trophyNearCopies", () => {
         tr2: ["Perform the task a single time, quickly."],
       }),
     ).toEqual([]);
+  });
+});
+
+describe("nearCopies", () => {
+  it("returns each text's id with the line it copies, comparing a text only with its own lines", () => {
+    const texts = [
+      { id: "a", text: "Perform the task a single time" },
+      { id: "b", text: "Perform the task a single time" },
+    ];
+    expect(
+      nearCopies(texts, { a: ["Perform the task a single time, quickly."] }),
+    ).toEqual([{ id: "a", line: "Perform the task a single time, quickly." }]);
   });
 });

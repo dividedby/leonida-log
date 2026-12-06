@@ -110,6 +110,7 @@ function detailOf(poi: Poi): string {
   return [lead, poi.fee ?? ""].filter((part) => part !== "").join(" · ");
 }
 
+/** One POI's row as the Places screen shows it: the kind is its section's heading. */
 function placeRow(
   data: CuratedData,
   current: string,
@@ -192,6 +193,35 @@ const KIND_LABELS: Record<PoiKind, string> = {
   service: "Service",
   activity: "Activity",
 };
+
+/**
+ * A POI's row for search results (ADR 0020): the Places row with the kind first
+ * on the detail line ("Training · Strength · Free", "Landmark"), since results
+ * have no kind heading, and the area tag kept. As on the area sheet, only an
+ * unfound easter egg keeps its description (the spoiler bar's contents).
+ */
+export function searchPlaceRow(
+  data: CuratedData,
+  current: string,
+  poi: Poi,
+  visits: ReadonlySet<string>,
+  spoilerMode: SpoilerMode = "safe",
+): PlaceRowView {
+  const { description, detail, ...row } = placeRow(
+    data,
+    current,
+    poi,
+    visits,
+    spoilerMode,
+  );
+  return {
+    ...row,
+    ...(row.spoilered && description !== undefined ? { description } : {}),
+    detail: [KIND_LABELS[poi.kind], detail ?? ""]
+      .filter((part) => part !== "")
+      .join(" · "),
+  };
+}
 
 /** The area sheet's row order: service kinds, then discovery kinds. */
 const AREA_SHEET_KIND_ORDER: readonly PoiKind[] = [

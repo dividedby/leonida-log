@@ -1,9 +1,12 @@
 import {
   collectibleTexts,
+  itemTexts,
   normalizeAreaName,
+  optionalTexts,
   poiTexts,
   profileTexts,
   romanceTexts,
+  spotTexts,
   trainingTexts,
   trophyTexts,
   type CuratedData,
@@ -26,19 +29,26 @@ export function namesTitle(text: string, title: string): boolean {
   );
 }
 
+/** A main mission's names: its title and its aliases (ADR 0020, amended 2026-12-04). */
+export function missionNames(m: { title: string; aliases?: string[] }) {
+  return [m.title, ...(m.aliases ?? [])];
+}
+
 /**
  * Every place where curated text names an item's title earlier than the item
  * is visible. The earliest mission each kind of text can show at is the same
  * as for the area rule:
- *  - item title/how_to/location: its visible_after_mission,
- *  - optional mission title/note: its opens_after anchor,
+ *  - item title/how_to/location and aliases: its visible_after_mission,
+ *  - optional mission title/note and aliases: its opens_after anchor,
  *  - chapter name: the chapter's first mission,
  *  - main mission title and gate `lost` entry: the first mission,
  *  - training rule line, challenge title and requirement: the entry's
  *    visible_after_mission (ADR 0012),
- *  - POI name, description and fee: its visible_after_mission (ADR 0018),
+ *  - POI name, description, fee and aliases: its visible_after_mission
+ *    (ADR 0018, ADR 0020),
  *  - trophy name and requirement: its visible_after_mission (ADR 0014),
  *  - collectible set name: its visible_after_mission (ADR 0016),
+ *  - collectible spot location: the spot's own visible_after_mission (ADR 0023),
  *  - Romance level name/summary, raise and lower text and stakes lines, and
  *    Criminal profile tier moves/effects: the entry's visible_after_mission
  *    (ADR 0019).
@@ -60,14 +70,14 @@ export function itemTitleLeaks(data: CuratedData): string[] {
   };
 
   for (const item of data.items) {
-    check(
-      `item ${item.id}`,
-      `${item.title} ${item.how_to} ${item.location ?? ""}`,
-      orderOf(item.visible_after_mission),
-    );
+    for (const text of itemTexts(item)) {
+      check(`item ${item.id}`, text, orderOf(item.visible_after_mission));
+    }
   }
   for (const o of data.optionalMissions) {
-    check(`optional ${o.slug}`, `${o.title} ${o.note ?? ""}`, o.opensOrder);
+    for (const text of optionalTexts(o)) {
+      check(`optional ${o.slug}`, text, o.opensOrder);
+    }
   }
   for (const m of data.missions) {
     check(`mission ${m.slug}`, m.title, FIRST_MISSION_ORDER);
@@ -93,11 +103,127 @@ export function itemTitleLeaks(data: CuratedData): string[] {
   for (const t of collectibleTexts(data.collectibles)) {
     check(t.where, t.text, orderOf(t.visibleAfter));
   }
+  for (const t of spotTexts(data.collectibles)) {
+    check(t.where, t.text, orderOf(t.visibleAfter));
+  }
   for (const t of romanceTexts(data.romance)) {
     check(t.where, t.text, orderOf(t.visibleAfter));
   }
   for (const t of profileTexts(data.criminalProfile)) {
     check(t.where, t.text, orderOf(t.visibleAfter));
+  }
+  return leaks;
+}
+
+/**
+ * Every item text (title, how_to, location and each alias, ADR 0020) that
+ * contains the title or an alias of a main mission after the item's
+ * visible_after_mission, except the item's own gate, or one of `extra` (off-list objective titles the
+ * data tests add). A plain substring of the normalised text, stricter than the
+ * whole-word rules above.
+ */
+export function itemMissionTitleLeaks(
+  data: CuratedData,
+  extra: string[] = [],
+): string[] {
+  const orderOf = missionOrderOf(data);
+  const leaks: string[] = [];
+  for (const item of data.items) {
+    const visible = orderOf(item.visible_after_mission);
+    const banned = [
+      ...data.missions
+        .filter((m) => m.order > visible && m.slug !== item.before_gate)
+        .flatMap(missionNames),
+      ...extra,
+    ];
+    for (const text of itemTexts(item)) {
+      const norm = normalizeAreaName(text);
+      for (const title of banned) {
+        if (norm.includes(normalizeAreaName(title))) {
+          leaks.push(`${item.id} names ${title}`);
+        }
+      }
+    }
+  }
+  return leaks;
+}
+
+/**
+ * Every item text (aliases included) that contains the title of an optional
+ * mission that opens after the item's visible_after_mission.
+ */
+export function itemOptionalNameLeaks(data: CuratedData): string[] {
+  const orderOf = missionOrderOf(data);
+  const leaks: string[] = [];
+  for (const item of data.items) {
+    const visible = orderOf(item.visible_after_mission);
+    for (const text of itemTexts(item)) {
+      const norm = normalizeAreaName(text);
+      for (const o of data.optionalMissions) {
+        if (
+          o.opensOrder > visible &&
+          norm.includes(normalizeAreaName(o.title))
+        ) {
+          leaks.push(`${item.id} names ${o.title}`);
+        }
+      }
+    }
+  }
+  return leaks;
+}
+
+/**
+ * Every optional mission text (title, note and each alias, ADR 0020) that
+ * contains the title or an alias of a main mission after its `opens_after`
+ * anchor, except the first gate at or after its `closes_at` (the mission it is bound to), or
+ * one of `extra`.
+ */
+export function optionalMissionTitleLeaks(
+  data: CuratedData,
+  extra: string[] = [],
+): string[] {
+  const leaks: string[] = [];
+  for (const o of data.optionalMissions) {
+    const gate = data.gates.find(
+      (g) => o.closesOrder !== null && g.order >= o.closesOrder,
+    );
+    const banned = [
+      ...data.missions
+        .filter((m) => m.order > o.opensOrder && m.slug !== gate?.mission)
+        .flatMap(missionNames),
+      ...extra,
+    ];
+    for (const text of optionalTexts(o)) {
+      const norm = normalizeAreaName(text);
+      for (const title of banned) {
+        if (norm.includes(normalizeAreaName(title))) {
+          leaks.push(`${o.slug} names ${title}`);
+        }
+      }
+    }
+  }
+  return leaks;
+}
+
+/**
+ * Every optional mission text (title, note and each alias, ADR 0020) that
+ * contains the title of another optional mission that opens after its own
+ * `opens_after` anchor, as the item rule above does for items.
+ */
+export function optionalMissionOptionalNameLeaks(data: CuratedData): string[] {
+  const leaks: string[] = [];
+  for (const o of data.optionalMissions) {
+    for (const text of optionalTexts(o)) {
+      const norm = normalizeAreaName(text);
+      for (const other of data.optionalMissions) {
+        if (
+          other.opensOrder > o.opensOrder &&
+          norm.includes(normalizeAreaName(other.title))
+        ) {
+          leaks.push(`${o.slug} names ${other.title}`);
+        }
+      }
+    }
   }
   return leaks;
 }
@@ -155,6 +281,48 @@ export function trophyNameLeaks(
   return leaks;
 }
 
+/** An item's texts (aliases included) at its gate, as the shared rules read them. */
+function itemGatedTexts(data: CuratedData) {
+  return data.items.flatMap((item) =>
+    itemTexts(item).map((text) => ({
+      where: `item ${item.id}`,
+      text,
+      visibleAfter: item.visible_after_mission,
+    })),
+  );
+}
+
+/** An optional mission's texts (aliases included) at its `opens_after` anchor. */
+function optionalGatedTexts(data: CuratedData) {
+  return data.optionalMissions.flatMap((o) =>
+    optionalTexts(o).map((text) => ({
+      where: `optional ${o.slug}`,
+      text,
+      visibleAfter: o.opensAnchor,
+    })),
+  );
+}
+
+/** Every item text or alias that names a chapter before its first main mission. */
+export function itemChapterNameLeaks(data: CuratedData): string[] {
+  return chapterNameLeaks(itemGatedTexts(data), data);
+}
+
+/** Every item text or alias that names a trophy hidden at the item's gate. */
+export function itemTrophyNameLeaks(data: CuratedData): string[] {
+  return trophyNameLeaks(itemGatedTexts(data), data);
+}
+
+/** Every optional mission title, note or alias that names a chapter before its first main mission. */
+export function optionalChapterNameLeaks(data: CuratedData): string[] {
+  return chapterNameLeaks(optionalGatedTexts(data), data);
+}
+
+/** Every optional mission title, note or alias that names a trophy hidden at its anchor. */
+export function optionalTrophyNameLeaks(data: CuratedData): string[] {
+  return trophyNameLeaks(optionalGatedTexts(data), data);
+}
+
 /**
  * Every place where gated text names a main mission later than the text's
  * visible_after_mission, or an optional mission that opens later (its
@@ -179,7 +347,7 @@ export function missionTitleLeaks(
       if (
         m.order > showsAt &&
         m.slug !== t.ownGate &&
-        namesTitle(t.text, m.title)
+        missionNames(m).some((name) => namesTitle(t.text, name))
       ) {
         leaks.push(`${t.where} names mission ${m.slug}`);
       }

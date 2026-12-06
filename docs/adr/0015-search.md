@@ -1,7 +1,7 @@
 # 15. Spoiler-gated search: a field on the Map, results on `/search`
 
 Date: 2026-11-29
-Status: Accepted. Extends [ADR 0002](0002-spoiler-gating-by-current-mission.md): see Extends.
+Status: Accepted. Extends [ADR 0002](0002-spoiler-gating-by-current-mission.md): see Extends. Extended 2026-12-02 by [ADR 0020](0020-search-aliases-and-misses.md): the searchable set gains visible POIs, the match fields gain `aliases`, the no-oracle tests cover both, and the empty-page note changes. Extended 2026-12-03 by [ADR 0023](0023-collectible-spots.md): the searchable set gains visible collectible spots, matched on their location and their set's name. Extended 2026-12-04 by [ADR 0020](0020-search-aliases-and-misses.md): the searchable set gains reached main missions, matched on their title, description and aliases.
 
 ## Context
 
@@ -24,7 +24,7 @@ The Map is the right home because it already covers everything the player has re
   - Visible items (`isVisible`), ticked ones included.
   - Opened optional missions (the `isTickable` set), closed ones included, as on the checklist.
   - Reached areas (`isAreaVisible`).
-  - Out for now: trophies, training places, Fitness challenges and main missions. Adding one later means extending the no-oracle tests below to it first.
+  - Out for now: trophies, training places and Fitness challenges (main missions were out until 2026-12-04, ADR 0020). Adding one later means extending the no-oracle tests below to it first.
 - **Matching rules:**
   - Fields: an item's or optional mission's `title`, `how_to` and `location`, and an area's `name` and `aliases`.
   - The query and the text are normalised the same way: lowercased, accents and punctuation stripped, runs of spaces collapsed.
@@ -55,7 +55,7 @@ The Map is the right home because it already covers everything the player has re
 ## Consequences
 
 - A new route (`/search`) and a new component (SearchField), plus a view model, `lib/search.ts`, that reuses the checklist's row builder and the Map's badge counts, so results can't drift from what those screens show.
-- Search can't find a trophy, a training place, a challenge or a main mission, even a reached one. That is a missing result, not a leak. The cost of adding them later is extending the property test to each source first.
+- Search can't find a trophy, a training place or a challenge, even a reached one (a main mission can since 2026-12-04, ADR 0020). That is a missing result, not a leak. The cost of adding them later is extending the property test to each source first.
 - A short query word can match most of the visible list. There is no ranking to hide that, and the AND rule keeps longer queries narrow.
 - The echoed query is the one piece of user input on the page. It is rendered as text, so it can't carry markup, and the render sweep sees it on both sides alike, since the query is the same.
 - Plan in [plans/v4.md](../plans/v4.md), "Search (#62)": this docs step, the view model with its property tests, then the screens.

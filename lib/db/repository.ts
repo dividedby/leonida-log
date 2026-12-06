@@ -1,5 +1,11 @@
-import { eq } from "drizzle-orm";
-import { isDiscoveryKind, type CuratedData } from "../curated";
+import { eq, sql } from "drizzle-orm";
+import {
+  EDITIONS,
+  isDiscoveryKind,
+  type CuratedData,
+  type Edition,
+} from "../curated";
+import type { Owns } from "../ownership";
 import type { Db } from "./open";
 import {
   CHARACTERS,
@@ -11,6 +17,7 @@ import {
   itemChecks,
   poiVisits,
   progress,
+  searchMisses,
   statLevels,
   type Character,
   type SpoilerMode,
@@ -40,10 +47,14 @@ export class InvalidValueError extends Error {
   }
 }
 
+/** A new search-miss key is inserted only while the table holds fewer rows (ADR 0020). */
+export const MAX_SEARCH_MISS_ROWS = 2000;
+
 export interface Progress {
   currentMission: string | null;
   spoilerMode: SpoilerMode;
   theme: Theme;
+  owns: Owns;
 }
 
 export interface StatLevel {
@@ -71,14 +82,16 @@ function oneOf<T extends string>(
 export function createRepository(db: Db, curated: CuratedData) {
   const missionSlugs = new Set(curated.missions.map((m) => m.slug));
   // Optional missions are derived checklist rows, Fitness challenges are
-  // training entries and trophies are earned by hand; all are ticked like
-  // items, under one key space. Whether one is visible is the caller's check
-  // (isTickable): this layer doesn't know the current mission.
+  // training entries, trophies are earned by hand and collectible spots are
+  // found by hand (ADR 0023); all are ticked like items, under one key space.
+  // Whether one is visible is the caller's check (isTickable): this layer
+  // doesn't know the current mission.
   const itemIds = new Set([
     ...curated.items.map((i) => i.id),
     ...curated.optionalMissions.map((o) => o.slug),
     ...curated.training.challenges.map((c) => c.id),
     ...curated.trophies.map((t) => t.id),
+    ...curated.collectibles.flatMap((s) => (s.spots ?? []).map((p) => p.id)),
   ]);
 
   const setTotals = new Map(curated.collectibles.map((s) => [s.id, s.total]));
@@ -90,7 +103,7 @@ export function createRepository(db: Db, curated: CuratedData) {
   );
 
   function upsertProgress(
-    patch: Partial<Progress>,
+    patch: Partial<typeof progress.$inferInsert>,
     now: Date = new Date(),
   ): void {
     db.insert(progress)
@@ -109,6 +122,10 @@ export function createRepository(db: Db, curated: CuratedData) {
         currentMission: row?.currentMission ?? null,
         spoilerMode: row?.spoilerMode ?? "safe",
         theme: row?.theme ?? "system",
+        owns: {
+          ultimate: row?.ownsUltimate ?? false,
+          "gta-plus": row?.ownsGtaPlus ?? false,
+        },
       };
     },
 
@@ -126,6 +143,20 @@ export function createRepository(db: Db, curated: CuratedData) {
 
     setTheme(theme: Theme, now?: Date): void {
       upsertProgress({ theme: oneOf("theme", THEMES, theme) }, now);
+    },
+
+    /** Whether the player owns an edition (ADR 0021); others and the mission are untouched. */
+    setOwns(edition: Edition, owned: boolean, now?: Date): void {
+      oneOf("edition", EDITIONS, edition);
+      if (typeof owned !== "boolean") {
+        throw new InvalidValueError(`Invalid ownership: ${String(owned)}`);
+      }
+      upsertProgress(
+        edition === "ultimate"
+          ? { ownsUltimate: owned }
+          : { ownsGtaPlus: owned },
+        now,
+      );
     },
 
     checkedItemIds(): Set<string> {
@@ -274,6 +305,24 @@ export function createRepository(db: Db, curated: CuratedData) {
       } else {
         db.delete(poiVisits).where(eq(poiVisits.poiId, poiId)).run();
       }
+    },
+
+    /**
+     * Counts a search that found nothing (ADR 0020). Write only: nothing in the
+     * app reads the table, so the log can't be an oracle. `query` is the
+     * normalised key (missKey) and `today` a UTC `YYYY-MM-DD`. One statement:
+     * an existing key always counts, a new key is inserted only while the table
+     * is under the row cap.
+     */
+    recordSearchMiss(query: string, today: string): void {
+      db.run(sql`
+        insert into ${searchMisses} (${sql.identifier(searchMisses.query.name)}, ${sql.identifier(searchMisses.count.name)}, ${sql.identifier(searchMisses.lastSeen.name)})
+        select ${query}, 1, ${today}
+        where exists (select 1 from ${searchMisses} where ${searchMisses.query} = ${query})
+          or (select count(*) from ${searchMisses}) < ${MAX_SEARCH_MISS_ROWS}
+        on conflict (${sql.identifier(searchMisses.query.name)}) do update
+          set count = ${searchMisses.count} + 1, last_seen = excluded.last_seen
+      `);
     },
   };
 }

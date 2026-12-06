@@ -10,6 +10,7 @@ import {
   poiTexts,
   profileTexts,
   romanceTexts,
+  spotTexts,
   trainingTexts,
   trophyCountIssues,
   trophyTexts,
@@ -21,10 +22,29 @@ import {
   collectibleTrophyNameLeaks,
 } from "./collectible-text";
 import { gateOptionals, safeToLeave } from "./gates";
+import { areaSheetLockWords } from "./map-text";
 import { areaTextLeaks } from "./area-text";
-import { itemTitleLeaks, namesTitle } from "./item-text";
+import {
+  descriptionLeaks,
+  descriptionNearCopies,
+  missionSearchTextLeaks,
+} from "./description-text";
+import {
+  itemChapterNameLeaks,
+  itemMissionTitleLeaks,
+  itemOptionalNameLeaks,
+  itemTitleLeaks,
+  itemTrophyNameLeaks,
+  namesTitle,
+  optionalChapterNameLeaks,
+  optionalMissionOptionalNameLeaks,
+  optionalMissionTitleLeaks,
+  optionalTrophyNameLeaks,
+} from "./item-text";
 import {
   itemPoiNameLeaks,
+  optionalPoiNameLeaks,
+  poiAliasPoiNameLeaks,
   poiChapterNameLeaks,
   poiMissionTitleLeaks,
   poiTrophyNameLeaks,
@@ -39,13 +59,27 @@ import {
   romanceMissionTitleLeaks,
   romanceTrophyNameLeaks,
 } from "./romance-text";
+import { sourceNameLeaks } from "./source-text";
+import {
+  spotChapterNameLeaks,
+  spotMissionTitleLeaks,
+  spotNearCopies,
+  spotPoiNameLeaks,
+  spotTrophyNameLeaks,
+} from "./spot-text";
 import { trainingMissionTitleLeaks } from "./training-text";
 import {
   trophyChapterNameLeaks,
   trophyMissionTitleLeaks,
   trophyNearCopies,
 } from "./trophy-text";
+import { MISSION_DESCRIPTION_LINES } from "./test-fixtures/mission-descriptions";
+import { SPOT_SUMMARY_LINES } from "./test-fixtures/spot-summaries";
 import { TROPHY_DESCRIPTION_LINES } from "./test-fixtures/trophy-descriptions";
+
+/** Confidence wording is background only, never rendered (ADR 0008). */
+const DOUBT =
+  /\b(unconfirmed|unverified|disputed|probably|possibly|reportedly|allegedly|likely|maybe|rumou?red?|confidence|best[- ]guess|sources? differ)\b/i;
 
 // Fails on any invalid edit to data/curated.
 describe("real curated data", () => {
@@ -78,6 +112,23 @@ describe("real curated data", () => {
     }
   });
 
+  // ADR 0021: edition-only entries are hidden from a standard-edition player.
+  it.each([
+    "dominator-buggy",
+    "ultimate-edition-squalo",
+    "ultimate-edition-vehicles",
+    "ultimate-edition-retro-build",
+  ])("tags the Ultimate Edition item %s", (id) => {
+    expect(data.items.find((i) => i.id === id)?.requires).toBe("ultimate");
+  });
+
+  it.each(["rideout-customs", "one-eyed-willies-auto-shop", "stock-305"])(
+    "tags the Ultimate Edition POI %s",
+    (id) => {
+      expect(data.pois.find((p) => p.id === id)?.requires).toBe("ultimate");
+    },
+  );
+
   it("has optional missions that share no slug with the main missions", () => {
     expect(data.optionalMissions.length).toBeGreaterThan(0);
     const mains = new Set(data.missions.map((m) => m.slug));
@@ -91,6 +142,72 @@ describe("real curated data", () => {
         !data.gates.some((g) => g.order >= (o.closesOrder as number)),
     );
     expect(unbound.map((o) => o.slug)).toEqual([]);
+  });
+
+  // ADR 0022: the parallel groups and mission descriptions.
+  describe("parallel groups and descriptions (ADR 0022)", () => {
+    const described = data.missions.filter((m) => m.description !== null);
+
+    it("groups Chapter 1's Keys odd jobs, the two after Coming Home and the two after Down to Earth", () => {
+      const groups: Record<string, string[]> = {};
+      for (const m of data.missions) {
+        if (m.parallelGroup !== null) {
+          (groups[m.parallelGroup] ??= []).push(m.slug);
+        }
+      }
+      expect(groups).toEqual({
+        "keys-odd-jobs": [
+          "gear-up",
+          "just-a-scratch",
+          "lab-fees",
+          "unwanted-attention",
+          "pipework",
+        ],
+        "after-coming-home": ["buck-me", "clean-up-after-donnie"],
+        "after-down-to-earth": ["clear-skies", "day-release"],
+      });
+    });
+
+    it("describes every Chapter 1 main mission", () => {
+      expect(
+        described
+          .filter((m) => m.chapter === "just-like-paradise")
+          .map((m) => m.slug),
+      ).toEqual(
+        data.missions
+          .filter((m) => m.chapter === "just-like-paradise")
+          .map((m) => m.slug),
+      );
+    });
+
+    it("names no mission, chapter, area, item, optional mission, POI, trophy or set a reader of the chapter's title list could not already see", () => {
+      expect(descriptionLeaks(data)).toEqual([]);
+    });
+
+    it("gives Clean Up After Donnie its in-game objective as an alias (owner, 2026-12-04)", () => {
+      expect(
+        data.missions.find((m) => m.slug === "clean-up-after-donnie")?.aliases,
+      ).toEqual(["Find Donnie's Package"]);
+    });
+
+    it("names, in a main mission's description or alias, nothing hidden at that mission (ADR 0020, amended 2026-12-04)", () => {
+      expect(missionSearchTextLeaks(data)).toEqual([]);
+    });
+
+    it("has no description with confidence wording", () => {
+      for (const m of described) {
+        expect(m.description, m.slug).not.toMatch(DOUBT);
+      }
+    });
+
+    it("has a description that is not a near copy of the research run's summary lines", () => {
+      expect(Object.keys(MISSION_DESCRIPTION_LINES).sort()).toEqual(
+        described.map((m) => m.slug).sort(),
+      );
+      expect(descriptionNearCopies(data, MISSION_DESCRIPTION_LINES)).toEqual(
+        [],
+      );
+    });
   });
 
   it("derives the optional rows: Shirley's pair from Pipework, the Coming Home errands only while on it, Bad Driver! before Sunset", () => {
@@ -123,16 +240,15 @@ describe("real curated data", () => {
     expect(rows("sunset", "party-hard")).toContain("bad-driver");
   });
 
-  it("shows Clock Out and Ring the Bell! while Swamped is current, not before", () => {
+  it("shows Clock Out from Day Release and Ring the Bell! from Swamped, not before", () => {
     const gate = data.gates.find((g) => g.mission === "tourist-trap");
     if (!gate) throw new Error("no gate tourist-trap");
     const rows = (current: string) =>
       gateOptionals(data, gate, current).map((r) => r.mission.slug);
-    expect(rows("swamped")).toEqual(
-      expect.arrayContaining(["clock-out", "ring-the-bell"]),
-    );
-    expect(rows("day-release")).not.toContain("clock-out");
+    expect(rows("day-release")).toContain("clock-out");
     expect(rows("day-release")).not.toContain("ring-the-bell");
+    expect(rows("swamped")).toContain("ring-the-bell");
+    expect(rows("swamped")).not.toContain("clock-out");
   });
 
   it("lists optional strands that never close as safe to leave, from their opening mission", () => {
@@ -163,7 +279,7 @@ describe("real curated data", () => {
     ["company-cars", "the-last-mile-passing-the-torch", true],
     ["another-life", "the-last-mile-passing-the-torch", false],
     ["sunset", "thats-where-the-money-is", true],
-    ["vcia-takedown", "thats-where-the-money-is", false],
+    ["vcia-takedown", "thats-where-the-money-is", true],
   ])(
     "at %s, the never-closing strand %s is safe to leave: %s",
     (current, slug, expected) => {
@@ -176,7 +292,7 @@ describe("real curated data", () => {
     [
       "the-cartel-heist",
       "yasmanis-atm-jobs",
-      "first-impressions",
+      "credit-check",
       "the-cartel-heist",
     ],
     ["sunset", "its-a-date", "photo-shoot", "making-gainz"],
@@ -211,60 +327,27 @@ describe("real curated data", () => {
       .toLowerCase()
       .replace(/[^a-z0-9]+/g, " ")
       .trim();
-  it("no item text names a mission after its visible_after_mission, except its own gate", () => {
-    const order = new Map(data.missions.map((m) => [m.slug, m.order]));
-    const leaks: string[] = [];
-    for (const item of data.items) {
-      const visible = order.get(item.visible_after_mission) ?? 0;
-      const banned = [
-        ...data.missions
-          .filter((m) => m.order > visible && m.slug !== item.before_gate)
-          .map((m) => m.title),
-        ...offListLate,
-      ];
-      const text = norm(`${item.title} ${item.how_to} ${item.location ?? ""}`);
-      for (const title of banned) {
-        if (text.includes(norm(title))) {
-          leaks.push(`${item.id} names ${title}`);
-        }
-      }
-    }
-    expect(leaks).toEqual([]);
+  it("no item text or alias names a mission after its visible_after_mission, except its own gate", () => {
+    expect(itemMissionTitleLeaks(data, offListLate)).toEqual([]);
   });
 
-  it("no item text names an optional mission before the item's visible_after_mission", () => {
-    const order = new Map(data.missions.map((m) => [m.slug, m.order]));
-    const leaks: string[] = [];
-    for (const item of data.items) {
-      const visible = order.get(item.visible_after_mission) ?? 0;
-      const text = norm(`${item.title} ${item.how_to} ${item.location ?? ""}`);
-      for (const o of data.optionalMissions) {
-        if (o.opensOrder > visible && text.includes(norm(o.title))) {
-          leaks.push(`${item.id} names ${o.title}`);
-        }
-      }
-    }
-    expect(leaks).toEqual([]);
+  it("no item text or alias names an optional mission before the item's visible_after_mission", () => {
+    expect(itemOptionalNameLeaks(data)).toEqual([]);
   });
 
-  it("no optional mission's title or note names a main mission after its opens_after, except its gate", () => {
-    const leaks: string[] = [];
-    for (const o of data.optionalMissions) {
-      const gate = data.gates.find(
-        (g) => o.closesOrder !== null && g.order >= o.closesOrder,
-      );
-      const banned = [
-        ...data.missions
-          .filter((m) => m.order > o.opensOrder && m.slug !== gate?.mission)
-          .map((m) => m.title),
-        ...offListLate,
-      ];
-      const text = norm(`${o.title} ${o.note ?? ""}`);
-      for (const title of banned) {
-        if (text.includes(norm(title))) leaks.push(`${o.slug} names ${title}`);
-      }
-    }
-    expect(leaks).toEqual([]);
+  it("no optional mission's title, note or alias names a main mission after its opens_after, except its gate", () => {
+    expect(optionalMissionTitleLeaks(data, offListLate)).toEqual([]);
+  });
+
+  it("no optional mission's title, note or alias names an optional mission that opens later", () => {
+    expect(optionalMissionOptionalNameLeaks(data)).toEqual([]);
+  });
+
+  it("no item or optional mission text or alias names a chapter before it starts, or a trophy before it is visible", () => {
+    expect(itemChapterNameLeaks(data)).toEqual([]);
+    expect(itemTrophyNameLeaks(data)).toEqual([]);
+    expect(optionalChapterNameLeaks(data)).toEqual([]);
+    expect(optionalTrophyNameLeaks(data)).toEqual([]);
   });
 
   const ofKind = (kind: string) => data.areas.filter((a) => a.kind === kind);
@@ -334,6 +417,12 @@ describe("real curated data", () => {
     expect(itemTitleLeaks(data)).toEqual([]);
   });
 
+  // ADR 0008 (note 2026-12-03): rendered text states facts plainly and never
+  // names a guide site or player; names live in sources, evidence and comments.
+  it("no rendered curated text names a source or attributes a fact to guides or players", () => {
+    expect(sourceNameLeaks(data)).toEqual([]);
+  });
+
   // The rule matches whole-word titles, so a short or repeated one would
   // match unrelated text or hide which item a leak names.
   it("item titles are unique and specific enough for the text rule", () => {
@@ -350,9 +439,10 @@ describe("real curated data", () => {
   });
 
   it("no gate lost entry names a mission (the app shows it as a countdown)", () => {
-    const titles = [...data.missions, ...data.optionalMissions].map(
-      (m) => m.title,
-    );
+    const titles = [
+      ...data.missions.flatMap((m) => [m.title, ...(m.aliases ?? [])]),
+      ...data.optionalMissions.map((m) => m.title),
+    ];
     const leaks: string[] = [];
     for (const gate of data.gates) {
       for (const entry of gate.lost) {
@@ -574,8 +664,10 @@ describe("real curated data", () => {
       expect(poiTrophyNameLeaks(data)).toEqual([]);
     });
 
-    it("no item text names a POI that is hidden at the item's gate", () => {
+    it("no item text, optional mission text or POI alias names a POI that is hidden at its gate", () => {
       expect(itemPoiNameLeaks(data)).toEqual([]);
+      expect(optionalPoiNameLeaks(data)).toEqual([]);
+      expect(poiAliasPoiNameLeaks(data)).toEqual([]);
     });
 
     // ADR 0008: no confidence labels; the doubt lives in evidence.
@@ -718,10 +810,8 @@ describe("real curated data", () => {
     });
 
     it("writes each requirement in about 14 words or fewer, with no confidence wording (ADR 0008)", () => {
-      const doubt =
-        /\b(unconfirmed|unverified|disputed|probably|possibly|reportedly|allegedly|likely|maybe|rumou?red?|confidence|best[- ]guess|sources? differ)\b/i;
       for (const t of trophyTexts(trophies)) {
-        expect(t.text, t.where).not.toMatch(doubt);
+        expect(t.text, t.where).not.toMatch(DOUBT);
       }
       for (const t of trophies) {
         expect(t.requirement.split(/\s+/).length, t.id).toBeLessThanOrEqual(14);
@@ -746,7 +836,13 @@ describe("real curated data", () => {
     const order = new Map(data.missions.map((m) => [m.slug, m.order]));
     const raw = parse(
       readFileSync(path.join(CURATED_DIR, "collectibles.yaml"), "utf8"),
-    ) as { sets: { id: string; evidence?: { note?: string } }[] };
+    ) as {
+      sets: {
+        id: string;
+        evidence?: { note?: string };
+        spots?: { id: string; evidence?: { note?: string } }[];
+      }[];
+    };
 
     it("lists the fourteen counted sets, grouped in the screen's order", () => {
       expect(sets.map((s) => [s.group, s.id])).toEqual([
@@ -887,6 +983,106 @@ describe("real curated data", () => {
       }
     });
 
+    // ADR 0023: collectible spots, checked on every spot in the real data.
+    describe("spots (ADR 0023)", () => {
+      const spots = sets.flatMap((s) => s.spots ?? []);
+      const rawSpots = raw.sets.flatMap((s) => s.spots ?? []);
+
+      it("cites at least one https source on every spot", () => {
+        for (const spot of spots) {
+          expect(spot.sources.length, spot.id).toBeGreaterThan(0);
+          for (const source of spot.sources) {
+            expect(source.url, spot.id).toMatch(/^https:\/\//);
+          }
+        }
+      });
+
+      it("keeps evidence out of the parsed data", () => {
+        expect(JSON.stringify(spots)).not.toContain('"evidence"');
+      });
+
+      it("carries an evidence note on every spot in the file", () => {
+        expect(rawSpots.map((p) => p.id)).toEqual(spots.map((p) => p.id));
+        for (const spot of rawSpots) {
+          expect(
+            spot.evidence?.note?.trim().length ?? 0,
+            spot.id,
+          ).toBeGreaterThan(0);
+        }
+      });
+
+      // ADR 0002, 0008, 0010, 0014, 0018, 0023: the text rules run over each
+      // spot's location, read at the spot's own gate.
+      it("no location names an area, an item title, a mission, a chapter, a hidden trophy or a hidden POI before it is visible", () => {
+        const own = (leaks: string[]) =>
+          leaks.filter((l) => l.startsWith("spot "));
+        expect(own(areaTextLeaks(data))).toEqual([]);
+        expect(own(itemTitleLeaks(data))).toEqual([]);
+        expect(spotMissionTitleLeaks(data)).toEqual([]);
+        expect(spotChapterNameLeaks(data)).toEqual([]);
+        expect(spotTrophyNameLeaks(data)).toEqual([]);
+        expect(spotPoiNameLeaks(data)).toEqual([]);
+      });
+
+      it("no location names a source or attributes a fact to guides or players", () => {
+        expect(
+          sourceNameLeaks(data).filter((l) => l.startsWith("spot ")),
+        ).toEqual([]);
+      });
+
+      it("has no confidence wording in any location", () => {
+        for (const t of spotTexts(sets)) {
+          expect(t.text, t.where).not.toMatch(DOUBT);
+        }
+      });
+
+      it("has a location that is not a near copy of the research run's summary lines", () => {
+        const ids = new Set(spots.map((p) => p.id));
+        expect(
+          Object.keys(SPOT_SUMMARY_LINES).filter((id) => !ids.has(id)),
+        ).toEqual([]);
+        expect(spotNearCopies(data, SPOT_SUMMARY_LINES)).toEqual([]);
+      });
+    });
+
+    // The card sets count in sections (ADR 0023), and a sections-counted set is
+    // complete once it has `total` sections. A set listed part-way must not look
+    // done, so each card set lands whole: a section holds exactly its set's cards.
+    it("lists every card set that appears with all of its cards, and no other section", () => {
+      const cardsInSet: Record<string, number> = {
+        "Vice City Flamingos": 24,
+        "Vice City Narcos": 24,
+        "Vice City Manatees": 24,
+        "Vice City Club De Futbol": 30,
+        "Liberty City Swingers": 24,
+        "Liberty City Penetrators": 24,
+        "Liberty City Wrath": 24,
+        "Los Santos Corkers": 24,
+        "Los Santos Panic": 24,
+        "Los Santos Pounders": 24,
+        "Backyard Wrestling": 12,
+        "America's Next Top Hooker": 24,
+        "Delights Dancers": 18,
+        "Jack of Hearts Dancers": 36,
+        "Nine1Nine Dancers": 36,
+        "The Legends of Ratface": 36,
+        "Right Wing: America's Hero": 36,
+        "Ed Comics Universe": 36,
+      };
+      const listed = new Map<string, number>();
+      const cardSets = byId.get("card-sets");
+      expect(cardSets).toBeDefined();
+      for (const spot of cardSets?.spots ?? []) {
+        const section = spot.section ?? "";
+        listed.set(section, (listed.get(section) ?? 0) + 1);
+      }
+      expect(Object.fromEntries(listed)).toEqual(
+        Object.fromEntries(
+          Object.entries(cardsInSet).filter(([section]) => listed.has(section)),
+        ),
+      );
+    });
+
     it("says 'VI Field Guide only' in the evidence of each set that rests on it alone", () => {
       const only = raw.sets
         .filter((s) => s.evidence?.note?.includes("VI Field Guide only"))
@@ -897,6 +1093,12 @@ describe("real curated data", () => {
         "basketball-hoops",
       ]);
     });
+  });
+
+  // ADR 0010, 0023: the map shows no LockedRow and no locked count, so no text
+  // an area sheet prints may say "unlock" or "locked".
+  it("has no text on the map or an area sheet that says unlock or locked", () => {
+    expect(areaSheetLockWords(data)).toEqual([]);
   });
 
   describe("romance.yaml and criminal-profile.yaml (ADR 0019)", () => {
@@ -1000,10 +1202,10 @@ describe("real curated data", () => {
       expect(all).toMatch(/level 3/i);
       expect(all).toMatch(/permanent/i);
       expect(all).toMatch(/criminal partners/i);
-      // The one ending line is VGC's, attributed, and names none.
+      // The one ending line says "can", names no source and no ending.
       const ending = lines.filter((l) => /ending/i.test(l));
       expect(ending).toHaveLength(1);
-      expect(ending[0]).toMatch(/^VGC also says /);
+      expect(ending[0]).toMatch(/^Neglect can also lock you out of /);
       expect(ending[0]).toMatch(/\bone ending\b/);
     });
 

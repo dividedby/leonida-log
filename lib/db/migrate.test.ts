@@ -22,6 +22,7 @@ const APP_TABLES = [
   "item_checks",
   "poi_visits",
   "progress",
+  "search_misses",
   "sources",
   "stat_levels",
 ];
@@ -194,6 +195,106 @@ describe("db:migrate script", { timeout: 30_000 }, () => {
         after.prepare("select set_id, found from collectible_counts").all(),
       ).toEqual([{ set_id: "keep-set", found: 4 }]);
       expect(after.prepare("select * from poi_visits").all()).toEqual([]);
+      after.close();
+    } finally {
+      rmSync(folder, { recursive: true, force: true });
+    }
+  });
+
+  it("upgrades a database at 0004 with data, keeping it and adding an empty search_misses", () => {
+    const folder = mkdtempSync(join(tmpdir(), "leonida-migrations-"));
+    const file = dbs.empty();
+    try {
+      cpSync(fileURLToPath(new URL("../../drizzle", import.meta.url)), folder, {
+        recursive: true,
+      });
+      const journalPath = join(folder, "meta", "_journal.json");
+      const journal = JSON.parse(readFileSync(journalPath, "utf8"));
+      journal.entries = journal.entries.filter(
+        (e: { tag: string }) => e.tag <= "0004_poi_visits",
+      );
+      writeFileSync(journalPath, JSON.stringify(journal));
+
+      const old = new Database(file);
+      migrate(drizzle(old), { migrationsFolder: folder });
+      old.exec(
+        "insert into progress (id, current_mission, updated_at) values (1, 'gone-fishing', 1);" +
+          "insert into item_checks (item_id, checked_at) values ('keep-me', 1);" +
+          "insert into stat_levels (character, stat, level, updated_at) values ('lucia', 'focus', 3, 1);" +
+          "insert into collectible_counts (set_id, found, updated_at) values ('keep-set', 4, 1);" +
+          "insert into poi_visits (poi_id, found_at) values ('keep-poi', 1)",
+      );
+      old.close();
+      expect(tableNames(file)).not.toContain("search_misses");
+
+      runMigrateScript(file);
+
+      expect(tableNames(file)).toEqual(APP_TABLES);
+      const after = new Database(file, { readonly: true });
+      expect(
+        after.prepare("select current_mission from progress").all(),
+      ).toEqual([{ current_mission: "gone-fishing" }]);
+      expect(after.prepare("select item_id from item_checks").all()).toEqual([
+        { item_id: "keep-me" },
+      ]);
+      expect(
+        after.prepare("select character, stat, level from stat_levels").all(),
+      ).toEqual([{ character: "lucia", stat: "focus", level: 3 }]);
+      expect(
+        after.prepare("select set_id, found from collectible_counts").all(),
+      ).toEqual([{ set_id: "keep-set", found: 4 }]);
+      expect(after.prepare("select poi_id from poi_visits").all()).toEqual([
+        { poi_id: "keep-poi" },
+      ]);
+      expect(after.prepare("select * from search_misses").all()).toEqual([]);
+      after.close();
+    } finally {
+      rmSync(folder, { recursive: true, force: true });
+    }
+  });
+
+  it("upgrades a database at 0005 with a progress row, keeping it and defaulting both editions to unowned", () => {
+    const folder = mkdtempSync(join(tmpdir(), "leonida-migrations-"));
+    const file = dbs.empty();
+    try {
+      cpSync(fileURLToPath(new URL("../../drizzle", import.meta.url)), folder, {
+        recursive: true,
+      });
+      const journalPath = join(folder, "meta", "_journal.json");
+      const journal = JSON.parse(readFileSync(journalPath, "utf8"));
+      journal.entries = journal.entries.filter(
+        (e: { tag: string }) => e.tag <= "0005_search_misses",
+      );
+      writeFileSync(journalPath, JSON.stringify(journal));
+
+      const old = new Database(file);
+      migrate(drizzle(old), { migrationsFolder: folder });
+      old.exec(
+        "insert into progress (id, current_mission, theme, updated_at) values (1, 'gone-fishing', 'dark', 1);" +
+          "insert into item_checks (item_id, checked_at) values ('keep-me', 1)",
+      );
+      old.close();
+
+      runMigrateScript(file);
+
+      const after = new Database(file, { readonly: true });
+      expect(
+        after
+          .prepare(
+            "select current_mission, theme, owns_ultimate, owns_gta_plus from progress",
+          )
+          .all(),
+      ).toEqual([
+        {
+          current_mission: "gone-fishing",
+          theme: "dark",
+          owns_ultimate: 0,
+          owns_gta_plus: 0,
+        },
+      ]);
+      expect(after.prepare("select item_id from item_checks").all()).toEqual([
+        { item_id: "keep-me" },
+      ]);
       after.close();
     } finally {
       rmSync(folder, { recursive: true, force: true });

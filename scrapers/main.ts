@@ -6,7 +6,7 @@ import { createPoliteFetcher, type PoliteFetchDeps } from "./fetch/politeFetch";
 import { DEFAULT_REPORT_DIR, renderReport, writeReport } from "./report";
 import { runScrape, selectSources } from "./run";
 import { SOURCES } from "./sources";
-import { candidatesSince, purgeSource } from "./store";
+import { candidatesSince, pruneMisses, purgeSource, topMisses } from "./store";
 import type { SourceModule } from "./types";
 import { captures, rawCaptureUrl } from "./wayback";
 
@@ -27,6 +27,8 @@ const USAGE = `Usage: pnpm scrape [--source x[,y]] [--since YYYY-MM-DD] [--repor
 Environment: DATABASE_PATH (required), SCRAPERS_DISABLED (comma list of source ids), SCRAPE_REPORT_DIR`;
 
 const DAY_MS = 86_400_000;
+/** Search misses last seen longer ago than this are deleted by a full run (ADR 0020). */
+export const MISS_RETENTION_DAYS = 90;
 /**
  * A feed poll ends by itself: every fetch and wait aborts at the deadline and the run exits 2. It must stay
  * well under the feed unit's TimeoutStartSec (deploy/leonida-log-feed.service), which counts the lock wait and
@@ -55,6 +57,15 @@ function schemaReady(
   if (columns.some((c) => c.name === "content_hash")) return true;
   log(`Database at ${file} has no current schema; run pnpm db:migrate first`);
   return false;
+}
+
+/** A database one release behind has no search_misses table yet; the report then skips it. */
+function hasMissTable(opened: OpenedDatabase): boolean {
+  return (
+    opened.sqlite
+      .prepare("SELECT 1 FROM sqlite_master WHERE type = 'table' AND name = ?")
+      .get("search_misses") !== undefined
+  );
 }
 
 /** Returns the exit code: 0 ok, 1 usage or setup error, 2 a source's listing couldn't be read. */
@@ -215,12 +226,14 @@ export async function runCli(
     // The weekly run owns the report; a feed poll only stores candidates for it.
     if (feedOnly) return code;
 
+    const missTable = hasMissTable(opened);
     const markdown = renderReport({
       rows: candidatesSince(opened.db, new Date(`${reportSince}T00:00:00Z`)),
       curated,
       since: reportSince,
       generatedAt: now(),
       stats,
+      misses: missTable ? topMisses(opened.db, reportSince) : undefined,
       notes: Object.fromEntries(
         (deps.modules ?? SOURCES).flatMap((m) =>
           m.reportNote ? [[m.id, m.reportNote]] : [],
@@ -229,6 +242,16 @@ export async function runCli(
     });
     const dir = env.SCRAPE_REPORT_DIR || DEFAULT_REPORT_DIR;
     log(`report written to ${writeReport(dir, reportSince, markdown)}`);
+    // Only a full run prunes: --report-only regenerates, --dry-run and
+    // --feed-only returned above. The report is written first.
+    if (missTable && !values["report-only"]) {
+      const cutoff = new Date(now().getTime() - MISS_RETENTION_DAYS * DAY_MS)
+        .toISOString()
+        .slice(0, 10);
+      const pruned = pruneMisses(opened.db, cutoff);
+      if (pruned > 0)
+        log(`pruned ${pruned} search miss(es) last seen before ${cutoff}`);
+    }
     return code;
   } finally {
     opened.close();

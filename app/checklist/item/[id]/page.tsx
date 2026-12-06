@@ -6,6 +6,7 @@ import { TabBar } from "@/components/TabBar/TabBar";
 import { itemDetail } from "@/lib/checklist";
 import { chipsFor } from "@/lib/home";
 import { getCurated, getRepository } from "@/lib/server/data";
+import { setHref } from "@/lib/spots";
 import styles from "./page.module.css";
 
 // Reads the database per request; build has no DATABASE_PATH.
@@ -21,7 +22,8 @@ const CHARACTER_LABEL = {
  * Detail sheet for one checklist row. The id is an item id or an opened
  * optional mission's slug; anything hidden or unknown is the same 404, so the
  * route says nothing about content past the current mission (ADR 0002). The
- * tab title stays the app's default for the same reason.
+ * tab title stays the app's default for the same reason. Related collections
+ * (ADR 0023) link only the sets that show and have a page.
  */
 export default async function ItemDetail({
   params,
@@ -49,6 +51,11 @@ export default async function ItemDetail({
         <Link className={styles.back} href="/checklist">
           Back to checklist
         </Link>
+        {detail.aliases ? (
+          <p className={styles.aliases}>
+            Also called {detail.aliases.join(", ")}.
+          </p>
+        ) : null}
         {path ? (
           <p className={styles.area}>
             Area:{" "}
@@ -58,6 +65,19 @@ export default async function ItemDetail({
                   {level.name}
                 </Link>
                 {i < path.length - 1 ? "," : null}
+              </span>
+            ))}
+          </p>
+        ) : null}
+        {detail.collections ? (
+          <p className={styles.area}>
+            Collections:{" "}
+            {detail.collections.map((set, i, all) => (
+              <span key={set.id} className={styles.level}>
+                <Link className={styles.areaLink} href={setHref(set)}>
+                  {set.name}
+                </Link>
+                {i < all.length - 1 ? "," : null}
               </span>
             ))}
           </p>

@@ -98,6 +98,10 @@ What it watches is in `scrapers/config/github.yaml` (validated with zod on load)
 
 Each run writes `changed-since-<YYYY-MM-DD>.md` and `latest.md` to the report directory (`--since`, default 7 days back). It opens with per-source counts (discovered, fetched, unchanged, changed, new, baselined, deferred, robots-blocked, errors), then lists changed pages grouped by gate hint (story order, then "No gate hint") and source: title, URL, change kind, remote modified, mission hints with order numbers, headings added or removed, paragraph counts and up to three short snippets. Read it, open the sources worth a look, and promote facts into `data/curated/` by hand with a source link. The file holds scraped snippets: it stays on the server and is never committed.
 
+After the candidates the report has a "Top search misses" section (ADR 0020): the queries players searched that matched nothing they had reached, last seen inside the report window, top 20 by count, with total searches and last seen. The count is the total since the row was created, not that week's, so read it as a hint; the line under the heading says so. "None" means no miss was seen in the window. The queries are typed text and stay in the report on the server, never in git.
+
+The table behind it, `search_misses`, is written by the app and read here. A full run prunes it after writing the report: rows last seen more than 90 days before the run are deleted. `--report-only`, `--dry-run` and `--feed-only` prune nothing. A database that has no `search_misses` yet (the migration not run) still gets its report, without the section.
+
 ## On the server
 
 A second timer polls the KeenGamer feed every 4 hours (`deploy/leonida-log-feed.timer`, which starts `leonida-log-feed.service`: `leonida-log-scrape --feed-only`, same image and container, no report, no `OnFailure`; see [../deploy/README.md](../deploy/README.md)). The weekly report picks up what those polls stored.
@@ -105,6 +109,25 @@ A second timer polls the KeenGamer feed every 4 hours (`deploy/leonida-log-feed.
 A systemd timer on the VPS runs the scrapers every Monday at 06:15 America/Chicago (`deploy/leonida-log-scrape.timer`; the owner enables it with `install-host.sh --enable-scrape`, see [../deploy/README.md](../deploy/README.md)). It starts `docker compose run --rm scraper` from the deployed image, with `DATABASE_PATH=/data/leonida.db` and `SCRAPE_REPORT_DIR=/data/reports`, which are `/var/lib/leonida-log/leonida.db` and `/var/lib/leonida-log/reports/` on the host. The container is capped at 256 MB. A run holds the deploy lock, so a deploy that starts during a scrape waits (and fails after 10 minutes; re-run it). Read the report at `/var/lib/leonida-log/reports/latest.md`.
 
 Exit 0 is a clean run. Any other status (1 bad setup, 2 a source's listing could not be read) fails the unit and sends one alert to Discord #attention through `OnFailure=host-alert@attention:`. To switch a source off on the server without a deploy, set `SCRAPERS_DISABLED=ign,keengamer` in `/etc/leonida-log/compose.env`. Run one by hand with `systemctl start leonida-log-scrape.service` and `journalctl -u leonida-log-scrape`. The unauthenticated GitHub budget (60 requests an hour) is per IP and shared with everything else on the host.
+
+## Alias sweep
+
+```sh
+pnpm sweep:aliases [--out <file>]
+```
+
+Lists candidate search aliases (ADR 0020) from the titles of the `sources[]` on every curated item, optional mission and POI. Offline: it reads `data/curated` through `loadCurated()` and needs no network and no database. It prints to stdout, or writes `--out <file>`. Nothing is applied: a person reads the list and adds real names to `aliases` by hand. Re-run it after a research pass adds sources.
+
+For each source title it:
+
+- strips the outlet prefix (the text up to the first colon, "IGN: ");
+- splits at commas, brackets, dashes and sentence stops, and takes runs of capitalised words ("of", "the", "and" and `'s` may sit inside, never at an end), as windows of 1 to 4 words;
+- breaks runs at a small stoplist (outlet names, walkthrough, guide, mission, location, how to, GTA, Grand Theft Auto, Vice City, Leonida, Jason, Lucia and the like; `STOP_WORDS` and `STOP_PHRASES` in `alias-sweep-lib.ts`);
+- keeps only the maximal windows: one that a longer window of the same title contains is dropped ("Santos" inside "Los Santos Corkers"). A run longer than 4 words gives overlapping 4-word windows;
+- drops a candidate whose normalised form (`lib/normalize.ts`, the form search matches on) is a whole-word run in the entry's own title or name, `how_to`, `location`, `description`, `note` or existing aliases;
+- drops a candidate whose normalised form equals, as a whole string, the name of another curated thing: a main or optional mission title, chapter name, area name or alias, trophy name, collectible set name, POI name or any item's title. Those are cross-references, not other names for this entry.
+
+Output is grouped by entry kind and id, items then optional missions then POIs, each in loaded order (optional missions are in opens-order, as `loadCurated()` sorts them), with only entries that have candidates. The header gives the candidate and entry counts and how many each of the two window rules dropped (sub-windows, cross-references; counted per source title). Each line is `candidate | source title it came from | N of M sources`, where N counts the entry's sources that name the candidate and M is the entry's source total; within an entry the most-named come first. The heuristic is still noisy: review is the only filter.
 
 ## Purging a source
 

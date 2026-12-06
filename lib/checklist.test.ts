@@ -421,6 +421,30 @@ describe("itemDetail", () => {
     expect("note" in detail!).toBe(false);
   });
 
+  it("carries an item's and an optional mission's aliases, and omits them when there are none", () => {
+    const raw = fixtureRaw();
+    raw.itemFiles.m3.items[0].aliases = ["The Bike", "Two Wheels"];
+    raw.missions.missions.find((m) => m.slug === "o1")!.aliases = ["Vows"];
+    const withAliases = parseCurated(raw);
+    expect(itemDetail(withAliases, "a", "m1")).toMatchObject({
+      aliases: ["The Bike", "Two Wheels"],
+    });
+    expect(itemDetail(withAliases, "o1", "m1")).toMatchObject({
+      aliases: ["Vows"],
+    });
+    expect("aliases" in itemDetail(withAliases, "o2", "m1")!).toBe(false);
+    expect("aliases" in itemDetail(data, "a", "m1")!).toBe(false);
+  });
+
+  it("is null for a hidden entry that has aliases, so they are never read", () => {
+    const raw = fixtureRaw();
+    raw.itemFiles.m3.items[1].aliases = ["Hidden Nickname"];
+    raw.missions.missions.find((m) => m.slug === "o4")!.aliases = ["Later"];
+    const withAliases = parseCurated(raw);
+    expect(itemDetail(withAliases, "b", "m1")).toBeNull();
+    expect(itemDetail(withAliases, "o4", "m4")).toBeNull();
+  });
+
   it.each([
     { name: "a hidden item", id: "b", current: "m1" },
     { name: "an unopened optional", id: "o4", current: "m4" },

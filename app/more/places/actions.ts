@@ -31,6 +31,8 @@ export async function setPoiFound(formData: FormData): Promise<void> {
   }
   revalidatePath("/more/places");
   revalidatePath("/more");
+  // Search lists POIs with their found checkbox (ADR 0020).
+  revalidatePath("/search");
   // The area sheets will count discovery POIs (plan step 4); revalidating now is harmless.
   revalidatePath("/map", "layout");
 }

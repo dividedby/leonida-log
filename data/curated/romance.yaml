@@ -19,7 +19,7 @@
 # Level 2 carries no `name`: its name is disputed (Partners In Crime or Not So
 # Hot), so the app prints "Level 2" and both names live only in that entry's
 # `evidence`, as in relationship-before-sunset. No entry names an ending. The
-# one ending line is VGC's, attributed, and names none.
+# one ending line rests on VGC alone, so it reads "can" and names none.
 #
 # Gate: Coming Home for every entry but the stakes block (owner ruling). The
 # stakes block matches relationship-before-sunset: visible from Ocean Beach,
@@ -273,12 +273,12 @@ stakes:
     - "Right after Sunset, Jason and Lucia talk about staying together. Be at level 3 of 4 or higher when it comes."
     - "At level 3 or 4 no breakup option comes up. At level 2 you can refuse it. At level 1 Lucia raises it and a timeout agrees."
     - "A breakup is permanent. Jason and Lucia stay criminal partners either way."
-    - "VGC also says neglect locks you out of one ending."
+    - "Neglect can also lock you out of one ending."
   visible_after_mission: ocean-beach
   lost_at_mission: sunset
   evidence:
     basis: two-sources
-    note: "IGN's and PowerPyx's Starting From Zero pages give the talk and its branches (as relationship-before-sunset does): at level 3 or 4 no breakup option comes up, at level 2 you can refuse it, at level 1 Lucia raises it and a timeout agrees; a breakup is permanent. KeenGamer, gta.wiki and VGC say the couple can't split for good; they mean Jason and Lucia stay criminal partners, which doesn't conflict with a permanent romantic breakup (ADR 0019). The ending line rests on VGC alone (B), which says neglect makes you miss dialogue and mission options and makes one ending inaccessible; it is kept as an attributed line with no confidence word, names no ending, and the split is here: gtabase (B) says Hot Together is needed for the best ending, KeenGamer does not mention a lost ending, and PowerPyx's hub says relationship status doesn't matter for trophies. The text names Sunset, the block's own before_gate (ADR 0002: a gate may be named, as an item names its own). Gate: Ocean Beach, before Sunset, lost at Sunset, all matching relationship-before-sunset (the late guess, ADR 0008): the warning goes with the row it echoes."
+    note: "IGN's and PowerPyx's Starting From Zero pages give the talk and its branches (as relationship-before-sunset does): at level 3 or 4 no breakup option comes up, at level 2 you can refuse it, at level 1 Lucia raises it and a timeout agrees; a breakup is permanent. KeenGamer, gta.wiki and VGC say the couple can't split for good; they mean Jason and Lucia stay criminal partners, which doesn't conflict with a permanent romantic breakup (ADR 0019). The ending line rests on VGC alone (B), which says neglect makes you miss dialogue and mission options and makes one ending inaccessible; it is kept as a can-line with no confidence word and no source named in the app, names no ending, and the split is here: gtabase (B) says Hot Together is needed for the best ending, KeenGamer does not mention a lost ending, and PowerPyx's hub says relationship status doesn't matter for trophies. The text names Sunset, the block's own before_gate (ADR 0002: a gate may be named, as an item names its own). Gate: Ocean Beach, before Sunset, lost at Sunset, all matching relationship-before-sunset (the late guess, ADR 0008): the warning goes with the row it echoes."
   sources:
     - url: https://www.ign.com/wikis/gta-6/Starting_From_Zero_Walkthrough
       title: "IGN: Starting From Zero walkthrough"

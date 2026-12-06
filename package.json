@@ -17,7 +17,8 @@
     "format:check": "prettier --check .",
     "db:generate": "drizzle-kit generate",
     "db:migrate": "node scripts/migrate.mjs",
-    "scrape": "tsx scrapers/cli.ts"
+    "scrape": "tsx scrapers/cli.ts",
+    "sweep:aliases": "tsx scrapers/alias-sweep.ts"
   },
   "dependencies": {
     "better-sqlite3": "^13.2.0",

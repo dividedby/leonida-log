@@ -473,6 +473,9 @@ function Column({ theme }: { theme: "light" | "dark" }) {
               completionTarget: 100,
               trophy: { name: "You WAiNKer!", target: 100 },
               ticks: { completion: 100, trophy: 100 },
+              complete: false,
+              oldCount: null,
+              href: null,
             },
             {
               id: `${theme}-cards`,
@@ -483,6 +486,9 @@ function Column({ theme }: { theme: "light" | "dark" }) {
               completionTarget: 420,
               trophy: null,
               ticks: { completion: 420, trophy: null },
+              complete: false,
+              oldCount: null,
+              href: null,
             },
             {
               id: `${theme}-meditation`,
@@ -493,6 +499,9 @@ function Column({ theme }: { theme: "light" | "dark" }) {
               completionTarget: null,
               trophy: { name: "Positive Mental Attitude", target: 18 },
               ticks: { completion: null, trophy: null },
+              complete: false,
+              oldCount: null,
+              href: null,
             },
             {
               id: `${theme}-flamingos`,
@@ -503,6 +512,9 @@ function Column({ theme }: { theme: "light" | "dark" }) {
               completionTarget: 100,
               trophy: null,
               ticks: { completion: 100, trophy: null },
+              complete: false,
+              oldCount: null,
+              href: null,
             },
             {
               id: `${theme}-murals`,
@@ -513,10 +525,41 @@ function Column({ theme }: { theme: "light" | "dark" }) {
               completionTarget: null,
               trophy: null,
               ticks: { completion: null, trophy: null },
+              complete: false,
+              oldCount: null,
+              href: null,
+            },
+            {
+              id: `${theme}-underwater`,
+              name: "Underwater discoveries",
+              found: 12,
+              total: 33,
+              at100: false,
+              completionTarget: null,
+              trophy: null,
+              ticks: { completion: null, trophy: null },
+              complete: true,
+              oldCount: 20,
+              href: "/more/collections/underwater-discoveries",
+            },
+            {
+              id: `${theme}-kenton`,
+              name: "Kenton sets",
+              found: 3,
+              total: 7,
+              at100: false,
+              completionTarget: 5,
+              trophy: null,
+              ticks: { completion: 5, trophy: null },
+              complete: false,
+              oldCount: null,
+              href: "/more/collections/kenton-sets",
             },
           ]}
         />
         <LockedRow count={3} unlockMission="Afternoon Delight" kind="sets" />
+        <LockedRow count={2} unlockMission="Afternoon Delight" kind="spots" />
+        <LockedRow count={1} unlockMission="Afternoon Delight" kind="spots" />
         <LockedRow count={1} unlockMission="Afternoon Delight" kind="sets" />
       </Specimen>
 

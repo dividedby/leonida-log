@@ -45,12 +45,12 @@ const marks = () => [...state.repo.poiVisits()].sort();
 const rows = () => opened.sqlite.prepare("select poi_id from poi_visits").all();
 
 describe("setPoiFound", () => {
-  it("marks a visible discovery POI and refreshes Places, More and the map", async () => {
+  it("marks a visible discovery POI and refreshes Places, More, the map and Search", async () => {
     await setPoiFound(form("lm1", "true"));
     expect(marks()).toEqual(["lm1"]);
     expect(
       revalidatePath.mock.calls.map((call) => call.join(" ")).sort(),
-    ).toEqual(["/map layout", "/more", "/more/places"]);
+    ).toEqual(["/map layout", "/more", "/more/places", "/search"]);
   });
 
   it("unmarks, and a repeated submit in either direction leaves the same state", async () => {

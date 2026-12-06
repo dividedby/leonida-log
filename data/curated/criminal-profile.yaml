@@ -8,8 +8,14 @@
 # 0008). Ids are prefixed `profile-` and share one id space with items,
 # missions, challenges, trophies, collectible sets and POIs.
 #
-# No ending requirements: which ending needs which tier is a spoiler and
-# unconfirmed, so no entry mentions an ending.
+# No ending requirements are shown: the profile does help decide the ending
+# (PowerPyx's endings guide and Game8 JP, independent; first-hand r/GTA6
+# reports, round 9), but which tier each ending needs is a spoiler and past
+# every tier's gate, so no entry mentions an ending (ADR 0002). Sources split
+# on the best-ending tier: PowerPyx says Professional, Game8 JP and two
+# first-hand players say Hardened is enough; the ADR 0008 reading is Hardened
+# or better, with Violent or worse on the bad branch. Any rendered ending line
+# needs its own entry gated after the final mission (owner ruling).
 #
 # Text is written in the app's voice, never copied from PowerPyx. No
 # confidence wording (ADR 0008). The item text rule, the area-name rule and the

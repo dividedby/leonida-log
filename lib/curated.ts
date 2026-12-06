@@ -1,4 +1,5 @@
 import { z } from "zod";
+import { normalize } from "./normalize";
 
 /**
  * Curated data schemas and cross-file validation. Pure: no I/O, safe to import
@@ -26,6 +27,9 @@ import { z } from "zod";
  * optional area), like a training entry. A set id is stored in
  * collectible_counts, not item_checks, but it still shares one id space with
  * items, missions, challenges and trophies so an id never names two things.
+ * A set may list `spots` (ADR 0023): each with its own area, location line,
+ * visible_after_mission, sources and evidence. A spot tick is stored in
+ * item_checks under the spot's id, so spot ids share the one id space too.
  *
  * romance.yaml and criminal-profile.yaml (ADR 0019) hold the two v7 guidance
  * screens' text: the relationship level ladder, what raises and lowers it and
@@ -38,6 +42,13 @@ import { z } from "zod";
  * optional `lost_at_mission`, like an item. The optional
  * `romance: true` flag on an item or an optional mission marks a checklist row
  * that moves the relationship meter.
+ *
+ * Main missions may carry a `description` (the picker's confirm card) and a
+ * `parallel_group` (consecutive missions that can be played in either order;
+ * the picker labels them "Any order"), both ADR 0022. The group slug is
+ * background data and never leaves the server. They may also carry `aliases`
+ * (ADR 0020, amended 2026-12-04): other names for the mission, such as an
+ * in-game objective, found by search once the mission is reached.
  *
  * Areas (ADR 0010) are map regions and districts named in areas.yaml. They are
  * a separate namespace from missions and items: only their own slugs and names
@@ -104,6 +115,16 @@ type RawArea = z.infer<typeof areaSchema>;
 
 const areasFileSchema = z.strictObject({ areas: z.array(areaSchema) });
 
+/** One or more other names; parseCurated checks each against its entry (ADR 0020). */
+const aliasList = z.array(text).min(1);
+
+/** One or more collectible set ids; parseCurated checks each is a set (ADR 0023). */
+const collectionList = z.array(slug).min(1);
+
+/** The paid editions an entry can need (ADR 0021). A player who doesn't own one doesn't see the entry. */
+export const EDITIONS = ["ultimate", "gta-plus"] as const;
+export type Edition = (typeof EDITIONS)[number];
+
 const itemSchema = z.strictObject({
   id: slug,
   title: text,
@@ -115,11 +136,17 @@ const itemSchema = z.strictObject({
   evidence: evidenceSchema.optional(),
   how_to: text,
   location: text.optional(),
+  /** Other names for the item, found by search and shown on its detail page (ADR 0020). */
+  aliases: aliasList.optional(),
+  /** Collectible set ids the detail page links, once each shows and lists spots (ADR 0023). */
+  collections: collectionList.optional(),
   area: slug.optional(),
   /** A POI id (ADR 0018); the item takes its area from it, so `area` must be unset. */
   poi: slug.optional(),
   /** Moves the relationship meter: the Romance screen lists the row (ADR 0019). */
   romance: z.literal(true).optional(),
+  /** Hidden unless the player owns this edition (ADR 0021). */
+  requires: z.enum(EDITIONS).optional(),
   sources: z.array(sourceSchema).min(1),
 });
 
@@ -206,10 +233,14 @@ const poiSchema = z.strictObject({
   lost_at_mission: slug.optional(),
   /** One line in the app's own words; the blurred text on an easter egg. */
   description: text.optional(),
+  /** Other names for the place, found by search and never shown (ADR 0020). */
+  aliases: aliasList.optional(),
   /** Required on `training` (parseCurated checks it). */
   stats: z.array(z.enum(STATS)).optional(),
   /** Required on `training`, optional on any other kind. */
   fee: text.optional(),
+  /** Hidden unless the player owns this edition (ADR 0021). */
+  requires: z.enum(EDITIONS).optional(),
   sources: requiredSources,
   evidence: evidenceSchema.optional(),
 });
@@ -256,6 +287,32 @@ export const COLLECTIBLE_GROUPS = [
   "discovery",
 ] as const;
 
+/** The longest a spot's location may be, in words (ADR 0023). */
+export const SPOT_LOCATION_MAX_WORDS = 20;
+/** The longest a spot's section label may be, in words (ADR 0023). */
+export const SPOT_SECTION_MAX_WORDS = 6;
+
+/** What a set's `total` counts: its spots (the default) or its sections (ADR 0023). */
+export const SET_COUNTS = ["spots", "sections"] as const;
+
+/** One findable spot of a collectible set (ADR 0023). A later ADR may add a position. */
+const spotSchema = z.strictObject({
+  id: slug,
+  area: slug,
+  /** One line in our own words: how to find it. The spot row's label. */
+  location: text,
+  /**
+   * The set page heading the spot sits under: a short label ("Key Lento").
+   * Every spot of a set has one or none; parseCurated checks it.
+   */
+  section: text.optional(),
+  visible_after_mission: slug,
+  sources: requiredSources,
+  evidence: evidenceSchema.optional(),
+});
+
+type RawSpot = z.infer<typeof spotSchema>;
+
 const collectibleSetSchema = z.strictObject({
   id: slug,
   name: text,
@@ -268,6 +325,21 @@ const collectibleSetSchema = z.strictObject({
   trophy_target: z.int().min(1).optional(),
   visible_after_mission: slug,
   area: slug.optional(),
+  /**
+   * What `total` counts (ADR 0023): the spots (default) or the sections the
+   * spots sit in. `sections` needs a section on every spot.
+   */
+  counts: z.enum(SET_COUNTS).optional(),
+  /**
+   * What the count is called, said after it ("N of 18 meditations"): one or two
+   * lowercase words. Absent: "sets" for `counts: sections`, none for spots.
+   */
+  unit: z
+    .string()
+    .regex(/^[a-z]+(?: [a-z]+)?$/, "must be one or two lowercase words")
+    .optional(),
+  /** Where each one is (ADR 0023). A set is complete when it lists exactly `total` (spots or sections). */
+  spots: z.array(spotSchema).optional(),
   sources: requiredSources,
   evidence: evidenceSchema.optional(),
 });
@@ -408,6 +480,11 @@ export const MISSION_KINDS = [
 ] as const;
 export const CHARACTERS = ["jason", "lucia", "both"] as const;
 
+/** Fields only a main mission carries (ADR 0022); an optional mission must not set them. */
+const MAIN_ONLY_FIELDS = ["description", "parallel_group"] as const;
+/** The longest a main mission's description may be (ADR 0022). */
+const DESCRIPTION_MAX_WORDS = 20;
+
 /** Fields only a non-main mission carries; a main mission must not set them. */
 const OPTIONAL_ONLY_FIELDS = [
   "character",
@@ -417,6 +494,7 @@ const OPTIONAL_ONLY_FIELDS = [
   "note",
   "area",
   "romance",
+  "collections",
 ] as const;
 /** Of those, the ones a non-main mission must set. */
 const OPTIONAL_REQUIRED_FIELDS = [
@@ -437,6 +515,14 @@ const missionSchema = z
     closes_at: slug.optional(),
     sources: z.array(sourceSchema).min(1).optional(),
     note: text.optional(),
+    /** Setup and goal in our own words, shown on the picker's confirm card; main missions only (ADR 0022). */
+    description: text.optional(),
+    /** Slug shared by consecutive main missions playable in either order; main missions only (ADR 0022). */
+    parallel_group: slug.optional(),
+    /** Other names, found by search (ADR 0020); shown on the detail page of an optional mission. A main mission's are search-only. */
+    aliases: aliasList.optional(),
+    /** Collectible set ids the detail page links (ADR 0023); optional missions only. */
+    collections: collectionList.optional(),
     area: slug.optional(),
     /** Moves the relationship meter (ADR 0019); optional missions only. */
     romance: z.literal(true).optional(),
@@ -454,6 +540,15 @@ const missionSchema = z
       }
     }
     if (m.kind !== "main") {
+      for (const field of MAIN_ONLY_FIELDS) {
+        if (m[field] !== undefined) {
+          ctx.addIssue({
+            code: "custom",
+            path: [field],
+            message: `must not be set on an optional mission`,
+          });
+        }
+      }
       for (const field of OPTIONAL_REQUIRED_FIELDS) {
         if (m[field] === undefined) {
           ctx.addIssue({
@@ -505,8 +600,37 @@ export type ShopSubtype = (typeof SHOP_SUBTYPES)[number];
 export type Trophy = Omit<RawTrophy, "evidence">;
 export type TrophyGrade = (typeof TROPHY_GRADES)[number];
 export type TrophyKind = (typeof TROPHY_KINDS)[number];
-/** A collectible set as the app sees it: research background (`evidence`) removed. */
-export type CollectibleSet = Omit<RawCollectibleSet, "evidence">;
+/** A collectible spot as the app sees it: research background (`evidence`) removed. */
+export type CollectibleSpot = Omit<RawSpot, "evidence">;
+/** A collectible set as the app sees it: research background (`evidence`) removed, on its spots too. */
+export type CollectibleSet = Omit<RawCollectibleSet, "evidence" | "spots"> & {
+  spots?: CollectibleSpot[];
+};
+/** A spot's section labels in first-appearance order, each once; spots without one add nothing. */
+export function distinctSections(
+  spots: readonly Pick<CollectibleSpot, "section">[] | undefined,
+): string[] {
+  return [
+    ...new Set(
+      (spots ?? []).flatMap((p) =>
+        p.section === undefined ? [] : [p.section],
+      ),
+    ),
+  ];
+}
+
+/**
+ * Whether a set's count comes from its ticked spots (ADR 0023): it lists
+ * exactly `total` of them, or, for a set counted in sections, exactly `total`
+ * distinct sections. A set with fewer, or none, keeps the manual counter.
+ */
+export function isSetComplete(
+  set: Pick<CollectibleSet, "spots" | "total" | "counts">,
+): boolean {
+  return set.counts === "sections"
+    ? distinctSections(set.spots).length === set.total
+    : (set.spots?.length ?? 0) === set.total;
+}
 export type CollectibleGroup = (typeof COLLECTIBLE_GROUPS)[number];
 /** A romance.yaml entry as the app sees it: research background (`evidence`) removed. */
 export type RomanceLevel = Omit<RawRomanceLevel, "evidence">;
@@ -546,6 +670,12 @@ export interface Mission {
   order: number;
   /** 1-based position inside its chapter. */
   chapterOrder: number;
+  /** The picker's confirm-card line (ADR 0022); also searched and shown on a result once the mission is reached (ADR 0020). */
+  description: string | null;
+  /** Other names for it, such as an in-game objective (ADR 0020, amended 2026-12-04). Search only. */
+  aliases?: string[];
+  /** Slug of the group of missions playable in either order (ADR 0022). Server only: never rendered or sent to the client. */
+  parallelGroup: string | null;
 }
 
 /**
@@ -560,6 +690,10 @@ export interface OptionalMission {
   chapter: string;
   character: Character;
   note?: string;
+  /** Other names for it (ADR 0020). */
+  aliases?: string[];
+  /** Collectible set ids related to it (ADR 0023). */
+  collections?: string[];
   /** Slug of the area it starts in; unset means Anywhere. */
   area?: string;
   /** Moves the relationship meter (ADR 0019). */
@@ -709,16 +843,44 @@ export interface PoiText {
 
 /**
  * The renderable text of every POI, for the text rules: its name, description
- * and fee, no earlier than its own visible_after_mission (its area shows no
+ * and fee, and each alias as a text of its own (ADR 0020: search matches it, so
+ * the rules read it at the POI's gate; apart, so a phrase never spans two
+ * aliases), no earlier than its own visible_after_mission (its area shows no
  * later, which parseCurated checks). Source titles and evidence are never
  * rendered.
  */
 export function poiTexts(pois: Poi[]): PoiText[] {
-  return pois.map((p) => ({
-    where: `poi ${p.id}`,
-    text: `${p.name} ${p.description ?? ""} ${p.fee ?? ""}`,
-    visibleAfter: p.visible_after_mission,
-  }));
+  return pois.flatMap((p) =>
+    [
+      `${p.name} ${p.description ?? ""} ${p.fee ?? ""}`,
+      ...(p.aliases ?? []),
+    ].map((text) => ({
+      where: `poi ${p.id}`,
+      text,
+      visibleAfter: p.visible_after_mission,
+    })),
+  );
+}
+
+/**
+ * The texts of an item the text rules read, each on its own: its title, how_to
+ * and location together, then each alias (ADR 0020), all shown at the item's
+ * visible_after_mission.
+ */
+export function itemTexts(item: Item): string[] {
+  return [
+    `${item.title} ${item.how_to} ${item.location ?? ""}`,
+    ...(item.aliases ?? []),
+  ];
+}
+
+/**
+ * The texts of an optional mission the text rules read, each on its own: its
+ * title and note together, then each alias (ADR 0020), all shown from the
+ * mission's `opens_after` anchor.
+ */
+export function optionalTexts(o: OptionalMission): string[] {
+  return [`${o.title} ${o.note ?? ""}`, ...(o.aliases ?? [])];
 }
 
 /** One piece of Romance or Criminal profile text the app can render, and the mission it can first show at. */
@@ -798,17 +960,49 @@ export interface CollectibleText {
 }
 
 /**
- * The renderable text of every collectible set, for the text rules: its name,
- * no earlier than its own visible_after_mission (its area, if set, shows no
+ * The renderable text of every collectible set, for the text rules: its name
+ * and its unit, if any, no earlier than its own visible_after_mission (its area, if set, shows no
  * later, which parseCurated checks). Source titles and evidence are never
  * rendered.
  */
 export function collectibleTexts(sets: CollectibleSet[]): CollectibleText[] {
-  return sets.map((s) => ({
-    where: `set ${s.id}`,
-    text: s.name,
-    visibleAfter: s.visible_after_mission,
-  }));
+  return sets.flatMap((s) =>
+    [s.name, ...(s.unit === undefined ? [] : [s.unit])].map((text) => ({
+      where: `set ${s.id}`,
+      text,
+      visibleAfter: s.visible_after_mission,
+    })),
+  );
+}
+
+/** One piece of collectible spot text the app can render, and the mission it can first show at. */
+export interface SpotText {
+  where: string;
+  text: string;
+  visibleAfter: string;
+}
+
+/**
+ * The renderable text of every collectible spot (ADR 0023), for the text rules:
+ * its location and its section, if any, as texts of their own (a phrase never
+ * spans the two), no earlier than the spot's own visible_after_mission (its set
+ * and area show no later, which parseCurated checks). A section heading shows
+ * from its first visible spot, and every spot carrying the label is read at its
+ * own gate, so the earliest one holds the label to the strictest. Source titles
+ * and evidence are never rendered.
+ */
+export function spotTexts(sets: CollectibleSet[]): SpotText[] {
+  return sets.flatMap((s) =>
+    (s.spots ?? []).flatMap((p) =>
+      [p.location, ...(p.section === undefined ? [] : [p.section])].map(
+        (text) => ({
+          where: `spot ${p.id}`,
+          text,
+          visibleAfter: p.visible_after_mission,
+        }),
+      ),
+    ),
+  );
 }
 
 /**
@@ -835,6 +1029,33 @@ export function trophyCountIssues(trophies: Trophy[]): string[] {
 
 function duplicates(values: string[]): string[] {
   return [...new Set(values.filter((v, i) => values.indexOf(v) !== i))];
+}
+
+/**
+ * The alias rules of an item, optional mission or POI (ADR 0020): each alias
+ * has a letter or digit after search's normalisation, is unique within the
+ * entry and is not the entry's own title or name. The same alias on two
+ * entries is allowed.
+ */
+function aliasIssues(
+  where: string,
+  own: { kind: "title" | "name"; text: string },
+  aliases: readonly string[] | undefined,
+): string[] {
+  const issues: string[] = [];
+  const seen = new Set<string>();
+  for (const alias of aliases ?? []) {
+    const key = normalize(alias);
+    if (key === "") {
+      issues.push(`${where} has alias "${alias}" with no letters or digits`);
+    } else if (key === normalize(own.text)) {
+      issues.push(`${where} has alias "${alias}" equal to its own ${own.kind}`);
+    } else if (seen.has(key)) {
+      issues.push(`${where} has alias "${alias}" more than once`);
+    }
+    seen.add(key);
+  }
+  return issues;
 }
 
 /**
@@ -918,8 +1139,14 @@ export function parseCurated(raw: CuratedRaw): CuratedData {
   const pois: Poi[] = poisFile.data.pois.map(withoutEvidence);
   const rawTrophies = trophiesFile.data.trophies;
   const trophies: Trophy[] = rawTrophies.map(withoutEvidence);
-  const collectibles: CollectibleSet[] =
-    collectiblesFile.data.sets.map(withoutEvidence);
+  const collectibles: CollectibleSet[] = collectiblesFile.data.sets.map(
+    (set) => {
+      const { spots, ...rest } = withoutEvidence(set);
+      return spots === undefined
+        ? rest
+        : { ...rest, spots: spots.map(withoutEvidence) };
+    },
+  );
   const romance: Romance = {
     levels: romanceFile.data.levels.map(withoutEvidence),
     raises: romanceFile.data.raises.map(withoutEvidence),
@@ -1025,6 +1252,14 @@ export function parseCurated(raw: CuratedRaw): CuratedData {
   // A discovery POI is marked found by id (ADR 0018), so a POI id shares one id
   // space with items, missions, challenges, trophies and collectible sets.
   const setIds = new Set(collectibles.map((s) => s.id));
+  // An item's or optional mission's related collections must be sets (ADR 0023).
+  const collectionIssues = (
+    where: string,
+    ids: readonly string[] | undefined,
+  ): string[] =>
+    (ids ?? [])
+      .filter((id) => !setIds.has(id))
+      .map((id) => `${where} has unknown collection "${id}"`);
   for (const p of pois) {
     if (itemIds.has(p.id)) {
       issues.push(`pois.yaml: poi id "${p.id}" is also an item id`);
@@ -1043,11 +1278,34 @@ export function parseCurated(raw: CuratedRaw): CuratedData {
     }
   }
 
+  // A spot tick is stored in item_checks under the spot's id (ADR 0023), so a
+  // spot id shares one id space with everything above, and with the other spots.
+  const spotList = collectibles.flatMap((s) => s.spots ?? []);
+  for (const d of duplicates(spotList.map((p) => p.id))) {
+    issues.push(`collectibles.yaml: duplicate spot id "${d}"`);
+  }
+  const poiIds = new Set(pois.map((p) => p.id));
+  for (const p of spotList) {
+    const clashes: [boolean, string][] = [
+      [itemIds.has(p.id), "an item id"],
+      [missionSlugs.has(p.id), "a mission slug"],
+      [challengeIds.has(p.id), "a challenge id"],
+      [trophyIds.has(p.id), "a trophy id"],
+      [setIds.has(p.id), "a set id"],
+      [poiIds.has(p.id), "a poi id"],
+    ];
+    for (const [clash, what] of clashes) {
+      if (clash) {
+        issues.push(`collectibles.yaml: spot id "${p.id}" is also ${what}`);
+      }
+    }
+  }
+  const spotIds = new Set(spotList.map((p) => p.id));
+
   // Every romance.yaml and criminal-profile.yaml id shares the same id space
   // (ADR 0019): within its file, across the two files and against everything
   // above. Their entries are not ticked or marked, but an id never names two
   // things.
-  const poiIds = new Set(pois.map((p) => p.id));
   const guidanceIds: [file: string, id: string][] = [
     ...[
       ...romance.levels,
@@ -1080,6 +1338,7 @@ export function parseCurated(raw: CuratedRaw): CuratedData {
       [trophyIds.has(id), "a trophy id"],
       [setIds.has(id), "a set id"],
       [poiIds.has(id), "a poi id"],
+      [spotIds.has(id), "a spot id"],
       [file !== "romance.yaml" && romanceIds.has(id), "a romance id"],
       [file === "romance.yaml" && profileIds.has(id), "a profile id"],
     ];
@@ -1205,6 +1464,10 @@ export function parseCurated(raw: CuratedRaw): CuratedData {
   >();
   for (const o of optionals) {
     const where = `missions.yaml: optional mission "${o.slug}"`;
+    issues.push(
+      ...aliasIssues(where, { kind: "title", text: o.title }, o.aliases),
+      ...collectionIssues(where, o.collections),
+    );
     const closesAt = o.closes_at as string;
     let closesOrder: number | null = null;
     let closesValid = true;
@@ -1351,6 +1614,14 @@ export function parseCurated(raw: CuratedRaw): CuratedData {
   for (const [name, list] of itemFiles) {
     for (const item of list) {
       const where = `items/${name}.yaml: item "${item.id}"`;
+      issues.push(
+        ...aliasIssues(
+          where,
+          { kind: "title", text: item.title },
+          item.aliases,
+        ),
+        ...collectionIssues(where, item.collections),
+      );
       if (item.before_gate !== name) {
         issues.push(
           `${where} has before_gate "${item.before_gate}"; items in this file must use "${name}"`,
@@ -1461,6 +1732,9 @@ export function parseCurated(raw: CuratedRaw): CuratedData {
   }
   for (const p of pois) {
     const where = `pois.yaml: poi "${p.id}"`;
+    issues.push(
+      ...aliasIssues(where, { kind: "name", text: p.name }, p.aliases),
+    );
     if (p.kind === "shop" && p.subtype === undefined) {
       issues.push(`${where} is a shop and needs a subtype`);
     }
@@ -1586,6 +1860,194 @@ export function parseCurated(raw: CuratedRaw): CuratedData {
         `${where} has completion_target ${s.completion_target} which is not below its total ${s.total}`,
       );
     }
+    const spotsOf = s.spots ?? [];
+    const sectioned = spotsOf.filter((p) => p.section !== undefined);
+    if (sectioned.length > 0 && sectioned.length < spotsOf.length) {
+      issues.push(
+        `${where} has spots with and without a section; give every spot one or none`,
+      );
+    }
+    if (s.counts === "sections") {
+      const bare = spotsOf.find((p) => p.section === undefined);
+      if (bare !== undefined) {
+        issues.push(
+          `${where} counts sections but spot "${bare.id}" has no section`,
+        );
+      }
+      const sections = distinctSections(spotsOf).length;
+      if (sections > s.total) {
+        issues.push(
+          `${where} lists ${sections} sections, more than its total ${s.total}`,
+        );
+      }
+    } else if (spotsOf.length > s.total) {
+      issues.push(
+        `${where} lists ${spotsOf.length} spots, more than its total ${s.total}`,
+      );
+    }
+    // A spot is never visible before its set or its area (ADR 0023).
+    for (const p of s.spots ?? []) {
+      const at = `${where} spot "${p.id}"`;
+      const spotVisible = missionOrder.get(p.visible_after_mission);
+      if (spotVisible === undefined) {
+        issues.push(
+          `${at} has unknown visible_after_mission "${p.visible_after_mission}"`,
+        );
+      } else if (visible !== undefined && spotVisible < visible) {
+        issues.push(
+          `${at} becomes visible before its set (spot visible_after_mission < set visible_after_mission)`,
+        );
+      }
+      const words = p.location.split(/\s+/).filter(Boolean).length;
+      if (words > SPOT_LOCATION_MAX_WORDS) {
+        issues.push(
+          `${at} has a location of ${words} words (at most ${SPOT_LOCATION_MAX_WORDS})`,
+        );
+      }
+      const sectionWords = (p.section ?? "")
+        .split(/\s+/)
+        .filter(Boolean).length;
+      if (sectionWords > SPOT_SECTION_MAX_WORDS) {
+        issues.push(
+          `${at} has a section of ${sectionWords} words (at most ${SPOT_SECTION_MAX_WORDS})`,
+        );
+      }
+      if (!areaBySlug.has(p.area)) {
+        issues.push(`${at} has unknown area "${p.area}"`);
+        continue;
+      }
+      const areaVisible = areaOrder.get(p.area);
+      if (
+        spotVisible !== undefined &&
+        areaVisible !== undefined &&
+        areaVisible > spotVisible
+      ) {
+        issues.push(
+          `${at} has area "${p.area}" which becomes visible after the spot (area visible_after_mission > spot visible_after_mission)`,
+        );
+      }
+    }
+  }
+
+  // A main mission's aliases (ADR 0020, amended 2026-12-04). Whole-word text
+  // rules name a mission by title or alias, so each must be unique among the
+  // main missions' titles and aliases under the area-name normalisation.
+  const missionNames = new Map<string, string>();
+  for (const m of missions) {
+    missionNames.set(normalizeAreaName(m.title), m.slug);
+  }
+  for (const m of missions) {
+    const where = `missions.yaml: mission "${m.slug}"`;
+    issues.push(
+      ...aliasIssues(where, { kind: "title", text: m.title }, m.aliases),
+    );
+    for (const alias of m.aliases ?? []) {
+      const key = normalizeAreaName(alias);
+      if (key === "" || key === normalizeAreaName(m.title)) continue;
+      const owner = missionNames.get(key);
+      if (owner !== undefined && owner !== m.slug) {
+        issues.push(
+          `${where} has alias "${alias}" already used by mission "${owner}"`,
+        );
+      } else if (owner === undefined) {
+        missionNames.set(key, m.slug);
+      }
+    }
+  }
+
+  for (const m of missions) {
+    const count = (m.description ?? "").split(/\s+/).filter(Boolean).length;
+    if (count > DESCRIPTION_MAX_WORDS) {
+      issues.push(
+        `missions.yaml: mission "${m.slug}" has a description of ${count} words (at most ${DESCRIPTION_MAX_WORDS})`,
+      );
+    }
+  }
+
+  // Parallel groups (ADR 0022): consecutive, one chapter, 2 or more, no gate.
+  const groupMembers = new Map<string, number[]>();
+  missions.forEach((m, i) => {
+    if (m.parallel_group === undefined) return;
+    groupMembers.set(m.parallel_group, [
+      ...(groupMembers.get(m.parallel_group) ?? []),
+      i,
+    ]);
+  });
+  const laterMembers = new Map<string, string>();
+  for (const [group, indexes] of groupMembers) {
+    const where = `missions.yaml: parallel group "${group}"`;
+    if (indexes.length < 2) {
+      issues.push(`${where} has 1 mission; it needs at least 2`);
+    }
+    if (indexes.some((at, k) => k > 0 && at !== indexes[k - 1] + 1)) {
+      issues.push(`${where} is not consecutive in list order`);
+    }
+    if (new Set(indexes.map((at) => missions[at].chapter)).size > 1) {
+      issues.push(`${where} spans more than one chapter`);
+    }
+    for (const at of indexes) {
+      if (gateOrder.has(missions[at].slug)) {
+        issues.push(`${where} holds gate "${missions[at].slug}"`);
+      }
+    }
+    for (const at of indexes.slice(1))
+      laterMembers.set(missions[at].slug, group);
+  }
+  // A cutoff on a later member would count down on a mission the player may
+  // already have played. It may sit there only when that member is the mission
+  // right after the entry's own anchor: "before your next story mission" holds
+  // in any order.
+  const groupCutoffIssues = (
+    where: string,
+    field: string,
+    target: string | undefined,
+    anchor: string | undefined,
+    anchorName: string,
+  ) => {
+    const group = target === undefined ? undefined : laterMembers.get(target);
+    const anchorOrder =
+      anchor === undefined ? undefined : missionOrder.get(anchor);
+    if (group === undefined || anchorOrder === undefined) return;
+    if (missionOrder.get(target as string) === anchorOrder + 1) return;
+    issues.push(
+      `${where} has ${field} "${target}", a later mission of parallel group "${group}"; use the group's first mission, or the mission right after its ${anchorName}`,
+    );
+  };
+  for (const [name, list] of itemFiles) {
+    for (const item of list) {
+      groupCutoffIssues(
+        `items/${name}.yaml: item "${item.id}"`,
+        "lost_at_mission",
+        item.lost_at_mission,
+        item.visible_after_mission,
+        "visible_after_mission",
+      );
+    }
+  }
+  for (const p of pois) {
+    groupCutoffIssues(
+      `pois.yaml: poi "${p.id}"`,
+      "lost_at_mission",
+      p.lost_at_mission,
+      p.visible_after_mission,
+      "visible_after_mission",
+    );
+  }
+  groupCutoffIssues(
+    `romance.yaml: stakes "${romance.stakes.id}"`,
+    "lost_at_mission",
+    romance.stakes.lost_at_mission,
+    romance.stakes.visible_after_mission,
+    "visible_after_mission",
+  );
+  for (const o of optionals) {
+    groupCutoffIssues(
+      `missions.yaml: optional mission "${o.slug}"`,
+      "closes_at",
+      o.closes_at,
+      resolved.get(o.slug)?.anchor,
+      "opens_after anchor",
+    );
   }
 
   if (issues.length > 0) throw new CuratedValidationError(issues);
@@ -1600,6 +2062,9 @@ export function parseCurated(raw: CuratedRaw): CuratedData {
       chapter: m.chapter,
       order: i + 1,
       chapterOrder,
+      description: m.description ?? null,
+      ...(m.aliases === undefined ? {} : { aliases: m.aliases }),
+      parallelGroup: m.parallel_group ?? null,
     };
   });
   const derivedOptionals: OptionalMission[] = optionals
@@ -1615,6 +2080,8 @@ export function parseCurated(raw: CuratedRaw): CuratedData {
         chapter: o.chapter,
         character: o.character as Character,
         ...(o.note === undefined ? {} : { note: o.note }),
+        ...(o.aliases === undefined ? {} : { aliases: o.aliases }),
+        ...(o.collections === undefined ? {} : { collections: o.collections }),
         ...(o.area === undefined ? {} : { area: o.area }),
         ...(o.romance === undefined ? {} : { romance: o.romance }),
         sources: o.sources as Source[],

@@ -25,9 +25,14 @@
 #   - Chapter 4, Too Much Baggage before Dirty Work (KeenGamer: Dirty Work
 #     first). VI Field Guide; PowerPyx (Dirty Work requires Too Much Baggage);
 #     StoryDriven #60 then #64, Game Time Live #79 then #82, Trophygamers Part 95
-#     then 105. Only these two swap; where Too Much Baggage sits against
-#     Amateur Hour and Watch It is unresearched (PowerPyx and GameWith put it
-#     before both, VI Field Guide after Amateur Hour). No gate value changes.
+#     then 105. Only these two swap. Against Amateur Hour and Watch It (#55,
+#     round 9): KeenGamer and VI Field Guide, two separate lists, both put
+#     Too Much Baggage after both, so the base order stands; VGC matches
+#     KeenGamer and counts with it. PowerPyx (gtabase and GameWith copy it) lists
+#     it before both, as play order. All four open in parallel after Making Gainz
+#     (VI Field Guide, GameWith, gta.wiki), so a cutoff on any of them is no
+#     earlier than making-gainz. No first-hand part numbers yet. No gate value
+#     changes.
 #   - Chapter 4, Child's Play before Power Play (KeenGamer: Power Play first).
 #     VI Field Guide; PowerPyx; GameWith; GameRiot Part 33 then 34 and
 #     StoryDriven #63 then #65. Against: KeenGamer, Dexerto (copies it), Gfinity.
@@ -117,6 +122,18 @@
 # Like Deposit Cash Into BuckMe, both are phone objectives rather than missions
 # (PowerPyx and gtabase number them as main missions; KeenGamer, Gfinity and
 # Polygon leave both out).
+#
+# Main missions may carry two optional fields (ADR 0022). `description` is the
+# line the picker's confirm card shows for the selected mission: setup and goal
+# in our own words, at most 20 words, no ending, death, twist or later mission,
+# and only names that are safe from the first mission (a data test checks the
+# names and the near-copy rule). `parallel_group` is a slug shared by
+# consecutive missions of one chapter that can be played in either order (at
+# least two, none a gate); the picker lists them under "Any order" and the
+# player picks the first one they haven't finished. The slug is never rendered.
+# A cutoff (closes_at, lost_at_mission) on a group's later member is rejected
+# unless that member is the mission right after the entry's own
+# visible_after_mission or opens-after anchor. Optional missions take neither.
 
 chapters:
   - slug: just-like-paradise
@@ -133,69 +150,108 @@ missions:
   - slug: prologue
     title: Prologue
     chapter: just-like-paradise
+    description: "Lucia, in a cell at Hamlet Correctional, looks back on the store hold-up that put her there."
   - slug: gone-fishing
     title: Gone Fishing
     chapter: just-like-paradise
+    description: "Cal brings Jason a job in the Keys: shadow Donnie's plane from a boat and pick up what it drops."
   - slug: gear-up
     title: Gear Up
     chapter: just-like-paradise
+    description: "Jason heads to an Ammu-Nation in the Keys to buy himself a long gun."
+    parallel_group: keys-odd-jobs
   - slug: just-a-scratch
     title: Just a Scratch
     chapter: just-like-paradise
+    description: "Jason takes his Ganado to a body shop to get the bodywork fixed."
+    parallel_group: keys-odd-jobs
   - slug: lab-fees
     title: Lab Fees
     chapter: just-like-paradise
+    description: "Brian sends Jason to one of his shop tenants to collect the rent they owe."
+    parallel_group: keys-odd-jobs
   - slug: unwanted-attention
     title: Unwanted Attention
     chapter: just-like-paradise
+    description: "Cal drives Jason to Hamlet, where Brian wants a car taken out of the police impound unnoticed."
+    parallel_group: keys-odd-jobs
   - slug: pipework
     title: Pipework
     chapter: just-like-paradise
+    description: "Brian sends Jason to Key Lento to unblock a tenant's sink so she will pay up."
+    parallel_group: keys-odd-jobs
   - slug: hey-arnold
     title: Hey Arnold!
     chapter: just-like-paradise
+    description: "Arnold, Brian's go-between, has stopped answering, so Brian and Jason go looking for him."
+    evidence:
+      basis: two-sources
+      note: "Sparing Arnold pays $10,000 much later in the story, not at the mission: KeenGamer (it doesn't arrive right after the mission) and Gamer Guides (wired to the bank account), with gtabase agreeing but counted with the PowerPyx chain. Shacknews and gta.wiki describe a later Brian and Arnold moment with no figure, and Gamer Guides alone names Chapter 4, so no chapter is stated. PowerPyx, Dexerto FR and GIGA give no reward within the mission itself. The Tourist Trap wipe cannot reach the payment; killing Arnold forgoes it at the choice. Round 9 (5-money-figure-conflicts#8, 3-early-chapter-mission-scoped-missables#15)."
   - slug: island-dreams
     title: Island Dreams
     chapter: just-like-paradise
+    description: "Kenton hires Jason to lead a bachelor party on a dive for sunken treasure."
   - slug: feng-shui
     title: Feng Shui
     chapter: just-like-paradise
+    description: "Jason spends an evening at home with Cal, rearranging furniture and playing games."
   - slug: coming-home
     title: Coming Home
     chapter: just-like-paradise
+    description: "Jason gets the house ready, then picks Lucia up from Hamlet Correctional for a night out."
   - slug: buck-me
     title: Buck Me
     chapter: just-like-paradise
+    description: "Jason and Lucia go to a bank in the Keys to open an account."
+    parallel_group: after-coming-home
   - slug: clean-up-after-donnie
     title: Clean Up After Donnie
     chapter: just-like-paradise
+    description: "A package Donnie is waiting on has gone missing by the river, and Jason has to track it down."
+    parallel_group: after-coming-home
+    aliases:
+      - "Find Donnie's Package"
+    evidence:
+      basis: first-hand
+      note: 'The owner saw "Find Donnie''s Package" as the in-game objective while on this mission (2026-12-04); no guide source was checked for the wording.'
   - slug: down-to-earth
     title: Down to Earth
     chapter: just-like-paradise
+    description: "Brian sends Jason up in a seaplane to get a package and leave it at three spots."
   - slug: clear-skies
     title: Clear Skies
     chapter: just-like-paradise
+    description: "Jason takes a seaplane up to escort Pete's plane and then goes on to the meet."
+    parallel_group: after-down-to-earth
   - slug: day-release
     title: Day Release
     chapter: just-like-paradise
+    description: "Jason and Lucia head out by boat to a yacht to spend the day alongside Mattia and Kat."
+    parallel_group: after-down-to-earth
   - slug: swamped
     title: Swamped
     chapter: just-like-paradise
+    description: "Brian and Jason head out to the swamp for a sit-down with the Kingfishers, to patch things up."
   - slug: don-gone
     title: Don Gone
     chapter: just-like-paradise
+    description: "Jason has a trailer in Key Lento to empty and a car to get rid of."
   - slug: recalibration
     title: Recalibration
     chapter: just-like-paradise
+    description: "Jason sits down with Cal to plan for the next job Mattia has lined up."
   - slug: tourist-trap
     title: Tourist Trap
     chapter: just-like-paradise
+    description: "Mattia needs a bag picked up, so Jason and Lucia head to a visitor center locker to get it."
   - slug: home-sweet-home
     title: Home Sweet Home
     chapter: just-like-paradise
+    description: "Lucia goes back to the house in Key Lento to collect the stash."
   - slug: discharge-time
     title: Discharge Time
     chapter: just-like-paradise
+    description: "Lucia makes her way to Vice City."
   - slug: whats-in-the-bag
     title: What's in the Bag?
     chapter: paradise-lost
@@ -274,7 +330,7 @@ missions:
   - slug: credit-check
     title: Credit Check
     chapter: tits-ass-drug-money
-  # Game-text title. Aliases (no aliases field exists): "Steal the Zorrusso for Randy" (first objective, KeenGamer/Polygon title), "Steal the Zorruso for Randy" (Polygon typo), "Clonin' Keys, Makin' GS" (PowerPyx).
+  # Game-text title. Other names (not entered as `aliases` yet; a main mission may take them, ADR 0020 amendment 2026-12-04): "Steal the Zorrusso for Randy" (first objective, KeenGamer/Polygon title), "Steal the Zorruso for Randy" (Polygon typo), "Clonin' Keys, Makin' GS" (PowerPyx).
   - slug: steal-the-zorrusso-for-randy
     title: "Clonin' Keys, Makin' Gs"
     chapter: tits-ass-drug-money
@@ -428,7 +484,8 @@ missions:
   #
   # Not entered, on purpose:
   #   - Not missions of their own: Tail the Security Van (first objective of That's
-  #     Where the Money Is...), Skunk Apeology 101 (the in-game name of Search for the
+  #     Where the Money Is...; PowerPyx also lists a separate follow-up job of that
+  #     name, round 9, which the owner should rule on), Skunk Apeology 101 (the in-game name of Search for the
   #     Skunk Ape), Advanced Skunk Apeonomics (likely the in-game name of Help Kirk
   #     Find Mr. Mangrove), Scuba Diving and Treasure Hunting (IGN's name for Search the Dive
   #     Sites), Kelly County Tip Line (a phone contact).
@@ -436,10 +493,22 @@ missions:
   #     Race Against Yago, Collect Felipe's Gift (lost at Power Play, like Bad Driver!),
   #     Hit Avery Pawn (avery-pawn-job, lost at Afternoon Delight) and Hit Kingpin Bowling (kingpin-bowling-job: no cutoff sourced).
   #   - Not researched in round 7: Donnie's Lost Drugs.
-  #   - Unclear kind: Send Money to Lorena and
-  #     Send More Money to Lorena (PowerPyx: mandatory main; IGN: optional), Save for
-  #     the Future (covered by the family-savings-goal item), New Look, How Do I Look?
-  #     and Building a Life (Story-tab steps; main-list question for the owner).
+  #   - Story-tab steps, not optional and not numbered here: Send Money to Lorena
+  #     and Send More Money to Lorena (Chapter 3 BuckMe transfers of $5,000 each, no
+  #     deadline). PowerPyx calls them main; IGN tracks them in the story missions
+  #     menu; GameWith lists them under Chapter 3 main with no optional tag; Game8 JP
+  #     calls them story deposits; Vandal makes them a sub-mission of Mami Knows
+  #     Best, outside its side list. No source calls them optional (round 9). Left
+  #     out of the main list like the KeenGamer and VI Field Guide orders;
+  #     numbering is the owner's call.
+  #   - New Look is a required story step (round 9): two first-hand r/GTA6 players
+  #     had the Chapter 2 story stall until Lucia got a haircut, and PowerPyx and
+  #     GameWith list it without the optional tag. It must be done before Checking
+  #     Out. How Do I Look? is treated the same way on PowerPyx's and GameWith's
+  #     untagged listings. Neither is in the numbered main list; that is the
+  #     owner's call.
+  #   - Unclear kind: Save for the Future (covered by the family-savings-goal item)
+  #     and Building a Life (Story-tab step; main-list question for the owner).
   #   - Ambulance Chaser is settled as a main mission (Chapter 2, number 2). Its cutoff
   #     is the Checking Out item ditch-the-ambulance (lost_at slam-dunk).
   #   - Out of scope: Caught Slipping (already main), Honest Abe, Unfinished Business.
@@ -457,8 +526,8 @@ missions:
     note: Shirley calls out to Jason near his house around Mandy's rent job. Rewards Focus and a Professional rating bump. It doesn't affect trophies or 100%.
     area: leonida-keys
     evidence:
-      basis: best-guess
-      note: "Game8 JP marks both '2章開始時に消滅' (story-gated, unlike the time-based markers) and names no hourglass; PowerPyx tags them missable; GameWith and gtabase say hourglass/time-sensitive. kind drives no logic."
+      basis: two-sources
+      note: "Story-gated, not timed: Game8 JP 843937 says it can't be taken once Tourist Trap starts, GameWith 583812 marks it '2章開始で消滅' and keeps 時限 for other missions, PowerPyx tags it 'Missable, Chapter 1 Exclusive' with no Time-Sensitive tag, and VI Field Guide lists it among jobs that close when the story moves past them. No source names an hourglass. kind drives no logic. Round 9 (3-hourglass-timer-missions#5)."
     sources:
       - url: https://www.gtabase.com/gta-6/missions/get-shirleys-rum
         title: "gtabase: Get Shirley's Rum mission"
@@ -481,6 +550,12 @@ missions:
       - url: https://gamewith.jp/gta6/585654
         title: "GameWith JP: things you can't get back (Japanese)"
         accessed: "2026-11-26"
+      - url: https://game8.jp/gta6/843937
+        title: "Game8 JP: missable sub-missions (Japanese)"
+        accessed: "2026-12-03"
+      - url: https://vifieldguide.com/guides/missables/
+        title: "VI Field Guide: missables"
+        accessed: "2026-12-03"
   - slug: steal-the-scooter
     title: Steal the Scooter
     chapter: just-like-paradise
@@ -491,8 +566,8 @@ missions:
     note: Finish it and Shirley lets you use her car whenever you like. It doesn't affect trophies or 100%.
     area: leonida-keys
     evidence:
-      basis: best-guess
-      note: "Reward (two sources): gta.wiki, HoldToReset and GameWith 588323 say finishing it lets Jason use Shirley's car; none names the model; PowerPyx and Push Square list no cash reward but don't rule the car out. Kind (best guess): Game8 JP marks both '2章開始時に消滅' (story-gated, unlike the time-based markers) and names no hourglass; PowerPyx tags them missable; GameWith and gtabase say hourglass/time-sensitive. kind drives no logic."
+      basis: two-sources
+      note: "Reward (two sources): gta.wiki, HoldToReset and GameWith 588323 say finishing it lets Jason use Shirley's car; none names the model; PowerPyx and Push Square list no cash reward but don't rule the car out. Kind (two sources): story-gated per Game8 JP 843937, GameWith 583812, PowerPyx and VI Field Guide; no source names an hourglass. Opener: GameWith 583812 and VI Field Guide both say it arrives some days after the rum job (VI Field Guide: around the Coming Home errands), so a later anchor than get-shirleys-rum is plausible; opens_after is left as is. kind drives no logic. Round 9 (3-hourglass-timer-missions#5)."
     sources:
       - url: https://www.gtabase.com/gta-6/missions/steal-the-scooter
         title: "gtabase: Steal the Scooter mission"
@@ -518,6 +593,12 @@ missions:
       - url: https://gamewith.jp/gta6/588323
         title: "GameWith: Steal the Scooter (JP)"
         accessed: "2026-11-27"
+      - url: https://game8.jp/gta6/843937
+        title: "Game8 JP: missable sub-missions (Japanese)"
+        accessed: "2026-12-03"
+      - url: https://vifieldguide.com/guides/missables/
+        title: "VI Field Guide: missables"
+        accessed: "2026-12-03"
   - slug: ring-the-bell
     title: Ring the Bell!
     chapter: just-like-paradise
@@ -528,8 +609,8 @@ missions:
     note: Cal's text sets it off at the Rusty Anchor. It unlocks a Rusty Anchor shirt and cap that can't be bought if you skip it; take Cal home at the end.
     area: key-lento
     evidence:
-      basis: best-guess
-      note: "GameStar confirms the hourglass mechanic but names no mission; GameWith says no map objective; no frame shows an icon. closes_at don-gone stays: IGN's Ring the Bell! page allows a late text, but the earliest cutoff is used."
+      basis: two-sources
+      note: "kind optional, not hourglass: GameWith 590188 (no map objective) and GIGA.de (not marked as a mission) both say there is no marker, and VI Field Guide groups it with the jobs that close when the story moves past them, not the ones that only wait so long. GameStar confirms the hourglass mechanic but names no mission; no frame shows an icon. closes_at don-gone stays: IGN's Ring the Bell! page allows a late text, but the earliest cutoff is used. Round 9 (3-hourglass-timer-missions#6, 2-source-independence-audit#8)."
     sources:
       - url: https://www.gtabase.com/gta-6/missions/ring-the-bell
         title: "gtabase: Ring the Bell! mission"
@@ -546,6 +627,18 @@ missions:
       - url: https://gta.wiki/w/Mariana_County
         title: "gta.wiki: Mariana County"
         accessed: "2026-11-29"
+      - url: https://gamewith.jp/gta6/590188
+        title: "GameWith JP: Ring the Bell! (no map objective)"
+        accessed: "2026-12-03"
+      - url: https://www.giga.de/games/gta-6-unter-aller-sau-17-loesung-verpassbare-cal-quest--01M87D6JTY378QD7R3HTKWPHM1
+        title: "GIGA: Ring the Bell! missable Cal quest"
+        accessed: "2026-12-03"
+      - url: https://vifieldguide.com/guides/optional-jobs/
+        title: "VI Field Guide: optional jobs"
+        accessed: "2026-12-03"
+      - url: https://www.youtube.com/watch?v=DeGedTSYPjM
+        title: "Walkthrio: Swamped walkthrough (first-hand)"
+        accessed: "2026-12-03"
   - slug: get-lucias-clothes
     title: Get Lucia's Clothes
     chapter: just-like-paradise
@@ -734,10 +827,13 @@ missions:
     chapter: just-like-paradise
     kind: hourglass
     character: jason
-    opens_after: swamped
-    closes_at: don-gone
+    opens_after: day-release
+    closes_at: swamped
     note: Lucia calls during the day after Day Release and asks for a ride. Accept the call, because turning it down skips the job. Be there before 4 pm in-game, ideally by car, or it fails. There's no replay, so do it the same day.
     area: key-lento
+    evidence:
+      basis: two-sources
+      note: "Opener: PowerPyx and GameWith JP (588509) both say Lucia's call comes after Day Release; Game8 JP and Vandal order it there too (VI Field Guide agrees but may copy PowerPyx). Closer: no guide names a story mission that closes it, only the same-day 4 pm timer. The video caption 'unavailable after Swamped' is the only story cutoff cited, so swamped is the earliest plausible bound (ADR 0008)."
     sources:
       - url: https://www.youtube.com/watch?v=VitS3_-HmBQ&t=1687s
         title: "GTA Series Videos: Chapter 1 optional missions (caption: unavailable after Swamped)"
@@ -751,6 +847,12 @@ missions:
       - url: https://www.gtabase.com/gta-6/missions/clock-out
         title: "gtabase: Clock Out mission"
         accessed: "2026-11-26"
+      - url: https://www.powerpyx.com/gta-6-clock-out-walkthrough/
+        title: "PowerPyx: Clock Out walkthrough"
+        accessed: "2026-12-03"
+      - url: https://gamewith.jp/gta6/588509
+        title: "GameWith JP: Clock Out (退勤の時間)"
+        accessed: "2026-12-03"
   - slug: find-the-lost-drugs
     title: Find the Lost Drugs
     chapter: just-like-paradise
@@ -802,6 +904,11 @@ missions:
     opens_after: feng-shui
     closes_at: never
     note: Kenton calls a few hours after Island Dreams. He goes quiet after Chapter 1 and returns later; all his quests stay available after the story.
+    aliases:
+      - "Kenton's Treasure"
+    collections:
+      - kenton-sets
+      - underwater-discoveries
     evidence:
       basis: best-guess
       note: "Guides put Kenton's return in Chapter 2 or 3. Kenton calls a few hours after Island Dreams ends, so the anchor is the next main mission, Feng Shui."
@@ -926,6 +1033,10 @@ missions:
     opens_after: check-out-mckittrick-farm
     closes_at: never
     note: Kyle texts about a day later. The van can be had free by negotiating and offering the plane as collateral; pays $1,000 and mutated strawberries. The first strawberry permanently raises max Stamina; later ones give only a temporary buff.
+    aliases:
+      - "Kyle McKittrick"
+      - "Red Hulk"
+      - "McKittrick Farm"
     area: leonard-county
     evidence:
       basis: explicit-source
@@ -1015,6 +1126,8 @@ missions:
     opens_after: join-a-street-race
     closes_at: never
     note: Jason only, a few in-game days after the first race. A lock icon means Yago isn't around yet; sleep and try again.
+    aliases:
+      - "Mentor Yago"
     area: little-cuba
     evidence:
       basis: explicit-source
@@ -1073,6 +1186,8 @@ missions:
     opens_after: take-out-kitty-litter
     closes_at: never
     note: Tyrone calls once enough labs are down and it starts at a diner outside Grayson. It pays $10,000, and the remaining labs stay open afterwards.
+    aliases:
+      - "Shut Down the Labs"
     area: grayson
     evidence:
       basis: explicit-source
@@ -1201,6 +1316,8 @@ missions:
     opens_after: company-cars
     closes_at: never
     note: Eddie invites you at the hotel bar and texts you later; go alone. Paying him gets you nothing, and refusing costs nothing. It stays open after the story.
+    aliases:
+      - "Pool Day"
     area: vice-city
     evidence:
       basis: explicit-source
@@ -1230,6 +1347,8 @@ missions:
     opens_after: prologue
     closes_at: never
     note: First step of Kirk's strand, started from a Skunk Ape poster. It has two endings, and the strand stays open after the story.
+    aliases:
+      - "Skunk Apeology"
     area: key-lento
     evidence:
       basis: best-guess
@@ -1276,10 +1395,12 @@ missions:
     character: both
     opens_after: whats-in-the-bag
     closes_at: never
-    note: "Night-only finale of Kirk's strand: Kirk texts a few in-game days after the tree effigies. Every ending gives you the Mister Mangrove Laird 350 tranquilizer rifle. Shoot Mr. Mangrove and Kirk pays about $6,250, or $10,000 if you press him for more; shooting Kirk or neither pays nothing. If the marker shows a lock while you wait for night, drive away and come back. Don't hurt Kirk before the final choice: players who killed him by accident lost the mission for good."
+    note: "Night-only finale of Kirk's strand: Kirk texts a few in-game days after the tree effigies. Every ending gives you the Mister Mangrove Laird 350 tranquilizer rifle. Shoot Mr. Mangrove and Kirk pays about $6,250, or $10,000 if you press him for more; shooting Kirk or neither pays nothing. If the marker shows a lock while you wait for night, drive away and come back. Don't hurt Kirk before the final choice: killing him by accident can lose you the mission for good."
+    aliases:
+      - "Skunk Apeology"
     evidence:
       basis: best-guess
-      note: "Window: PowerPyx's walkthrough and KeenGamer say Chapter 2; GameWith (583812, 589465), PowerPyx's index, gtabase and IGN say Chapter 1. Reddit players finished it in Chapters 3 and 4, none clearly in Chapter 1, so the later opening stays (ADR 0008). Character: Guslok's footage shows Jason; PowerPyx's walkthrough says Lucia only; both kept. Cash: GameWith says $6,250 and PowerPyx and gtabase $10,000; Reddit reports reconcile them (about 6k by default, $10,000 after pressing Kirk). Laird 350 in every ending: GameWith, PowerPyx, and a Reddit player who killed Kirk and still got the gun. In-game title is likely Advanced Skunk Apeonomics (GameWith, PowerPyx header, datamine css_mmghh), kept as a comment like Skunk Apeology 101."
+      note: 'Window: PowerPyx''s walkthrough and KeenGamer say Chapter 2; GameWith (583812, 589465), PowerPyx''s index, gtabase and IGN say Chapter 1. Reddit players finished it in Chapters 3 and 4, none clearly in Chapter 1, so the later opening stays (ADR 0008). Character: Guslok''s footage shows Jason; PowerPyx''s walkthrough says Lucia only; both kept. Cash: GameWith says $6,250 and PowerPyx and gtabase $10,000; Reddit reports reconcile them (about 6k by default, $10,000 after pressing Kirk). Laird 350 in every ending: GameWith, PowerPyx, and a Reddit player who killed Kirk and still got the gun. In-game title is likely Advanced Skunk Apeonomics (GameWith, PowerPyx header, datamine css_mmghh), kept as a comment like Skunk Apeology 101. The note''s warning about killing Kirk by accident rests on player reports, so it reads "can".'
     sources:
       - url: https://gamewith.jp/gta6/589465
         title: "GameWith: Help Kirk Find Mr. Mangrove (Japanese)"
@@ -1356,7 +1477,7 @@ missions:
         title: "gtabase: Gellhorn's Missing Tourists stranger mission"
         accessed: "2026-11-29"
   - slug: missing-persons
-    title: Missing Persons
+    title: Missing Person
     chapter: paradise-lost
     kind: strangers-and-freaks
     character: both
@@ -1365,8 +1486,8 @@ missions:
     note: Alvan's second case; the tip line calls after all three bodies are found. Finish it in Chapter 2 if you can, because early in Chapter 3 a bug can leave Jason greyed out; save by hand before the final warehouse meeting.
     area: port-gellhorn
     evidence:
-      basis: best-guess
-      note: "PowerPyx titles it 'Missing Person (Return to the Trophy Room)' and gta.wiki also uses the singular; Output Lag, Polygon, KeenGamer, GTA6Bugs and the gtabase heading say Missing Persons. No in-game title card exists."
+      basis: two-sources
+      note: "PowerPyx says the trophy-room return starts the next mission 'Missing Person', and Vandal's Chapter 2 list has 'Persona desaparecida' as its own entry; IGN's 'Missing Person Mission Ending' heading and gta.wiki agree. Output Lag, Polygon, KeenGamer and GTA6Bugs say Missing Persons, likely from the 'missing persons tip line'. No in-game title card or datamine string. The slug stays missing-persons because trophy and tick keys use it. Round 9 (1-never-exploration#9)."
     sources:
       - url: https://www.powerpyx.com/gta-6-missing-person-return-to-the-trophy-room-walkthrough/
         title: "PowerPyx: Missing Person (Return to the Trophy Room) walkthrough"
@@ -1374,6 +1495,9 @@ missions:
       - url: https://www.gtabase.com/gta-6/strangers/missing-person
         title: "gtabase: Missing Person stranger mission"
         accessed: "2026-11-26"
+      - url: https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/misiones-secundarias-del-capitulo-2
+        title: "Vandal: GTA VI Chapter 2 side missions"
+        accessed: "2026-12-03"
       - url: https://outputlag.com/guides/gta-6-missing-persons-mission/
         title: "Output Lag: Missing Persons mission guide"
         accessed: "2026-11-26"
@@ -1436,15 +1560,26 @@ missions:
     character: jason
     opens_after: bumper-to-bumper
     closes_at: never
-    note: Jason only. Yago texts a few in-game days after Bumper to Bumper, and the job starts at the back door of El Rincon Notorio. It still comes if you missed the timed race against him, though it can take a while.
+    note: Jason only. Yago texts a few in-game days after Bumper to Bumper, and the job starts at the back door of El Rincon Notorio. It still comes if you missed the timed race against him, though it can take a while. You get Yago's car at the end; store or register it straight away, because a car lost before then (a crash, the water, a random event) can't be got back.
+    aliases:
+      - "Back Up Yago"
     area: little-cuba
     evidence:
       basis: first-hand
-      note: "Two Reddit players who never ran Race Against Yago got this job later (one in Chapter 4), which settles RetroBroker over MetaForge. Trophygamers also plays it in Chapter 4."
+      note: "PowerPyx's Strangers & Freaks index leaves it unmarked, which alone gives never (ADR 0008). Two Reddit players who never ran Race Against Yago got this job later (1y50ev3, and 1y6ry6u in Chapter 4), which settles RetroBroker over MetaForge. Trophygamers also plays it in Chapter 4. Car loss is first-hand from several players (1y2f1c3, 1y33han, 1yad2cx): two got the mission back by reloading an autosave from before the loss and one said an earlier save didn't help, so the note promises no reload fix. Round 9 (1-closes-unconfirmed-later#2)."
     sources:
       - url: https://www.reddit.com/comments/1y50ev3/_/19t5nkgfbnruq/
         title: "Reddit r/GTA: first-hand, skipped the race and still got Yago's final job (OP confirms in 19t6e5c99fhl0)"
         accessed: "2026-11-27"
+      - url: https://www.reddit.com/comments/1y6ry6u/_/19tegdt9s006c/
+        title: "Reddit r/grandtheftauto: first-hand, did Yago's jobs in Chapter 4"
+        accessed: "2026-12-03"
+      - url: https://www.reddit.com/comments/1y2f1c3/_/19t0vq5cp8o75/
+        title: "Reddit: first-hand, Yago's car lost right after the mission"
+        accessed: "2026-12-03"
+      - url: https://www.reddit.com/comments/1y33han/_/19tatou33x01x/
+        title: "Reddit: first-hand, car lost to a random event before storing it"
+        accessed: "2026-12-03"
       - url: https://www.powerpyx.com/gta-6-brother-to-brother-back-up-yago-walkthrough/
         title: "PowerPyx: Brother to Brother (Back Up Yago) walkthrough"
         accessed: "2026-11-26"
@@ -1481,12 +1616,12 @@ missions:
     chapter: tits-ass-drug-money
     kind: hourglass
     character: both
-    opens_after: yasmanis-jewelry-jobs
+    opens_after: credit-check
     closes_at: the-cartel-heist
-    note: Three ATM tips follow the jewelry job, and each one disappears about a day after it appears, so start it as soon as it shows. They pay about $12,000 a job.
+    note: Once the jewelry job and Credit Check are done, Yasmani marks three full ATMs. They stay full for about one in-game day, so start as soon as the tip arrives. Letting it lapse blocks nothing else. Together the three pay about $30,000 to $40,000.
     evidence:
-      basis: safe-bound
-      note: "GameWith 583812 gives 2 to 3 in-game days per job and Game8 JP 844660 gives 1 day; the shorter figure is used in the note. The timer isn't tied to a main mission, so the end of Chapter 3 is a structural outer bound. PowerPyx's index leaves it unmarked."
+      basis: two-sources
+      note: "Opener: PowerPyx ('Complete Yasmani's Jewelry Jobs & Credit Check') and VI Field Guide's side-contacts guide (possible copy). The jewelry job itself opens earlier than Credit Check, so credit-check is the later and therefore used anchor (ADR 0008, latest plausible visibility). Window: PowerPyx, Game8 JP 844660 give 1 in-game day and GameWith 583812 gives 2 to 3, so the shorter figure is used. The timer isn't tied to a main mission, so the end of Chapter 3 is a structural outer bound. Reward per PowerPyx. Round 9 (r7sf-official-datamine#8)."
     sources:
       - url: https://gamewith.jp/gta6/583812
         title: "GameWith JP: sub-mission list with cutoffs (Japanese)"
@@ -1497,17 +1632,20 @@ missions:
       - url: https://www.youtube.com/watch?v=-YRgIHb7QOo
         title: "Sirloin: GTA 6 full game walkthrough (100%), 17:59"
         accessed: "2026-11-26"
+      - url: https://www.powerpyx.com/gta-6-yasmanis-atm-jobs-walkthrough/
+        title: "PowerPyx: Yasmani's ATM Jobs walkthrough"
+        accessed: "2026-12-03"
   - slug: yasmanis-payday-loans-jobs
     title: Yasmani's Payday Loans Jobs
     chapter: tits-ass-drug-money
     kind: strangers-and-freaks
     character: both
-    opens_after: yasmanis-jewelry-jobs
+    opens_after: credit-check
     closes_at: never
-    note: Yasmani's next line of robbery jobs, offered after the jewelry job. It stays available after the story.
+    note: Yasmani's next line of robbery jobs, offered once the jewelry job and Credit Check are done. It stays available after the story.
     evidence:
-      basis: best-guess
-      note: "Round 6 refuted a '7 of 7' store line for this strand. GameWith says a lapsed ATM offer doesn't block it; gtabase says ATM Jobs and Credit Check unlock it. It is anchored on the jewelry job, not on the timed ATM jobs."
+      basis: explicit-source
+      note: "PowerPyx: requires the jewelry jobs and Credit Check, plus paying Yasmani $1,000; a lapsed ATM offer doesn't block it (GameWith). The jewelry job opens earlier than Credit Check, so credit-check is the later anchor used (ADR 0008). Round 6 refuted a '7 of 7' store line for this strand. Round 9 (r7sf-official-datamine#8)."
     sources:
       - url: https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/
         title: "PowerPyx: all Strangers & Freaks side missions"
@@ -1518,18 +1656,21 @@ missions:
       - url: https://gamewith.jp/gta6/583812
         title: "GameWith JP: sub-mission list (Japanese)"
         accessed: "2026-11-26"
+      - url: https://www.powerpyx.com/gta-6-yasmanis-payday-loan-jobs-walkthrough/
+        title: "PowerPyx: Yasmani's Payday Loan Jobs walkthrough"
+        accessed: "2026-12-03"
   - slug: thats-where-the-money-is
     title: That's Where the Money Is...
     chapter: vice-city-baby
     kind: optional
     character: both
-    opens_after: sunset
+    opens_after: vcia-takedown
     closes_at: never
     note: "Yasmani has new leads: meet him at Cafe Orchidea and tail the security van. It opens the bank vault jobs and stays open after the story."
     area: vice-beach
     evidence:
-      basis: best-guess
-      note: "No guide says outright that it stays open. PowerPyx says nothing is missable for 100% and the vault jobs it unlocks are needed for Maximum Withdrawal; Game8 JP gives no lockout. 'Tail the Security Van' is this mission's first objective, not a mission of its own. Opens after VCIA Takedown."
+      basis: two-sources
+      note: "Opens after VCIA Takedown: PowerPyx ('Complete Chapter 4 VCIA Takedown') and GameWith 588570; VI Field Guide's route agrees. No guide says outright that it stays open. PowerPyx says nothing is missable for 100% and the vault jobs it unlocks are needed for Maximum Withdrawal; Game8 JP gives no lockout. Tailing a security van is its first objective; PowerPyx also has a separate Tail the Security Van page that is not entered here. Round 9 (r7sf-official-datamine#8)."
     sources:
       - url: https://www.powerpyx.com/gta-6-thats-where-the-money-is-wait-at-the-cafe-walkthrough/
         title: "PowerPyx: That's Where the Money Is... (Wait at the Cafe) walkthrough"
@@ -1540,6 +1681,9 @@ missions:
       - url: https://www.powerpyx.com/gta-6-100-completion-checklist/
         title: "PowerPyx: GTA 6 100% completion checklist"
         accessed: "2026-11-26"
+      - url: https://gamewith.jp/gta6/588570
+        title: "GameWith JP: Chapter 4 mission list (Japanese)"
+        accessed: "2026-12-03"
   # -- Dunk --
   - slug: dunks-robbery-tips
     title: Dunk's Robbery Tips
@@ -1647,6 +1791,9 @@ missions:
     opens_after: the-last-mile-stormy-weather
     closes_at: never
     note: Pete's finale, a couple of in-game days after the earlier jobs. Seven drops before 08:00, then land back at the airfield for his last paycheck.
+    aliases:
+      - "Pilot Pete"
+      - "Last Flight for Pete"
     evidence:
       basis: best-guess
       note: "opens_after names only part 4; part 3 is also required. gtabase and TrueAchievements call the finale 'Deliver Packages'."
@@ -1669,14 +1816,19 @@ missions:
     opens_after: welcome-to-vice-city
     closes_at: never
     note: Rosebud at the Oceanarium starts the Dodos Rising protest strand. This and Bring Out the Chimp come first, in either order.
+    aliases:
+      - "Help Free the Orca"
     area: vice-city
     evidence:
       basis: best-guess
-      note: "IGN and gtabase put the strand in Chapter 3; PowerPyx's index says Any Chapter, and a video of it was uploaded before the Chapter 3 move. The later start is kept. First-hand PSNProfiles reports count the strand for the S&F trophy."
+      note: "gtabase puts the strand in Chapter 3; IGN's Sisters of the Sea page now says as early as Chapter 1 and PowerPyx's index says Any Chapter. A video of it was uploaded before the Chapter 3 move. The later start is kept. First-hand PSNProfiles reports count the strand for the S&F trophy. PowerPyx says Strangers & Freaks questlines not marked missable stay open after the story, and none in this strand is marked missable, which alone gives never. Round 9 (1-never-activities-jobs#6)."
     sources:
       - url: https://www.powerpyx.com/gta-6-sisters-of-the-sea-help-free-the-orca-walkthrough/
         title: "PowerPyx: Sisters of the Sea (Help Free the Orca) walkthrough"
         accessed: "2026-11-26"
+      - url: https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/
+        title: "PowerPyx: all Strangers & Freaks side missions"
+        accessed: "2026-12-03"
       - url: https://www.ign.com/wikis/gta-6/Dodos_Rising
         title: "IGN: Dodos Rising"
         accessed: "2026-11-26"
@@ -1691,6 +1843,8 @@ missions:
     opens_after: welcome-to-vice-city
     closes_at: never
     note: Noah from the Dodos Rising protest group meets you by the river. It and Sisters of the Sea come first, in either order.
+    aliases:
+      - "Help Save the Chimps"
     area: vice-city
     evidence:
       basis: best-guess
@@ -1710,6 +1864,9 @@ missions:
     opens_after: sisters-of-the-sea
     closes_at: never
     note: Tyler texts once the first two jobs are done and Lucia starts it in Watson Bay.
+    aliases:
+      - "Dodos Rising"
+      - "Shut Down the Fracking Site"
     area: watson-bay
     evidence:
       basis: best-guess
@@ -1729,6 +1886,9 @@ missions:
     opens_after: twin-flames
     closes_at: never
     note: Played as Lucia, with Jason joining, at the Emerald Springs zoo. Yvonne pays $5,000.
+    aliases:
+      - "Dodos Rising"
+      - "Meet with the Dodos Contact"
     area: emerald-springs
     evidence:
       basis: best-guess
@@ -1770,14 +1930,16 @@ missions:
     title: Maritime Dispute
     chapter: tits-ass-drug-money
     kind: strangers-and-freaks
-    character: both
+    character: jason
     opens_after: welcome-to-vice-city
     closes_at: never
     note: Kenton's finale. It needs at least three dive sites and the visit to his shop first, and it earns the This Was No Boat Accident trophy.
+    aliases:
+      - "Maritime Disputes"
     area: key-lento
     evidence:
-      basis: best-guess
-      note: "PowerPyx titles it singular and says Chapter 3 without naming a trigger mission; gtabase says Maritime Disputes. The opening is late Chapter 2 to Chapter 3; the later one is kept."
+      basis: explicit-source
+      note: "PowerPyx: Chapter 3, started by Jason only, after three dive sites and the shop visit; not missable. Kenton can return in late Chapter 2 but the job waits for Chapter 3, and VI Field Guide's 100% route places it right after welcome-to-vice-city (latest plausible, ADR 0008). A first-hand Reddit report confirms the mission exists. gtabase and a likely-graded datamine label say Maritime Disputes. VI Field Guide alone says Kenton's strand is not part of the Strangers & Freaks trophy; kind is unchanged. Round 9 (6-uncatalogued-strangers-strands#8)."
     sources:
       - url: https://www.powerpyx.com/gta-6-maritime-dispute-stop-by-kentons-shop-walkthrough/
         title: "PowerPyx: Maritime Dispute (Stop by Kenton's Shop) walkthrough"
@@ -1788,6 +1950,12 @@ missions:
       - url: https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/
         title: "PowerPyx: GTA 6 trophy guide and roadmap"
         accessed: "2026-11-26"
+      - url: https://vifieldguide.com/guides/100-percent-route/
+        title: "VI Field Guide: 100% route"
+        accessed: "2026-12-03"
+      - url: https://redd.it/1y7ff4o
+        title: "r/GTA6: first-hand report of the Maritime Disputes cargo ship"
+        accessed: "2026-12-03"
   - slug: trial-by-tire
     title: Trial by Tire
     chapter: tits-ass-drug-money
@@ -2091,7 +2259,7 @@ missions:
     area: hamlet
     evidence:
       basis: safe-bound
-      note: "PowerPyx tags it Time-Sensitive and Missable; Game8 JP says it vanishes with time (1 day) and GameWith calls it timed; none names a closing mission, so the next story mission after it opens is used. Game8 JP's Chapter 3 placement is an outlier. Opens after Lawyer Up."
+      note: "Timed, no closing mission: Game8 JP says it vanishes 1 in-game day after it spawns, VI Field Guide lists it among jobs that only wait so long, and a first-hand r/GTA report has Shayna text that she found a ride once the call was ignored. PowerPyx tags it Time-Sensitive and Missable and GameWith calls it timed. None names a closing story mission, so the next story mission after it opens is kept as a structural bound. Opener is split: PowerPyx's page says after Lawyer Up, PowerPyx's index and VI Field Guide list it after Child's Play, and Game8 JP's Chapter 3 placement is an outlier; party-hard is the curated pick. Round 9 (1-closes-unconfirmed-ch1-2#8): no value change."
     sources:
       - url: https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/
         title: "PowerPyx: all Strangers & Freaks side missions"
@@ -2105,6 +2273,15 @@ missions:
       - url: https://www.gtabase.com/gta-6/strangers/this-is-a-free-call-from
         title: "gtabase: This is a Free Call From stranger mission"
         accessed: "2026-11-29"
+      - url: https://game8.jp/gta6/843937
+        title: "Game8 JP: This is a Free Call From walkthrough (Japanese)"
+        accessed: "2026-12-03"
+      - url: https://vifieldguide.com/guides/optional-jobs/
+        title: "VI Field Guide: optional jobs"
+        accessed: "2026-12-03"
+      - url: https://www.reddit.com/comments/1y3xd7c/_/19tduo4ivtav8/
+        title: "r/GTA: first-hand report of the Shayna call expiring"
+        accessed: "2026-12-03"
   - slug: ufo-abduction
     title: UFO Abduction
     chapter: paradise-lost
@@ -2113,6 +2290,8 @@ missions:
     opens_after: whats-in-the-bag
     closes_at: never
     note: An early-hours event, 1 to 6 AM, from Chapter 2 on. The secret base keypad code is 2314.
+    aliases:
+      - "Alien Dreams"
     evidence:
       basis: best-guess
       note: "Outside PowerPyx's S&F rule (it calls this an Easter egg). No source states post-story availability; it is tied to The Truth Is Out There, and PowerPyx lists no missable trophies."

@@ -22,3 +22,21 @@
   font-weight: 600;
   line-height: 1;
 }
+
+/* A linked title keeps the heading's look; its tap area grows to 44px without moving the layout. */
+.link {
+  position: relative;
+  color: inherit;
+  text-decoration: none;
+}
+
+.link::after {
+  content: "";
+  position: absolute;
+  inset: -14px -4px;
+}
+
+.link:focus-visible {
+  outline: 3px solid var(--pink-text);
+  outline-offset: 2px;
+}
