@@ -95,7 +95,12 @@ describe("/more", () => {
     const last = real.missions[real.missions.length - 1].slug;
     state.current = last;
     const view = collectionsView(real, last, new Map());
-    const stored = view.groups[0].rows.slice(0, 2);
+    // Hand-counted sets only: a complete set reaches 100% from ticks (ADR 0023).
+    const stored = view.groups
+      .flatMap((g) => g.rows)
+      .filter((r) => !r.complete)
+      .slice(0, 2);
+    expect(stored).toHaveLength(2);
     state.counts = new Map(stored.map((r) => [r.id, r.total]));
     const root = parse(renderToStaticMarkup(More()));
     const hrefs = root.querySelectorAll("a").map((a) => a.getAttribute("href"));
