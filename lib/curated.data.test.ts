@@ -280,6 +280,7 @@ describe("real curated data", () => {
     ["another-life", "the-last-mile-passing-the-torch", false],
     ["sunset", "thats-where-the-money-is", true],
     ["vcia-takedown", "thats-where-the-money-is", true],
+    ["vcia-takedown", "tail-the-security-van", true],
   ])(
     "at %s, the never-closing strand %s is safe to leave: %s",
     (current, slug, expected) => {
@@ -1131,17 +1132,17 @@ describe("real curated data", () => {
     ];
     const texts = [...romanceTexts(romance), ...profileTexts(criminalProfile)];
 
-    it("holds the four levels, level 2 without a name", () => {
+    it("holds the four levels with their names", () => {
       expect(romance.levels.map((l) => [l.level, l.name])).toEqual([
         [1, "Running on Empty"],
-        [2, undefined],
+        [2, "Partners in Crime"],
         [3, "Crazy in Love"],
         [4, "Hot Together"],
       ]);
     });
 
-    it("keeps both disputed level-2 names in the entry's evidence and out of every rendered string", () => {
-      const names = ["Partners In Crime", "Not So Hot"];
+    it("keeps the minority level-2 name in the entry's evidence and out of every rendered string", () => {
+      const names = ["Not So Hot"];
       for (const t of texts) {
         for (const name of names) {
           expect(namesTitle(t.text, name), `${t.where}: ${name}`).toBe(false);

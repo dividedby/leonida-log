@@ -4,7 +4,7 @@ import { loadCurated } from "./curated-load";
 import { romanceView } from "./romance";
 import { fixtureData, fixtureRaw } from "./test-fixtures/curated";
 
-// Fixture (lib/test-fixtures/curated.ts): levels all at m1, level 2 unnamed;
+// Fixture (lib/test-fixtures/curated.ts): levels all at m1;
 // raise 1 (m1), raise 2 (m5); lower 1 (m1). Stakes: m5, before the m7 gate,
 // lost at m7. Flagged rows: item a (visible m1, never closes) and optional o3
 // (opens at m2, closes at m7). Gates: m3 and m7.
@@ -45,20 +45,20 @@ describe("romanceView", () => {
   });
 
   describe("levels", () => {
-    it("lists the four levels in order, level 2 by number only", () => {
+    it("lists the four levels in order", () => {
       expect(romanceView(data, "m1", none)?.levels).toEqual([
         { level: 1, label: "Meter one" },
-        { level: 2, label: "Level 2" },
+        { level: 2, label: "Meter two" },
         { level: 3, label: "Meter three" },
         { level: 4, label: "Meter four" },
       ]);
     });
 
-    it("never prints either disputed name for level 2 on the real data", () => {
+    it("prints the four level names on the real data", () => {
       const view = romanceView(real, "coming-home", none);
       expect(view?.levels.map((l) => l.label)).toEqual([
         "Running on Empty",
-        "Level 2",
+        "Partners in Crime",
         "Crazy in Love",
         "Hot Together",
       ]);

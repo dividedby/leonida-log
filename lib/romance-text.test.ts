@@ -9,7 +9,7 @@ import {
 } from "./romance-text";
 import { fixtureRaw, type FixtureRaw } from "./test-fixtures/curated";
 
-// Romance entries (fixture): levels 1 to 4 (index 0 to 3, level 2 has no name)
+// Romance entries (fixture): levels 1 to 4 (index 0 to 3)
 // all at m1; raises 0 at m1 and 1 at m5; lower 0 at m1; the stakes block at m5
 // before the m7 gate (its own title is the one later mission it may name).
 // Missions are "Mission m1" ...; o3 opens at order 2, o4 at 5. Chapters "First
