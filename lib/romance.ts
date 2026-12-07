@@ -34,7 +34,7 @@ export interface RomanceStakes {
 
 export interface RomanceLevelView {
   level: number;
-  /** The level's name, or "Level 2" where the name is disputed and not stored. */
+  /** The level's name. */
   label: string;
 }
 
@@ -61,7 +61,7 @@ export function romanceView(
     isTrainingVisible(data, e, current);
   const levels = data.romance.levels
     .filter(shows)
-    .map((l) => ({ level: l.level, label: l.name ?? `Level ${l.level}` }));
+    .map((l) => ({ level: l.level, label: l.name }));
   if (levels.length === 0) {
     // Still validates `current`: isTrainingVisible throws on an unknown slug.
     return null;

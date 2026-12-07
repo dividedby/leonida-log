@@ -5,7 +5,7 @@ import { MeterStrip } from "./MeterStrip";
 
 const levels = [
   { level: 1, label: "Low" },
-  { level: 2, label: "Level 2" },
+  { level: 2, label: "Mid" },
   { level: 3, label: "High" },
   { level: 4, label: "Top" },
 ];
@@ -18,7 +18,7 @@ describe("MeterStrip", () => {
     const items = render().querySelectorAll("li");
     expect(items.map((li) => li.text)).toEqual([
       "1Low",
-      "2Level 2",
+      "2Mid",
       "3High",
       "4Top",
     ]);

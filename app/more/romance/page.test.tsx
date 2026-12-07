@@ -97,7 +97,7 @@ describe("/more/romance", () => {
     );
   });
 
-  it("shows the four levels, level 2 by number only, and says where to check", () => {
+  it("shows the four levels and says where to check", () => {
     const markup = render();
     expect(markup).toContain(">Four levels<");
     const items = parse(markup)
@@ -105,12 +105,12 @@ describe("/more/romance", () => {
       .map((li) => li.text);
     expect(items).toEqual([
       "1Running on Empty",
-      "2Level 2",
+      "2Partners in Crime",
       "3Crazy in Love",
       "4Hot Together",
     ]);
     expect(markup).toContain("Check yours in the Jason &amp; Lucia menu.");
-    expect(markup).not.toMatch(/Partners In Crime|Not So Hot/i);
+    expect(markup).not.toMatch(/Not So Hot/i);
   });
 
   it("marks no level as the player's", () => {

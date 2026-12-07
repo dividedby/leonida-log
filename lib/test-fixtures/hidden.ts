@@ -484,9 +484,7 @@ export function guidanceVisibleTextAt(
     lost_at_mission?: string;
   }) => !guidanceHiddenAt(data, e, at);
   return [
-    ...data.romance.levels
-      .filter(shown)
-      .flatMap((l) => [l.name ?? `Level ${l.level}`, l.summary]),
+    ...data.romance.levels.filter(shown).flatMap((l) => [l.name, l.summary]),
     ...[...data.romance.raises, ...data.romance.lowers]
       .filter(shown)
       .map((e) => e.text),
