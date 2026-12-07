@@ -44,6 +44,10 @@ The sources split on a breakup, and the split reconciles. docs/design.md said th
 - **A hand-kept id list for the relationship items.** Rejected for the `romance: true` flag, which sits on the data and is checked by validation.
 - **Picking a name for level 2.** Not So Hot (KeenGamer, gtabase and Insider Gaming) or Partners In Crime (IGN, VGC, Polygon, GamesRadar, Eurogamer, gta.wiki and PlayDay). Rejected by the owner's ruling: the sources split, with an A source on each side, and the verified item `relationship-before-sunset` already gives numbers only. The screen shows "Level 2" until the name is settled in-game.
 
+## Amendment (2026-12-07): level 2 is named
+
+Owner ruling. Level 2 is "Partners in Crime": first-hand players in two threads name it (r/GTAVI 1y2yiw9, r/GTA6 1ya2a2t) and IGN, VGC, Polygon, GamesRadar and Eurogamer agree. Not So Hot (KeenGamer, gtabase, Insider Gaming) is the minority label and stays in `evidence`. This replaces the "Level 2" fallback and the rejected "Picking a name for level 2" alternative above: `name` is required on all four levels (`lib/curated.ts`), the screen prints it, and the schema no longer rejects a name on level 2. The original text above is left as written.
+
 ## Extends
 
 - **ADR 0002:** gating now covers two more curated files on `visible_after_mission`, with a stakes block that has its own later gate (Ocean Beach) and closes at Sunset, the text rules extended to their text, and leak tests on every mission.

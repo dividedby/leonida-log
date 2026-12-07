@@ -368,8 +368,8 @@ export const ROMANCE_LEVELS = [1, 2, 3, 4] as const;
 const romanceLevelSchema = z.strictObject({
   id: slug,
   level: z.union([z.literal(1), z.literal(2), z.literal(3), z.literal(4)]),
-  /** Absent on level 2, whose name the sources dispute: the app prints "Level 2". */
-  name: text.optional(),
+  /** Every level has a name. */
+  name: text,
   summary: text,
   ...guidanceEntryShape,
 });
@@ -410,24 +410,7 @@ const romanceFileSchema = z
         path: ["levels"],
         message: "must be levels 1 to 4 once each, in order",
       });
-      return;
     }
-    file.levels.forEach((l, i) => {
-      if (l.level === 2 && l.name !== undefined) {
-        ctx.addIssue({
-          code: "custom",
-          path: ["levels", i, "name"],
-          message: "must not be set on level 2",
-        });
-      }
-      if (l.level !== 2 && l.name === undefined) {
-        ctx.addIssue({
-          code: "custom",
-          path: ["levels", i, "name"],
-          message: `is required on level ${l.level}`,
-        });
-      }
-    });
   });
 
 type RawRomanceLevel = z.infer<typeof romanceLevelSchema>;

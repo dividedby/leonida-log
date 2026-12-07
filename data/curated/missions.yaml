@@ -11,9 +11,9 @@
 # play. Every departure from KeenGamer's order is recorded just below.
 #
 # Departures from KeenGamer's order (#55, accessed 2026-11-29; the loop's rulings
-# under ADR 0008, the owner can veto on the PR). VI Field Guide (tier A) says its
-# list follows the in-game Story Recap but shows no recap frame, and it may draw
-# on PowerPyx, so first-hand play or a third guide backs each swap. Sources: VI Field Guide
+# under ADR 0008, the owner can veto on the PR). VI Field Guide (then tier A,
+# now B) says its list follows the in-game Story Recap but shows no recap frame,
+# and it may draw on PowerPyx, so first-hand play or a third guide backs each swap. Sources: VI Field Guide
 # https://vifieldguide.com/walkthrough/, PowerPyx
 # https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/, GameWith
 # https://gamewith.jp/gta6/588325, Game8 JP https://game8.jp/gta6/843855.
@@ -483,9 +483,7 @@ missions:
   # opens_after except the gate; disagreements go in evidence.note only.
   #
   # Not entered, on purpose:
-  #   - Not missions of their own: Tail the Security Van (first objective of That's
-  #     Where the Money Is...; PowerPyx also lists a separate follow-up job of that
-  #     name, round 9, which the owner should rule on), Skunk Apeology 101 (the in-game name of Search for the
+  #   - Not missions of their own: Skunk Apeology 101 (the in-game name of Search for the
   #     Skunk Ape), Advanced Skunk Apeonomics (likely the in-game name of Help Kirk
   #     Find Mr. Mangrove), Scuba Diving and Treasure Hunting (IGN's name for Search the Dive
   #     Sites), Kelly County Tip Line (a phone contact).
@@ -610,7 +608,7 @@ missions:
     area: key-lento
     evidence:
       basis: two-sources
-      note: "kind optional, not hourglass: GameWith 590188 (no map objective) and GIGA.de (not marked as a mission) both say there is no marker, and VI Field Guide groups it with the jobs that close when the story moves past them, not the ones that only wait so long. GameStar confirms the hourglass mechanic but names no mission; no frame shows an icon. closes_at don-gone stays: IGN's Ring the Bell! page allows a late text, but the earliest cutoff is used. Round 9 (3-hourglass-timer-missions#6, 2-source-independence-audit#8)."
+      note: "kind optional, not hourglass: GameWith 590188 (no map objective) and GIGA.de (not marked as a mission) both say there is no marker, and VI Field Guide groups it with the jobs that close when the story moves past them, not the ones that only wait so long. GameStar confirms the hourglass mechanic but names no mission; no frame shows an icon. closes_at don-gone stays: IGN's Ring the Bell! page allows a late text, but the earliest cutoff is used. Opener: the evidence (round 9 findings, Walkthrio) points to Day Release, but owner ruling 2026-12-07 kept opens_after swamped as the safe, later bound. Round 9 (3-hourglass-timer-missions#6, 2-source-independence-audit#8)."
     sources:
       - url: https://www.gtabase.com/gta-6/missions/ring-the-bell
         title: "gtabase: Ring the Bell! mission"
@@ -1593,14 +1591,14 @@ missions:
   - slug: yasmanis-jewelry-jobs
     title: Yasmani's Jewelry Jobs
     chapter: tits-ass-drug-money
-    kind: strangers-and-freaks
+    kind: optional
     character: both
     opens_after: first-impressions
     closes_at: never
     note: Yasmani phones with the offer; robbing the stores and fencing the pieces pays $20,000 and a Snap Gun. It opens the jewelry stores, and it stays available after the story.
     evidence:
       basis: best-guess
-      note: "PowerPyx, gtabase and IGN file it as a Chapter 3 main mission; Game8 JP and PowerPyx's index treat it as a side strand, and KeenGamer's 91, Polygon's Recap and Game8 EN's count leave it out. The strand reading is kept (no main mission is added)."
+      note: "Not Strangers & Freaks: PowerPyx's S&F page says Yasmani doesn't count, and VI Field Guide agrees (round 9, r7sf-official-datamine#8); kind optional by owner ruling 2026-12-07. PowerPyx, gtabase and IGN file it as a Chapter 3 main mission; Game8 JP and PowerPyx's index treat it as a side strand, and KeenGamer's 91, Polygon's Recap and Game8 EN's count leave it out. The optional reading is kept (no main mission is added)."
     sources:
       - url: https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/
         title: "PowerPyx: all Strangers & Freaks side missions"
@@ -1638,14 +1636,14 @@ missions:
   - slug: yasmanis-payday-loans-jobs
     title: Yasmani's Payday Loans Jobs
     chapter: tits-ass-drug-money
-    kind: strangers-and-freaks
+    kind: optional
     character: both
     opens_after: credit-check
     closes_at: never
     note: Yasmani's next line of robbery jobs, offered once the jewelry job and Credit Check are done. It stays available after the story.
     evidence:
       basis: explicit-source
-      note: "PowerPyx: requires the jewelry jobs and Credit Check, plus paying Yasmani $1,000; a lapsed ATM offer doesn't block it (GameWith). The jewelry job opens earlier than Credit Check, so credit-check is the later anchor used (ADR 0008). Round 6 refuted a '7 of 7' store line for this strand. Round 9 (r7sf-official-datamine#8)."
+      note: "PowerPyx: requires the jewelry jobs and Credit Check, plus paying Yasmani $1,000; a lapsed ATM offer doesn't block it (GameWith). The jewelry job opens earlier than Credit Check, so credit-check is the later anchor used (ADR 0008). Round 6 refuted a '7 of 7' store line for this strand. Not Strangers & Freaks: PowerPyx's S&F page says Yasmani doesn't count, and VI Field Guide agrees; kind optional by owner ruling 2026-12-07. Round 9 (r7sf-official-datamine#8)."
     sources:
       - url: https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/
         title: "PowerPyx: all Strangers & Freaks side missions"
@@ -1670,7 +1668,7 @@ missions:
     area: vice-beach
     evidence:
       basis: two-sources
-      note: "Opens after VCIA Takedown: PowerPyx ('Complete Chapter 4 VCIA Takedown') and GameWith 588570; VI Field Guide's route agrees. No guide says outright that it stays open. PowerPyx says nothing is missable for 100% and the vault jobs it unlocks are needed for Maximum Withdrawal; Game8 JP gives no lockout. Tailing a security van is its first objective; PowerPyx also has a separate Tail the Security Van page that is not entered here. Round 9 (r7sf-official-datamine#8)."
+      note: "Opens after VCIA Takedown: PowerPyx ('Complete Chapter 4 VCIA Takedown') and GameWith 588570; VI Field Guide's route agrees. No guide says outright that it stays open. PowerPyx says nothing is missable for 100% and the vault jobs it unlocks are needed for Maximum Withdrawal; Game8 JP gives no lockout. Tailing a security van is its first objective; PowerPyx also has a separate follow-up job of that name, entered as tail-the-security-van. Round 9 (r7sf-official-datamine#8)."
     sources:
       - url: https://www.powerpyx.com/gta-6-thats-where-the-money-is-wait-at-the-cafe-walkthrough/
         title: "PowerPyx: That's Where the Money Is... (Wait at the Cafe) walkthrough"
@@ -1683,6 +1681,24 @@ missions:
         accessed: "2026-11-26"
       - url: https://gamewith.jp/gta6/588570
         title: "GameWith JP: Chapter 4 mission list (Japanese)"
+        accessed: "2026-12-03"
+  - slug: tail-the-security-van
+    title: Tail the Security Van
+    chapter: vice-city-baby
+    kind: optional
+    character: both
+    opens_after: thats-where-the-money-is
+    closes_at: never
+    note: Pay Yasmani $10,000 and he tips you off to a robbery worth about $100,000, paid in marked cash. It stays open after the story.
+    evidence:
+      basis: explicit-source
+      note: "PowerPyx's dedicated page: 'Requirement: Complete Chapter 4 That's Where the Money Is… + Pay Yasmani $10,000 for a robbery tip'; reward about $100,000 in marked bills. VI Field Guide's 100% route gives it its own row with matching figures (possible copy). PowerPyx's S&F index lists it under Yasmani, which doesn't count for Strangers & Freaks, and does not mark it missable, so closes_at is never (ADR 0008 index rule) and the parent's own never agrees. The app gates by main mission only, so it opens with its parent (VCIA Takedown); the $10,000 payment is not modelled. Round 9 (r7sf-official-datamine#8); entered by owner ruling 2026-12-07."
+    sources:
+      - url: https://www.powerpyx.com/gta-6-yasmani-tail-the-security-van-walkthrough/
+        title: "PowerPyx: Yasmani, Tail the Security Van walkthrough"
+        accessed: "2026-12-03"
+      - url: https://vifieldguide.com/guides/100-percent-route/
+        title: "VI Field Guide: 100% route"
         accessed: "2026-12-03"
   # -- Dunk --
   - slug: dunks-robbery-tips
@@ -2187,7 +2203,7 @@ missions:
     area: vice-city
     evidence:
       basis: safe-bound
-      note: "IGN, Game8 JP and PowerPyx flag other missions as timed or missable and leave this one out, but no source says it never closes; PowerPyx also says many optional missions disappear after a while. The chapter gate is used."
+      note: "IGN, Game8 JP and PowerPyx flag other missions as timed or missable and leave this one out, but no source says it never closes; PowerPyx also says many optional missions disappear after a while. The chapter gate is used. Owner ruling (2026-12-07): the cutoff stays the-cartel-heist; closing at never would have rested only on VI Field Guide's omission of it from its missables list, and VI Field Guide is now tier B (ADR 0008)."
     sources:
       - url: https://www.powerpyx.com/gta-6-get-your-wheels-walkthrough/
         title: "PowerPyx: Get Your Wheels walkthrough"
@@ -2209,7 +2225,7 @@ missions:
     area: la-perle
     evidence:
       basis: safe-bound
-      note: "No source gives a deadline or says the gift stays open; PowerPyx says many optional missions disappear after a while. The chapter gate is used. Opens after Photo Shoot (PowerPyx, Game8)."
+      note: "No source gives a deadline or says the gift stays open; PowerPyx says many optional missions disappear after a while. The chapter gate is used. Opens after Photo Shoot (PowerPyx, Game8). Owner ruling (2026-12-07): the cutoff stays sunset; closing at never would have rested only on VI Field Guide's omission of it from its missables list, and VI Field Guide is now tier B (ADR 0008)."
     sources:
       - url: https://www.powerpyx.com/gta-6-drequans-gift-walkthrough/
         title: "PowerPyx: Dre'Quan's Gift walkthrough"

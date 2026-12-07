@@ -16,9 +16,10 @@
 # no mission that is hidden there except its own before_gate, Sunset (the same
 # exemption an item has, ADR 0002).
 #
-# Level 2 carries no `name`: its name is disputed (Partners In Crime or Not So
-# Hot), so the app prints "Level 2" and both names live only in that entry's
-# `evidence`, as in relationship-before-sunset. No entry names an ending. The
+# Level 2 is named Partners in Crime (owner ruling 2026-12-07, round 9):
+# first-hand players in two threads name it, as do IGN, VGC, Polygon and
+# GamesRadar. Not So Hot (KeenGamer, gtabase, Insider Gaming) is the minority
+# label and lives only in that entry's `evidence`. No entry names an ending. The
 # one ending line rests on VGC alone, so it reads "can" and names none.
 #
 # Gate: Coming Home for every entry but the stakes block (owner ruling). The
@@ -53,11 +54,12 @@ levels:
         accessed: "2026-11-30"
   - id: romance-level-2
     level: 2
+    name: "Partners in Crime"
     summary: "Above the floor and below the top two levels."
     visible_after_mission: coming-home
     evidence:
-      basis: two-sources
-      note: "The name is split, so none is shown (ADR 0019): Partners In Crime (IGN, VGC, Polygon, GamesRadar, Eurogamer, gta.wiki, PlayDay) against Not So Hot (KeenGamer, gtabase, Insider Gaming), an A source on each side. The app prints Level 2 until the name is settled in play. The summary is structure only. Gate: Coming Home, by owner ruling (ADR 0019); no source says when the meter first shows."
+      basis: first-hand
+      note: "First-hand players in two threads name level 2 Partners in Crime (r/GTAVI 1y2yiw9, r/GTA6 1ya2a2t), with IGN, VGC, Polygon, GamesRadar and Eurogamer. KeenGamer, gtabase and Insider Gaming's Not So Hot is the minority label. Owner ruling 2026-12-07 relaxed the schema rule that kept level 2 unnamed (ADR 0019 amendment). The summary is structure only. Gate: Coming Home, by owner ruling (ADR 0019); no source says when the meter first shows."
     sources:
       - url: https://www.keengamer.com/articles/guides/gta-6-relationship-guide-how-to-raise-jason-and-lucias-bond/
         title: "KeenGamer: how to raise Jason and Lucia's bond"
@@ -68,6 +70,12 @@ levels:
       - url: https://www.gtabase.com/articles/gta-6/gta-6-jason-and-lucia-s-relationship-system-explained
         title: "gtabase: Jason and Lucia's relationship system explained"
         accessed: "2026-11-30"
+      - url: https://www.reddit.com/comments/1y2yiw9/
+        title: "r/GTAVI: relationship level 2 named in play"
+        accessed: "2026-12-03"
+      - url: https://www.reddit.com/comments/1ya2a2t/
+        title: "r/GTA6: relationship level 2 named in play"
+        accessed: "2026-12-03"
   - id: romance-level-3
     level: 3
     name: "Crazy in Love"

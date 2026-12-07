@@ -377,7 +377,7 @@ export function sectionData(): CuratedData {
  * target 40, trophy tr2 at 25, so its trophy is hidden when the set shows; m2),
  * s4 (discovery, 30; m5, area r2), s5 (collections, 8, target 6, trophy tr4 at
  * 8; m7) and s6 (exploration, 12; m6, area d1). Romance (every entry has an
- * evidence note): levels 1 "Meter one", 2 (no name), 3 "Meter three" and 4
+ * evidence note): levels 1 "Meter one", 2 "Meter two", 3 "Meter three" and 4
  * "Meter four", all m1, ids `romance-level-N`; raises romance-raise-1 (m1) and
  * romance-raise-2 (m5); lower romance-lower-1 (m1); the stakes block at m5
  * before the m7 gate, lost at m7, two lines. Item a and optional o3 carry
@@ -506,7 +506,7 @@ export function fixtureRaw(): FixtureRaw {
     romance: {
       levels: [
         romanceLevel(1, "m1", { name: "Meter one" }),
-        romanceLevel(2, "m1"),
+        romanceLevel(2, "m1", { name: "Meter two" }),
         romanceLevel(3, "m1", { name: "Meter three" }),
         romanceLevel(4, "m1", { name: "Meter four" }),
       ],

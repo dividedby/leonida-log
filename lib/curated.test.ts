@@ -1265,11 +1265,10 @@ describe("parseCurated", () => {
       const { romance } = parseCurated(fixtureRaw());
       expect(romance.levels.map((l) => [l.id, l.level, l.name])).toEqual([
         ["romance-level-1", 1, "Meter one"],
-        ["romance-level-2", 2, undefined],
+        ["romance-level-2", 2, "Meter two"],
         ["romance-level-3", 3, "Meter three"],
         ["romance-level-4", 4, "Meter four"],
       ]);
-      expect(romance.levels[1]).not.toHaveProperty("name");
       expect(romance.levels[0]).toMatchObject({
         summary: "Summary of level 1.",
         visible_after_mission: "m1",
@@ -1447,19 +1446,19 @@ describe("parseCurated", () => {
           "romance.yaml: levels: must be levels 1 to 4 once each, in order",
       },
       {
-        name: "a name on level 2 (its name is disputed, so the app prints none)",
-        edit: (r) => (r.romance.levels[1].name = "Some Name"),
-        error: "romance.yaml: levels.1.name: must not be set on level 2",
+        name: "level 2 without a name",
+        edit: (r) => delete r.romance.levels[1].name,
+        error: "romance.yaml: levels.1.name",
       },
       {
         name: "level 1 without a name",
         edit: (r) => delete r.romance.levels[0].name,
-        error: "romance.yaml: levels.0.name: is required on level 1",
+        error: "romance.yaml: levels.0.name",
       },
       {
         name: "level 4 without a name",
         edit: (r) => delete r.romance.levels[3].name,
-        error: "romance.yaml: levels.3.name: is required on level 4",
+        error: "romance.yaml: levels.3.name",
       },
       {
         name: "a level visible after an unknown mission",

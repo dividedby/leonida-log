@@ -51,7 +51,7 @@ const LUCIA = {
 // Two regions reached, one with nothing left; the other four unreached.
 const METER_LEVELS = [
   { level: 1, label: "Running on Empty" },
-  { level: 2, label: "Level 2" },
+  { level: 2, label: "Partners in Crime" },
   { level: 3, label: "Crazy in Love" },
   { level: 4, label: "Hot Together" },
 ];
