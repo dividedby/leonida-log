@@ -102,7 +102,7 @@ The evidence for the demotion:
 - **Hey Arnold!:** it says sparing Arnold changes nothing later. KeenGamer and Gamer Guides say $10,000 arrives later (`5-money-figure-conflicts#8`).
 - **Starlet Motel Vicki card:** Game8 JP and player reports won (`2-unverified-items-checking-out#5`).
 - **Get Your Wheels:** its Pay 'n' Spray route fails in first-hand play (r/GTAVI 1y3dyl8 and a second player).
-- **Weaker conflicts** (omissions or disputed): the Ring the Bell! close (`2-source-independence-audit#8`: GIGA.de and Walkthrio side with it, IGN and GameWith differ, so it is open), the eight S&F strands that count (`6-uncatalogued-strangers-strands#12`), New Look left out of Chapter 2, Yago "through Chapter 3", Shayna's opener, the seventh Kenton set, the 1010 Murals cutoff, and the Ring the Bell! shirt and cap.
+- **Weaker conflicts** (omissions or disputed): the Ring the Bell! close (`2-source-independence-audit#8`: GIGA.de and Walkthrio side with it, IGN and GameWith differ, so it is open), the eight S&F strands that count (`6-uncatalogued-strangers-strands#12`), New Look and How Do I Look? left out of Chapter 2, Yago "through Chapter 3", Shayna's opener, the seventh Kenton set, the 1010 Murals cutoff, and the Ring the Bell! shirt and cap.
 - **Wins:** its Chapter 1 order (Buck Me first) was adopted on #55, backed by KeenGamer. The #56 motel cards turned out not to contradict it.
 
 The scraper stays: it is still a whole-site, cheap change signal.
