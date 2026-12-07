@@ -34,7 +34,6 @@ const schema = z
       exclude_patterns: z.array(pattern),
       blocklist: z.array(repo),
     }),
-    max_inline_bytes: z.number().int().positive(),
   })
   .superRefine((cfg, ctx) => {
     const blocked = new Set(

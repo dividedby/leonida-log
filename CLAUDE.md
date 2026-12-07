@@ -22,7 +22,7 @@ Node 26 (CI and the production image).
 - Never render content past the user's current mission. Every item needs `visible_after_mission`.
 - `data/curated` is the source of truth and is committed. Scraped data lives only in the server DB: never commit it, never render it raw.
 - Scrapers: any source, but polite rate limits, respect robots.txt, light enough for a small VPS (ADR 0007).
-- No Rockstar logos, GTA VI wordmark, screenshots or key art in the repo.
+- No Rockstar logos, GTA VI wordmark, screenshots or key art in the repo. Rockstar assets and screenshots, data dumps, datamines and decompilations of the retail game may be read as research input, but they are never committed and never stored, whether on disk (gitignored notes included) or in the server DB. Only our own facts and wording come out of them. Leaked or stolen builds stay out (ADR 0024).
 - Public repo: only the handle dividedby; no real names or emails. Secrets live in env files, never in code.
 - Follow branding (Postcard: Anton + Work Sans, sunset pink / orange / Gulf teal) in docs/branding.md. Component names match the design reference.
 - Deploys go through CD; don't hand-copy to the server. The root-run host files under `deploy/` and `compose.yaml` are the exception: the owner installs them by hand (`deploy/README.md`). Don't call something fixed until it has run for real.

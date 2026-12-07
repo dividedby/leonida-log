@@ -27,3 +27,7 @@ Consequences: KeenGamer coverage is what the feed shows at poll time (anything o
 ## Note (2026-11-28): VI Field Guide
 
 The `vifieldguide` source scrapes vifieldguide.com in full from its sitemap (237 URLs, every page's lastmod watched; the whole site is GTA 6). robots.txt allows `*` and lists the sitemap. The site has no terms, privacy or legal pages and no API, and plain requests got 200 through Cloudflare with no challenge on 2026-11-28. Its Atom feed holds summaries only, so it is not used. Stop-on-403 applies as for every source: a 403 or a challenge ends the run for that host and nothing tries to get past it. If the site objects, remove the module and purge its pages and candidates with `pnpm scrape --purge vifieldguide`.
+
+## Note (2026-12-07): datamines store commit metadata only
+
+Under ADR 0024, game data is research input and is never stored. The `github` source therefore keeps only commit metadata for the datamine files it watches: sha, date, message, commit list, change status and `+`/`-` counts. It makes no `/contents` request and stores no file lines or diff rows. Everything else in this ADR applies to it unchanged.

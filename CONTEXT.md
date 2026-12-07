@@ -26,6 +26,7 @@ Use these terms in code, issues, tests and docs. Component names (PostcardHeader
 - **Evidence:** optional `evidence` on an item or mission: `basis` (`two-sources`, `explicit-source`, `first-hand`, `best-guess`, `safe-bound`) and an optional `note`. Background only, never rendered.
 - **Candidate:** a scraped fact awaiting review; never shown, raw or otherwise, until it is promoted to curated.
 - **Source:** a guide page or database an item or candidate cites, with URL and fetch time.
+- **Game data:** official Rockstar material (site, Newswire, Support, trophy list, screenshots) and datamines, data dumps and decompilations of the retail game. It is research input only, never committed and never stored, on disk or in the server DB. Only our own facts and wording come out of it, cited by URL like any source. Leaked or stolen builds are never game data (ADR 0024). Avoid "leak" for a datamine of the retail game.
 - **Stats:** Strength (max health), Cardio (max stamina), Focus (slow-motion length); levels 0-4, per character, set by hand (ADR 0009). There is no workout log.
 - **Characters:** Jason, Lucia.
 - **Stat rule:** a curated one-line how-a-stat-rises line in `training.yaml` ("Focus never slips"), shown under How stats rise on `/stats` (ADR 0012).
