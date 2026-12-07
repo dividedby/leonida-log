@@ -368,7 +368,6 @@ export const ROMANCE_LEVELS = [1, 2, 3, 4] as const;
 const romanceLevelSchema = z.strictObject({
   id: slug,
   level: z.union([z.literal(1), z.literal(2), z.literal(3), z.literal(4)]),
-  /** Every level has a name. */
   name: text,
   summary: text,
   ...guidanceEntryShape,
