@@ -1,7 +1,7 @@
 # 24. Game data and Rockstar assets: research input, never stored
 
 Date: 2026-12-07
-Status: Accepted. Narrows the CLAUDE.md rule on Rockstar art; extends ADR 0003 and ADR 0007.
+Status: Accepted. Extends the CLAUDE.md rule on Rockstar art; extends ADR 0003 and ADR 0007.
 
 ## Context
 
