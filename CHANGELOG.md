@@ -106,6 +106,7 @@ All notable changes to this project are documented in this file. The format is b
 
 ### Fixed
 
+- The evidence note of Jack of Hearts card 11 (`cards-jack-of-hearts-11`) no longer ends with "(flagged for the lead)", a working remark left in the data. Wording only; no gate, area or line changes.
 - Spot lines that copied their guides are rewritten in our own words (ADR 0023): 45 `location` lines across five sets. Each line is built from its facts in a sentence of its own, never the guide's sentence with words swapped, respelled or padded; every fact, street and place name is kept. Data only: ids, gates, areas, sections, evidence and research summaries are unchanged, so ticks carry over.
   - Reading material, 27 of 34: the 24 the check flagged, plus Off the Hook, Special Friends Force and Body Copy, which passed only narrowly. A reading line now says whether the item is a comic, a magazine or a book, as the guides group them. Off the Hook is no longer called a fishing magazine, which no cited source says.
   - Underwater discoveries, 9 of 33: the 3 flagged before (Sunken Fighter Plane, Submerged Fishing Boat, Wrecked Submarine), Capri Sound Carcass, the 5 the tokeniser fixes below newly flagged (Sunken Helicopter, Sailboat Wreck, Aquatic Bones, Sunken Fishing Vessel and Underwater Hotel).
