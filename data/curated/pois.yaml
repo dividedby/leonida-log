@@ -2007,7 +2007,7 @@ pois:
     area: salton
     evidence:
       basis: explicit-source
-      note: "PowerPyx's car wash list (tier A) backs this car wash in Salton. The wash is cosmetic. No source ties it to a mission (PowerPyx says none is needed); the gate is VI Field Guide's reading, kept as the latest plausible one: Vice-Dale County takes the first Vice City mission, as the Vice City gyms do (ADR 0008)."
+      note: "PowerPyx's car wash list (tier A) backs this car wash in Salton. The wash is cosmetic. No source ties it to a mission (PowerPyx says none is needed, and VI Field Guide gives no gate), so it takes the latest plausible one: Vice-Dale County takes the first Vice City mission, as the Vice City gyms do (ADR 0008)."
     sources:
       - url: https://vifieldguide.com/guides/shops/
         title: "VI Field Guide: shops"
@@ -2022,7 +2022,7 @@ pois:
     area: la-perle
     evidence:
       basis: explicit-source
-      note: "PowerPyx's car wash list (tier A) backs this car wash in La Perle. The wash is cosmetic. No source ties it to a mission (PowerPyx says none is needed); the gate is VI Field Guide's reading, kept as the latest plausible one: Vice-Dale County takes the first Vice City mission, as the Vice City gyms do (ADR 0008)."
+      note: "PowerPyx's car wash list (tier A) backs this car wash in La Perle. The wash is cosmetic. No source ties it to a mission (PowerPyx says none is needed, and VI Field Guide gives no gate), so it takes the latest plausible one: Vice-Dale County takes the first Vice City mission, as the Vice City gyms do (ADR 0008)."
     sources:
       - url: https://vifieldguide.com/guides/shops/
         title: "VI Field Guide: shops"
@@ -2037,7 +2037,7 @@ pois:
     area: bayside
     evidence:
       basis: explicit-source
-      note: "PowerPyx's car wash list (tier A) backs this car wash in Bayside. The wash is cosmetic. No source ties it to a mission (PowerPyx says none is needed); the gate is VI Field Guide's reading, kept as the latest plausible one: Vice-Dale County takes the first Vice City mission, as the Vice City gyms do (ADR 0008)."
+      note: "PowerPyx's car wash list (tier A) backs this car wash in Bayside. The wash is cosmetic. No source ties it to a mission (PowerPyx says none is needed, and VI Field Guide gives no gate), so it takes the latest plausible one: Vice-Dale County takes the first Vice City mission, as the Vice City gyms do (ADR 0008)."
     sources:
       - url: https://vifieldguide.com/guides/shops/
         title: "VI Field Guide: shops"
@@ -2052,7 +2052,7 @@ pois:
     area: vice-city
     evidence:
       basis: explicit-source
-      note: "PowerPyx's car wash list (tier A) backs this car wash in Vice City; neither it nor VI Field Guide names a district, and no other source places it, so the row sits on Vice City. The wash is cosmetic. No source ties it to a mission (PowerPyx says none is needed); the gate is VI Field Guide's reading, kept as the latest plausible one: Vice-Dale County takes the first Vice City mission, as the Vice City gyms do (ADR 0008)."
+      note: "PowerPyx's car wash list (tier A) backs this car wash in Vice City; neither it nor VI Field Guide names a district, and no other source places it, so the row sits on Vice City. The wash is cosmetic. No source ties it to a mission (PowerPyx says none is needed, and VI Field Guide gives no gate), so it takes the latest plausible one: Vice-Dale County takes the first Vice City mission, as the Vice City gyms do (ADR 0008)."
     sources:
       - url: https://vifieldguide.com/guides/shops/
         title: "VI Field Guide: shops"
@@ -2067,7 +2067,7 @@ pois:
     area: vice-city
     evidence:
       basis: explicit-source
-      note: "PowerPyx's car wash list (tier A) backs this car wash in Balsero, which has no area of its own, so the row sits on Vice City. The wash is cosmetic. No source ties it to a mission (PowerPyx says none is needed); the gate is VI Field Guide's reading, kept as the latest plausible one: Vice-Dale County takes the first Vice City mission, as the Vice City gyms do (ADR 0008)."
+      note: "PowerPyx's car wash list (tier A) backs this car wash in Balsero, which has no area of its own, so the row sits on Vice City. The wash is cosmetic. No source ties it to a mission (PowerPyx says none is needed, and VI Field Guide gives no gate), so it takes the latest plausible one: Vice-Dale County takes the first Vice City mission, as the Vice City gyms do (ADR 0008)."
     sources:
       - url: https://vifieldguide.com/guides/shops/
         title: "VI Field Guide: shops"
@@ -2082,7 +2082,7 @@ pois:
     area: vice-city
     evidence:
       basis: explicit-source
-      note: "PowerPyx's car wash list (tier A) backs this car wash in Southside, which has no area of its own, so the row sits on Vice City. The wash is cosmetic. No source ties it to a mission (PowerPyx says none is needed); the gate is VI Field Guide's reading, kept as the latest plausible one: Vice-Dale County takes the first Vice City mission, as the Vice City gyms do (ADR 0008)."
+      note: "PowerPyx's car wash list (tier A) backs this car wash in Southside, which has no area of its own, so the row sits on Vice City. The wash is cosmetic. No source ties it to a mission (PowerPyx says none is needed, and VI Field Guide gives no gate), so it takes the latest plausible one: Vice-Dale County takes the first Vice City mission, as the Vice City gyms do (ADR 0008)."
     sources:
       - url: https://vifieldguide.com/guides/shops/
         title: "VI Field Guide: shops"
