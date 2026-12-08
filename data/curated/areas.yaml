@@ -25,18 +25,21 @@ areas:
     visible_after_mission: prologue
     evidence:
       basis: best-guess
-      note: Named on the westbound I-404 sign in Vice City (trailer 1); gta.wiki lists it as the western county.
+      note: "Named on the westbound I-404 sign in Vice City (trailer 1); gta.wiki lists it as the western county. Second-source recheck (2026-12-07): the name is backed by NotHGM's zone table (tier B, tier A for exact wording; cited by repository, no rows copied). The county's place in the map follows gta.wiki."
     sources:
       - url: https://gta.wiki/w/Kelly_County
         title: "gta.wiki: Kelly County"
         accessed: "2026-11-28"
+      - url: https://github.com/NotHGM/gta6-hash-database
+        title: "NotHGM/gta6-hash-database: traffic areas table"
+        accessed: "2026-12-07"
   - slug: vice-dale-county
     name: Vice-Dale County
     kind: county
     visible_after_mission: prologue
     evidence:
       basis: best-guess
-      note: Named on an I-404 sign in Port Gellhorn (trailer 2, 2:28); gta.wiki describes it as the southern county.
+      note: "Named on an I-404 sign in Port Gellhorn (trailer 2, 2:28); gta.wiki describes it as the southern county. Second-source recheck (2026-12-07): the name is backed by NotHGM's zone table (tier B, tier A for exact wording; cited by repository, no rows copied). The county's place in the map follows gta.wiki."
     sources:
       - url: https://gta.wiki/w/Vice-Dale_County
         title: "gta.wiki: Vice-Dale County"
@@ -44,35 +47,50 @@ areas:
       - url: https://gta.wiki/w/Leonida
         title: "gta.wiki: Leonida"
         accessed: "2026-11-28"
+      - url: https://github.com/NotHGM/gta6-hash-database
+        title: "NotHGM/gta6-hash-database: traffic areas table"
+        accessed: "2026-12-07"
   - slug: mariana-county
     name: Mariana County
     kind: county
     visible_after_mission: prologue
     evidence:
       basis: best-guess
-      note: Named on the same I-404 sign as Vice-Dale County (trailer 2, 2:28).
+      note: "Named on the same I-404 sign as Vice-Dale County (trailer 2, 2:28). Second-source recheck (2026-12-07): the name is backed by NotHGM's zone table (tier B, tier A for exact wording; cited by repository, no rows copied). The county's place in the map follows gta.wiki."
     sources:
       - url: https://gta.wiki/w/Mariana_County
         title: "gta.wiki: Mariana County"
         accessed: "2026-11-28"
+      - url: https://github.com/NotHGM/gta6-hash-database
+        title: "NotHGM/gta6-hash-database: traffic areas table"
+        accessed: "2026-12-07"
   - slug: lummox-county
     name: Lummox County
     kind: county
     visible_after_mission: prologue
     evidence:
       basis: best-guess
-      note: Name and bounds seen in the August 2026 leaked full map; gta.wiki describes it as the northern county.
+      note: "Named by NotHGM's zone table (tier B, tier A for exact wording; cited by repository, no rows copied) and filed as a county by PowerPyx's Lummox County labels on its landmark and curiosity lists (tier A); gta.wiki describes it as the northern county."
     sources:
       - url: https://gta.wiki/w/Lummox_County
         title: "gta.wiki: Lummox County"
         accessed: "2026-11-28"
+      - url: https://www.powerpyx.com/gta-6-all-landmark-scan-locations/
+        title: "PowerPyx: all landmark scan locations"
+        accessed: "2026-12-07"
+      - url: https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/
+        title: "PowerPyx: all curiosity scan locations"
+        accessed: "2026-12-07"
+      - url: https://github.com/NotHGM/gta6-hash-database
+        title: "NotHGM/gta6-hash-database: traffic areas table"
+        accessed: "2026-12-07"
   - slug: leonard-county
     name: Leonard County
     kind: county
     visible_after_mission: prologue
     evidence:
       basis: best-guess
-      note: gta.wiki only; no road sign or map evidence. gta.wiki's trailer 1 caption mentions Leonard County Sheriff vehicles; the trailer itself isn't cited.
+      note: "gta.wiki only; no road sign or map evidence. gta.wiki's trailer 1 caption mentions Leonard County Sheriff vehicles; the trailer itself isn't cited. Second-source recheck (2026-12-07): the name is backed by NotHGM's zone table (tier B, tier A for exact wording; cited by repository, no rows copied). The county's place in the map follows gta.wiki."
     sources:
       - url: https://gta.wiki/w/Leonard_County
         title: "gta.wiki: Leonard County"
@@ -80,6 +98,9 @@ areas:
       - url: https://gta.wiki/w/Leonida
         title: "gta.wiki: Leonida"
         accessed: "2026-11-28"
+      - url: https://github.com/NotHGM/gta6-hash-database
+        title: "NotHGM/gta6-hash-database: traffic areas table"
+        accessed: "2026-12-07"
   - slug: vice-city
     name: Vice City
     kind: region
@@ -188,11 +209,14 @@ areas:
     visible_after_mission: prologue
     evidence:
       basis: best-guess
-      note: Listed as a Vice City district on gta.wiki.
+      note: "Listed as a Vice City district on gta.wiki. Second-source recheck (2026-12-07): the name is backed by NotHGM's zone table (tier B, tier A for exact wording; cited by repository, no rows copied). No source at the bar labels this district's parent."
     sources:
       - url: https://gta.wiki/w/Vice_City
         title: "gta.wiki: Vice City"
         accessed: "2026-11-28"
+      - url: https://github.com/NotHGM/gta6-hash-database
+        title: "NotHGM/gta6-hash-database: traffic areas table"
+        accessed: "2026-12-07"
   - slug: la-perle
     name: La Perle
     kind: district
@@ -200,11 +224,17 @@ areas:
     visible_after_mission: prologue
     evidence:
       basis: best-guess
-      note: Listed as a Vice City district on gta.wiki.
+      note: "Listed as a Vice City district on gta.wiki. Second-source recheck (2026-12-07): the name is backed by NotHGM's zone table (tier B, tier A for exact wording; cited by repository, no rows copied). PowerPyx's county labels (tier A) agree with the parent county (Vice-Dale County); Vice City, our parent region, is in Vice-Dale County."
     sources:
       - url: https://gta.wiki/w/Vice_City
         title: "gta.wiki: Vice City"
         accessed: "2026-11-28"
+      - url: https://www.powerpyx.com/gta-6-all-pay-n-spray-locations/
+        title: "PowerPyx: all Pay 'n' Spray locations"
+        accessed: "2026-12-07"
+      - url: https://github.com/NotHGM/gta6-hash-database
+        title: "NotHGM/gta6-hash-database: traffic areas table"
+        accessed: "2026-12-07"
   - slug: salton
     name: Salton
     kind: district
@@ -212,11 +242,17 @@ areas:
     visible_after_mission: prologue
     evidence:
       basis: best-guess
-      note: Listed as a Vice City district on gta.wiki.
+      note: "Listed as a Vice City district on gta.wiki. Second-source recheck (2026-12-07): the name is backed by NotHGM's zone table (tier B, tier A for exact wording; cited by repository, no rows copied). PowerPyx's county labels (tier A) agree with the parent county (Vice-Dale County); Vice City, our parent region, is in Vice-Dale County."
     sources:
       - url: https://gta.wiki/w/Vice_City
         title: "gta.wiki: Vice City"
         accessed: "2026-11-28"
+      - url: https://www.powerpyx.com/gta-6-all-pay-n-spray-locations/
+        title: "PowerPyx: all Pay 'n' Spray locations"
+        accessed: "2026-12-07"
+      - url: https://github.com/NotHGM/gta6-hash-database
+        title: "NotHGM/gta6-hash-database: traffic areas table"
+        accessed: "2026-12-07"
   - slug: stockyard
     name: Stockyard
     kind: district
@@ -224,11 +260,17 @@ areas:
     visible_after_mission: prologue
     evidence:
       basis: best-guess
-      note: Listed as a Vice City district on gta.wiki.
+      note: "Listed as a Vice City district on gta.wiki. Second-source recheck (2026-12-07): the name is backed by NotHGM's zone table (tier B, tier A for exact wording; cited by repository, no rows copied). PowerPyx's county labels (tier A) agree with the parent county (Vice-Dale County); Vice City, our parent region, is in Vice-Dale County."
     sources:
       - url: https://gta.wiki/w/Vice_City
         title: "gta.wiki: Vice City"
         accessed: "2026-11-28"
+      - url: https://www.powerpyx.com/gta-6-all-pay-n-spray-locations/
+        title: "PowerPyx: all Pay 'n' Spray locations"
+        accessed: "2026-12-07"
+      - url: https://github.com/NotHGM/gta6-hash-database
+        title: "NotHGM/gta6-hash-database: traffic areas table"
+        accessed: "2026-12-07"
   - slug: rockridge
     name: Rockridge
     kind: district
@@ -236,11 +278,14 @@ areas:
     visible_after_mission: prologue
     evidence:
       basis: best-guess
-      note: Listed as a Vice City district on gta.wiki.
+      note: "Listed as a Vice City district on gta.wiki. Second-source recheck (2026-12-07): the name is backed by NotHGM's zone table (tier B, tier A for exact wording; cited by repository, no rows copied). No source at the bar labels this district's parent."
     sources:
       - url: https://gta.wiki/w/Vice_City
         title: "gta.wiki: Vice City"
         accessed: "2026-11-28"
+      - url: https://github.com/NotHGM/gta6-hash-database
+        title: "NotHGM/gta6-hash-database: traffic areas table"
+        accessed: "2026-12-07"
   - slug: little-cuba
     name: Little Cuba
     kind: district
@@ -248,11 +293,14 @@ areas:
     visible_after_mission: prologue
     evidence:
       basis: best-guess
-      note: Listed as a Vice City district on gta.wiki.
+      note: "Listed as a Vice City district on gta.wiki. Second-source recheck (2026-12-07): the name is backed by NotHGM's zone table (tier B, tier A for exact wording; cited by repository, no rows copied). No source at the bar labels this district's parent."
     sources:
       - url: https://gta.wiki/w/Vice_City
         title: "gta.wiki: Vice City"
         accessed: "2026-11-28"
+      - url: https://github.com/NotHGM/gta6-hash-database
+        title: "NotHGM/gta6-hash-database: traffic areas table"
+        accessed: "2026-12-07"
   - slug: downtown-vice-city
     name: Downtown Vice City
     kind: district
@@ -260,11 +308,17 @@ areas:
     visible_after_mission: prologue
     evidence:
       basis: best-guess
-      note: Listed as a Vice City district on gta.wiki.
+      note: 'Listed as a Vice City district on gta.wiki. Second-source recheck (2026-12-07): the name is backed by NotHGM''s zone table (tier B, tier A for exact wording; cited by repository, no rows copied). PowerPyx''s county labels (tier A) agree with the parent county (Vice-Dale County). The game''s zone string is "Downtown"; our name stays Downtown Vice City.'
     sources:
       - url: https://gta.wiki/w/Vice_City
         title: "gta.wiki: Vice City"
         accessed: "2026-11-28"
+      - url: https://www.powerpyx.com/gta-6-all-pay-n-spray-locations/
+        title: "PowerPyx: all Pay 'n' Spray locations"
+        accessed: "2026-12-07"
+      - url: https://github.com/NotHGM/gta6-hash-database
+        title: "NotHGM/gta6-hash-database: traffic areas table"
+        accessed: "2026-12-07"
   - slug: vice-beach
     name: Vice Beach
     kind: district
@@ -272,12 +326,7 @@ areas:
     visible_after_mission: prologue
     evidence:
       basis: best-guess
-      note: >-
-        Sources conflict. gta.wiki's Vice Beach page calls it a separate city in
-        Vice-Dale County that is part of the Vice City metropolitan area; its Vice
-        City page lists it as a neighbouring city, not a district. Owner ruling
-        2026-11-28: a Vice City district. Washington Beach is not a district and
-        not an alias.
+      note: "Sources conflict. gta.wiki's Vice Beach page calls it a separate city in Vice-Dale County that is part of the Vice City metropolitan area; its Vice City page lists it as a neighbouring city, not a district. Owner ruling 2026-11-28: a Vice City district. Washington Beach is not a district and not an alias. Second-source recheck (2026-12-07): the name is backed by NotHGM's zone table (tier B, tier A for exact wording; cited by repository, no rows copied). No source at the bar labels this district's parent."
     sources:
       - url: https://gta.wiki/w/Vice_Beach
         title: "gta.wiki: Vice Beach"
@@ -285,6 +334,9 @@ areas:
       - url: https://gta.wiki/w/Vice_City
         title: "gta.wiki: Vice City"
         accessed: "2026-11-28"
+      - url: https://github.com/NotHGM/gta6-hash-database
+        title: "NotHGM/gta6-hash-database: traffic areas table"
+        accessed: "2026-12-07"
   - slug: capri
     name: Capri
     kind: district
@@ -292,11 +344,17 @@ areas:
     visible_after_mission: prologue
     evidence:
       basis: best-guess
-      note: Listed as a city of Mariana County on gta.wiki.
+      note: "Listed as a city of Mariana County on gta.wiki. Second-source recheck (2026-12-07): the name is backed by NotHGM's zone table (tier B, tier A for exact wording; cited by repository, no rows copied). PowerPyx's county labels (tier A) agree with the parent (Mariana County)."
     sources:
       - url: https://gta.wiki/w/Mariana_County
         title: "gta.wiki: Mariana County"
         accessed: "2026-11-28"
+      - url: https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/
+        title: "PowerPyx: all curiosity scan locations"
+        accessed: "2026-12-07"
+      - url: https://github.com/NotHGM/gta6-hash-database
+        title: "NotHGM/gta6-hash-database: traffic areas table"
+        accessed: "2026-12-07"
   - slug: millport
     name: Millport
     kind: district
@@ -304,11 +362,17 @@ areas:
     visible_after_mission: prologue
     evidence:
       basis: best-guess
-      note: Listed under Lummox County's towns on gta.wiki.
+      note: "Listed under Lummox County's towns on gta.wiki. Second-source recheck (2026-12-07): the name is backed by NotHGM's zone table (tier B, tier A for exact wording; cited by repository, no rows copied). PowerPyx's county labels (tier A) agree with the parent (Lummox County)."
     sources:
       - url: https://gta.wiki/w/Lummox_County
         title: "gta.wiki: Lummox County"
         accessed: "2026-11-28"
+      - url: https://www.powerpyx.com/gta-6-all-pay-n-spray-locations/
+        title: "PowerPyx: all Pay 'n' Spray locations"
+        accessed: "2026-12-07"
+      - url: https://github.com/NotHGM/gta6-hash-database
+        title: "NotHGM/gta6-hash-database: traffic areas table"
+        accessed: "2026-12-07"
   - slug: hamlet
     name: Hamlet
     kind: district
@@ -316,11 +380,17 @@ areas:
     visible_after_mission: prologue
     evidence:
       basis: best-guess
-      note: Listed under Vice-Dale County on gta.wiki.
+      note: "Listed under Vice-Dale County on gta.wiki. Second-source recheck (2026-12-07): the name is backed by NotHGM's zone table (tier B, tier A for exact wording; cited by repository, no rows copied). PowerPyx's county labels (tier A) agree with the parent county (Vice-Dale County)."
     sources:
       - url: https://gta.wiki/w/Vice-Dale_County
         title: "gta.wiki: Vice-Dale County"
         accessed: "2026-11-28"
+      - url: https://www.powerpyx.com/gta-6-all-pay-n-spray-locations/
+        title: "PowerPyx: all Pay 'n' Spray locations"
+        accessed: "2026-12-07"
+      - url: https://github.com/NotHGM/gta6-hash-database
+        title: "NotHGM/gta6-hash-database: traffic areas table"
+        accessed: "2026-12-07"
   - slug: key-lento
     name: Key Lento
     kind: district
@@ -328,7 +398,7 @@ areas:
     visible_after_mission: prologue
     evidence:
       basis: best-guess
-      note: gta.wiki puts Key Lento on the island of the same name in the Leonida Keys region of Mariana County. A town inside a region, so a district of the Keys. Owner ruling 2026-11-29 (plan v3 step 6).
+      note: "gta.wiki puts Key Lento on the island of the same name in the Leonida Keys region of Mariana County. A town inside a region, so a district of the Keys. Owner ruling 2026-11-29 (plan v3 step 6). Second-source recheck (2026-12-07): the name is backed by NotHGM's zone table (tier B, tier A for exact wording; cited by repository, no rows copied). PowerPyx's county labels (tier A) agree with the parent county (Mariana County); our region, Leonida Keys, sits inside it."
     sources:
       - url: https://gta.wiki/w/Key_Lento
         title: "gta.wiki: Key Lento"
@@ -336,6 +406,12 @@ areas:
       - url: https://gta.wiki/w/Mariana_County
         title: "gta.wiki: Mariana County"
         accessed: "2026-11-28"
+      - url: https://www.powerpyx.com/gta-6-all-pay-n-spray-locations/
+        title: "PowerPyx: all Pay 'n' Spray locations"
+        accessed: "2026-12-07"
+      - url: https://github.com/NotHGM/gta6-hash-database
+        title: "NotHGM/gta6-hash-database: traffic areas table"
+        accessed: "2026-12-07"
   - slug: watson-bay
     name: Watson Bay
     kind: district
@@ -343,7 +419,7 @@ areas:
     visible_after_mission: prologue
     evidence:
       basis: best-guess
-      note: gta.wiki's Watson Bay page puts it in the Grassrivers region of Mariana County; another page lists it among Mariana's towns without a region. Owner ruling 2026-11-29 (plan v3 step 6) - Grassrivers.
+      note: "gta.wiki's Watson Bay page puts it in the Grassrivers region of Mariana County; another page lists it among Mariana's towns without a region. Owner ruling 2026-11-29 (plan v3 step 6) - Grassrivers. Second-source recheck (2026-12-07): the name is backed by NotHGM's zone table (tier B, tier A for exact wording; cited by repository, no rows copied). PowerPyx's county labels (tier A) agree with the parent county (Mariana County); our region, Grassrivers, sits inside it."
     sources:
       - url: https://gta.wiki/w/Watson_Bay
         title: "gta.wiki: Watson Bay"
@@ -351,6 +427,12 @@ areas:
       - url: https://gta.wiki/w/Mariana_County
         title: "gta.wiki: Mariana County"
         accessed: "2026-11-28"
+      - url: https://www.powerpyx.com/gta-6-all-pay-n-spray-locations/
+        title: "PowerPyx: all Pay 'n' Spray locations"
+        accessed: "2026-12-07"
+      - url: https://github.com/NotHGM/gta6-hash-database
+        title: "NotHGM/gta6-hash-database: traffic areas table"
+        accessed: "2026-12-07"
   - slug: grayson
     name: Grayson
     kind: district
@@ -358,7 +440,7 @@ areas:
     visible_after_mission: prologue
     evidence:
       basis: best-guess
-      note: gta.wiki calls Grayson a town in Lummox County, in no region. Placed directly under its county, like Millport.
+      note: "gta.wiki calls Grayson a town in Lummox County, in no region. Placed directly under its county, like Millport. Second-source recheck (2026-12-07): the name is backed by NotHGM's zone table (tier B, tier A for exact wording; cited by repository, no rows copied). PowerPyx's county labels (tier A) agree with the parent (Lummox County)."
     sources:
       - url: https://gta.wiki/w/Grayson
         title: "gta.wiki: Grayson"
@@ -366,6 +448,12 @@ areas:
       - url: https://gta.wiki/w/Lummox_County
         title: "gta.wiki: Lummox County"
         accessed: "2026-11-28"
+      - url: https://www.powerpyx.com/gta-6-all-pay-n-spray-locations/
+        title: "PowerPyx: all Pay 'n' Spray locations"
+        accessed: "2026-12-07"
+      - url: https://github.com/NotHGM/gta6-hash-database
+        title: "NotHGM/gta6-hash-database: traffic areas table"
+        accessed: "2026-12-07"
   - slug: belville
     name: Belville
     kind: district
@@ -373,7 +461,7 @@ areas:
     visible_after_mission: prologue
     evidence:
       basis: best-guess
-      note: gta.wiki calls Belville a city in Leonard County, which has no region. Placed directly under its county.
+      note: "gta.wiki calls Belville a city in Leonard County, which has no region. Placed directly under its county. Second-source recheck (2026-12-07): the name is backed by NotHGM's zone table (tier B, tier A for exact wording; cited by repository, no rows copied). PowerPyx's county labels (tier A) agree with the parent (Leonard County)."
     sources:
       - url: https://gta.wiki/w/Belville
         title: "gta.wiki: Belville"
@@ -381,6 +469,12 @@ areas:
       - url: https://gta.wiki/w/Leonard_County
         title: "gta.wiki: Leonard County"
         accessed: "2026-11-28"
+      - url: https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/
+        title: "PowerPyx: all curiosities scan locations"
+        accessed: "2026-12-07"
+      - url: https://github.com/NotHGM/gta6-hash-database
+        title: "NotHGM/gta6-hash-database: traffic areas table"
+        accessed: "2026-12-07"
   - slug: emerald-springs
     name: Emerald Springs
     kind: district
@@ -388,7 +482,7 @@ areas:
     visible_after_mission: prologue
     evidence:
       basis: best-guess
-      note: gta.wiki calls Emerald Springs a town in Kelly County and puts it in neither Port Gellhorn nor Ambrosia. Placed directly under its county.
+      note: "gta.wiki calls Emerald Springs a town in Kelly County and puts it in neither Port Gellhorn nor Ambrosia. Placed directly under its county. Second-source recheck (2026-12-07): the name is backed by NotHGM's zone table (tier B, tier A for exact wording; cited by repository, no rows copied). PowerPyx's county labels (tier A) agree with the parent (Kelly County)."
     sources:
       - url: https://gta.wiki/w/Emerald_Springs
         title: "gta.wiki: Emerald Springs"
@@ -396,3 +490,12 @@ areas:
       - url: https://gta.wiki/w/Kelly_County
         title: "gta.wiki: Kelly County"
         accessed: "2026-11-28"
+      - url: https://www.powerpyx.com/gta-6-all-landmark-scan-locations/
+        title: "PowerPyx: all landmark scan locations"
+        accessed: "2026-12-07"
+      - url: https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/
+        title: "PowerPyx: all curiosity scan locations"
+        accessed: "2026-12-07"
+      - url: https://github.com/NotHGM/gta6-hash-database
+        title: "NotHGM/gta6-hash-database: traffic areas table"
+        accessed: "2026-12-07"

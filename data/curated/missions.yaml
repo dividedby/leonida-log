@@ -504,7 +504,8 @@ missions:
   #     GameWith list it without the optional tag. It must be done before Checking
   #     Out. How Do I Look? is treated the same way on PowerPyx's and GameWith's
   #     untagged listings. Neither is in the numbered main list; that is the
-  #     owner's call.
+  #     owner's call. PR B recheck (2026-12-07): PowerPyx numbers New Look as a
+  #     main mission and no tier-A source calls it optional, so it stays required.
   #   - Unclear kind: Save for the Future (covered by the family-savings-goal item)
   #     and Building a Life (Story-tab step; main-list question for the owner).
   #   - Ambulance Chaser is settled as a main mission (Chapter 2, number 2). Its cutoff
@@ -1772,8 +1773,8 @@ missions:
     closes_at: never
     note: Third of Pete's five jobs. It and the next one can be done in either order.
     evidence:
-      basis: best-guess
-      note: "PowerPyx and gtabase call it 'Pete's Deliveries: Southpoint Airfield / Avery Allen & Co.' (objective labels). The order of parts 3 and 4 is gta.wiki's list order."
+      basis: explicit-source
+      note: "The title is backed by the en-US text dump (tier A for exact wording, cited by repository, no rows copied) and save-garage's game text. PowerPyx's Pete's Deliveries walkthrough (tier A) says both jobs unlock together after Pete's call, so either order works. The numbering follows PowerPyx's list order. PowerPyx and gtabase call it 'Pete's Deliveries: Southpoint Airfield / Avery Allen & Co.' (objective labels). gta.wiki stays listed but carries nothing."
     sources:
       - url: https://github.com/NotHGM/save-garage/blob/main/engine/tasks.py
         title: "save-garage: optional mission records from game saves"
@@ -1781,6 +1782,12 @@ missions:
       - url: https://gta.wiki/w/Strangers_&_Freaks_in_GTA_VI
         title: "gta.wiki: Strangers & Freaks in GTA VI"
         accessed: "2026-11-26"
+      - url: https://www.powerpyx.com/gta-6-petes-deliveries-southpoint-airfield-avery-allen-co-walkthrough/
+        title: "PowerPyx: Pete's Deliveries (Southpoint Airfield / Avery Allen & Co.) walkthrough"
+        accessed: "2026-12-07"
+      - url: https://github.com/psviethoa/gta6-text-lang
+        title: "psviethoa/gta6-text-lang: en-US text, build 1.0.2.1"
+        accessed: "2026-12-07"
   - slug: the-last-mile-stormy-weather
     title: "The Last Mile: Stormy Weather"
     chapter: vice-city-baby
@@ -1790,8 +1797,8 @@ missions:
     closes_at: never
     note: Fourth of Pete's five jobs. It and the previous one can be done in either order.
     evidence:
-      basis: best-guess
-      note: "Parts 3 and 4 of Pete's strand can be played in either order (PowerPyx); gta.wiki's list order sets the anchor. Titles from save-garage game text and gta.wiki."
+      basis: explicit-source
+      note: "The title is backed by the en-US text dump (tier A for exact wording, cited by repository, no rows copied) and save-garage's game text. PowerPyx's Pete's Deliveries walkthrough (tier A) says parts 3 and 4 unlock together after Pete's call, so either order works. The numbering follows PowerPyx's list order. gta.wiki stays listed but carries nothing."
     sources:
       - url: https://github.com/NotHGM/save-garage/blob/main/engine/tasks.py
         title: "save-garage: optional mission records from game saves"
@@ -1799,6 +1806,12 @@ missions:
       - url: https://gta.wiki/w/Strangers_&_Freaks_in_GTA_VI
         title: "gta.wiki: Strangers & Freaks in GTA VI"
         accessed: "2026-11-26"
+      - url: https://www.powerpyx.com/gta-6-petes-deliveries-southpoint-airfield-avery-allen-co-walkthrough/
+        title: "PowerPyx: Pete's Deliveries (Southpoint Airfield / Avery Allen & Co.) walkthrough"
+        accessed: "2026-12-07"
+      - url: https://github.com/psviethoa/gta6-text-lang
+        title: "psviethoa/gta6-text-lang: en-US text, build 1.0.2.1"
+        accessed: "2026-12-07"
   - slug: the-last-mile-over-and-out
     title: "The Last Mile: Over and Out"
     chapter: vice-city-baby
@@ -1943,7 +1956,7 @@ missions:
         title: "PowerPyx: Maritime Dispute, Stop by Kenton's Shop walkthrough"
         accessed: "2026-11-29"
   - slug: maritime-dispute
-    title: Maritime Dispute
+    title: Maritime Disputes
     chapter: tits-ass-drug-money
     kind: strangers-and-freaks
     character: jason
@@ -1951,11 +1964,11 @@ missions:
     closes_at: never
     note: Kenton's finale. It needs at least three dive sites and the visit to his shop first, and it earns the This Was No Boat Accident trophy.
     aliases:
-      - "Maritime Disputes"
+      - "Maritime Dispute"
     area: key-lento
     evidence:
       basis: explicit-source
-      note: "PowerPyx: Chapter 3, started by Jason only, after three dive sites and the shop visit; not missable. Kenton can return in late Chapter 2 but the job waits for Chapter 3, and VI Field Guide's 100% route places it right after welcome-to-vice-city (latest plausible, ADR 0008). A first-hand Reddit report confirms the mission exists. gtabase and a likely-graded datamine label say Maritime Disputes. VI Field Guide alone says Kenton's strand is not part of the Strangers & Freaks trophy; kind is unchanged. Round 9 (6-uncatalogued-strangers-strands#8)."
+      note: "PowerPyx: Chapter 3, started by Jason only, after three dive sites and the shop visit; not missable. Kenton can return in late Chapter 2 but the job waits for Chapter 3, and VI Field Guide's 100% route places it right after welcome-to-vice-city (latest plausible, ADR 0008). A first-hand Reddit report confirms the mission exists. The title is the game's own wording, Maritime Disputes: the en-US text dump (tier A for exact wording, cited by repository) has it, and gtabase and a likely-graded datamine label agree; PowerPyx's singular is kept as an alias (2026-12-07). VI Field Guide alone says Kenton's strand is not part of the Strangers & Freaks trophy; kind is unchanged. Round 9 (6-uncatalogued-strangers-strands#8)."
     sources:
       - url: https://www.powerpyx.com/gta-6-maritime-dispute-stop-by-kentons-shop-walkthrough/
         title: "PowerPyx: Maritime Dispute (Stop by Kenton's Shop) walkthrough"
@@ -1972,6 +1985,9 @@ missions:
       - url: https://redd.it/1y7ff4o
         title: "r/GTA6: first-hand report of the Maritime Disputes cargo ship"
         accessed: "2026-12-03"
+      - url: https://github.com/psviethoa/gta6-text-lang
+        title: "psviethoa/gta6-text-lang: en-US text, build 1.0.2.1"
+        accessed: "2026-12-07"
   - slug: trial-by-tire
     title: Trial by Tire
     chapter: tits-ass-drug-money

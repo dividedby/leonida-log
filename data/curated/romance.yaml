@@ -59,7 +59,7 @@ levels:
     visible_after_mission: coming-home
     evidence:
       basis: first-hand
-      note: "First-hand players in two threads name level 2 Partners in Crime (r/GTAVI 1y2yiw9, r/GTA6 1ya2a2t), with IGN, VGC, Polygon, GamesRadar and Eurogamer. KeenGamer, gtabase and Insider Gaming's Not So Hot is the minority label. Owner ruling 2026-12-07 relaxed the schema rule that kept level 2 unnamed (ADR 0019 amendment). The summary is structure only. Gate: Coming Home, by owner ruling (ADR 0019); no source says when the meter first shows."
+      note: "First-hand players in two threads name level 2 Partners in Crime (r/GTAVI 1y2yiw9, r/GTA6 1ya2a2t), with IGN, VGC, Polygon, GamesRadar and Eurogamer. KeenGamer, gtabase and Insider Gaming's Not So Hot is the minority label. Owner ruling 2026-12-07 relaxed the schema rule that kept level 2 unnamed (ADR 0019 amendment). The summary is structure only. Gate: Coming Home, by owner ruling (ADR 0019); no source says when the meter first shows. Second-source recheck (2026-12-07): the en-US text dump (tier A for exact wording; cited by repository, no rows copied) has the name Partners in Crime and a level-2-of-4 label, so the name stands."
     sources:
       - url: https://www.keengamer.com/articles/guides/gta-6-relationship-guide-how-to-raise-jason-and-lucias-bond/
         title: "KeenGamer: how to raise Jason and Lucia's bond"
@@ -76,6 +76,9 @@ levels:
       - url: https://www.reddit.com/comments/1ya2a2t/
         title: "r/GTA6: relationship level 2 named in play"
         accessed: "2026-12-03"
+      - url: https://github.com/psviethoa/gta6-text-lang
+        title: "psviethoa/gta6-text-lang: en-US text, build 1.0.2.1"
+        accessed: "2026-12-07"
   - id: romance-level-3
     level: 3
     name: "Crazy in Love"
