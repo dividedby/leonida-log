@@ -389,11 +389,14 @@ pois:
     area: watson-bay
     evidence:
       basis: explicit-source
-      note: KeenGamer lists it in Watson Bay. No source ties it to a mission; Chapter 1 is set in Mariana County and Gear Up is its first shopping trip, so that is the latest plausible gate.
+      note: "KeenGamer lists it in Watson Bay. PowerPyx's gun store list (tier A) backs it as a hunting store in Mariana County, which holds Watson Bay; PowerPyx has only one Guns Aplenty!. No source ties it to a mission; Chapter 1 is set in Mariana County and Gear Up is its first shopping trip, so that is the latest plausible gate."
     sources:
       - url: https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/
         title: "KeenGamer: all weapons and how to get them"
         accessed: "2026-11-29"
+      - url: https://www.powerpyx.com/gta-6-all-ammu-nation-gun-stores-locations/
+        title: "PowerPyx: all Ammu-Nation and gun store locations"
+        accessed: "2026-12-08"
   - id: barrage-gun-supply
     name: Barrage Gun Supply
     kind: shop
@@ -2042,6 +2045,51 @@ pois:
       - url: https://www.powerpyx.com/gta-6-all-car-washes-locations/
         title: "PowerPyx: all car wash locations"
         accessed: "2026-12-07"
+  - id: park-n-glow
+    name: Park N Glow
+    kind: service
+    visible_after_mission: welcome-to-vice-city
+    area: vice-city
+    evidence:
+      basis: explicit-source
+      note: "PowerPyx's car wash list (tier A) backs this car wash in Vice City; neither it nor VI Field Guide names a district, and no other source places it, so the row sits on Vice City. The wash is cosmetic. No source ties it to a mission (PowerPyx says none is needed); the gate is VI Field Guide's reading, kept as the latest plausible one: Vice-Dale County takes the first Vice City mission, as the Vice City gyms do (ADR 0008)."
+    sources:
+      - url: https://vifieldguide.com/guides/shops/
+        title: "VI Field Guide: shops"
+        accessed: "2026-12-08"
+      - url: https://www.powerpyx.com/gta-6-all-car-washes-locations/
+        title: "PowerPyx: all car wash locations"
+        accessed: "2026-12-08"
+  - id: ron-car-wash-balsero
+    name: RON Car Wash
+    kind: service
+    visible_after_mission: welcome-to-vice-city
+    area: vice-city
+    evidence:
+      basis: explicit-source
+      note: "PowerPyx's car wash list (tier A) backs this car wash in Balsero, which has no area of its own, so the row sits on Vice City. The wash is cosmetic. No source ties it to a mission (PowerPyx says none is needed); the gate is VI Field Guide's reading, kept as the latest plausible one: Vice-Dale County takes the first Vice City mission, as the Vice City gyms do (ADR 0008)."
+    sources:
+      - url: https://vifieldguide.com/guides/shops/
+        title: "VI Field Guide: shops"
+        accessed: "2026-12-08"
+      - url: https://www.powerpyx.com/gta-6-all-car-washes-locations/
+        title: "PowerPyx: all car wash locations"
+        accessed: "2026-12-08"
+  - id: xero-car-wash-southside
+    name: Xero Car Wash
+    kind: service
+    visible_after_mission: welcome-to-vice-city
+    area: vice-city
+    evidence:
+      basis: explicit-source
+      note: "PowerPyx's car wash list (tier A) backs this car wash in Southside, which has no area of its own, so the row sits on Vice City. The wash is cosmetic. No source ties it to a mission (PowerPyx says none is needed); the gate is VI Field Guide's reading, kept as the latest plausible one: Vice-Dale County takes the first Vice City mission, as the Vice City gyms do (ADR 0008)."
+    sources:
+      - url: https://vifieldguide.com/guides/shops/
+        title: "VI Field Guide: shops"
+        accessed: "2026-12-08"
+      - url: https://www.powerpyx.com/gta-6-all-car-washes-locations/
+        title: "PowerPyx: all car wash locations"
+        accessed: "2026-12-08"
   - id: thrillbilly-mud-club
     name: Thrillbilly Mud Club
     kind: activity
