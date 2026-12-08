@@ -13,7 +13,8 @@ export const ign: SourceModule = {
   enabled: true,
   hosts: ["www.ign.com"],
   method: "sitemap",
-  maxPagesPerRun: 40,
+  // VI Field Guide's cap; at the 5 s host gap a full run takes 25+ minutes.
+  maxPagesPerRun: 300,
   async discover(ctx) {
     const sitemap = await readSitemap(ctx.fetch, SITEMAP);
     return sitemap.entries.map((e) => ({
