@@ -4953,8 +4953,9 @@ export const SPOT_SUMMARY_LINES: Record<string, string[]> = {
     "The turkey statue situated in the center of the waterfront park in eastern Capri (finalboss).",
     "Capri, number 85 in its sculpture table (allthings.how).",
     "North-west corner of Tortoise Lake, Capri; upper-level park (allthings.how).",
-    "In the upper-level park at the north-west corner of Tortoise Lake in Capri, on Kelly County's west coast, about 90 m south of Temner Technologies (allthings.how).",
-    "A large golden turkey stands on an octagonal stone plinth, reached by the stone stairs on the west side (allthings.how).",
+    "In the upper-level park at the north-west corner of Tortoise Lake in Capri, on Kelly County's west coast (allthings.how).",
+    "About 90 m south of Temner Technologies, a large golden turkey stands on an octagonal stone plinth (allthings.how).",
+    "A wall hides it from the lake promenade below, so climb the stone stairs on the west side (allthings.how).",
     "Mezzasega Espresso, Capri, Mariana County (gtaboss).",
   ],
   "waink-the-wonder-whale": [
