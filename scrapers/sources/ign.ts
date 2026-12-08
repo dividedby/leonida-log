@@ -13,7 +13,9 @@ export const ign: SourceModule = {
   enabled: true,
   hosts: ["www.ign.com"],
   method: "sitemap",
-  maxPagesPerRun: 40,
+  // 40 a week fell behind a wiki that grew by about 550 pages in a week; 300
+  // (as VI Field Guide) at the 5 s host gap is about 25 minutes a run.
+  maxPagesPerRun: 300,
   async discover(ctx) {
     const sitemap = await readSitemap(ctx.fetch, SITEMAP);
     return sitemap.entries.map((e) => ({
