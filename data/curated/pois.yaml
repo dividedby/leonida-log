@@ -48,10 +48,10 @@
 # Mariana County at Gear Up (Chapter 1's first shopping trip), and its
 # discovery spots too; Jason's house and the boat by it at Gone Fishing
 # (gta.wiki); Kelly County at Ambulance Chaser (the Chapter 2 base, as for the
-# motel pool); Vice-Dale, Leonard and Lummox County at Welcome
-# to Vice City (no chapter is set in the north before Chapter 3). Every Pay 'n'
-# Spray takes Welcome to Vice City (VI Field Guide). Sourced mission ties
-# override this and are in each `evidence` note.
+# motel pool); Vice-Dale, Leonard and Lummox County at Welcome to Vice City
+# (no chapter is set in the north before Chapter 3). Every Pay 'n' Spray takes
+# Welcome to Vice City (VI Field Guide's reading, no source at the bar).
+# Sourced mission ties override this and are in each `evidence` note.
 #
 # Item links (`poi` on an item): only where the POI shows at or before the
 # item and sits in the area the item had, so a link never moves a row on the
@@ -415,11 +415,14 @@ pois:
     area: mariana-county
     evidence:
       basis: explicit-source
-      note: VI Field Guide only, which gives Mariana County and no finer place. No source ties it to a mission; Chapter 1 is set in Mariana County and Gear Up is its first shopping trip, so that is the latest plausible gate.
+      note: "PowerPyx's gun store list (tier A) backs the store in Mariana County, with no finer place. No source ties it to a mission; Chapter 1 is set in Mariana County and Gear Up is its first shopping trip, so that is the latest plausible gate (ADR 0008)."
     sources:
       - url: https://vifieldguide.com/guides/shops/
         title: "VI Field Guide: shops"
         accessed: "2026-11-29"
+      - url: https://www.powerpyx.com/gta-6-all-ammu-nation-gun-stores-locations/
+        title: "PowerPyx: all Ammu-Nation and gun store locations"
+        accessed: "2026-12-07"
   - id: big-shots
     name: Big Shots
     kind: shop
@@ -852,11 +855,14 @@ pois:
     area: mariana-county
     evidence:
       basis: explicit-source
-      note: "VI Field Guide only: it lists a branch in Southwind, which has no area of its own. VI Field Guide says buying and registering cars opens after Welcome to Vice City, so every branch takes that gate."
+      note: "PowerPyx's Pay 'n' Spray list (tier A) backs the branch in Southwind, which has no area of its own. No source ties it to a mission; the gate is VI Field Guide's reading (buying and registering cars opens after Welcome to Vice City), kept as the latest plausible gate (ADR 0008)."
     sources:
       - url: https://vifieldguide.com/guides/shops/
         title: "VI Field Guide: shops"
         accessed: "2026-11-29"
+      - url: https://www.powerpyx.com/gta-6-all-pay-n-spray-locations/
+        title: "PowerPyx: all Pay 'n' Spray locations"
+        accessed: "2026-12-07"
   - id: pay-n-spray-key-lento
     name: Pay 'n' Spray
     kind: shop
@@ -865,11 +871,14 @@ pois:
     area: key-lento
     evidence:
       basis: explicit-source
-      note: "VI Field Guide only: it lists a branch in Key Lento. VI Field Guide says buying and registering cars opens after Welcome to Vice City, so every branch takes that gate."
+      note: "PowerPyx's Pay 'n' Spray list (tier A) backs the branch in Key Lento. No source ties it to a mission; the gate is VI Field Guide's reading (buying and registering cars opens after Welcome to Vice City), kept as the latest plausible gate (ADR 0008)."
     sources:
       - url: https://vifieldguide.com/guides/shops/
         title: "VI Field Guide: shops"
         accessed: "2026-11-29"
+      - url: https://www.powerpyx.com/gta-6-all-pay-n-spray-locations/
+        title: "PowerPyx: all Pay 'n' Spray locations"
+        accessed: "2026-12-07"
   - id: pay-n-spray-watson-bay
     name: Pay 'n' Spray
     kind: shop
@@ -878,11 +887,14 @@ pois:
     area: watson-bay
     evidence:
       basis: explicit-source
-      note: "VI Field Guide only: it lists a branch in Watson Bay. VI Field Guide says buying and registering cars opens after Welcome to Vice City, so every branch takes that gate."
+      note: "PowerPyx's Pay 'n' Spray list (tier A) backs the branch in Watson Bay. No source ties it to a mission; the gate is VI Field Guide's reading (buying and registering cars opens after Welcome to Vice City), kept as the latest plausible gate (ADR 0008)."
     sources:
       - url: https://vifieldguide.com/guides/shops/
         title: "VI Field Guide: shops"
         accessed: "2026-11-29"
+      - url: https://www.powerpyx.com/gta-6-all-pay-n-spray-locations/
+        title: "PowerPyx: all Pay 'n' Spray locations"
+        accessed: "2026-12-07"
   - id: pay-n-spray-grassrivers
     name: Pay 'n' Spray
     kind: shop
@@ -891,11 +903,14 @@ pois:
     area: grassrivers
     evidence:
       basis: explicit-source
-      note: "VI Field Guide only: it lists a branch in Grassrivers. VI Field Guide says buying and registering cars opens after Welcome to Vice City, so every branch takes that gate."
+      note: "PowerPyx's Pay 'n' Spray list (tier A) backs the branch in Grassrivers. No source ties it to a mission; the gate is VI Field Guide's reading (buying and registering cars opens after Welcome to Vice City), kept as the latest plausible gate (ADR 0008)."
     sources:
       - url: https://vifieldguide.com/guides/shops/
         title: "VI Field Guide: shops"
         accessed: "2026-11-29"
+      - url: https://www.powerpyx.com/gta-6-all-pay-n-spray-locations/
+        title: "PowerPyx: all Pay 'n' Spray locations"
+        accessed: "2026-12-07"
   - id: pay-n-spray-hamlet
     name: Pay 'n' Spray
     kind: shop
@@ -904,11 +919,14 @@ pois:
     area: hamlet
     evidence:
       basis: explicit-source
-      note: "VI Field Guide only: it lists a branch in Hamlet. VI Field Guide says buying and registering cars opens after Welcome to Vice City, so every branch takes that gate."
+      note: "PowerPyx's Pay 'n' Spray list (tier A) backs the branch in Hamlet. No source ties it to a mission; the gate is VI Field Guide's reading (buying and registering cars opens after Welcome to Vice City), kept as the latest plausible gate (ADR 0008)."
     sources:
       - url: https://vifieldguide.com/guides/shops/
         title: "VI Field Guide: shops"
         accessed: "2026-11-29"
+      - url: https://www.powerpyx.com/gta-6-all-pay-n-spray-locations/
+        title: "PowerPyx: all Pay 'n' Spray locations"
+        accessed: "2026-12-07"
   - id: pay-n-spray-salton
     name: Pay 'n' Spray
     kind: shop
@@ -917,11 +935,14 @@ pois:
     area: salton
     evidence:
       basis: explicit-source
-      note: "VI Field Guide only: it lists a branch in Salton. VI Field Guide says buying and registering cars opens after Welcome to Vice City, so every branch takes that gate."
+      note: "PowerPyx's Pay 'n' Spray list (tier A) backs the branch in Salton. No source ties it to a mission; the gate is VI Field Guide's reading (buying and registering cars opens after Welcome to Vice City), kept as the latest plausible gate (ADR 0008)."
     sources:
       - url: https://vifieldguide.com/guides/shops/
         title: "VI Field Guide: shops"
         accessed: "2026-11-29"
+      - url: https://www.powerpyx.com/gta-6-all-pay-n-spray-locations/
+        title: "PowerPyx: all Pay 'n' Spray locations"
+        accessed: "2026-12-07"
   - id: pay-n-spray-west-vice-dale
     name: Pay 'n' Spray
     kind: shop
@@ -930,11 +951,14 @@ pois:
     area: vice-dale-county
     evidence:
       basis: explicit-source
-      note: "VI Field Guide only: it lists a branch in west Vice-Dale County. VI Field Guide says buying and registering cars opens after Welcome to Vice City, so every branch takes that gate."
+      note: "PowerPyx's Pay 'n' Spray list (tier A) backs the branch in west Vice-Dale County. No source ties it to a mission; the gate is VI Field Guide's reading (buying and registering cars opens after Welcome to Vice City), kept as the latest plausible gate (ADR 0008)."
     sources:
       - url: https://vifieldguide.com/guides/shops/
         title: "VI Field Guide: shops"
         accessed: "2026-11-29"
+      - url: https://www.powerpyx.com/gta-6-all-pay-n-spray-locations/
+        title: "PowerPyx: all Pay 'n' Spray locations"
+        accessed: "2026-12-07"
   - id: pay-n-spray-downtown
     name: Pay 'n' Spray
     kind: shop
@@ -943,11 +967,14 @@ pois:
     area: downtown-vice-city
     evidence:
       basis: explicit-source
-      note: "VI Field Guide only: it lists a branch in Downtown. VI Field Guide says buying and registering cars opens after Welcome to Vice City, so every branch takes that gate."
+      note: "PowerPyx's Pay 'n' Spray list (tier A) backs the branch in Downtown. No source ties it to a mission; the gate is VI Field Guide's reading (buying and registering cars opens after Welcome to Vice City), kept as the latest plausible gate (ADR 0008)."
     sources:
       - url: https://vifieldguide.com/guides/shops/
         title: "VI Field Guide: shops"
         accessed: "2026-11-29"
+      - url: https://www.powerpyx.com/gta-6-all-pay-n-spray-locations/
+        title: "PowerPyx: all Pay 'n' Spray locations"
+        accessed: "2026-12-07"
   - id: pay-n-spray-balsero
     name: Pay 'n' Spray
     kind: shop
@@ -956,11 +983,14 @@ pois:
     area: vice-city
     evidence:
       basis: explicit-source
-      note: "VI Field Guide only: it lists a branch in Balsero, which has no area of its own. VI Field Guide says buying and registering cars opens after Welcome to Vice City, so every branch takes that gate."
+      note: "PowerPyx's Pay 'n' Spray list (tier A) backs the branch in Balsero, which has no area of its own. No source ties it to a mission; the gate is VI Field Guide's reading (buying and registering cars opens after Welcome to Vice City), kept as the latest plausible gate (ADR 0008)."
     sources:
       - url: https://vifieldguide.com/guides/shops/
         title: "VI Field Guide: shops"
         accessed: "2026-11-29"
+      - url: https://www.powerpyx.com/gta-6-all-pay-n-spray-locations/
+        title: "PowerPyx: all Pay 'n' Spray locations"
+        accessed: "2026-12-07"
   - id: pay-n-spray-la-perle
     name: Pay 'n' Spray
     kind: shop
@@ -969,11 +999,14 @@ pois:
     area: la-perle
     evidence:
       basis: explicit-source
-      note: "VI Field Guide only: it lists a branch in La Perle. VI Field Guide says buying and registering cars opens after Welcome to Vice City, so every branch takes that gate."
+      note: "PowerPyx's Pay 'n' Spray list (tier A) backs the branch in La Perle. No source ties it to a mission; the gate is VI Field Guide's reading (buying and registering cars opens after Welcome to Vice City), kept as the latest plausible gate (ADR 0008)."
     sources:
       - url: https://vifieldguide.com/guides/shops/
         title: "VI Field Guide: shops"
         accessed: "2026-11-29"
+      - url: https://www.powerpyx.com/gta-6-all-pay-n-spray-locations/
+        title: "PowerPyx: all Pay 'n' Spray locations"
+        accessed: "2026-12-07"
   - id: pay-n-spray-stockyard
     name: Pay 'n' Spray
     kind: shop
@@ -982,11 +1015,14 @@ pois:
     area: stockyard
     evidence:
       basis: explicit-source
-      note: "VI Field Guide only: it lists a branch in Stockyard. VI Field Guide says buying and registering cars opens after Welcome to Vice City, so every branch takes that gate."
+      note: "PowerPyx's Pay 'n' Spray list (tier A) backs the branch in Stockyard. No source ties it to a mission; the gate is VI Field Guide's reading (buying and registering cars opens after Welcome to Vice City), kept as the latest plausible gate (ADR 0008)."
     sources:
       - url: https://vifieldguide.com/guides/shops/
         title: "VI Field Guide: shops"
         accessed: "2026-11-29"
+      - url: https://www.powerpyx.com/gta-6-all-pay-n-spray-locations/
+        title: "PowerPyx: all Pay 'n' Spray locations"
+        accessed: "2026-12-07"
   - id: pay-n-spray-waxman-island
     name: Pay 'n' Spray
     kind: shop
@@ -995,11 +1031,14 @@ pois:
     area: vice-city
     evidence:
       basis: explicit-source
-      note: "VI Field Guide only: it lists a branch in Waxman Island, which has no area of its own. VI Field Guide says buying and registering cars opens after Welcome to Vice City, so every branch takes that gate."
+      note: "PowerPyx's Pay 'n' Spray list (tier A) backs the branch in Waxman Island, which has no area of its own. No source ties it to a mission; the gate is VI Field Guide's reading (buying and registering cars opens after Welcome to Vice City), kept as the latest plausible gate (ADR 0008)."
     sources:
       - url: https://vifieldguide.com/guides/shops/
         title: "VI Field Guide: shops"
         accessed: "2026-11-29"
+      - url: https://www.powerpyx.com/gta-6-all-pay-n-spray-locations/
+        title: "PowerPyx: all Pay 'n' Spray locations"
+        accessed: "2026-12-07"
   - id: pay-n-spray-vice-beach-south
     name: Pay 'n' Spray
     kind: shop
@@ -1008,11 +1047,14 @@ pois:
     area: vice-city
     evidence:
       basis: explicit-source
-      note: "VI Field Guide only: it lists a branch in Ocean Beach; the row sits on Vice City, as the source gives no district. VI Field Guide says buying and registering cars opens after Welcome to Vice City, so every branch takes that gate."
+      note: "PowerPyx's Pay 'n' Spray list (tier A) backs the branch in Ocean Beach; the row sits on Vice City, as the source gives no district. No source ties it to a mission; the gate is VI Field Guide's reading (buying and registering cars opens after Welcome to Vice City), kept as the latest plausible gate (ADR 0008)."
     sources:
       - url: https://vifieldguide.com/guides/shops/
         title: "VI Field Guide: shops"
         accessed: "2026-11-29"
+      - url: https://www.powerpyx.com/gta-6-all-pay-n-spray-locations/
+        title: "PowerPyx: all Pay 'n' Spray locations"
+        accessed: "2026-12-07"
   - id: pay-n-spray-washington-beach
     name: Pay 'n' Spray
     kind: shop
@@ -1021,11 +1063,14 @@ pois:
     area: vice-city
     evidence:
       basis: explicit-source
-      note: "VI Field Guide only: it lists a branch in Washington Beach; the row sits on Vice City, as only gta.wiki puts Washington Beach in Vice Beach. VI Field Guide says buying and registering cars opens after Welcome to Vice City, so every branch takes that gate."
+      note: "PowerPyx's Pay 'n' Spray list (tier A) backs the branch in Washington Beach; the row sits on Vice City, as only gta.wiki puts Washington Beach in Vice Beach. No source ties it to a mission; the gate is VI Field Guide's reading (buying and registering cars opens after Welcome to Vice City), kept as the latest plausible gate (ADR 0008)."
     sources:
       - url: https://vifieldguide.com/guides/shops/
         title: "VI Field Guide: shops"
         accessed: "2026-11-29"
+      - url: https://www.powerpyx.com/gta-6-all-pay-n-spray-locations/
+        title: "PowerPyx: all Pay 'n' Spray locations"
+        accessed: "2026-12-07"
   - id: pay-n-spray-waning-sands
     name: Pay 'n' Spray
     kind: shop
@@ -1034,11 +1079,14 @@ pois:
     area: leonard-county
     evidence:
       basis: explicit-source
-      note: "VI Field Guide only: it lists a branch in Waning Sands, Leonard County. VI Field Guide says buying and registering cars opens after Welcome to Vice City, so every branch takes that gate."
+      note: "PowerPyx's Pay 'n' Spray list (tier A) backs the branch in Waning Sands, Leonard County. No source ties it to a mission; the gate is VI Field Guide's reading (buying and registering cars opens after Welcome to Vice City), kept as the latest plausible gate (ADR 0008)."
     sources:
       - url: https://vifieldguide.com/guides/shops/
         title: "VI Field Guide: shops"
         accessed: "2026-11-29"
+      - url: https://www.powerpyx.com/gta-6-all-pay-n-spray-locations/
+        title: "PowerPyx: all Pay 'n' Spray locations"
+        accessed: "2026-12-07"
   - id: pay-n-spray-port-gellhorn
     name: Pay 'n' Spray
     kind: shop
@@ -1047,11 +1095,14 @@ pois:
     area: port-gellhorn
     evidence:
       basis: explicit-source
-      note: "VI Field Guide only: it lists a branch in Port Gellhorn. VI Field Guide says buying and registering cars opens after Welcome to Vice City, so every branch takes that gate."
+      note: "PowerPyx's Pay 'n' Spray list (tier A) backs the branch in Port Gellhorn. No source ties it to a mission; the gate is VI Field Guide's reading (buying and registering cars opens after Welcome to Vice City), kept as the latest plausible gate (ADR 0008)."
     sources:
       - url: https://vifieldguide.com/guides/shops/
         title: "VI Field Guide: shops"
         accessed: "2026-11-29"
+      - url: https://www.powerpyx.com/gta-6-all-pay-n-spray-locations/
+        title: "PowerPyx: all Pay 'n' Spray locations"
+        accessed: "2026-12-07"
   - id: pay-n-spray-ambrosia
     name: Pay 'n' Spray
     kind: shop
@@ -1060,11 +1111,14 @@ pois:
     area: ambrosia
     evidence:
       basis: explicit-source
-      note: "VI Field Guide only: it lists a branch in Ambrosia. VI Field Guide says buying and registering cars opens after Welcome to Vice City, so every branch takes that gate."
+      note: "PowerPyx's Pay 'n' Spray list (tier A) backs the branch in Ambrosia. No source ties it to a mission; the gate is VI Field Guide's reading (buying and registering cars opens after Welcome to Vice City), kept as the latest plausible gate (ADR 0008)."
     sources:
       - url: https://vifieldguide.com/guides/shops/
         title: "VI Field Guide: shops"
         accessed: "2026-11-29"
+      - url: https://www.powerpyx.com/gta-6-all-pay-n-spray-locations/
+        title: "PowerPyx: all Pay 'n' Spray locations"
+        accessed: "2026-12-07"
   - id: pay-n-spray-grayson
     name: Pay 'n' Spray
     kind: shop
@@ -1073,11 +1127,14 @@ pois:
     area: grayson
     evidence:
       basis: explicit-source
-      note: "VI Field Guide only: it lists a branch in Grayson. VI Field Guide says buying and registering cars opens after Welcome to Vice City, so every branch takes that gate."
+      note: "PowerPyx's Pay 'n' Spray list (tier A) backs the branch in Grayson. No source ties it to a mission; the gate is VI Field Guide's reading (buying and registering cars opens after Welcome to Vice City), kept as the latest plausible gate (ADR 0008)."
     sources:
       - url: https://vifieldguide.com/guides/shops/
         title: "VI Field Guide: shops"
         accessed: "2026-11-29"
+      - url: https://www.powerpyx.com/gta-6-all-pay-n-spray-locations/
+        title: "PowerPyx: all Pay 'n' Spray locations"
+        accessed: "2026-12-07"
   - id: pay-n-spray-millport
     name: Pay 'n' Spray
     kind: shop
@@ -1086,11 +1143,14 @@ pois:
     area: millport
     evidence:
       basis: explicit-source
-      note: "VI Field Guide only: it lists a branch in Millport. VI Field Guide says buying and registering cars opens after Welcome to Vice City, so every branch takes that gate."
+      note: "PowerPyx's Pay 'n' Spray list (tier A) backs the branch in Millport. No source ties it to a mission; the gate is VI Field Guide's reading (buying and registering cars opens after Welcome to Vice City), kept as the latest plausible gate (ADR 0008)."
     sources:
       - url: https://vifieldguide.com/guides/shops/
         title: "VI Field Guide: shops"
         accessed: "2026-11-29"
+      - url: https://www.powerpyx.com/gta-6-all-pay-n-spray-locations/
+        title: "PowerPyx: all Pay 'n' Spray locations"
+        accessed: "2026-12-07"
   - id: leroys
     name: Leroy's
     kind: shop
@@ -1944,11 +2004,14 @@ pois:
     area: salton
     evidence:
       basis: explicit-source
-      note: "VI Field Guide only: it lists this car wash in Salton. The wash is cosmetic. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do."
+      note: "PowerPyx's car wash list (tier A) backs this car wash in Salton. The wash is cosmetic. No source ties it to a mission (PowerPyx says none is needed); the gate is VI Field Guide's reading, kept as the latest plausible one: Vice-Dale County takes the first Vice City mission, as the Vice City gyms do (ADR 0008)."
     sources:
       - url: https://vifieldguide.com/guides/shops/
         title: "VI Field Guide: shops"
         accessed: "2026-11-29"
+      - url: https://www.powerpyx.com/gta-6-all-car-washes-locations/
+        title: "PowerPyx: all car wash locations"
+        accessed: "2026-12-07"
   - id: xero-car-wash-la-perle
     name: Xero Car Wash
     kind: service
@@ -1956,11 +2019,14 @@ pois:
     area: la-perle
     evidence:
       basis: explicit-source
-      note: "VI Field Guide only: it lists this car wash in La Perle. The wash is cosmetic. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do."
+      note: "PowerPyx's car wash list (tier A) backs this car wash in La Perle. The wash is cosmetic. No source ties it to a mission (PowerPyx says none is needed); the gate is VI Field Guide's reading, kept as the latest plausible one: Vice-Dale County takes the first Vice City mission, as the Vice City gyms do (ADR 0008)."
     sources:
       - url: https://vifieldguide.com/guides/shops/
         title: "VI Field Guide: shops"
         accessed: "2026-11-29"
+      - url: https://www.powerpyx.com/gta-6-all-car-washes-locations/
+        title: "PowerPyx: all car wash locations"
+        accessed: "2026-12-07"
   - id: ron-car-wash-bayside
     name: RON Car Wash
     kind: service
@@ -1968,11 +2034,14 @@ pois:
     area: bayside
     evidence:
       basis: explicit-source
-      note: "VI Field Guide only: it lists this car wash in Bayside. The wash is cosmetic. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do."
+      note: "PowerPyx's car wash list (tier A) backs this car wash in Bayside. The wash is cosmetic. No source ties it to a mission (PowerPyx says none is needed); the gate is VI Field Guide's reading, kept as the latest plausible one: Vice-Dale County takes the first Vice City mission, as the Vice City gyms do (ADR 0008)."
     sources:
       - url: https://vifieldguide.com/guides/shops/
         title: "VI Field Guide: shops"
         accessed: "2026-11-29"
+      - url: https://www.powerpyx.com/gta-6-all-car-washes-locations/
+        title: "PowerPyx: all car wash locations"
+        accessed: "2026-12-07"
   - id: thrillbilly-mud-club
     name: Thrillbilly Mud Club
     kind: activity
@@ -2204,8 +2273,8 @@ pois:
     area: rockridge
     description: The retractable-roof home of the Vice City Manatees.
     evidence:
-      basis: two-sources
-      note: VI Field Guide only at tier A; gta.wiki (tier B) agrees on the place. A WAiNK landmark scan; gta.wiki puts the stadium in Rockridge. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+      basis: best-guess
+      note: "PowerPyx's landmark list (tier A) backs the name and place: a WAiNK landmark scan; gta.wiki (tier B) puts the stadium in Rockridge. The description (the Vice City Manatees, a retractable roof) rests on VI Field Guide and gta.wiki only, below the bar; kept as best-guess by owner ruling 2026-12-07. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do (ADR 0008)."
     sources:
       - url: https://vifieldguide.com/collectibles/waink-locations/
         title: "VI Field Guide: WAiNK scan locations"
@@ -2213,6 +2282,9 @@ pois:
       - url: https://gta.wiki/w/Fleeca_Field
         title: "gta.wiki: Fleeca Field"
         accessed: "2026-11-29"
+      - url: https://www.powerpyx.com/gta-6-all-landmark-scan-locations/
+        title: "PowerPyx: all landmark scan locations"
+        accessed: "2026-12-07"
   - id: sahara-arena
     name: Sahara Arena
     kind: landmark
@@ -2220,11 +2292,14 @@ pois:
     area: downtown-vice-city
     evidence:
       basis: explicit-source
-      note: VI Field Guide only. A WAiNK landmark scan, Downtown. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+      note: "PowerPyx's landmark list (tier A) backs the name and place: a WAiNK landmark scan, Downtown. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do (ADR 0008)."
     sources:
       - url: https://vifieldguide.com/collectibles/waink-locations/
         title: "VI Field Guide: WAiNK scan locations"
         accessed: "2026-11-29"
+      - url: https://www.powerpyx.com/gta-6-all-landmark-scan-locations/
+        title: "PowerPyx: all landmark scan locations"
+        accessed: "2026-12-07"
   - id: courtland-park-stadium
     name: Courtland Park Stadium
     kind: landmark
@@ -2232,11 +2307,14 @@ pois:
     area: vice-dale-county
     evidence:
       basis: explicit-source
-      note: VI Field Guide only. A WAiNK landmark scan on Catalan Key, which has no area of its own. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+      note: "PowerPyx's landmark list (tier A) backs the name and place: a WAiNK landmark scan on Catalan Key, which has no area of its own. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do (ADR 0008)."
     sources:
       - url: https://vifieldguide.com/collectibles/waink-locations/
         title: "VI Field Guide: WAiNK scan locations"
         accessed: "2026-11-29"
+      - url: https://www.powerpyx.com/gta-6-all-landmark-scan-locations/
+        title: "PowerPyx: all landmark scan locations"
+        accessed: "2026-12-07"
   - id: aqua-stadium
     name: Aqua Stadium
     kind: landmark
@@ -2244,11 +2322,14 @@ pois:
     area: vice-dale-county
     evidence:
       basis: explicit-source
-      note: VI Field Guide only. A WAiNK landmark scan on Gloriana Key, which has no area of its own. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+      note: "PowerPyx's landmark list (tier A) backs the name and place: a WAiNK landmark scan on Gloriana Key, which has no area of its own. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do (ADR 0008)."
     sources:
       - url: https://vifieldguide.com/collectibles/waink-locations/
         title: "VI Field Guide: WAiNK scan locations"
         accessed: "2026-11-29"
+      - url: https://www.powerpyx.com/gta-6-all-landmark-scan-locations/
+        title: "PowerPyx: all landmark scan locations"
+        accessed: "2026-12-07"
   - id: vice-city-sign
     name: Vice City Sign
     kind: landmark
@@ -2256,8 +2337,8 @@ pois:
     area: vice-dale-county
     description: Giant letters at the end of the airport runways.
     evidence:
-      basis: two-sources
-      note: VI Field Guide only at tier A; gta.wiki (tier B) agrees on the place. A WAiNK landmark scan at Three Toe Lake; gta.wiki puts it at the end of the airport runways. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do.
+      basis: best-guess
+      note: "PowerPyx's landmark list (tier A) backs the name and place: a WAiNK landmark scan at Three Toe Lake. The description (giant letters at the ends of the airport runways) rests on VI Field Guide and gta.wiki only, below the bar; kept as best-guess by owner ruling 2026-12-07. No source ties it to a mission; Vice-Dale County takes the first Vice City mission, as the Vice City gyms do (ADR 0008)."
     sources:
       - url: https://vifieldguide.com/collectibles/waink-locations/
         title: "VI Field Guide: WAiNK scan locations"
@@ -2265,6 +2346,9 @@ pois:
       - url: https://gta.wiki/w/Vice_City_Sign
         title: "gta.wiki: Vice City Sign"
         accessed: "2026-11-29"
+      - url: https://www.powerpyx.com/gta-6-all-landmark-scan-locations/
+        title: "PowerPyx: all landmark scan locations"
+        accessed: "2026-12-07"
   - id: ocean-view-hotel
     name: Ocean View Hotel
     kind: landmark
@@ -2300,11 +2384,14 @@ pois:
     area: ambrosia
     evidence:
       basis: explicit-source
-      note: VI Field Guide only. A WAiNK landmark scan in Ambrosia. No source ties it to a mission; Kelly County opens as the base in Chapter 2 with Ambulance Chaser, as for the Starlet Motel pool, so that is the latest plausible gate.
+      note: "PowerPyx's landmark list (tier A) backs the name and place: a WAiNK landmark scan in Ambrosia. No source ties it to a mission; Kelly County opens as the base in Chapter 2 with Ambulance Chaser, as for the Starlet Motel pool, so that is the latest plausible gate (ADR 0008)."
     sources:
       - url: https://vifieldguide.com/collectibles/waink-locations/
         title: "VI Field Guide: WAiNK scan locations"
         accessed: "2026-11-29"
+      - url: https://www.powerpyx.com/gta-6-all-landmark-scan-locations/
+        title: "PowerPyx: all landmark scan locations"
+        accessed: "2026-12-07"
   - id: gellhorn-fun-fair
     name: Gellhorn Fun Fair
     kind: landmark
@@ -2312,19 +2399,22 @@ pois:
     area: port-gellhorn
     evidence:
       basis: explicit-source
-      note: VI Field Guide only. A WAiNK landmark scan in Port Gellhorn. No source ties it to a mission; Kelly County opens as the base in Chapter 2 with Ambulance Chaser, as for the Starlet Motel pool, so that is the latest plausible gate.
+      note: "PowerPyx's landmark list (tier A) backs the name and place: a WAiNK landmark scan in Port Gellhorn. No source ties it to a mission; Kelly County opens as the base in Chapter 2 with Ambulance Chaser, as for the Starlet Motel pool, so that is the latest plausible gate (ADR 0008)."
     sources:
       - url: https://vifieldguide.com/collectibles/waink-locations/
         title: "VI Field Guide: WAiNK scan locations"
         accessed: "2026-11-29"
+      - url: https://www.powerpyx.com/gta-6-all-landmark-scan-locations/
+        title: "PowerPyx: all landmark scan locations"
+        accessed: "2026-12-07"
   - id: st-lucia-lighthouse
     name: St. Lucia Lighthouse
     kind: landmark
     visible_after_mission: welcome-to-vice-city
     area: leonard-county
     evidence:
-      basis: two-sources
-      note: VI Field Guide only at tier A; gta.wiki (tier B) agrees on the place. Both put it on Little Hardin Island, Leonard County, which has no area of its own. No source ties it to a mission and no chapter is set in Leonard or Lummox County before Chapter 3, so it takes the first Vice City mission, the latest plausible gate.
+      basis: explicit-source
+      note: "PowerPyx's landmark list (tier A) backs the name and place: a WAiNK landmark scan on Little Hardin Island, Leonard County, which has no area of its own. gta.wiki (tier B) repeats the place but carries nothing here. No source ties it to a mission and no chapter is set in Leonard or Lummox County before Chapter 3, so it takes the first Vice City mission, the latest plausible gate (ADR 0008)."
     sources:
       - url: https://vifieldguide.com/collectibles/waink-locations/
         title: "VI Field Guide: WAiNK scan locations"
@@ -2332,18 +2422,24 @@ pois:
       - url: https://gta.wiki/w/St._Lucia_Lighthouse
         title: "gta.wiki: St. Lucia Lighthouse"
         accessed: "2026-11-29"
+      - url: https://www.powerpyx.com/gta-6-all-landmark-scan-locations/
+        title: "PowerPyx: all landmark scan locations"
+        accessed: "2026-12-07"
   - id: hoffman-observatory
     name: Hoffman Observatory
     kind: landmark
-    visible_after_mission: ambulance-chaser
-    area: kelly-county
+    visible_after_mission: welcome-to-vice-city
+    area: lummox-county
     evidence:
-      basis: explicit-source
-      note: VI Field Guide only. A WAiNK landmark scan in North Kelly County. No source ties it to a mission; Kelly County opens as the base in Chapter 2 with Ambulance Chaser, as for the Starlet Motel pool, so that is the latest plausible gate.
+      basis: safe-bound
+      note: "PowerPyx's landmark list (tier A) files it under Lummox County, with the sub-label North Kelly County; VI Field Guide says North Kelly County. Owner ruling 2026-12-07: the row follows PowerPyx and sits on Lummox County, which opens with Welcome to Vice City, as for Kalaga Lookout. No source ties it to a mission, so that is the latest plausible gate (ADR 0008)."
     sources:
       - url: https://vifieldguide.com/collectibles/waink-locations/
         title: "VI Field Guide: WAiNK scan locations"
         accessed: "2026-11-29"
+      - url: https://www.powerpyx.com/gta-6-all-landmark-scan-locations/
+        title: "PowerPyx: all landmark scan locations"
+        accessed: "2026-12-07"
   - id: kalaga-lookout
     name: Kalaga Lookout
     kind: viewpoint
@@ -2351,11 +2447,14 @@ pois:
     area: mount-kalaga
     evidence:
       basis: explicit-source
-      note: VI Field Guide only. A WAiNK landmark scan in Mount Kalaga National Park. No source ties it to a mission and no chapter is set in Leonard or Lummox County before Chapter 3, so it takes the first Vice City mission, the latest plausible gate.
+      note: "PowerPyx's landmark list (tier A) backs the name and place: a WAiNK landmark scan in Mount Kalaga National Park. No source ties it to a mission and no chapter is set in Leonard or Lummox County before Chapter 3, so it takes the first Vice City mission, the latest plausible gate (ADR 0008)."
     sources:
       - url: https://vifieldguide.com/collectibles/waink-locations/
         title: "VI Field Guide: WAiNK scan locations"
         accessed: "2026-11-29"
+      - url: https://www.powerpyx.com/gta-6-all-landmark-scan-locations/
+        title: "PowerPyx: all landmark scan locations"
+        accessed: "2026-12-07"
   - id: lovers-lookout
     name: Lovers Lookout
     kind: viewpoint
@@ -2363,11 +2462,14 @@ pois:
     area: mount-kalaga
     evidence:
       basis: explicit-source
-      note: VI Field Guide only. A WAiNK curiosity scan in Mount Kalaga National Park. No source ties it to a mission and no chapter is set in Leonard or Lummox County before Chapter 3, so it takes the first Vice City mission, the latest plausible gate.
+      note: "PowerPyx's curiosity list (tier A, curiosity 18) backs the name and place: a WAiNK curiosity scan in Mount Kalaga National Park. No source ties it to a mission and no chapter is set in Leonard or Lummox County before Chapter 3, so it takes the first Vice City mission, the latest plausible gate (ADR 0008)."
     sources:
       - url: https://vifieldguide.com/collectibles/waink-locations/
         title: "VI Field Guide: WAiNK scan locations"
         accessed: "2026-11-29"
+      - url: https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/
+        title: "PowerPyx: all curiosity scan locations"
+        accessed: "2026-12-07"
   - id: pelican-valley-observation-tower
     name: Pelican Valley Observation Tower
     kind: viewpoint
@@ -2375,11 +2477,14 @@ pois:
     area: grassrivers
     evidence:
       basis: explicit-source
-      note: "VI Field Guide only. A WAiNK landmark scan in Grassrivers. No source ties it to a mission. Gear Up, the Mariana County shops' gate, is taken as the latest plausible bound."
+      note: "PowerPyx's landmark list (tier A) backs the name and place: a WAiNK landmark scan in Grassrivers. No source ties it to a mission. Gear Up, the Mariana County shops' gate, is taken as the latest plausible bound (ADR 0008)."
     sources:
       - url: https://vifieldguide.com/collectibles/waink-locations/
         title: "VI Field Guide: WAiNK scan locations"
         accessed: "2026-11-29"
+      - url: https://www.powerpyx.com/gta-6-all-landmark-scan-locations/
+        title: "PowerPyx: all landmark scan locations"
+        accessed: "2026-12-07"
   - id: halloween-house
     name: Halloween house
     kind: easter-egg
@@ -2387,12 +2492,15 @@ pois:
     area: capri
     description: A house in Capri that keeps its Halloween decorations up all year.
     evidence:
-      basis: explicit-source
-      note: "VI Field Guide only. A WAiNK curiosity scan in Capri. No source ties it to a mission. Gear Up, the Mariana County shops' gate, is taken as the latest plausible bound."
+      basis: best-guess
+      note: "PowerPyx's curiosity list (tier A, curiosity 13) backs the place: a WAiNK curiosity scan in Capri, Mariana County. The description (Halloween decorations up all year) rests on VI Field Guide only, below the bar; kept as best-guess by owner ruling 2026-12-07. No source ties it to a mission. Gear Up, the Mariana County shops' gate, is taken as the latest plausible bound (ADR 0008)."
     sources:
       - url: https://vifieldguide.com/collectibles/waink-locations/
         title: "VI Field Guide: WAiNK scan locations"
         accessed: "2026-11-29"
+      - url: https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/
+        title: "PowerPyx: all curiosity scan locations"
+        accessed: "2026-12-07"
   - id: spaceship-house
     name: Spaceship house
     kind: easter-egg
@@ -2400,12 +2508,15 @@ pois:
     area: ambrosia
     description: A house in Ambrosia built to look like a landed spaceship.
     evidence:
-      basis: explicit-source
-      note: VI Field Guide only. A WAiNK curiosity scan in Ambrosia. No source ties it to a mission; Kelly County opens as the base in Chapter 2 with Ambulance Chaser, as for the Starlet Motel pool, so that is the latest plausible gate.
+      basis: best-guess
+      note: "PowerPyx's curiosity list (tier A, curiosity 31) backs the place: a WAiNK curiosity scan in Ambrosia, Kelly County. The description (a house built like a landed spaceship) rests on VI Field Guide only, below the bar; kept as best-guess by owner ruling 2026-12-07. No source ties it to a mission; Kelly County opens as the base in Chapter 2 with Ambulance Chaser, as for the Starlet Motel pool, so that is the latest plausible gate (ADR 0008)."
     sources:
       - url: https://vifieldguide.com/collectibles/waink-locations/
         title: "VI Field Guide: WAiNK scan locations"
         accessed: "2026-11-29"
+      - url: https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/
+        title: "PowerPyx: all curiosity scan locations"
+        accessed: "2026-12-07"
   - id: tv-killers-apartment
     name: The TV killer's apartment
     kind: easter-egg
@@ -2471,8 +2582,11 @@ pois:
     description: "After 2 AM, alone, on the dirt roads north-west of the Starlet Motel: a car with open doors and a trail of clothes toward a blue light."
     evidence:
       basis: explicit-source
-      note: "VI Field Guide only. VI Field Guide: part one of three, done in Chapter 2 with the motel as base. It needs the motel as base, which Chapter 2 gives from Ambulance Chaser."
+      note: "KeenGamer's Alien Dreams walkthrough (tier A) backs the place (dirt roads north-west of the Starlet Motel, Port Gellhorn), the time (after 2 AM, not every night) and the gate (Chapter 2 or later, with the motel as base). VI Field Guide agrees. The motel is the base from Ambulance Chaser in Chapter 2, so that is the gate."
     sources:
       - url: https://vifieldguide.com/guides/mysteries/
         title: "VI Field Guide: mysteries"
         accessed: "2026-11-29"
+      - url: https://www.keengamer.com/articles/guides/gta-6-alien-dreams-walkthrough-ufo-abduction/
+        title: "KeenGamer: Alien Dreams (UFO Abduction) walkthrough"
+        accessed: "2026-12-07"

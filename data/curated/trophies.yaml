@@ -39,8 +39,8 @@ trophies:
     visible_after_mission: gone-fishing
     links: []
     evidence:
-      basis: two-sources
-      note: Awarded by Gone Fishing (PSNProfiles, VI Field Guide). Its name is chapter 1's own title, which already shows from the prologue.
+      basis: explicit-source
+      note: "Awarded by Gone Fishing: the PSN list via PowerPyx (tier A) says to complete Gone Fishing, and PowerPyx lists the Prologue separately, so Gone Fishing is our second mission; PSNProfiles and VI Field Guide agree. Its name is chapter 1's own title, which already shows from the prologue."
     sources:
       - url: https://psnprofiles.com/trophies/43531-grand-theft-auto-vi
         title: "PSNProfiles: Grand Theft Auto VI trophies"
@@ -48,6 +48,9 @@ trophies:
       - url: https://vifieldguide.com/trophies/
         title: "VI Field Guide: trophies"
         accessed: 2026-11-29
+      - url: https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/
+        title: "PowerPyx: GTA 6 trophy guide and roadmap"
+        accessed: 2026-12-07
   - id: paradise-lost
     name: Paradise Lost
     grade: Bronze
