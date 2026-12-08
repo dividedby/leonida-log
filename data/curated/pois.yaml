@@ -48,10 +48,10 @@
 # Mariana County at Gear Up (Chapter 1's first shopping trip), and its
 # discovery spots too; Jason's house and the boat by it at Gone Fishing
 # (gta.wiki); Kelly County at Ambulance Chaser (the Chapter 2 base, as for the
-# motel pool); Vice-Dale, Leonard and Lummox County at Welcome
-# to Vice City (no chapter is set in the north before Chapter 3). Every Pay 'n'
-# Spray takes Welcome to Vice City (VI Field Guide's reading, no source at the bar). Sourced mission ties
-# override this and are in each `evidence` note.
+# motel pool); Vice-Dale, Leonard and Lummox County at Welcome to Vice City
+# (no chapter is set in the north before Chapter 3). Every Pay 'n' Spray takes
+# Welcome to Vice City (VI Field Guide's reading, no source at the bar).
+# Sourced mission ties override this and are in each `evidence` note.
 #
 # Item links (`poi` on an item): only where the POI shows at or before the
 # item and sits in the area the item had, so a link never moves a row on the
