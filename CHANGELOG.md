@@ -119,7 +119,7 @@ All notable changes to this project are documented in this file. The format is b
 
 - Dev tools: vitest 5.1.1 → 5.1.2, eslint-config-prettier 10.1.8 → 10.1.9, @types/node 26.6.6 → 26.6.11 and @types/react 19.3.1 → 19.3.3 (Dependabot #133). No runtime change.
 
-- The IGN scraper reads up to 300 pages a run instead of 40. At 40 a week it had read 171 of IGN's 1,900 GTA 6 wiki pages and fell further behind each week (1,729 unread on 2026-12-07, after about 550 new pages in a week). Newest pages still come first, and the 5-second gap between requests is unchanged, so a run takes about 25 minutes. `scrapers/README.md` updated.
+- The IGN scraper reads up to 300 pages a run instead of 40. At 40 a week it had read 171 of IGN's 1,900 GTA 6 wiki pages and fell further behind each week (1,729 unread on 2026-12-07, after about 550 new pages in a week). Newest pages still come first, and the 5-second gap between requests is unchanged, so a full IGN run takes 25 minutes or more. `scrapers/README.md` updated.
 
 ### Fixed
 
