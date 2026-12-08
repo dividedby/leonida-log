@@ -9966,7 +9966,7 @@ sets:
     visible_after_mission: gone-fishing
     evidence:
       basis: two-sources
-      note: "108 per PowerPyx and gta.wiki; the VI Field Guide tracker shows 100, taken as the 100% figure, which is also the trophy count. No source names an unlock mission; the VI Field Guide route and GTABase say scanning is available from the start, read as the first free-roam mission. Ahol street art and the 1010 murals do not count toward the 100. 108 in 5 categories, each its own sub-entry under Progress, Collections, WAiNK Locations (PowerPyx): 31 Landmarks, 35 Curiosities, 23 Sculptures, 4 Peewees Billboards, 15 No Flusher Tags, so each spot's `section` is its category. Billboards and tags have no in-game names (PowerPyx: the progress menu does not track them individually), so they are counted only. Owner rulings (2026-12-08): 1 spots, by category (the set counts spots: `total: 108`, `completion_target: 100` unchanged, no `unit`, no `counts`); 2 agreed street, best-guess (name and district rest on PowerPyx and the VI Field Guide, two-sources; a street, business or landmark goes in a line only where the VI Field Guide's text and one independent guide agree, gtaboss, allthings.how or Gfinity and finalboss counted as one, best-guess; otherwise the line has the name and district only); 3 at agreed businesses: the 15 No Flusher tags get best-guess rows named for the business at least two independent guides agree on, Vice Beach never Ocean Beach in the line (the tags come in the last PR); 5 (same day, after the first review) agreed positions too: a position both the VI Field Guide and an independent guide give goes in the line as best-guess, a word only one guide uses stays out; 4 three PRs: Mariana and Leonard counties (30), Kelly and Lummox (40), Vice-Dale County (38). Listed so far: Mariana and Leonard counties (30 of 108); Kelly and Lummox, then Vice-Dale County, follow."
+      note: "108 per PowerPyx and gta.wiki; the VI Field Guide tracker shows 100, taken as the 100% figure, which is also the trophy count. No source names an unlock mission; the VI Field Guide route and GTABase say scanning is available from the start, read as the first free-roam mission. Ahol street art and the 1010 murals do not count toward the 100. 108 in 5 categories, each its own sub-entry under Progress, Collections, WAiNK Locations (PowerPyx): 31 Landmarks, 35 Curiosities, 23 Sculptures, 4 Peewees Billboards, 15 No Flusher Tags, so each spot's `section` is its category. Billboards and tags have no in-game names (PowerPyx: the progress menu does not track them individually), so they are counted only. Owner rulings (2026-12-08): 1 spots, by category (the set counts spots: `total: 108`, `completion_target: 100` unchanged, no `unit`, no `counts`); 2 agreed street, best-guess (name and district rest on PowerPyx and the VI Field Guide, two-sources; a street, business or landmark goes in a line only where the VI Field Guide's text and one independent guide agree, gtaboss, allthings.how or Gfinity and finalboss counted as one, best-guess; otherwise the line has the name and district only); 3 at agreed businesses: the 15 No Flusher tags get best-guess rows named for the business at least two independent guides agree on, Vice Beach never Ocean Beach in the line (the tags come in the last PR); 5 (same day, after the first review) agreed positions too: a position both the VI Field Guide and an independent guide give goes in the line as best-guess, a word only one guide uses stays out; 4 three PRs: Mariana and Leonard counties (30), Kelly and Lummox (40), Vice-Dale County (38). Listed so far: Mariana, Leonard, Kelly and Lummox counties (70 of 108); Vice-Dale County follows in one PR."
     sources:
       - url: https://www.powerpyx.com/gta-6-all-waink-scan-locations/
         title: "PowerPyx: all WAiNK scan locations"
@@ -9981,6 +9981,57 @@ sets:
         title: "GTABase: GTA 6 100% completion guide and checklist"
         accessed: 2026-11-29
     spots:
+      - id: waink-old-goliath
+        area: ambrosia
+        section: "Landmarks"
+        location: "Old Goliath: placeholder."
+        visible_after_mission: ambulance-chaser
+        evidence:
+          basis: two-sources
+          note: 'Old Goliath, Ambrosia: PowerPyx (number 1 on its landmark page; Kelly County > Ambrosia) and the VI Field Guide (Landmarks #1; Kelly County, Ambrosia) print the same in-game name; county and district are the same in both. The VI Field Guide has no direction text for it. Gfinity (tier C): "Northwestern Ambrosia, scan the giant tree on the corner of Magnolia Rd and Sycamore Ave.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Ambrosia", "Frame the giant tree situated at the intersection of Magnolia Rd and Sycamore Ave in northwestern Ambrosia.". allthings.how (tier B to C): entries "Old Goliath Ambrosia". gtaboss (tier C): "Old Goliath Biff’s Gun Supply, Ambrosia, Kelly County". No street, business or landmark agrees: the VI Field Guide gives no direction text, so there is nothing for an independent guide to agree with. Owner ruling 2 (2026-12-08): the line takes the name and district only. Basis two-sources. Area: ambrosia is an area of its own for Ambrosia; precedent: Ambrosia is an area of its own; POI old-goliath (ambrosia). Gate: ambulance-chaser. At-POI rule and later-gated lead name: the POI old-goliath is gated ambulance-chaser (24), later than the Kelly County default (the set''s gate, as the card sets'' Kelly rows) gone-fishing (2), and the in-game name is the POI''s name, so the row takes ambulance-chaser; the line may name it. No POI or mission named in the sources for this row is gated later than it. The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-landmark-scan-locations/
+            title: "PowerPyx: all landmark scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-landmarks
+            title: "gtaboss: GTA 6 WAiNK landmarks"
+            accessed: 2026-12-08
+      - id: waink-bonanza-giant
+        area: lummox-county
+        section: "Landmarks"
+        location: "Bonanza Giant: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Bonanza Giant, Bonanza: PowerPyx (number 3 on its landmark page; Lummox County > Bonanza) names it; the VI Field Guide does not map it. PowerPyx (tier A) names it, with allthings.how (tier B to C), Gfinity, finalboss.io and gtaboss (tier C) all naming it too; the VI Field Guide does not map it and GameWith (tier A) does not list it. Name and district rest on PowerPyx plus one other non-AI guide (allthings.how), the bar of the ADR 0008 note of 2026-12-03. Gfinity (tier C): "Southern Bonanza, scan the large wooden statue in the middle of the forest on a hill.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Bonanza", "Scan the huge wooden statue erected on a forested hill in southern Bonanza.". allthings.how (tier B to C): entries "Bonanza Giant MacAlister Gold Mine". gtaboss (tier C): "Bonanza Giant Bonanza, Lummox County". No street, business or landmark agrees: the VI Field Guide does not map it, so there is no VI Field Guide text for an independent guide to agree with. Owner ruling 2 (2026-12-08): the line takes the name and district only. Basis two-sources. Conflict (district): PowerPyx: Bonanza; Gfinity: southern Bonanza; finalboss: Bonanza; allthings.how: MacAlister Gold Mine; gtaboss: Bonanza, Lummox County. The row follows: Bonanza (PowerPyx, Gfinity, finalboss, gtaboss). Area: Bonanza has no area of its own, so the row takes lummox-county, the finest existing area (street art ruling 4 rule); precedent: cards-antm-11 (Bonanza''s southwest shore, lummox-county) and cards-delights-09 (south of Bonanza, lummox-county). Gate: welcome-to-vice-city. Lummox County default (safe-bound: no chapter in the north before Chapter 3, as the card sets'' Lummox rows); no POI or mission shares the name (checked: pois.yaml, missions.yaml, items, areas). No POI or mission named in the sources for this row is gated later than it. The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-landmark-scan-locations/
+            title: "PowerPyx: all landmark scan locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-landmarks
+            title: "gtaboss: GTA 6 WAiNK landmarks"
+            accessed: 2026-12-08
       - id: waink-bobcat-key-experimental-home
         area: leonida-keys
         section: "Landmarks"
@@ -9989,6 +10040,60 @@ sets:
         evidence:
           basis: two-sources
           note: 'Bobcat Key Experimental Home, Bobcat Key: PowerPyx (number 4 on its landmark page; Mariana County > Bobcat Key) and the VI Field Guide (Landmarks #4; Mariana County, Bobcat Key) print the same in-game name; county and district are the same in both. The VI Field Guide has no direction text for it. Gfinity (tier C): "Just off the shore of Bobcat Key, scan what is left of the sunken, concrete home.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Bobcat Key", "Center the sunken concrete remains of the Bobcat Key Experimental Home just off the coastline of Bobcat Key.". allthings.how (tier B to C): table row(s) "Bobcat Key Experimental Home Bobcat Key". gtaboss (tier C): "Bobcat Key Experimental Home Bobcat Key, Mariana County". No street, business or landmark agrees: the VI Field Guide gives no direction text, so there is nothing for an independent guide to agree with. Owner ruling 2 (2026-12-08): the line takes the name and district only. Basis two-sources. Area: Bobcat Key has no area of its own, so the row takes leonida-keys, the finest existing area (street art ruling 4 rule); precedent: cards-wrath-17 and cards-jack-of-hearts-35 (Bobcat Key, leonida-keys). Gate: gone-fishing. Mariana County default (the set''s gate, as the card sets'' Mariana rows); no POI or mission shares the name. No POI or mission named in the sources for this row is gated later than it. The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08) Line (2026-12-08): Name and district only (ruling 2): the VI Field Guide gives no direction text, so the sunken concrete home just off the shore (Gfinity/finalboss only) stays out. ''Outdoors'' is PowerPyx''s set-wide ''outside of buildings''.'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-landmark-scan-locations/
+            title: "PowerPyx: all landmark scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-landmarks
+            title: "gtaboss: GTA 6 WAiNK landmarks"
+            accessed: 2026-12-08
+      - id: waink-lawton-co-paper-mill
+        area: lummox-county
+        section: "Landmarks"
+        location: "Lawton Co. Paper Mill: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: 'Lawton Co. Paper Mill, Moreau: PowerPyx (number 5 on its landmark page; Lummox County > Moreau) and the VI Field Guide (Landmarks #5; Lummox County, Moreau) print the same in-game name; county and district are the same in both. VI Field Guide direction text: "North of the 247 Gas in West Kalaga, beside Adler Creek." Gfinity (tier C): "Southwestern Moreau near the river. Scan the ruins left behind by the paper mill.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Macalister Gold Mine", "Photograph the paper mill ruins located in southwestern Moreau close to the river.". allthings.how (tier B to C): entries "Lawton Co. Paper Mill Moreau". gtaboss (tier C): "Lawton Co. Paper Mill 247, West Kalaga, Moreau, Lummox County". Street detail agreed: the 247 gas station, a business (VIFG ''247 Gas'', gtaboss ''247''); West Kalaga, a place (VIFG, gtaboss). Same name for the same spot in each (matched text: gtaboss "247, West Kalaga, Moreau, Lummox County"). Not agreed: Adler Creek (VIFG only; Gfinity and finalboss say ''the river''); north of the gas station (VIFG only). Basis best-guess, as the underwater landmark ruling (ADR 0023 amendment) and owner ruling 2 (2026-12-08): the name and district rest on PowerPyx and the VI Field Guide, the street or landmark detail on the VI Field Guide agreeing with an independent guide. Conflict (district): PowerPyx: Moreau; VIFG: Moreau (West Kalaga in its text); Gfinity: southwestern Moreau; finalboss: Macalister Gold Mine (area column), southwestern Moreau (text); allthings.how: Moreau; gtaboss: Moreau, Lummox County. The row follows: Moreau (PowerPyx, VIFG, Gfinity, allthings.how, gtaboss). Area: Moreau has no area of its own, so the row takes lummox-county, the finest existing area (street art ruling 4 rule); precedent: cards-corkers-04 and cards-nine1nine-11 (Moreau, lummox-county). Gate: welcome-to-vice-city. Lummox County default (safe-bound: no chapter in the north before Chapter 3, as the card sets'' Lummox rows); no POI or mission shares the name (checked: pois.yaml, missions.yaml, items, areas). No POI or mission named in the sources for this row is gated later than it. The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-landmark-scan-locations/
+            title: "PowerPyx: all landmark scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-landmarks
+            title: "gtaboss: GTA 6 WAiNK landmarks"
+            accessed: 2026-12-08
+      - id: waink-farmer-scrumpys-apple-orchard
+        area: kelly-county
+        section: "Landmarks"
+        location: "Farmer Scrumpy's Apple Orchard: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: 'Farmer Scrumpy''s Apple Orchard, Manifest Canyon: PowerPyx (number 6 on its landmark page; Kelly County > Manifest Canyon) and the VI Field Guide (Landmarks #6; Kelly County, Manifest Canyon) print the same in-game name; county and district are the same in both. VI Field Guide direction text: "North of Rodgers Ranch & Shooting Range. Scan the main building." Gfinity (tier C): "Scan the large barn in the center of the hill surrounded by an apple orchard.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Manifest Canyon", "Center the camera on the large barn sitting in the middle of the hill, surrounded by the apple orchard.". allthings.how (tier B to C): entries "Farmer Scrumpy’s Apple Orchard Manifest Canyon". gtaboss (tier C): "Farmer Scrumpy''s Apple Orchard Manifest Canyon, Kelly County". No street, business or landmark agrees: none of the roads, businesses or landmarks in the VI Field Guide''s text is named for this spot by gtaboss, allthings.how or Gfinity and finalboss, and a different business nearby is not agreement. Not agreed: the main building (VIFG) against the large barn in the middle of the hill (Gfinity, finalboss): not the same word, so not counted; north of Rodgers Ranch & Shooting Range (VIFG only). Owner ruling 2 (2026-12-08): the line takes the name and district only. Basis two-sources. Conflict (name): PowerPyx: Farmer Scrumpy’s Apple Orchard; VIFG: Farmer Scrumpy''s Apple Orchard; GameWith: スクランピーの赤リンゴ果樹園 (Scrumpy''s red apple orchard); allthings.how: ''Father Scrumpy’s orchard buildings'' in its paragraph for the Leonidan Supremacy sculpture, ''Farmer Scrumpy’s Apple Orchard'' in its table. The row follows: Farmer Scrumpy''s Apple Orchard (PowerPyx, VIFG, allthings.how table). Area: Manifest Canyon has no area of its own, so the row takes kelly-county, the finest existing area (street art ruling 4 rule); precedent: cards-pounders-23 (Farmer Scrumpy''s orchard barn, kelly-county), cards-wrestling-09, cards-antm-13 and meditation-08 (Manifest Canyon, kelly-county). Gate: gone-fishing. Kelly County default (the set''s gate, as the card sets'' Kelly rows); no POI or mission shares the name (checked: pois.yaml, missions.yaml, items, areas). VIFG''s text names Rodgers Ranch & Shooting Range, a later-gated POI (rodgers-ranch-focus-loop, girls-trip, 26): a spot near a later-gated POI keeps its own gate, and the line does not name the POI. Later-gated names in the sources for this row, never named in its line: Rodgers Ranch (words inside the poi Rodgers Ranch: Market Range Beginner, then quit and restart, number 26; this row''s gate gone-fishing is number 2); Rodgers Ranch (words inside the item Train Focus at Rodgers Ranch, number 26; this row''s gate gone-fishing is number 2). The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
         sources:
           - url: https://www.powerpyx.com/gta-6-all-landmark-scan-locations/
             title: "PowerPyx: all landmark scan locations"
@@ -10089,6 +10194,33 @@ sets:
           - url: https://www.gtaboss.gg/gta-6/collectibles/waink-landmarks
             title: "gtaboss: GTA 6 WAiNK landmarks"
             accessed: 2026-12-08
+      - id: waink-gellhorn-fun-fair
+        area: port-gellhorn
+        section: "Landmarks"
+        location: "Gellhorn Fun Fair: placeholder."
+        visible_after_mission: ambulance-chaser
+        evidence:
+          basis: best-guess
+          note: 'Gellhorn Fun Fair, Port Gellhorn: PowerPyx (number 11 on its landmark page; Kelly County > Port Gellhorn) and the VI Field Guide (Landmarks #11; Kelly County, Port Gellhorn) print the same in-game name; county and district are the same in both. VI Field Guide direction text: "On Shore Dr, north of the Oyster Point Gas stop. Scan the old Ferris wheel." Gfinity (tier C): "Southern Port Gellhorn, scan the middle of the Ferris wheel inside the abandoned Gellhorn Fun Fair.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Port Gellhorn", "Aim at the middle hub of the Ferris wheel inside the abandoned Gellhorn Fun Fair in south Port Gellhorn.". allthings.how (tier B to C): entries "Gellhorn Fun Fair Port Gellhorn". gtaboss (tier C): "Gellhorn Fun Fair Oyster Point Gas Stop, Port Gellhorn, Kelly County". Street detail agreed: the Ferris wheel, the thing to scan (VIFG, Gfinity, finalboss); the Oyster Point Gas stop, a business (VIFG, gtaboss). Same name for the same spot in each (matched text: Gfinity "the Ferris wheel inside the abandoned Gellhorn Fun Fair"; finalboss "the middle hub of the Ferris wheel inside the abandoned Gellhorn Fun Fair"; gtaboss "Oyster Point Gas Stop, Port Gellhorn, Kelly County"). Not agreed: Shore Dr (VIFG only); north of the gas stop (VIFG only); the middle hub of the wheel and south Port Gellhorn (Gfinity, finalboss only). Basis best-guess, as the underwater landmark ruling (ADR 0023 amendment) and owner ruling 2 (2026-12-08): the name and district rest on PowerPyx and the VI Field Guide, the street or landmark detail on the VI Field Guide agreeing with an independent guide. Area: port-gellhorn is an area of its own for Port Gellhorn; precedent: Port Gellhorn is an area of its own; POI gellhorn-fun-fair (port-gellhorn). Gate: ambulance-chaser. At-POI rule and later-gated lead name: the POI gellhorn-fun-fair is gated ambulance-chaser (24), later than the Kelly County default (the set''s gate, as the card sets'' Kelly rows) gone-fishing (2), and the in-game name is the POI''s name, so the row takes ambulance-chaser; the line may name it. No POI or mission named in the sources for this row is gated later than it. The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-landmark-scan-locations/
+            title: "PowerPyx: all landmark scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-landmarks
+            title: "gtaboss: GTA 6 WAiNK landmarks"
+            accessed: 2026-12-08
       - id: waink-st-lucia-lighthouse
         area: leonard-county
         section: "Landmarks"
@@ -10097,6 +10229,33 @@ sets:
         evidence:
           basis: two-sources
           note: 'St. Lucia Lighthouse, Little Hardin Island: PowerPyx (number 13 on its landmark page; Leonard County > Little Hardin Island) and the VI Field Guide (Landmarks #13; Leonard County, Little Hardin Island) print the same in-game name; county and district are the same in both. The VI Field Guide has no direction text for it. Gfinity (tier C): "Northern part of Little Hardin Island, scan the sign at the bottom of the lighthouse.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Little Hardin Island", "Capture the sign mounted at the base of the lighthouse, on the northern section of Little Hardin Island.". allthings.how (tier B to C): table row(s) "St. Lucia Lighthouse Little Hardin Island". gtaboss (tier C): "St. Lucia Lighthouse Little Hardin Island, Leonard County". No street, business or landmark agrees: the VI Field Guide gives no direction text, so there is nothing for an independent guide to agree with. Owner ruling 2 (2026-12-08): the line takes the name and district only. Basis two-sources. Area: Little Hardin Island has no area of its own, so the row takes leonard-county, the finest existing area (street art ruling 4 rule); precedent: POI st-lucia-lighthouse (leonard-county); cards-jack-of-hearts-21 (Little Hardin Island, leonard-county). Gate: welcome-to-vice-city. At-POI rule: the POI st-lucia-lighthouse is gated welcome-to-vice-city, the same as the Leonard County default; the name may be used at that gate. No POI or mission named in the sources for this row is gated later than it. The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08) Line (2026-12-08): Name and district only (ruling 2): the VI Field Guide gives no direction text, so the island''s northern part and the sign at the lighthouse''s foot (Gfinity/finalboss only) stay out. ''Outdoors'' is PowerPyx''s set-wide ''outside of buildings''.'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-landmark-scan-locations/
+            title: "PowerPyx: all landmark scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-landmarks
+            title: "gtaboss: GTA 6 WAiNK landmarks"
+            accessed: 2026-12-08
+      - id: waink-sky-ride
+        area: emerald-springs
+        section: "Landmarks"
+        location: "Sky Ride: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: 'Sky Ride, Emerald Springs: PowerPyx (number 14 on its landmark page; South Kelly County > Emerald Springs) and the VI Field Guide (Landmarks #14; Kelly County, Emerald Springs) print the same in-game name; the county label differs (South Kelly County against Kelly County). VI Field Guide direction text: "East of the Emerald River. Trees hide part of it, but it’s tall enough to spot." Gfinity (tier C): "Emerald Springs, scan the top of the amusement park ride in the park along the Emerald River.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Emerald Springs", "Scan the upper peak of the amusement ride standing inside the park along Emerald River in Emerald Springs.". allthings.how (tier B to C): entries "Sky Ride Emerald Springs". gtaboss (tier C): "Sky Ride Chihuahua Hotdogs, Emerald Springs, Kelly County". Street detail agreed: the Emerald River, a landmark (VIFG, Gfinity, finalboss). Same name for the same spot in each (matched text: Gfinity "the park along the Emerald River"; finalboss "the park along Emerald River in Emerald Springs"). Not agreed: east of the river (VIFG) against in the park along the river (Gfinity, finalboss): not the same position; Chihuahua Hotdogs (gtaboss only). Basis best-guess, as the underwater landmark ruling (ADR 0023 amendment) and owner ruling 2 (2026-12-08): the name and district rest on PowerPyx and the VI Field Guide, the street or landmark detail on the VI Field Guide agreeing with an independent guide. Area: emerald-springs is an area of its own for Emerald Springs; precedent: Emerald Springs is an area of its own; cards-flamingos-12 (Emerald Springs, emerald-springs). Gate: gone-fishing. Kelly County default (the set''s gate, as the card sets'' Kelly rows); no POI or mission shares the name (checked: pois.yaml, missions.yaml, items, areas). No POI or mission named in the sources for this row is gated later than it. The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
         sources:
           - url: https://www.powerpyx.com/gta-6-all-landmark-scan-locations/
             title: "PowerPyx: all landmark scan locations"
@@ -10143,6 +10302,30 @@ sets:
           - url: https://www.gtaboss.gg/gta-6/collectibles/waink-landmarks
             title: "gtaboss: GTA 6 WAiNK landmarks"
             accessed: 2026-12-08
+      - id: waink-outlaws-cabin
+        area: lummox-county
+        section: "Landmarks"
+        location: "Outlaw's Cabin: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Outlaw''s Cabin, Moreau: PowerPyx (number 16 on its landmark page; Lummox County > Moreau) names it; the VI Field Guide does not map it. PowerPyx (tier A) names it, with allthings.how (tier B to C), Gfinity, finalboss.io and gtaboss (tier C) all naming it too; the VI Field Guide does not map it and GameWith (tier A) does not list it. Name and district rest on PowerPyx plus one other non-AI guide (allthings.how), the bar of the ADR 0008 note of 2026-12-03. Gfinity (tier C): "Central Moreau, scan the collapsing house on a side street off of Rockledge Rd in the mountains.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Macalister Gold Mine", "Scan the collapsing house situated on a side street right off Rockledge Rd in central Moreau’s mountains.". allthings.how (tier B to C): entries "Outlaw’s Cabin Moreau". gtaboss (tier C): "Outlaw''s Cabin Buck Creek Country Store, Moreau, Lummox County". No street, business or landmark agrees: the VI Field Guide does not map it, so there is no VI Field Guide text for an independent guide to agree with. Owner ruling 2 (2026-12-08): the line takes the name and district only. Basis two-sources. Conflict (district): PowerPyx: Moreau; Gfinity: central Moreau; finalboss: Macalister Gold Mine (area column), central Moreau''s mountains (text); allthings.how: Moreau; gtaboss: Moreau, Lummox County. The row follows: Moreau (PowerPyx, Gfinity, allthings.how, gtaboss). Area: Moreau has no area of its own, so the row takes lummox-county, the finest existing area (street art ruling 4 rule); precedent: cards-corkers-04 and cards-nine1nine-11 (Moreau, lummox-county); cards-jack-of-hearts-12 (Outlaw''s Hut off Rockledge Rd, northern Moreau, lummox-county). Gate: welcome-to-vice-city. Lummox County default (safe-bound: no chapter in the north before Chapter 3, as the card sets'' Lummox rows); no POI or mission shares the name (checked: pois.yaml, missions.yaml, items, areas). No POI or mission named in the sources for this row is gated later than it. The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-landmark-scan-locations/
+            title: "PowerPyx: all landmark scan locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-landmarks
+            title: "gtaboss: GTA 6 WAiNK landmarks"
+            accessed: 2026-12-08
       - id: waink-belpoint-lighthouse
         area: leonida-keys
         section: "Landmarks"
@@ -10172,6 +10355,168 @@ sets:
             accessed: 2026-12-08
           - url: https://www.dexerto.com/wikis/gta-6/waink-scan-and-landmark-locations/
             title: "Dexerto: all WAiNK scan and landmark locations"
+            accessed: 2026-12-08
+      - id: waink-kalaga-lookout
+        area: mount-kalaga
+        section: "Landmarks"
+        location: "Kalaga Lookout: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Kalaga Lookout, Mount Kalaga Nation Park: PowerPyx (number 18 on its landmark page; Lummox County > Mount Kalaga Nation Park) and the VI Field Guide (Landmarks #18; Lummox County, Mount Kalaga National Park) print the same in-game name; the district label differs (Mount Kalaga Nation Park against Mount Kalaga National Park). VI Field Guide direction text: "A viewpoint marked by a wall painting of an astronaut." Gfinity (tier C): "Mount Kalaga National Park, scan the graffitied rock down the ledge in some old ruins in the mountains.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Kalaga National Park", "Center your camera on the graffiti-covered rock resting below the ledge amidst mountain ruins in Kalaga National Park.". allthings.how (tier B to C): entries "Kalaga Lookout Dawson Dam". gtaboss (tier C): "Kalaga Lookout Mount Kalaga National Park, Lummox County". No street, business or landmark agrees: none of the roads, businesses or landmarks in the VI Field Guide''s text is named for this spot by gtaboss, allthings.how or Gfinity and finalboss, and a different business nearby is not agreement. Not agreed: a wall painting of an astronaut (VIFG) against a graffitied rock below the ledge in old ruins (Gfinity, finalboss): not the same words, so not counted. Owner ruling 2 (2026-12-08): the line takes the name and district only. Basis two-sources. Conflict (district): PowerPyx: Mount Kalaga Nation Park (typo for National); VIFG: Mount Kalaga National Park; Gfinity: Mount Kalaga National Park; finalboss: Kalaga National Park; allthings.how: Dawson Dam; gtaboss: Mount Kalaga National Park, Lummox County. The row follows: Mount Kalaga National Park (PowerPyx, VIFG, Gfinity, finalboss, gtaboss). Area: Mount Kalaga Nation Park has no area of its own, so the row takes mount-kalaga, the finest existing area (street art ruling 4 rule); precedent: POI kalaga-lookout (mount-kalaga); Mount Kalaga National Park is an area of its own. Gate: welcome-to-vice-city. At-POI rule: the POI kalaga-lookout is gated welcome-to-vice-city (34), the same as the Lummox County default (safe-bound: no chapter in the north before Chapter 3, as the card sets'' Lummox rows); the in-game name is the POI''s name and may be used at that gate. No POI or mission named in the sources for this row is gated later than it. The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-landmark-scan-locations/
+            title: "PowerPyx: all landmark scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-landmarks
+            title: "gtaboss: GTA 6 WAiNK landmarks"
+            accessed: 2026-12-08
+      - id: waink-grayson-cairns
+        area: mount-kalaga
+        section: "Landmarks"
+        location: "Grayson Cairns: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Grayson Cairns, Mount Kalaga National Park: PowerPyx (number 19 on its landmark page; Lummox County > Mount Kalaga National Park) names it; the VI Field Guide does not map it. PowerPyx and GameWith (both tier A) name it, with allthings.how (tier B to C), Gfinity, finalboss.io and gtaboss (tier C) naming it too; the VI Field Guide does not map it. Name and district rest on PowerPyx plus GameWith (name only, no district), the bar of the ADR 0008 note of 2026-12-03. Gfinity (tier C): "Mount Kalaga National Park, scan the stack of rocks on top of the hill in the middle of four side roads.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Kalaga National Park", "Point the camera at the stack of rocks on the hilltop surrounded by four side roads in Mount Kalaga National Park.". allthings.how (tier B to C): entries "Grayson Cairns Grayson". gtaboss (tier C): "Grayson Cairns Mount Kalaga National Park, Lummox County". GameWith (tier A) lists the name on its map (グレイソン・ケアンズ, filed as a landmark), with no text. No street, business or landmark agrees: the VI Field Guide does not map it, so there is no VI Field Guide text for an independent guide to agree with. Owner ruling 2 (2026-12-08): the line takes the name and district only. Basis two-sources. Conflict (district): PowerPyx: Mount Kalaga National Park; Gfinity: Mount Kalaga National Park; finalboss: Kalaga National Park; allthings.how: Grayson; gtaboss: Mount Kalaga National Park, Lummox County. The row follows: Mount Kalaga National Park (PowerPyx, Gfinity, finalboss, gtaboss). Area: Mount Kalaga National Park has no area of its own, so the row takes mount-kalaga, the finest existing area (street art ruling 4 rule); precedent: Mount Kalaga National Park is an area of its own; POIs kalaga-lookout and lovers-lookout (mount-kalaga). Gate: welcome-to-vice-city. Lummox County default (safe-bound: no chapter in the north before Chapter 3, as the card sets'' Lummox rows); no POI or mission shares the name (checked: pois.yaml, missions.yaml, items, areas). No POI or mission named in the sources for this row is gated later than it. The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-landmark-scan-locations/
+            title: "PowerPyx: all landmark scan locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-landmarks
+            title: "gtaboss: GTA 6 WAiNK landmarks"
+            accessed: 2026-12-08
+          - url: https://gamewith.jp/gta6/588308
+            title: "GameWith: WAiNK locations (JP)"
+            accessed: 2026-12-08
+      - id: waink-hoffman-observatory
+        area: lummox-county
+        section: "Landmarks"
+        location: "Hoffman Observatory: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: 'Hoffman Observatory, North Kelly County: PowerPyx (number 20 on its landmark page; Lummox County > North Kelly County) and the VI Field Guide (Landmarks; Kelly County, North Kelly County) print the same in-game name; the county label differs (Lummox County against Kelly County). VI Field Guide direction text: "On a hill in the west of North Kelly County, looking out over Vice City." Gfinity (tier C): "Western North Kelly County, scan the abandoned observatory along the dirt road.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "North Kelly County", "Take a photo of the derelict observatory built alongside the dirt track in western North Kelly County.". allthings.how (tier B to C): entries "Hoffman Observatory Manifest Canyon". gtaboss (tier C): "Hoffman Observatory Kelly County Airfield". No street, business or landmark agrees: none of the roads, businesses or landmarks in the VI Field Guide''s text is named for this spot by gtaboss, allthings.how or Gfinity and finalboss, and a different business nearby is not agreement. Owner ruling 2 (2026-12-08), applied by the lead to positions as well as streets, businesses and landmarks: basis best-guess on the agreed position: the west part of North Kelly County (VIFG; Gfinity and finalboss ''western North Kelly County'') (matched text: Gfinity "Western North Kelly County"; finalboss "western North Kelly County"). Not agreed: on a hill, looking out over Vice City (VIFG only); along the dirt road (Gfinity, finalboss only); the Kelly County Airfield (gtaboss only). Conflict (county): PowerPyx: Lummox County, sub-label North Kelly County; VIFG: Kelly County, North Kelly County; Gfinity: North Kelly County; finalboss: North Kelly County; allthings.how: Manifest Canyon; gtaboss: Kelly County Airfield (no county); POI hoffman-observatory and cards-nine1nine-06: lummox-county, welcome-to-vice-city. The row follows: Lummox County area and welcome-to-vice-city gate (the POI, owner ruling 2026-12-07); North Kelly County stays as the district name. Area: North Kelly County has no area of its own, so the row takes lummox-county, the finest existing area (street art ruling 4 rule); precedent: POI hoffman-observatory (lummox-county) and cards-nine1nine-06 (inside the Hoffman Observatory, lummox-county): both follow PowerPyx''s Lummox County filing (owner ruling 2026-12-07); North Kelly County is not an area. Gate: welcome-to-vice-city. At-POI rule and later-gated lead name: the POI hoffman-observatory is gated welcome-to-vice-city (34), the same as the Lummox County default; the row follows the POI''s area and gate (owner ruling 2026-12-07), and the in-game name may be used at that gate. Had it followed VIFG''s Kelly County, the default would be gone-fishing (2), and the POI would still force 34. No POI or mission named in the sources for this row is gated later than it. The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-landmark-scan-locations/
+            title: "PowerPyx: all landmark scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-landmarks
+            title: "gtaboss: GTA 6 WAiNK landmarks"
+            accessed: 2026-12-08
+      - id: waink-grayson-assembly
+        area: grayson
+        section: "Landmarks"
+        location: "Grayson Assembly: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: 'Grayson Assembly, Grayson: PowerPyx (number 22 on its landmark page; Lummox County > Grayson) and the VI Field Guide (Landmarks #22; Lummox County, Grayson) print the same in-game name; county and district are the same in both. VI Field Guide direction text: "The church right south of Ledford Motorcycle Workshop on SR-45." Gfinity (tier C): "Downtown Grayson, scan the front door of the Grayson Assembly building.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Grayson", "Scan the front entrance of the Grayson Assembly building, located in the center of downtown Grayson.". allthings.how (tier B to C): entries "Grayson Assembly Grayson". gtaboss (tier C): "Grayson Assembly Ledford Motorcycle Workshop, Grayson, Lummox County". Street detail agreed: Ledford Motorcycle Workshop, a business (VIFG, gtaboss). Same name for the same spot in each (matched text: gtaboss "Ledford Motorcycle Workshop, Grayson, Lummox County"). Not agreed: SR-45 (VIFG only); the church right south of the workshop (VIFG only); the front door, in the center of downtown Grayson (Gfinity, finalboss only). Basis best-guess, as the underwater landmark ruling (ADR 0023 amendment) and owner ruling 2 (2026-12-08): the name and district rest on PowerPyx and the VI Field Guide, the street or landmark detail on the VI Field Guide agreeing with an independent guide. Area: grayson is an area of its own for Grayson; precedent: Grayson is an area of its own; POI ledford-motorcycle-workshop and pay-n-spray-grayson (grayson). Gate: welcome-to-vice-city. Lummox County default (safe-bound: no chapter in the north before Chapter 3, as the card sets'' Lummox rows); no POI or mission shares the name (checked: pois.yaml, missions.yaml, items, areas). VIFG and gtaboss name Ledford Motorcycle Workshop, a POI at the same gate (ledford-motorcycle-workshop, welcome-to-vice-city, 34), so the line may name it. No POI or mission named in the sources for this row is gated later than it. The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-landmark-scan-locations/
+            title: "PowerPyx: all landmark scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-landmarks
+            title: "gtaboss: GTA 6 WAiNK landmarks"
+            accessed: 2026-12-08
+      - id: waink-wild-hog-point-radar-base
+        area: kelly-county
+        section: "Landmarks"
+        location: "Wild Hog Point Radar Base: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: 'Wild Hog Point Radar Base, Wild Hog Point: PowerPyx (number 23 on its landmark page; Port Gellhorn > Wild Hog Point) and the VI Field Guide (Landmarks #23; Kelly County, Wild Hog Point) print the same in-game name; the county label differs (Port Gellhorn against Kelly County). The VI Field Guide has no direction text for it. Gfinity (tier C): "Scan the dome on top of the radar tower near the airport at Wild Hog Point.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Wild Hog Point", "Frame the dome atop the radar tower located near the Wild Hog Point airport.". allthings.how (tier B to C): entries "Wild Hog Point Radar Base Wild Hog Point". gtaboss (tier C): "Wild Hog Point Radar Base Port Gellhorn Airfield, Wild Hog Point, Kelly County". No street, business or landmark agrees: the VI Field Guide gives no direction text, so there is nothing for an independent guide to agree with. Owner ruling 2 (2026-12-08): the line takes the name and district only. Basis two-sources. Conflict (county label): PowerPyx: Port Gellhorn > Wild Hog Point (Port Gellhorn in the county slot); VIFG: Kelly County, Wild Hog Point; gtaboss: Port Gellhorn Airfield, Wild Hog Point, Kelly County; Gfinity: Wild Hog Point; finalboss: Wild Hog Point; allthings.how: Wild Hog Point. The row follows: Wild Hog Point in Kelly County (VIFG, gtaboss; PowerPyx''s Port Gellhorn is a town in Kelly County). Area: Wild Hog Point has no area of its own, so the row takes kelly-county, the finest existing area (street art ruling 4 rule); precedent: cards-wrestling-08 (west Wild Hog Point) and underwater-30 (beyond Wild Hog Point): both kelly-county; Wild Hog Point is not an area. Gate: gone-fishing. Kelly County default (the set''s gate, as the card sets'' Kelly rows); no POI or mission shares the name (checked: pois.yaml, missions.yaml, items, areas). No POI or mission named in the sources for this row is gated later than it. The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-landmark-scan-locations/
+            title: "PowerPyx: all landmark scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-landmarks
+            title: "gtaboss: GTA 6 WAiNK landmarks"
+            accessed: 2026-12-08
+      - id: waink-howe-dairy-farms-big-udder
+        area: emerald-springs
+        section: "Landmarks"
+        location: "Howe Dairy Farm's Big Udder: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: 'Howe Dairy Farm''s Big Udder, Emerald Springs: PowerPyx (number 24 on its landmark page; Kelly County > Emerald Springs) and the VI Field Guide (Landmarks #24; Kelly County, Emerald Springs) print the same in-game name; county and district are the same in both. VI Field Guide direction text: "A silo painted like a cow, just south of CR 62. You can see it from the highway." Gfinity (tier C): "Northwestern Emerald Springs, scan the large cowprint silo in the Howe Dairy Farm next to CR 62.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Emerald Springs", "Photograph the cow-print silo at Howe Dairy Farm, right beside CR 62 in northwestern Emerald Springs.". allthings.how (tier B to C): entries "Howe Dairy Farm’s Big Udder Frogswater". gtaboss (tier C): "Howe Dairy Farm''s Big Udder Taco Bomb, Gellhorn, Kelly County". Street detail agreed: CR 62, a road (VIFG, Gfinity, finalboss); the cow-print silo, the thing to scan (VIFG ''a silo painted like a cow'', Gfinity ''cowprint silo'', finalboss ''cow-print silo''). Same name for the same spot in each (matched text: Gfinity "the large cowprint silo in the Howe Dairy Farm next to CR 62"; finalboss "the cow-print silo at Howe Dairy Farm, right beside CR 62 in northwestern Emerald Springs"). Not agreed: just south of CR 62 (VIFG) against next to / right beside CR 62 (Gfinity, finalboss): the side is not agreed; seen from the highway (VIFG only); Taco Bomb (gtaboss only). Basis best-guess, as the underwater landmark ruling (ADR 0023 amendment) and owner ruling 2 (2026-12-08): the name and district rest on PowerPyx and the VI Field Guide, the street or landmark detail on the VI Field Guide agreeing with an independent guide. Conflict (district): PowerPyx: Emerald Springs; VIFG: Emerald Springs; Gfinity: northwestern Emerald Springs; finalboss: Emerald Springs; allthings.how: Frogswater; gtaboss: Gellhorn, Kelly County. The row follows: Emerald Springs (PowerPyx, VIFG, Gfinity, finalboss). Area: emerald-springs is an area of its own for Emerald Springs; precedent: Emerald Springs is an area of its own; cards-flamingos-12 (Emerald Springs, emerald-springs). Gate: gone-fishing. Kelly County default (the set''s gate, as the card sets'' Kelly rows); no POI or mission shares the name (checked: pois.yaml, missions.yaml, items, areas). No POI or mission named in the sources for this row is gated later than it. The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-landmark-scan-locations/
+            title: "PowerPyx: all landmark scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-landmarks
+            title: "gtaboss: GTA 6 WAiNK landmarks"
             accessed: 2026-12-08
       - id: waink-badger-r-and-d-tower
         area: key-lento
@@ -10203,6 +10548,141 @@ sets:
           - url: https://www.dexerto.com/wikis/gta-6/waink-scan-and-landmark-locations/
             title: "Dexerto: all WAiNK scan and landmark locations"
             accessed: 2026-12-08
+      - id: waink-tuckers-citrus-farms-water-tower
+        area: emerald-springs
+        section: "Landmarks"
+        location: "Tucker's Citrus Farms Water Tower: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: 'Tucker''s Citrus Farms Water Tower, Emerald Springs: PowerPyx (number 27 on its landmark page; South Kelly County > Emerald Springs) and the VI Field Guide (Landmarks #27; Kelly County, Emerald Springs) print the same in-game name; the county label differs (South Kelly County against Kelly County). VI Field Guide direction text: "At Tucker’s Citrus Farms, east of Port Gellhorn." Gfinity (tier C): "Northern Emerald Springs, scan the water tower from down in Tucker''s Citrus Farms.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Emerald Springs", "Capture the water tower as seen from inside Tucker’s Citrus Farms in northern Emerald Springs.". allthings.how (tier B to C): entries "Tucker’s Citrus Farms Water Tower Emerald Springs". gtaboss (tier C): "Tucker''s Citrus Farms Water Tower Tucker''s Citrus Farms, Emerald Springs, Kelly County". Street detail agreed: Tucker''s Citrus Farms, the farm the tower stands in (VIFG, Gfinity, finalboss, gtaboss); the farm''s name is also the first words of the in-game name. Same name for the same spot in each (matched text: Gfinity "the water tower from down in Tucker''s Citrus Farms"; finalboss "the water tower as seen from inside Tucker’s Citrus Farms"; gtaboss "Tucker''s Citrus Farms, Emerald Springs, Kelly County"). Not agreed: east of Port Gellhorn (VIFG only); from down in / inside the farm (Gfinity, finalboss only). Basis best-guess, as the underwater landmark ruling (ADR 0023 amendment) and owner ruling 2 (2026-12-08): the name and district rest on PowerPyx and the VI Field Guide, the street or landmark detail on the VI Field Guide agreeing with an independent guide. Area: emerald-springs is an area of its own for Emerald Springs; precedent: Emerald Springs is an area of its own; cards-flamingos-12 (Emerald Springs, emerald-springs). Gate: gone-fishing. Kelly County default (the set''s gate, as the card sets'' Kelly rows); no POI or mission shares the name (checked: pois.yaml, missions.yaml, items, areas). No POI or mission named in the sources for this row is gated later than it. The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-landmark-scan-locations/
+            title: "PowerPyx: all landmark scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-landmarks
+            title: "gtaboss: GTA 6 WAiNK landmarks"
+            accessed: 2026-12-08
+      - id: waink-tallaloko-amphitheater
+        area: lummox-county
+        section: "Landmarks"
+        location: "Tallaloko Amphitheater: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Tallaloko Amphitheater, Lake Tallaloko: PowerPyx (number 30 on its landmark page; East Lumox County > Lake Tallaloko) and the VI Field Guide (Landmarks #30; Lummox County, Lake Tallaloko) print the same in-game name; the county label differs (East Lumox County against Lummox County). The VI Field Guide has no direction text for it. Gfinity (tier C): "Eastern Mount Kalaga National Park. Scan the center building with the bell in the ruins of an amphitheater.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Dawson Dam", "Head to the center building containing the bell within the amphitheater ruins in eastern Mount Kalaga National Park.". allthings.how (tier B to C): entries "Tallaloko Amphitheater Dawson Dam". gtaboss (tier C): "Tallaloko Amphitheater Near A-Roamer Wild Coffee, Mount Kalaga National Park, Lummox County". No street, business or landmark agrees: the VI Field Guide gives no direction text, so there is nothing for an independent guide to agree with. Owner ruling 2 (2026-12-08): the line takes the name and district only. Basis two-sources. Conflict (district): PowerPyx: East Lumox County (typo), Lake Tallaloko; VIFG: Lummox County, Lake Tallaloko; Gfinity: eastern Mount Kalaga National Park; finalboss: Dawson Dam (area column), eastern Mount Kalaga National Park (text); allthings.how: Dawson Dam; gtaboss: Mount Kalaga National Park, Lummox County (near A-Roamer Wild Coffee). The row follows: Lake Tallaloko, Lummox County (PowerPyx, VIFG); the four independent guides all put it in or by Mount Kalaga National Park / Dawson Dam. Area: Lake Tallaloko has no area of its own, so the row takes lummox-county, the finest existing area (street art ruling 4 rule); precedent: cards-swingers-16, cards-ratface-01 and cards-panic-11 (Lake Tallaloko, lummox-county); Lake Tallaloko is not an area. Gate: welcome-to-vice-city. Lummox County default (safe-bound: no chapter in the north before Chapter 3, as the card sets'' Lummox rows); no POI or mission shares the name (checked: pois.yaml, missions.yaml, items, areas). No POI or mission named in the sources for this row is gated later than it. The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-landmark-scan-locations/
+            title: "PowerPyx: all landmark scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-landmarks
+            title: "gtaboss: GTA 6 WAiNK landmarks"
+            accessed: 2026-12-08
+      - id: waink-hovercraft-crash
+        area: port-gellhorn
+        section: "Curiosities"
+        location: "Hovercraft Crash: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: 'Hovercraft Crash, Sandbars: PowerPyx (number 1 on its curiosities page; Kelly County > Sandbars) and the VI Field Guide (Curiosities #1; Kelly County, Sandbars) print the same in-game name; county and district are the same in both. The VI Field Guide has no direction text for it. Gfinity (tier C): "Northern part of the southern island in the Sandbars near the Gulf of Leonida. Scan the destroyed hovercraft.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Sandbars", "Snap a photo of the wrecked hovercraft along the northern side of the southern Sandbars island, adjacent to the Gulf of Leonida.". allthings.how (tier B to C): entries "Hovercraft Crash Crude Islands". gtaboss (tier C): "Hovercraft Crash Crude Islands, Kelly County". No street, business or landmark agrees: the VI Field Guide gives no direction text, so there is nothing for an independent guide to agree with. Owner ruling 2 (2026-12-08): the line takes the name and district only. Basis two-sources. Conflict (district): PowerPyx: Sandbars; VIFG: Sandbars; Gfinity: the Sandbars; finalboss: Sandbars; allthings.how: Crude Islands; gtaboss: Crude Islands, Kelly County. The row follows: Sandbars (PowerPyx, VIFG, Gfinity, finalboss). Area: Sandbars has no area of its own, so the row takes port-gellhorn, the finest existing area (street art ruling 4 rule); precedent: cards-antm-19 (the Sandbars'' northernmost island, filed under Port Gellhorn, port-gellhorn): the one row that names the Sandbars; they are not an area, and no row puts them on kelly-county. Gate: gone-fishing. Kelly County default (the set''s gate, as the card sets'' Kelly rows); no POI or mission shares the name (checked: pois.yaml, missions.yaml, items, areas). No POI or mission named in the sources for this row is gated later than it. The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/
+            title: "PowerPyx: all curiosities scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-curiosities
+            title: "gtaboss: GTA 6 WAiNK curiosities"
+            accessed: 2026-12-08
+      - id: waink-wreck-of-the-meerwunder
+        area: lummox-county
+        section: "Curiosities"
+        location: "Wreck of the Meerwunder: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Wreck of the Meerwunder, Featherstone Islands: PowerPyx (number 2 on its curiosities page; Lummox County > Featherstone Islands) and the VI Field Guide (Curiosities #2; Lummox County, Featherstone Islands) print the same in-game name; county and district are the same in both. The VI Field Guide has no direction text for it. Gfinity (tier C): "Central Featherstone Islands, scan the capsized cargo ship on the small islands.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Featherstone Islands", "Scan the capsized cargo ship resting on the small islands in the central Featherstone Islands.". allthings.how (tier B to C): entries "Wreck of the Meerwunder Featherstone Islands". gtaboss (tier C): "Wreck of the Meerwunder Featherstone Islands, Lummox County". No street, business or landmark agrees: the VI Field Guide gives no direction text, so there is nothing for an independent guide to agree with. Owner ruling 2 (2026-12-08): the line takes the name and district only. Basis two-sources. Area: Featherstone Islands has no area of its own, so the row takes lummox-county, the finest existing area (street art ruling 4 rule); precedent: cards-jack-of-hearts-23 (the southeast Featherstone island''s wrecked cargo ship, lummox-county); Featherstone Islands is not an area. Gate: welcome-to-vice-city. Lummox County default (safe-bound: no chapter in the north before Chapter 3, as the card sets'' Lummox rows); no POI or mission shares the name (checked: pois.yaml, missions.yaml, items, areas). No POI or mission named in the sources for this row is gated later than it. The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/
+            title: "PowerPyx: all curiosities scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-curiosities
+            title: "gtaboss: GTA 6 WAiNK curiosities"
+            accessed: 2026-12-08
+      - id: waink-anti-sugar-residence
+        area: ambrosia
+        section: "Curiosities"
+        location: "Anti Sugar Residence: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: 'Anti Sugar Residence, Ambrosia: PowerPyx (number 3 on its curiosities page; Kelly County > Ambrosia) and the VI Field Guide (Curiosities #3; Kelly County, Ambrosia) print the same in-game name; county and district are the same in both. The VI Field Guide has no direction text for it. Gfinity (tier C): "Outside the west part of Ambrosia, scan the lone house in the construction area.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Ambrosia", "Scan the lone house located inside the construction area just west of Ambrosia.". allthings.how (tier B to C): entries "Anti Sugar Residence Ambrosia". gtaboss (tier C): "Anti Sugar Residence Ambrosia, Kelly County". No street, business or landmark agrees: the VI Field Guide gives no direction text, so there is nothing for an independent guide to agree with. Owner ruling 2 (2026-12-08): the line takes the name and district only. Basis two-sources. Area: ambrosia is an area of its own for Ambrosia; precedent: Ambrosia is an area of its own; POIs old-goliath and spaceship-house (ambrosia). Gate: gone-fishing. Kelly County default (the set''s gate, as the card sets'' Kelly rows); no POI or mission shares the name (checked: pois.yaml, missions.yaml, items, areas). No POI or mission named in the sources for this row is gated later than it. The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/
+            title: "PowerPyx: all curiosities scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-curiosities
+            title: "gtaboss: GTA 6 WAiNK curiosities"
+            accessed: 2026-12-08
       - id: waink-derelict-spy-vessel
         area: leonida-keys
         section: "Curiosities"
@@ -10230,6 +10710,33 @@ sets:
           - url: https://www.gtaboss.gg/gta-6/collectibles/waink-landmarks
             title: "gtaboss: GTA 6 WAiNK landmarks"
             accessed: 2026-12-08
+      - id: waink-camp-moonflower
+        area: kelly-county
+        section: "Curiosities"
+        location: "Camp Moonflower: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: 'Camp Moonflower, Emerald River: PowerPyx (number 5 on its curiosities page; South Kelly County > Emerald River) and the VI Field Guide (Curiosities #5; Kelly County, Emerald River) print the same in-game name; the county label differs (South Kelly County against Kelly County). The VI Field Guide has no direction text for it. Gfinity (tier C): "Scan the sign to Camp Moonflower along Emerald Springs Dr between Emerald Springs and Buckskin Swamp.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Emerald Springs", "Center the Camp Moonflower sign along Emerald Springs Dr, positioned between Emerald Springs and Buckskin Swamp.". allthings.how (tier B to C): entries "Camp Moonflower Buckskin Swamp". gtaboss (tier C): "Camp Moonflower Emerald Springs Country Store, Emerald Springs, Kelly County". No street, business or landmark agrees: the VI Field Guide gives no direction text, so there is nothing for an independent guide to agree with. Owner ruling 2 (2026-12-08): the line takes the name and district only. Basis two-sources. Conflict (district): PowerPyx: Emerald River; VIFG: Emerald River; Gfinity: between Emerald Springs and Buckskin Swamp; finalboss: Emerald Springs (area column), between Emerald Springs and Buckskin Swamp (text); allthings.how: Buckskin Swamp; gtaboss: Emerald Springs, Kelly County. The row follows: Emerald River (PowerPyx, VIFG). Area: Emerald River has no area of its own, so the row takes kelly-county, the finest existing area (street art ruling 4 rule); precedent: meditation-06 and meditation-07 (Camp Moonflower''s waterfront on the Emerald River, kelly-county); cards-flamingos-12 (a hut over the Emerald River, emerald-springs) is the one row that differs; the Emerald River is not an area. Gate: gone-fishing. Kelly County default (the set''s gate, as the card sets'' Kelly rows); no POI or mission shares the name (checked: pois.yaml, missions.yaml, items, areas). No POI or mission named in the sources for this row is gated later than it. The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/
+            title: "PowerPyx: all curiosities scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-curiosities
+            title: "gtaboss: GTA 6 WAiNK curiosities"
+            accessed: 2026-12-08
       - id: waink-dead-sharks
         area: grassrivers
         section: "Curiosities"
@@ -10238,6 +10745,33 @@ sets:
         evidence:
           basis: best-guess
           note: 'Dead Sharks, Wetman Bay: PowerPyx (number 6 on its curiosities page; Mariana County > Wetman Bay) and the VI Field Guide (Curiosities #6; Mariana County, Wetman Bay) print the same in-game name; county and district are the same in both. VI Field Guide direction text: "On the large island west of Cottonmouth Lake. A group of stranded sharks is hard to miss." Gfinity (tier C): "Wetman Bay, scan the group of dead sharks on the coast of a long island.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Grassrivers", "Center your shot on the cluster of dead sharks lying along the coast of the long island in Wetman Bay.". allthings.how (tier B to C): table row(s) "Dead Sharks Pelican Valley". gtaboss (tier C): "Dead Sharks Fishing Shacks, Grassrivers, Mariana County"; "On the long sandy island southeast of the Fishing Shacks, where several dead sharks lie at the water''s edge. Scan them with the WAiNK app."; "One we scanned ourselves is a group of dead sharks lying at the water''s edge on a sandy island.". No street, business or landmark agrees: none of the roads, businesses or landmarks in the VI Field Guide''s text is named for this spot by gtaboss, allthings.how or Gfinity and finalboss, and a different business nearby is not agreement. Owner ruling 5 (2026-12-08): basis best-guess on the agreed position: an island (VIFG large, Gfinity long, gtaboss long and sandy). Conflict (district): PowerPyx: Wetman Bay; VIFG: Wetman Bay; Gfinity: Wetman Bay; finalboss: Grassrivers (area column), island in Wetman Bay; allthings.how: Pelican Valley; gtaboss: Grassrivers, near the Fishing Shacks. The row follows: Wetman Bay (PowerPyx, VIFG). Conflict (landmark the island lies by): VIFG: west of Cottonmouth Lake; gtaboss: southeast of the Fishing Shacks. The row follows: neither named. Area: Wetman Bay has no area of its own, so the row takes grassrivers, the finest existing area (street art ruling 4 rule); precedent: no Wetman Bay row exists; Cottonmouth Lake rows sit on grassrivers (cards-pounders-19); gtaboss, finalboss and allthings.how put the spot in Grassrivers or Pelican Valley. Gate: gone-fishing. Mariana County default; no POI or mission shares the name. Later-gated names in the sources for this row, never named in its line: Pelican Valley (words inside the poi Pelican Valley Observation Tower, number 3; this row''s gate gone-fishing is number 2). The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08) Line (2026-12-08): a group of sharks on a Wetman Bay island rests on the VI Field Guide and Gfinity/finalboss agreeing (rulings 2 and 5), so best-guess. Left out: ''stranded'' (VI Field Guide only), the island''s size (the VI Field Guide says large, Gfinity/finalboss long), the coast (Gfinity/finalboss and gtaboss only), ''west of Cottonmouth Lake'' (VI Field Guide only) and gtaboss''s Fishing Shacks.'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/
+            title: "PowerPyx: all curiosities scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-curiosities
+            title: "gtaboss: GTA 6 WAiNK curiosities"
+            accessed: 2026-12-08
+      - id: waink-fossilized-prints
+        area: lummox-county
+        section: "Curiosities"
+        location: "Fossilized Prints: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Fossilized Prints, Moreau: PowerPyx (number 7 on its curiosities page; Lummox County > Moreau) and the VI Field Guide (Curiosities #7; Lummox County, Moreau) print the same in-game name; county and district are the same in both. The VI Field Guide has no direction text for it. Gfinity (tier C): "Southwest Moreau, scan the fossilized footprints embedded in the stone in the valley under a bridge.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Macalister Gold Mine", "Frame the fossilized footprints embedded in the stone located in the valley beneath the bridge, southwest of Moreau.". allthings.how (tier B to C): entries "Fossilized Prints Moreau". gtaboss (tier C): "Fossilized Prints Taco Bomb, West Kalaga, Moreau, Lummox County". No street, business or landmark agrees: the VI Field Guide gives no direction text, so there is nothing for an independent guide to agree with. Owner ruling 2 (2026-12-08): the line takes the name and district only. Basis two-sources. Conflict (district): PowerPyx: Moreau; VIFG: Moreau; Gfinity: southwest Moreau; finalboss: Macalister Gold Mine (area column), southwest of Moreau (text); allthings.how: Moreau; gtaboss: West Kalaga, Moreau, Lummox County. The row follows: Moreau (PowerPyx, VIFG, Gfinity, allthings.how, gtaboss). Area: Moreau has no area of its own, so the row takes lummox-county, the finest existing area (street art ruling 4 rule); precedent: cards-corkers-04 and cards-nine1nine-11 (Moreau, lummox-county). Gate: welcome-to-vice-city. Lummox County default (safe-bound: no chapter in the north before Chapter 3, as the card sets'' Lummox rows); no POI or mission shares the name (checked: pois.yaml, missions.yaml, items, areas). No POI or mission named in the sources for this row is gated later than it. The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
         sources:
           - url: https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/
             title: "PowerPyx: all curiosities scan locations"
@@ -10286,6 +10820,87 @@ sets:
             accessed: 2026-12-08
           - url: https://www.dexerto.com/wikis/gta-6/waink-scan-and-landmark-locations/
             title: "Dexerto: all WAiNK scan and landmark locations"
+            accessed: 2026-12-08
+      - id: waink-fairy-lane
+        area: lummox-county
+        section: "Curiosities"
+        location: "Fairy Lane: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Fairy Lane, South West Lummox County: PowerPyx (number 9 on its curiosities page; Lummox County > South West Lummox County) and the VI Field Guide (Curiosities #9; Lummox County, Southwest Lummox County) print the same in-game name; the district label differs (South West Lummox County against Southwest Lummox County). The VI Field Guide has no direction text for it. Gfinity (tier C): "Southwest Lummox County, scan the red fairy house with the open doors midway between the two arches in the forest.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "South West Lummox County", "Center the camera on the red fairy house with open doors situated midway between the two forest arches in South West Lummox County.". allthings.how (tier B to C): entries "Fairy Lane Grayson". gtaboss (tier C): "Fairy Lane Grayson Station, South West Lummox County". No street, business or landmark agrees: the VI Field Guide gives no direction text, so there is nothing for an independent guide to agree with. Owner ruling 2 (2026-12-08): the line takes the name and district only. Basis two-sources. Conflict (district): PowerPyx: South West Lummox County; VIFG: Southwest Lummox County; Gfinity: Southwest Lummox County; finalboss: South West Lummox County; allthings.how: Grayson; gtaboss: South West Lummox County (nearest place Grayson Station). The row follows: Southwest Lummox County (PowerPyx, VIFG, Gfinity, finalboss, gtaboss). Area: South West Lummox County has no area of its own, so the row takes lummox-county, the finest existing area (street art ruling 4 rule); precedent: no row names Southwest Lummox County, so it takes its parent, lummox-county (cards-jack-of-hearts-23 and the other Lummox rows); Southwest Lummox County is not an area. Gate: welcome-to-vice-city. Lummox County default (safe-bound: no chapter in the north before Chapter 3, as the card sets'' Lummox rows); no POI or mission shares the name (checked: pois.yaml, missions.yaml, items, areas). No POI or mission named in the sources for this row is gated later than it. The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/
+            title: "PowerPyx: all curiosities scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-curiosities
+            title: "gtaboss: GTA 6 WAiNK curiosities"
+            accessed: 2026-12-08
+      - id: waink-imperial-spanish-ruins
+        area: lummox-county
+        section: "Curiosities"
+        location: "Imperial Spanish Ruins: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Imperial Spanish Ruins, Moreau: PowerPyx (number 11 on its curiosities page; Lummox County > Moreau) and the VI Field Guide (Curiosities #11; Lummox County, Moreau) print the same in-game name; county and district are the same in both. VI Field Guide direction text: "The Spanish ruins at Moreau." Gfinity (tier C): "Western Mount Kalaga National Park, scan the top of the tower from inside the bottom part of the tower in the ruins.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Kalaga National Park", "Photograph the top of the tower as viewed from inside the base of the ruins in western Kalaga National Park.". allthings.how (tier B to C): entries "Imperial Spanish Ruins Grayson". gtaboss (tier C): "Imperial Spanish Ruins South West Lummox County". No street, business or landmark agrees: none of the roads, businesses or landmarks in the VI Field Guide''s text is named for this spot by gtaboss, allthings.how or Gfinity and finalboss, and a different business nearby is not agreement. Not agreed: the ruins at Moreau (VIFG) against western Mount Kalaga National Park (Gfinity, finalboss): the district conflicts, so no place is agreed. Owner ruling 2 (2026-12-08): the line takes the name and district only. Basis two-sources. Conflict (district): PowerPyx: Moreau (its comments say the map picture for this spot was wrong and has been fixed, 2026-12-01; the page text still says Moreau); VIFG: Moreau; Gfinity: western Mount Kalaga National Park; finalboss: Kalaga National Park (area column), western Kalaga National Park (text); allthings.how: Grayson; gtaboss: South West Lummox County. The row follows: Moreau (PowerPyx, VIFG). Area: Moreau has no area of its own, so the row takes lummox-county, the finest existing area (street art ruling 4 rule); precedent: cards-corkers-04 and cards-nine1nine-11 (Moreau, lummox-county). Gate: welcome-to-vice-city. Lummox County default (safe-bound: no chapter in the north before Chapter 3, as the card sets'' Lummox rows); no POI or mission shares the name (checked: pois.yaml, missions.yaml, items, areas). No POI or mission named in the sources for this row is gated later than it. The scan is made from inside the base of the ruins (Gfinity, finalboss): open ruins, no break-in described. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/
+            title: "PowerPyx: all curiosities scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-curiosities
+            title: "gtaboss: GTA 6 WAiNK curiosities"
+            accessed: 2026-12-08
+      - id: waink-intriguing-substance
+        area: lummox-county
+        section: "Curiosities"
+        location: "Intriguing Substance: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Intriguing Substance, Lake Tallaloko: PowerPyx (number 12 on its curiosities page; East Lumox County > Lake Tallaloko) and the VI Field Guide (Curiosities #12; Lummox County, Lake Tallaloko) print the same in-game name; the county label differs (East Lumox County against Lummox County). The VI Field Guide has no direction text for it. Gfinity (tier C): "Southern East Lummox County, scan the green ooze seeping from the wall underneath the staircase to the sewer access.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "East Lummox County", "Capture the green ooze seeping from the wall directly beneath the staircase to the sewer access in southern East Lummox County.". allthings.how (tier B to C): entries "Intriguing Substance Lake Tallaloko". gtaboss (tier C): "Intriguing Substance Tallaloko River, East Lummox County". No street, business or landmark agrees: the VI Field Guide gives no direction text, so there is nothing for an independent guide to agree with. Owner ruling 2 (2026-12-08): the line takes the name and district only. Basis two-sources. Area: Lake Tallaloko has no area of its own, so the row takes lummox-county, the finest existing area (street art ruling 4 rule); precedent: cards-swingers-16, cards-ratface-01 and cards-panic-11 (Lake Tallaloko, lummox-county); Lake Tallaloko is not an area. Gate: welcome-to-vice-city. Lummox County default (safe-bound: no chapter in the north before Chapter 3, as the card sets'' Lummox rows); no POI or mission shares the name (checked: pois.yaml, missions.yaml, items, areas). No POI or mission named in the sources for this row is gated later than it. The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/
+            title: "PowerPyx: all curiosities scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-curiosities
+            title: "gtaboss: GTA 6 WAiNK curiosities"
             accessed: 2026-12-08
       - id: waink-halloween-house
         area: capri
@@ -10341,6 +10956,33 @@ sets:
           - url: https://www.gtaboss.gg/gta-6/collectibles/waink-curiosities
             title: "gtaboss: GTA 6 WAiNK curiosities"
             accessed: 2026-12-08
+      - id: waink-dino-golf
+        area: kelly-county
+        section: "Curiosities"
+        location: "Dino Golf: placeholder."
+        visible_after_mission: ambulance-chaser
+        evidence:
+          basis: two-sources
+          note: 'Dino Golf, Frogswater: PowerPyx (number 15 on its curiosities page; Kelly County > Frogswater) and the VI Field Guide (Curiosities #15; Kelly County, Frogswater) print the same in-game name; county and district are the same in both. The VI Field Guide has no direction text for it. Gfinity (tier C): "Southern Frogswater, scan the sign for the abandoned Dino Adventure Golf location.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Frogswater", "Aim at the entrance sign for the abandoned Dino Adventure Golf course, found in southern Frogswater.". allthings.how (tier B to C): entries "Dino Golf Frogswater". gtaboss (tier C): "Dino Golf Ambrosia Airfield, Frogswater, Kelly County". No street, business or landmark agrees: the VI Field Guide gives no direction text, so there is nothing for an independent guide to agree with. Owner ruling 2 (2026-12-08): the line takes the name and district only. Basis two-sources. Area: Frogswater has no area of its own, so the row takes kelly-county, the finest existing area (street art ruling 4 rule); precedent: cards-flamingos-19, cards-corkers-22 and cards-right-wing-25 (Frogswater, kelly-county); POI dino-golf-challenge (Frogswater, kelly-county); Frogswater is not an area. Gate: ambulance-chaser. Later-gated lead name, flagged: the in-game name ''Dino Golf'' is the first two words of the POI dino-golf-challenge (''Dino Golf Challenge'', Frogswater mini golf, ambulance-chaser, 24), and the spot is the entrance sign of the abandoned adventure golf course in Frogswater (Gfinity, finalboss), which is where that POI''s course is. Row gate by the Kelly County default would be gone-fishing (2); the row takes ambulance-chaser (24), the POI''s gate, as the safe bound (ADR 0008). The lead may overrule: no source says outright that the sign belongs to the POI''s course. No POI or mission named in the sources for this row is gated later than it. The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/
+            title: "PowerPyx: all curiosities scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-curiosities
+            title: "gtaboss: GTA 6 WAiNK curiosities"
+            accessed: 2026-12-08
       - id: waink-noflusher-homestead
         area: grassrivers
         section: "Curiosities"
@@ -10349,6 +10991,87 @@ sets:
         evidence:
           basis: best-guess
           note: 'Noflusher Homestead, Wetman Bay: PowerPyx (number 16 on its curiosities page; Mariana County > Wetman Bay) and the VI Field Guide (Curiosities #16; Mariana County, Wetman Bay) print the same in-game name; county and district are the same in both. VI Field Guide direction text: "On the oddly shaped island west of Pelican Valley. Look for the body on a toilet, then scan the plain building beside it." Gfinity (tier C): "Wetman Bay, scan the main building of the homestead on a Y-shaped island.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Grassrivers", "Scan the main building of the homestead located on a Y-shaped island in Wetman Bay.". allthings.how (tier B to C): table row(s) "NoFlusher Homestead Watson Bay". gtaboss (tier C): "NoFlusher Homestead Watson Bay, Mariana County". No street, business or landmark agrees: none of the roads, businesses or landmarks in the VI Field Guide''s text is named for this spot by gtaboss, allthings.how or Gfinity and finalboss, and a different business nearby is not agreement. Owner ruling 5 (2026-12-08): basis best-guess on the agreed position: an irregularly shaped island (VIFG oddly shaped, Gfinity and finalboss Y-shaped); one main building (VIFG plain building, Gfinity and finalboss main building). Conflict (district): PowerPyx: Wetman Bay; VIFG: Wetman Bay; Gfinity: Wetman Bay; finalboss: Grassrivers (area column), Wetman Bay; allthings.how: Watson Bay; gtaboss: Watson Bay. The row follows: Wetman Bay (PowerPyx, VIFG). Conflict (spelling of the name): PowerPyx: Noflusher Homestead; VIFG: Noflusher Homestead; Gfinity: NoFlusher Homestead; gtaboss: NoFlusher Homestead; allthings.how: NoFlusher Homestead; finalboss: No Flusher Homestead; GameWith: No Flushers: Homestead (Japanese). The row follows: Noflusher Homestead (PowerPyx, VIFG). Area: Wetman Bay has no area of its own, so the row takes grassrivers, the finest existing area (street art ruling 4 rule); precedent: no Wetman Bay row exists; Cottonmouth Lake rows sit on grassrivers (cards-pounders-19); finalboss puts it in Grassrivers, and Watson Bay (gtaboss, allthings.how) is a district of grassrivers. Gate: gone-fishing. Mariana County default; no POI or mission shares the name. Later-gated names in the sources for this row, never named in its line: Pelican Valley (words inside the poi Pelican Valley Observation Tower, number 3; this row''s gate gone-fishing is number 2). The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08) Line (2026-12-08): A building on a Wetman Bay island rests on the VI Field Guide (''plain building'', ''oddly shaped island'') and Gfinity/finalboss (''main building'', ''Y-shaped island'') agreeing (ruling 5), so best-guess. Left out: the island''s shape (the guides use different words, ''oddly shaped'' and ''Y-shaped'', and neither is shared), ''plain'' (VI Field Guide only) and ''main'' (Gfinity/finalboss only), ''west of Pelican Valley'' (VI Field Guide only, and Pelican Valley sits inside a Gear Up POI name), the body on a toilet (VI Field Guide only), and Grassrivers, the row''s own area, dropped for copy (with it the overlap with Gfinity''s sentence reaches 0.60).'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/
+            title: "PowerPyx: all curiosities scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-curiosities
+            title: "gtaboss: GTA 6 WAiNK curiosities"
+            accessed: 2026-12-08
+      - id: waink-deserted-home
+        area: kelly-county
+        section: "Curiosities"
+        location: "Deserted Home: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: 'Deserted Home, Emerald River: PowerPyx (number 17 on its curiosities page; South Kelly County > Emerald River) and the VI Field Guide (Curiosities #17; Kelly County, Emerald River) print the same in-game name; the county label differs (South Kelly County against Kelly County). The VI Field Guide has no direction text for it. Gfinity (tier C): "Southwestern Emerald Springs, scan the leaf-covered abandoned house near the swamp.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Emerald Springs", "Frame the leaf-covered abandoned house near the swamp in southwestern Emerald Springs.". allthings.how (tier B to C): entries "Deserted Home Emerald Springs". gtaboss (tier C): "Deserted Home Emerald Springs Country Store, Emerald Springs, Kelly County". No street, business or landmark agrees: the VI Field Guide gives no direction text, so there is nothing for an independent guide to agree with. Owner ruling 2 (2026-12-08): the line takes the name and district only. Basis two-sources. Conflict (district): PowerPyx: Emerald River; VIFG: Emerald River; Gfinity: southwestern Emerald Springs; finalboss: Emerald Springs; allthings.how: Emerald Springs; gtaboss: Emerald Springs, Kelly County. The row follows: Emerald River (PowerPyx, VIFG). Area: Emerald River has no area of its own, so the row takes kelly-county, the finest existing area (street art ruling 4 rule); precedent: meditation-06 and meditation-07 (the Emerald River, kelly-county); cards-flamingos-12 (a hut over the Emerald River, emerald-springs) is the one row that differs; the Emerald River is not an area. Gate: gone-fishing. Kelly County default (the set''s gate, as the card sets'' Kelly rows); no POI or mission shares the name (checked: pois.yaml, missions.yaml, items, areas). No POI or mission named in the sources for this row is gated later than it. The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/
+            title: "PowerPyx: all curiosities scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-curiosities
+            title: "gtaboss: GTA 6 WAiNK curiosities"
+            accessed: 2026-12-08
+      - id: waink-lovers-lookout
+        area: mount-kalaga
+        section: "Curiosities"
+        location: "Lovers Lookout: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Lovers Lookout, Mount Kalaga National Park: PowerPyx (number 18 on its curiosities page; Lummox County > Mount Kalaga National Park) and the VI Field Guide (Curiosities #18; Lummox County, Mount Kalaga National Park) print the same in-game name; county and district are the same in both. The VI Field Guide has no direction text for it. Gfinity (tier C): "Southwestern Mount Kalaga National Park, scan the wooden arch at the edge of the cliff in the forest.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Kalaga National Park", "Aim your camera at the wooden arch positioned at the cliff edge within the forest in southwestern Kalaga National Park.". allthings.how (tier B to C): entries "Lovers Lookout Manifest Canyon". gtaboss (tier C): "Lovers Lookout South West Lummox County". No street, business or landmark agrees: the VI Field Guide gives no direction text, so there is nothing for an independent guide to agree with. Owner ruling 2 (2026-12-08): the line takes the name and district only. Basis two-sources. Conflict (district): PowerPyx: Mount Kalaga National Park; VIFG: Mount Kalaga National Park; Gfinity: southwestern Mount Kalaga National Park; finalboss: Kalaga National Park (area column), southwestern Kalaga National Park (text); allthings.how: Manifest Canyon; gtaboss: South West Lummox County. The row follows: Mount Kalaga National Park (PowerPyx, VIFG, Gfinity, finalboss). Area: Mount Kalaga National Park has no area of its own, so the row takes mount-kalaga, the finest existing area (street art ruling 4 rule); precedent: POI lovers-lookout (mount-kalaga); Mount Kalaga National Park is an area of its own. Gate: welcome-to-vice-city. At-POI rule: the POI lovers-lookout is gated welcome-to-vice-city (34), the same as the Lummox County default (safe-bound: no chapter in the north before Chapter 3, as the card sets'' Lummox rows); the in-game name is the POI''s name and may be used at that gate. No POI or mission named in the sources for this row is gated later than it. The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/
+            title: "PowerPyx: all curiosities scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-curiosities
+            title: "gtaboss: GTA 6 WAiNK curiosities"
+            accessed: 2026-12-08
+      - id: waink-pet-cemetery
+        area: grayson
+        section: "Curiosities"
+        location: "Pet Cemetery: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Pet Cemetery, Grayson: PowerPyx (number 19 on its curiosities page; Lummox County > Grayson) and the VI Field Guide (Curiosities #19; Lummox County, Grayson) print the same in-game name; county and district are the same in both. The VI Field Guide has no direction text for it. Gfinity (tier C): "Southern Grayson, scan the gravestones in the small cemetery near SR-73.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Grayson", "Photograph the gravestones inside the small pet cemetery located near SR-73 in southern Grayson.". allthings.how (tier B to C): entries "Pet Cemetery Grayson". gtaboss (tier C): "Pet Cemetery Pay ''n'' Spray, Grayson, Lummox County". No street, business or landmark agrees: the VI Field Guide gives no direction text, so there is nothing for an independent guide to agree with. Owner ruling 2 (2026-12-08): the line takes the name and district only. Basis two-sources. Area: grayson is an area of its own for Grayson; precedent: Grayson is an area of its own; POIs ledford-motorcycle-workshop and pay-n-spray-grayson (grayson). Gate: welcome-to-vice-city. Lummox County default (safe-bound: no chapter in the north before Chapter 3, as the card sets'' Lummox rows); no POI or mission shares the name (checked: pois.yaml, missions.yaml, items, areas). gtaboss''s nearest business, Pay ''n'' Spray, has a POI at the same gate (pay-n-spray-grayson, welcome-to-vice-city, 34). No POI or mission named in the sources for this row is gated later than it. The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
         sources:
           - url: https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/
             title: "PowerPyx: all curiosities scan locations"
@@ -10506,6 +11229,87 @@ sets:
           - url: https://www.gtaboss.gg/gta-6/collectibles/waink-curiosities
             title: "gtaboss: GTA 6 WAiNK curiosities"
             accessed: 2026-12-08
+      - id: waink-c0-b8-engine
+        area: lummox-county
+        section: "Curiosities"
+        location: "C0-B8 Engine: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'C0-B8 Engine, Mac Alister Gold Mine: PowerPyx (number 26 on its curiosities page; Lummox County > Mac Alister Gold Mine) and the VI Field Guide (Curiosities #26; Lummox County, Mac Alister Gold Mine) print the same in-game name; county and district are the same in both. The VI Field Guide has no direction text for it. Gfinity (tier C): "Western mountains of Moreau near the MacAlister Gold Mine. Scan the buried engine of the C0-B8 rocket.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Macalister Gold Mine", "Frame the buried C0-B8 rocket engine located in the western mountains of Moreau near Macalister Gold Mine.". allthings.how (tier B to C): entries "C0-B8 Engine MacAlister Gold Mine"; "Two of the C0-B8 pieces sit in the Featherstone Islands, while the C0-B8 Engine is up at the MacAlister Gold Mine.". gtaboss (tier C): "C0-B8 Engine MacAlister Gold Mine, Moreau, Lummox County". No street, business or landmark agrees: the VI Field Guide gives no direction text, so there is nothing for an independent guide to agree with. Owner ruling 2 (2026-12-08): the line takes the name and district only. Basis two-sources. Conflict (name spelling): PowerPyx: Mac Alister Gold Mine; VIFG: Mac Alister Gold Mine; Gfinity: MacAlister Gold Mine; finalboss: Macalister Gold Mine; allthings.how: MacAlister Gold Mine; gtaboss: MacAlister Gold Mine, Moreau. The row follows: the place, not its spelling: Moreau''s gold mine (cards-antm-15 and others write MacAlister Gold Mine). Area: Mac Alister Gold Mine has no area of its own, so the row takes lummox-county, the finest existing area (street art ruling 4 rule); precedent: cards-antm-15, cards-antm-23 and cards-nine1nine-09 (MacAlister Gold Mine in Moreau, lummox-county); the mine is not an area. Gate: welcome-to-vice-city. Lummox County default (safe-bound: no chapter in the north before Chapter 3, as the card sets'' Lummox rows); no POI or mission shares the name (checked: pois.yaml, missions.yaml, items, areas). No POI or mission named in the sources for this row is gated later than it. The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/
+            title: "PowerPyx: all curiosities scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-curiosities
+            title: "gtaboss: GTA 6 WAiNK curiosities"
+            accessed: 2026-12-08
+      - id: waink-c0-b8-debris
+        area: lummox-county
+        section: "Curiosities"
+        location: "C0-B8 Debris: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'C0-B8 Debris, Featherstone Islands: PowerPyx (number 27 on its curiosities page; Lummox County > Featherstone Islands) and the VI Field Guide (Curiosities #27; Lummox County, Featherstone Islands) print the same in-game name; county and district are the same in both. The VI Field Guide has no direction text for it. Gfinity (tier C): "Middle of a small island in the Featherstone Islands. Scan the buried debris of the C0-B8 rocket.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Featherstone Islands", "Frame the buried CO-B8 rocket debris located in the middle of a small island in Featherstone Islands.". allthings.how (tier B to C): entries "C0-B8 Debris Featherstone Islands". gtaboss (tier C): "C0-B8 Debris Featherstone Islands, Lummox County". No street, business or landmark agrees: the VI Field Guide gives no direction text, so there is nothing for an independent guide to agree with. Owner ruling 2 (2026-12-08): the line takes the name and district only. Basis two-sources. Conflict (name spelling): PowerPyx: C0-B8 Debris (zero); finalboss: CO-B8 rocket debris (letter O) in its text. The row follows: C0-B8 (zero), as PowerPyx and VIFG print it. Area: Featherstone Islands has no area of its own, so the row takes lummox-county, the finest existing area (street art ruling 4 rule); precedent: cards-jack-of-hearts-23 (a Featherstone island, lummox-county); Featherstone Islands is not an area. Gate: welcome-to-vice-city. Lummox County default (safe-bound: no chapter in the north before Chapter 3, as the card sets'' Lummox rows); no POI or mission shares the name (checked: pois.yaml, missions.yaml, items, areas). No POI or mission named in the sources for this row is gated later than it. The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/
+            title: "PowerPyx: all curiosities scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-curiosities
+            title: "gtaboss: GTA 6 WAiNK curiosities"
+            accessed: 2026-12-08
+      - id: waink-c0-b8-fairing
+        area: lummox-county
+        section: "Curiosities"
+        location: "C0-B8 Fairing: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'C0-B8 Fairing, Featherstone Islands: PowerPyx (number 28 on its curiosities page; Lummox County > Featherstone Islands) and the VI Field Guide (Curiosities #28; Lummox County, Featherstone Islands) print the same in-game name; county and district are the same in both. The VI Field Guide has no direction text for it. Gfinity (tier C): "Western coast of the eastern large island in the Featherstone Islands. Scan the buried fairing of the C0-B8 rocket.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Featherstone Islands", "Photograph the C0-B8 rocket fairing stuck in the ground along the west coast of the large eastern Featherstone island.". allthings.how (tier B to C): entries "C0-B8 Fairing Featherstone Islands". gtaboss (tier C): "C0-B8 Fairing Featherstone Islands, Lummox County". No street, business or landmark agrees: the VI Field Guide gives no direction text, so there is nothing for an independent guide to agree with. Owner ruling 2 (2026-12-08): the line takes the name and district only. Basis two-sources. Area: Featherstone Islands has no area of its own, so the row takes lummox-county, the finest existing area (street art ruling 4 rule); precedent: cards-jack-of-hearts-23 (a Featherstone island, lummox-county); Featherstone Islands is not an area. Gate: welcome-to-vice-city. Lummox County default (safe-bound: no chapter in the north before Chapter 3, as the card sets'' Lummox rows); no POI or mission shares the name (checked: pois.yaml, missions.yaml, items, areas). No POI or mission named in the sources for this row is gated later than it. The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/
+            title: "PowerPyx: all curiosities scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-curiosities
+            title: "gtaboss: GTA 6 WAiNK curiosities"
+            accessed: 2026-12-08
       - id: waink-fingerpost
         area: leonida-keys
         section: "Curiosities"
@@ -10514,6 +11318,33 @@ sets:
         evidence:
           basis: best-guess
           note: 'Fingerpost, Permit Keys: PowerPyx (number 30 on its curiosities page; Mariana County > Permit Keys) and the VI Field Guide (Curiosities #30; Mariana County, Permit Keys) print the same in-game name; county and district are the same in both. VI Field Guide direction text: "On the largest island, in its sandy northern part, just east of Barrage Gun Supply. The post stands in a clump of trees and bushes." Gfinity (tier C): "Middle of the large central island in the Permit Keys. Scan the signpost.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Permit Keys", "Position the fingerpost sign in the center of the frame on the large central island of Permit Keys.". allthings.how (tier B to C): table row(s) "Fingerpost Permit Keys". gtaboss (tier C): "Fingerpost Near Goose Key Marina, Permit Keys, Mariana County". No street, business or landmark agrees: none of the roads, businesses or landmarks in the VI Field Guide''s text is named for this spot by gtaboss, allthings.how or Gfinity and finalboss, and a different business nearby is not agreement. Owner ruling 5 (2026-12-08): basis best-guess on the agreed position: the large central island of the Permit Keys (VIFG largest island, Gfinity and finalboss large central island). Conflict (where on the island): VIFG: sandy northern part, just east of Barrage Gun Supply; Gfinity: middle of the island; finalboss: center of the frame on the large central island. The row follows: neither stated. Conflict (nearest place): VIFG: Barrage Gun Supply; gtaboss: Goose Key Marina. The row follows: neither named. Area: Permit Keys has no area of its own, so the row takes leonida-keys, the finest existing area (street art ruling 4 rule); precedent: cards-jack-of-hearts-32 and cards-nine1nine-20 (Permit Keys, leonida-keys). Gate: gone-fishing. Mariana County default. A later-gated POI sits near it in VIFG''s text (barrage-gun-supply, gear-up): a spot near a later-gated POI keeps its own gate, and the line does not name the POI. Later-gated names in the sources for this row, never named in its line: Barrage Gun Supply (names the poi Barrage Gun Supply, number 3; this row''s gate gone-fishing is number 2). The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08) Line (2026-12-08): a large Permit Keys island rests on the VI Field Guide (the largest island) and Gfinity/finalboss (the large central island) agreeing (ruling 5), so best-guess. Left out: ''largest'' (VI Field Guide only) and ''central'' (Gfinity/finalboss only); its sandy northern part, the clump of trees and bushes and ''east of Barrage Gun Supply'' (VI Field Guide only; Barrage Gun Supply is gated later); Gfinity/finalboss''s middle of the island and gtaboss''s Goose Key Marina.'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/
+            title: "PowerPyx: all curiosities scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-curiosities
+            title: "gtaboss: GTA 6 WAiNK curiosities"
+            accessed: 2026-12-08
+      - id: waink-spaceship-house
+        area: ambrosia
+        section: "Curiosities"
+        location: "Spaceship House: placeholder."
+        visible_after_mission: ambulance-chaser
+        evidence:
+          basis: two-sources
+          note: 'Spaceship House, Ambrosia: PowerPyx (number 31 on its curiosities page; Kelly County > Ambrosia) and the VI Field Guide (Curiosities #31; Kelly County, Ambrosia) print the same in-game name; county and district are the same in both. The VI Field Guide has no direction text for it. Gfinity (tier C): "Western Ambrosia on the corner of Maple Ln and Cedar St. Scan the lander on top of the house.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Ambrosia", "Scan the lunar lander sitting on top of the house at the intersection of Maple Ln and Cedar St, in western Ambrosia.". allthings.how (tier B to C): entries "Spaceship House Ambrosia". gtaboss (tier C): "Spaceship House Ambrosia Liquors, Ambrosia, Kelly County". No street, business or landmark agrees: the VI Field Guide gives no direction text, so there is nothing for an independent guide to agree with. Owner ruling 2 (2026-12-08): the line takes the name and district only. Basis two-sources. Area: ambrosia is an area of its own for Ambrosia; precedent: Ambrosia is an area of its own; POI spaceship-house (ambrosia). Gate: ambulance-chaser. At-POI rule and later-gated lead name: the POI spaceship-house is gated ambulance-chaser (24), later than the Kelly County default (the set''s gate, as the card sets'' Kelly rows) gone-fishing (2), and the in-game name is the POI''s name, so the row takes ambulance-chaser; the line may name it. No POI or mission named in the sources for this row is gated later than it. The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
         sources:
           - url: https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/
             title: "PowerPyx: all curiosities scan locations"
@@ -10587,6 +11418,33 @@ sets:
           - url: https://www.gtaboss.gg/gta-6/collectibles/waink-curiosities
             title: "gtaboss: GTA 6 WAiNK curiosities"
             accessed: 2026-12-08
+      - id: waink-selkie-hole
+        area: emerald-springs
+        section: "Curiosities"
+        location: "Selkie Hole: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: 'Selkie Hole, Emerald Springs: PowerPyx (number 34 on its curiosities page; South Kelly County > Emerald Springs) and the VI Field Guide (Curiosities #34; Kelly County, Emerald Springs) print the same in-game name; the county label differs (South Kelly County against Kelly County). The VI Field Guide has no direction text for it. Gfinity (tier C): "Western Emerald Springs, scan the light beam while on the dock inside Selkie Hole.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Emerald Springs", "Photograph the light beam as viewed from the dock inside Selkie Hole, in western Emerald Springs.". allthings.how (tier B to C): entries "Selkie Hole Emerald Springs". gtaboss (tier C): "Selkie Hole Chihuahua Hotdogs, Emerald Springs, Kelly County". No street, business or landmark agrees: the VI Field Guide gives no direction text, so there is nothing for an independent guide to agree with. Owner ruling 2 (2026-12-08): the line takes the name and district only. Basis two-sources. Area: emerald-springs is an area of its own for Emerald Springs; precedent: Emerald Springs is an area of its own; cards-flamingos-12 (Emerald Springs, emerald-springs). Gate: gone-fishing. Kelly County default (the set''s gate, as the card sets'' Kelly rows); no POI or mission shares the name (checked: pois.yaml, missions.yaml, items, areas). No POI or mission named in the sources for this row is gated later than it. The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/
+            title: "PowerPyx: all curiosities scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-curiosities
+            title: "gtaboss: GTA 6 WAiNK curiosities"
+            accessed: 2026-12-08
       - id: waink-plunge-masters-deep-sea-chalet
         area: key-lento
         section: "Curiosities"
@@ -10622,6 +11480,33 @@ sets:
         evidence:
           basis: best-guess
           note: 'Grassrivers Visitor Center Statue, Shoeless Keys: PowerPyx (number 4 on its sculptures page; Mariana County > Shoeless Keys) and the VI Field Guide (Sculptures #4; Mariana County, Shoeless Keys) print the same in-game name; county and district are the same in both. VI Field Guide direction text: "Right next to the Grassrivers Cafe & Deli on Old Fort Rd, on its west side." Gfinity (tier C): "Shoeless Keys. Scan the animal statue between the two halves of Old Fort Rd across from the Grassrivers Visitor Center.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Shoeless Keys", "Find the animal statue set between the two lanes of Old Fort Rd, directly opposite the Grassrivers Visitor Center in Shoeless Keys.". allthings.how (tier B to C): table row(s) "Grassrivers Visitor Center Statue Shoeless Keys"; "Grassrivers Visitor Center Statue Roundabout in front of the Grassrivers Visitor Center, Old Fort Rd On foot"; "This statue stands in the middle of the planted roundabout in front of the Grassrivers National Park Visitor Center, next to the park entrance sign and a flag. The pause map street label there is “Old Fort Rd”."; "Near the Grassrivers visitor center, the Grassrivers Visitor Center Statue stands in the roundabout in front of the building. It’s a bronze alligator with a rooster on its back, on a rock planter next to a flag pole, benches and lamp posts.". gtaboss (tier C): "Grassrivers Visitor Center Statue Grassrivers Cafe & Deli, Shoeless Keys, Mariana County". Street detail agreed: Old Fort Rd, a road (VIFG, Gfinity/finalboss, allthings.how); Grassrivers Cafe & Deli, a business (VIFG, gtaboss). Same name for the same spot in each (matched text: Gfinity "between the two halves of Old Fort Rd across from the Grassrivers Visitor Center"; finalboss "set between the two lanes of Old Fort Rd, directly opposite the Grassrivers Visitor Center"; allthings.how "The pause map street label there is ''Old Fort Rd''"; gtaboss "Grassrivers Cafe & Deli, Shoeless Keys"). Basis best-guess, as the underwater landmark ruling (ADR 0023 amendment) and owner ruling 2 (2026-12-08): the name and district rest on PowerPyx and the VI Field Guide, the street or landmark detail on the VI Field Guide agreeing with an independent guide. The Grassrivers Visitor Center is a landmark Gfinity/finalboss (across the road) and allthings.how (in front of the statue) give; the VI Field Guide doesn''t name it, so it is not agreed under ruling 2 and stays out. Conflict (position): VIFG: right next to the Grassrivers Cafe & Deli, on its west side; Gfinity: between the two halves of Old Fort Rd, across from the visitor center; finalboss: between the two lanes of Old Fort Rd, opposite the visitor center; allthings.how: in the middle of the planted roundabout in front of the visitor center. The row follows: Old Fort Rd and the cafe, no side stated. Area: Shoeless Keys has no area of its own, so the row takes leonida-keys, the finest existing area (street art ruling 4 rule); precedent: cards-swingers-05 and cards-ed-comics-09 (Shoeless Keys, the Grassrivers Visitor Center, leonida-keys). Gate: gone-fishing. Mariana County default; no POI or mission shares the name (checked: no Grassrivers Cafe & Deli or Old Fort Rd POI). No POI or mission named in the sources for this row is gated later than it. The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08) Line (2026-12-08): Old Fort Rd (VI Field Guide, Gfinity/finalboss, allthings.how) and Grassrivers Cafe & Deli (VI Field Guide, gtaboss) are agreed (ruling 2). Left out: the cafe''s west side (VI Field Guide only); the statue between the road''s two halves opposite the visitor center (Gfinity/finalboss) and the roundabout (allthings.how), which don''t agree with it; and Shoeless Keys, a forced copy drop (with it the overlap with finalboss''s sentence reaches 0.62).'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/
+            title: "PowerPyx: all sculptures scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-sculptures
+            title: "gtaboss: GTA 6 WAiNK sculptures"
+            accessed: 2026-12-08
+      - id: waink-junkyard-t-rex
+        area: mount-kalaga
+        section: "Sculptures"
+        location: "Junkyard T-Rex: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: 'Junkyard T-Rex, Tallaloko: PowerPyx (number 5 on its sculptures page; Lummox County > Tallaloko) and the VI Field Guide (Sculptures #5; Lummox County, Mount Kalaga National Park) print the same in-game name; the district label differs (Tallaloko against Mount Kalaga National Park). VI Field Guide direction text: "Off Sassafrass Rd north of the Kalaga Reservoir, east of Bret’s hunting cabin." Gfinity (tier C): "Northeastern Mount Kalaga National Park. Scan the dinosaur made out of hubcaps in the center of a side road off of Sassafrass Rd.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Kalaga National Park", "Navigate to the side road off Sassafrass Rd in northeastern Kalaga National Park to find the dinosaur built from hubcaps. Center the hubcap T-Rex in your camera lens to take the scan.". allthings.how (tier B to C): entries "Junkyard T-Rex Dawson Dam"; "A dinosaur built from hubcaps and scrap metal stands over a wrecked yellow car in an open farm junkyard, in front of a grey-green barn with a tractor."; "The yard is north of the rail bridge in the Sassafrass Rd area of Kalaga National Park, at a small triangle-shaped junction east of a brick farmhouse whose walls and trees are covered in hubcaps."; "Bret’s Killtelligence Provisions is just south-west of it on the map."; "Walk into the yard by the fence, where the nearby-scan notice appears, and scan from about 10 m away."; "The card reads “JUNKYARD T-REX” and the counter reads “WAiNK Sculptures 20 / 23”."; "The sculpture isn’t lit at night, so it’s easier to spot in daylight."; "Junkyard T-Rex Farm junkyard, Kalaga National Park Yard by the fence". gtaboss (tier C): "Junkyard T-Rex Dawson Dam, Mount Kalaga National Park, Lummox County". Street detail agreed: Sassafrass Rd, a road (VIFG, Gfinity, finalboss, allthings.how). Same name for the same spot in each (matched text: Gfinity "a side road off of Sassafrass Rd"; finalboss "the side road off Sassafrass Rd"; allthings.how "the Sassafrass Rd area of Kalaga National Park"). Not agreed: north of the Kalaga Reservoir (VIFG only); east of Bret''s hunting cabin (VIFG) against east of a brick farmhouse covered in hubcaps, with Bret''s Killtelligence Provisions just south-west (allthings.how): different named places, so not counted; north of the rail bridge; the farm junkyard, yard by the fence (allthings.how only); northeastern Mount Kalaga National Park (Gfinity, finalboss) and Dawson Dam (gtaboss, allthings.how table). Basis best-guess, as the underwater landmark ruling (ADR 0023 amendment) and owner ruling 2 (2026-12-08): the name and district rest on PowerPyx and the VI Field Guide, the street or landmark detail on the VI Field Guide agreeing with an independent guide. Conflict (district): PowerPyx: Tallaloko; VIFG: Mount Kalaga National Park; Gfinity: northeastern Mount Kalaga National Park; finalboss: Kalaga National Park; allthings.how: Dawson Dam (table); Kalaga National Park (paragraph and map table); gtaboss: Dawson Dam, Mount Kalaga National Park, Lummox County. The row follows: Mount Kalaga National Park (VIFG, Gfinity, finalboss, allthings.how, gtaboss); PowerPyx''s Tallaloko is overruled by five sources. Area: Tallaloko has no area of its own, so the row takes mount-kalaga, the finest existing area (street art ruling 4 rule); precedent: Mount Kalaga National Park is an area of its own; POIs kalaga-lookout and lovers-lookout (mount-kalaga). Four independent guides and VIFG put it in the park; only PowerPyx says Tallaloko, which is not an area (its fallback would be lummox-county, cards-swingers-16). Gate: welcome-to-vice-city. Lummox County default (safe-bound: no chapter in the north before Chapter 3, as the card sets'' Lummox rows); no POI or mission shares the name (checked: pois.yaml, missions.yaml, items, areas). VIFG names Bret''s hunting cabin and allthings.how names Bret''s Killtelligence Provisions: ''Bret''s'' starts the optional mission Bret''s Target Decks (afternoon-delight, 32), which is earlier than this row''s gate (34), so it is not a leak; the two are different places, so neither is agreed. No POI or mission named in the sources for this row is gated later than it. The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
         sources:
           - url: https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/
             title: "PowerPyx: all sculptures scan locations"
@@ -10695,6 +11580,141 @@ sets:
           - url: https://www.gtaboss.gg/gta-6/collectibles/waink-sculptures
             title: "gtaboss: GTA 6 WAiNK sculptures"
             accessed: 2026-12-08
+      - id: waink-chariot-to-valhalla
+        area: lummox-county
+        section: "Sculptures"
+        location: "Chariot to Valhalla: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Chariot to Valhalla, South West Lummox County: PowerPyx (number 8 on its sculptures page; Lummox County > South West Lummox County) names it; the VI Field Guide does not map it. PowerPyx and GameWith (both tier A) name it, with allthings.how (tier B to C), Gfinity, finalboss.io and gtaboss (tier C) naming it too; the VI Field Guide does not map it. Name and district rest on PowerPyx plus GameWith (name only, no district), the bar of the ADR 0008 note of 2026-12-03. Gfinity (tier C): "Southwest Lummox County. Scan the memorial sculpture on the side of Rockledge Rd.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "South West Lummox County", "Find the memorial sculpture situated along Rockledge Rd in South West Lummox County. Frame the sculpture in your camera viewfinder to register the scan.". allthings.how (tier B to C): entries "Chariot to Valhalla Grayson"; "A motorcycle-chariot pulled by metal horses sits on a gravel pull-off at a lookout on Rockledge Rd in Grayson, above the lake."; "It’s at the green “South 73 / 45 Grayson TURN AHEAD” sign."; "On the map, look for the Rockledge Rd bend a short way east of the Declasse Vamos job icon for Moses."; "Stand on the pull-off by the sign and scan for the “CHARIOT TO VALHALLA” card."; "Chariot to Valhalla Rockledge Rd lookout, Grayson Gravel pull-off". gtaboss (tier C): "Chariot to Valhalla Grayson, Lummox County". GameWith (tier A) lists the name on its map (ヴァルハラへの戦車, filed as a sculpture), with no text. No street, business or landmark agrees: the VI Field Guide does not map it, so there is no VI Field Guide text for an independent guide to agree with. Owner ruling 2 (2026-12-08): the line takes the name and district only. Basis two-sources. Conflict (district): PowerPyx: South West Lummox County; Gfinity: Southwest Lummox County; finalboss: South West Lummox County; allthings.how: Grayson (table and paragraph: Rockledge Rd lookout in Grayson); gtaboss: Grayson, Lummox County. The row follows: Southwest Lummox County (PowerPyx, Gfinity, finalboss). Area: South West Lummox County has no area of its own, so the row takes lummox-county, the finest existing area (street art ruling 4 rule); precedent: no row names Southwest Lummox County, so it takes its parent, lummox-county; Grayson (allthings.how, gtaboss) would be the area grayson, but PowerPyx''s district is Southwest Lummox County. Gate: welcome-to-vice-city. Lummox County default (safe-bound: no chapter in the north before Chapter 3, as the card sets'' Lummox rows); no POI or mission shares the name (checked: pois.yaml, missions.yaml, items, areas). allthings.how names a Declasse Vamos job icon for Moses on the map: a vehicle and a character name, none of them later-gated in the data. No POI or mission named in the sources for this row is gated later than it. The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/
+            title: "PowerPyx: all sculptures scan locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-sculptures
+            title: "gtaboss: GTA 6 WAiNK sculptures"
+            accessed: 2026-12-08
+          - url: https://gamewith.jp/gta6/588308
+            title: "GameWith: WAiNK locations (JP)"
+            accessed: 2026-12-08
+      - id: waink-monument-of-leonida
+        area: port-gellhorn
+        section: "Sculptures"
+        location: "Monument of Leonida: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: 'Monument of Leonida, Port Gellhorn: PowerPyx (number 9 on its sculptures page; Kelly County > Port Gellhorn) and the VI Field Guide (Sculptures #9; Kelly County, Port Gellhorn) print the same in-game name; county and district are the same in both. The VI Field Guide has no direction text for it. Gfinity (tier C): "Northern area of Gellhorn. Scan the pillar at the edge of the cliff in the forest.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Gellhorn", "Locate the stone pillar positioned at the cliff edge in the forest of northern Gellhorn. Aim your camera at the pillar to capture the scan.". allthings.how (tier B to C): entries "Monument Of Leonida Port Gellhorn"; "On a wooded hilltop clearing just east of Port Gellhorn, a tall tower rises in steps with a flag above and coloured bands painted on its steps."; "It’s between the town’s eastern highway and the “Learn to Meditate Together” marker."; "Thick brush covers the slopes, so follow the dirt trail uphill from the south."; "At the steps, open WAiNK and angle the camera up until the sparkle on the middle section sits inside the brackets."; "Hold [R1] to get “MONUMENT OF LEONIDA” and “WAiNK Sculptures 17 / 23”."; "Monument of Leonida Hilltop just east of Port Gellhorn Foot of the steps". gtaboss (tier C): "Monument of Leonida Near Po'' Co Po''Boys, Gellhorn, Kelly County". No street, business or landmark agrees: the VI Field Guide gives no direction text, so there is nothing for an independent guide to agree with. Owner ruling 2 (2026-12-08): the line takes the name and district only. Basis two-sources. Conflict (place): PowerPyx: Port Gellhorn; VIFG: Port Gellhorn; Gfinity: northern area of Gellhorn; finalboss: northern Gellhorn; allthings.how: a wooded hilltop just east of Port Gellhorn; gtaboss: near Po'' Co Po''Boys, Gellhorn. The row follows: Port Gellhorn (PowerPyx, VIFG). Area: port-gellhorn is an area of its own for Port Gellhorn; precedent: Port Gellhorn is an area of its own; cards-narcos-07 and others (Port Gellhorn, port-gellhorn). Gate: gone-fishing. Kelly County default (the set''s gate, as the card sets'' Kelly rows); no POI or mission shares the name (checked: pois.yaml, missions.yaml, items, areas). No POI or mission named in the sources for this row is gated later than it. The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/
+            title: "PowerPyx: all sculptures scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-sculptures
+            title: "gtaboss: GTA 6 WAiNK sculptures"
+            accessed: 2026-12-08
+      - id: waink-mother-rushwood
+        area: millport
+        section: "Sculptures"
+        location: "Mother Rushwood: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Mother Rushwood, Millport: PowerPyx (number 10 on its sculptures page; Lumox County > Millport) and the VI Field Guide (Sculptures #10; Lummox County, Millport) print the same in-game name; the county label differs (Lumox County against Lummox County). The VI Field Guide has no direction text for it. Gfinity (tier C): "Northeast Millport. Scan the wooden statue on the corner of Tallaloko Lake Rd and the shipping yard.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Millport", "Head to northeastern Millport near the intersection of Tallaloko Lake Rd and the shipping yard to find the wooden statue. Align your camera on the wooden statue to finish the scan.". allthings.how (tier B to C): entries "Mother Rushwood Millport"; "This carved wooden statue with a plaque stands in a round flower bed on the roundabout at the south entrance to the Millport container port, on Tallaloko Lake Rd, just east of I-297."; "It’s floodlit at night."; "Scan it from the grass beside the roundabout to get “WAiNK Sculptures 19 / 23”."; "Mother Rushwood Millport port roundabout, Tallaloko Lake Rd Grass by the road". gtaboss (tier C): "Mother Rushwood Pay ''n'' Spray, Millport, Lummox County". No street, business or landmark agrees: the VI Field Guide gives no direction text, so there is nothing for an independent guide to agree with. Owner ruling 2 (2026-12-08): the line takes the name and district only. Basis two-sources. Area: millport is an area of its own for Millport; precedent: Millport is an area of its own; POIs jacobs-tavern and pay-n-spray-millport (millport). Gate: welcome-to-vice-city. Lummox County default (safe-bound: no chapter in the north before Chapter 3, as the card sets'' Lummox rows); no POI or mission shares the name (checked: pois.yaml, missions.yaml, items, areas). gtaboss''s nearest business, Pay ''n'' Spray, has a POI at the same gate (pay-n-spray-millport, welcome-to-vice-city, 34). No POI or mission named in the sources for this row is gated later than it. The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/
+            title: "PowerPyx: all sculptures scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-sculptures
+            title: "gtaboss: GTA 6 WAiNK sculptures"
+            accessed: 2026-12-08
+      - id: waink-buckskin-swamp-totem
+        area: kelly-county
+        section: "Sculptures"
+        location: "Buckskin Swamp Totem: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: 'Buckskin Swamp Totem, Buckskin Swamp: PowerPyx (number 15 on its sculptures page; South Kelly County > Buckskin Swamp) and the VI Field Guide (Sculptures #15; Kelly County, Buckskin Swamp) print the same in-game name; the county label differs (South Kelly County against Kelly County). The VI Field Guide has no direction text for it. Gfinity (tier C): "Buckskin Swamp. Scan the totem pole embedded into the ground behind the plaque on an island.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Buckskin Swamp", "Travel to the island in Buckskin Swamp and find the totem pole set into the ground directly behind the plaque. Center the totem pole in your camera frame to perform the scan.". allthings.how (tier B to C): entries "Buckskin Swamp Totem Buckskin Swamp"; "The final sculpture is a zigzag-banded carved wooden pole in a sandy clearing on a round island with three ponds."; "This island lies north of the “Cafe & Bar” island and the Buckskin Swamp highway."; "You can reach it without a boat: wade north from the cafe island through the waist-deep water, which is mostly filled with reeds."; "Scan the pole from the sandy clearing."; "Buckskin Swamp Totem Round island north of the Cafe & Bar island Sandy clearing". gtaboss (tier C): "Buckskin Swamp Totem Kowaachobee Cafe & Bar, Buckskin Swamp, Kelly County". No street, business or landmark agrees: the VI Field Guide gives no direction text, so there is nothing for an independent guide to agree with. Owner ruling 2 (2026-12-08): the line takes the name and district only. Basis two-sources. Area: Buckskin Swamp has no area of its own, so the row takes kelly-county, the finest existing area (street art ruling 4 rule); precedent: cards-flamingos-09, cards-jack-of-hearts-14, cards-nine1nine-03 and others (Buckskin Swamp, kelly-county); Buckskin Swamp is not an area. Gate: gone-fishing. Kelly County default (the set''s gate, as the card sets'' Kelly rows). gtaboss and allthings.how put it by Kowaachobee Cafe & Bar (the ''Cafe & Bar'' island), a later-gated POI (kowaachobee-cafe-and-bar, ambulance-chaser, 24): a spot near a later-gated POI keeps its own gate, and the line does not name the POI. The spot is on the island north of it, not at it. Later-gated names in the sources for this row, never named in its line: Kowaachobee Cafe & Bar (names the poi Kowaachobee Cafe & Bar, number 24; this row''s gate gone-fishing is number 2); Cafe & Bar (words inside the poi Kowaachobee Cafe & Bar, number 24; this row''s gate gone-fishing is number 2). The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/
+            title: "PowerPyx: all sculptures scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-sculptures
+            title: "gtaboss: GTA 6 WAiNK sculptures"
+            accessed: 2026-12-08
+      - id: waink-thrillbilly-mascot
+        area: kelly-county
+        section: "Sculptures"
+        location: "Thrillbilly Mascot: placeholder."
+        visible_after_mission: afternoon-delight
+        evidence:
+          basis: two-sources
+          note: 'Thrillbilly Mascot, Frogswater: PowerPyx (number 17 on its sculptures page; Kelly County > Frogswater) and the VI Field Guide (Sculptures #17; Kelly County, Frogswater) print the same in-game name; county and district are the same in both. The VI Field Guide has no direction text for it. Gfinity (tier C): "Western Frogswater. Scan the man made out of tires next to the Thrillbilly track.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Frogswater", "Go to western Frogswater and spot the figure made of tires standing next to the Thrillbilly track. Position the tire mascot in the center of your camera shot to complete the scan.". allthings.how (tier B to C): entries "Thrillbilly Mascot Frogswater"; "A giant seated figure made of stacked tyres, holding a drink, sits just inside the entrance gate of the Thrillbilly Mud Club grounds, next to red-and-white striped tyre stacks."; "The gate has two tall pillars wrapped in US flags with torches on top, and it’s on the road west of the Frogswater label in Kelly County, just west of the road junction on the map."; "From the road outside, a pillar blocks the figure and the scan won’t register."; "Walk in between the flag pillars and scan from inside to get “THRILLBILLY MASCOT” and “WAiNK Sculptures 16 / 23”."; "Thrillbilly Mascot Thrillbilly Mud Club gate, west of Frogswater Inside the gate". gtaboss (tier C): "Thrillbilly Mascot Frogswater, Kelly County". No street, business or landmark agrees: the VI Field Guide gives no direction text, so there is nothing for an independent guide to agree with. Owner ruling 2 (2026-12-08): the line takes the name and district only. Basis two-sources. Conflict (place): PowerPyx: Frogswater; VIFG: Frogswater; Gfinity: western Frogswater; finalboss: western Frogswater; allthings.how: Thrillbilly Mud Club gate, west of the Frogswater label (table: Frogswater); gtaboss: Frogswater, Kelly County. The row follows: Frogswater (PowerPyx, VIFG, Gfinity, finalboss, gtaboss). Area: Frogswater has no area of its own, so the row takes kelly-county, the finest existing area (street art ruling 4 rule); precedent: cards-flamingos-19, cards-corkers-22 and cards-right-wing-25 (Frogswater, kelly-county); POI thrillbilly-mud-club (kelly-county); Frogswater is not an area. Gate: afternoon-delight. At-POI rule and later-gated lead name, flagged: the spot sits just inside the entrance gate of the Thrillbilly Mud Club grounds (allthings.how) and next to the Thrillbilly track (Gfinity, finalboss), so it is at the POI thrillbilly-mud-club (afternoon-delight, 32); the in-game name ''Thrillbilly Mascot'' also holds ''Thrillbilly'', the first word of that POI''s name and of the Strangers and Freaks strand Thrillbillies (afternoon-delight, 32). The Kelly County default (the set''s gate, as the card sets'' Kelly rows) would be gone-fishing (2); the row takes afternoon-delight (32), as cards-right-wing-25 (the Mud Club''s tower, afternoon-delight) does. The line may name the POI. No POI or mission named in the sources for this row is gated later than it. allthings.how says to walk in between the flag pillars of the Mud Club''s entrance gate and scan from inside: an open entrance, no break-in described. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/
+            title: "PowerPyx: all sculptures scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-sculptures
+            title: "gtaboss: GTA 6 WAiNK sculptures"
+            accessed: 2026-12-08
       - id: waink-the-grand-turkey-of-capri
         area: capri
         section: "Sculptures"
@@ -10749,6 +11769,36 @@ sets:
           - url: https://www.gtaboss.gg/gta-6/collectibles/waink-sculptures
             title: "gtaboss: GTA 6 WAiNK sculptures"
             accessed: 2026-12-08
+      - id: waink-monument-of-leonidan-supremacy
+        area: kelly-county
+        section: "Sculptures"
+        location: "Monument of Leonidan Supremacy: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: 'Monument of Leonidan Supremacy, Manifest Canyon: PowerPyx (number 23 on its sculptures page; Kelly County > Manifest Canyon) and the VI Field Guide (Sculptures #23; Kelly County, Manifest Canyon) print the same in-game name; county and district are the same in both. VI Field Guide direction text: "In the north of the canyon, just west of SR-73 and north of Port Gellhorn." Gfinity (tier C): "Western Manifest Canyon. Scan the monolith holding up the earth surrounded by horse statues near SR-73.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "South West Lummox County", "Find the earth-holding monolith surrounded by horse statues near SR-73 in western Manifest Canyon.". allthings.how (tier B to C): entries "Monument of Leonidan Supremacy Manifest Canyon"; "A tall white fluted column with a broken-open gold globe on top stands on a bare rock hilltop in the north of Manifest Canyon."; "It’s just west of the main road and north of the Father Scrumpy’s orchard buildings, with bronze rearing horse and unicorn statues around its base."; "Walk to the foot of the rock, open WAiNK, and tilt the camera up at the column before holding [R1]."; "The card reads “MONUMENT OF LEONIDAN SUPREMACY” and the counter reads “WAiNK Sculptures 18 / 23”."; "Monument of Leonidan Supremacy Rock hilltop north of Father Scrumpy’s, Manifest Canyon Foot of the rock". gtaboss (tier C): "Monument of Leonidan Supremacy Manifest Canyon". GameWith (tier A) lists the name on its map (レオナイダン・スプレマシー記念碑) but files it as a landmark, with no text. Street detail agreed: SR-73, a road (VIFG, Gfinity, finalboss). Same name for the same spot in each (matched text: Gfinity "the monolith holding up the earth surrounded by horse statues near SR-73"; finalboss "the earth-holding monolith surrounded by horse statues near SR-73"; allthings.how "in the north of Manifest Canyon. It’s just west of the main road"). Position detail agreed too: in the north of Manifest Canyon (VIFG; allthings.how ''in the north of Manifest Canyon''); just west of the main road (VIFG ''just west of SR-73''; allthings.how ''just west of the main road''). Not agreed: north of Port Gellhorn (VIFG only); western Manifest Canyon (Gfinity, finalboss) against the north of the canyon (VIFG, allthings.how); north of the Father Scrumpy''s orchard buildings (allthings.how only); surrounded by horse statues (Gfinity, allthings.how only; not in VIFG). Basis best-guess, as the underwater landmark ruling (ADR 0023 amendment) and owner ruling 2 (2026-12-08): the name and district rest on PowerPyx and the VI Field Guide, the street or landmark detail on the VI Field Guide agreeing with an independent guide. Conflict (part of the canyon): VIFG: north of the canyon; allthings.how: north of Manifest Canyon; Gfinity: western Manifest Canyon; finalboss: western Manifest Canyon (area column South West Lummox County). The row follows: north of the canyon (VIFG, allthings.how). Conflict (category): PowerPyx: Sculptures; VIFG: Sculptures; gtaboss: Sculptures; allthings.how: Sculptures; GameWith: Landmark. The row follows: Sculptures (PowerPyx, VIFG, gtaboss, allthings.how). Conflict (name): allthings.how: its paragraph says ''Father Scrumpy’s orchard buildings'' for the orchard that PowerPyx and VIFG call Farmer Scrumpy’s. The row follows: not relevant to this spot''s name. Area: Manifest Canyon has no area of its own, so the row takes kelly-county, the finest existing area (street art ruling 4 rule); precedent: cards-pounders-23 (Farmer Scrumpy''s orchard barn), cards-wrestling-09, cards-antm-13 and meditation-08 (Manifest Canyon, kelly-county); Manifest Canyon is not an area. Gate: gone-fishing. Kelly County default (the set''s gate, as the card sets'' Kelly rows); no POI or mission shares the name (checked: pois.yaml, missions.yaml, items, areas). No POI or mission named in the sources for this row is gated later than it. The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/
+            title: "PowerPyx: all sculptures scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-sculptures
+            title: "gtaboss: GTA 6 WAiNK sculptures"
+            accessed: 2026-12-08
+          - url: https://gamewith.jp/gta6/588308
+            title: "GameWith: WAiNK locations (JP)"
+            accessed: 2026-12-08
       - id: waink-peewees-billboard-mariana
         area: grassrivers
         section: "Peewees Billboards"
@@ -10781,6 +11831,30 @@ sets:
         evidence:
           basis: best-guess
           note: 'Peewees billboard: Leonard County: no in-game name (the game counts billboards only, PowerPyx). PowerPyx (Billboard number 3 on its billboard page; Leonard County > Waning Sands) and the VI Field Guide (Peewees Billboards; Leonard County, Waning Sands) both give one billboard for this county. VI Field Guide direction text: "In the northwest of Waning Sands, northeast of Lake Leonida, beside SR-27." PowerPyx text: "On the eastern shore of Lake Leonida, near the intersection on the northwest corner of Mount Hailes Club, scan the north side of the billboard on the east side of the highway." Gfinity (tier C): "Northwestern Waning Sands, scan the billboard between the railroad and SR-27.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Waning Sands", "Look between the railway and SR-27 northwest of Waning Sands.". allthings.how (tier B to C): table row(s) "Leonard County Billboard Millport". Street detail agreed: SR-27, a road (VIFG, Gfinity/finalboss). Same name for the same spot in each (matched text: Gfinity "Northwestern Waning Sands, scan the billboard between the railroad and SR-27"; finalboss "Look between the railway and SR-27 northwest of Waning Sands"). Lake Leonida: the VI Field Guide (northeast of it) and PowerPyx (tier A, its eastern shore) agree, which meets the bar. Not agreed: Mount Hailes Club (PowerPyx only). Basis best-guess, as the underwater landmark ruling (ADR 0023 amendment) and owner ruling 2 (2026-12-08): the name and district rest on PowerPyx and the VI Field Guide, the street or landmark detail on the VI Field Guide agreeing with an independent guide. Agreed positions (owner ruling 5, best-guess): north-west of Waning Sands (VIFG, Gfinity/finalboss); north-east of Lake Leonida (VIFG) / eastern shore of Lake Leonida (PowerPyx). Conflict (district): PowerPyx: Waning Sands; VIFG: Waning Sands; Gfinity: northwestern Waning Sands; finalboss: northwest of Waning Sands; allthings.how: Millport (a Lummox County district). The row follows: Waning Sands (PowerPyx, VIFG). Area: Waning Sands has no area of its own, so the row takes leonard-county, the finest existing area (street art ruling 4 rule); precedent: cards-narcos-04, cards-manatees-10 and others (Waning Sands, leonard-county). Gate: welcome-to-vice-city. Leonard County default (safe-bound: no chapter in the north before Chapter 3, as the card sets'' Leonard rows). PowerPyx names Mount Hailes Club, a POI at the same gate (mount-hailes-golf, welcome-to-vice-city), so the line may name it, but only PowerPyx does. No source says a billboard cannot be scanned before the Snapmatic post (see the Mariana billboard). No POI or mission named in the sources for this row is gated later than it. The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08) Line (2026-12-08): Lake Leonida''s east side rests on PowerPyx (tier A: eastern shore of Lake Leonida) and the VI Field Guide (northeast of Lake Leonida), which meets the bar on its own; SR-27 and northwestern Waning Sands on the VI Field Guide and Gfinity/finalboss agreeing (ruling 2), so best-guess. Left out: ''shore'' and ''eastern'' as wording (PowerPyx only; ''east side'' covers both), Mount Hailes Club''s corner, the north face and the east side of the highway (PowerPyx only), the railroad (Gfinity/finalboss only). The game gives billboards no names, so the lead is ''Peewees billboard (Leonard)''.'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-peewees-billboard-locations/
+            title: "PowerPyx: all Peewees billboard locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+      - id: waink-peewees-billboard-lummox
+        area: mount-kalaga
+        section: "Peewees Billboards"
+        location: "Lummox billboard: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: 'Peewees billboard: Lummox County: no in-game name (the game counts billboards only, PowerPyx). PowerPyx (Billboard number 4 on its billboard page; Lummox County > Mount Kalaga National Park) and the VI Field Guide (Peewees Billboards; Lummox County, Mount Kalaga National Park) both give one billboard for this county. VI Field Guide direction text: "On the west side of the park, east of Grayson, beside US-628." PowerPyx text: "Southeast of the town of Grayson along the highway, scan the north side of the billboard on the west side of the highway." Gfinity (tier C): "On the border between Southwest Lummox County and Mount Kalaga National Park, scan the billboard over US-628.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "US-628", "Scan the sign by US-628 where southwest Lummox County meets Mount Kalaga.". allthings.how (tier B to C): entries "Lummox County Billboard Grayson". Street detail agreed: US-628, a road (VIFG, Gfinity, finalboss). Same name for the same spot in each (matched text: Gfinity "the billboard over US-628"; finalboss "the sign by US-628 where southwest Lummox County meets Mount Kalaga"). Position detail agreed too: on the park''s western side, by the border with Southwest Lummox County (VIFG ''west side of the park''; Gfinity and finalboss ''where southwest Lummox County meets Mount Kalaga''); by the town of Grayson (VIFG ''east of Grayson''; PowerPyx ''southeast of the town of Grayson''; allthings.how ''Grayson''). Not agreed: east of Grayson (VIFG) against southeast of it (PowerPyx); the north face, the west side of the highway (PowerPyx only). Basis best-guess, as the underwater landmark ruling (ADR 0023 amendment) and owner ruling 2 (2026-12-08): the name and district rest on PowerPyx and the VI Field Guide, the street or landmark detail on the VI Field Guide agreeing with an independent guide. Conflict (side of Grayson): VIFG: east of Grayson; PowerPyx: southeast of the town of Grayson. The row follows: by Grayson, no compass side. Conflict (district): PowerPyx: Mount Kalaga National Park; VIFG: Mount Kalaga National Park; Gfinity: border between Southwest Lummox County and Mount Kalaga National Park; finalboss: US-628, where southwest Lummox County meets Mount Kalaga; allthings.how: Grayson. The row follows: Mount Kalaga National Park (PowerPyx, VIFG). Area: Mount Kalaga National Park has no area of its own, so the row takes mount-kalaga, the finest existing area (street art ruling 4 rule); precedent: Mount Kalaga National Park is an area of its own; POIs kalaga-lookout and lovers-lookout (mount-kalaga); PowerPyx and VIFG both name the park (allthings.how says Grayson, an area of its own). Gate: welcome-to-vice-city. Lummox County default (safe-bound: no chapter in the north before Chapter 3, as the card sets'' Lummox rows); no POI or mission shares the name or is named in the sources. No source says a billboard cannot be scanned before the Snapmatic post: VIFG says the post starts the puzzle, allthings.how quotes the game''s own Snapmatic challenge text, and no guide gates the scan. No POI or mission named in the sources for this row is gated later than it. The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
         sources:
           - url: https://www.powerpyx.com/gta-6-all-peewees-billboard-locations/
             title: "PowerPyx: all Peewees billboard locations"
