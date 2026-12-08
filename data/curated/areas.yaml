@@ -25,7 +25,7 @@ areas:
     visible_after_mission: prologue
     evidence:
       basis: best-guess
-      note: "Named on the westbound I-404 sign in Vice City (trailer 1); gta.wiki lists it as the western county. Second-source recheck (2026-12-07): the name is backed by NotHGM's zone table (tier B, tier A for exact wording; cited by repository, no rows copied). The county's place in the map follows gta.wiki."
+      note: "Named on the westbound I-404 sign in Vice City (trailer 1); gta.wiki lists it as the western county. Second-source recheck (2026-12-07): the name is backed by NotHGM's zone table (tier B: its labels are guessed from hashes, so the name stays a best guess; cited by repository, no rows copied). The county's place in the map follows gta.wiki."
     sources:
       - url: https://gta.wiki/w/Kelly_County
         title: "gta.wiki: Kelly County"
@@ -39,7 +39,7 @@ areas:
     visible_after_mission: prologue
     evidence:
       basis: best-guess
-      note: "Named on an I-404 sign in Port Gellhorn (trailer 2, 2:28); gta.wiki describes it as the southern county. Second-source recheck (2026-12-07): the name is backed by NotHGM's zone table (tier B, tier A for exact wording; cited by repository, no rows copied). The county's place in the map follows gta.wiki."
+      note: "Named on an I-404 sign in Port Gellhorn (trailer 2, 2:28); gta.wiki describes it as the southern county. Second-source recheck (2026-12-07): the name is backed by NotHGM's zone table (tier B: its labels are guessed from hashes, so the name stays a best guess; cited by repository, no rows copied). The county's place in the map follows gta.wiki."
     sources:
       - url: https://gta.wiki/w/Vice-Dale_County
         title: "gta.wiki: Vice-Dale County"
@@ -56,7 +56,7 @@ areas:
     visible_after_mission: prologue
     evidence:
       basis: best-guess
-      note: "Named on the same I-404 sign as Vice-Dale County (trailer 2, 2:28). Second-source recheck (2026-12-07): the name is backed by NotHGM's zone table (tier B, tier A for exact wording; cited by repository, no rows copied). The county's place in the map follows gta.wiki."
+      note: "Named on the same I-404 sign as Vice-Dale County (trailer 2, 2:28). Second-source recheck (2026-12-07): the name is backed by NotHGM's zone table (tier B: its labels are guessed from hashes, so the name stays a best guess; cited by repository, no rows copied). The county's place in the map follows gta.wiki."
     sources:
       - url: https://gta.wiki/w/Mariana_County
         title: "gta.wiki: Mariana County"
@@ -70,7 +70,7 @@ areas:
     visible_after_mission: prologue
     evidence:
       basis: best-guess
-      note: "Named by NotHGM's zone table (tier B, tier A for exact wording; cited by repository, no rows copied) and filed as a county by PowerPyx's Lummox County labels on its landmark and curiosity lists (tier A); gta.wiki describes it as the northern county."
+      note: "Named by NotHGM's zone table (tier B: its labels are guessed from hashes, so the name stays a best guess; cited by repository, no rows copied) and filed as a county by PowerPyx's Lummox County labels on its landmark and curiosity lists (tier A); gta.wiki describes it as the northern county."
     sources:
       - url: https://gta.wiki/w/Lummox_County
         title: "gta.wiki: Lummox County"
@@ -90,7 +90,7 @@ areas:
     visible_after_mission: prologue
     evidence:
       basis: best-guess
-      note: "gta.wiki only; no road sign or map evidence. gta.wiki's trailer 1 caption mentions Leonard County Sheriff vehicles; the trailer itself isn't cited. Second-source recheck (2026-12-07): the name is backed by NotHGM's zone table (tier B, tier A for exact wording; cited by repository, no rows copied). The county's place in the map follows gta.wiki."
+      note: "gta.wiki only; no road sign or map evidence. gta.wiki's trailer 1 caption mentions Leonard County Sheriff vehicles; the trailer itself isn't cited. Second-source recheck (2026-12-07): the name is backed by NotHGM's zone table (tier B: its labels are guessed from hashes, so the name stays a best guess; cited by repository, no rows copied). The county's place in the map follows gta.wiki."
     sources:
       - url: https://gta.wiki/w/Leonard_County
         title: "gta.wiki: Leonard County"
@@ -209,7 +209,7 @@ areas:
     visible_after_mission: prologue
     evidence:
       basis: best-guess
-      note: "Listed as a Vice City district on gta.wiki. Second-source recheck (2026-12-07): the name is backed by NotHGM's zone table (tier B, tier A for exact wording; cited by repository, no rows copied). No source at the bar labels this district's parent."
+      note: "Listed as a Vice City district on gta.wiki. Second-source recheck (2026-12-07): the name is backed by NotHGM's zone table (tier B: its labels are guessed from hashes, so the name stays a best guess; cited by repository, no rows copied). No source at the bar labels this district's parent."
     sources:
       - url: https://gta.wiki/w/Vice_City
         title: "gta.wiki: Vice City"
@@ -224,7 +224,7 @@ areas:
     visible_after_mission: prologue
     evidence:
       basis: best-guess
-      note: "Listed as a Vice City district on gta.wiki. Second-source recheck (2026-12-07): the name is backed by NotHGM's zone table (tier B, tier A for exact wording; cited by repository, no rows copied). PowerPyx's county labels (tier A) agree with the parent county (Vice-Dale County); Vice City, our parent region, is in Vice-Dale County."
+      note: "Listed as a Vice City district on gta.wiki. Second-source recheck (2026-12-07): the name is backed by NotHGM's zone table (tier B: its labels are guessed from hashes, so the name stays a best guess; cited by repository, no rows copied). PowerPyx's county labels (tier A) agree with the parent county (Vice-Dale County); Vice City, our parent region, is in Vice-Dale County."
     sources:
       - url: https://gta.wiki/w/Vice_City
         title: "gta.wiki: Vice City"
@@ -242,7 +242,7 @@ areas:
     visible_after_mission: prologue
     evidence:
       basis: best-guess
-      note: "Listed as a Vice City district on gta.wiki. Second-source recheck (2026-12-07): the name is backed by NotHGM's zone table (tier B, tier A for exact wording; cited by repository, no rows copied). PowerPyx's county labels (tier A) agree with the parent county (Vice-Dale County); Vice City, our parent region, is in Vice-Dale County."
+      note: "Listed as a Vice City district on gta.wiki. Second-source recheck (2026-12-07): the name is backed by NotHGM's zone table (tier B: its labels are guessed from hashes, so the name stays a best guess; cited by repository, no rows copied). PowerPyx's county labels (tier A) agree with the parent county (Vice-Dale County); Vice City, our parent region, is in Vice-Dale County."
     sources:
       - url: https://gta.wiki/w/Vice_City
         title: "gta.wiki: Vice City"
@@ -260,7 +260,7 @@ areas:
     visible_after_mission: prologue
     evidence:
       basis: best-guess
-      note: "Listed as a Vice City district on gta.wiki. Second-source recheck (2026-12-07): the name is backed by NotHGM's zone table (tier B, tier A for exact wording; cited by repository, no rows copied). PowerPyx's county labels (tier A) agree with the parent county (Vice-Dale County); Vice City, our parent region, is in Vice-Dale County."
+      note: "Listed as a Vice City district on gta.wiki. Second-source recheck (2026-12-07): the name is backed by NotHGM's zone table (tier B: its labels are guessed from hashes, so the name stays a best guess; cited by repository, no rows copied). PowerPyx's county labels (tier A) agree with the parent county (Vice-Dale County); Vice City, our parent region, is in Vice-Dale County."
     sources:
       - url: https://gta.wiki/w/Vice_City
         title: "gta.wiki: Vice City"
@@ -278,7 +278,7 @@ areas:
     visible_after_mission: prologue
     evidence:
       basis: best-guess
-      note: "Listed as a Vice City district on gta.wiki. Second-source recheck (2026-12-07): the name is backed by NotHGM's zone table (tier B, tier A for exact wording; cited by repository, no rows copied). No source at the bar labels this district's parent."
+      note: "Listed as a Vice City district on gta.wiki. Second-source recheck (2026-12-07): the name is backed by NotHGM's zone table (tier B: its labels are guessed from hashes, so the name stays a best guess; cited by repository, no rows copied). No source at the bar labels this district's parent."
     sources:
       - url: https://gta.wiki/w/Vice_City
         title: "gta.wiki: Vice City"
@@ -293,7 +293,7 @@ areas:
     visible_after_mission: prologue
     evidence:
       basis: best-guess
-      note: "Listed as a Vice City district on gta.wiki. Second-source recheck (2026-12-07): the name is backed by NotHGM's zone table (tier B, tier A for exact wording; cited by repository, no rows copied). No source at the bar labels this district's parent."
+      note: "Listed as a Vice City district on gta.wiki. Second-source recheck (2026-12-07): the name is backed by NotHGM's zone table (tier B: its labels are guessed from hashes, so the name stays a best guess; cited by repository, no rows copied). No source at the bar labels this district's parent."
     sources:
       - url: https://gta.wiki/w/Vice_City
         title: "gta.wiki: Vice City"
@@ -308,7 +308,7 @@ areas:
     visible_after_mission: prologue
     evidence:
       basis: best-guess
-      note: 'Listed as a Vice City district on gta.wiki. Second-source recheck (2026-12-07): the name is backed by NotHGM''s zone table (tier B, tier A for exact wording; cited by repository, no rows copied). PowerPyx''s county labels (tier A) agree with the parent county (Vice-Dale County). The game''s zone string is "Downtown"; our name stays Downtown Vice City.'
+      note: 'Listed as a Vice City district on gta.wiki. Second-source recheck (2026-12-07): the name is backed by NotHGM''s zone table (tier B: its labels are guessed from hashes, so the name stays a best guess; cited by repository, no rows copied). PowerPyx''s county labels (tier A) agree with the parent county (Vice-Dale County). The game''s zone string is "Downtown"; our name stays Downtown Vice City.'
     sources:
       - url: https://gta.wiki/w/Vice_City
         title: "gta.wiki: Vice City"
@@ -326,7 +326,7 @@ areas:
     visible_after_mission: prologue
     evidence:
       basis: best-guess
-      note: "Sources conflict. gta.wiki's Vice Beach page calls it a separate city in Vice-Dale County that is part of the Vice City metropolitan area; its Vice City page lists it as a neighbouring city, not a district. Owner ruling 2026-11-28: a Vice City district. Washington Beach is not a district and not an alias. Second-source recheck (2026-12-07): the name is backed by NotHGM's zone table (tier B, tier A for exact wording; cited by repository, no rows copied). No source at the bar labels this district's parent."
+      note: "Sources conflict. gta.wiki's Vice Beach page calls it a separate city in Vice-Dale County that is part of the Vice City metropolitan area; its Vice City page lists it as a neighbouring city, not a district. Owner ruling 2026-11-28: a Vice City district. Washington Beach is not a district and not an alias. Second-source recheck (2026-12-07): the name is backed by NotHGM's zone table (tier B: its labels are guessed from hashes, so the name stays a best guess; cited by repository, no rows copied). No source at the bar labels this district's parent."
     sources:
       - url: https://gta.wiki/w/Vice_Beach
         title: "gta.wiki: Vice Beach"
@@ -344,7 +344,7 @@ areas:
     visible_after_mission: prologue
     evidence:
       basis: best-guess
-      note: "Listed as a city of Mariana County on gta.wiki. Second-source recheck (2026-12-07): the name is backed by NotHGM's zone table (tier B, tier A for exact wording; cited by repository, no rows copied). PowerPyx's county labels (tier A) agree with the parent (Mariana County)."
+      note: "Listed as a city of Mariana County on gta.wiki. Second-source recheck (2026-12-07): the name is backed by NotHGM's zone table (tier B: its labels are guessed from hashes, so the name stays a best guess; cited by repository, no rows copied). PowerPyx's county labels (tier A) agree with the parent (Mariana County)."
     sources:
       - url: https://gta.wiki/w/Mariana_County
         title: "gta.wiki: Mariana County"
@@ -362,7 +362,7 @@ areas:
     visible_after_mission: prologue
     evidence:
       basis: best-guess
-      note: "Listed under Lummox County's towns on gta.wiki. Second-source recheck (2026-12-07): the name is backed by NotHGM's zone table (tier B, tier A for exact wording; cited by repository, no rows copied). PowerPyx's county labels (tier A) agree with the parent (Lummox County)."
+      note: "Listed under Lummox County's towns on gta.wiki. Second-source recheck (2026-12-07): the name is backed by NotHGM's zone table (tier B: its labels are guessed from hashes, so the name stays a best guess; cited by repository, no rows copied). PowerPyx's county labels (tier A) agree with the parent (Lummox County)."
     sources:
       - url: https://gta.wiki/w/Lummox_County
         title: "gta.wiki: Lummox County"
@@ -380,7 +380,7 @@ areas:
     visible_after_mission: prologue
     evidence:
       basis: best-guess
-      note: "Listed under Vice-Dale County on gta.wiki. Second-source recheck (2026-12-07): the name is backed by NotHGM's zone table (tier B, tier A for exact wording; cited by repository, no rows copied). PowerPyx's county labels (tier A) agree with the parent county (Vice-Dale County)."
+      note: "Listed under Vice-Dale County on gta.wiki. Second-source recheck (2026-12-07): the name is backed by NotHGM's zone table (tier B: its labels are guessed from hashes, so the name stays a best guess; cited by repository, no rows copied). PowerPyx's county labels (tier A) agree with the parent county (Vice-Dale County)."
     sources:
       - url: https://gta.wiki/w/Vice-Dale_County
         title: "gta.wiki: Vice-Dale County"
@@ -398,7 +398,7 @@ areas:
     visible_after_mission: prologue
     evidence:
       basis: best-guess
-      note: "gta.wiki puts Key Lento on the island of the same name in the Leonida Keys region of Mariana County. A town inside a region, so a district of the Keys. Owner ruling 2026-11-29 (plan v3 step 6). Second-source recheck (2026-12-07): the name is backed by NotHGM's zone table (tier B, tier A for exact wording; cited by repository, no rows copied). PowerPyx's county labels (tier A) agree with the parent county (Mariana County); our region, Leonida Keys, sits inside it."
+      note: "gta.wiki puts Key Lento on the island of the same name in the Leonida Keys region of Mariana County. A town inside a region, so a district of the Keys. Owner ruling 2026-11-29 (plan v3 step 6). Second-source recheck (2026-12-07): the name is backed by NotHGM's zone table (tier B: its labels are guessed from hashes, so the name stays a best guess; cited by repository, no rows copied). PowerPyx's county labels (tier A) agree with the parent county (Mariana County); our region, Leonida Keys, sits inside it."
     sources:
       - url: https://gta.wiki/w/Key_Lento
         title: "gta.wiki: Key Lento"
@@ -419,7 +419,7 @@ areas:
     visible_after_mission: prologue
     evidence:
       basis: best-guess
-      note: "gta.wiki's Watson Bay page puts it in the Grassrivers region of Mariana County; another page lists it among Mariana's towns without a region. Owner ruling 2026-11-29 (plan v3 step 6) - Grassrivers. Second-source recheck (2026-12-07): the name is backed by NotHGM's zone table (tier B, tier A for exact wording; cited by repository, no rows copied). PowerPyx's county labels (tier A) agree with the parent county (Mariana County); our region, Grassrivers, sits inside it."
+      note: "gta.wiki's Watson Bay page puts it in the Grassrivers region of Mariana County; another page lists it among Mariana's towns without a region. Owner ruling 2026-11-29 (plan v3 step 6) - Grassrivers. Second-source recheck (2026-12-07): the name is backed by NotHGM's zone table (tier B: its labels are guessed from hashes, so the name stays a best guess; cited by repository, no rows copied). PowerPyx's county labels (tier A) agree with the parent county (Mariana County); our region, Grassrivers, sits inside it."
     sources:
       - url: https://gta.wiki/w/Watson_Bay
         title: "gta.wiki: Watson Bay"
@@ -440,7 +440,7 @@ areas:
     visible_after_mission: prologue
     evidence:
       basis: best-guess
-      note: "gta.wiki calls Grayson a town in Lummox County, in no region. Placed directly under its county, like Millport. Second-source recheck (2026-12-07): the name is backed by NotHGM's zone table (tier B, tier A for exact wording; cited by repository, no rows copied). PowerPyx's county labels (tier A) agree with the parent (Lummox County)."
+      note: "gta.wiki calls Grayson a town in Lummox County, in no region. Placed directly under its county, like Millport. Second-source recheck (2026-12-07): the name is backed by NotHGM's zone table (tier B: its labels are guessed from hashes, so the name stays a best guess; cited by repository, no rows copied). PowerPyx's county labels (tier A) agree with the parent (Lummox County)."
     sources:
       - url: https://gta.wiki/w/Grayson
         title: "gta.wiki: Grayson"
@@ -461,7 +461,7 @@ areas:
     visible_after_mission: prologue
     evidence:
       basis: best-guess
-      note: "gta.wiki calls Belville a city in Leonard County, which has no region. Placed directly under its county. Second-source recheck (2026-12-07): the name is backed by NotHGM's zone table (tier B, tier A for exact wording; cited by repository, no rows copied). PowerPyx's county labels (tier A) agree with the parent (Leonard County)."
+      note: "gta.wiki calls Belville a city in Leonard County, which has no region. Placed directly under its county. Second-source recheck (2026-12-07): the name is backed by NotHGM's zone table (tier B: its labels are guessed from hashes, so the name stays a best guess; cited by repository, no rows copied). PowerPyx's county labels (tier A) agree with the parent (Leonard County)."
     sources:
       - url: https://gta.wiki/w/Belville
         title: "gta.wiki: Belville"
@@ -482,7 +482,7 @@ areas:
     visible_after_mission: prologue
     evidence:
       basis: best-guess
-      note: "gta.wiki calls Emerald Springs a town in Kelly County and puts it in neither Port Gellhorn nor Ambrosia. Placed directly under its county. Second-source recheck (2026-12-07): the name is backed by NotHGM's zone table (tier B, tier A for exact wording; cited by repository, no rows copied). PowerPyx's county labels (tier A) agree with the parent (Kelly County)."
+      note: "gta.wiki calls Emerald Springs a town in Kelly County and puts it in neither Port Gellhorn nor Ambrosia. Placed directly under its county. Second-source recheck (2026-12-07): the name is backed by NotHGM's zone table (tier B: its labels are guessed from hashes, so the name stays a best guess; cited by repository, no rows copied). PowerPyx's county labels (tier A) agree with the parent (Kelly County)."
     sources:
       - url: https://gta.wiki/w/Emerald_Springs
         title: "gta.wiki: Emerald Springs"
