@@ -66,6 +66,11 @@ export const SOURCE_NAMES = [
   "How to Video Game",
   "Insider Gaming",
   "Leonipedia",
+  "GIGA",
+  "Gamer Guides",
+  "Dexerto",
+  "MapGenie",
+  "Exophase",
   // Candidates
   "gry-online",
   "gamepressure",
@@ -80,6 +85,17 @@ export const SOURCE_NAMES = [
   "shacknews",
   "fextralife",
   "famitsu",
+  "Critical Hits",
+  "Gamerch",
+  "Multiplayer.it",
+  "StopGame",
+  "RankedBoost",
+  "meowdb",
+  "gtaboss",
+  "GameTrek",
+  "gmtreks",
+  "gfinity",
+  "gta6ops",
   // Tier X
   "The Games Wiki",
   "egamers",
@@ -96,6 +112,11 @@ export const SOURCE_NAMES = [
   "gta6bugs",
   "gta6pedia",
   "gta6heists",
+  "games.gg",
+  "Tech4Gamers",
+  "GameLeap",
+  "Bloxodes",
+  "GamesFuze",
 ] as const;
 
 /** Phrases that attribute a fact to guides or players instead of stating it. */

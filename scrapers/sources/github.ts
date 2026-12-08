@@ -13,20 +13,22 @@ import { loadGithubConfig, type GithubConfig } from "./githubConfig";
 // /raw/, /commits/ and /tree/ for `*` in robots.txt, so the `url` stored on a
 // watched file is for display and is never fetched. Releases, archives and
 // `download_url`s are never requested either.
+//
+// Commit metadata only (ADR 0024): datamines are research input, never stored.
+// No file content is requested, and no patch row or added line reaches a
+// candidate; only commit messages, dates, shas and +/- counts do.
 const API = "https://api.github.com";
 export const TIER_LINE =
   "Tier B — datamine: IDs real, labels community guesses";
 export const SEARCH_URL = `${API}/search/repositories#gta6-datamines`;
 const API_VERSION = "2022-11-28";
 const JSON_ACCEPT = "application/vnd.github+json";
-const RAW_ACCEPT = "application/vnd.github.raw+json";
 /** Stop making calls when the unauthenticated hourly budget (60) falls below this. */
 const RATE_RESERVE = 5;
-const INLINE_LINES = 200;
 const COMPARE_MAX_BYTES = 10 * 1024 * 1024;
 const COMMIT_LIST_MAX = 20;
-const SNIPPETS = 3;
-const SNIPPET_CHARS = 160;
+/** Commit messages quoted in a modified candidate's summary line. */
+const SUMMARY_COMMITS = 3;
 const FIRST_SEARCH_DAYS = 30;
 const DAY_MS = 86_400_000;
 
@@ -39,7 +41,6 @@ interface CompareFile {
   status?: string;
   additions?: number;
   deletions?: number;
-  patch?: string;
 }
 interface Compare {
   commits: Commit[];
@@ -149,14 +150,6 @@ function header(repo: string, path: string, c: Commit): string[] {
   ];
 }
 
-/** `+`/`-` rows of a unified patch; hunk headers, context lines and "no newline" markers dropped. */
-function changedRows(patch: string): { added: string[]; rows: string[] } {
-  const rows = patch
-    .split("\n")
-    .filter((l) => (l.startsWith("+") || l.startsWith("-")) && l.length > 0);
-  return { rows, added: rows.filter((l) => l.startsWith("+")) };
-}
-
 const clip = (s: string, max: number) => truncate(s.trim(), max);
 
 export function makeGithubSource(
@@ -189,44 +182,6 @@ async function watchGithub(
     deferred: 0,
     errors: 0,
   };
-  const maxInline = cfg.max_inline_bytes;
-
-  const listings = new Map<string, Map<string, number> | "deferred" | null>();
-  /** File sizes of one directory at the default branch: one call per directory per run. */
-  async function sizeOf(
-    repo: string,
-    path: string,
-  ): Promise<number | null | "deferred"> {
-    const dir = path.includes("/") ? path.slice(0, path.lastIndexOf("/")) : "";
-    const key = `${repo}:${dir}`;
-    if (!listings.has(key)) {
-      const res = await client.get(
-        `/repos/${repo}/contents${dir ? `/${encodeURI(dir)}` : ""}`,
-      );
-      if (!res) listings.set(key, "deferred");
-      else if (res.outcome !== "ok") {
-        stats.errors++;
-        ctx.log(
-          `[github] ${repo} listing ${dir || "/"}: ${res.outcome} ${res.status}`,
-        );
-        listings.set(key, null);
-      } else {
-        const entries =
-          parseJson<{ path: string; size: number; type: string }[]>(res);
-        listings.set(
-          key,
-          new Map(
-            (Array.isArray(entries) ? entries : [])
-              .filter((e) => e.type === "file")
-              .map((e) => [e.path, e.size]),
-          ),
-        );
-      }
-    }
-    const listing = listings.get(key);
-    if (listing === "deferred") return "deferred";
-    return listing?.get(path) ?? null;
-  }
 
   const compares = new Map<string, Compare | null | "deferred">();
   /** One compare call per repo and sha pair, shared by every path that moved with it. */
@@ -261,45 +216,19 @@ async function watchGithub(
     return out;
   }
 
-  async function firstSighting(
+  function firstSighting(
     repo: string,
     path: string,
     commit: Commit,
-  ): Promise<WatchCandidate | "deferred"> {
-    const head = header(repo, path, commit);
-    const size = await sizeOf(repo, path);
-    if (size === "deferred") return "deferred";
-    let body: string;
-    if (size === null) {
-      body = "File size unknown: not fetched.";
-    } else if (size > maxInline) {
-      body = `File size ${size} bytes is over max_inline_bytes (${maxInline}): not fetched.`;
-    } else {
-      const res = await client.get(
-        `/repos/${repo}/contents/${encodeURI(path)}?ref=${commit.sha}`,
-        { accept: RAW_ACCEPT, maxBytes: maxInline + 1024 },
-      );
-      if (!res) return "deferred";
-      if (res.outcome === "ok") {
-        body = res.text.split("\n").slice(0, INLINE_LINES).join("\n");
-      } else {
-        stats.errors++;
-        ctx.log(
-          `[github] ${repo} ${path}: contents ${res.outcome} ${res.status}`,
-        );
-        body = `File not fetched (${res.outcome} ${res.status}).`;
-      }
-    }
+  ): WatchCandidate {
+    const message = firstLine(commit.commit.message);
+    const line = `First seen at ${commit.sha.slice(0, 7)}: ${message}`;
     return {
       changeKind: "new",
       categoryHint: "datamine",
-      rawExtract: `${head.join("\n")}\n\n${body}`,
-      hintText: body,
-      diffSummary: {
-        lines: [
-          `First seen at ${commit.sha.slice(0, 7)}: ${firstLine(commit.commit.message)}`,
-        ],
-      },
+      rawExtract: `${header(repo, path, commit).join("\n")}\n\n${line}`,
+      hintText: message,
+      diffSummary: { lines: [line] },
     };
   }
 
@@ -314,7 +243,6 @@ async function watchGithub(
     const head = header(repo, path, commit);
     const out: string[] = [...head, ""];
     const lines: string[] = [];
-    let snippets: string[] = [];
     let hintText = firstLine(commit.commit.message);
 
     if (!cmp) {
@@ -335,7 +263,7 @@ async function watchGithub(
         out.push(`- … and ${cmp.commits.length - shown.length} more`);
       }
       const msgs = cmp.commits
-        .slice(0, SNIPPETS)
+        .slice(0, SUMMARY_COMMITS)
         .map((c) => clip(firstLine(c.commit.message), 80));
       lines.push(
         `Commits: ${cmp.commits.length}${msgs.length ? ` (${msgs.join("; ")})` : ""}`,
@@ -353,16 +281,6 @@ async function watchGithub(
           `Change: ${file.status ?? "modified"}, +${file.additions ?? 0} / -${file.deletions ?? 0}`,
         );
         lines.push(`+${file.additions ?? 0} / -${file.deletions ?? 0}`);
-        if (file.patch === undefined) {
-          out.push("No patch: GitHub omits it for large diffs. Counts only.");
-        } else {
-          const { rows, added } = changedRows(file.patch);
-          out.push("", ...rows);
-          snippets = added
-            .slice(0, SNIPPETS)
-            .map((r) => clip(r.slice(1), SNIPPET_CHARS));
-          hintText += `\n${added.join("\n")}`;
-        }
       }
     }
     return {
@@ -370,7 +288,7 @@ async function watchGithub(
       categoryHint: "datamine",
       rawExtract: truncate(out.join("\n"), RAW_EXTRACT_MAX),
       hintText,
-      diffSummary: { lines, snippets },
+      diffSummary: { lines, snippets: [] },
     };
   }
 
@@ -421,7 +339,7 @@ async function watchGithub(
       }
       const candidate = known
         ? await modified(repo, path, known, commit)
-        : await firstSighting(repo, path, commit);
+        : firstSighting(repo, path, commit);
       if (candidate === "deferred") {
         stats.deferred++;
         continue;

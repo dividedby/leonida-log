@@ -21,6 +21,8 @@ const dbs = tempDbs();
 const curated = fixtureData();
 const NOW = new Date("2026-11-26T12:00:00Z");
 const DAY = 86_400_000;
+/** Stands for datamine content: must never reach a stored row. */
+const SECRET = "SECRET_LABEL_XYZ";
 
 const open: OpenedDatabase[] = [];
 const tmpDirs: string[] = [];
@@ -42,7 +44,6 @@ const config: GithubConfig = {
     exclude_patterns: ["pc[ -]?port", "download"],
     blocklist: ["evil/gta6-data"],
   },
-  max_inline_bytes: 5000,
 };
 
 interface FileState {
@@ -182,7 +183,7 @@ function fakeGithub() {
         date: "2026-11-20T10:00:00Z",
         message: "Initial dump",
         size: 100,
-        content: "row1\nrow2",
+        content: `row1\n${SECRET}\nrow2`,
         ...f,
       };
     },
@@ -219,17 +220,21 @@ function setup(cfg: GithubConfig = config) {
   };
 }
 
+/** Everything the scraper wrote to the DB, as one string. */
+const stored = (t: ReturnType<typeof setup>) =>
+  JSON.stringify({ cands: t.cands(), rows: t.rows() });
+
 function seedFiles(net: ReturnType<typeof fakeGithub>) {
   net.setFile("own/data", "tables/a.tsv", {
     sha: "a1".repeat(20),
-    content: "id\tname\n1\tOne",
+    content: `id\tname\n1\t${SECRET}`,
   });
   net.setFile("own/data", "tables/b.tsv", { sha: "b1".repeat(20) });
   net.setFile("own/data", "README.md", { sha: "c1".repeat(20) });
   net.setFile("own/dump", "Huge.txt", {
     sha: "d1".repeat(20),
     size: 17_000_000,
-    content: "SHOULD NEVER BE FETCHED",
+    content: `${SECRET} (huge)`,
   });
 }
 
@@ -250,13 +255,10 @@ const repoHit = (over: Record<string, unknown> = {}) => ({
 describe("config", () => {
   it("loads the shipped github.yaml", () => {
     const cfg = loadGithubConfig();
-    expect(cfg.watch.map((w) => w.repo)).toEqual([
-      "NotHGM/save-garage",
-      "NotHGM/gta6-hash-database",
-      "ahmed605/GTA6-StringsDatabase",
-    ]);
-    expect(cfg.watch.flatMap((w) => w.paths)).toHaveLength(11);
-    expect(cfg.max_inline_bytes).toBe(1_048_576);
+    const repos = cfg.watch.map((w) => w.repo);
+    expect(repos.length).toBeGreaterThan(0);
+    expect(new Set(repos).size).toBe(repos.length);
+    for (const w of cfg.watch) expect(w.paths.length).toBeGreaterThan(0);
   });
 
   // Synthetic texts shaped like the first live run's false positives.
@@ -299,20 +301,15 @@ describe("config", () => {
         discovery: { ...config.discovery, exclude_patterns: ["("] },
       },
     ],
-    ["a non-positive size limit", { ...config, max_inline_bytes: 0 }],
   ])("rejects %s", (_name, raw) => {
     expect(() => parseGithubConfig(raw)).toThrow(/Invalid github.yaml/);
   });
 });
 
 describe("watched files", () => {
-  it("emits one new candidate per path; small files give their first lines through the raw contents API; the large file is never fetched", async () => {
+  it("emits one new candidate per path from commit metadata alone: no file content is requested or stored", async () => {
     const t = setup();
     seedFiles(t.net);
-    t.net.files["own/data:tables/a.tsv"].content = Array.from(
-      { length: 300 },
-      (_, i) => `line${i + 1}`,
-    ).join("\n");
 
     const stats = await t.run();
     expect(stats).toMatchObject({
@@ -331,26 +328,21 @@ describe("watched files", () => {
     expect(a.rawExtract).toContain(`Commit: ${"a1".repeat(20)}`);
     expect(a.rawExtract).toContain("Message: Initial dump");
     expect(a.rawExtract).toContain(TIER_LINE);
-    expect(a.rawExtract).toContain("line200");
-    expect(a.rawExtract).not.toContain("line201");
+    expect(a.rawExtract).toContain("First seen at a1a1a1a: Initial dump");
+    expect(JSON.parse(a.diffSummary!).lines).toEqual([
+      "First seen at a1a1a1a: Initial dump",
+    ]);
 
-    const huge = cands.find((c) => c.rawExtract.includes("Path: Huge.txt"))!;
-    expect(huge.rawExtract).toContain("over max_inline_bytes");
-    expect(huge.rawExtract).not.toContain("SHOULD NEVER BE FETCHED");
-
+    // Small and 17 MB files alike: nothing of the content is kept, and the
+    // contents endpoint (listings included) is never called.
+    expect(stored(t)).not.toContain(SECRET);
     const apiCalls = t.net.api();
-    const contentCalls = apiCalls.filter((c) => c.url.includes("?ref="));
-    expect(contentCalls).toHaveLength(3);
+    expect(apiCalls.some((c) => c.url.includes("/contents"))).toBe(false);
     expect(
-      contentCalls.every(
+      apiCalls.some(
         (c) => c.headers.accept === "application/vnd.github.raw+json",
       ),
-    ).toBe(true);
-    expect(apiCalls.some((c) => c.url.includes("Huge.txt?ref="))).toBe(false);
-    // One directory listing per directory: tables/ and the root of each repo.
-    expect(
-      apiCalls.filter((c) => /\/contents\/?(tables)?$/.test(c.url)),
-    ).toHaveLength(3);
+    ).toBe(false);
 
     const row = t
       .rows()
@@ -397,7 +389,7 @@ describe("watched files", () => {
     ).toBe(true);
   });
 
-  it("a changed sha costs one compare per repo and sha pair and emits a modified candidate with commits and +/- rows", async () => {
+  it("a changed sha costs one compare per repo and sha pair and emits a modified candidate with commits and +/- counts, never the patch", async () => {
     const t = setup();
     seedFiles(t.net);
     await t.run();
@@ -437,10 +429,7 @@ describe("watched files", () => {
           status: "modified",
           additions: 2,
           deletions: 1,
-          patch:
-            "@@ -1,3 +1,4 @@\n context\n-old row\n+Mission m2\t0x10\n+" +
-            "x".repeat(300) +
-            "\n+third",
+          patch: `@@ -1,3 +1,4 @@\n context\n-${SECRET} old\n+${SECRET} new\n+third`,
         },
         {
           filename: "tables/other.tsv",
@@ -463,8 +452,6 @@ describe("watched files", () => {
     expect(b.rawExtract).toContain("Commits in range (2, repo-wide):");
     expect(b.rawExtract).toContain("First");
     expect(b.rawExtract).toContain("Change: modified, +2 / -1");
-    expect(b.rawExtract).toContain("-old row");
-    expect(b.rawExtract).toContain("+Mission m2\t0x10");
     expect(b.rawExtract).not.toContain("@@");
     expect(b.rawExtract).not.toContain("context");
     expect(b.missionHint).toBe("m2");
@@ -473,9 +460,8 @@ describe("watched files", () => {
       "Commits: 2 (First; Add Mission m2 rows)",
       "+2 / -1",
     ]);
-    expect(summary.snippets).toHaveLength(3);
-    expect(summary.snippets[0]).toBe("Mission m2\t0x10");
-    expect(summary.snippets[1]).toHaveLength(160);
+    expect(summary.snippets).toEqual([]);
+    expect(stored(t)).not.toContain(SECRET);
 
     // a.tsv's old sha is unreachable: still reported, with the commit alone.
     const a = modified.find((c) =>
@@ -491,7 +477,7 @@ describe("watched files", () => {
     expect(row.contentHash).toBe(next);
   });
 
-  it("shares one compare between paths that moved together, and falls back to counts when GitHub omits the patch", async () => {
+  it("shares one compare between paths that moved together, and reports each file's counts", async () => {
     const t = setup();
     seedFiles(t.net);
     const shared = "a1".repeat(20);
@@ -516,7 +502,6 @@ describe("watched files", () => {
         },
       ],
       files: [
-        // GitHub leaves `patch` out of a large diff.
         {
           filename: "tables/a.tsv",
           status: "modified",
@@ -528,7 +513,7 @@ describe("watched files", () => {
           status: "modified",
           additions: 1,
           deletions: 0,
-          patch: "@@ -1 +1,2 @@\n keep\n+new row",
+          patch: `@@ -1 +1,2 @@\n keep\n+${SECRET}`,
         },
       ],
     };
@@ -548,11 +533,11 @@ describe("watched files", () => {
         )!;
     const a = byPath("tables/a.tsv");
     expect(a.rawExtract).toContain("Change: modified, +5000 / -4000");
-    expect(a.rawExtract).toContain(
-      "No patch: GitHub omits it for large diffs. Counts only.",
-    );
     expect(JSON.parse(a.diffSummary!).snippets).toEqual([]);
-    expect(byPath("tables/b.tsv").rawExtract).toContain("+new row");
+    expect(byPath("tables/b.tsv").rawExtract).toContain(
+      "Change: modified, +1 / -0",
+    );
+    expect(stored(t)).not.toContain(SECRET);
   });
 });
 
@@ -560,7 +545,7 @@ describe("rate budget", () => {
   it("stops calling below the reserve and leaves the rest for the next run", async () => {
     const t = setup();
     seedFiles(t.net);
-    t.net.state.remaining = 8; // each paid request costs one; the reserve is 5
+    t.net.state.remaining = 6; // each paid request costs one; the reserve is 5
 
     const stats = await t.run();
     expect(t.net.api().length).toBeLessThanOrEqual(5);

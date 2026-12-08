@@ -1,4 +1,5 @@
 # Datamine files the `github` source watches through the GitHub REST API (never github.com or raw.githubusercontent.com: their robots.txt disallows it).
+# Only commit metadata is stored, never file content or diff lines (ADR 0024).
 # Adding a repo or path needs no code change. Discovery hits are review-only: add a repo here by hand after reading it.
 watch:
   - repo: NotHGM/save-garage
@@ -9,6 +10,9 @@ watch:
         engine/checklist.py,
         engine/textlabels.py,
         engine/statnames.py,
+        engine/trophydata.py,
+        engine/completiondata.py,
+        engine/sidemissionsdata.py,
         README.md,
       ]
   - repo: NotHGM/gta6-hash-database
@@ -18,10 +22,12 @@ watch:
         data/save/text_ids.tsv,
         data/save/stat_owners.tsv,
         data/game/game_data.tsv,
+        data/save/collectibles.tsv,
+        data/save/gang_operations.tsv,
       ]
-  - repo: ahmed605/GTA6-StringsDatabase
-    # 17 MB: over max_inline_bytes, so only commit stats are read, never the file.
-    paths: [ArchiveItems.txt]
+  - repo: psviethoa/gta6-text-lang
+    # The retail localisation dump (51 MB per language); like every watched file, only commit metadata is read (ADR 0024).
+    paths: [en-US.tsv, languages.tsv]
 discovery:
   query: 'gta6 OR gtavi OR "gta vi"' # " pushed:>DATE" is appended
   every_days: 7
@@ -56,5 +62,3 @@ discovery:
     ]
   # Likely malware lures, never reported or watched.
   blocklist: [yassine03jb-rgb/gta-6-pc-version-port-savelan]
-# Files above this size are never fetched; stats only.
-max_inline_bytes: 1048576

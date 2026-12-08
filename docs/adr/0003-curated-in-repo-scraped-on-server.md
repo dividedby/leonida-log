@@ -16,3 +16,7 @@ Curated data lives in `data/curated/*.yaml`, validated with zod, and is committe
 - Nothing scraped is ever committed; `.gitignore` covers local DB files.
 - Every curated item cites sources.
 - A candidate's display text is written or reviewed by hand before it shows.
+
+## Note (2026-12-07): game data is never stored
+
+ADR 0024 narrows what the server may keep. Official Rockstar material and datamines, data dumps and decompilations of the retail game are research input only. Neither the repo nor the server DB stores their content. For a datamine, the scraped store keeps only commit metadata.
