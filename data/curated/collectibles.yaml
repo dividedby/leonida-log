@@ -9966,7 +9966,7 @@ sets:
     visible_after_mission: gone-fishing
     evidence:
       basis: two-sources
-      note: 108 per PowerPyx and gta.wiki; the VI Field Guide tracker shows 100, taken as the 100% figure, which is also the trophy count. No source names an unlock mission; the VI Field Guide route and GTABase say scanning is available from the start, read as the first free-roam mission. Ahol street art and the 1010 murals do not count toward the 100.
+      note: "108 per PowerPyx and gta.wiki; the VI Field Guide tracker shows 100, taken as the 100% figure, which is also the trophy count. No source names an unlock mission; the VI Field Guide route and GTABase say scanning is available from the start, read as the first free-roam mission. Ahol street art and the 1010 murals do not count toward the 100. 108 in 5 categories, each its own sub-entry under Progress, Collections, WAiNK Locations (PowerPyx): 31 Landmarks, 35 Curiosities, 23 Sculptures, 4 Peewees Billboards, 15 No Flusher Tags, so each spot's `section` is its category. Billboards and tags have no in-game names (PowerPyx: the progress menu does not track them individually), so they are counted only. Owner rulings (2026-12-08): 1 spots, by category (the set counts spots: `total: 108`, `completion_target: 100` unchanged, no `unit`, no `counts`); 2 agreed street, best-guess (name and district rest on PowerPyx and the VI Field Guide, two-sources; a street, business or landmark goes in a line only where the VI Field Guide's text and one independent guide agree, gtaboss, allthings.how or Gfinity and finalboss counted as one, best-guess; otherwise the line has the name and district only); 3 No Flusher tags are not in this PR; 4 three PRs: Mariana and Leonard counties (30), Kelly and Lummox (40), Vice-Dale County (38). Listed so far: Mariana and Leonard counties (30 of 108); Kelly and Lummox, then Vice-Dale County, follow."
     sources:
       - url: https://www.powerpyx.com/gta-6-all-waink-scan-locations/
         title: "PowerPyx: all WAiNK scan locations"
@@ -9980,6 +9980,823 @@ sets:
       - url: https://gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist
         title: "GTABase: GTA 6 100% completion guide and checklist"
         accessed: 2026-11-29
+    spots:
+      - id: waink-bobcat-key-experimental-home
+        area: leonida-keys
+        section: "Landmarks"
+        location: "Bobcat Key Experimental Home: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: 'Bobcat Key Experimental Home, Bobcat Key: PowerPyx (number 4 on its landmark page; Mariana County > Bobcat Key) and the VI Field Guide (Landmarks #4; Mariana County, Bobcat Key) print the same in-game name; county and district are the same in both. The VI Field Guide has no direction text for it. Gfinity (tier C): "Just off the shore of Bobcat Key, scan what is left of the sunken, concrete home.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Bobcat Key", "Center the sunken concrete remains of the Bobcat Key Experimental Home just off the coastline of Bobcat Key.". allthings.how (tier B to C): table row(s) "Bobcat Key Experimental Home Bobcat Key". gtaboss (tier C): "Bobcat Key Experimental Home Bobcat Key, Mariana County". No street, business or landmark agrees: the VI Field Guide gives no direction text, so there is nothing for an independent guide to agree with. Owner ruling 2 (2026-12-08): the line takes the name and district only. Basis two-sources. Area: Bobcat Key has no area of its own, so the row takes leonida-keys, the finest existing area (street art ruling 4 rule); precedent: cards-wrath-17 and cards-jack-of-hearts-35 (Bobcat Key, leonida-keys). Gate: gone-fishing. Mariana County default (the set''s gate, as the card sets'' Mariana rows); no POI or mission shares the name. No POI or mission named in the sources for this row is gated later than it. The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-landmark-scan-locations/
+            title: "PowerPyx: all landmark scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-landmarks
+            title: "gtaboss: GTA 6 WAiNK landmarks"
+            accessed: 2026-12-08
+      - id: waink-unidentified-building
+        area: leonard-county
+        section: "Landmarks"
+        location: "Unidentified Building: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Unidentified Building, Little Hardin Island: PowerPyx (number 8 on its landmark page; Leonard County > Little Hardin Island) and the VI Field Guide (Landmarks #8; Leonard County, Little Hardin Island) print the same in-game name; county and district are the same in both. The VI Field Guide has no direction text for it. Gfinity (tier C): "Southern island of the Little Hardin Island chain. Scan the door to the underground tunnel.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Sharktooth Island", "Focus on the door leading into the underground tunnel, located on the southernmost island of the Little Hardin chain.". allthings.how (tier B to C): table row(s) "Unidentified Building Little Hardin Island". gtaboss (tier C): "Unidentified Building Sharktooth Island, Little Hardin Island, Leonard County". No street, business or landmark agrees: the VI Field Guide gives no direction text, so there is nothing for an independent guide to agree with. Owner ruling 2 (2026-12-08): the line takes the name and district only. Basis two-sources. Conflict (district): PowerPyx: Little Hardin Island; VIFG: Little Hardin Island; Gfinity: southern island of the Little Hardin chain; finalboss: Sharktooth Island (area column), southernmost island of the Little Hardin chain; allthings.how: Little Hardin Island; gtaboss: Sharktooth Island, Little Hardin Island. The row follows: Little Hardin Island (PowerPyx, VIFG). Area: Little Hardin Island has no area of its own, so the row takes leonard-county, the finest existing area (street art ruling 4 rule); precedent: cards-jack-of-hearts-21 and underwater-33 (Little Hardin Island, leonard-county); POI st-lucia-lighthouse (same island, leonard-county). Gate: welcome-to-vice-city. Leonard County default (safe-bound: no chapter in the north before Chapter 3, as the card sets'' Leonard rows). No POI or mission named in the sources for this row is gated later than it. The scan point is a door to an underground tunnel on the island''s outside; no source describes a break-in (PowerPyx: every WAiNK scan is found outside buildings). (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-landmark-scan-locations/
+            title: "PowerPyx: all landmark scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-landmarks
+            title: "gtaboss: GTA 6 WAiNK landmarks"
+            accessed: 2026-12-08
+      - id: waink-thicc-herbie
+        area: leonida-keys
+        section: "Landmarks"
+        location: "Thicc Herbie: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: 'Thicc Herbie, Abismo Key: PowerPyx (number 9 on its landmark page; Mariana County > Abismo Key) and the VI Field Guide (Landmarks #9; Mariana County, Abismo Key) print the same in-game name; county and district are the same in both. The VI Field Guide has no direction text for it. Gfinity (tier C): "Scan the large blimp on Maroon Key from the parking lot on the side of the Sunbelt Hwy in Abismo Key.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Abismo Key", "Scan the massive blimp over Maroon Key while standing in the parking lot beside Sunbelt Hwy in Abismo Key.". allthings.how (tier B to C): table row(s) "Thicc Herbie Abismo Key". gtaboss (tier C): "Thicc Herbie Abismo Key, Mariana County". No street, business or landmark agrees: the VI Field Guide gives no direction text, so there is nothing for an independent guide to agree with. Owner ruling 2 (2026-12-08): the line takes the name and district only. Basis two-sources. Area: Abismo Key has no area of its own, so the row takes leonida-keys, the finest existing area (street art ruling 4 rule); precedent: cards-flamingos-08, cards-jack-of-hearts-24, cards-right-wing-22 (Abismo Key, leonida-keys). Gate: gone-fishing. Mariana County default; no POI or mission shares the name. No POI or mission named in the sources for this row is gated later than it. The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-landmark-scan-locations/
+            title: "PowerPyx: all landmark scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-landmarks
+            title: "gtaboss: GTA 6 WAiNK landmarks"
+            accessed: 2026-12-08
+      - id: waink-riquezas-keys-radome
+        area: leonida-keys
+        section: "Landmarks"
+        location: "Riquezas Keys Radome: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: 'Riquezas Keys Radome, Riquezas Keys: PowerPyx (number 10 on its landmark page; Mariana County > Riquezas Keys) and the VI Field Guide (Landmarks #10; Mariana County, Riquezas Keys) print the same in-game name; county and district are the same in both. The VI Field Guide has no direction text for it. Gfinity (tier C): "South side of the southern island in the Riquezas Keys. Scan the radome in the small facility.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Riquezas Keys", "Target the radome dome at the small complex on the south edge of the southernmost Riquezas Keys island.". allthings.how (tier B to C): table row(s) "Riquezas Keys Radome Riquezas Keys". gtaboss (tier C): "Riquezas Keys Radome Riquezas Keys, Mariana County". No street, business or landmark agrees: the VI Field Guide gives no direction text, so there is nothing for an independent guide to agree with. Owner ruling 2 (2026-12-08): the line takes the name and district only. Basis two-sources. Area: Riquezas Keys has no area of its own, so the row takes leonida-keys, the finest existing area (street art ruling 4 rule); precedent: cards-penetrators-24 and cards-antm-18 (Riquezas Keys, leonida-keys). Gate: gone-fishing. Mariana County default; no POI or mission shares the name. No POI or mission named in the sources for this row is gated later than it. The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-landmark-scan-locations/
+            title: "PowerPyx: all landmark scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-landmarks
+            title: "gtaboss: GTA 6 WAiNK landmarks"
+            accessed: 2026-12-08
+      - id: waink-st-lucia-lighthouse
+        area: leonard-county
+        section: "Landmarks"
+        location: "St. Lucia Lighthouse: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'St. Lucia Lighthouse, Little Hardin Island: PowerPyx (number 13 on its landmark page; Leonard County > Little Hardin Island) and the VI Field Guide (Landmarks #13; Leonard County, Little Hardin Island) print the same in-game name; county and district are the same in both. The VI Field Guide has no direction text for it. Gfinity (tier C): "Northern part of Little Hardin Island, scan the sign at the bottom of the lighthouse.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Little Hardin Island", "Capture the sign mounted at the base of the lighthouse, on the northern section of Little Hardin Island.". allthings.how (tier B to C): table row(s) "St. Lucia Lighthouse Little Hardin Island". gtaboss (tier C): "St. Lucia Lighthouse Little Hardin Island, Leonard County". No street, business or landmark agrees: the VI Field Guide gives no direction text, so there is nothing for an independent guide to agree with. Owner ruling 2 (2026-12-08): the line takes the name and district only. Basis two-sources. Area: Little Hardin Island has no area of its own, so the row takes leonard-county, the finest existing area (street art ruling 4 rule); precedent: POI st-lucia-lighthouse (leonard-county); cards-jack-of-hearts-21 (Little Hardin Island, leonard-county). Gate: welcome-to-vice-city. At-POI rule: the POI st-lucia-lighthouse is gated welcome-to-vice-city, the same as the Leonard County default; the name may be used at that gate. No POI or mission named in the sources for this row is gated later than it. The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-landmark-scan-locations/
+            title: "PowerPyx: all landmark scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-landmarks
+            title: "gtaboss: GTA 6 WAiNK landmarks"
+            accessed: 2026-12-08
+      - id: waink-pelican-valley-observation-tower
+        area: grassrivers
+        section: "Landmarks"
+        location: "Pelican Valley Observation Tower: placeholder."
+        visible_after_mission: gear-up
+        evidence:
+          basis: two-sources
+          note: 'Pelican Valley Observation Tower, Grassrivers: PowerPyx (number 15 on its landmark page; Mariana County > Grassrivers) and the VI Field Guide (Landmarks #15; Mariana County, Grassrivers) print the same in-game name; county and district are the same in both. VI Field Guide direction text: "North of Marshland Animal Park." Gfinity (tier C): "Eastern Grassrivers off of Sweetbay Rd, scan the tower from on top of the walkway going up.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Grassrivers", "Frame the Pelican Valley Observation Tower from the pedestrian walkway leading up to it, off Sweetbay Rd in eastern Grassrivers.". allthings.how (tier B to C): table row(s) "Pelican Valley Observation Tower Hamlet". gtaboss (tier C): "Pelican Valley Observation Tower Snappy''s Meat Shack, Grassrivers, Mariana County". No street, business or landmark agrees: none of the roads, businesses or landmarks in the VI Field Guide''s text is named for this spot by gtaboss, allthings.how or Gfinity and finalboss, and a different business nearby is not agreement. Owner ruling 2 (2026-12-08): the line takes the name and district only. Basis two-sources. Conflict (district): PowerPyx: Grassrivers; VIFG: Grassrivers; Gfinity: eastern Grassrivers; finalboss: Grassrivers; allthings.how: Hamlet (our Hamlet is a Vice-Dale County district); gtaboss: Grassrivers, Mariana County. The row follows: Grassrivers (PowerPyx, VIFG). Area: grassrivers is an area of its own for Grassrivers; precedent: POI pelican-valley-observation-tower (grassrivers). Gate: gear-up. At-POI rule and later-gated lead name: the POI pelican-valley-observation-tower (a viewpoint) is gated gear-up (3), later than gone-fishing (2), and the in-game name is the POI''s name, so the row takes gear-up. No POI or mission named in the sources for this row is gated later than it. The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-landmark-scan-locations/
+            title: "PowerPyx: all landmark scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-landmarks
+            title: "gtaboss: GTA 6 WAiNK landmarks"
+            accessed: 2026-12-08
+      - id: waink-belpoint-lighthouse
+        area: leonida-keys
+        section: "Landmarks"
+        location: "Belpoint Lighthouse: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: 'Belpoint Lighthouse, Belpoint: PowerPyx (number 17 on its landmark page; Mariana County > Belpoint) and the VI Field Guide (Landmarks #17; Mariana County, Belpoint) print the same in-game name; county and district are the same in both. VI Field Guide direction text: "On the southern tip of Belpoint, the island west of Capri. Moor at the dock and walk to the settlement in the south." Gfinity (tier C): "Southern tip of Belpoint, scan the metal lighthouse.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Belpoint", "Target the metallic Belpoint Lighthouse located at the southern tip of Belpoint.". allthings.how (tier B to C): table row(s) "Belpoint Lighthouse Belpoint". gtaboss (tier C): "Belpoint Lighthouse Belpoint, Mariana County". Dexerto (tier C, a partial list): "WAiNK landmark to scan in Capri.". No street, business or landmark agrees: none of the roads, businesses or landmarks in the VI Field Guide''s text is named for this spot by gtaboss, allthings.how or Gfinity and finalboss, and a different business nearby is not agreement. Owner ruling 2 (2026-12-08): the line takes the name and district only. Basis two-sources. Position-only overlap, not counted as agreement (not a street, business or landmark): southern tip of Belpoint (VIFG, Gfinity, finalboss). Conflict (district): PowerPyx: Belpoint; VIFG: Belpoint (the island west of Capri); Gfinity: Belpoint; finalboss: Belpoint; allthings.how: Belpoint; gtaboss: Belpoint, Mariana County; Dexerto: Capri. The row follows: Belpoint (PowerPyx, VIFG). Area: Belpoint has no area of its own, so the row takes leonida-keys, the finest existing area (street art ruling 4 rule); precedent: underwater-29 (Capri Sound Carcass, by Belpoint''s southern end, leonida-keys); the Kenton Belpoint Strait rows (kenton-31 to 35) sit on mariana-county, the one precedent that differs. Gate: gone-fishing. Mariana County default; no POI or mission shares the name (checked: pois.yaml, missions.yaml, items). No POI or mission named in the sources for this row is gated later than it. The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-landmark-scan-locations/
+            title: "PowerPyx: all landmark scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-landmarks
+            title: "gtaboss: GTA 6 WAiNK landmarks"
+            accessed: 2026-12-08
+          - url: https://www.dexerto.com/wikis/gta-6/waink-scan-and-landmark-locations/
+            title: "Dexerto: all WAiNK scan and landmark locations"
+            accessed: 2026-12-08
+      - id: waink-badger-r-and-d-tower
+        area: key-lento
+        section: "Landmarks"
+        location: "Badger R&D Tower: placeholder."
+        visible_after_mission: gear-up
+        evidence:
+          basis: two-sources
+          note: 'Badger R&D Tower, Key Lento: PowerPyx (number 25 on its landmark page; Mariana County > Key Lento) and the VI Field Guide (Landmarks #25; Mariana County, Key Lento) print the same in-game name; county and district are the same in both. VI Field Guide direction text: "On Sunset Dr, across from Donnie’s trailer." Gfinity (tier C): "Western side of central Key Lento, scan the large concrete tower.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Key Lento", "Focus on the tall concrete Badger R&D Tower standing on the west side of central Key Lento.". allthings.how (tier B to C): table row(s) "Badger R&D Tower Key Lento". gtaboss (tier C): "Badger R&D Tower Nifty Threads Island Wear, Key Lento, Mariana County". Dexerto (tier C, a partial list): "WAiNK landmark to scan in Key Lento.". No street, business or landmark agrees: none of the roads, businesses or landmarks in the VI Field Guide''s text is named for this spot by gtaboss, allthings.how or Gfinity and finalboss, and a different business nearby is not agreement. Owner ruling 2 (2026-12-08): the line takes the name and district only. Basis two-sources. Area: key-lento is an area of its own for Key Lento; precedent: POI badger-r-and-d-tower (key-lento); many card rows (key-lento). Gate: gear-up. At-POI rule and later-gated lead name: the POI badger-r-and-d-tower is gated gear-up (3), later than gone-fishing (2), and the in-game name is the POI''s name, so the row takes gear-up. gtaboss''s nearest business Nifty Threads Island Wear is also a gear-up POI. Later-gated names in the sources for this row, never named in its line: Sunset Dr (names the mission Sunset, number 83; this row''s gate gear-up is number 3). The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-landmark-scan-locations/
+            title: "PowerPyx: all landmark scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-landmarks
+            title: "gtaboss: GTA 6 WAiNK landmarks"
+            accessed: 2026-12-08
+          - url: https://www.dexerto.com/wikis/gta-6/waink-scan-and-landmark-locations/
+            title: "Dexerto: all WAiNK scan and landmark locations"
+            accessed: 2026-12-08
+      - id: waink-derelict-spy-vessel
+        area: leonida-keys
+        section: "Curiosities"
+        location: "Derelict Spy Vessel: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: 'Derelict Spy Vessel, Permit Keys: PowerPyx (number 4 on its curiosities page; Mariana County > Permit Keys) and the VI Field Guide (Curiosities #4; Mariana County, Permit Keys) print the same in-game name; county and district are the same in both. VI Field Guide direction text: "On the beach at the southern tip of the southeasternmost island in the chain, one of the long, narrow ones." Gfinity (tier C): "Southeastern island of the Permit Keys, scan the beached boat on the southern beach.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Permit Keys", "Scan the Derelict Spy Vessel beached on the southern shore of the southeastern Permit Keys island.". allthings.how (tier B to C): table row(s) "Derelict Spy Vessel Permit Keys". gtaboss (tier C): "Derelict Spy Vessel Permit Keys, Mariana County". No street, business or landmark agrees: none of the roads, businesses or landmarks in the VI Field Guide''s text is named for this spot by gtaboss, allthings.how or Gfinity and finalboss, and a different business nearby is not agreement. Owner ruling 2 (2026-12-08): the line takes the name and district only. Basis two-sources. Position-only overlap, not counted as agreement (not a street, business or landmark): southeasternmost island of the Permit Keys, southern beach (VIFG, Gfinity, finalboss). Conflict (category): PowerPyx: Curiosities #4; VIFG: Curiosities #4; Gfinity: Curiosities; finalboss: Curiosities; allthings.how: Curiosities #43; gtaboss: listed as its landmark #7 (its curiosities page omits it). The row follows: Curiosities (PowerPyx, VIFG). Area: Permit Keys has no area of its own, so the row takes leonida-keys, the finest existing area (street art ruling 4 rule); precedent: cards-jack-of-hearts-32 and cards-nine1nine-20 (Permit Keys, leonida-keys). Gate: gone-fishing. Mariana County default; no POI or mission shares the name. No POI or mission named in the sources for this row is gated later than it. The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/
+            title: "PowerPyx: all curiosities scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-landmarks
+            title: "gtaboss: GTA 6 WAiNK landmarks"
+            accessed: 2026-12-08
+      - id: waink-dead-sharks
+        area: grassrivers
+        section: "Curiosities"
+        location: "Dead Sharks: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: 'Dead Sharks, Wetman Bay: PowerPyx (number 6 on its curiosities page; Mariana County > Wetman Bay) and the VI Field Guide (Curiosities #6; Mariana County, Wetman Bay) print the same in-game name; county and district are the same in both. VI Field Guide direction text: "On the large island west of Cottonmouth Lake. A group of stranded sharks is hard to miss." Gfinity (tier C): "Wetman Bay, scan the group of dead sharks on the coast of a long island.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Grassrivers", "Center your shot on the cluster of dead sharks lying along the coast of the long island in Wetman Bay.". allthings.how (tier B to C): table row(s) "Dead Sharks Pelican Valley". gtaboss (tier C): "Dead Sharks Fishing Shacks, Grassrivers, Mariana County"; "On the long sandy island southeast of the Fishing Shacks, where several dead sharks lie at the water''s edge. Scan them with the WAiNK app."; "One we scanned ourselves is a group of dead sharks lying at the water''s edge on a sandy island.". No street, business or landmark agrees: none of the roads, businesses or landmarks in the VI Field Guide''s text is named for this spot by gtaboss, allthings.how or Gfinity and finalboss, and a different business nearby is not agreement. Owner ruling 2 (2026-12-08): the line takes the name and district only. Basis two-sources. Position-only overlap, not counted as agreement (not a street, business or landmark): an island (VIFG large, Gfinity long, gtaboss long and sandy). Conflict (district): PowerPyx: Wetman Bay; VIFG: Wetman Bay; Gfinity: Wetman Bay; finalboss: Grassrivers (area column), island in Wetman Bay; allthings.how: Pelican Valley; gtaboss: Grassrivers, near the Fishing Shacks. The row follows: Wetman Bay (PowerPyx, VIFG). Conflict (landmark the island lies by): VIFG: west of Cottonmouth Lake; gtaboss: southeast of the Fishing Shacks. The row follows: neither named. Area: Wetman Bay has no area of its own, so the row takes grassrivers, the finest existing area (street art ruling 4 rule); precedent: no Wetman Bay row exists; Cottonmouth Lake rows sit on grassrivers (cards-pounders-19); gtaboss, finalboss and allthings.how put the spot in Grassrivers or Pelican Valley. Gate: gone-fishing. Mariana County default; no POI or mission shares the name. Later-gated names in the sources for this row, never named in its line: Pelican Valley (words inside the poi Pelican Valley Observation Tower, number 3; this row''s gate gone-fishing is number 2). The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/
+            title: "PowerPyx: all curiosities scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-curiosities
+            title: "gtaboss: GTA 6 WAiNK curiosities"
+            accessed: 2026-12-08
+      - id: waink-beach-party-site
+        area: leonida-keys
+        section: "Curiosities"
+        location: "Beach Party Site: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: 'Beach Party Site, Permit Keys: PowerPyx (number 8 on its curiosities page; Mariana County > Permit Keys) and the VI Field Guide (Curiosities #8; Mariana County, Permit Keys) print the same in-game name; county and district are the same in both. VI Field Guide direction text: "On the central island of the group, the one with a big patch of green. Scan the wooden hut with the orange Fizzazz sign." Gfinity (tier C): "Middle Island in the Permit Keys, scan the small wooden platform on the beach near the dock off the eastern coast.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Permit Keys", "Photograph the small wooden platform located right by the dock along the eastern shore of the central Permit Keys island.". allthings.how (tier B to C): table row(s) "Beach Party Site Permit Keys". gtaboss (tier C): "Beach Party Site Permit Keys, Mariana County". Dexerto (tier C, a partial list): "WAiNK curiosity to scan in Southwind.". No street, business or landmark agrees: none of the roads, businesses or landmarks in the VI Field Guide''s text is named for this spot by gtaboss, allthings.how or Gfinity and finalboss, and a different business nearby is not agreement. Owner ruling 2 (2026-12-08): the line takes the name and district only. Basis two-sources. Position-only overlap, not counted as agreement (not a street, business or landmark): the central island of the Permit Keys (VIFG, Gfinity, finalboss). Conflict (what is scanned): VIFG: wooden hut with an orange Fizzazz sign; Gfinity: small wooden platform on the beach near the dock off the eastern coast; finalboss: small wooden platform by the dock on the eastern shore. The row follows: neither named. Conflict (district): PowerPyx: Permit Keys; VIFG: Permit Keys; Dexerto: Southwind. The row follows: Permit Keys (PowerPyx, VIFG). Area: Permit Keys has no area of its own, so the row takes leonida-keys, the finest existing area (street art ruling 4 rule); precedent: cards-jack-of-hearts-32 (Permit Keys'' central island, leonida-keys) and cards-nine1nine-20. Gate: gone-fishing. Mariana County default; no POI or mission shares the name (Fizzazz appears in no item, POI or mission). No POI or mission named in the sources for this row is gated later than it. The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/
+            title: "PowerPyx: all curiosities scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-curiosities
+            title: "gtaboss: GTA 6 WAiNK curiosities"
+            accessed: 2026-12-08
+          - url: https://www.dexerto.com/wikis/gta-6/waink-scan-and-landmark-locations/
+            title: "Dexerto: all WAiNK scan and landmark locations"
+            accessed: 2026-12-08
+      - id: waink-halloween-house
+        area: capri
+        section: "Curiosities"
+        location: "Halloween House: placeholder."
+        visible_after_mission: gear-up
+        evidence:
+          basis: two-sources
+          note: 'Halloween House, Capri: PowerPyx (number 13 on its curiosities page; Mariana County > Capri) and the VI Field Guide (Curiosities #13; Mariana County, Capri) print the same in-game name; county and district are the same in both. The VI Field Guide has no direction text for it. Gfinity (tier C): "Central Capri, scan the house fully decked out in Halloween decorations.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Capri", "Center the camera on the house decorated for Halloween in central Capri.". allthings.how (tier B to C): table row(s) "Halloween House Capri". gtaboss (tier C): "Halloween House Capri Classic, Capri, Mariana County". No street, business or landmark agrees: the VI Field Guide gives no direction text, so there is nothing for an independent guide to agree with. Owner ruling 2 (2026-12-08): the line takes the name and district only. Basis two-sources. Area: capri is an area of its own for Capri; precedent: POI halloween-house (capri). Gate: gear-up. At-POI rule and later-gated lead name: the POI halloween-house (an easter egg, name "Halloween house") is gated gear-up (3), later than gone-fishing (2), and the in-game name is the POI''s name, so the row takes gear-up. gtaboss''s nearest business Capri Classic is also a gear-up POI. No POI or mission named in the sources for this row is gated later than it. The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/
+            title: "PowerPyx: all curiosities scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-curiosities
+            title: "gtaboss: GTA 6 WAiNK curiosities"
+            accessed: 2026-12-08
+      - id: waink-christmas-house
+        area: key-lento
+        section: "Curiosities"
+        location: "Christmas House: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: 'Christmas House, Key Lento: PowerPyx (number 14 on its curiosities page; Mariana County > Key Lento) and the VI Field Guide (Curiosities #14; Mariana County, Key Lento) print the same in-game name; county and district are the same in both. VI Field Guide direction text: "On Sunset Dr. You can’t miss the festive lights." Gfinity (tier C): "Central Key Lento, scan the house fully decked out in Christmas decorations.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Key Lento", "Capture the house fully covered in Christmas decorations located in central Key Lento.". allthings.how (tier B to C): table row(s) "Christmas House Key Lento". gtaboss (tier C): "Christmas House Fleeca, Key Lento, Mariana County". No street, business or landmark agrees: none of the roads, businesses or landmarks in the VI Field Guide''s text is named for this spot by gtaboss, allthings.how or Gfinity and finalboss, and a different business nearby is not agreement. Owner ruling 2 (2026-12-08): the line takes the name and district only. Basis two-sources. Area: key-lento is an area of its own for Key Lento; precedent: many card rows (key-lento). Gate: gone-fishing. Mariana County default; no POI or mission shares the name. Later-gated names in the sources for this row, never named in its line: Sunset Dr (names the mission Sunset, number 83; this row''s gate gone-fishing is number 2); Key Lento (words inside the poi Billie''s Key Lento Gift Shop, number 3; this row''s gate gone-fishing is number 2); Key Lento (words inside the poi Key Lento Kahuna, number 3; this row''s gate gone-fishing is number 2). The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/
+            title: "PowerPyx: all curiosities scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-curiosities
+            title: "gtaboss: GTA 6 WAiNK curiosities"
+            accessed: 2026-12-08
+      - id: waink-noflusher-homestead
+        area: grassrivers
+        section: "Curiosities"
+        location: "Noflusher Homestead: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: 'Noflusher Homestead, Wetman Bay: PowerPyx (number 16 on its curiosities page; Mariana County > Wetman Bay) and the VI Field Guide (Curiosities #16; Mariana County, Wetman Bay) print the same in-game name; county and district are the same in both. VI Field Guide direction text: "On the oddly shaped island west of Pelican Valley. Look for the body on a toilet, then scan the plain building beside it." Gfinity (tier C): "Wetman Bay, scan the main building of the homestead on a Y-shaped island.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Grassrivers", "Scan the main building of the homestead located on a Y-shaped island in Wetman Bay.". allthings.how (tier B to C): table row(s) "NoFlusher Homestead Watson Bay". gtaboss (tier C): "NoFlusher Homestead Watson Bay, Mariana County". No street, business or landmark agrees: none of the roads, businesses or landmarks in the VI Field Guide''s text is named for this spot by gtaboss, allthings.how or Gfinity and finalboss, and a different business nearby is not agreement. Owner ruling 2 (2026-12-08): the line takes the name and district only. Basis two-sources. Position-only overlap, not counted as agreement (not a street, business or landmark): an irregularly shaped island (VIFG oddly shaped, Gfinity and finalboss Y-shaped); one main building (VIFG plain building, Gfinity and finalboss main building). Conflict (district): PowerPyx: Wetman Bay; VIFG: Wetman Bay; Gfinity: Wetman Bay; finalboss: Grassrivers (area column), Wetman Bay; allthings.how: Watson Bay; gtaboss: Watson Bay. The row follows: Wetman Bay (PowerPyx, VIFG). Conflict (spelling of the name): PowerPyx: Noflusher Homestead; VIFG: Noflusher Homestead; Gfinity: NoFlusher Homestead; gtaboss: NoFlusher Homestead; allthings.how: NoFlusher Homestead; finalboss: No Flusher Homestead; GameWith: No Flushers: Homestead (Japanese). The row follows: Noflusher Homestead (PowerPyx, VIFG). Area: Wetman Bay has no area of its own, so the row takes grassrivers, the finest existing area (street art ruling 4 rule); precedent: no Wetman Bay row exists; Cottonmouth Lake rows sit on grassrivers (cards-pounders-19); finalboss puts it in Grassrivers, and Watson Bay (gtaboss, allthings.how) is a district of grassrivers. Gate: gone-fishing. Mariana County default; no POI or mission shares the name. Later-gated names in the sources for this row, never named in its line: Pelican Valley (words inside the poi Pelican Valley Observation Tower, number 3; this row''s gate gone-fishing is number 2). The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/
+            title: "PowerPyx: all curiosities scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-curiosities
+            title: "gtaboss: GTA 6 WAiNK curiosities"
+            accessed: 2026-12-08
+      - id: waink-desert-island-piano
+        area: leonida-keys
+        section: "Curiosities"
+        location: "Desert Island Piano: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: 'Desert Island Piano, Shoeless Keys: PowerPyx (number 20 on its curiosities page; Mariana County > Shoeless Keys) and the VI Field Guide (Curiosities #20; Mariana County, Shoeless Keys) print the same in-game name; county and district are the same in both. VI Field Guide direction text: "On a very small island in the west of the Shoeless Keys, south of Cottonmouth Lake. The piano stands in the middle." Gfinity (tier C): "Far western area of the Shoeless Keys, scan the piano in the middle of the small island.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Shoeless Keys", "Target the isolated piano placed directly in the center of the westernmost islet of Shoeless Keys.". allthings.how (tier B to C): table row(s) "Desert Island Piano Maroon Key". gtaboss (tier C): "Desert Island Piano Shoeless Keys, Mariana County". No street, business or landmark agrees: none of the roads, businesses or landmarks in the VI Field Guide''s text is named for this spot by gtaboss, allthings.how or Gfinity and finalboss, and a different business nearby is not agreement. Owner ruling 2 (2026-12-08): the line takes the name and district only. Basis two-sources. Position-only overlap, not counted as agreement (not a street, business or landmark): a very small island in the far west of the Shoeless Keys, the piano in the middle (VIFG, Gfinity, finalboss). Conflict (district): PowerPyx: Shoeless Keys; VIFG: Shoeless Keys; Gfinity: Shoeless Keys; finalboss: Shoeless Keys; allthings.how: Maroon Key; gtaboss: Shoeless Keys, Mariana County. The row follows: Shoeless Keys (PowerPyx, VIFG). Area: Shoeless Keys has no area of its own, so the row takes leonida-keys, the finest existing area (street art ruling 4 rule); precedent: cards-swingers-05 and cards-ed-comics-09 (Shoeless Keys, leonida-keys). Gate: gone-fishing. Mariana County default; no POI or mission shares the name. No POI or mission named in the sources for this row is gated later than it. The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/
+            title: "PowerPyx: all curiosities scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-curiosities
+            title: "gtaboss: GTA 6 WAiNK curiosities"
+            accessed: 2026-12-08
+      - id: waink-belville-topiary
+        area: belville
+        section: "Curiosities"
+        location: "Belville Topiary: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Belville Topiary, Belville: PowerPyx (number 22 on its curiosities page; South Leonard County > Belville) and the VI Field Guide (Curiosities #22; Leonard County, Belville) print the same in-game name; the county label differs (South Leonard County against Leonard County), the district is the same (Belville). The VI Field Guide has no direction text for it. Gfinity (tier C): "Southern Belville, scan the topiary shaped like a snake in the backyard of a white house on Harmony Dr.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Belville", "Focus on the snake-shaped topiary in the backyard of the white house on Harmony Dr, in southern Belville.". allthings.how (tier B to C): table row(s) "Belville Topiary Belville". gtaboss (tier C): "Belville Topiary Taco Bomb, Belville, Leonard County". No street, business or landmark agrees: the VI Field Guide gives no direction text, so there is nothing for an independent guide to agree with. Owner ruling 2 (2026-12-08): the line takes the name and district only. Basis two-sources. Conflict (county label): PowerPyx: South Leonard County; VIFG: Leonard County; gtaboss: Leonard County. The row follows: Leonard County (PowerPyx''s South Leonard County is a sub-label of it). Area: belville is an area of its own for Belville; precedent: cards-flamingos-05 and cards-flamingos-07 (Belville, belville); belville''s parent is leonard-county. Gate: welcome-to-vice-city. Leonard County default (safe-bound: no chapter in the north before Chapter 3, as the card sets'' Leonard rows, e.g. cards-flamingos-05). No POI or mission named in the sources for this row is gated later than it. The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/
+            title: "PowerPyx: all curiosities scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-curiosities
+            title: "gtaboss: GTA 6 WAiNK curiosities"
+            accessed: 2026-12-08
+      - id: waink-abismo-key-carcass
+        area: leonida-keys
+        section: "Curiosities"
+        location: "Abismo Key Carcass: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: 'Abismo Key Carcass, Abismo Key: PowerPyx (number 23 on its curiosities page; Mariana County > Abismo Key) and the VI Field Guide (Curiosities #23; Mariana County, Abismo Key) print the same in-game name; county and district are the same in both. VI Field Guide direction text: "On the southern shore of Abismo Key. Scan the animal carcass lying on the beach." Gfinity (tier C): "Southern shore of Abismo Key. Scan the carcass of a strange creature.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Abismo Key", "Photograph the strange creature carcass lying on the southern shore of Abismo Key.". allthings.how (tier B to C): table row(s) "Abismo Key Carcass Abismo Key". gtaboss (tier C): "Abismo Key Carcass Abismo Key, Mariana County". Dexerto (tier C, a partial list): "WAiNK curiosity to scan near Southwind.". No street, business or landmark agrees: none of the roads, businesses or landmarks in the VI Field Guide''s text is named for this spot by gtaboss, allthings.how or Gfinity and finalboss, and a different business nearby is not agreement. Owner ruling 2 (2026-12-08): the line takes the name and district only. Basis two-sources. Position-only overlap, not counted as agreement (not a street, business or landmark): southern shore of Abismo Key (VIFG, Gfinity, finalboss). Conflict (district): PowerPyx: Abismo Key; VIFG: Abismo Key; Dexerto: near Southwind. The row follows: Abismo Key (PowerPyx, VIFG). Area: Abismo Key has no area of its own, so the row takes leonida-keys, the finest existing area (street art ruling 4 rule); precedent: cards-flamingos-08 and cards-right-wing-22 (Abismo Key, leonida-keys). Gate: gone-fishing. Mariana County default; no POI or mission shares the name. No POI or mission named in the sources for this row is gated later than it. The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/
+            title: "PowerPyx: all curiosities scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-curiosities
+            title: "gtaboss: GTA 6 WAiNK curiosities"
+            accessed: 2026-12-08
+          - url: https://www.dexerto.com/wikis/gta-6/waink-scan-and-landmark-locations/
+            title: "Dexerto: all WAiNK scan and landmark locations"
+            accessed: 2026-12-08
+      - id: waink-wetman-bay-carcass
+        area: grassrivers
+        section: "Curiosities"
+        location: "Wetman Bay Carcass: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: 'Wetman Bay Carcass, Wetman Bay: PowerPyx (number 24 on its curiosities page; Mariana County > Wetman Bay) and the VI Field Guide (Curiosities #24; Mariana County, Wetman Bay) print the same in-game name; county and district are the same in both. VI Field Guide direction text: "On a small island in Wetman Bay. Mind the alligators." Gfinity (tier C): "Southern shore of a central island in Wetman Bay. Scan the carcass of a strange creature.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Grassrivers", "Capture the strange creature carcass resting on the southern beach of a central Wetman Bay island.". allthings.how (tier B to C): table row(s) "Wetman Bay Carcass Pelican Valley". gtaboss (tier C): "Wetman Bay Carcass Grassrivers, Mariana County". No street, business or landmark agrees: none of the roads, businesses or landmarks in the VI Field Guide''s text is named for this spot by gtaboss, allthings.how or Gfinity and finalboss, and a different business nearby is not agreement. Owner ruling 2 (2026-12-08): the line takes the name and district only. Basis two-sources. Position-only overlap, not counted as agreement (not a street, business or landmark): an island in Wetman Bay (VIFG small, Gfinity and finalboss central). Conflict (district): PowerPyx: Wetman Bay; VIFG: Wetman Bay; Gfinity: Wetman Bay; finalboss: Grassrivers (area column), Wetman Bay; allthings.how: Pelican Valley; gtaboss: Grassrivers. The row follows: Wetman Bay (PowerPyx, VIFG). Conflict (island size): VIFG: small island; Gfinity: central island; finalboss: central island. The row follows: neither stated. Area: Wetman Bay has no area of its own, so the row takes grassrivers, the finest existing area (street art ruling 4 rule); precedent: no Wetman Bay row exists; Cottonmouth Lake rows sit on grassrivers (cards-pounders-19); gtaboss and finalboss say Grassrivers, allthings.how Pelican Valley. Gate: gone-fishing. Mariana County default; no POI or mission shares the name. Later-gated names in the sources for this row, never named in its line: Pelican Valley (words inside the poi Pelican Valley Observation Tower, number 3; this row''s gate gone-fishing is number 2). The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/
+            title: "PowerPyx: all curiosities scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-curiosities
+            title: "gtaboss: GTA 6 WAiNK curiosities"
+            accessed: 2026-12-08
+      - id: waink-goose-key-carcass
+        area: leonida-keys
+        section: "Curiosities"
+        location: "Goose Key Carcass: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: 'Goose Key Carcass, Mile Zero Air Station: PowerPyx (number 25 on its curiosities page; Mariana County > Mile Zero Air Station) and the VI Field Guide (Curiosities #25; Mariana County, Mile Zero Air Station) print the same in-game name; county and district are the same in both. VI Field Guide direction text: "A meteorite lies right next to the carcass, near the water." Gfinity (tier C): "Northern shore of Mile Zero Air Station. Scan the carcass of a strange creature.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Mile Zero Air Station", "Focus the camera on the unusual creature carcass stranded along the northern shoreline of Mile Zero Air Station.". allthings.how (tier B to C): table row(s) "Goose Key Carcass Southwind". gtaboss (tier C): "Goose Key Carcass Southwind, Mariana County". No street, business or landmark agrees: none of the roads, businesses or landmarks in the VI Field Guide''s text is named for this spot by gtaboss, allthings.how or Gfinity and finalboss, and a different business nearby is not agreement. Owner ruling 2 (2026-12-08): the line takes the name and district only. Basis two-sources. Position-only overlap, not counted as agreement (not a street, business or landmark): near the water (VIFG), on the shore (Gfinity, finalboss). Conflict (district): PowerPyx: Mile Zero Air Station; VIFG: Mile Zero Air Station; Gfinity: Mile Zero Air Station; finalboss: Mile Zero Air Station; allthings.how: Southwind; gtaboss: Southwind, Mariana County. The row follows: Mile Zero Air Station (PowerPyx, VIFG). Area: Mile Zero Air Station has no area of its own, so the row takes leonida-keys, the finest existing area (street art ruling 4 rule); precedent: underwater-01 and underwater-25 (Mile Zero base, leonida-keys); Southwind rows (cards-pounders-13, reading-05) are leonida-keys too. Gate: gone-fishing. Mariana County default; no POI or mission shares the name. No POI or mission named in the sources for this row is gated later than it. The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/
+            title: "PowerPyx: all curiosities scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-curiosities
+            title: "gtaboss: GTA 6 WAiNK curiosities"
+            accessed: 2026-12-08
+      - id: waink-fingerpost
+        area: leonida-keys
+        section: "Curiosities"
+        location: "Fingerpost: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: 'Fingerpost, Permit Keys: PowerPyx (number 30 on its curiosities page; Mariana County > Permit Keys) and the VI Field Guide (Curiosities #30; Mariana County, Permit Keys) print the same in-game name; county and district are the same in both. VI Field Guide direction text: "On the largest island, in its sandy northern part, just east of Barrage Gun Supply. The post stands in a clump of trees and bushes." Gfinity (tier C): "Middle of the large central island in the Permit Keys. Scan the signpost.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Permit Keys", "Position the fingerpost sign in the center of the frame on the large central island of Permit Keys.". allthings.how (tier B to C): table row(s) "Fingerpost Permit Keys". gtaboss (tier C): "Fingerpost Near Goose Key Marina, Permit Keys, Mariana County". No street, business or landmark agrees: none of the roads, businesses or landmarks in the VI Field Guide''s text is named for this spot by gtaboss, allthings.how or Gfinity and finalboss, and a different business nearby is not agreement. Owner ruling 2 (2026-12-08): the line takes the name and district only. Basis two-sources. Position-only overlap, not counted as agreement (not a street, business or landmark): the large central island of the Permit Keys (VIFG largest island, Gfinity and finalboss large central island). Conflict (where on the island): VIFG: sandy northern part, just east of Barrage Gun Supply; Gfinity: middle of the island; finalboss: center of the frame on the large central island. The row follows: neither stated. Conflict (nearest place): VIFG: Barrage Gun Supply; gtaboss: Goose Key Marina. The row follows: neither named. Area: Permit Keys has no area of its own, so the row takes leonida-keys, the finest existing area (street art ruling 4 rule); precedent: cards-jack-of-hearts-32 and cards-nine1nine-20 (Permit Keys, leonida-keys). Gate: gone-fishing. Mariana County default. A later-gated POI sits near it in VIFG''s text (barrage-gun-supply, gear-up): a spot near a later-gated POI keeps its own gate, and the line does not name the POI. Later-gated names in the sources for this row, never named in its line: Barrage Gun Supply (names the poi Barrage Gun Supply, number 3; this row''s gate gone-fishing is number 2). The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/
+            title: "PowerPyx: all curiosities scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-curiosities
+            title: "gtaboss: GTA 6 WAiNK curiosities"
+            accessed: 2026-12-08
+      - id: waink-vibrant-pond
+        area: grassrivers
+        section: "Curiosities"
+        location: "Vibrant Pond: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: 'Vibrant Pond, Cottonmouth Lake: PowerPyx (number 32 on its curiosities page; Mariana County > Cottonmouth Lake) and the VI Field Guide (Curiosities #32; Mariana County, Cottonmouth Lake) print the same in-game name; county and district are the same in both. VI Field Guide direction text: "Off Longneck Trl, by the sign that says swimming is not recommended." Gfinity (tier C): "Southernmost island of Gullet Marsh. Scan the Advisory sign next to the edge of the lake with the dead fish.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Grassrivers", "Position the camera on the advisory sign standing at the lake’s edge beside dead fish, on the southernmost Gullet Marsh island.". allthings.how (tier B to C): table row(s) "Vibrant Pond Shoeless Keys". gtaboss (tier C): "Vibrant Pond Grassrivers, Mariana County". No street, business or landmark agrees: none of the roads, businesses or landmarks in the VI Field Guide''s text is named for this spot by gtaboss, allthings.how or Gfinity and finalboss, and a different business nearby is not agreement. Owner ruling 2 (2026-12-08): the line takes the name and district only. Basis two-sources. Position-only overlap, not counted as agreement (not a street, business or landmark): an advisory sign at the water''s edge (VIFG swimming-not-recommended sign, Gfinity advisory sign, finalboss advisory sign). Conflict (district): PowerPyx: Cottonmouth Lake; VIFG: Cottonmouth Lake; Gfinity: southernmost island of Gullet Marsh; finalboss: Grassrivers (area column), southernmost Gullet Marsh island; allthings.how: Shoeless Keys; gtaboss: Grassrivers. The row follows: Cottonmouth Lake (PowerPyx, VIFG). Area: Cottonmouth Lake has no area of its own, so the row takes grassrivers, the finest existing area (street art ruling 4 rule); precedent: cards-pounders-19 (Cottonmouth Lake, grassrivers). Gate: gone-fishing. Mariana County default; no POI or mission shares the name. No POI or mission named in the sources for this row is gated later than it. The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/
+            title: "PowerPyx: all curiosities scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-curiosities
+            title: "gtaboss: GTA 6 WAiNK curiosities"
+            accessed: 2026-12-08
+      - id: waink-unidentified-animal-pen-uap
+        area: watson-bay
+        section: "Curiosities"
+        location: "Unidentified Animal Pen (UAP): placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: 'Unidentified Animal Pen (UAP), Watson Bay: PowerPyx (number 33 on its curiosities page; Mariana County > Watson Bay) and the VI Field Guide (Curiosities #33; Mariana County, Watson Bay) print the same in-game name; county and district are the same in both. The VI Field Guide has no direction text for it. Gfinity (tier C): "Northern Watson Bay, scan the UFO-shaped animal barn in the backyard of a light blue house on Kingston Rd.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Watson Bay", "Frame the UFO-shaped animal barn situated in the backyard of the light-blue house on Kingston Rd in northern Watson Bay.". allthings.how (tier B to C): table row(s) "Unidentified Animal Pen (UAP) Watson Bay". gtaboss (tier C): "Unidentified Animal Pen (UAP) Jim''s Mini Mart, Watson Bay, Mariana County". No street, business or landmark agrees: the VI Field Guide gives no direction text, so there is nothing for an independent guide to agree with. Owner ruling 2 (2026-12-08): the line takes the name and district only. Basis two-sources. Area: watson-bay is an area of its own for Watson Bay; precedent: cards-ratface-08 (Kingston Rd, northern Watson Bay, watson-bay) and cards-flamingos-10. Gate: gone-fishing. Mariana County default; no POI or mission shares the name. No POI or mission named in the sources for this row is gated later than it. The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/
+            title: "PowerPyx: all curiosities scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-curiosities
+            title: "gtaboss: GTA 6 WAiNK curiosities"
+            accessed: 2026-12-08
+      - id: waink-plunge-masters-deep-sea-chalet
+        area: key-lento
+        section: "Curiosities"
+        location: "Plunge Masters Deep Sea Chalet: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: 'Plunge Masters Deep Sea Chalet, Key Lento: PowerPyx (number 35 on its curiosities page; Mariana County > Key Lento) and the VI Field Guide (Curiosities #35; Mariana County, Key Lento) print the same in-game name; county and district are the same in both. VI Field Guide direction text: "Scan the mural on the back wall of the Plunge Masters dive centre on Sunset Dr." Gfinity (tier C): "Southern Key Lento. Scan the mural on the side of the Plunge-Masters B.E.N.D.S. Certified Dive Center.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Key Lento", "Scan the mural decorating the side of the Plunge-Masters B.E.N.D.S Certified Dive Center building in southern Key Lento.". allthings.how (tier B to C): table row(s) "Plunge Masters Deep Sea Chalet Key Lento". gtaboss (tier C): "Plunge Masters Deep Sea Chalet The Wonder Whale Picnic Area, Key Lento, Mariana County". Street detail agreed: the Plunge Masters dive centre, a business, and the mural on its wall (VIFG, Gfinity/finalboss). Same name for the same spot in each (matched text: Gfinity "Scan the mural on the side of the Plunge-Masters B.E.N.D.S. Certified Dive Center"; finalboss "Scan the mural decorating the side of the Plunge-Masters B.E.N.D.S Certified Dive Center building"). Basis best-guess, as the underwater landmark ruling (ADR 0023 amendment) and owner ruling 2 (2026-12-08): the name and district rest on PowerPyx and the VI Field Guide, the street or landmark detail on the VI Field Guide agreeing with an independent guide. Position-only overlap, not counted as agreement (not a street, business or landmark): southern Key Lento (Gfinity, finalboss; VIFG gives Key Lento). Conflict (which wall): VIFG: back wall; Gfinity: side; finalboss: side. The row follows: neither stated. Conflict (nearest place): gtaboss: The Wonder Whale Picnic Area (a different place nearby, not agreement); VIFG: Sunset Dr. The row follows: neither named. Area: key-lento is an area of its own for Key Lento; precedent: many card rows (key-lento). Gate: gone-fishing. Mariana County default; no POI or mission shares the name (checked: no Plunge Masters POI). gtaboss''s nearest place, The Wonder Whale Picnic Area, sits by a gear-up POI; the spot keeps its own gate and the line does not name it. Later-gated names in the sources for this row, never named in its line: Sunset Dr (names the mission Sunset, number 83; this row''s gate gone-fishing is number 2); The Wonder Whale Picnic Area (names the poi The Wonder Whale, number 3; this row''s gate gone-fishing is number 2); Key Lento (words inside the poi Billie''s Key Lento Gift Shop, number 3; this row''s gate gone-fishing is number 2); Key Lento (words inside the poi Key Lento Kahuna, number 3; this row''s gate gone-fishing is number 2). The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/
+            title: "PowerPyx: all curiosities scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-curiosities
+            title: "gtaboss: GTA 6 WAiNK curiosities"
+            accessed: 2026-12-08
+      - id: waink-grassrivers-visitor-center-statue
+        area: leonida-keys
+        section: "Sculptures"
+        location: "Grassrivers Visitor Center Statue: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: 'Grassrivers Visitor Center Statue, Shoeless Keys: PowerPyx (number 4 on its sculptures page; Mariana County > Shoeless Keys) and the VI Field Guide (Sculptures #4; Mariana County, Shoeless Keys) print the same in-game name; county and district are the same in both. VI Field Guide direction text: "Right next to the Grassrivers Cafe & Deli on Old Fort Rd, on its west side." Gfinity (tier C): "Shoeless Keys. Scan the animal statue between the two halves of Old Fort Rd across from the Grassrivers Visitor Center.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Shoeless Keys", "Find the animal statue set between the two lanes of Old Fort Rd, directly opposite the Grassrivers Visitor Center in Shoeless Keys.". allthings.how (tier B to C): table row(s) "Grassrivers Visitor Center Statue Shoeless Keys"; "Grassrivers Visitor Center Statue Roundabout in front of the Grassrivers Visitor Center, Old Fort Rd On foot"; "This statue stands in the middle of the planted roundabout in front of the Grassrivers National Park Visitor Center, next to the park entrance sign and a flag. The pause map street label there is “Old Fort Rd”."; "Near the Grassrivers visitor center, the Grassrivers Visitor Center Statue stands in the roundabout in front of the building. It’s a bronze alligator with a rooster on its back, on a rock planter next to a flag pole, benches and lamp posts.". gtaboss (tier C): "Grassrivers Visitor Center Statue Grassrivers Cafe & Deli, Shoeless Keys, Mariana County". Street detail agreed: Old Fort Rd, a road (VIFG, Gfinity/finalboss, allthings.how); Grassrivers Cafe & Deli, a business (VIFG, gtaboss). Same name for the same spot in each (matched text: Gfinity "between the two halves of Old Fort Rd across from the Grassrivers Visitor Center"; finalboss "set between the two lanes of Old Fort Rd, directly opposite the Grassrivers Visitor Center"; allthings.how "The pause map street label there is ''Old Fort Rd''"; gtaboss "Grassrivers Cafe & Deli, Shoeless Keys"). Basis best-guess, as the underwater landmark ruling (ADR 0023 amendment) and owner ruling 2 (2026-12-08): the name and district rest on PowerPyx and the VI Field Guide, the street or landmark detail on the VI Field Guide agreeing with an independent guide. Position-only overlap, not counted as agreement (not a street, business or landmark): Grassrivers Visitor Center across the road (Gfinity, finalboss, allthings.how). Conflict (position): VIFG: right next to the Grassrivers Cafe & Deli, on its west side; Gfinity: between the two halves of Old Fort Rd, across from the visitor center; finalboss: between the two lanes of Old Fort Rd, opposite the visitor center; allthings.how: in the middle of the planted roundabout in front of the visitor center. The row follows: Old Fort Rd and the cafe, no side stated. Area: Shoeless Keys has no area of its own, so the row takes leonida-keys, the finest existing area (street art ruling 4 rule); precedent: cards-swingers-05 and cards-ed-comics-09 (Shoeless Keys, the Grassrivers Visitor Center, leonida-keys). Gate: gone-fishing. Mariana County default; no POI or mission shares the name (checked: no Grassrivers Cafe & Deli or Old Fort Rd POI). No POI or mission named in the sources for this row is gated later than it. The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/
+            title: "PowerPyx: all sculptures scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-sculptures
+            title: "gtaboss: GTA 6 WAiNK sculptures"
+            accessed: 2026-12-08
+      - id: waink-fatal-incursion-plaque
+        area: key-lento
+        section: "Sculptures"
+        location: "Fatal Incursion Plaque: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: 'Fatal Incursion Plaque, Key Lento: PowerPyx (number 6 on its sculptures page; Mariana County > Key Lento) and the VI Field Guide (Sculptures #6; Mariana County, Key Lento) print the same in-game name; county and district are the same in both. VI Field Guide direction text: "On the southwestern tip off the Sunbelt Hwy, west of the Barnacle Beauties salon." Gfinity (tier C): "Southern edge of Key Lento near the water. Scan the statues near the plaques.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Key Lento", "Scan the statues positioned by the plaques along the southern shoreline of Key Lento.". allthings.how (tier B to C): table row(s) "Fatal Incursion Plaque Maroon Key"; "Fatal Incursion Plaque South-west tip of Key Lento, by the old bridge Plaza in front of the steps"; "At the water’s edge, dark metal spheres, rings and spiky fins form a sculpture on a stepped stone plinth. You’ll find it in the park at Key Lento’s south-west tip, south of the highway and beside the old arched bridge. People have left flowers, candles and bottles on the steps; behind the sculpture, tall black stone slabs circle the area beneath banyan trees. As you enter the waterside park, the nearby-scan notice appears from about 30 m away. Scan from the plaza facing the steps for “FATAL INCURSION PLAQUE” and “WAiNK Sculptures 14 / 23”.". gtaboss (tier C): "Fatal Incursion Plaque Key Lento Marina, Key Lento, Mariana County". No street, business or landmark agrees: none of the roads, businesses or landmarks in the VI Field Guide''s text is named for this spot by gtaboss, allthings.how or Gfinity and finalboss, and a different business nearby is not agreement. Owner ruling 2 (2026-12-08): the line takes the name and district only. Basis two-sources. Position-only overlap, not counted as agreement (not a street, business or landmark): south-west tip of Key Lento (VIFG, allthings.how); Gfinity and finalboss say southern edge or shoreline. Conflict (district): PowerPyx: Key Lento; VIFG: Key Lento; Gfinity: Key Lento; finalboss: Key Lento; allthings.how: Maroon Key (table) and Key Lento (its own paragraph); gtaboss: Key Lento. The row follows: Key Lento (PowerPyx, VIFG). Conflict (highway): VIFG: Sunbelt Hwy; allthings.how: an unnamed highway to the north. The row follows: not named. Area: key-lento is an area of its own for Key Lento; precedent: many card rows (key-lento). Gate: gone-fishing. Mariana County default; no POI or mission shares the name. Later-gated names in the sources for this row, never named in its line: Key Lento (words inside the poi Billie''s Key Lento Gift Shop, number 3; this row''s gate gone-fishing is number 2); Key Lento (words inside the poi Key Lento Kahuna, number 3; this row''s gate gone-fishing is number 2). The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/
+            title: "PowerPyx: all sculptures scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-sculptures
+            title: "gtaboss: GTA 6 WAiNK sculptures"
+            accessed: 2026-12-08
+      - id: waink-triangler-sculpture
+        area: mariana-county
+        section: "Sculptures"
+        location: "Triangler Sculpture: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: 'Triangler Sculpture, Corsair Key: PowerPyx (number 7 on its sculptures page; Mariana County > Corsair Key) and the VI Field Guide (Sculptures #7; Mariana County, Corsair Key) print the same in-game name; county and district are the same in both. VI Field Guide direction text: "A fish-shaped monument just off the coast of Corsair Key. Scan it from the shore or a boat." Gfinity (tier C): "Southern portion of Corsair Key. Scan the marlin sculpture slightly off the coast.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Corsair Key", "Look just off the southern coast of Corsair Key to locate the marlin sculpture in the water.". allthings.how (tier B to C): table row(s) "TriAngler Sculpture Corsair Key"; "TriAngler Sculpture In the water off a car park on South Corsair Key On foot, begin where the rocks meet the water."; "TriAngler Sculpture is a tall metal marlin leaping off a pedestal in shallow water, just off a small waterfront car park on South Corsair Key beside the road bridge. The pause map puts it on the shore next to the road.". gtaboss (tier C): "Triangler Sculpture Shoeless Keys, Mariana County". No street, business or landmark agrees: none of the roads, businesses or landmarks in the VI Field Guide''s text is named for this spot by gtaboss, allthings.how or Gfinity and finalboss, and a different business nearby is not agreement. Owner ruling 2 (2026-12-08): the line takes the name and district only. Basis two-sources. Position-only overlap, not counted as agreement (not a street, business or landmark): just off the coast of (south) Corsair Key (VIFG, Gfinity, finalboss, allthings.how). Conflict (district): PowerPyx: Corsair Key; VIFG: Corsair Key; Gfinity: Corsair Key; finalboss: Corsair Key; allthings.how: Corsair Key; gtaboss: Shoeless Keys. The row follows: Corsair Key (PowerPyx, VIFG). Area: Corsair Key has no area of its own, so the row takes mariana-county, the finest existing area (street art ruling 4 rule); precedent: cards-manatees-16 and cards-ratface-14 (Corsair Key, mariana-county); Corsair Key has no leonida-keys row. Gate: gone-fishing. Mariana County default; no POI or mission shares the name. No POI or mission named in the sources for this row is gated later than it. The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/
+            title: "PowerPyx: all sculptures scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-sculptures
+            title: "gtaboss: GTA 6 WAiNK sculptures"
+            accessed: 2026-12-08
+      - id: waink-the-grand-turkey-of-capri
+        area: capri
+        section: "Sculptures"
+        location: "The Grand Turkey of Capri: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: 'The Grand Turkey of Capri, Capri: PowerPyx (number 18 on its sculptures page; Mariana County > Capri) and the VI Field Guide (Sculptures #18; Mariana County, Capri) print the same in-game name; county and district are the same in both. The VI Field Guide has no direction text for it. Gfinity (tier C): "Eastern Capri. Scan the turkey statue in the middle of the waterfront park.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Capri", "Capture the turkey statue situated in the center of the waterfront park in eastern Capri.". allthings.how (tier B to C): table row(s) "The Grand Turkey of Capri Capri"; "The Grand Turkey of Capri North-west corner of Tortoise Lake, Capri Upper-level park"; "Look in the upper-level park at the north-west corner of Tortoise Lake in Capri, on Kelly County’s west coast. About 90 m south of Temner Technologies, a large golden turkey stands on an octagonal stone plinth. The wall between the lake promenade and the park blocks the statue from view below, so climb the stone stairs on the west side. Scan it there for “THE GRAND TURKEY OF CAPRI” and “WAiNK Sculptures 15 / 23”.". gtaboss (tier C): "The Grand Turkey of Capri Mezzasega Espresso, Capri, Mariana County". No street, business or landmark agrees: the VI Field Guide gives no direction text, so there is nothing for an independent guide to agree with. Owner ruling 2 (2026-12-08): the line takes the name and district only. Basis two-sources. Conflict (where in Capri): Gfinity: eastern Capri, middle of the waterfront park; finalboss: center of the waterfront park in eastern Capri; allthings.how: upper-level park at the north-west corner of Tortoise Lake, 90 m south of Temner Technologies; stairs on the west side. The row follows: Capri only. Conflict (county): PowerPyx: Mariana County; VIFG: Mariana County; gtaboss: Mariana County; allthings.how: Capri on Kelly County''s west coast. The row follows: Mariana County (PowerPyx, VIFG). Area: capri is an area of its own for Capri; precedent: many card rows (capri). Gate: gone-fishing. Mariana County default; no POI or mission shares the name (checked: Temner Technologies, Tortoise Lake, Mezzasega Espresso are not POIs). No POI or mission named in the sources for this row is gated later than it. The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/
+            title: "PowerPyx: all sculptures scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-sculptures
+            title: "gtaboss: GTA 6 WAiNK sculptures"
+            accessed: 2026-12-08
+      - id: waink-the-wonder-whale
+        area: key-lento
+        section: "Sculptures"
+        location: "The Wonder Whale: placeholder."
+        visible_after_mission: gear-up
+        evidence:
+          basis: best-guess
+          note: 'The Wonder Whale, Key Lento: PowerPyx (number 21 on its sculptures page; Mariana County > Key Lento) and the VI Field Guide (Sculptures #21; Mariana County, Key Lento) print the same in-game name; county and district are the same in both. VI Field Guide direction text: "The whale south of The Wonder Whale shop, next to the Sunbelt Hwy." Gfinity (tier C): "Southern Key Lento. Scan the large whale statue next to the Sunbelt Hwy and Lemon St.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Key Lento", "Find the large whale statue located near the intersection of Sunbelt Hwy and Lemon St in southern Key Lento. Frame the statue in the center of your camera lens to register the scan.". allthings.how (tier B to C): table row(s) "The Wonder Whale Key Lento"; "The Wonder Whale Wonder Whale store, Sunbelt Hwy, Key Lento Roadside"; "A giant whale painted in purple, yellow and blue stripes leaps out of a stone planter in front of the Wonder Whale souvenir store on Key Lento, beside Sunbelt Hwy. On the pause map, it’s next to the Wonder Whale store icon with the “Sunbelt Hwy” label nearby. Stand on the roadside facing it and scan. The card reads “THE WONDER WHALE” and the counter reads “WAiNK Sculptures 13 / 23”.". gtaboss (tier C): "The Wonder Whale The Wonder Whale, Key Lento, Mariana County". Street detail agreed: Sunbelt Hwy, a road (VIFG, Gfinity/finalboss, allthings.how); the souvenir shop of the same name, a business (VIFG, allthings.how, gtaboss). Same name for the same spot in each (matched text: Gfinity "next to the Sunbelt Hwy and Lemon St"; finalboss "near the intersection of Sunbelt Hwy and Lemon St"; allthings.how "in front of the Wonder Whale souvenir store on Key Lento, beside Sunbelt Hwy"; gtaboss "The Wonder Whale, Key Lento"). Not agreed: Lemon St (Gfinity/finalboss only). Basis best-guess, as the underwater landmark ruling (ADR 0023 amendment) and owner ruling 2 (2026-12-08): the name and district rest on PowerPyx and the VI Field Guide, the street or landmark detail on the VI Field Guide agreeing with an independent guide. Conflict (side of the shop): VIFG: south of the shop; allthings.how: in front of the shop, on a stone planter. The row follows: shop named, no side stated. Area: key-lento is an area of its own for Key Lento; precedent: POI the-wonder-whale (key-lento). Gate: gear-up. At-POI rule and later-gated lead name: the POI the-wonder-whale (a shop beside the sculpture) is gated gear-up (3), later than gone-fishing (2), and the in-game name is the POI''s name, so the row takes gear-up; the line may name the shop. No POI or mission named in the sources for this row is gated later than it. The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/
+            title: "PowerPyx: all sculptures scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-sculptures
+            title: "gtaboss: GTA 6 WAiNK sculptures"
+            accessed: 2026-12-08
+      - id: waink-peewees-billboard-mariana
+        area: grassrivers
+        section: "Peewees Billboards"
+        location: "Mariana billboard: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: 'Peewees billboard: Mariana County: no in-game name (the game counts billboards only, PowerPyx). PowerPyx (Billboard number 1 on its billboard page; Mariana County > Grassrivers/North Mariana County) and the VI Field Guide (Peewees Billboards; Mariana County, Grassrivers) both give one billboard for this county. VI Field Guide direction text: "On US-82 at the northern edge of Grassrivers, west of Richardson Hunting Supplies." PowerPyx text: "East of Richardson Hunting Supplies gun store in Grassrivers, scan the west side of the billboard that is between the highway lanes right on the border of Grassrivers and North Mariana County." Gfinity (tier C): "Between North Mariana County and Grassrivers, scan the billboard in the median on US-82.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "US-82", "Look for the billboard in the median between North Mariana County and Grassrivers.". allthings.how (tier B to C): table row(s) "Mariana County Billboard Big Pine". Street detail agreed: US-82, a road (VIFG, Gfinity/finalboss). Same name for the same spot in each (matched text: Gfinity "Between North Mariana County and Grassrivers, scan the billboard in the median on US-82"; finalboss "the billboard in the median between North Mariana County and Grassrivers"). Not agreed: Richardson Hunting Supplies (VIFG and PowerPyx name it, on opposite sides of the billboard; no independent guide does). Basis best-guess, as the underwater landmark ruling (ADR 0023 amendment) and owner ruling 2 (2026-12-08): the name and district rest on PowerPyx and the VI Field Guide, the street or landmark detail on the VI Field Guide agreeing with an independent guide. Position-only overlap, not counted as agreement (not a street, business or landmark): northern edge of Grassrivers, on the border with North Mariana County (VIFG, PowerPyx, Gfinity/finalboss); in the median between the lanes (PowerPyx, Gfinity/finalboss). Conflict (side of Richardson Hunting Supplies): VIFG: billboard is west of Richardson Hunting Supplies; PowerPyx: billboard is east of Richardson Hunting Supplies. The row follows: shop not named. Conflict (district): PowerPyx: Grassrivers/North Mariana County; VIFG: Grassrivers; Gfinity: between North Mariana County and Grassrivers; finalboss: US-82 between North Mariana County and Grassrivers; allthings.how: Big Pine. The row follows: Grassrivers (VIFG; PowerPyx on the border). Area: Grassrivers/North Mariana County has no area of its own, so the row takes grassrivers, the finest existing area (street art ruling 4 rule); precedent: cards-manatees-14, cards-corkers-09 (Grassrivers, grassrivers). Gate: gone-fishing. Mariana County default. A later-gated POI sits near it in VIFG''s and PowerPyx''s text (richardson-hunting-supplies, gear-up): a spot near a later-gated POI keeps its own gate, and the line does not name the POI. No source says a billboard cannot be scanned before the Snapmatic post: VIFG says the post starts the puzzle, allthings.how quotes the game''s own Snapmatic challenge text, and no guide gates the scan. Later-gated names in the sources for this row, never named in its line: Richardson Hunting Supplies (names the poi Richardson Hunting Supplies, number 3; this row''s gate gone-fishing is number 2). The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-peewees-billboard-locations/
+            title: "PowerPyx: all Peewees billboard locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+      - id: waink-peewees-billboard-leonard
+        area: leonard-county
+        section: "Peewees Billboards"
+        location: "Leonard billboard: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: 'Peewees billboard: Leonard County: no in-game name (the game counts billboards only, PowerPyx). PowerPyx (Billboard number 3 on its billboard page; Leonard County > Waning Sands) and the VI Field Guide (Peewees Billboards; Leonard County, Waning Sands) both give one billboard for this county. VI Field Guide direction text: "In the northwest of Waning Sands, northeast of Lake Leonida, beside SR-27." PowerPyx text: "On the eastern shore of Lake Leonida, near the intersection on the northwest corner of Mount Hailes Club, scan the north side of the billboard on the east side of the highway." Gfinity (tier C): "Northwestern Waning Sands, scan the billboard between the railroad and SR-27.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Waning Sands", "Look between the railway and SR-27 northwest of Waning Sands.". allthings.how (tier B to C): table row(s) "Leonard County Billboard Millport". Street detail agreed: SR-27, a road (VIFG, Gfinity/finalboss). Same name for the same spot in each (matched text: Gfinity "Northwestern Waning Sands, scan the billboard between the railroad and SR-27"; finalboss "Look between the railway and SR-27 northwest of Waning Sands"). Not agreed: Lake Leonida (VIFG and PowerPyx only); Mount Hailes Club (PowerPyx only). Basis best-guess, as the underwater landmark ruling (ADR 0023 amendment) and owner ruling 2 (2026-12-08): the name and district rest on PowerPyx and the VI Field Guide, the street or landmark detail on the VI Field Guide agreeing with an independent guide. Position-only overlap, not counted as agreement (not a street, business or landmark): north-west of Waning Sands (VIFG, Gfinity/finalboss); north-east of Lake Leonida (VIFG) / eastern shore of Lake Leonida (PowerPyx). Conflict (district): PowerPyx: Waning Sands; VIFG: Waning Sands; Gfinity: northwestern Waning Sands; finalboss: northwest of Waning Sands; allthings.how: Millport (a Lummox County district). The row follows: Waning Sands (PowerPyx, VIFG). Area: Waning Sands has no area of its own, so the row takes leonard-county, the finest existing area (street art ruling 4 rule); precedent: cards-narcos-04, cards-manatees-10 and others (Waning Sands, leonard-county). Gate: welcome-to-vice-city. Leonard County default (safe-bound: no chapter in the north before Chapter 3, as the card sets'' Leonard rows). PowerPyx names Mount Hailes Club, a POI at the same gate (mount-hailes-golf, welcome-to-vice-city), so the line may name it, but only PowerPyx does. No source says a billboard cannot be scanned before the Snapmatic post (see the Mariana billboard). No POI or mission named in the sources for this row is gated later than it. The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-peewees-billboard-locations/
+            title: "PowerPyx: all Peewees billboard locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
   - id: ahol-street-art
     name: Ahol street art
     group: collections
