@@ -4696,7 +4696,7 @@ export const SPOT_SUMMARY_LINES: Record<string, string[]> = {
     "Crosstown: behind tan-and-red apartments, NE 4th Avenue (The Click).",
   ],
   "waink-bobcat-key-experimental-home": [
-    "Listed with the landmarks, Bobcat Key, Mariana County; no direction text (VIFG).",
+    "Listed with the landmarks, Bobcat Key, Mariana County (VIFG).",
     "Bobcat Key, Mariana County, number 4 on the landmark page (PowerPyx).",
     "What is left of a sunken concrete home, just off the shore of the key (Gfinity).",
     "The sunken concrete remains of the home sit just off the coastline of the key (finalboss).",
@@ -4704,7 +4704,7 @@ export const SPOT_SUMMARY_LINES: Record<string, string[]> = {
     "Bobcat Key, Mariana County (gtaboss).",
   ],
   "waink-unidentified-building": [
-    "Listed with the landmarks, Little Hardin Island, Leonard County; no direction text (VIFG).",
+    "Listed with the landmarks, Little Hardin Island, Leonard County (VIFG).",
     "Little Hardin Island, Leonard County, number 8 on the landmark page (PowerPyx).",
     "On the southern island of the Little Hardin Island chain (Gfinity).",
     "The thing to scan is the door to the underground tunnel (Gfinity).",
@@ -4713,7 +4713,7 @@ export const SPOT_SUMMARY_LINES: Record<string, string[]> = {
     "Sharktooth Island, Little Hardin Island, Leonard County (gtaboss).",
   ],
   "waink-thicc-herbie": [
-    "Listed with the landmarks, Abismo Key, Mariana County; no direction text (VIFG).",
+    "Listed with the landmarks, Abismo Key, Mariana County (VIFG).",
     "Abismo Key, Mariana County, number 9 on the landmark page (PowerPyx).",
     "The large blimp on Maroon Key, scanned from the parking lot on the side of the Sunbelt Hwy in Abismo Key (Gfinity).",
     "The massive blimp over Maroon Key, scanned while standing in the parking lot beside Sunbelt Hwy in Abismo Key (finalboss).",
@@ -4721,7 +4721,7 @@ export const SPOT_SUMMARY_LINES: Record<string, string[]> = {
     "Abismo Key, Mariana County (gtaboss).",
   ],
   "waink-riquezas-keys-radome": [
-    "Listed with the landmarks, Riquezas Keys, Mariana County; no direction text (VIFG).",
+    "Listed with the landmarks, Riquezas Keys, Mariana County (VIFG).",
     "Riquezas Keys, Mariana County, number 10 on the landmark page (PowerPyx).",
     "South side of the southern island of the group; scan the radome in the small facility (Gfinity).",
     "The radome dome at the small complex on the south edge of the southernmost island of the group (finalboss).",
@@ -4729,7 +4729,7 @@ export const SPOT_SUMMARY_LINES: Record<string, string[]> = {
     "Riquezas Keys, Mariana County (gtaboss).",
   ],
   "waink-st-lucia-lighthouse": [
-    "Listed with the landmarks, Little Hardin Island, Leonard County; no direction text (VIFG).",
+    "Listed with the landmarks, Little Hardin Island, Leonard County (VIFG).",
     "Little Hardin Island, Leonard County, number 13 on the landmark page (PowerPyx).",
     "Northern part of Little Hardin Island; scan the sign at the bottom of the lighthouse (Gfinity).",
     "The sign mounted at the base of the lighthouse, on the northern section of Little Hardin Island (finalboss).",
@@ -4747,7 +4747,8 @@ export const SPOT_SUMMARY_LINES: Record<string, string[]> = {
   ],
   "waink-belpoint-lighthouse": [
     "Listed with the landmarks, Belpoint (VIFG).",
-    "On the southern tip of Belpoint, the island west of Capri; moor at the dock and walk to the settlement in the south (VIFG).",
+    "On the southern tip of Belpoint, the island west of Capri (VIFG).",
+    "Moor at the dock and walk to the settlement in the south (VIFG).",
     "Belpoint, Mariana County, number 17 on the landmark page (PowerPyx).",
     "Southern tip of Belpoint; scan the metal lighthouse (Gfinity).",
     "The metallic lighthouse at the southern tip of Belpoint (finalboss).",
@@ -4776,7 +4777,8 @@ export const SPOT_SUMMARY_LINES: Record<string, string[]> = {
   ],
   "waink-dead-sharks": [
     "Listed with the curiosities, Wetman Bay (VIFG).",
-    "On the large island west of Cottonmouth Lake; a group of stranded sharks is hard to miss (VIFG).",
+    "On the large island west of Cottonmouth Lake (VIFG).",
+    "A group of stranded sharks is hard to miss (VIFG).",
     "Wetman Bay, Mariana County, number 6 on the curiosities page (PowerPyx).",
     "Wetman Bay; the group of sharks is on the coast of a long island (Gfinity).",
     "Grassrivers: a cluster of sharks lying along the coast of the long island in Wetman Bay (finalboss).",
@@ -4786,7 +4788,8 @@ export const SPOT_SUMMARY_LINES: Record<string, string[]> = {
   ],
   "waink-beach-party-site": [
     "Listed with the curiosities, Permit Keys (VIFG).",
-    "On the central island of the group, the one with a big patch of green; scan the wooden hut with the orange Fizzazz sign (VIFG).",
+    "On the central island of the group, the one with a big patch of green (VIFG).",
+    "Scan the wooden hut with the orange Fizzazz sign (VIFG).",
     "Permit Keys, Mariana County, number 8 on the curiosities page (PowerPyx).",
     "The middle island in the Permit Keys; scan the small wooden platform on the beach near the dock off the eastern coast (Gfinity).",
     "The small wooden platform right by the dock on the eastern shore of the central Permit Keys island (finalboss).",
@@ -4795,7 +4798,7 @@ export const SPOT_SUMMARY_LINES: Record<string, string[]> = {
     "A curiosity to scan in Southwind (Dexerto).",
   ],
   "waink-halloween-house": [
-    "Listed with the curiosities, Capri; no direction text (VIFG).",
+    "Listed with the curiosities, Capri (VIFG).",
     "Capri, Mariana County, number 13 on the curiosities page (PowerPyx).",
     "Central Capri; scan the house fully decked out in Halloween decorations (Gfinity).",
     "The house decorated for Halloween, in central Capri (finalboss).",
@@ -4804,7 +4807,8 @@ export const SPOT_SUMMARY_LINES: Record<string, string[]> = {
   ],
   "waink-christmas-house": [
     "Listed with the curiosities, Key Lento (VIFG).",
-    "On Sunset Dr; you can't miss the festive lights (VIFG).",
+    "On Sunset Dr (VIFG).",
+    "You can't miss the festive lights (VIFG).",
     "Key Lento, Mariana County, number 14 on the curiosities page (PowerPyx).",
     "Central Key Lento; scan the house fully decked out in Christmas decorations (Gfinity).",
     "The house fully covered in Christmas decorations, in central Key Lento (finalboss).",
@@ -4813,7 +4817,8 @@ export const SPOT_SUMMARY_LINES: Record<string, string[]> = {
   ],
   "waink-noflusher-homestead": [
     "Listed with the curiosities, Wetman Bay (VIFG).",
-    "On the oddly shaped island west of Pelican Valley; look for the body on a toilet, then scan the plain building beside it (VIFG).",
+    "On the oddly shaped island west of Pelican Valley (VIFG).",
+    "Look for the body on a toilet, then scan the plain building beside it (VIFG).",
     "Wetman Bay, Mariana County, number 16 on the curiosities page (PowerPyx).",
     "Wetman Bay; scan the main building of the homestead on a Y-shaped island (Gfinity).",
     "Grassrivers: scan the main building of the homestead on a Y-shaped island in Wetman Bay (finalboss).",
@@ -4822,7 +4827,8 @@ export const SPOT_SUMMARY_LINES: Record<string, string[]> = {
   ],
   "waink-desert-island-piano": [
     "Listed with the curiosities, Shoeless Keys (VIFG).",
-    "On a very small island in the west of the Shoeless Keys, south of Cottonmouth Lake; the piano stands in the middle (VIFG).",
+    "On a very small island in the west of the Shoeless Keys, south of Cottonmouth Lake (VIFG).",
+    "The piano stands in the middle (VIFG).",
     "Shoeless Keys, Mariana County, number 20 on the curiosities page (PowerPyx).",
     "Far western area of the Shoeless Keys; scan the piano in the middle of the small island (Gfinity).",
     "The isolated piano sits at the center of the westernmost islet of Shoeless Keys (finalboss).",
@@ -4830,7 +4836,7 @@ export const SPOT_SUMMARY_LINES: Record<string, string[]> = {
     "Shoeless Keys, Mariana County (gtaboss).",
   ],
   "waink-belville-topiary": [
-    "Listed with the curiosities, Belville, Leonard County; no direction text (VIFG).",
+    "Listed with the curiosities, Belville, Leonard County (VIFG).",
     "Belville, South Leonard County, number 22 on the curiosities page (PowerPyx).",
     "Southern Belville; the topiary shaped like a snake is in the backyard of a white house on Harmony Dr (Gfinity).",
     "The snake-shaped topiary in the backyard of the white house on Harmony Dr, in southern Belville (finalboss).",
@@ -4839,7 +4845,8 @@ export const SPOT_SUMMARY_LINES: Record<string, string[]> = {
   ],
   "waink-abismo-key-carcass": [
     "Listed with the curiosities, Abismo Key (VIFG).",
-    "On the southern shore of the key; scan the animal carcass lying on the beach (VIFG).",
+    "On the southern shore of the key (VIFG).",
+    "Scan the animal carcass lying on the beach (VIFG).",
     "Abismo Key, Mariana County, number 23 on the curiosities page (PowerPyx).",
     "Southern shore of the key; scan the carcass of a strange creature (Gfinity).",
     "The strange creature carcass lying on the southern shore of the key (finalboss).",
@@ -4849,7 +4856,8 @@ export const SPOT_SUMMARY_LINES: Record<string, string[]> = {
   ],
   "waink-wetman-bay-carcass": [
     "Listed with the curiosities, Wetman Bay (VIFG).",
-    "On a small island in Wetman Bay; mind the alligators (VIFG).",
+    "On a small island in Wetman Bay (VIFG).",
+    "Mind the alligators (VIFG).",
     "Wetman Bay, Mariana County, number 24 on the curiosities page (PowerPyx).",
     "Southern shore of a central island in the bay; scan the carcass of a strange creature (Gfinity).",
     "Grassrivers: the strange creature carcass resting on the southern beach of a central island in the bay (finalboss).",
@@ -4867,7 +4875,8 @@ export const SPOT_SUMMARY_LINES: Record<string, string[]> = {
   ],
   "waink-fingerpost": [
     "Listed with the curiosities, Permit Keys (VIFG).",
-    "On the largest island, in its sandy northern part, just east of Barrage Gun Supply; the post stands in a clump of trees and bushes (VIFG).",
+    "On the largest island, in its sandy northern part, just east of Barrage Gun Supply (VIFG).",
+    "The post stands in a clump of trees and bushes (VIFG).",
     "Permit Keys, Mariana County, number 30 on the curiosities page (PowerPyx).",
     "Middle of the large central island in the Permit Keys; scan the signpost (Gfinity).",
     "The sign in the center of the frame on the large central island of Permit Keys (finalboss).",
@@ -4884,7 +4893,7 @@ export const SPOT_SUMMARY_LINES: Record<string, string[]> = {
     "Grassrivers, Mariana County (gtaboss).",
   ],
   "waink-unidentified-animal-pen-uap": [
-    "Listed with the curiosities, Watson Bay; no direction text (VIFG).",
+    "Listed with the curiosities, Watson Bay (VIFG).",
     "Watson Bay, Mariana County, number 33 on the curiosities page (PowerPyx).",
     "Northern Watson Bay; scan the UFO-shaped barn in the backyard of a light blue house on Kingston Rd (Gfinity).",
     "The UFO-shaped barn in the backyard of the light-blue house on Kingston Rd, in northern Watson Bay (finalboss).",
@@ -4925,7 +4934,8 @@ export const SPOT_SUMMARY_LINES: Record<string, string[]> = {
   ],
   "waink-triangler-sculpture": [
     "Listed with the sculptures, Corsair Key (VIFG).",
-    "A fish-shaped monument just off the coast of Corsair Key; scan it from the shore or a boat (VIFG).",
+    "A fish-shaped monument just off the coast of Corsair Key (VIFG).",
+    "Scan it from the shore or a boat (VIFG).",
     "Corsair Key, Mariana County, number 7 on the sculptures page (PowerPyx).",
     "Southern portion of Corsair Key; scan the marlin sculpture slightly off the coast (Gfinity).",
     "Look just off the southern coast of Corsair Key to locate the marlin sculpture in the water (finalboss).",
@@ -4935,7 +4945,7 @@ export const SPOT_SUMMARY_LINES: Record<string, string[]> = {
     "Shoeless Keys, Mariana County (gtaboss).",
   ],
   "waink-the-grand-turkey-of-capri": [
-    "Listed with the sculptures, Capri; no direction text (VIFG).",
+    "Listed with the sculptures, Capri (VIFG).",
     "Capri, Mariana County, number 18 on the sculptures page (PowerPyx).",
     "Eastern Capri; scan the turkey statue in the middle of the waterfront park (Gfinity).",
     "The turkey statue situated in the center of the waterfront park in eastern Capri (finalboss).",
