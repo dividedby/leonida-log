@@ -18131,7 +18131,7 @@ sets:
     visible_after_mission: gone-fishing
     evidence:
       basis: best-guess
-      note: "PowerPyx's 100% checklist (tier A) backs 100 total and 90 for 100%, and GTABase repeats them; neither gives timing. VI Field Guide only for the timing (available from the start, one shot at each hoop), which is below the bar, so Gone Fishing stays as the latest plausible gate (ADR 0008). Whether Slam Dunk introduces the hoops is untested. 100 hoops with no in-game names (PowerPyx), tracked per county under Progress > Activities > Sports > Basketball (PowerPyx, The Click), so each spot's `section` is its county and the set lists them by county: Mariana County 18, Vice-Dale County 49, Leonard County 14, Kelly County 14, Lummox County 5 (PowerPyx, VI Field Guide). Owner rulings (2026-12-08): 1 spots, by county (the set counts spots: `total: 100`, `completion_target: 90` unchanged, no `counts`, no `unit`; ids `hoop-NNN` in PowerPyx's numbering); 2 agreed detail, best-guess (county and PowerPyx's description rest on PowerPyx and the VI Field Guide, two-sources; a district, street, business or landmark goes in a line only where the VI Field Guide and one other guide, The Click, Push Square, mapmaster or GameTrek, clearly point to the same hoop and agree on it, best-guess; otherwise the line has the county and the description only); 3 three PRs: Mariana and Leonard counties (32), Kelly and Lummox (19), Vice-Dale County (49). Listed so far: Mariana, Leonard, Kelly and Lummox counties (51 of 100); Vice-Dale County follows."
+      note: "PowerPyx's 100% checklist (tier A) backs 100 total and 90 for 100%, and GTABase repeats them; neither gives timing. VI Field Guide only for the timing (available from the start, one shot at each hoop), which is below the bar, so Gone Fishing stays as the latest plausible gate (ADR 0008). Whether Slam Dunk introduces the hoops is untested. 100 hoops with no in-game names (PowerPyx), tracked per county under Progress > Activities > Sports > Basketball (PowerPyx, The Click), so each spot's `section` is its county and the set lists them by county: Mariana County 18, Vice-Dale County 49, Leonard County 14, Kelly County 14, Lummox County 5 (PowerPyx, VI Field Guide). Owner rulings (2026-12-08): 1 spots, by county (the set counts spots: `total: 100`, `completion_target: 90` unchanged, no `counts`, no `unit`; ids `hoop-NNN` in PowerPyx's numbering); 2 agreed detail, best-guess (county and PowerPyx's description rest on PowerPyx and the VI Field Guide, two-sources; a district, street, business or landmark goes in a line only where the VI Field Guide and one other guide, The Click, Push Square, mapmaster or GameTrek, clearly point to the same hoop and agree on it, best-guess; otherwise the line has the county and the description only); 3 three PRs: Mariana and Leonard counties (32), Kelly and Lummox (19), Vice-Dale County (49). All 100 listed (PRs 1–3, 2026-12-08); the set counts ticked spots."
     sources:
       - url: https://vifieldguide.com/guides/100-percent-route/
         title: "VI Field Guide: 100% route guide"
@@ -18460,6 +18460,870 @@ sets:
         evidence:
           basis: two-sources
           note: 'Hoop 018, Mariana County: PowerPyx (tier A, number 18): "At the end of the drive to the left of a garage with a white door, the hoop is next to some tall trees." VI Field Guide (tier B), entry "White garage by tall trees" (listed Around Mariana County, no district): "At the end of a drive, left of a garage with a white door, next to some tall trees." Match: sure (end of the drive; left of a garage with a white door; tall trees). No other guide''s entry is matched to this hoop. Basis two-sources: county and PowerPyx''s description rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-08); no district, street or landmark beyond them agrees, so the line takes the county and the description only. Area: mariana-county (no district passes ruling 2, so the county slug; precedent: waink-triangler-sculpture (Corsair Key, mariana-county) and the POI barrage-gun-supply (Southwind, mariana-county)). Gate: gone-fishing. Mariana County default (the set''s gate, as the card sets'' and WAiNK''s Mariana rows). No POI or mission named in the sources for this row is gated later than it. The hoop is outdoors and no source describes a break-in or a fight. (2026-12-08) Line (2026-12-08): Not in the line: no other locating detail is left out; every PowerPyx word is kept in our own words.'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/
+            title: "PowerPyx: all basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/basketball-hoops/
+            title: "VI Field Guide: basketball hoops"
+            accessed: 2026-12-08
+      - id: hoop-019
+        area: hamlet
+        section: "Vice-Dale County"
+        location: "Hoop 019: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Hoop 019, Vice-Dale County: PowerPyx (tier A, number 19): "In a courtyard in Hamlet." VI Field Guide (tier B), entry "Hamlet courtyard" (listed under Hamlet): "In a courtyard in Hamlet." Match: sure (in a courtyard in Hamlet (word for word)). The Click (tier X, a PowerPyx-chain copy): "Hamlet (5): Bantam Boxing Gym courtyard and four in the prison recreation yards." It agrees with PowerPyx and VIFG on Hamlet; its Bantam Boxing Gym courtyard is The Click only (VIFG names no business), so the business stays out. Basis two-sources: county and PowerPyx''s description rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-08); Hamlet is in PowerPyx''s own words and VIFG repeats it, so the district stands on both; The Click agrees. Area: hamlet (Hamlet is an area of its own and PowerPyx and VIFG both say Hamlet (PowerPyx''s own words, repeated by VIFG, which files it under Hamlet); precedent: cards-narcos-10, cards-swingers-12 and reading-18 (hamlet)). Gate: welcome-to-vice-city. Vice-Dale County default (the card sets'', WAiNK''s and the street art''s precedent: no chapter in Vice City before Chapter 3). No POI or mission named in the sources for this row is gated later than it. The hoop needs no break-in and no source describes a fight except the hideout of hoop 028. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/
+            title: "PowerPyx: all basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/basketball-hoops/
+            title: "VI Field Guide: basketball hoops"
+            accessed: 2026-12-08
+          - url: https://www.theclick.gg/gta-6-basketball-hoop-locations/
+            title: "The Click: GTA 6 basketball hoop locations"
+            accessed: 2026-12-08
+      - id: hoop-020
+        area: hamlet
+        section: "Vice-Dale County"
+        location: "Hoop 020: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Hoop 020, Vice-Dale County: PowerPyx (tier A, number 20): "Inside Hamlet Prison, in the east courtyard. Can fly in with a helicopter." VI Field Guide (tier B), entry "Hamlet Prison, east yard (1 of 2)" (listed under Hamlet): "In the east courtyard of Hamlet Prison. The easy way in is to land a helicopter in the yard." Match: sure (Hamlet Prison, east courtyard; helicopter; entry 1 of 2 for this courtyard (arbitrary which is which)). The Click (tier X, a PowerPyx-chain copy): "Hamlet (5): Bantam Boxing Gym courtyard and four in the prison recreation yards. In a county-ordered checklist, hoops 20–23 are the two prison courtyards, 35–38 are the Salton underpass courts, 44–47 are the courts between Rockridge and Little Cuba, and 60–61 are the Washington Beach rooftop pair. A helicopter is the documented route to the two courtyards at Hamlet Prison, and to the separate two-hoop Washington Beach rooftop." It agrees on Hamlet Prison''s courtyards (two yards, east and west) and its numbered checklist puts hoops 20 to 23 in them, the same numbers as PowerPyx; it also names the helicopter as the documented way in. Which hoop of a pair is which is arbitrary. Basis two-sources: county and PowerPyx''s description rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-08); Hamlet Prison and its east or west courtyard are in PowerPyx''s own words and VIFG repeats them (VIFG files them under Hamlet), so the district and the yard stand on both; The Click agrees. Area: hamlet (Hamlet is an area of its own and PowerPyx and VIFG both say Hamlet (PowerPyx''s own words, repeated by VIFG, which files it under Hamlet); precedent: cards-narcos-10, cards-swingers-12 and reading-18 (hamlet)). Gate: welcome-to-vice-city. Vice-Dale County default (the card sets'', WAiNK''s and the street art''s precedent: no chapter in Vice City before Chapter 3). Hamlet Prison''s yards are entered by helicopter or over the wall, not through a building door, so no break-in; the row keeps the county gate. The hoop needs no break-in and no source describes a fight except the hideout of hoop 028. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/
+            title: "PowerPyx: all basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/basketball-hoops/
+            title: "VI Field Guide: basketball hoops"
+            accessed: 2026-12-08
+          - url: https://www.theclick.gg/gta-6-basketball-hoop-locations/
+            title: "The Click: GTA 6 basketball hoop locations"
+            accessed: 2026-12-08
+      - id: hoop-021
+        area: hamlet
+        section: "Vice-Dale County"
+        location: "Hoop 021: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Hoop 021, Vice-Dale County: PowerPyx (tier A, number 21): "Inside Hamlet Prison, in the east courtyard. Can fly in with a helicopter." VI Field Guide (tier B), entry "Hamlet Prison, east yard (2 of 2)" (listed under Hamlet): "The second hoop in the prison''s east courtyard." Match: sure (Hamlet Prison, east courtyard; helicopter; entry 2 of 2 for this courtyard (arbitrary which is which)). The Click (tier X, a PowerPyx-chain copy): "Hamlet (5): Bantam Boxing Gym courtyard and four in the prison recreation yards. In a county-ordered checklist, hoops 20–23 are the two prison courtyards, 35–38 are the Salton underpass courts, 44–47 are the courts between Rockridge and Little Cuba, and 60–61 are the Washington Beach rooftop pair. A helicopter is the documented route to the two courtyards at Hamlet Prison, and to the separate two-hoop Washington Beach rooftop." It agrees on Hamlet Prison''s courtyards (two yards, east and west) and its numbered checklist puts hoops 20 to 23 in them, the same numbers as PowerPyx; it also names the helicopter as the documented way in. Which hoop of a pair is which is arbitrary. Basis two-sources: county and PowerPyx''s description rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-08); Hamlet Prison and its east or west courtyard are in PowerPyx''s own words and VIFG repeats them (VIFG files them under Hamlet), so the district and the yard stand on both; The Click agrees. Area: hamlet (Hamlet is an area of its own and PowerPyx and VIFG both say Hamlet (PowerPyx''s own words, repeated by VIFG, which files it under Hamlet); precedent: cards-narcos-10, cards-swingers-12 and reading-18 (hamlet)). Gate: welcome-to-vice-city. Vice-Dale County default (the card sets'', WAiNK''s and the street art''s precedent: no chapter in Vice City before Chapter 3). Hamlet Prison''s yards are entered by helicopter or over the wall, not through a building door, so no break-in; the row keeps the county gate. The hoop needs no break-in and no source describes a fight except the hideout of hoop 028. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/
+            title: "PowerPyx: all basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/basketball-hoops/
+            title: "VI Field Guide: basketball hoops"
+            accessed: 2026-12-08
+          - url: https://www.theclick.gg/gta-6-basketball-hoop-locations/
+            title: "The Click: GTA 6 basketball hoop locations"
+            accessed: 2026-12-08
+      - id: hoop-022
+        area: hamlet
+        section: "Vice-Dale County"
+        location: "Hoop 022: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Hoop 022, Vice-Dale County: PowerPyx (tier A, number 22): "Inside Hamlet Prison, in the west courtyard. Can fly in with a helicopter." VI Field Guide (tier B), entry "Hamlet Prison, west yard (1 of 2)" (listed under Hamlet): "In the west courtyard of Hamlet Prison, again easiest by helicopter." Match: sure (Hamlet Prison, west courtyard; helicopter; entry 1 of 2 for this courtyard (arbitrary which is which)). The Click (tier X, a PowerPyx-chain copy): "Hamlet (5): Bantam Boxing Gym courtyard and four in the prison recreation yards. In a county-ordered checklist, hoops 20–23 are the two prison courtyards, 35–38 are the Salton underpass courts, 44–47 are the courts between Rockridge and Little Cuba, and 60–61 are the Washington Beach rooftop pair. A helicopter is the documented route to the two courtyards at Hamlet Prison, and to the separate two-hoop Washington Beach rooftop." It agrees on Hamlet Prison''s courtyards (two yards, east and west) and its numbered checklist puts hoops 20 to 23 in them, the same numbers as PowerPyx; it also names the helicopter as the documented way in. Which hoop of a pair is which is arbitrary. Basis two-sources: county and PowerPyx''s description rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-08); Hamlet Prison and its east or west courtyard are in PowerPyx''s own words and VIFG repeats them (VIFG files them under Hamlet), so the district and the yard stand on both; The Click agrees. Area: hamlet (Hamlet is an area of its own and PowerPyx and VIFG both say Hamlet (PowerPyx''s own words, repeated by VIFG, which files it under Hamlet); precedent: cards-narcos-10, cards-swingers-12 and reading-18 (hamlet)). Gate: welcome-to-vice-city. Vice-Dale County default (the card sets'', WAiNK''s and the street art''s precedent: no chapter in Vice City before Chapter 3). Hamlet Prison''s yards are entered by helicopter or over the wall, not through a building door, so no break-in; the row keeps the county gate. The hoop needs no break-in and no source describes a fight except the hideout of hoop 028. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/
+            title: "PowerPyx: all basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/basketball-hoops/
+            title: "VI Field Guide: basketball hoops"
+            accessed: 2026-12-08
+          - url: https://www.theclick.gg/gta-6-basketball-hoop-locations/
+            title: "The Click: GTA 6 basketball hoop locations"
+            accessed: 2026-12-08
+      - id: hoop-023
+        area: hamlet
+        section: "Vice-Dale County"
+        location: "Hoop 023: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Hoop 023, Vice-Dale County: PowerPyx (tier A, number 23): "Inside Hamlet Prison, in the west courtyard. Can fly in with a helicopter." VI Field Guide (tier B), entry "Hamlet Prison, west yard (2 of 2)" (listed under Hamlet): "The second hoop in the prison''s west courtyard." Match: sure (Hamlet Prison, west courtyard; helicopter; entry 2 of 2 for this courtyard (arbitrary which is which)). The Click (tier X, a PowerPyx-chain copy): "Hamlet (5): Bantam Boxing Gym courtyard and four in the prison recreation yards. In a county-ordered checklist, hoops 20–23 are the two prison courtyards, 35–38 are the Salton underpass courts, 44–47 are the courts between Rockridge and Little Cuba, and 60–61 are the Washington Beach rooftop pair. A helicopter is the documented route to the two courtyards at Hamlet Prison, and to the separate two-hoop Washington Beach rooftop." It agrees on Hamlet Prison''s courtyards (two yards, east and west) and its numbered checklist puts hoops 20 to 23 in them, the same numbers as PowerPyx; it also names the helicopter as the documented way in. Which hoop of a pair is which is arbitrary. Basis two-sources: county and PowerPyx''s description rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-08); Hamlet Prison and its east or west courtyard are in PowerPyx''s own words and VIFG repeats them (VIFG files them under Hamlet), so the district and the yard stand on both; The Click agrees. Area: hamlet (Hamlet is an area of its own and PowerPyx and VIFG both say Hamlet (PowerPyx''s own words, repeated by VIFG, which files it under Hamlet); precedent: cards-narcos-10, cards-swingers-12 and reading-18 (hamlet)). Gate: welcome-to-vice-city. Vice-Dale County default (the card sets'', WAiNK''s and the street art''s precedent: no chapter in Vice City before Chapter 3). Hamlet Prison''s yards are entered by helicopter or over the wall, not through a building door, so no break-in; the row keeps the county gate. The hoop needs no break-in and no source describes a fight except the hideout of hoop 028. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/
+            title: "PowerPyx: all basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/basketball-hoops/
+            title: "VI Field Guide: basketball hoops"
+            accessed: 2026-12-08
+          - url: https://www.theclick.gg/gta-6-basketball-hoop-locations/
+            title: "The Click: GTA 6 basketball hoop locations"
+            accessed: 2026-12-08
+      - id: hoop-024
+        area: vice-dale-county
+        section: "Vice-Dale County"
+        location: "Hoop 024: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Hoop 024, Vice-Dale County: PowerPyx (tier A, number 24): "In between two brown garage doors next to the large mansion." VI Field Guide (tier B), entry "Mansion with two brown garage doors" (listed Vice City and Vice-Dale, no district): "On the wall between two brown garage doors, at the side of a large mansion." Match: sure (two brown garage doors; mansion). No other guide''s entry is matched to this hoop. Basis two-sources: county and PowerPyx''s description rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-08); VIFG files it under Vice City and Vice-Dale with no district, so no district, street or landmark has the VI Field Guide and a second guide agreeing on it, and the line takes the county and the description only. Area: vice-dale-county (no district passes ruling 2 (VIFG files this hoop under Vice City and Vice-Dale with no district, and any district another guide gives is one guide only), so the county slug; precedent: waink-vice-city-sign, waink-aqua-stadium and street-art-tires-140 (vice-dale-county) and cards-flamingos-04 (Southside, vice-dale-county)). Gate: welcome-to-vice-city. Vice-Dale County default (the card sets'', WAiNK''s and the street art''s precedent: no chapter in Vice City before Chapter 3). The word mansion, in PowerPyx''s text, is also the first word of the later main mission title Mansion Thrax (order 159): flagged for the line, which should avoid it where it can. The hoop needs no break-in and no source describes a fight except the hideout of hoop 028. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/
+            title: "PowerPyx: all basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/basketball-hoops/
+            title: "VI Field Guide: basketball hoops"
+            accessed: 2026-12-08
+      - id: hoop-025
+        area: vice-dale-county
+        section: "Vice-Dale County"
+        location: "Hoop 025: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: 'Hoop 025, Vice-Dale County: PowerPyx (tier A, number 25): "The hoop is in a basketball court in the grounds of a mansion." VI Field Guide (tier B): no entry matches this hoop for certain. VIFG lists 47 hoops against PowerPyx''s 49 numbers and matches 46 of them in PowerPyx''s order; hoops 025, 052 and 054 are the three PowerPyx numbers left, and its one remaining entry, "Palladia Ln mansion" (listed under Peacock Estates), is one of the three: "Behind the mansion on Palladia Ln, the house where Randy''s Piccia Furia is parked." Match: unsure (it cannot be told which of the three), so no VIFG detail is used for this row. The Click (tier X, a PowerPyx-chain copy): "Peacock Estates and Peacock Bay (4): Tubbs Place mansion, Palladia Lane mansion, waterfront backyard and Fire-Rescue Station 8." Push Square (tier X, the same chain; WIP page), "Peacock Estates Mansion Basketball Hoop Location": "There''s a mansion on Palladia Ln in Peacock Estates, Peacock Bay, Vice City, Vice-Dale County. You may come here when trying to steal the Piccia Furia for Randy. Go to the back of the house to find the Basketball Hoop, as shown:" GameTrek (tier C): "Behind the mansion on Palladia Lane in Peacock Estates". Palladia Ln: VIFG, Push Square, GameTrek and The Click all put a hoop behind or at the mansion on Palladia Ln (Lane) in Peacock Estates (VIFG''s Randy''s Piccia Furia is a car parked at the house, one guide only), so the detail is agreed among them, but the hoop cannot be tied to this one of PowerPyx''s 025, 052 and 054 (The Click''s Starfish Island count of three, a beige villa and two northern mansions, would fit the same three numbers, which leaves the Palladia entry''s number open too). The district stays out of this row and of the other two until a guide ties it to a number; the row rests on PowerPyx alone for its description. Basis best-guess: one tier-A source is below the bar (ADR 0008), so the line takes the county and PowerPyx''s description only. Randy''s appears in the later mission title Randy''s Wish List and the car is named by one guide, so no line names it. Area: vice-dale-county (no district passes ruling 2 (VIFG files this hoop under Vice City and Vice-Dale with no district, and any district another guide gives is one guide only), so the county slug; precedent: waink-vice-city-sign, waink-aqua-stadium and street-art-tires-140 (vice-dale-county) and cards-flamingos-04 (Southside, vice-dale-county)). Gate: welcome-to-vice-city. Vice-Dale County default (the card sets'', WAiNK''s and the street art''s precedent: no chapter in Vice City before Chapter 3). The word mansion, in PowerPyx''s text, is also the first word of the later main mission title Mansion Thrax (order 159): flagged for the line, which should avoid it where it can. The hoop needs no break-in and no source describes a fight except the hideout of hoop 028. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/
+            title: "PowerPyx: all basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/basketball-hoops/
+            title: "VI Field Guide: basketball hoops"
+            accessed: 2026-12-08
+          - url: https://www.theclick.gg/gta-6-basketball-hoop-locations/
+            title: "The Click: GTA 6 basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://www.pushsquare.com/guides/gta-6-basketball-hoop-locations
+            title: "Push Square: GTA 6 basketball hoop locations (WIP)"
+            accessed: 2026-12-08
+          - url: https://gmtreks.com/gta6/page/01M871CAQJJEVCZQ4B1K9QZSGP
+            title: "GameTrek: basketball hoop locations"
+            accessed: 2026-12-08
+      - id: hoop-026
+        area: vice-dale-county
+        section: "Vice-Dale County"
+        location: "Hoop 026: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Hoop 026, Vice-Dale County: PowerPyx (tier A, number 26): "Head to the far right of the mansion''s driveway where the hoop can be located." VI Field Guide (tier B), entry "Mansion driveway, far right" (listed Vice City and Vice-Dale, no district): "At the far right end of a mansion''s driveway." Match: sure (far right; mansion''s driveway). No other guide''s entry is matched to this hoop. Basis two-sources: county and PowerPyx''s description rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-08); VIFG files it under Vice City and Vice-Dale with no district, so no district, street or landmark has the VI Field Guide and a second guide agreeing on it, and the line takes the county and the description only. Area: vice-dale-county (no district passes ruling 2 (VIFG files this hoop under Vice City and Vice-Dale with no district, and any district another guide gives is one guide only), so the county slug; precedent: waink-vice-city-sign, waink-aqua-stadium and street-art-tires-140 (vice-dale-county) and cards-flamingos-04 (Southside, vice-dale-county)). Gate: welcome-to-vice-city. Vice-Dale County default (the card sets'', WAiNK''s and the street art''s precedent: no chapter in Vice City before Chapter 3). The word mansion, in PowerPyx''s text, is also the first word of the later main mission title Mansion Thrax (order 159): flagged for the line, which should avoid it where it can. The hoop needs no break-in and no source describes a fight except the hideout of hoop 028. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/
+            title: "PowerPyx: all basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/basketball-hoops/
+            title: "VI Field Guide: basketball hoops"
+            accessed: 2026-12-08
+      - id: hoop-027
+        area: vice-dale-county
+        section: "Vice-Dale County"
+        location: "Hoop 027: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Hoop 027, Vice-Dale County: PowerPyx (tier A, number 27): "Up against a heavily graffitied wall, the hoop is in the courtyard at the back." VI Field Guide (tier B), entry "Graffiti wall courtyard" (listed Vice City and Vice-Dale, no district): "In a courtyard round the back, against a wall covered in graffiti." Match: sure (graffitied wall; courtyard at the back). No other guide''s entry is matched to this hoop. Basis two-sources: county and PowerPyx''s description rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-08); VIFG files it under Vice City and Vice-Dale with no district, so no district, street or landmark has the VI Field Guide and a second guide agreeing on it, and the line takes the county and the description only. Area: vice-dale-county (no district passes ruling 2 (VIFG files this hoop under Vice City and Vice-Dale with no district, and any district another guide gives is one guide only), so the county slug; precedent: waink-vice-city-sign, waink-aqua-stadium and street-art-tires-140 (vice-dale-county) and cards-flamingos-04 (Southside, vice-dale-county)). Gate: welcome-to-vice-city. Vice-Dale County default (the card sets'', WAiNK''s and the street art''s precedent: no chapter in Vice City before Chapter 3). No POI or mission named in the sources for this row is gated later than it. The hoop needs no break-in and no source describes a fight except the hideout of hoop 028. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/
+            title: "PowerPyx: all basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/basketball-hoops/
+            title: "VI Field Guide: basketball hoops"
+            accessed: 2026-12-08
+      - id: hoop-028
+        area: vice-dale-county
+        section: "Vice-Dale County"
+        location: "Hoop 028: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Hoop 028, Vice-Dale County: PowerPyx (tier A, number 28): "Inside an enemy hideout, the hoop is attached to metal pillar supporting an open car garage." VI Field Guide (tier B), entry "Hideout car port" (listed Vice City and Vice-Dale, no district): "Inside an enemy hideout, on a metal pillar that holds up an open car port. Expect a fight." Match: sure (enemy hideout; metal pillar; open car garage / car port). The Click (tier X, a PowerPyx-chain copy): "Other city stops (3): Slator Towing (pillar in the open garage), apartment courtyard with a picnic table, and Samba Place at NW 8th Place." Match: likely (its pillar in the open garage ties to PowerPyx''s metal pillar holding up an open car garage and VIFG''s car port). Slator Towing is The Click only (VIFG names no business or district for the hideout), so the name stays out. The hideout is hostile: PowerPyx says enemy hideout, VIFG says expect a fight. Basis two-sources: county and PowerPyx''s description rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-08); VIFG files it under Vice City and Vice-Dale with no district, so no district, street or landmark has the VI Field Guide and a second guide agreeing on it, and the line takes the county and the description only. Area: vice-dale-county (no district passes ruling 2 (VIFG files this hoop under Vice City and Vice-Dale with no district, and any district another guide gives is one guide only), so the county slug; precedent: waink-vice-city-sign, waink-aqua-stadium and street-art-tires-140 (vice-dale-county) and cards-flamingos-04 (Southside, vice-dale-county)). Gate: welcome-to-vice-city. Vice-Dale County default (the card sets'', WAiNK''s and the street art''s precedent: no chapter in Vice City before Chapter 3). The enemy hideout is a hostile area; no gang-hideout mechanic or mission in the curated data gates it, a fight is not a break-in (owner precedent), and the row keeps the county gate. The hoop needs no break-in and no source describes a fight except the hideout of hoop 028. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/
+            title: "PowerPyx: all basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/basketball-hoops/
+            title: "VI Field Guide: basketball hoops"
+            accessed: 2026-12-08
+          - url: https://www.theclick.gg/gta-6-basketball-hoop-locations/
+            title: "The Click: GTA 6 basketball hoop locations"
+            accessed: 2026-12-08
+      - id: hoop-029
+        area: vice-dale-county
+        section: "Vice-Dale County"
+        location: "Hoop 029: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Hoop 029, Vice-Dale County: PowerPyx (tier A, number 29): "On the wall of the City of Vice Fire Station, the hoop is fixed there." VI Field Guide (tier B), entry "City of Vice Fire Station" (listed Vice City and Vice-Dale, no district): "On the wall of the City of Vice Fire Station." Match: sure (City of Vice Fire Station (name word for word)). The Click (tier X, a PowerPyx-chain copy): "Port Vice City (3): two on the street court and one at Fire Rescue Station 35. Peacock Estates and Peacock Bay (4): Tubbs Place mansion, Palladia Lane mansion, waterfront backyard and Fire-Rescue Station 8." It names two fire stations (Fire Rescue Station 35 in Port Vice City, Fire-Rescue Station 8 in Peacock Estates and Peacock Bay). Neither name matches PowerPyx''s City of Vice Fire Station and nothing says which entry is which of this and hoop 032, so the match is unsure and none of it is used. Basis two-sources: county and PowerPyx''s description rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-08); the City of Vice Fire Station is in PowerPyx''s own words and VIFG repeats it, so the business stands on both; VIFG files it under Vice City and Vice-Dale with no district, so no district, street or landmark has the VI Field Guide and a second guide agreeing on it, and the line takes the county and the description only. Area: vice-dale-county (no district passes ruling 2 (VIFG files this hoop under Vice City and Vice-Dale with no district, and any district another guide gives is one guide only), so the county slug; precedent: waink-vice-city-sign, waink-aqua-stadium and street-art-tires-140 (vice-dale-county) and cards-flamingos-04 (Southside, vice-dale-county)). Gate: welcome-to-vice-city. Vice-Dale County default (the card sets'', WAiNK''s and the street art''s precedent: no chapter in Vice City before Chapter 3). No POI or mission named in the sources for this row is gated later than it. The hoop needs no break-in and no source describes a fight except the hideout of hoop 028. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/
+            title: "PowerPyx: all basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/basketball-hoops/
+            title: "VI Field Guide: basketball hoops"
+            accessed: 2026-12-08
+          - url: https://www.theclick.gg/gta-6-basketball-hoop-locations/
+            title: "The Click: GTA 6 basketball hoop locations"
+            accessed: 2026-12-08
+      - id: hoop-030
+        area: vice-dale-county
+        section: "Vice-Dale County"
+        location: "Hoop 030: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Hoop 030, Vice-Dale County: PowerPyx (tier A, number 30): "The hoop is in the courtyard in front of some metal gates and fencing." VI Field Guide (tier B), entry "Courtyard by the metal gates" (listed Vice City and Vice-Dale, no district): "In a courtyard, in front of metal gates and fencing." Match: sure (courtyard; metal gates and fencing). No other guide''s entry is matched to this hoop. Basis two-sources: county and PowerPyx''s description rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-08); VIFG files it under Vice City and Vice-Dale with no district, so no district, street or landmark has the VI Field Guide and a second guide agreeing on it, and the line takes the county and the description only. Area: vice-dale-county (no district passes ruling 2 (VIFG files this hoop under Vice City and Vice-Dale with no district, and any district another guide gives is one guide only), so the county slug; precedent: waink-vice-city-sign, waink-aqua-stadium and street-art-tires-140 (vice-dale-county) and cards-flamingos-04 (Southside, vice-dale-county)). Gate: welcome-to-vice-city. Vice-Dale County default (the card sets'', WAiNK''s and the street art''s precedent: no chapter in Vice City before Chapter 3). No POI or mission named in the sources for this row is gated later than it. The hoop needs no break-in and no source describes a fight except the hideout of hoop 028. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/
+            title: "PowerPyx: all basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/basketball-hoops/
+            title: "VI Field Guide: basketball hoops"
+            accessed: 2026-12-08
+      - id: hoop-031
+        area: vice-dale-county
+        section: "Vice-Dale County"
+        location: "Hoop 031: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Hoop 031, Vice-Dale County: PowerPyx (tier A, number 31): "At the far end of the yellow building, the hoop is next to a kayak." VI Field Guide (tier B), entry "Yellow building with a kayak" (listed Vice City and Vice-Dale, no district): "At the far end of a yellow building. A kayak sits next to it." Match: sure (far end of the yellow building; kayak). The Click (tier X, a PowerPyx-chain copy): "Gloriana Key (1): Vice Rowing Club, by the kayak at the end of the yellow building." Match: sure (its yellow building and kayak tie to PowerPyx''s yellow building and kayak). Gloriana Key and the Vice Rowing Club are The Click only (VIFG names no district), so they stay out. Basis two-sources: county and PowerPyx''s description rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-08); VIFG files it under Vice City and Vice-Dale with no district, so no district, street or landmark has the VI Field Guide and a second guide agreeing on it, and the line takes the county and the description only. Area: vice-dale-county (no district passes ruling 2 (VIFG files this hoop under Vice City and Vice-Dale with no district, and any district another guide gives is one guide only), so the county slug; precedent: waink-vice-city-sign, waink-aqua-stadium and street-art-tires-140 (vice-dale-county) and cards-flamingos-04 (Southside, vice-dale-county)). Gate: welcome-to-vice-city. Vice-Dale County default (the card sets'', WAiNK''s and the street art''s precedent: no chapter in Vice City before Chapter 3). No POI or mission named in the sources for this row is gated later than it. The hoop needs no break-in and no source describes a fight except the hideout of hoop 028. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/
+            title: "PowerPyx: all basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/basketball-hoops/
+            title: "VI Field Guide: basketball hoops"
+            accessed: 2026-12-08
+          - url: https://www.theclick.gg/gta-6-basketball-hoop-locations/
+            title: "The Click: GTA 6 basketball hoop locations"
+            accessed: 2026-12-08
+      - id: hoop-032
+        area: vice-dale-county
+        section: "Vice-Dale County"
+        location: "Hoop 032: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Hoop 032, Vice-Dale County: PowerPyx (tier A, number 32): "Outside the Vice-Dale County Fire Rescue Station, the hoop is mounted in between the two garage doors next to a fire truck." VI Field Guide (tier B), entry "Vice-Dale County Fire Rescue Station" (listed Vice City and Vice-Dale, no district): "Outside the Vice-Dale County Fire Rescue Station, between two garage doors, with a fire truck parked alongside." Match: sure (Vice-Dale County Fire Rescue Station (name word for word); two garage doors; fire truck). The Click (tier X, a PowerPyx-chain copy): "Port Vice City (3): two on the street court and one at Fire Rescue Station 35. Peacock Estates and Peacock Bay (4): Tubbs Place mansion, Palladia Lane mansion, waterfront backyard and Fire-Rescue Station 8." It names two fire stations (Fire Rescue Station 35 in Port Vice City, Fire-Rescue Station 8 in Peacock Estates and Peacock Bay). Neither name matches PowerPyx''s Vice-Dale County Fire Rescue Station and nothing says which entry is which of this and hoop 029, so the match is unsure and none of it is used. Basis two-sources: county and PowerPyx''s description rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-08); the Vice-Dale County Fire Rescue Station is in PowerPyx''s own words and VIFG repeats it, so the business stands on both; VIFG files it under Vice City and Vice-Dale with no district, so no district, street or landmark has the VI Field Guide and a second guide agreeing on it, and the line takes the county and the description only. Area: vice-dale-county (no district passes ruling 2 (VIFG files this hoop under Vice City and Vice-Dale with no district, and any district another guide gives is one guide only), so the county slug; precedent: waink-vice-city-sign, waink-aqua-stadium and street-art-tires-140 (vice-dale-county) and cards-flamingos-04 (Southside, vice-dale-county)). Gate: welcome-to-vice-city. Vice-Dale County default (the card sets'', WAiNK''s and the street art''s precedent: no chapter in Vice City before Chapter 3). No POI or mission named in the sources for this row is gated later than it. The hoop needs no break-in and no source describes a fight except the hideout of hoop 028. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/
+            title: "PowerPyx: all basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/basketball-hoops/
+            title: "VI Field Guide: basketball hoops"
+            accessed: 2026-12-08
+          - url: https://www.theclick.gg/gta-6-basketball-hoop-locations/
+            title: "The Click: GTA 6 basketball hoop locations"
+            accessed: 2026-12-08
+      - id: hoop-033
+        area: vice-dale-county
+        section: "Vice-Dale County"
+        location: "Hoop 033: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Hoop 033, Vice-Dale County: PowerPyx (tier A, number 33): "The hoop is on a basketball court on the northeastern side." VI Field Guide (tier B), entry "Court on the northeast side (1 of 2)" (listed Vice City and Vice-Dale, no district): "On a basketball court on the northeast side." Match: sure (basketball court on the northeast(ern) side; entry 1 of 2 (arbitrary which is which)). No other guide''s entry is matched to this hoop. Basis two-sources: county and PowerPyx''s description rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-08); VIFG files it under Vice City and Vice-Dale with no district, so no district, street or landmark has the VI Field Guide and a second guide agreeing on it, and the line takes the county and the description only. Area: vice-dale-county (no district passes ruling 2 (VIFG files this hoop under Vice City and Vice-Dale with no district, and any district another guide gives is one guide only), so the county slug; precedent: waink-vice-city-sign, waink-aqua-stadium and street-art-tires-140 (vice-dale-county) and cards-flamingos-04 (Southside, vice-dale-county)). Gate: welcome-to-vice-city. Vice-Dale County default (the card sets'', WAiNK''s and the street art''s precedent: no chapter in Vice City before Chapter 3). No POI or mission named in the sources for this row is gated later than it. The hoop needs no break-in and no source describes a fight except the hideout of hoop 028. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/
+            title: "PowerPyx: all basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/basketball-hoops/
+            title: "VI Field Guide: basketball hoops"
+            accessed: 2026-12-08
+      - id: hoop-034
+        area: vice-dale-county
+        section: "Vice-Dale County"
+        location: "Hoop 034: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Hoop 034, Vice-Dale County: PowerPyx (tier A, number 34): "The hoop is on a basketball court on the northeastern side." VI Field Guide (tier B), entry "Court on the northeast side (2 of 2)" (listed Vice City and Vice-Dale, no district): "The other hoop on the same court." Match: sure (basketball court on the northeast(ern) side; entry 2 of 2 (arbitrary which is which)). No other guide''s entry is matched to this hoop. Basis two-sources: county and PowerPyx''s description rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-08); VIFG files it under Vice City and Vice-Dale with no district, so no district, street or landmark has the VI Field Guide and a second guide agreeing on it, and the line takes the county and the description only. Area: vice-dale-county (no district passes ruling 2 (VIFG files this hoop under Vice City and Vice-Dale with no district, and any district another guide gives is one guide only), so the county slug; precedent: waink-vice-city-sign, waink-aqua-stadium and street-art-tires-140 (vice-dale-county) and cards-flamingos-04 (Southside, vice-dale-county)). Gate: welcome-to-vice-city. Vice-Dale County default (the card sets'', WAiNK''s and the street art''s precedent: no chapter in Vice City before Chapter 3). No POI or mission named in the sources for this row is gated later than it. The hoop needs no break-in and no source describes a fight except the hideout of hoop 028. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/
+            title: "PowerPyx: all basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/basketball-hoops/
+            title: "VI Field Guide: basketball hoops"
+            accessed: 2026-12-08
+      - id: hoop-035
+        area: vice-dale-county
+        section: "Vice-Dale County"
+        location: "Hoop 035: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Hoop 035, Vice-Dale County: PowerPyx (tier A, numbers #35 to #38, one entry for the group; this row is the first of 4): "4 hoops are found here in this location under the highway above. All four are on the two courts, one at either end." VI Field Guide (tier B), entry "First highway underpass (1 of 4)" (listed Vice City and Vice-Dale, no district): "Two courts sit side by side under the highway, with a hoop at each end. This is the first of the four." Match: sure (four hoops on two courts under the highway; first group of four in PowerPyx''s order; entry 1 of 4 (arbitrary which is which)). The Click (tier X, a PowerPyx-chain copy): "Highway courts and nearby Little Cuba stops (10): four under the highway in Salton, four between Rockridge and Little Cuba, one Northbrook Drive riverside house and one apartment lot near SR-25. In a county-ordered checklist, hoops 20–23 are the two prison courtyards, 35–38 are the Salton underpass courts, 44–47 are the courts between Rockridge and Little Cuba, and 60–61 are the Washington Beach rooftop pair." Its numbered checklist puts hoops 35 to 38 at the Salton underpass courts, and its highway line says four under the highway in Salton: match likely (the first of the two underpasses in PowerPyx''s order, as VIFG lists them). GameTrek (tier C): "Beneath the I-97 bridge in southeastern Salton (a pair of courts)" It puts a pair of courts beneath the I-97 bridge in southeastern Salton, the Salton underpass by The Click''s numbering (likely). Salton is agreed by The Click and GameTrek, but VIFG names no district for its first highway underpass, so the detail does not meet ruling 2 (VIFG and one other guide): Salton stays out of the line (two guides without VIFG are not enough under ruling 2). Basis two-sources: county and PowerPyx''s description rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-08); VIFG files it under Vice City and Vice-Dale with no district, so no district, street or landmark has the VI Field Guide and a second guide agreeing on it, and the line takes the county and the description only. Area: vice-dale-county (no district passes ruling 2 (VIFG files this hoop under Vice City and Vice-Dale with no district, and any district another guide gives is one guide only), so the county slug; precedent: waink-vice-city-sign, waink-aqua-stadium and street-art-tires-140 (vice-dale-county) and cards-flamingos-04 (Southside, vice-dale-county)). Gate: welcome-to-vice-city. Vice-Dale County default (the card sets'', WAiNK''s and the street art''s precedent: no chapter in Vice City before Chapter 3). No POI or mission named in the sources for this row is gated later than it. The hoop needs no break-in and no source describes a fight except the hideout of hoop 028. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/
+            title: "PowerPyx: all basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/basketball-hoops/
+            title: "VI Field Guide: basketball hoops"
+            accessed: 2026-12-08
+          - url: https://www.theclick.gg/gta-6-basketball-hoop-locations/
+            title: "The Click: GTA 6 basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://gmtreks.com/gta6/page/01M871CAQJJEVCZQ4B1K9QZSGP
+            title: "GameTrek: basketball hoop locations"
+            accessed: 2026-12-08
+      - id: hoop-036
+        area: vice-dale-county
+        section: "Vice-Dale County"
+        location: "Hoop 036: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Hoop 036, Vice-Dale County: PowerPyx (tier A, numbers #35 to #38, one entry for the group; this row is the second of 4): "4 hoops are found here in this location under the highway above. All four are on the two courts, one at either end." VI Field Guide (tier B), entry "First highway underpass (2 of 4)" (listed Vice City and Vice-Dale, no district): "Same pair of courts under the highway." Match: sure (four hoops on two courts under the highway; first group of four in PowerPyx''s order; entry 2 of 4 (arbitrary which is which)). The Click (tier X, a PowerPyx-chain copy): "Highway courts and nearby Little Cuba stops (10): four under the highway in Salton, four between Rockridge and Little Cuba, one Northbrook Drive riverside house and one apartment lot near SR-25. In a county-ordered checklist, hoops 20–23 are the two prison courtyards, 35–38 are the Salton underpass courts, 44–47 are the courts between Rockridge and Little Cuba, and 60–61 are the Washington Beach rooftop pair." Its numbered checklist puts hoops 35 to 38 at the Salton underpass courts, and its highway line says four under the highway in Salton: match likely (the first of the two underpasses in PowerPyx''s order, as VIFG lists them). GameTrek (tier C): "Beneath the I-97 bridge in southeastern Salton (a pair of courts)" It puts a pair of courts beneath the I-97 bridge in southeastern Salton, the Salton underpass by The Click''s numbering (likely). Salton is agreed by The Click and GameTrek, but VIFG names no district for its first highway underpass, so the detail does not meet ruling 2 (VIFG and one other guide): Salton stays out of the line (two guides without VIFG are not enough under ruling 2). Basis two-sources: county and PowerPyx''s description rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-08); VIFG files it under Vice City and Vice-Dale with no district, so no district, street or landmark has the VI Field Guide and a second guide agreeing on it, and the line takes the county and the description only. Area: vice-dale-county (no district passes ruling 2 (VIFG files this hoop under Vice City and Vice-Dale with no district, and any district another guide gives is one guide only), so the county slug; precedent: waink-vice-city-sign, waink-aqua-stadium and street-art-tires-140 (vice-dale-county) and cards-flamingos-04 (Southside, vice-dale-county)). Gate: welcome-to-vice-city. Vice-Dale County default (the card sets'', WAiNK''s and the street art''s precedent: no chapter in Vice City before Chapter 3). No POI or mission named in the sources for this row is gated later than it. The hoop needs no break-in and no source describes a fight except the hideout of hoop 028. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/
+            title: "PowerPyx: all basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/basketball-hoops/
+            title: "VI Field Guide: basketball hoops"
+            accessed: 2026-12-08
+          - url: https://www.theclick.gg/gta-6-basketball-hoop-locations/
+            title: "The Click: GTA 6 basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://gmtreks.com/gta6/page/01M871CAQJJEVCZQ4B1K9QZSGP
+            title: "GameTrek: basketball hoop locations"
+            accessed: 2026-12-08
+      - id: hoop-037
+        area: vice-dale-county
+        section: "Vice-Dale County"
+        location: "Hoop 037: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Hoop 037, Vice-Dale County: PowerPyx (tier A, numbers #35 to #38, one entry for the group; this row is the third of 4): "4 hoops are found here in this location under the highway above. All four are on the two courts, one at either end." VI Field Guide (tier B), entry "First highway underpass (3 of 4)" (listed Vice City and Vice-Dale, no district): "Same pair of courts under the highway." Match: sure (four hoops on two courts under the highway; first group of four in PowerPyx''s order; entry 3 of 4 (arbitrary which is which)). The Click (tier X, a PowerPyx-chain copy): "Highway courts and nearby Little Cuba stops (10): four under the highway in Salton, four between Rockridge and Little Cuba, one Northbrook Drive riverside house and one apartment lot near SR-25. In a county-ordered checklist, hoops 20–23 are the two prison courtyards, 35–38 are the Salton underpass courts, 44–47 are the courts between Rockridge and Little Cuba, and 60–61 are the Washington Beach rooftop pair." Its numbered checklist puts hoops 35 to 38 at the Salton underpass courts, and its highway line says four under the highway in Salton: match likely (the first of the two underpasses in PowerPyx''s order, as VIFG lists them). GameTrek (tier C): "Beneath the I-97 bridge in southeastern Salton (a pair of courts)" It puts a pair of courts beneath the I-97 bridge in southeastern Salton, the Salton underpass by The Click''s numbering (likely). Salton is agreed by The Click and GameTrek, but VIFG names no district for its first highway underpass, so the detail does not meet ruling 2 (VIFG and one other guide): Salton stays out of the line (two guides without VIFG are not enough under ruling 2). Basis two-sources: county and PowerPyx''s description rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-08); VIFG files it under Vice City and Vice-Dale with no district, so no district, street or landmark has the VI Field Guide and a second guide agreeing on it, and the line takes the county and the description only. Area: vice-dale-county (no district passes ruling 2 (VIFG files this hoop under Vice City and Vice-Dale with no district, and any district another guide gives is one guide only), so the county slug; precedent: waink-vice-city-sign, waink-aqua-stadium and street-art-tires-140 (vice-dale-county) and cards-flamingos-04 (Southside, vice-dale-county)). Gate: welcome-to-vice-city. Vice-Dale County default (the card sets'', WAiNK''s and the street art''s precedent: no chapter in Vice City before Chapter 3). No POI or mission named in the sources for this row is gated later than it. The hoop needs no break-in and no source describes a fight except the hideout of hoop 028. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/
+            title: "PowerPyx: all basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/basketball-hoops/
+            title: "VI Field Guide: basketball hoops"
+            accessed: 2026-12-08
+          - url: https://www.theclick.gg/gta-6-basketball-hoop-locations/
+            title: "The Click: GTA 6 basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://gmtreks.com/gta6/page/01M871CAQJJEVCZQ4B1K9QZSGP
+            title: "GameTrek: basketball hoop locations"
+            accessed: 2026-12-08
+      - id: hoop-038
+        area: vice-dale-county
+        section: "Vice-Dale County"
+        location: "Hoop 038: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Hoop 038, Vice-Dale County: PowerPyx (tier A, numbers #35 to #38, one entry for the group; this row is the fourth of 4): "4 hoops are found here in this location under the highway above. All four are on the two courts, one at either end." VI Field Guide (tier B), entry "First highway underpass (4 of 4)" (listed Vice City and Vice-Dale, no district): "Same pair of courts under the highway." Match: sure (four hoops on two courts under the highway; first group of four in PowerPyx''s order; entry 4 of 4 (arbitrary which is which)). The Click (tier X, a PowerPyx-chain copy): "Highway courts and nearby Little Cuba stops (10): four under the highway in Salton, four between Rockridge and Little Cuba, one Northbrook Drive riverside house and one apartment lot near SR-25. In a county-ordered checklist, hoops 20–23 are the two prison courtyards, 35–38 are the Salton underpass courts, 44–47 are the courts between Rockridge and Little Cuba, and 60–61 are the Washington Beach rooftop pair." Its numbered checklist puts hoops 35 to 38 at the Salton underpass courts, and its highway line says four under the highway in Salton: match likely (the first of the two underpasses in PowerPyx''s order, as VIFG lists them). GameTrek (tier C): "Beneath the I-97 bridge in southeastern Salton (a pair of courts)" It puts a pair of courts beneath the I-97 bridge in southeastern Salton, the Salton underpass by The Click''s numbering (likely). Salton is agreed by The Click and GameTrek, but VIFG names no district for its first highway underpass, so the detail does not meet ruling 2 (VIFG and one other guide): Salton stays out of the line (two guides without VIFG are not enough under ruling 2). Basis two-sources: county and PowerPyx''s description rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-08); VIFG files it under Vice City and Vice-Dale with no district, so no district, street or landmark has the VI Field Guide and a second guide agreeing on it, and the line takes the county and the description only. Area: vice-dale-county (no district passes ruling 2 (VIFG files this hoop under Vice City and Vice-Dale with no district, and any district another guide gives is one guide only), so the county slug; precedent: waink-vice-city-sign, waink-aqua-stadium and street-art-tires-140 (vice-dale-county) and cards-flamingos-04 (Southside, vice-dale-county)). Gate: welcome-to-vice-city. Vice-Dale County default (the card sets'', WAiNK''s and the street art''s precedent: no chapter in Vice City before Chapter 3). No POI or mission named in the sources for this row is gated later than it. The hoop needs no break-in and no source describes a fight except the hideout of hoop 028. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/
+            title: "PowerPyx: all basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/basketball-hoops/
+            title: "VI Field Guide: basketball hoops"
+            accessed: 2026-12-08
+          - url: https://www.theclick.gg/gta-6-basketball-hoop-locations/
+            title: "The Click: GTA 6 basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://gmtreks.com/gta6/page/01M871CAQJJEVCZQ4B1K9QZSGP
+            title: "GameTrek: basketball hoop locations"
+            accessed: 2026-12-08
+      - id: hoop-039
+        area: vice-dale-county
+        section: "Vice-Dale County"
+        location: "Hoop 039: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Hoop 039, Vice-Dale County: PowerPyx (tier A, number 39): "To the left of a small blue house at the end of the driveway." VI Field Guide (tier B), entry "Small blue house, end of the driveway" (listed Vice City and Vice-Dale, no district): "Left of a small blue house, where its driveway ends." Match: sure (left of a small blue house; end of the driveway). No other guide''s entry is matched to this hoop. Basis two-sources: county and PowerPyx''s description rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-08); VIFG files it under Vice City and Vice-Dale with no district, so no district, street or landmark has the VI Field Guide and a second guide agreeing on it, and the line takes the county and the description only. Area: vice-dale-county (no district passes ruling 2 (VIFG files this hoop under Vice City and Vice-Dale with no district, and any district another guide gives is one guide only), so the county slug; precedent: waink-vice-city-sign, waink-aqua-stadium and street-art-tires-140 (vice-dale-county) and cards-flamingos-04 (Southside, vice-dale-county)). Gate: welcome-to-vice-city. Vice-Dale County default (the card sets'', WAiNK''s and the street art''s precedent: no chapter in Vice City before Chapter 3). No POI or mission named in the sources for this row is gated later than it. The hoop needs no break-in and no source describes a fight except the hideout of hoop 028. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/
+            title: "PowerPyx: all basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/basketball-hoops/
+            title: "VI Field Guide: basketball hoops"
+            accessed: 2026-12-08
+      - id: hoop-040
+        area: vice-dale-county
+        section: "Vice-Dale County"
+        location: "Hoop 040: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Hoop 040, Vice-Dale County: PowerPyx (tier A, number 40): "Outside a yellow house, down the driveway at the end is the hoop." VI Field Guide (tier B), entry "Yellow house driveway" (listed Vice City and Vice-Dale, no district): "Outside a yellow house, at the end of the driveway." Match: sure (outside a yellow house; end of the driveway). No other guide''s entry is matched to this hoop. Basis two-sources: county and PowerPyx''s description rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-08); VIFG files it under Vice City and Vice-Dale with no district, so no district, street or landmark has the VI Field Guide and a second guide agreeing on it, and the line takes the county and the description only. Area: vice-dale-county (no district passes ruling 2 (VIFG files this hoop under Vice City and Vice-Dale with no district, and any district another guide gives is one guide only), so the county slug; precedent: waink-vice-city-sign, waink-aqua-stadium and street-art-tires-140 (vice-dale-county) and cards-flamingos-04 (Southside, vice-dale-county)). Gate: welcome-to-vice-city. Vice-Dale County default (the card sets'', WAiNK''s and the street art''s precedent: no chapter in Vice City before Chapter 3). No POI or mission named in the sources for this row is gated later than it. The hoop needs no break-in and no source describes a fight except the hideout of hoop 028. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/
+            title: "PowerPyx: all basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/basketball-hoops/
+            title: "VI Field Guide: basketball hoops"
+            accessed: 2026-12-08
+      - id: hoop-041
+        area: vice-dale-county
+        section: "Vice-Dale County"
+        location: "Hoop 041: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Hoop 041, Vice-Dale County: PowerPyx (tier A, number 41): "Next to a small blue house, the hoop can be found on the corner of the driveway." VI Field Guide (tier B), entry "Small blue house, driveway corner" (listed Vice City and Vice-Dale, no district): "Next to another small blue house, on the corner of its driveway." Match: sure (next to a small blue house; corner of the driveway). No other guide''s entry is matched to this hoop. Basis two-sources: county and PowerPyx''s description rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-08); VIFG files it under Vice City and Vice-Dale with no district, so no district, street or landmark has the VI Field Guide and a second guide agreeing on it, and the line takes the county and the description only. Area: vice-dale-county (no district passes ruling 2 (VIFG files this hoop under Vice City and Vice-Dale with no district, and any district another guide gives is one guide only), so the county slug; precedent: waink-vice-city-sign, waink-aqua-stadium and street-art-tires-140 (vice-dale-county) and cards-flamingos-04 (Southside, vice-dale-county)). Gate: welcome-to-vice-city. Vice-Dale County default (the card sets'', WAiNK''s and the street art''s precedent: no chapter in Vice City before Chapter 3). No POI or mission named in the sources for this row is gated later than it. The hoop needs no break-in and no source describes a fight except the hideout of hoop 028. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/
+            title: "PowerPyx: all basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/basketball-hoops/
+            title: "VI Field Guide: basketball hoops"
+            accessed: 2026-12-08
+      - id: hoop-042
+        area: vice-dale-county
+        section: "Vice-Dale County"
+        location: "Hoop 042: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Hoop 042, Vice-Dale County: PowerPyx (tier A, number 42): "At the Bare With Me Gentleman''s Club, head up the stairs in the car park, enter through the open doorway and at the far end, the hoop is in the corner." VI Field Guide (tier B), entry "Bare With Me Gentleman''s Club" (listed Vice City and Vice-Dale, no district): "From the club''s car park, go up the stairs and through the open doorway. The hoop is in the far corner." Match: sure (Bare With Me Gentleman''s Club (name); stairs in the car park; open doorway; far corner). The Click (tier X, a PowerPyx-chain copy): "Balsero (2): driveway at NW 24th Place and Bare With Me; climb the car park stairs, enter the open door and continue to the far end." Its Balsero entry names Bare With Me and the same route (car park stairs, open door, far end): match sure. It agrees on the route; Balsero and NW 24th Place are The Click only (VIFG names no district), so they stay out. Bare With Me itself stands on PowerPyx''s own words and VIFG. The club is not a POI; the way in is up the stairs through an open doorway, so it is no break-in. Basis two-sources: county and PowerPyx''s description rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-08); Bare With Me Gentleman''s Club is in PowerPyx''s own words and VIFG repeats it, so the business stands on both; The Click agrees on the route; VIFG files it under Vice City and Vice-Dale with no district, so no district, street or landmark has the VI Field Guide and a second guide agreeing on it, and the line takes the county and the description only. Area: vice-dale-county (no district passes ruling 2 (VIFG files this hoop under Vice City and Vice-Dale with no district, and any district another guide gives is one guide only), so the county slug; precedent: waink-vice-city-sign, waink-aqua-stadium and street-art-tires-140 (vice-dale-county) and cards-flamingos-04 (Southside, vice-dale-county)). Gate: welcome-to-vice-city. Vice-Dale County default (the card sets'', WAiNK''s and the street art''s precedent: no chapter in Vice City before Chapter 3). Bare With Me is not a POI, mission, item or area name. The hoop needs no break-in and no source describes a fight except the hideout of hoop 028. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/
+            title: "PowerPyx: all basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/basketball-hoops/
+            title: "VI Field Guide: basketball hoops"
+            accessed: 2026-12-08
+          - url: https://www.theclick.gg/gta-6-basketball-hoop-locations/
+            title: "The Click: GTA 6 basketball hoop locations"
+            accessed: 2026-12-08
+      - id: hoop-043
+        area: vice-dale-county
+        section: "Vice-Dale County"
+        location: "Hoop 043: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Hoop 043, Vice-Dale County: PowerPyx (tier A, number 43): "Head into the courtyard from the road." VI Field Guide (tier B), entry "Courtyard off the road" (listed Vice City and Vice-Dale, no district): "In a courtyard you walk into straight from the road." Match: sure (courtyard; from the road). No other guide''s entry is matched to this hoop. Basis two-sources: county and PowerPyx''s description rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-08); VIFG files it under Vice City and Vice-Dale with no district, so no district, street or landmark has the VI Field Guide and a second guide agreeing on it, and the line takes the county and the description only. Area: vice-dale-county (no district passes ruling 2 (VIFG files this hoop under Vice City and Vice-Dale with no district, and any district another guide gives is one guide only), so the county slug; precedent: waink-vice-city-sign, waink-aqua-stadium and street-art-tires-140 (vice-dale-county) and cards-flamingos-04 (Southside, vice-dale-county)). Gate: welcome-to-vice-city. Vice-Dale County default (the card sets'', WAiNK''s and the street art''s precedent: no chapter in Vice City before Chapter 3). No POI or mission named in the sources for this row is gated later than it. The hoop needs no break-in and no source describes a fight except the hideout of hoop 028. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/
+            title: "PowerPyx: all basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/basketball-hoops/
+            title: "VI Field Guide: basketball hoops"
+            accessed: 2026-12-08
+      - id: hoop-044
+        area: vice-dale-county
+        section: "Vice-Dale County"
+        location: "Hoop 044: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Hoop 044, Vice-Dale County: PowerPyx (tier A, numbers #44 to #47, one entry for the group; this row is the first of 4): "4 hoops are found here in this location under the highway above. All four are on the two courts, one at either end." VI Field Guide (tier B), entry "Second highway underpass (1 of 4)" (listed Vice City and Vice-Dale, no district): "A second pair of courts under the highway, again with a hoop at each end. This is the first of the four." Match: sure (four hoops on two courts under the highway; second group of four in PowerPyx''s order; entry 1 of 4 (arbitrary which is which)). The Click (tier X, a PowerPyx-chain copy): "Highway courts and nearby Little Cuba stops (10): four under the highway in Salton, four between Rockridge and Little Cuba, one Northbrook Drive riverside house and one apartment lot near SR-25. In a county-ordered checklist, hoops 20–23 are the two prison courtyards, 35–38 are the Salton underpass courts, 44–47 are the courts between Rockridge and Little Cuba, and 60–61 are the Washington Beach rooftop pair." Its numbered checklist puts hoops 44 to 47 between Rockridge and Little Cuba, and its highway line says four between Rockridge and Little Cuba: match likely (the second underpass in PowerPyx''s order, as VIFG lists them). VIFG names no district for it, so Rockridge and Little Cuba are one guide only and stay out. Basis two-sources: county and PowerPyx''s description rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-08); VIFG files it under Vice City and Vice-Dale with no district, so no district, street or landmark has the VI Field Guide and a second guide agreeing on it, and the line takes the county and the description only. Area: vice-dale-county (no district passes ruling 2 (VIFG files this hoop under Vice City and Vice-Dale with no district, and any district another guide gives is one guide only), so the county slug; precedent: waink-vice-city-sign, waink-aqua-stadium and street-art-tires-140 (vice-dale-county) and cards-flamingos-04 (Southside, vice-dale-county)). Gate: welcome-to-vice-city. Vice-Dale County default (the card sets'', WAiNK''s and the street art''s precedent: no chapter in Vice City before Chapter 3). No POI or mission named in the sources for this row is gated later than it. The hoop needs no break-in and no source describes a fight except the hideout of hoop 028. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/
+            title: "PowerPyx: all basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/basketball-hoops/
+            title: "VI Field Guide: basketball hoops"
+            accessed: 2026-12-08
+          - url: https://www.theclick.gg/gta-6-basketball-hoop-locations/
+            title: "The Click: GTA 6 basketball hoop locations"
+            accessed: 2026-12-08
+      - id: hoop-045
+        area: vice-dale-county
+        section: "Vice-Dale County"
+        location: "Hoop 045: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Hoop 045, Vice-Dale County: PowerPyx (tier A, numbers #44 to #47, one entry for the group; this row is the second of 4): "4 hoops are found here in this location under the highway above. All four are on the two courts, one at either end." VI Field Guide (tier B), entry "Second highway underpass (2 of 4)" (listed Vice City and Vice-Dale, no district): "Same pair of courts under the highway." Match: sure (four hoops on two courts under the highway; second group of four in PowerPyx''s order; entry 2 of 4 (arbitrary which is which)). The Click (tier X, a PowerPyx-chain copy): "Highway courts and nearby Little Cuba stops (10): four under the highway in Salton, four between Rockridge and Little Cuba, one Northbrook Drive riverside house and one apartment lot near SR-25. In a county-ordered checklist, hoops 20–23 are the two prison courtyards, 35–38 are the Salton underpass courts, 44–47 are the courts between Rockridge and Little Cuba, and 60–61 are the Washington Beach rooftop pair." Its numbered checklist puts hoops 44 to 47 between Rockridge and Little Cuba, and its highway line says four between Rockridge and Little Cuba: match likely (the second underpass in PowerPyx''s order, as VIFG lists them). VIFG names no district for it, so Rockridge and Little Cuba are one guide only and stay out. Basis two-sources: county and PowerPyx''s description rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-08); VIFG files it under Vice City and Vice-Dale with no district, so no district, street or landmark has the VI Field Guide and a second guide agreeing on it, and the line takes the county and the description only. Area: vice-dale-county (no district passes ruling 2 (VIFG files this hoop under Vice City and Vice-Dale with no district, and any district another guide gives is one guide only), so the county slug; precedent: waink-vice-city-sign, waink-aqua-stadium and street-art-tires-140 (vice-dale-county) and cards-flamingos-04 (Southside, vice-dale-county)). Gate: welcome-to-vice-city. Vice-Dale County default (the card sets'', WAiNK''s and the street art''s precedent: no chapter in Vice City before Chapter 3). No POI or mission named in the sources for this row is gated later than it. The hoop needs no break-in and no source describes a fight except the hideout of hoop 028. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/
+            title: "PowerPyx: all basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/basketball-hoops/
+            title: "VI Field Guide: basketball hoops"
+            accessed: 2026-12-08
+          - url: https://www.theclick.gg/gta-6-basketball-hoop-locations/
+            title: "The Click: GTA 6 basketball hoop locations"
+            accessed: 2026-12-08
+      - id: hoop-046
+        area: vice-dale-county
+        section: "Vice-Dale County"
+        location: "Hoop 046: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Hoop 046, Vice-Dale County: PowerPyx (tier A, numbers #44 to #47, one entry for the group; this row is the third of 4): "4 hoops are found here in this location under the highway above. All four are on the two courts, one at either end." VI Field Guide (tier B), entry "Second highway underpass (3 of 4)" (listed Vice City and Vice-Dale, no district): "Same pair of courts under the highway." Match: sure (four hoops on two courts under the highway; second group of four in PowerPyx''s order; entry 3 of 4 (arbitrary which is which)). The Click (tier X, a PowerPyx-chain copy): "Highway courts and nearby Little Cuba stops (10): four under the highway in Salton, four between Rockridge and Little Cuba, one Northbrook Drive riverside house and one apartment lot near SR-25. In a county-ordered checklist, hoops 20–23 are the two prison courtyards, 35–38 are the Salton underpass courts, 44–47 are the courts between Rockridge and Little Cuba, and 60–61 are the Washington Beach rooftop pair." Its numbered checklist puts hoops 44 to 47 between Rockridge and Little Cuba, and its highway line says four between Rockridge and Little Cuba: match likely (the second underpass in PowerPyx''s order, as VIFG lists them). VIFG names no district for it, so Rockridge and Little Cuba are one guide only and stay out. Basis two-sources: county and PowerPyx''s description rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-08); VIFG files it under Vice City and Vice-Dale with no district, so no district, street or landmark has the VI Field Guide and a second guide agreeing on it, and the line takes the county and the description only. Area: vice-dale-county (no district passes ruling 2 (VIFG files this hoop under Vice City and Vice-Dale with no district, and any district another guide gives is one guide only), so the county slug; precedent: waink-vice-city-sign, waink-aqua-stadium and street-art-tires-140 (vice-dale-county) and cards-flamingos-04 (Southside, vice-dale-county)). Gate: welcome-to-vice-city. Vice-Dale County default (the card sets'', WAiNK''s and the street art''s precedent: no chapter in Vice City before Chapter 3). No POI or mission named in the sources for this row is gated later than it. The hoop needs no break-in and no source describes a fight except the hideout of hoop 028. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/
+            title: "PowerPyx: all basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/basketball-hoops/
+            title: "VI Field Guide: basketball hoops"
+            accessed: 2026-12-08
+          - url: https://www.theclick.gg/gta-6-basketball-hoop-locations/
+            title: "The Click: GTA 6 basketball hoop locations"
+            accessed: 2026-12-08
+      - id: hoop-047
+        area: vice-dale-county
+        section: "Vice-Dale County"
+        location: "Hoop 047: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Hoop 047, Vice-Dale County: PowerPyx (tier A, numbers #44 to #47, one entry for the group; this row is the fourth of 4): "4 hoops are found here in this location under the highway above. All four are on the two courts, one at either end." VI Field Guide (tier B), entry "Second highway underpass (4 of 4)" (listed Vice City and Vice-Dale, no district): "Same pair of courts under the highway." Match: sure (four hoops on two courts under the highway; second group of four in PowerPyx''s order; entry 4 of 4 (arbitrary which is which)). The Click (tier X, a PowerPyx-chain copy): "Highway courts and nearby Little Cuba stops (10): four under the highway in Salton, four between Rockridge and Little Cuba, one Northbrook Drive riverside house and one apartment lot near SR-25. In a county-ordered checklist, hoops 20–23 are the two prison courtyards, 35–38 are the Salton underpass courts, 44–47 are the courts between Rockridge and Little Cuba, and 60–61 are the Washington Beach rooftop pair." Its numbered checklist puts hoops 44 to 47 between Rockridge and Little Cuba, and its highway line says four between Rockridge and Little Cuba: match likely (the second underpass in PowerPyx''s order, as VIFG lists them). VIFG names no district for it, so Rockridge and Little Cuba are one guide only and stay out. Basis two-sources: county and PowerPyx''s description rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-08); VIFG files it under Vice City and Vice-Dale with no district, so no district, street or landmark has the VI Field Guide and a second guide agreeing on it, and the line takes the county and the description only. Area: vice-dale-county (no district passes ruling 2 (VIFG files this hoop under Vice City and Vice-Dale with no district, and any district another guide gives is one guide only), so the county slug; precedent: waink-vice-city-sign, waink-aqua-stadium and street-art-tires-140 (vice-dale-county) and cards-flamingos-04 (Southside, vice-dale-county)). Gate: welcome-to-vice-city. Vice-Dale County default (the card sets'', WAiNK''s and the street art''s precedent: no chapter in Vice City before Chapter 3). No POI or mission named in the sources for this row is gated later than it. The hoop needs no break-in and no source describes a fight except the hideout of hoop 028. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/
+            title: "PowerPyx: all basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/basketball-hoops/
+            title: "VI Field Guide: basketball hoops"
+            accessed: 2026-12-08
+          - url: https://www.theclick.gg/gta-6-basketball-hoop-locations/
+            title: "The Click: GTA 6 basketball hoop locations"
+            accessed: 2026-12-08
+      - id: hoop-048
+        area: vice-dale-county
+        section: "Vice-Dale County"
+        location: "Hoop 048: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Hoop 048, Vice-Dale County: PowerPyx (tier A, number 48): "The hoop is on a post in the parking area of an apartment on a small patch of grass." VI Field Guide (tier B), entry "Apartment parking" (listed Vice City and Vice-Dale, no district): "On a post in an apartment block''s parking area, standing on a small patch of grass." Match: sure (post; apartment parking area; small patch of grass). The Click (tier X, a PowerPyx-chain copy): "Highway courts and nearby Little Cuba stops (10): four under the highway in Salton, four between Rockridge and Little Cuba, one Northbrook Drive riverside house and one apartment lot near SR-25." Its one apartment lot near SR-25 is the only apartment parking hoop it lists: match likely. SR-25 is The Click only, so it stays out. Basis two-sources: county and PowerPyx''s description rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-08); VIFG files it under Vice City and Vice-Dale with no district, so no district, street or landmark has the VI Field Guide and a second guide agreeing on it, and the line takes the county and the description only. Area: vice-dale-county (no district passes ruling 2 (VIFG files this hoop under Vice City and Vice-Dale with no district, and any district another guide gives is one guide only), so the county slug; precedent: waink-vice-city-sign, waink-aqua-stadium and street-art-tires-140 (vice-dale-county) and cards-flamingos-04 (Southside, vice-dale-county)). Gate: welcome-to-vice-city. Vice-Dale County default (the card sets'', WAiNK''s and the street art''s precedent: no chapter in Vice City before Chapter 3). No POI or mission named in the sources for this row is gated later than it. The hoop needs no break-in and no source describes a fight except the hideout of hoop 028. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/
+            title: "PowerPyx: all basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/basketball-hoops/
+            title: "VI Field Guide: basketball hoops"
+            accessed: 2026-12-08
+          - url: https://www.theclick.gg/gta-6-basketball-hoop-locations/
+            title: "The Click: GTA 6 basketball hoop locations"
+            accessed: 2026-12-08
+      - id: hoop-049
+        area: vice-dale-county
+        section: "Vice-Dale County"
+        location: "Hoop 049: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Hoop 049, Vice-Dale County: PowerPyx (tier A, number 49): "The hoop is on a post next to a lawnmower, a small green and white gazebo in a backyard in front of a green house." VI Field Guide (tier B), entry "Green house backyard" (listed Vice City and Vice-Dale, no district): "In the backyard of a green house, on a post beside a lawnmower and a small green and white gazebo." Match: sure (post; lawnmower; small green and white gazebo; backyard of a green house). No other guide''s entry is matched to this hoop. Basis two-sources: county and PowerPyx''s description rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-08); VIFG files it under Vice City and Vice-Dale with no district, so no district, street or landmark has the VI Field Guide and a second guide agreeing on it, and the line takes the county and the description only. Area: vice-dale-county (no district passes ruling 2 (VIFG files this hoop under Vice City and Vice-Dale with no district, and any district another guide gives is one guide only), so the county slug; precedent: waink-vice-city-sign, waink-aqua-stadium and street-art-tires-140 (vice-dale-county) and cards-flamingos-04 (Southside, vice-dale-county)). Gate: welcome-to-vice-city. Vice-Dale County default (the card sets'', WAiNK''s and the street art''s precedent: no chapter in Vice City before Chapter 3). No POI or mission named in the sources for this row is gated later than it. The hoop needs no break-in and no source describes a fight except the hideout of hoop 028. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/
+            title: "PowerPyx: all basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/basketball-hoops/
+            title: "VI Field Guide: basketball hoops"
+            accessed: 2026-12-08
+      - id: hoop-050
+        area: vice-dale-county
+        section: "Vice-Dale County"
+        location: "Hoop 050: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Hoop 050, Vice-Dale County: PowerPyx (tier A, number 50): "Inside a courtyard of an apartment area, the basketball hoop is located in the area near a picnic table." VI Field Guide (tier B), entry "Apartment courtyard" (listed Vice City and Vice-Dale, no district): "In an apartment courtyard, close to a picnic table." Match: sure (apartment courtyard; picnic table). The Click (tier X, a PowerPyx-chain copy): "Other city stops (3): Slator Towing (pillar in the open garage), apartment courtyard with a picnic table, and Samba Place at NW 8th Place." Its apartment courtyard with a picnic table ties on the picnic table (sure); it names no place, so nothing is added. Basis two-sources: county and PowerPyx''s description rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-08); VIFG files it under Vice City and Vice-Dale with no district, so no district, street or landmark has the VI Field Guide and a second guide agreeing on it, and the line takes the county and the description only. Area: vice-dale-county (no district passes ruling 2 (VIFG files this hoop under Vice City and Vice-Dale with no district, and any district another guide gives is one guide only), so the county slug; precedent: waink-vice-city-sign, waink-aqua-stadium and street-art-tires-140 (vice-dale-county) and cards-flamingos-04 (Southside, vice-dale-county)). Gate: welcome-to-vice-city. Vice-Dale County default (the card sets'', WAiNK''s and the street art''s precedent: no chapter in Vice City before Chapter 3). No POI or mission named in the sources for this row is gated later than it. The hoop needs no break-in and no source describes a fight except the hideout of hoop 028. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/
+            title: "PowerPyx: all basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/basketball-hoops/
+            title: "VI Field Guide: basketball hoops"
+            accessed: 2026-12-08
+          - url: https://www.theclick.gg/gta-6-basketball-hoop-locations/
+            title: "The Click: GTA 6 basketball hoop locations"
+            accessed: 2026-12-08
+      - id: hoop-051
+        area: downtown-vice-city
+        section: "Vice-Dale County"
+        location: "Hoop 051: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Hoop 051, Vice-Dale County: PowerPyx (tier A, number 51): "Inside the Eris Store, the hoop is in the middle of the small court area surrounded by red uplighters." VI Field Guide (tier B), entry "Eris store" (listed Vice City and Vice-Dale, no district): "Inside the Eris store, on the small court in the middle with red lights round it." Match: sure (Eris store (name); small court in the middle; red uplighters / red lights round it). The Click (tier X, a PowerPyx-chain copy): "Downtown (1): inside the Eris store near Sahara Arena." It agrees on the hoop inside the Eris store; Sahara Arena is The Click only, so it stays out. Eris is the POI eris-downtown (welcome-to-vice-city, downtown-vice-city); the hoop is inside an open shop you walk into, which is no break-in. Basis two-sources: county and PowerPyx''s description rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-08); the Eris store is in PowerPyx''s own words and VIFG repeats it, so the shop stands on both; The Click agrees. Area: downtown-vice-city (the hoop is inside the Eris store, a POI (eris-downtown, area downtown-vice-city), so the row takes the POI''s area as well as its gate; precedent: cards-narcos-06 (Eris''s second floor, downtown-vice-city) and waink-sahara-arena (a spot at the Sahara Arena POI, downtown-vice-city)). Gate: welcome-to-vice-city. Vice-Dale County default (the card sets'', WAiNK''s and the street art''s precedent: no chapter in Vice City before Chapter 3). Gate: the Eris POI (eris-downtown) is welcome-to-vice-city, the same as the default. PowerPyx says inside the Eris Store: a shop you walk into, not a break-in. The hoop needs no break-in and no source describes a fight except the hideout of hoop 028. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/
+            title: "PowerPyx: all basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/basketball-hoops/
+            title: "VI Field Guide: basketball hoops"
+            accessed: 2026-12-08
+          - url: https://www.theclick.gg/gta-6-basketball-hoop-locations/
+            title: "The Click: GTA 6 basketball hoop locations"
+            accessed: 2026-12-08
+      - id: hoop-052
+        area: vice-dale-county
+        section: "Vice-Dale County"
+        location: "Hoop 052: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: 'Hoop 052, Vice-Dale County: PowerPyx (tier A, number 52): "Outside a stone coloured villa." VI Field Guide (tier B): no entry matches this hoop for certain. VIFG lists 47 hoops against PowerPyx''s 49 numbers and matches 46 of them in PowerPyx''s order; hoops 025, 052 and 054 are the three PowerPyx numbers left, and its one remaining entry, "Palladia Ln mansion" (listed under Peacock Estates), is one of the three: "Behind the mansion on Palladia Ln, the house where Randy''s Piccia Furia is parked." Match: unsure (it cannot be told which of the three), so no VIFG detail is used for this row. The Click (tier X, a PowerPyx-chain copy): "Peacock Estates and Peacock Bay (4): Tubbs Place mansion, Palladia Lane mansion, waterfront backyard and Fire-Rescue Station 8." Push Square (tier X, the same chain; WIP page), "Peacock Estates Mansion Basketball Hoop Location": "There''s a mansion on Palladia Ln in Peacock Estates, Peacock Bay, Vice City, Vice-Dale County. You may come here when trying to steal the Piccia Furia for Randy. Go to the back of the house to find the Basketball Hoop, as shown:" GameTrek (tier C): "Behind the mansion on Palladia Lane in Peacock Estates". Palladia Ln: VIFG, Push Square, GameTrek and The Click all put a hoop behind or at the mansion on Palladia Ln (Lane) in Peacock Estates (VIFG''s Randy''s Piccia Furia is a car parked at the house, one guide only), so the detail is agreed among them, but the hoop cannot be tied to this one of PowerPyx''s 025, 052 and 054 (The Click''s Starfish Island count of three, a beige villa and two northern mansions, would fit the same three numbers, which leaves the Palladia entry''s number open too). The district stays out of this row and of the other two until a guide ties it to a number; the row rests on PowerPyx alone for its description. Basis best-guess: one tier-A source is below the bar (ADR 0008), so the line takes the county and PowerPyx''s description only. Randy''s appears in the later mission title Randy''s Wish List and the car is named by one guide, so no line names it. Area: vice-dale-county (no district passes ruling 2 (VIFG files this hoop under Vice City and Vice-Dale with no district, and any district another guide gives is one guide only), so the county slug; precedent: waink-vice-city-sign, waink-aqua-stadium and street-art-tires-140 (vice-dale-county) and cards-flamingos-04 (Southside, vice-dale-county)). Gate: welcome-to-vice-city. Vice-Dale County default (the card sets'', WAiNK''s and the street art''s precedent: no chapter in Vice City before Chapter 3). The word mansion, in PowerPyx''s text, is also the first word of the later main mission title Mansion Thrax (order 159): flagged for the line, which should avoid it where it can. The hoop needs no break-in and no source describes a fight except the hideout of hoop 028. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/
+            title: "PowerPyx: all basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/basketball-hoops/
+            title: "VI Field Guide: basketball hoops"
+            accessed: 2026-12-08
+          - url: https://www.theclick.gg/gta-6-basketball-hoop-locations/
+            title: "The Click: GTA 6 basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://www.pushsquare.com/guides/gta-6-basketball-hoop-locations
+            title: "Push Square: GTA 6 basketball hoop locations (WIP)"
+            accessed: 2026-12-08
+          - url: https://gmtreks.com/gta6/page/01M871CAQJJEVCZQ4B1K9QZSGP
+            title: "GameTrek: basketball hoop locations"
+            accessed: 2026-12-08
+      - id: hoop-053
+        area: vice-dale-county
+        section: "Vice-Dale County"
+        location: "Hoop 053: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Hoop 053, Vice-Dale County: PowerPyx (tier A, number 53): "Near a garage on a paved brick driveway." VI Field Guide (tier B), entry "Brick driveway garage" (listed Vice City and Vice-Dale, no district): "Near a garage on a brick-paved driveway." Match: sure (near a garage; paved brick driveway). No other guide''s entry is matched to this hoop. Basis two-sources: county and PowerPyx''s description rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-08); VIFG files it under Vice City and Vice-Dale with no district, so no district, street or landmark has the VI Field Guide and a second guide agreeing on it, and the line takes the county and the description only. Area: vice-dale-county (no district passes ruling 2 (VIFG files this hoop under Vice City and Vice-Dale with no district, and any district another guide gives is one guide only), so the county slug; precedent: waink-vice-city-sign, waink-aqua-stadium and street-art-tires-140 (vice-dale-county) and cards-flamingos-04 (Southside, vice-dale-county)). Gate: welcome-to-vice-city. Vice-Dale County default (the card sets'', WAiNK''s and the street art''s precedent: no chapter in Vice City before Chapter 3). No POI or mission named in the sources for this row is gated later than it. The hoop needs no break-in and no source describes a fight except the hideout of hoop 028. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/
+            title: "PowerPyx: all basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/basketball-hoops/
+            title: "VI Field Guide: basketball hoops"
+            accessed: 2026-12-08
+      - id: hoop-054
+        area: vice-dale-county
+        section: "Vice-Dale County"
+        location: "Hoop 054: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: 'Hoop 054, Vice-Dale County: PowerPyx (tier A, number 54): "Head into the mansion grounds, turn right at the large hedgerows and inside there is a small basketball court." VI Field Guide (tier B): no entry matches this hoop for certain. VIFG lists 47 hoops against PowerPyx''s 49 numbers and matches 46 of them in PowerPyx''s order; hoops 025, 052 and 054 are the three PowerPyx numbers left, and its one remaining entry, "Palladia Ln mansion" (listed under Peacock Estates), is one of the three: "Behind the mansion on Palladia Ln, the house where Randy''s Piccia Furia is parked." Match: unsure (it cannot be told which of the three), so no VIFG detail is used for this row. The Click (tier X, a PowerPyx-chain copy): "Peacock Estates and Peacock Bay (4): Tubbs Place mansion, Palladia Lane mansion, waterfront backyard and Fire-Rescue Station 8. Starfish Island (3): southern beige villa and two northern mansions, including the court behind hedges." Its Starfish Island court behind hedges ties to PowerPyx''s court inside the large hedgerows (likely). Starfish Island is The Click only, so it stays out. Push Square (tier X, the same chain; WIP page), "Peacock Estates Mansion Basketball Hoop Location": "There''s a mansion on Palladia Ln in Peacock Estates, Peacock Bay, Vice City, Vice-Dale County. You may come here when trying to steal the Piccia Furia for Randy. Go to the back of the house to find the Basketball Hoop, as shown:" GameTrek (tier C): "Behind the mansion on Palladia Lane in Peacock Estates". Palladia Ln: VIFG, Push Square, GameTrek and The Click all put a hoop behind or at the mansion on Palladia Ln (Lane) in Peacock Estates (VIFG''s Randy''s Piccia Furia is a car parked at the house, one guide only), so the detail is agreed among them, but the hoop cannot be tied to this one of PowerPyx''s 025, 052 and 054 (The Click''s Starfish Island count of three, a beige villa and two northern mansions, would fit the same three numbers, which leaves the Palladia entry''s number open too). The district stays out of this row and of the other two until a guide ties it to a number; the row rests on PowerPyx alone for its description. Basis best-guess: one tier-A source is below the bar (ADR 0008), so the line takes the county and PowerPyx''s description only. Randy''s appears in the later mission title Randy''s Wish List and the car is named by one guide, so no line names it. Area: vice-dale-county (no district passes ruling 2 (VIFG files this hoop under Vice City and Vice-Dale with no district, and any district another guide gives is one guide only), so the county slug; precedent: waink-vice-city-sign, waink-aqua-stadium and street-art-tires-140 (vice-dale-county) and cards-flamingos-04 (Southside, vice-dale-county)). Gate: welcome-to-vice-city. Vice-Dale County default (the card sets'', WAiNK''s and the street art''s precedent: no chapter in Vice City before Chapter 3). The word mansion, in PowerPyx''s text, is also the first word of the later main mission title Mansion Thrax (order 159): flagged for the line, which should avoid it where it can. The hoop needs no break-in and no source describes a fight except the hideout of hoop 028. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/
+            title: "PowerPyx: all basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/basketball-hoops/
+            title: "VI Field Guide: basketball hoops"
+            accessed: 2026-12-08
+          - url: https://www.theclick.gg/gta-6-basketball-hoop-locations/
+            title: "The Click: GTA 6 basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://www.pushsquare.com/guides/gta-6-basketball-hoop-locations
+            title: "Push Square: GTA 6 basketball hoop locations (WIP)"
+            accessed: 2026-12-08
+          - url: https://gmtreks.com/gta6/page/01M871CAQJJEVCZQ4B1K9QZSGP
+            title: "GameTrek: basketball hoop locations"
+            accessed: 2026-12-08
+      - id: hoop-055
+        area: vice-dale-county
+        section: "Vice-Dale County"
+        location: "Hoop 055: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Hoop 055, Vice-Dale County: PowerPyx (tier A, numbers #55 to #57, one entry for the group; this row is the first of 3): "3 hoops are found here in this location. All three are on the two courts. At the large stairwell at the side of the building, head up the basketball courts on the roof. Alternatively, if you have a helicopter, you can land on the roof." VI Field Guide (tier B), entry "Roof courts (1 of 3)" (listed Vice City and Vice-Dale, no district): "Two courts on a roof hold three hoops between them. Take the stairwell at the side of the building, or land a helicopter." Match: sure (three hoops on two roof courts; stairwell at the side of the building; helicopter; entry 1 of 3 (arbitrary which is which)). The Click (tier X, a PowerPyx-chain copy): "Vice Beach and Washington Beach (7): three on the roof with a large exterior staircase, two on a Washington Beach roof, one near Shorebeach Road restrooms and one in Hummingbird Park. The three-hoop roof has a large exterior staircase that leads directly to the courts, so save the helicopter for the separate two-hoop roof." Its three on the roof with a large exterior staircase tie to PowerPyx''s large stairwell and roof courts (sure). It files them under Vice Beach and Washington Beach, but VIFG names no district for them (Vice City and Vice-Dale), so Vice Beach is one guide only and stays out; the row takes the county. Vice Beach lies in Vice-Dale County, so this is no conflict. Basis two-sources: county and PowerPyx''s description rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-08); VIFG files it under Vice City and Vice-Dale with no district, so no district, street or landmark has the VI Field Guide and a second guide agreeing on it, and the line takes the county and the description only. Area: vice-dale-county (no district passes ruling 2 (VIFG files this hoop under Vice City and Vice-Dale with no district, and any district another guide gives is one guide only), so the county slug; precedent: waink-vice-city-sign, waink-aqua-stadium and street-art-tires-140 (vice-dale-county) and cards-flamingos-04 (Southside, vice-dale-county)). Gate: welcome-to-vice-city. Vice-Dale County default (the card sets'', WAiNK''s and the street art''s precedent: no chapter in Vice City before Chapter 3). The roof is reached by a stairwell or a helicopter, so no building break-in. The hoop needs no break-in and no source describes a fight except the hideout of hoop 028. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/
+            title: "PowerPyx: all basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/basketball-hoops/
+            title: "VI Field Guide: basketball hoops"
+            accessed: 2026-12-08
+          - url: https://www.theclick.gg/gta-6-basketball-hoop-locations/
+            title: "The Click: GTA 6 basketball hoop locations"
+            accessed: 2026-12-08
+      - id: hoop-056
+        area: vice-dale-county
+        section: "Vice-Dale County"
+        location: "Hoop 056: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Hoop 056, Vice-Dale County: PowerPyx (tier A, numbers #55 to #57, one entry for the group; this row is the second of 3): "3 hoops are found here in this location. All three are on the two courts. At the large stairwell at the side of the building, head up the basketball courts on the roof. Alternatively, if you have a helicopter, you can land on the roof." VI Field Guide (tier B), entry "Roof courts (2 of 3)" (listed Vice City and Vice-Dale, no district): "Same roof." Match: sure (three hoops on two roof courts; stairwell at the side of the building; helicopter; entry 2 of 3 (arbitrary which is which)). The Click (tier X, a PowerPyx-chain copy): "Vice Beach and Washington Beach (7): three on the roof with a large exterior staircase, two on a Washington Beach roof, one near Shorebeach Road restrooms and one in Hummingbird Park. The three-hoop roof has a large exterior staircase that leads directly to the courts, so save the helicopter for the separate two-hoop roof." Its three on the roof with a large exterior staircase tie to PowerPyx''s large stairwell and roof courts (sure). It files them under Vice Beach and Washington Beach, but VIFG names no district for them (Vice City and Vice-Dale), so Vice Beach is one guide only and stays out; the row takes the county. Vice Beach lies in Vice-Dale County, so this is no conflict. Basis two-sources: county and PowerPyx''s description rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-08); VIFG files it under Vice City and Vice-Dale with no district, so no district, street or landmark has the VI Field Guide and a second guide agreeing on it, and the line takes the county and the description only. Area: vice-dale-county (no district passes ruling 2 (VIFG files this hoop under Vice City and Vice-Dale with no district, and any district another guide gives is one guide only), so the county slug; precedent: waink-vice-city-sign, waink-aqua-stadium and street-art-tires-140 (vice-dale-county) and cards-flamingos-04 (Southside, vice-dale-county)). Gate: welcome-to-vice-city. Vice-Dale County default (the card sets'', WAiNK''s and the street art''s precedent: no chapter in Vice City before Chapter 3). The roof is reached by a stairwell or a helicopter, so no building break-in. The hoop needs no break-in and no source describes a fight except the hideout of hoop 028. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/
+            title: "PowerPyx: all basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/basketball-hoops/
+            title: "VI Field Guide: basketball hoops"
+            accessed: 2026-12-08
+          - url: https://www.theclick.gg/gta-6-basketball-hoop-locations/
+            title: "The Click: GTA 6 basketball hoop locations"
+            accessed: 2026-12-08
+      - id: hoop-057
+        area: vice-dale-county
+        section: "Vice-Dale County"
+        location: "Hoop 057: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Hoop 057, Vice-Dale County: PowerPyx (tier A, numbers #55 to #57, one entry for the group; this row is the third of 3): "3 hoops are found here in this location. All three are on the two courts. At the large stairwell at the side of the building, head up the basketball courts on the roof. Alternatively, if you have a helicopter, you can land on the roof." VI Field Guide (tier B), entry "Roof courts (3 of 3)" (listed Vice City and Vice-Dale, no district): "Same roof." Match: sure (three hoops on two roof courts; stairwell at the side of the building; helicopter; entry 3 of 3 (arbitrary which is which)). The Click (tier X, a PowerPyx-chain copy): "Vice Beach and Washington Beach (7): three on the roof with a large exterior staircase, two on a Washington Beach roof, one near Shorebeach Road restrooms and one in Hummingbird Park. The three-hoop roof has a large exterior staircase that leads directly to the courts, so save the helicopter for the separate two-hoop roof." Its three on the roof with a large exterior staircase tie to PowerPyx''s large stairwell and roof courts (sure). It files them under Vice Beach and Washington Beach, but VIFG names no district for them (Vice City and Vice-Dale), so Vice Beach is one guide only and stays out; the row takes the county. Vice Beach lies in Vice-Dale County, so this is no conflict. Basis two-sources: county and PowerPyx''s description rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-08); VIFG files it under Vice City and Vice-Dale with no district, so no district, street or landmark has the VI Field Guide and a second guide agreeing on it, and the line takes the county and the description only. Area: vice-dale-county (no district passes ruling 2 (VIFG files this hoop under Vice City and Vice-Dale with no district, and any district another guide gives is one guide only), so the county slug; precedent: waink-vice-city-sign, waink-aqua-stadium and street-art-tires-140 (vice-dale-county) and cards-flamingos-04 (Southside, vice-dale-county)). Gate: welcome-to-vice-city. Vice-Dale County default (the card sets'', WAiNK''s and the street art''s precedent: no chapter in Vice City before Chapter 3). The roof is reached by a stairwell or a helicopter, so no building break-in. The hoop needs no break-in and no source describes a fight except the hideout of hoop 028. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/
+            title: "PowerPyx: all basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/basketball-hoops/
+            title: "VI Field Guide: basketball hoops"
+            accessed: 2026-12-08
+          - url: https://www.theclick.gg/gta-6-basketball-hoop-locations/
+            title: "The Click: GTA 6 basketball hoop locations"
+            accessed: 2026-12-08
+      - id: hoop-058
+        area: vice-beach
+        section: "Vice-Dale County"
+        location: "Hoop 058: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Hoop 058, Vice-Dale County: PowerPyx (tier A, number 58): "In the park at Ocean Beach under a big tree." VI Field Guide (tier B), entry "Ocean Beach park" (listed under Ocean Beach): "In a park in Ocean Beach, under a big tree." Match: sure (park; Ocean Beach; under a big tree (word for word)). The Click (tier X, a PowerPyx-chain copy): "Vice Beach and Washington Beach (7): three on the roof with a large exterior staircase, two on a Washington Beach roof, one near Shorebeach Road restrooms and one in Hummingbird Park." Its seven Vice Beach and Washington Beach entries include one in Hummingbird Park, the only park hoop it lists: match likely. It does not say Ocean Beach and VIFG does not name Hummingbird Park, so the park''s name is one guide only and stays out; Ocean Beach stands on PowerPyx''s own words and VIFG. Basis two-sources: county and PowerPyx''s description rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-08); Ocean Beach is in PowerPyx''s own words and VIFG repeats it (VIFG files it under Ocean Beach), so the district stands on both. Area: vice-beach (Ocean Beach and Washington Beach have no slug of their own and take Vice Beach (the owner ruling of the Ahol street art set, 4 a district with no area of its own takes the finest existing area); PowerPyx and VIFG both say the beach (PowerPyx''s own words), so the row takes vice-beach; precedent: cards-futbol-01 and cards-flamingos-11 (Ocean Beach, vice-beach), cards-narcos-01 and waink-no-flusher-tag-high-tide-hotel (Washington Beach, vice-beach)). Gate: welcome-to-vice-city. Vice-Dale County default (the card sets'', WAiNK''s and the street art''s precedent: no chapter in Vice City before Chapter 3). Ocean Beach is also the title of a main mission (order 60), later than this row''s gate, so the line must not name it; the row takes Vice Beach, as the card rows do. The hoop needs no break-in and no source describes a fight except the hideout of hoop 028. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/
+            title: "PowerPyx: all basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/basketball-hoops/
+            title: "VI Field Guide: basketball hoops"
+            accessed: 2026-12-08
+          - url: https://www.theclick.gg/gta-6-basketball-hoop-locations/
+            title: "The Click: GTA 6 basketball hoop locations"
+            accessed: 2026-12-08
+      - id: hoop-059
+        area: vice-dale-county
+        section: "Vice-Dale County"
+        location: "Hoop 059: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Hoop 059, Vice-Dale County: PowerPyx (tier A, number 59): "At the end of the road, in a small area, the hoop is at the end of the walkway across from the welfare facilities." VI Field Guide (tier B), entry "Walkway by the welfare facilities" (listed Vice City and Vice-Dale, no district): "At the end of a road, where the walkway finishes, across from the welfare facilities." Match: sure (end of the road; walkway; across from the welfare facilities). The Click (tier X, a PowerPyx-chain copy): "Vice Beach and Washington Beach (7): three on the roof with a large exterior staircase, two on a Washington Beach roof, one near Shorebeach Road restrooms and one in Hummingbird Park." Its one near Shorebeach Road restrooms ties to the welfare facilities (likely: the only facilities hoop in its Vice Beach group). Shorebeach Road is The Click only and VIFG names no district, so the row takes the county. Basis two-sources: county and PowerPyx''s description rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-08); VIFG files it under Vice City and Vice-Dale with no district, so no district, street or landmark has the VI Field Guide and a second guide agreeing on it, and the line takes the county and the description only. Area: vice-dale-county (no district passes ruling 2 (VIFG files this hoop under Vice City and Vice-Dale with no district, and any district another guide gives is one guide only), so the county slug; precedent: waink-vice-city-sign, waink-aqua-stadium and street-art-tires-140 (vice-dale-county) and cards-flamingos-04 (Southside, vice-dale-county)). Gate: welcome-to-vice-city. Vice-Dale County default (the card sets'', WAiNK''s and the street art''s precedent: no chapter in Vice City before Chapter 3). The phrase end of the road, in PowerPyx''s text (VIFG: the end of a road), is also the title of a later main mission (The End of the Road, order 91); the line must not use it and says where the walkway finishes instead. The hoop needs no break-in and no source describes a fight except the hideout of hoop 028. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/
+            title: "PowerPyx: all basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/basketball-hoops/
+            title: "VI Field Guide: basketball hoops"
+            accessed: 2026-12-08
+          - url: https://www.theclick.gg/gta-6-basketball-hoop-locations/
+            title: "The Click: GTA 6 basketball hoop locations"
+            accessed: 2026-12-08
+      - id: hoop-060
+        area: vice-beach
+        section: "Vice-Dale County"
+        location: "Hoop 060: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Hoop 060, Vice-Dale County: PowerPyx (tier A, numbers #60 and #61, one entry for the group; this row is the first of 2): "2 hoops are found here in this location on the roof of a large building at Washington Beach. The hoops are at either end of the basketball court. For access use a helicopter." VI Field Guide (tier B), entry "Washington Beach roof (1 of 2)" (listed under Washington Beach): "On the roof of a large building, which has two hoops. Fly up in a helicopter." Match: sure (roof of a large building; two hoops; Washington Beach; helicopter; entry 1 of 2 (arbitrary which is which)). The Click (tier X, a PowerPyx-chain copy): "Vice Beach and Washington Beach (7): three on the roof with a large exterior staircase, two on a Washington Beach roof, one near Shorebeach Road restrooms and one in Hummingbird Park. In a county-ordered checklist, hoops 20–23 are the two prison courtyards, 35–38 are the Salton underpass courts, 44–47 are the courts between Rockridge and Little Cuba, and 60–61 are the Washington Beach rooftop pair. A helicopter is the documented route to the two courtyards at Hamlet Prison, and to the separate two-hoop Washington Beach rooftop." It agrees: two on a Washington Beach roof, numbered 60 to 61 in its checklist, and the helicopter is the documented way up. Washington Beach stands on PowerPyx''s own words and VIFG, The Click agrees. A roof reached by helicopter or stairwell is no building break-in. Basis two-sources: county and PowerPyx''s description rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-08); Washington Beach is in PowerPyx''s own words and VIFG repeats it (VIFG files it under Washington Beach), so the district stands on both; The Click agrees. Area: vice-beach (Ocean Beach and Washington Beach have no slug of their own and take Vice Beach (the owner ruling of the Ahol street art set, 4 a district with no area of its own takes the finest existing area); PowerPyx and VIFG both say the beach (PowerPyx''s own words), so the row takes vice-beach; precedent: cards-futbol-01 and cards-flamingos-11 (Ocean Beach, vice-beach), cards-narcos-01 and waink-no-flusher-tag-high-tide-hotel (Washington Beach, vice-beach)). Gate: welcome-to-vice-city. Vice-Dale County default (the card sets'', WAiNK''s and the street art''s precedent: no chapter in Vice City before Chapter 3). The roof is reached by a stairwell or a helicopter, so no building break-in. The hoop needs no break-in and no source describes a fight except the hideout of hoop 028. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/
+            title: "PowerPyx: all basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/basketball-hoops/
+            title: "VI Field Guide: basketball hoops"
+            accessed: 2026-12-08
+          - url: https://www.theclick.gg/gta-6-basketball-hoop-locations/
+            title: "The Click: GTA 6 basketball hoop locations"
+            accessed: 2026-12-08
+      - id: hoop-061
+        area: vice-beach
+        section: "Vice-Dale County"
+        location: "Hoop 061: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Hoop 061, Vice-Dale County: PowerPyx (tier A, numbers #60 and #61, one entry for the group; this row is the second of 2): "2 hoops are found here in this location on the roof of a large building at Washington Beach. The hoops are at either end of the basketball court. For access use a helicopter." VI Field Guide (tier B), entry "Washington Beach roof (2 of 2)" (listed under Washington Beach): "The second hoop on the same roof." Match: sure (roof of a large building; two hoops; Washington Beach; helicopter; entry 2 of 2 (arbitrary which is which)). The Click (tier X, a PowerPyx-chain copy): "Vice Beach and Washington Beach (7): three on the roof with a large exterior staircase, two on a Washington Beach roof, one near Shorebeach Road restrooms and one in Hummingbird Park. In a county-ordered checklist, hoops 20–23 are the two prison courtyards, 35–38 are the Salton underpass courts, 44–47 are the courts between Rockridge and Little Cuba, and 60–61 are the Washington Beach rooftop pair. A helicopter is the documented route to the two courtyards at Hamlet Prison, and to the separate two-hoop Washington Beach rooftop." It agrees: two on a Washington Beach roof, numbered 60 to 61 in its checklist, and the helicopter is the documented way up. Washington Beach stands on PowerPyx''s own words and VIFG, The Click agrees. A roof reached by helicopter or stairwell is no building break-in. Basis two-sources: county and PowerPyx''s description rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-08); Washington Beach is in PowerPyx''s own words and VIFG repeats it (VIFG files it under Washington Beach), so the district stands on both; The Click agrees. Area: vice-beach (Ocean Beach and Washington Beach have no slug of their own and take Vice Beach (the owner ruling of the Ahol street art set, 4 a district with no area of its own takes the finest existing area); PowerPyx and VIFG both say the beach (PowerPyx''s own words), so the row takes vice-beach; precedent: cards-futbol-01 and cards-flamingos-11 (Ocean Beach, vice-beach), cards-narcos-01 and waink-no-flusher-tag-high-tide-hotel (Washington Beach, vice-beach)). Gate: welcome-to-vice-city. Vice-Dale County default (the card sets'', WAiNK''s and the street art''s precedent: no chapter in Vice City before Chapter 3). The roof is reached by a stairwell or a helicopter, so no building break-in. The hoop needs no break-in and no source describes a fight except the hideout of hoop 028. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/
+            title: "PowerPyx: all basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/basketball-hoops/
+            title: "VI Field Guide: basketball hoops"
+            accessed: 2026-12-08
+          - url: https://www.theclick.gg/gta-6-basketball-hoop-locations/
+            title: "The Click: GTA 6 basketball hoop locations"
+            accessed: 2026-12-08
+      - id: hoop-062
+        area: vice-dale-county
+        section: "Vice-Dale County"
+        location: "Hoop 062: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Hoop 062, Vice-Dale County: PowerPyx (tier A, number 62): "In the backyard of a villa, the basketball hoop is located next to the side of the garage." VI Field Guide (tier B), entry "Villa backyard, side of the garage" (listed Vice City and Vice-Dale, no district): "One villa has three hoops in its backyard. This one is beside the garage." Match: sure (backyard of a villa; side of the garage). No other guide''s entry is matched to this hoop. Basis two-sources: county and PowerPyx''s description rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-08); VIFG files it under Vice City and Vice-Dale with no district, so no district, street or landmark has the VI Field Guide and a second guide agreeing on it, and the line takes the county and the description only. Area: vice-dale-county (no district passes ruling 2 (VIFG files this hoop under Vice City and Vice-Dale with no district, and any district another guide gives is one guide only), so the county slug; precedent: waink-vice-city-sign, waink-aqua-stadium and street-art-tires-140 (vice-dale-county) and cards-flamingos-04 (Southside, vice-dale-county)). Gate: welcome-to-vice-city. Vice-Dale County default (the card sets'', WAiNK''s and the street art''s precedent: no chapter in Vice City before Chapter 3). No POI or mission named in the sources for this row is gated later than it. The hoop needs no break-in and no source describes a fight except the hideout of hoop 028. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/
+            title: "PowerPyx: all basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/basketball-hoops/
+            title: "VI Field Guide: basketball hoops"
+            accessed: 2026-12-08
+      - id: hoop-063
+        area: vice-dale-county
+        section: "Vice-Dale County"
+        location: "Hoop 063: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Hoop 063, Vice-Dale County: PowerPyx (tier A, number 63): "In the backyard of a villa, the basketball hoop is located above the large brown garage door." VI Field Guide (tier B), entry "Villa backyard, brown garage door" (listed Vice City and Vice-Dale, no district): "Same villa, above the large brown garage door." Match: sure (backyard of a villa; above the large brown garage door). No other guide''s entry is matched to this hoop. Basis two-sources: county and PowerPyx''s description rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-08); VIFG files it under Vice City and Vice-Dale with no district, so no district, street or landmark has the VI Field Guide and a second guide agreeing on it, and the line takes the county and the description only. Area: vice-dale-county (no district passes ruling 2 (VIFG files this hoop under Vice City and Vice-Dale with no district, and any district another guide gives is one guide only), so the county slug; precedent: waink-vice-city-sign, waink-aqua-stadium and street-art-tires-140 (vice-dale-county) and cards-flamingos-04 (Southside, vice-dale-county)). Gate: welcome-to-vice-city. Vice-Dale County default (the card sets'', WAiNK''s and the street art''s precedent: no chapter in Vice City before Chapter 3). No POI or mission named in the sources for this row is gated later than it. The hoop needs no break-in and no source describes a fight except the hideout of hoop 028. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/
+            title: "PowerPyx: all basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/basketball-hoops/
+            title: "VI Field Guide: basketball hoops"
+            accessed: 2026-12-08
+      - id: hoop-064
+        area: vice-dale-county
+        section: "Vice-Dale County"
+        location: "Hoop 064: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Hoop 064, Vice-Dale County: PowerPyx (tier A, number 64): "In the backyard of a villa, the basketball hoop is located in the corner of the driveway." VI Field Guide (tier B), entry "Villa backyard, driveway corner" (listed Vice City and Vice-Dale, no district): "Same villa, in the corner of the driveway." Match: sure (backyard of a villa; corner of the driveway). No other guide''s entry is matched to this hoop. Basis two-sources: county and PowerPyx''s description rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-08); VIFG files it under Vice City and Vice-Dale with no district, so no district, street or landmark has the VI Field Guide and a second guide agreeing on it, and the line takes the county and the description only. Area: vice-dale-county (no district passes ruling 2 (VIFG files this hoop under Vice City and Vice-Dale with no district, and any district another guide gives is one guide only), so the county slug; precedent: waink-vice-city-sign, waink-aqua-stadium and street-art-tires-140 (vice-dale-county) and cards-flamingos-04 (Southside, vice-dale-county)). Gate: welcome-to-vice-city. Vice-Dale County default (the card sets'', WAiNK''s and the street art''s precedent: no chapter in Vice City before Chapter 3). No POI or mission named in the sources for this row is gated later than it. The hoop needs no break-in and no source describes a fight except the hideout of hoop 028. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/
+            title: "PowerPyx: all basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/basketball-hoops/
+            title: "VI Field Guide: basketball hoops"
+            accessed: 2026-12-08
+      - id: hoop-065
+        area: vice-dale-county
+        section: "Vice-Dale County"
+        location: "Hoop 065: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Hoop 065, Vice-Dale County: PowerPyx (tier A, numbers #65 and #66, one entry for the group; this row is the first of 2): "2 hoops are located here on a basketball court (one at either end). The hoops are on the court in the front garden of the mansion." VI Field Guide (tier B), entry "Mansion front garden court (1 of 2)" (listed Vice City and Vice-Dale, no district): "A mansion has a court in its front garden with a hoop at each end." Match: sure (court in the front garden of the mansion; a hoop at either end; entry 1 of 2 (arbitrary which is which)). The Click (tier X, a PowerPyx-chain copy): "Delamore Drive (3): driveway and two on a mansion''s lawn court opposite Leaf Links." Its Delamore Drive entry has two hoops on a mansion''s lawn court opposite Leaf Links, the one two-hoop court it lists in the city outside the underpasses and roofs: match likely. Delamore Drive and Leaf Links are The Click only (VIFG names no district), so they stay out. Basis two-sources: county and PowerPyx''s description rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-08); VIFG files it under Vice City and Vice-Dale with no district, so no district, street or landmark has the VI Field Guide and a second guide agreeing on it, and the line takes the county and the description only. Area: vice-dale-county (no district passes ruling 2 (VIFG files this hoop under Vice City and Vice-Dale with no district, and any district another guide gives is one guide only), so the county slug; precedent: waink-vice-city-sign, waink-aqua-stadium and street-art-tires-140 (vice-dale-county) and cards-flamingos-04 (Southside, vice-dale-county)). Gate: welcome-to-vice-city. Vice-Dale County default (the card sets'', WAiNK''s and the street art''s precedent: no chapter in Vice City before Chapter 3). The word mansion, in PowerPyx''s text, is also the first word of the later main mission title Mansion Thrax (order 159): flagged for the line, which should avoid it where it can. The hoop needs no break-in and no source describes a fight except the hideout of hoop 028. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/
+            title: "PowerPyx: all basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/basketball-hoops/
+            title: "VI Field Guide: basketball hoops"
+            accessed: 2026-12-08
+          - url: https://www.theclick.gg/gta-6-basketball-hoop-locations/
+            title: "The Click: GTA 6 basketball hoop locations"
+            accessed: 2026-12-08
+      - id: hoop-066
+        area: vice-dale-county
+        section: "Vice-Dale County"
+        location: "Hoop 066: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Hoop 066, Vice-Dale County: PowerPyx (tier A, numbers #65 and #66, one entry for the group; this row is the second of 2): "2 hoops are located here on a basketball court (one at either end). The hoops are on the court in the front garden of the mansion." VI Field Guide (tier B), entry "Mansion front garden court (2 of 2)" (listed Vice City and Vice-Dale, no district): "The other end of the same court." Match: sure (court in the front garden of the mansion; a hoop at either end; entry 2 of 2 (arbitrary which is which)). The Click (tier X, a PowerPyx-chain copy): "Delamore Drive (3): driveway and two on a mansion''s lawn court opposite Leaf Links." Its Delamore Drive entry has two hoops on a mansion''s lawn court opposite Leaf Links, the one two-hoop court it lists in the city outside the underpasses and roofs: match likely. Delamore Drive and Leaf Links are The Click only (VIFG names no district), so they stay out. Basis two-sources: county and PowerPyx''s description rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-08); VIFG files it under Vice City and Vice-Dale with no district, so no district, street or landmark has the VI Field Guide and a second guide agreeing on it, and the line takes the county and the description only. Area: vice-dale-county (no district passes ruling 2 (VIFG files this hoop under Vice City and Vice-Dale with no district, and any district another guide gives is one guide only), so the county slug; precedent: waink-vice-city-sign, waink-aqua-stadium and street-art-tires-140 (vice-dale-county) and cards-flamingos-04 (Southside, vice-dale-county)). Gate: welcome-to-vice-city. Vice-Dale County default (the card sets'', WAiNK''s and the street art''s precedent: no chapter in Vice City before Chapter 3). The word mansion, in PowerPyx''s text, is also the first word of the later main mission title Mansion Thrax (order 159): flagged for the line, which should avoid it where it can. The hoop needs no break-in and no source describes a fight except the hideout of hoop 028. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/
+            title: "PowerPyx: all basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/basketball-hoops/
+            title: "VI Field Guide: basketball hoops"
+            accessed: 2026-12-08
+          - url: https://www.theclick.gg/gta-6-basketball-hoop-locations/
+            title: "The Click: GTA 6 basketball hoop locations"
+            accessed: 2026-12-08
+      - id: hoop-067
+        area: vice-dale-county
+        section: "Vice-Dale County"
+        location: "Hoop 067: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Hoop 067, Vice-Dale County: PowerPyx (tier A, number 67): "On the side of the driveway at the front of the mansion." VI Field Guide (tier B), entry "Mansion front driveway" (listed Vice City and Vice-Dale, no district): "At the side of the driveway in front of a mansion." Match: sure (side of the driveway; front of the mansion). No other guide''s entry is matched to this hoop. Basis two-sources: county and PowerPyx''s description rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-08); VIFG files it under Vice City and Vice-Dale with no district, so no district, street or landmark has the VI Field Guide and a second guide agreeing on it, and the line takes the county and the description only. Area: vice-dale-county (no district passes ruling 2 (VIFG files this hoop under Vice City and Vice-Dale with no district, and any district another guide gives is one guide only), so the county slug; precedent: waink-vice-city-sign, waink-aqua-stadium and street-art-tires-140 (vice-dale-county) and cards-flamingos-04 (Southside, vice-dale-county)). Gate: welcome-to-vice-city. Vice-Dale County default (the card sets'', WAiNK''s and the street art''s precedent: no chapter in Vice City before Chapter 3). The word mansion, in PowerPyx''s text, is also the first word of the later main mission title Mansion Thrax (order 159): flagged for the line, which should avoid it where it can. The hoop needs no break-in and no source describes a fight except the hideout of hoop 028. (2026-12-08)'
         sources:
           - url: https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/
             title: "PowerPyx: all basketball hoop locations"
