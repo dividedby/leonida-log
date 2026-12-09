@@ -395,6 +395,19 @@ function leaksInJson(
   return leaks;
 }
 
+// The Places sections' fixed titles: a hidden collectible section of the same
+// name (WAiNK's Landmarks) is no leak.
+const SECTION_TITLES = [
+  "Landmarks",
+  "Easter eggs",
+  "Viewpoints",
+  "Training",
+  "Shops",
+  "Safehouses",
+  "Services",
+  "Activities",
+];
+
 function leaksIn(
   data: CuratedData,
   mission: string,
@@ -408,6 +421,7 @@ function leaksIn(
       ...view,
       sections: view.sections.map((s) => ({ ...s, locked: null })),
     }),
+    SECTION_TITLES,
   );
 }
 
