@@ -5991,4 +5991,104 @@ export const SPOT_SUMMARY_LINES: Record<string, string[]> = {
     "Next to a golf caddy in front of a mansion (PowerPyx).",
     "In front of a mansion, next to a golf cart (VIFG).",
   ],
+  "hoop-082": [
+    "To the right of the house at the end of the road, outside the large white garage door (PowerPyx).",
+    "Right of the last house on a road, outside its large white garage door (VIFG).",
+  ],
+  "hoop-083": [
+    "Mounted on a backboard above a large white garage door with an American flag above (PowerPyx).",
+    "On a backboard above a large white garage door; an American flag hangs above it (VIFG).",
+  ],
+  "hoop-084": [
+    "2 hoops are located here on a basketball court, one at either end (PowerPyx).",
+    "A court on its own with a hoop at each end (VIFG).",
+  ],
+  "hoop-085": [
+    "2 hoops are located here on a basketball court, one at either end (PowerPyx).",
+    "The other end of the same court (VIFG).",
+  ],
+  "hoop-086": [
+    "Outside a two-story house, on the driveway (PowerPyx).",
+    "On the driveway outside a two-storey house (VIFG).",
+  ],
+  "hoop-087": [
+    "Down the side of the house on the driveway is the basketball hoop (PowerPyx).",
+    "Down the side of a house, on the driveway (VIFG).",
+  ],
+  "hoop-088": [
+    "At the Airfield, outside the Avery Allen & Co. Aviation Services, next to a large door (PowerPyx).",
+    "In front of the big windows of the main building, east of Manifest Canyon; listed under North Kelly County (VIFG).",
+    "Avery Allen & Co. Aviation Services east of Manifest Canyon (The Click).",
+    "In front of the main building's large windows at Avery Allen & Co. Aviation Services in North Kelly County, east of Manifest Canyon (Push Square).",
+    "Avery Allen & Co. Aviation Services, Kelly County, east of Manifest Canyon (GameTrek).",
+  ],
+  "hoop-089": [
+    "4 hoops are found here in this location on two basketball courts (PowerPyx).",
+    "Two courts next to each other, four hoops in all; this is the first (VIFG).",
+    "Port Gellhorn: four on the double court near Gellhorn Avenue and Washburn Avenue (The Click).",
+    "In the basketball court on Gellhorn Ave; one of four hoops in this area (Push Square).",
+    "Basketball courts near Washburn Ave (GameTrek).",
+  ],
+  "hoop-090": [
+    "4 hoops are found here in this location on two basketball courts (PowerPyx).",
+    "Same pair of courts (VIFG).",
+    "Port Gellhorn: four on the double court near Gellhorn Avenue and Washburn Avenue (The Click).",
+    "In the basketball court on Gellhorn Ave; one of four hoops in this area (Push Square).",
+    "Basketball courts near Washburn Ave (GameTrek).",
+  ],
+  "hoop-091": [
+    "4 hoops are found here in this location on two basketball courts (PowerPyx).",
+    "Same pair of courts (VIFG).",
+    "Port Gellhorn: four on the double court near Gellhorn Avenue and Washburn Avenue (The Click).",
+    "In the basketball court on Gellhorn Ave; one of four hoops in this area (Push Square).",
+    "Basketball courts near Washburn Ave (GameTrek).",
+  ],
+  "hoop-092": [
+    "4 hoops are found here in this location on two basketball courts (PowerPyx).",
+    "Same pair of courts (VIFG).",
+    "Port Gellhorn: four on the double court near Gellhorn Avenue and Washburn Avenue (The Click).",
+    "In the basketball court on Gellhorn Ave; one of four hoops in this area (Push Square).",
+    "Basketball courts near Washburn Ave (GameTrek).",
+  ],
+  "hoop-093": [
+    "Outside a motor home on a rough terrain, the hoop hanging on a dedicated post (PowerPyx).",
+    "In the trailer park just north of Sarena’s bargain store; listed under Port Gellhorn (VIFG).",
+    "Port Gellhorn: a mobile home near Tanglewood Lane (The Click).",
+    "In the trailer park area of Port Gellhorn, almost immediately north of Sarena's Bargian Store (Push Square).",
+    "Port Gellhorn: trailer park north of Sarena's Bargain Store (GameTrek).",
+  ],
+  "hoop-094": [
+    "In the south of Port Gellhorn (PowerPyx).",
+    "In the south of Port Gellhorn; this is not the trailer park hoop, which is further north; listed under Port Gellhorn (VIFG).",
+  ],
+  "hoop-095": [
+    "In the yard of Leonida State Prison (PowerPyx).",
+    "In the yard of Leonida State Prison (VIFG).",
+    "Leonida State Prison yard (The Click).",
+  ],
+  "hoop-096": [
+    "In the yard of a greenhouse, in the far corner across from where the garage is (PowerPyx).",
+    "In a yard with greenhouses, in the far corner across from the garage (VIFG).",
+    "Chestnut Drive near I-297: green house (The Click).",
+  ],
+  "hoop-097": [
+    "In a garden that is full of various dogs, the hoop at the front of the house (PowerPyx).",
+    "In the front garden of a house with a lot of dogs about (VIFG).",
+    "East of Lake Tallaloko: house with dogs in its garden (The Click).",
+  ],
+  "hoop-098": [
+    "Enter the boatyard; mounted on the wall of a white building in the far corner behind a white truck you will find the hoop (PowerPyx).",
+    "In a boatyard, on the wall of a white building in the far corner, behind a white truck (VIFG).",
+    "Overkeel Boatyard & Marina: wall in the yard (The Click).",
+  ],
+  "hoop-099": [
+    "The hoop is inside a red shed at the side of the road, mounted on the wall to the left as you enter (PowerPyx).",
+    "Inside a red shed at the side of the road, on the left wall as you walk in (VIFG).",
+    "Northern Kalaga hills: inside a red shed beside the road (The Click).",
+  ],
+  "hoop-100": [
+    "The hoop is fixed to the wall of a sawmill building (PowerPyx).",
+    "Fixed to the wall of a sawmill building (VIFG).",
+    "Stone Hill Sawmill: building exterior in northern Mount Kalaga (The Click).",
+  ],
 };
