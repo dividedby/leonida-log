@@ -9966,7 +9966,7 @@ sets:
     visible_after_mission: gone-fishing
     evidence:
       basis: two-sources
-      note: "108 per PowerPyx and gta.wiki; the VI Field Guide tracker shows 100, taken as the 100% figure, which is also the trophy count. No source names an unlock mission; the VI Field Guide route and GTABase say scanning is available from the start, read as the first free-roam mission. Ahol street art and the 1010 murals do not count toward the 100. 108 in 5 categories, each its own sub-entry under Progress, Collections, WAiNK Locations (PowerPyx): 31 Landmarks, 35 Curiosities, 23 Sculptures, 4 Peewees Billboards, 15 No Flusher Tags, so each spot's `section` is its category. Billboards and tags have no in-game names (PowerPyx: the progress menu does not track them individually), so they are counted only. Owner rulings (2026-12-08): 1 spots, by category (the set counts spots: `total: 108`, `completion_target: 100` unchanged, no `unit`, no `counts`); 2 agreed street, best-guess (name and district rest on PowerPyx and the VI Field Guide, two-sources; a street, business or landmark goes in a line only where the VI Field Guide's text and one independent guide agree, gtaboss, allthings.how or Gfinity and finalboss counted as one, best-guess; otherwise the line has the name and district only); 3 at agreed businesses: the 15 No Flusher tags get best-guess rows named for the business at least two independent guides agree on, Vice Beach never Ocean Beach in the line (the tags come in the last PR); 5 (same day, after the first review) agreed positions too: a position both the VI Field Guide and an independent guide give goes in the line as best-guess, a word only one guide uses stays out; 4 three PRs: Mariana and Leonard counties (30), Kelly and Lummox (40), Vice-Dale County (38). Listed so far: Mariana, Leonard, Kelly and Lummox counties (70 of 108); Vice-Dale County follows in one PR."
+      note: "108 per PowerPyx and gta.wiki; the VI Field Guide tracker shows 100, taken as the 100% figure, which is also the trophy count. No source names an unlock mission; the VI Field Guide route and GTABase say scanning is available from the start, read as the first free-roam mission. Ahol street art and the 1010 murals do not count toward the 100. 108 in 5 categories, each its own sub-entry under Progress, Collections, WAiNK Locations (PowerPyx): 31 Landmarks, 35 Curiosities, 23 Sculptures, 4 Peewees Billboards, 15 No Flusher Tags, so each spot's `section` is its category. Billboards and tags have no in-game names (PowerPyx: the progress menu does not track them individually), so they are counted only. Owner rulings (2026-12-08): 1 spots, by category (the set counts spots: `total: 108`, `completion_target: 100` unchanged, no `unit`, no `counts`); 2 agreed street, best-guess (name and district rest on PowerPyx and the VI Field Guide, two-sources; a street, business or landmark goes in a line only where the VI Field Guide's text and one independent guide agree, gtaboss, allthings.how or Gfinity and finalboss counted as one, best-guess; otherwise the line has the name and district only); 3 at agreed businesses: the 15 No Flusher tags get best-guess rows named for the business at least two independent guides agree on, Vice Beach never Ocean Beach in the line (the tags are in the last PR); 5 (same day, after the first review) agreed positions too: a position both the VI Field Guide and an independent guide give goes in the line as best-guess, a word only one guide uses stays out; 4 three PRs: Mariana and Leonard counties (30), Kelly and Lummox (40), Vice-Dale County (38). Listed: all 108, so the set is complete and counts its ticked spots (Mariana and Leonard counties 30, Kelly and Lummox counties 40, Vice-Dale County 38 with the 15 No Flusher tags). The tag rows follow The Click's list order, because PowerPyx numbers its 15 tags with images only and no PowerPyx number can be matched to a business."
     sources:
       - url: https://www.powerpyx.com/gta-6-all-waink-scan-locations/
         title: "PowerPyx: all WAiNK scan locations"
@@ -9989,6 +9989,33 @@ sets:
         evidence:
           basis: two-sources
           note: 'Old Goliath, Ambrosia: PowerPyx (number 1 on its landmark page; Kelly County > Ambrosia) and the VI Field Guide (Landmarks #1; Kelly County, Ambrosia) print the same in-game name; county and district are the same in both. The VI Field Guide has no direction text for it. Gfinity (tier C): "Northwestern Ambrosia, scan the giant tree on the corner of Magnolia Rd and Sycamore Ave.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Ambrosia", "Frame the giant tree situated at the intersection of Magnolia Rd and Sycamore Ave in northwestern Ambrosia.". allthings.how (tier B to C): entries "Old Goliath Ambrosia". gtaboss (tier C): "Old Goliath Biff’s Gun Supply, Ambrosia, Kelly County". No street, business or landmark agrees: the VI Field Guide gives no direction text, so there is nothing for an independent guide to agree with. Owner ruling 2 (2026-12-08): the line takes the name and district only. Basis two-sources. Area: ambrosia is an area of its own for Ambrosia; precedent: Ambrosia is an area of its own; POI old-goliath (ambrosia). Gate: ambulance-chaser. At-POI rule and later-gated lead name: the POI old-goliath is gated ambulance-chaser (24), later than the Kelly County default (the set''s gate, as the card sets'' Kelly rows) gone-fishing (2), and the in-game name is the POI''s name, so the row takes ambulance-chaser; the line may name it. No POI or mission named in the sources for this row is gated later than it. The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08) Line (2026-12-08): Name and district only (ruling 2): the VI Field Guide gives no direction text, so northwestern Ambrosia, the giant tree and Magnolia Rd at Sycamore Ave (Gfinity/finalboss only) and gtaboss''s Biff''s Gun Supply label stay out. ''Outdoors'' is PowerPyx''s set-wide ''outside of buildings''.'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-landmark-scan-locations/
+            title: "PowerPyx: all landmark scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-landmarks
+            title: "gtaboss: GTA 6 WAiNK landmarks"
+            accessed: 2026-12-08
+      - id: waink-vice-city-sign
+        area: vice-dale-county
+        section: "Landmarks"
+        location: "Vice City Sign: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Vice City Sign, Three Toe Lake: PowerPyx (number 2 on its landmark page; West Vice-Dale County > Three Toe Lake) and the VI Field Guide (Landmarks #2; Vice-Dale County, Three Toe Lake) print the same in-game name; the county label differs (West Vice-Dale County against Vice-Dale County). The VI Field Guide has no direction text for it. Gfinity (tier C): "West Vice-Dale County, scan the large Vice City sign between Three Toe Lake and VCIA.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "West Vice-Dale County", "Photograph the giant Vice City landmark sign positioned between Three Toe Lake and VCIA within West Vice-Dale County.". allthings.how (tier B to C): entries "Vice City Sign Breakwater Quarry". gtaboss (tier C): "Vice City Sign West Vice-Dale County". No street, business or landmark agrees: the VI Field Guide gives no direction text, so there is nothing for an independent guide to agree with. Owner ruling 2 (2026-12-08): the line takes the name and district only. Basis two-sources. Conflict (district): PowerPyx: Three Toe Lake (county slot: West Vice-Dale County); VIFG: Three Toe Lake; Gfinity: West Vice-Dale County; finalboss: West Vice-Dale County; allthings.how: Breakwater Quarry (a Mariana County place in the card rows); gtaboss: West Vice-Dale County. The row follows: Three Toe Lake, West Vice-Dale County (PowerPyx, VIFG, Gfinity, finalboss, gtaboss); allthings.how''s Breakwater Quarry is overruled by five sources. Area: Three Toe Lake has no area of its own, so the row takes vice-dale-county; precedent: cards-ed-comics-18 (West Vice-Dale County''s hilltop by Three Toe Lake, vice-dale-county) and the POI vice-city-sign (vice-dale-county) (street art ruling 4 rule: the finest existing area). Gate: welcome-to-vice-city. Vice-Dale County default (Welcome to Vice City, which opens Vice City; the card sets'' and Ahol street art rows for Vice City, Vice Beach and Vice-Dale County take it). At-POI rule: the POI Vice City Sign (vice-city-sign, area vice-dale-county) is gated welcome-to-vice-city (34), the same as this default, so the row keeps welcome-to-vice-city; the line may name it. No POI or mission named in the sources for this row is gated later than it. The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
         sources:
           - url: https://www.powerpyx.com/gta-6-all-landmark-scan-locations/
             title: "PowerPyx: all landmark scan locations"
@@ -10113,6 +10140,33 @@ sets:
           - url: https://www.gtaboss.gg/gta-6/collectibles/waink-landmarks
             title: "gtaboss: GTA 6 WAiNK landmarks"
             accessed: 2026-12-08
+      - id: waink-iaas-friends-of-freedom
+        area: downtown-vice-city
+        section: "Landmarks"
+        location: "IAA’s Friends of Freedom: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'IAA’s Friends of Freedom, Downtown: PowerPyx (number 7 on its landmark page; Vice City > Downtown) and the VI Field Guide (Landmarks #7; Vice City, Downtown) print the same in-game name; county and district are the same in both. The VI Field Guide has no direction text for it. Gfinity (tier C): "Central Downtown, scan the dedication on the wall next to all of the countries in the small park.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Downtown", "Photograph the IAA’s Friends Of Freedom wall dedication beside the country displays in the small park in central Downtown.". allthings.how (tier B to C): entries "IAA’s Friends of Freedom Downtown". gtaboss (tier C): "IAA''s Friends of Freedom Chihuahua Hotdogs, Downtown (South), Vice City, Vice-Dale County". No street, business or landmark agrees: the VI Field Guide gives no direction text, so there is nothing for an independent guide to agree with. Owner ruling 2 (2026-12-08): the line takes the name and district only. Basis two-sources. Conflict (part of Downtown): Gfinity: central Downtown; finalboss: central Downtown; gtaboss: Downtown (South). The row follows: Downtown, no compass part (PowerPyx, VIFG, allthings.how give none). Area: Downtown is an area of its own (downtown-vice-city, named Downtown Vice City); precedent: the Ahol street art rows in Downtown (street-art-cone-492 and others) and cards-narcos-11 (northern Downtown), all downtown-vice-city. Gate: welcome-to-vice-city. Vice-Dale County default (Welcome to Vice City, which opens Vice City; the card sets'' and Ahol street art rows for Vice City, Vice Beach and Vice-Dale County take it); no POI or mission shares the name (checked: pois.yaml, missions.yaml, items, areas). No POI or mission named in the sources for this row is gated later than it. The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-landmark-scan-locations/
+            title: "PowerPyx: all landmark scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-landmarks
+            title: "gtaboss: GTA 6 WAiNK landmarks"
+            accessed: 2026-12-08
       - id: waink-unidentified-building
         area: leonard-county
         section: "Landmarks"
@@ -10202,6 +10256,33 @@ sets:
         evidence:
           basis: best-guess
           note: 'Gellhorn Fun Fair, Port Gellhorn: PowerPyx (number 11 on its landmark page; Kelly County > Port Gellhorn) and the VI Field Guide (Landmarks #11; Kelly County, Port Gellhorn) print the same in-game name; county and district are the same in both. VI Field Guide direction text: "On Shore Dr, north of the Oyster Point Gas stop. Scan the old Ferris wheel." Gfinity (tier C): "Southern Port Gellhorn, scan the middle of the Ferris wheel inside the abandoned Gellhorn Fun Fair.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Port Gellhorn", "Aim at the middle hub of the Ferris wheel inside the abandoned Gellhorn Fun Fair in south Port Gellhorn.". allthings.how (tier B to C): entries "Gellhorn Fun Fair Port Gellhorn". gtaboss (tier C): "Gellhorn Fun Fair Oyster Point Gas Stop, Port Gellhorn, Kelly County". Street detail agreed: the Ferris wheel, the thing to scan (VIFG, Gfinity, finalboss); the Oyster Point Gas stop, a business (VIFG, gtaboss). Same name for the same spot in each (matched text: Gfinity "the Ferris wheel inside the abandoned Gellhorn Fun Fair"; finalboss "the middle hub of the Ferris wheel inside the abandoned Gellhorn Fun Fair"; gtaboss "Oyster Point Gas Stop, Port Gellhorn, Kelly County"). Not agreed: Shore Dr (VIFG only); north of the gas stop (VIFG only); the middle hub of the wheel and south Port Gellhorn (Gfinity, finalboss only). Basis best-guess, as the underwater landmark ruling (ADR 0023 amendment) and owner ruling 2 (2026-12-08): the name and district rest on PowerPyx and the VI Field Guide, the street or landmark detail on the VI Field Guide agreeing with an independent guide. Area: port-gellhorn is an area of its own for Port Gellhorn; precedent: Port Gellhorn is an area of its own; POI gellhorn-fun-fair (port-gellhorn). Gate: ambulance-chaser. At-POI rule and later-gated lead name: the POI gellhorn-fun-fair is gated ambulance-chaser (24), later than the Kelly County default (the set''s gate, as the card sets'' Kelly rows) gone-fishing (2), and the in-game name is the POI''s name, so the row takes ambulance-chaser; the line may name it. No POI or mission named in the sources for this row is gated later than it. The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08) Line (2026-12-08): The Ferris wheel rests on the VI Field Guide and Gfinity/finalboss agreeing, Oyster Point Gas on the VI Field Guide and gtaboss''s pin label (ruling 2), so best-guess. ''Oyster Point Gas'' without ''stop'': with it the name is a 4-word run with gtaboss. Left out: Shore Dr and ''north of'' the station (VI Field Guide only), ''old'' (VI Field Guide only), southern Port Gellhorn and the abandoned fair (Gfinity/finalboss only).'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-landmark-scan-locations/
+            title: "PowerPyx: all landmark scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-landmarks
+            title: "gtaboss: GTA 6 WAiNK landmarks"
+            accessed: 2026-12-08
+      - id: waink-downtown-periscope
+        area: downtown-vice-city
+        section: "Landmarks"
+        location: "Downtown Periscope: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: 'Downtown Periscope, Downtown: PowerPyx (number 12 on its landmark page; Vice City > Downtown) and the VI Field Guide (Landmarks #12; Vice City, Downtown) print the same in-game name; county and district are the same in both. VI Field Guide direction text: "Near Catalan Blvd." Gfinity (tier C): "Southeastern Downtown, scan the top of the tall overlook from the bottom floor on the corner of Mariner''s Hwy and Catalan Blvd in the park.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Downtown", "From ground level at the park near Mariner’s Hwy and Catalan Blvd in southeastern Downtown, center the top of the Downtown Periscope overlook.". allthings.how (tier B to C): entries "Downtown Periscope Downtown". gtaboss (tier C): "Downtown Periscope Catalan Blvd Metromover Station, Vice City, Vice-Dale County". Street detail agreed: Catalan Blvd, a road (VIFG; Gfinity and finalboss; gtaboss''s station label begins with it). Same name for the same spot in each (matched text: Gfinity "the corner of Mariner''s Hwy and Catalan Blvd in the park"; finalboss "the park near Mariner’s Hwy and Catalan Blvd in southeastern Downtown"; gtaboss "Catalan Blvd Metromover Station"). Not agreed: Mariner''s Hwy (Gfinity and finalboss only: the corner it makes with Catalan Blvd); the park, ground level and the top of the overlook (Gfinity and finalboss only); southeastern Downtown (Gfinity and finalboss only); gtaboss''s Metromover Station is a station named for the same road, so it supports Catalan Blvd and adds no separate business. Basis best-guess, as the underwater landmark ruling (ADR 0023 amendment) and owner ruling 2 (2026-12-08): the name and district rest on PowerPyx and the VI Field Guide, the street or landmark detail on the VI Field Guide agreeing with an independent guide. Area: Downtown is an area of its own (downtown-vice-city, named Downtown Vice City); precedent: the Ahol street art rows in Downtown (street-art-cone-492 and others) and cards-narcos-11 (northern Downtown), all downtown-vice-city. Gate: welcome-to-vice-city. Vice-Dale County default (Welcome to Vice City, which opens Vice City; the card sets'' and Ahol street art rows for Vice City, Vice Beach and Vice-Dale County take it); no POI or mission shares the name (checked: pois.yaml, missions.yaml, items, areas). No POI or mission named in the sources for this row is gated later than it. The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
         sources:
           - url: https://www.powerpyx.com/gta-6-all-landmark-scan-locations/
             title: "PowerPyx: all landmark scan locations"
@@ -10437,6 +10518,33 @@ sets:
           - url: https://www.gtaboss.gg/gta-6/collectibles/waink-landmarks
             title: "gtaboss: GTA 6 WAiNK landmarks"
             accessed: 2026-12-08
+      - id: waink-dock-ring
+        area: downtown-vice-city
+        section: "Landmarks"
+        location: "Dock Ring: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: 'Dock Ring, Downtown: PowerPyx (number 21 on its landmark page; Vice City > Downtown) and the VI Field Guide (Landmarks #21; Vice City, Downtown) print the same in-game name; county and district are the same in both. VI Field Guide direction text: "The giant Ferris wheel off Catalan Blvd." Gfinity (tier C): "Eastern Downtown, scan the Ferris wheel above the water at the end of the dock.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Downtown", "Point your camera at the Dock Ring Ferris wheel situated over the water at the end of the pier in eastern Downtown.". allthings.how (tier B to C): entries "Dock Ring Downtown". gtaboss (tier C): "Dock Ring Aficiona Dough, Vice City, Vice-Dale County". Street detail agreed: the Ferris wheel, the thing to scan (VIFG ''the giant Ferris wheel''; Gfinity and finalboss ''the Ferris wheel''). Same name for the same spot in each (matched text: Gfinity "the Ferris wheel above the water at the end of the dock"; finalboss "the Ferris wheel situated over the water at the end of the pier"). Not agreed: Catalan Blvd (VIFG only); ''giant'' (VIFG only); above the water at the end of the dock, and eastern Downtown (Gfinity and finalboss only); gtaboss''s Aficiona Dough label (no other guide names it). Basis best-guess, as the underwater landmark ruling (ADR 0023 amendment) and owner ruling 2 (2026-12-08): the name and district rest on PowerPyx and the VI Field Guide, the street or landmark detail on the VI Field Guide agreeing with an independent guide. Area: Downtown is an area of its own (downtown-vice-city, named Downtown Vice City); precedent: the Ahol street art rows in Downtown (street-art-cone-492 and others) and cards-narcos-11 (northern Downtown), all downtown-vice-city. Gate: welcome-to-vice-city. Vice-Dale County default (Welcome to Vice City, which opens Vice City; the card sets'' and Ahol street art rows for Vice City, Vice Beach and Vice-Dale County take it). The POI dock-ring-souvenirs (Dock Ring Souvenirs, downtown-vice-city) is gated welcome-to-vice-city (34) too and its name begins with this row''s name, so the lead name is allowed; no source names it. No other POI or mission shares the name. No POI or mission named in the sources for this row is gated later than it. The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-landmark-scan-locations/
+            title: "PowerPyx: all landmark scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-landmarks
+            title: "gtaboss: GTA 6 WAiNK landmarks"
+            accessed: 2026-12-08
       - id: waink-grayson-assembly
         area: grayson
         section: "Landmarks"
@@ -10548,6 +10656,33 @@ sets:
           - url: https://www.dexerto.com/wikis/gta-6/waink-scan-and-landmark-locations/
             title: "Dexerto: all WAiNK scan and landmark locations"
             accessed: 2026-12-08
+      - id: waink-aqua-stadium
+        area: vice-dale-county
+        section: "Landmarks"
+        location: "Aqua Stadium: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Aqua Stadium, Gloriana Key: PowerPyx (number 26 on its landmark page; Vice-Dale County > Gloriana Key) and the VI Field Guide (Landmarks #26; Vice-Dale County, Gloriana Key) print the same in-game name; county and district are the same in both. The VI Field Guide has no direction text for it. Gfinity (tier C): "Southern portion of the Gloriana Key, scan the long building on the coast of the Catalan Bay.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Gloriana Key", "Center the camera on the long coastal structure situated at Catalan Bay, along the southern shore of Gloriana Key.". allthings.how (tier B to C): entries "Aqua Stadium Gloriana Key". gtaboss (tier C): "Aqua Stadium Vice Rowing Club Bar, Vice City, Vice-Dale County". No street, business or landmark agrees: the VI Field Guide gives no direction text, so there is nothing for an independent guide to agree with. Owner ruling 2 (2026-12-08): the line takes the name and district only. Basis two-sources. Conflict (spelling of the name): PowerPyx: Aqua Stadium; VIFG: Aqua Stadium; finalboss: Aquastadium (one word). The row follows: Aqua Stadium (PowerPyx, VIFG, Gfinity, allthings.how, gtaboss). Area: Gloriana Key has no area of its own, so the row takes vice-dale-county; precedent: cards-wrestling-02 (Aqua Stadium, Gloriana Key), cards-wrath-04 and cards-futbol-07 (Gloriana Key), all vice-dale-county, and the POI aqua-stadium (vice-dale-county) (street art ruling 4 rule: the finest existing area). Gate: welcome-to-vice-city. Vice-Dale County default (Welcome to Vice City, which opens Vice City; the card sets'' and Ahol street art rows for Vice City, Vice Beach and Vice-Dale County take it). At-POI rule: the POI Aqua Stadium (aqua-stadium, area vice-dale-county) is gated welcome-to-vice-city (34), the same as this default, so the row keeps welcome-to-vice-city; the line may name it. No POI or mission named in the sources for this row is gated later than it. The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-landmark-scan-locations/
+            title: "PowerPyx: all landmark scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-landmarks
+            title: "gtaboss: GTA 6 WAiNK landmarks"
+            accessed: 2026-12-08
       - id: waink-tuckers-citrus-farms-water-tower
         area: emerald-springs
         section: "Landmarks"
@@ -10575,6 +10710,60 @@ sets:
           - url: https://www.gtaboss.gg/gta-6/collectibles/waink-landmarks
             title: "gtaboss: GTA 6 WAiNK landmarks"
             accessed: 2026-12-08
+      - id: waink-sahara-arena
+        area: downtown-vice-city
+        section: "Landmarks"
+        location: "Sahara Arena: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Sahara Arena, Downtown: PowerPyx (number 28 on its landmark page; Vice City > Downtown) and the VI Field Guide (Landmarks #28; Vice City, Downtown) print the same in-game name; county and district are the same in both. The VI Field Guide has no direction text for it. Gfinity (tier C): "Eastern coast of Downtown. Scan the Sahara Arena sign on the front of the arena.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Downtown", "Align the camera with the Sahara Arena sign on the front façade of the venue along Downtown’s east coast.". allthings.how (tier B to C): entries "Sahara Arena Panos Plaza". gtaboss (tier C): "Sahara Arena Crust Fund, Downtown, Vice City, Vice-Dale County". No street, business or landmark agrees: the VI Field Guide gives no direction text, so there is nothing for an independent guide to agree with. Owner ruling 2 (2026-12-08): the line takes the name and district only. Basis two-sources. Conflict (district): PowerPyx: Downtown; VIFG: Downtown; Gfinity: eastern coast of Downtown; finalboss: Downtown''s east coast; allthings.how: Panos Plaza; gtaboss: Downtown. The row follows: Downtown (PowerPyx, VIFG, Gfinity, finalboss, gtaboss); allthings.how''s Panos Plaza is overruled by five sources. Area: Downtown is an area of its own (downtown-vice-city, named Downtown Vice City); precedent: the Ahol street art rows in Downtown (street-art-cone-492 and others) and cards-narcos-11 (northern Downtown), all downtown-vice-city; the POI sahara-arena (downtown-vice-city) and cards-narcos-06 and cards-narcos-16 (Sahara Arena, northeastern Downtown). Gate: welcome-to-vice-city. Vice-Dale County default (Welcome to Vice City, which opens Vice City; the card sets'' and Ahol street art rows for Vice City, Vice Beach and Vice-Dale County take it). At-POI rule: the POI Sahara Arena (sahara-arena, area downtown-vice-city) is gated welcome-to-vice-city (34), the same as this default, so the row keeps welcome-to-vice-city; the line may name it. No POI or mission named in the sources for this row is gated later than it. The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-landmark-scan-locations/
+            title: "PowerPyx: all landmark scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-landmarks
+            title: "gtaboss: GTA 6 WAiNK landmarks"
+            accessed: 2026-12-08
+      - id: waink-fleeca-field
+        area: rockridge
+        section: "Landmarks"
+        location: "Fleeca Field: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Fleeca Field, Rock Rudge: PowerPyx (number 29 on its landmark page; Vice City > Rock Rudge) and the VI Field Guide (Landmarks #29; Vice City, Rockridge) print the same in-game name; the district label differs (Rock Rudge against Rockridge). The VI Field Guide has no direction text for it. Gfinity (tier C): "Western Rockridge. Scan the sign in front of the stadium.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Rockridge", "Scan the Fleeca Field stadium sign located right at the main entrance in western Rockridge.". allthings.how (tier B to C): entries "Fleeca Field Rockridge". gtaboss (tier C): "Fleeca Field Fleeca Field Metro Station, Vice City, Vice-Dale County". No street, business or landmark agrees: the VI Field Guide gives no direction text, so there is nothing for an independent guide to agree with. Owner ruling 2 (2026-12-08): the line takes the name and district only. Basis two-sources. Conflict (district spelling): PowerPyx: Rock Rudge (a typo); VIFG: Rockridge; Gfinity: Western Rockridge; finalboss: Rockridge, western Rockridge in the text; allthings.how: Rockridge; gtaboss: Fleeca Field Metro Station, Vice City. The row follows: Rockridge (VIFG, Gfinity, finalboss, allthings.how); PowerPyx''s Rock Rudge is a typo of the area''s name. Area: Rockridge is an area of its own; the POI fleeca-field (rockridge), cards-manatees-01 and cards-manatees-03 (at Fleeca Field, rockridge) and the Ahol street art rows in Rockridge (street-art-wheel-429 and others). Gate: welcome-to-vice-city. Vice-Dale County default (Welcome to Vice City, which opens Vice City; the card sets'' and Ahol street art rows for Vice City, Vice Beach and Vice-Dale County take it). At-POI rule: the POI Fleeca Field (fleeca-field, area rockridge) is gated welcome-to-vice-city (34), the same as this default, so the row keeps welcome-to-vice-city; the line may name it. No POI or mission named in the sources for this row is gated later than it. The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-landmark-scan-locations/
+            title: "PowerPyx: all landmark scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-landmarks
+            title: "gtaboss: GTA 6 WAiNK landmarks"
+            accessed: 2026-12-08
       - id: waink-tallaloko-amphitheater
         area: lummox-county
         section: "Landmarks"
@@ -10583,6 +10772,33 @@ sets:
         evidence:
           basis: two-sources
           note: 'Tallaloko Amphitheater, Lake Tallaloko: PowerPyx (number 30 on its landmark page; East Lumox County > Lake Tallaloko) and the VI Field Guide (Landmarks #30; Lummox County, Lake Tallaloko) print the same in-game name; the county label differs (East Lumox County against Lummox County). The VI Field Guide has no direction text for it. Gfinity (tier C): "Eastern Mount Kalaga National Park. Scan the center building with the bell in the ruins of an amphitheater.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Dawson Dam", "Head to the center building containing the bell within the amphitheater ruins in eastern Mount Kalaga National Park.". allthings.how (tier B to C): entries "Tallaloko Amphitheater Dawson Dam". gtaboss (tier C): "Tallaloko Amphitheater Near A-Roamer Wild Coffee, Mount Kalaga National Park, Lummox County". No street, business or landmark agrees: the VI Field Guide gives no direction text, so there is nothing for an independent guide to agree with. Owner ruling 2 (2026-12-08): the line takes the name and district only. Basis two-sources. Conflict (district): PowerPyx: East Lumox County (typo), Lake Tallaloko; VIFG: Lummox County, Lake Tallaloko; Gfinity: eastern Mount Kalaga National Park; finalboss: Dawson Dam (area column), eastern Mount Kalaga National Park (text); allthings.how: Dawson Dam; gtaboss: Mount Kalaga National Park, Lummox County (near A-Roamer Wild Coffee). The row follows: Lake Tallaloko, Lummox County (PowerPyx, VIFG); the four independent guides all put it in or by Mount Kalaga National Park / Dawson Dam. Area: Lake Tallaloko has no area of its own, so the row takes lummox-county, the finest existing area (street art ruling 4 rule); precedent: cards-swingers-16, cards-ratface-01 and cards-panic-11 (Lake Tallaloko, lummox-county); Lake Tallaloko is not an area. Gate: welcome-to-vice-city. Lummox County default (safe-bound: no chapter in the north before Chapter 3, as the card sets'' Lummox rows); no POI or mission shares the name (checked: pois.yaml, missions.yaml, items, areas). No POI or mission named in the sources for this row is gated later than it. The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08) Line (2026-12-08): Name and district only (ruling 2): the VI Field Guide gives no direction text, so eastern Mount Kalaga National Park and the bell building in the ruins (Gfinity/finalboss only), allthings.how''s Dawson Dam and gtaboss''s A-Roamer Wild Coffee label stay out. ''Outdoors'' is PowerPyx''s set-wide ''outside of buildings''. The line says the district by name (''the Lake Tallaloko district'' / ''the Emerald River district''), not that the spot is by the water: no source puts it there.'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-landmark-scan-locations/
+            title: "PowerPyx: all landmark scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-landmarks
+            title: "gtaboss: GTA 6 WAiNK landmarks"
+            accessed: 2026-12-08
+      - id: waink-courtland-park-stadium
+        area: vice-dale-county
+        section: "Landmarks"
+        location: "Courtland Park Stadium: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Courtland Park Stadium, Catalan Key: PowerPyx (number 31 on its landmark page; Vice-Dale County > Catalan Key) and the VI Field Guide (Landmarks #31; Vice-Dale County, Catalan Key) print the same in-game name; county and district are the same in both. The VI Field Guide has no direction text for it. Gfinity (tier C): "Middle of the Catalan Key main island. Scan the sign in front of the stadium.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Catalan Key", "Frame the sign placed right in front of the stadium, located centrally on the main island of Catalan Key.". allthings.how (tier B to C): entries "Courtland Park Stadium Catalan Key". gtaboss (tier C): "Courtland Park Stadium Slushsquatch (South), Vice City, Vice-Dale County". No street, business or landmark agrees: the VI Field Guide gives no direction text, so there is nothing for an independent guide to agree with. Owner ruling 2 (2026-12-08): the line takes the name and district only. Basis two-sources. Area: Catalan Key has no area of its own, so the row takes vice-dale-county; precedent: cards-manatees-21, cards-wrath-19 and cards-right-wing-03 (Catalan Key, vice-dale-county) and the POI courtland-park-stadium (vice-dale-county) (street art ruling 4 rule: the finest existing area). Gate: welcome-to-vice-city. Vice-Dale County default (Welcome to Vice City, which opens Vice City; the card sets'' and Ahol street art rows for Vice City, Vice Beach and Vice-Dale County take it). At-POI rule: the POI Courtland Park Stadium (courtland-park-stadium, area vice-dale-county) is gated welcome-to-vice-city (34), the same as this default, so the row keeps welcome-to-vice-city; the line may name it. No POI or mission named in the sources for this row is gated later than it. The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
         sources:
           - url: https://www.powerpyx.com/gta-6-all-landmark-scan-locations/
             title: "PowerPyx: all landmark scan locations"
@@ -10829,6 +11045,33 @@ sets:
         evidence:
           basis: two-sources
           note: 'Fairy Lane, South West Lummox County: PowerPyx (number 9 on its curiosities page; Lummox County > South West Lummox County) and the VI Field Guide (Curiosities #9; Lummox County, Southwest Lummox County) print the same in-game name; the district label differs (South West Lummox County against Southwest Lummox County). The VI Field Guide has no direction text for it. Gfinity (tier C): "Southwest Lummox County, scan the red fairy house with the open doors midway between the two arches in the forest.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "South West Lummox County", "Center the camera on the red fairy house with open doors situated midway between the two forest arches in South West Lummox County.". allthings.how (tier B to C): entries "Fairy Lane Grayson". gtaboss (tier C): "Fairy Lane Grayson Station, South West Lummox County". No street, business or landmark agrees: the VI Field Guide gives no direction text, so there is nothing for an independent guide to agree with. Owner ruling 2 (2026-12-08): the line takes the name and district only. Basis two-sources. Conflict (district): PowerPyx: South West Lummox County; VIFG: Southwest Lummox County; Gfinity: Southwest Lummox County; finalboss: South West Lummox County; allthings.how: Grayson; gtaboss: South West Lummox County (nearest place Grayson Station). The row follows: Southwest Lummox County (PowerPyx, VIFG, Gfinity, finalboss, gtaboss). Area: South West Lummox County has no area of its own, so the row takes lummox-county, the finest existing area (street art ruling 4 rule); precedent: no row names Southwest Lummox County, so it takes its parent, lummox-county (cards-jack-of-hearts-23 and the other Lummox rows); Southwest Lummox County is not an area. Gate: welcome-to-vice-city. Lummox County default (safe-bound: no chapter in the north before Chapter 3, as the card sets'' Lummox rows); no POI or mission shares the name (checked: pois.yaml, missions.yaml, items, areas). No POI or mission named in the sources for this row is gated later than it. The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08) Line (2026-12-08): Name and district only (ruling 2): the VI Field Guide gives no direction text, so the red fairy house between two arches in the forest (Gfinity/finalboss only), allthings.how''s Grayson and gtaboss''s Grayson Station label stay out. The district Southwest Lummox County is put as ''the district Lummox County has in its southwest'': the name itself is a 4-word run with finalboss and pushes the overlap with Gfinity to 0.67. ''Outdoors'' is PowerPyx''s set-wide ''outside of buildings''.'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/
+            title: "PowerPyx: all curiosities scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-curiosities
+            title: "gtaboss: GTA 6 WAiNK curiosities"
+            accessed: 2026-12-08
+      - id: waink-mermaid-display
+        area: vice-dale-county
+        section: "Curiosities"
+        location: "Mermaid Display: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Mermaid Display, Catalan Key: PowerPyx (number 10 on its curiosities page; Vice-Dale County > Catalan Key) and the VI Field Guide (Curiosities #10; Vice-Dale County, Catalan Key) print the same in-game name; county and district are the same in both. The VI Field Guide has no direction text for it. Gfinity (tier C): "Catalan Key docks, scan the mermaid and the humanatee inside the tank in a back room of a warehouse in the Oceanarium loading area.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Catalan Key", "Frame the mermaid and humanatee inside the display tank located in a back room of a warehouse at the Oceanarium loading area by the Catalan Key docks.". allthings.how (tier B to C): entries "Mermaid Display Catalan Key". gtaboss (tier C): "Mermaid Display Slushsquatch (South), Vice City, Vice-Dale County". No street, business or landmark agrees: the VI Field Guide gives no direction text, so there is nothing for an independent guide to agree with. Owner ruling 2 (2026-12-08): the line takes the name and district only. Basis two-sources. Conflict (indoors against outdoors): PowerPyx: every WAiNK scan is found outside buildings (set-wide, no text for this spot); Gfinity: inside the tank in a back room of a warehouse in the Oceanarium loading area; finalboss: inside the display tank in a back room of a warehouse at the Oceanarium loading area by the Catalan Key docks. The row follows: not decided by the sources: the row does not call the spot outdoors, and no source describes a break-in or a locked door. Area: Catalan Key has no area of its own, so the row takes vice-dale-county; precedent: cards-manatees-21 (Vice City Oceanarium, Catalan Key), cards-wrath-19 and cards-right-wing-03 (Catalan Key), all vice-dale-county (street art ruling 4 rule: the finest existing area). Gate: welcome-to-vice-city. Vice-Dale County default (Welcome to Vice City, which opens Vice City; the card sets'' and Ahol street art rows for Vice City, Vice Beach and Vice-Dale County take it); no POI or mission shares the name (checked: pois.yaml, missions.yaml, items, areas). Gfinity and finalboss name the Oceanarium loading area; the Vice City Oceanarium is no POI in pois.yaml and no mission or item title, so nothing there is gated later than the row. No POI or mission named in the sources for this row is gated later than it. Gfinity and finalboss put the tank in a back room of a warehouse at the Oceanarium loading area, which sits against PowerPyx''s set-wide outside of buildings (PowerPyx has no text for this spot); neither describes a break-in, a locked door or a mission, so the row keeps the default gate and its line should not call the spot outdoors. (2026-12-08)'
         sources:
           - url: https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/
             title: "PowerPyx: all curiosities scan locations"
@@ -11118,6 +11361,33 @@ sets:
           - url: https://www.gtaboss.gg/gta-6/collectibles/waink-curiosities
             title: "gtaboss: GTA 6 WAiNK curiosities"
             accessed: 2026-12-08
+      - id: waink-promotional-sand-vehicles
+        area: vice-beach
+        section: "Curiosities"
+        location: "Promotional Sand Vehicles: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Promotional Sand Vehicles, Ocean Beach: PowerPyx (number 21 on its curiosities page; Vice Beach > Ocean Beach) and the VI Field Guide (Curiosities #21; Vice Beach, Ocean Beach) print the same in-game name; county and district are the same in both. The VI Field Guide has no direction text for it. Gfinity (tier C): "Eastern beach of Ocean Beach, scan the cars made out of sand.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Ocean Beach", "Point the camera at the cars sculpted out of sand on the eastern shore of Ocean Beach.". allthings.how (tier B to C): entries "Promotional Sand Vehicles Ocean Beach". gtaboss (tier C): "Promotional Sand Vehicles Vice Beach Outdoor Gym, Vice Beach, Vice-Dale County". No street, business or landmark agrees: the VI Field Guide gives no direction text, so there is nothing for an independent guide to agree with. Owner ruling 2 (2026-12-08): the line takes the name and district only. Basis two-sources. Area: Ocean Beach has no area of its own, so the row takes vice-beach; precedent: cards-flamingos-11, cards-manatees-24 and cards-futbol-01 (Ocean Beach, vice-beach) and the Ahol street art rows in Vice Beach (street-art-chair-145 and others) (street art ruling 4 rule: the finest existing area). Gate: welcome-to-vice-city. Vice-Dale County default (Welcome to Vice City, which opens Vice City; the card sets'' and Ahol street art rows for Vice City, Vice Beach and Vice-Dale County take it); no POI or mission shares the name (checked: pois.yaml, missions.yaml, items, areas). Ocean Beach is a main mission title (ocean-beach, number 60) gated later than this row''s gate (34), so no line names it; it appears here only as a source''s word. Later-gated names in the sources for this row, never named in its line: Ocean Beach (names the mission Ocean Beach, number 60; this row''s gate welcome-to-vice-city is number 34). The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/
+            title: "PowerPyx: all curiosities scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-curiosities
+            title: "gtaboss: GTA 6 WAiNK curiosities"
+            accessed: 2026-12-08
       - id: waink-belville-topiary
         area: belville
         section: "Curiosities"
@@ -11310,6 +11580,33 @@ sets:
           - url: https://www.gtaboss.gg/gta-6/collectibles/waink-curiosities
             title: "gtaboss: GTA 6 WAiNK curiosities"
             accessed: 2026-12-08
+      - id: waink-big-entrance
+        area: vice-beach
+        section: "Curiosities"
+        location: "Big Entrance: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: 'Big Entrance, Dalton Island: PowerPyx (number 29 on its curiosities page; Vice Beach > Dalton Island) and the VI Field Guide (Curiosities #29; Vice Beach, Dalton Island) print the same in-game name; county and district are the same in both. VI Field Guide direction text: "By the big golden sculpture in the middle of the island, take the stairs down and scan the message on the wall." Gfinity (tier C): "Center of Dalton Island. Scan the information plaque below the Big Entrance sculpture.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Dalton Island", "Frame the information plaque situated underneath the Big Entrance sculpture at the middle of Dalton Island.". allthings.how (tier B to C): entries "Big Entrance Dalton Island". gtaboss (tier C): "Big Entrance Dalton Island Marina, Vice Beach, Vice-Dale County". No street, business or landmark agrees: none of the roads, businesses or landmarks in the VI Field Guide''s text is named for this spot by gtaboss, allthings.how or Gfinity and finalboss, and a different business nearby is not agreement. Owner ruling 2 (2026-12-08), applied by the lead to positions as well as streets, businesses and landmarks: basis best-guess on the agreed position: the middle of Dalton Island (VIFG ''in the middle of the island''; Gfinity ''Center of Dalton Island''; finalboss ''at the middle of Dalton Island''); the island''s sculpture, with the scan below it (VIFG ''by the big golden sculpture ... take the stairs down''; Gfinity ''below the Big Entrance sculpture''; finalboss ''underneath the Big Entrance sculpture''): the direction down and the sculpture agree, the word for the thing scanned does not (VIFG ''the message on the wall'', Gfinity and finalboss ''the information plaque'') (matched text: Gfinity "Center of Dalton Island. Scan the information plaque below the sculpture"; finalboss "the information plaque situated underneath the sculpture at the middle of Dalton Island"). Not agreed: ''big golden'' (VIFG only); the stairs (VIFG only); ''message on the wall'' (VIFG) against ''information plaque'' (Gfinity, finalboss); Dalton Island Marina (gtaboss only). Area: Dalton Island has no area of its own and no row names it, so the row takes vice-beach, the area of the Vice Beach group PowerPyx, the VI Field Guide and gtaboss file it under; the nearest precedent is another Vice Beach island, Oldby Island (cards-swingers-08 and cards-wrath-11, vice-beach) (street art ruling 4 rule: the finest existing area). Gate: welcome-to-vice-city. Vice-Dale County default (Welcome to Vice City, which opens Vice City; the card sets'' and Ahol street art rows for Vice City, Vice Beach and Vice-Dale County take it); no POI or mission shares the name (checked: pois.yaml, missions.yaml, items, areas). No POI or mission named in the sources for this row is gated later than it. The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/
+            title: "PowerPyx: all curiosities scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-curiosities
+            title: "gtaboss: GTA 6 WAiNK curiosities"
+            accessed: 2026-12-08
       - id: waink-fingerpost
         area: leonida-keys
         section: "Curiosities"
@@ -11471,6 +11768,90 @@ sets:
             accessed: 2026-12-08
           - url: https://www.gtaboss.gg/gta-6/collectibles/waink-curiosities
             title: "gtaboss: GTA 6 WAiNK curiosities"
+            accessed: 2026-12-08
+      - id: waink-leonida-snow
+        area: downtown-vice-city
+        section: "Sculptures"
+        location: "Leonida Snow: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Leonida Snow, Downtown: PowerPyx (number 1 on its sculptures page; Vice City > Downtown) and the VI Field Guide (Sculptures #1; Vice City, Downtown) print the same in-game name; county and district are the same in both. The VI Field Guide has no direction text for it. Gfinity (tier C): "Southeastern Downtown. Scan the sculpture on the corner of Mariner''s Hwy and Catalan Blvd in the park.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Downtown", "Go to the park at Mariner’s Hwy and Catalan Blvd in southeastern Downtown to capture the sculpture.". allthings.how (tier B to C): entries "Leonida Snow Downtown"; "Three steel tubes cross over a lawn painted with white lines at the south-west corner of the bayfront park in south Downtown Vice City."; "The lawn slopes down right next to the elevated highway, at the foot of the CLARISSA tower."; "Scan from the paved plaza west of the lawn."; "The card reads “LEONIDA SNOW” and the counter reads “WAiNK Sculptures 22 / 23”."; "Leonida Snow Downtown bayfront park, by the CLARISSA tower Paved plaza to the west". gtaboss (tier C): "Leonida Snow Catalan Blvd Metromover Station, Vice City, Vice-Dale County". GameWith (tier A) lists a Japanese label on its map (レオナイダ・ウィンター, read as Leonida Winter, filed as a sculpture), with no text. No street, business or landmark agrees: the VI Field Guide gives no direction text, so there is nothing for an independent guide to agree with. Owner ruling 2 (2026-12-08): the line takes the name and district only. Basis two-sources. Conflict (position in Downtown): Gfinity: southeastern Downtown, on the corner of Mariner''s Hwy and Catalan Blvd in the park; finalboss: the park at Mariner’s Hwy and Catalan Blvd in southeastern Downtown; allthings.how: the south-west corner of the bayfront park in south Downtown, at the foot of the CLARISSA tower, scanned from the plaza west of the lawn; gtaboss: Catalan Blvd Metromover Station. The row follows: Downtown, no compass part or street: the VI Field Guide gives no text, so nothing is agreed. Conflict (name (GameWith)): PowerPyx: Leonida Snow; VIFG: Leonida Snow; GameWith: Leonida Winter (a translation of its Japanese label). The row follows: Leonida Snow (PowerPyx, VIFG, Gfinity, finalboss, allthings.how, gtaboss and the game''s own scan card as allthings.how prints it). Area: Downtown is an area of its own (downtown-vice-city, named Downtown Vice City); precedent: the Ahol street art rows in Downtown (street-art-cone-492 and others) and cards-narcos-11 (northern Downtown), all downtown-vice-city. Gate: welcome-to-vice-city. Vice-Dale County default (Welcome to Vice City, which opens Vice City; the card sets'' and Ahol street art rows for Vice City, Vice Beach and Vice-Dale County take it); no POI or mission shares the name (checked: pois.yaml, missions.yaml, items, areas). allthings.how names the CLARISSA tower: CLARISSA is in no data file. No POI or mission named in the sources for this row is gated later than it. The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/
+            title: "PowerPyx: all sculptures scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-sculptures
+            title: "gtaboss: GTA 6 WAiNK sculptures"
+            accessed: 2026-12-08
+          - url: https://gamewith.jp/gta6/588308
+            title: "GameWith: WAiNK locations (JP)"
+            accessed: 2026-12-08
+      - id: waink-gimme-all-your-oil
+        area: vice-city
+        section: "Sculptures"
+        location: "Gimme All Your Oil: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Gimme All Your Oil, Decor District: PowerPyx (number 2 on its sculptures page; Vice City > Decor District) and the VI Field Guide (Sculptures #2; Vice City, Decor District) print the same in-game name; county and district are the same in both. VI Field Guide direction text: "On Catalan Blvd, southeast of the Blanc & Giroux jewelry store." Gfinity (tier C): "Southern section of the Decor District. Scan the large gun statue aimed at the mural on the ground.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Decor District", "Photograph the giant gun statue aimed directly at the ground mural in southern Decor District.". allthings.how (tier B to C): entries "Gimme All Your Oil Decor District"; "Gimme All Your Oil is a giant red pistol standing on its grip in a plaza painted with purple, yellow and green stripes."; "It’s at the south-east edge of the Decor District, just north of the causeway that heads east from the interchange, and the overhead road signs there point to “Vice Beaches” and “Downtown”."; "1 Walk onto the painted plaza until the “WAiNK” notice with “Nearby Scan Detected” shows up."; "2 Hold d-pad UP to bring up WAiNK."; "The sparkle marks the pistol’s grip in the sculpture’s lower half, so aim at the grip instead of the barrel."; "Gimme All Your Oil Painted plaza at the south-east edge of the Decor District On foot". gtaboss (tier C): "Gimme All Your Oil Ron’s Stop’N’Snack, Vice City, Vice-Dale County". No street, business or landmark agrees: none of the roads, businesses or landmarks in the VI Field Guide''s text is named for this spot by gtaboss, allthings.how or Gfinity and finalboss, and a different business nearby is not agreement. Not agreed: Catalan Blvd and southeast of the Blanc & Giroux jewelry store (VIFG only); southern section of the Decor District (Gfinity, finalboss) and the south-east edge of it, just north of the causeway heading east (allthings.how): neither is VIFG''s, which places it by a shop; the giant gun aimed at the mural on the ground (Gfinity, finalboss) and the giant red pistol on its grip in a striped plaza (allthings.how): VIFG describes no object; gtaboss''s Ron''s Stop''N''Snack label (VIFG names a different business nearby, which is not agreement). Owner ruling 2 (2026-12-08): the line takes the name and district only. Basis two-sources. Area: Decor District has no area of its own, so the row takes vice-city; precedent: cards-ed-comics-20 (the Decor District''s giant pink pistol sculpture, vice-city) and street-art-tv-367 (Decor District, vice-city) (street art ruling 4 rule: the finest existing area). Gate: welcome-to-vice-city. Vice-Dale County default (Welcome to Vice City, which opens Vice City; the card sets'' and Ahol street art rows for Vice City, Vice Beach and Vice-Dale County take it); no POI or mission shares the name (checked: pois.yaml, missions.yaml, items, areas). No POI or mission named in the sources for this row is gated later than it. The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/
+            title: "PowerPyx: all sculptures scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-sculptures
+            title: "gtaboss: GTA 6 WAiNK sculptures"
+            accessed: 2026-12-08
+      - id: waink-flam-gummies
+        area: vice-city
+        section: "Sculptures"
+        location: "Flam Gummies: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Flam Gummies, Panos Plaza: PowerPyx (number 3 on its sculptures page; Vice City > Panos Plaza) and the VI Field Guide (Sculptures #3; Vice City, Panos Plaza) print the same in-game name; county and district are the same in both. The VI Field Guide has no direction text for it. Gfinity (tier C): "Bayside. Scan the floating bears sculpture in the water just outside of the Panos Plaza.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Panos Plaza", "Locate the floating bears sculpture in the water directly outside Panos Plaza.". allthings.how (tier B to C): entries "FLAM Gummies Panos Plaza"; "FLAM Gummies is a group of giant gummy bears in pink, red, orange, yellow and purple, standing in the water of Catalan Bay just east of Panos Plaza and north of the highway bridge."; "On the pause map they show up as a cluster of small coloured dots in the water beside Panos Plaza, and at night the bears glow."; "The scan point is on one of the pink bears out in the water."; "1 Take a boat alongside the bears and stop there."; "2 At the helm, press [Triangle] to get up onto the deck."; "3 From the deck, hold d-pad UP to bring up WAiNK; the sparkle appears on a pink bear."; "FLAM Gummies Catalan Bay, just east of Panos Plaza By boat; scan from the deck of the stopped boat". gtaboss (tier C): "Flam Gummies Future Leonida Art Museum Bar, Vice City, Vice-Dale County". No street, business or landmark agrees: the VI Field Guide gives no direction text, so there is nothing for an independent guide to agree with. Owner ruling 2 (2026-12-08): the line takes the name and district only. Basis two-sources. Conflict (district): PowerPyx: Panos Plaza; VIFG: Panos Plaza; Gfinity: Bayside, in the water just outside Panos Plaza; finalboss: Panos Plaza; allthings.how: Panos Plaza (table); the water of Catalan Bay just east of Panos Plaza; gtaboss: Vice City. The row follows: Panos Plaza (PowerPyx, VIFG, finalboss, allthings.how); Gfinity''s Bayside is the one outlier and itself places the bears just outside Panos Plaza. Area: Panos Plaza has no area of its own and no row names it, so the row takes vice-city, as Peacock Bay, Tequesta and the Decor District do (street-art-fridge-199, street-art-tires-44, street-art-tv-367, all vice-city); Gfinity''s Bayside would be the area bayside, but PowerPyx, the VI Field Guide, finalboss and allthings.how all say Panos Plaza (street art ruling 4 rule: the finest existing area). Gate: welcome-to-vice-city. Vice-Dale County default (Welcome to Vice City, which opens Vice City; the card sets'' and Ahol street art rows for Vice City, Vice Beach and Vice-Dale County take it); no POI or mission shares the name (checked: pois.yaml, missions.yaml, items, areas). No POI or mission named in the sources for this row is gated later than it. The bears stand in the water: allthings.how says to take a boat alongside, stop, and scan from the deck (the app will not open while swimming or steering); no source describes a break-in, and the spot is in the open air. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/
+            title: "PowerPyx: all sculptures scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-sculptures
+            title: "gtaboss: GTA 6 WAiNK sculptures"
             accessed: 2026-12-08
       - id: waink-grassrivers-visitor-center-statue
         area: leonida-keys
@@ -11661,6 +12042,114 @@ sets:
           - url: https://www.gtaboss.gg/gta-6/collectibles/waink-sculptures
             title: "gtaboss: GTA 6 WAiNK sculptures"
             accessed: 2026-12-08
+      - id: waink-large-lure
+        area: vice-beach
+        section: "Sculptures"
+        location: "Large Lure: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: 'Large Lure, Ocean Beach: PowerPyx (number 11 on its sculptures page; Vice Beach > Ocean Beach) and the VI Field Guide (Sculptures #11; Vice Beach, Ocean Beach) print the same in-game name; county and district are the same in both. VI Field Guide direction text: "In the park on Thompson Ave, right south of Lucciano’s." Gfinity (tier C): "Southern peak of Ocean Beach. Scan the sculpture of the large lure in the park.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Ocean Beach", "Head to the park at the southern tip of Ocean Beach to scan the oversized lure sculpture.". allthings.how (tier B to C): entries "Large Lure Ocean Beach"; "Large Lure is a giant red-and-yellow fishing float on a tall pole."; "It stands on the western tip of the park at the south end of Ocean Beach, by the channel that faces Port Vice City."; "1 Start from the marina walkway west of the round tower and follow the waterfront south into the park."; "From the park path you’ll see the float above the hedges, and “Nearby Scan Detected” pops up under “WAiNK”."; "Large Lure Western tip of the park at the south end of Ocean Beach On foot along the waterfront from the marina walkway". gtaboss (tier C): "Large Lure Lucciano''s, Vice Beach, Vice-Dale County". Street detail agreed: Lucciano''s, a business (VIFG; gtaboss); the park, a landmark (VIFG ''in the park''; Gfinity, finalboss and allthings.how ''the park''). Same name for the same spot in each (matched text: gtaboss "Large Lure Lucciano''s, Vice Beach, Vice-Dale County"; Gfinity "Scan the sculpture of the large lure in the park"; finalboss "the park at the southern tip of Ocean Beach"; allthings.how "the park at the south end of Ocean Beach"). Not agreed: Thompson Ave and right south of Lucciano''s (VIFG only); the southern peak / tip of Ocean Beach and the park at its south end (Gfinity, finalboss, allthings.how; VIFG gives no such position); the western tip of the park, the channel facing Port Vice City, the marina walkway west of the round tower (allthings.how only). Basis best-guess, as the underwater landmark ruling (ADR 0023 amendment) and owner ruling 2 (2026-12-08): the name and district rest on PowerPyx and the VI Field Guide, the street or landmark detail on the VI Field Guide agreeing with an independent guide. Area: Ocean Beach has no area of its own, so the row takes vice-beach; precedent: cards-flamingos-11, cards-manatees-24 and cards-futbol-01 (Ocean Beach, vice-beach) (street art ruling 4 rule: the finest existing area). Gate: welcome-to-vice-city. Vice-Dale County default (Welcome to Vice City, which opens Vice City; the card sets'' and Ahol street art rows for Vice City, Vice Beach and Vice-Dale County take it); no POI or mission shares the name (checked: pois.yaml, missions.yaml, items, areas). allthings.how names Port Vice City, a channel''s name: it is in no data file. Ocean Beach is a main mission title (ocean-beach, number 60) gated later than this row''s gate (34), so no line names it; it appears here only as a source''s word. Later-gated names in the sources for this row, never named in its line: Ocean Beach (names the mission Ocean Beach, number 60; this row''s gate welcome-to-vice-city is number 34). The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/
+            title: "PowerPyx: all sculptures scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-sculptures
+            title: "gtaboss: GTA 6 WAiNK sculptures"
+            accessed: 2026-12-08
+      - id: waink-catalan-blvd-garden
+        area: bayside
+        section: "Sculptures"
+        location: "Catalan Blvd Garden: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Catalan Blvd Garden, Bayside: PowerPyx (number 12 on its sculptures page; Vice City > Bayside) and the VI Field Guide (Sculptures #12; Vice City, Bayside) print the same in-game name; county and district are the same in both. The VI Field Guide has no direction text for it. Gfinity (tier C): "Bayside. Scan the sculpture of the hand with a bird resting on the finger in the waterfront park.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Bayside", "Head to the waterfront park in Bayside to photograph the hand sculpture with a bird perched on its finger.". allthings.how (tier B to C): entries "Catalan Blvd Garden Bayside"; "A hand-shaped blue sculpture rises high above Bayside’s waterfront park, with a dark bird perched on it."; "Palms, round planters and a bike rack surround it on the bayfront plaza."; "Farther north along the shore, the same park has giant rainbow arches."; "The pause map marks the spot on the green strip of park beside the water."; "1 Head to the plaza by the blue hand."; "Catalan Blvd Garden Waterfront park plaza in Bayside On foot". gtaboss (tier C): "Catalan Blvd Garden Dynamix Fitness, Vice City, Vice-Dale County". No street, business or landmark agrees: the VI Field Guide gives no direction text, so there is nothing for an independent guide to agree with. Owner ruling 2 (2026-12-08): the line takes the name and district only. Basis two-sources. Area: Bayside is an area of its own; the POI dynamix-fitness (bayside), cards-narcos-08 and cards-ed-comics-17 (Bayside) and the Ahol street art rows in Bayside (street-art-mattress-168 and others). Gate: welcome-to-vice-city. Vice-Dale County default (Welcome to Vice City, which opens Vice City; the card sets'' and Ahol street art rows for Vice City, Vice Beach and Vice-Dale County take it); no POI or mission shares the name (checked: pois.yaml, missions.yaml, items, areas). gtaboss''s Dynamix Fitness is a POI (dynamix-fitness, bayside) gated welcome-to-vice-city (34), the same as this row; only gtaboss names it. No POI or mission named in the sources for this row is gated later than it. The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/
+            title: "PowerPyx: all sculptures scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-sculptures
+            title: "gtaboss: GTA 6 WAiNK sculptures"
+            accessed: 2026-12-08
+      - id: waink-colossus
+        area: vice-city
+        section: "Sculptures"
+        location: "Colossus: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Colossus, Peacock Bay: PowerPyx (number 13 on its sculptures page; Vice City > Peacock Bay) and the VI Field Guide (Sculptures #13; Vice City, Peacock Bay) print the same in-game name; county and district are the same in both. The VI Field Guide has no direction text for it. Gfinity (tier C): "Peacock Bay. Scan the bronze statue that looks like a growing rock on the corner of Marina Vista Cir and South Vice Ave.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Peacock Bay", "Locate the growing rock-shaped bronze statue situated at Marina Vista Cir and South Vice Ave in Peacock Bay.". allthings.how (tier B to C): entries "Colossus Peacock Bay"; "Colossus is a big cluster of faceted bronze blocks that look like rock, set on a short post in the middle of a planted roundabout in Peacock Bay with tall apartment towers behind it."; "On the pause map, the roundabout is a few blocks south of the shop icons around Donovan Banks & Co."; "1 Move to the roadside edge of the roundabout."; "2 Keep d-pad UP held as you point across the road at the bronze cluster."; "Colossus Roundabout in Peacock Bay On foot, from the roundabout’s edge". gtaboss (tier C): "Colossus Peacock Bay North Rooftop Bar, Vice City, Vice-Dale County". No street, business or landmark agrees: the VI Field Guide gives no direction text, so there is nothing for an independent guide to agree with. Owner ruling 2 (2026-12-08): the line takes the name and district only. Basis two-sources. Area: Peacock Bay has no area of its own, so the row takes vice-city; precedent: cards-flamingos-15 and cards-narcos-19 (Peacock Bay, vice-city) and street-art-fridge-199 (Peacock Bay, vice-city) (street art ruling 4 rule: the finest existing area). Gate: welcome-to-vice-city. Vice-Dale County default (Welcome to Vice City, which opens Vice City; the card sets'' and Ahol street art rows for Vice City, Vice Beach and Vice-Dale County take it); no POI or mission shares the name (checked: pois.yaml, missions.yaml, items, areas). allthings.how names Donovan Banks & Co., a shop: it is in no data file. No POI or mission named in the sources for this row is gated later than it. The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/
+            title: "PowerPyx: all sculptures scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-sculptures
+            title: "gtaboss: GTA 6 WAiNK sculptures"
+            accessed: 2026-12-08
+      - id: waink-blanco-memorial
+        area: vice-beach
+        section: "Sculptures"
+        location: "Blanco Memorial: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Blanco Memorial, Salton Memorial Island: PowerPyx (number 14 on its sculptures page; Vice Beach > Salton Memorial Island) and the VI Field Guide (Sculptures #14; Vice Beach, Salton Memorial Island) print the same in-game name; county and district are the same in both. The VI Field Guide has no direction text for it. Gfinity (tier C): "Center of Salton Memorial Island. Scan the memorial monument.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Salton Memorial Island", "Find the memorial monument standing directly in the center of Salton Memorial Island.". allthings.how (tier B to C): entries "Blanco Memorial Salton Memorial Island"; "Blanco Memorial is a white obelisk with three bronze soldier statues on a stone base, surrounded by an iron fence."; "It’s on Salton Memorial Island, a small island in the bay with Starfish Island to the south, Catalan Island to the north-west and Ocean Beach to the east."; "Until you’ve been there, the island is a dark patch on the pause map, and after that it’s labelled “Salton Memorial Island”."; "1 Swim roughly 200 m from Starfish Island’s north tip or go by boat."; "Climb onto the rocks on the south shore, where “Nearby Scan Detected” appears."; "Blanco Memorial Salton Memorial Island Swim about 200 m from Starfish Island’s north tip or take a boat; scan from the south shore rocks". gtaboss (tier C): "Blanco Memorial Beach Rose Apartments Poolside Bar (North), Vice Beach, Vice-Dale County". No street, business or landmark agrees: the VI Field Guide gives no direction text, so there is nothing for an independent guide to agree with. Owner ruling 2 (2026-12-08): the line takes the name and district only. Basis two-sources. Area: Salton Memorial Island has no area of its own and no row names it, so the row takes vice-beach, the area of the Vice Beach group PowerPyx, the VI Field Guide and gtaboss file it under (the area salton is a Vice City district and no source files this island there); the nearest precedent is another Vice Beach island, Oldby Island (cards-swingers-08 and cards-wrath-11, vice-beach) (street art ruling 4 rule: the finest existing area). Gate: welcome-to-vice-city. Vice-Dale County default (Welcome to Vice City, which opens Vice City; the card sets'' and Ahol street art rows for Vice City, Vice Beach and Vice-Dale County take it); no POI or mission shares the name (checked: pois.yaml, missions.yaml, items, areas). allthings.how names Starfish Island and Catalan Island (areas in no data file), and gtaboss the Beach Rose Apartments Poolside Bar (the Beach Rose Apartments are named in card rows only, not in pois.yaml). Later-gated names in the sources for this row, never named in its line: Ocean Beach (names the mission Ocean Beach, number 60; this row''s gate welcome-to-vice-city is number 34). The island is reached by swimming about 200 m from Starfish Island''s north tip or by boat (allthings.how); no source describes a break-in, and the spot is in the open air. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/
+            title: "PowerPyx: all sculptures scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-sculptures
+            title: "gtaboss: GTA 6 WAiNK sculptures"
+            accessed: 2026-12-08
       - id: waink-buckskin-swamp-totem
         area: kelly-county
         section: "Sculptures"
@@ -11669,6 +12158,33 @@ sets:
         evidence:
           basis: two-sources
           note: 'Buckskin Swamp Totem, Buckskin Swamp: PowerPyx (number 15 on its sculptures page; South Kelly County > Buckskin Swamp) and the VI Field Guide (Sculptures #15; Kelly County, Buckskin Swamp) print the same in-game name; the county label differs (South Kelly County against Kelly County). The VI Field Guide has no direction text for it. Gfinity (tier C): "Buckskin Swamp. Scan the totem pole embedded into the ground behind the plaque on an island.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Buckskin Swamp", "Travel to the island in Buckskin Swamp and find the totem pole set into the ground directly behind the plaque. Center the totem pole in your camera frame to perform the scan.". allthings.how (tier B to C): entries "Buckskin Swamp Totem Buckskin Swamp"; "The final sculpture is a zigzag-banded carved wooden pole in a sandy clearing on a round island with three ponds."; "This island lies north of the “Cafe & Bar” island and the Buckskin Swamp highway."; "You can reach it without a boat: wade north from the cafe island through the waist-deep water, which is mostly filled with reeds."; "Scan the pole from the sandy clearing."; "Buckskin Swamp Totem Round island north of the Cafe & Bar island Sandy clearing". gtaboss (tier C): "Buckskin Swamp Totem Kowaachobee Cafe & Bar, Buckskin Swamp, Kelly County". No street, business or landmark agrees: the VI Field Guide gives no direction text, so there is nothing for an independent guide to agree with. Owner ruling 2 (2026-12-08): the line takes the name and district only. Basis two-sources. Area: Buckskin Swamp has no area of its own, so the row takes kelly-county, the finest existing area (street art ruling 4 rule); precedent: cards-flamingos-09, cards-jack-of-hearts-14, cards-nine1nine-03 and others (Buckskin Swamp, kelly-county); Buckskin Swamp is not an area. Gate: gone-fishing. Kelly County default (the set''s gate, as the card sets'' Kelly rows). gtaboss and allthings.how put it by Kowaachobee Cafe & Bar (the ''Cafe & Bar'' island), a later-gated POI (kowaachobee-cafe-and-bar, ambulance-chaser, 24): a spot near a later-gated POI keeps its own gate, and the line does not name the POI. The spot is on the island north of it, not at it. Later-gated names in the sources for this row, never named in its line: Kowaachobee Cafe & Bar (names the poi Kowaachobee Cafe & Bar, number 24; this row''s gate gone-fishing is number 2); Cafe & Bar (words inside the poi Kowaachobee Cafe & Bar, number 24; this row''s gate gone-fishing is number 2). The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08) Line (2026-12-08): Name and district only (ruling 2): the VI Field Guide gives no direction text, so the totem behind the plaque on an island (Gfinity/finalboss), the round island north of the cafe (allthings.how) and gtaboss''s Kowaachobee Cafe & Bar label (gated later) stay out. ''Outdoors'' is PowerPyx''s set-wide ''outside of buildings''; ''scan it'' keeps the overlap under 0.6. Also left out: the Buckskin Swamp highway, the three ponds and wading north from the cafe island (allthings.how only).'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/
+            title: "PowerPyx: all sculptures scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-sculptures
+            title: "gtaboss: GTA 6 WAiNK sculptures"
+            accessed: 2026-12-08
+      - id: waink-pixel-fountain
+        area: vice-city
+        section: "Sculptures"
+        location: "Pixel Fountain: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: 'Pixel Fountain, Tequesta: PowerPyx (number 16 on its sculptures page; Vice City > Tequesta) and the VI Field Guide (Sculptures #16; Vice City, Tequesta) print the same in-game name; county and district are the same in both. VI Field Guide direction text: "On Catalan Blvd, west of Tequesta Retreat." Gfinity (tier C): "Tequesta. Scan the large fountain made out of cubes on the corner of Catalan Blvd and South Vice Ave.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Tequesta", "Check the intersection of Catalan Blvd and South Vice Ave in Tequesta to find the large cubic fountain.". allthings.how (tier B to C): entries "Pixel Fountain Tequesta"; "Pixel Fountain is a huge hand made of teal and blue pixel blocks with its fingers spread and a tall blue column rising through the middle."; "It sits on a raised round planter on a plaza at a big road junction in Tequesta, next to a green “South Vice Ave” street sign, and the pause map labels the junction “South Vice Ave” too."; "1 Walk up to the planter."; "2 Look up at the hand while holding d-pad UP."; "The sparkle sits halfway up the sculpture, just over the centre brackets."; "WAiNK IT [R1] appears at the bottom right."; "Pixel Fountain Road junction plaza in Tequesta, South Vice Ave On foot". gtaboss (tier C): "Pixel Fountain Tech Point, Tequesta, Vice City, Vice-Dale County". Street detail agreed: Catalan Blvd, a road (VIFG; Gfinity and finalboss). Same name for the same spot in each (matched text: Gfinity "on the corner of Catalan Blvd and South Vice Ave"; finalboss "the intersection of Catalan Blvd and South Vice Ave in Tequesta"). Not agreed: west of Tequesta Retreat (VIFG only); South Vice Ave, the cross street (Gfinity, finalboss and allthings.how, but not VIFG, so it fails the bar); the raised round planter on a plaza at a big road junction (allthings.how only); gtaboss''s Tech Point label. Basis best-guess, as the underwater landmark ruling (ADR 0023 amendment) and owner ruling 2 (2026-12-08): the name and district rest on PowerPyx and the VI Field Guide, the street or landmark detail on the VI Field Guide agreeing with an independent guide. Area: Tequesta has no area of its own, so the row takes vice-city; precedent: cards-flamingos-23 and cards-narcos-05 (Tequesta, vice-city) and street-art-tires-44 (Tequesta, vice-city) (street art ruling 4 rule: the finest existing area). Gate: welcome-to-vice-city. Vice-Dale County default (Welcome to Vice City, which opens Vice City; the card sets'' and Ahol street art rows for Vice City, Vice Beach and Vice-Dale County take it); no POI or mission shares the name (checked: pois.yaml, missions.yaml, items, areas). VIFG names Tequesta Retreat, a place named in card rows and in no POI, mission or item title. No POI or mission named in the sources for this row is gated later than it. The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
         sources:
           - url: https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/
             title: "PowerPyx: all sculptures scan locations"
@@ -11742,6 +12258,60 @@ sets:
           - url: https://www.gtaboss.gg/gta-6/collectibles/waink-sculptures
             title: "gtaboss: GTA 6 WAiNK sculptures"
             accessed: 2026-12-08
+      - id: waink-neptune-rises
+        area: vice-beach
+        section: "Sculptures"
+        location: "Neptune Rises: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: 'Neptune Rises, Washington Beach: PowerPyx (number 19 on its sculptures page; Vice Beach > Washington Beach) and the VI Field Guide (Sculptures #19; Vice Beach, Washington Beach) print the same in-game name; county and district are the same in both. VI Field Guide direction text: "On Dominoe St, under the southern bridge to Flamingo Island. Neptune is gripping a wrecked car." Gfinity (tier C): "Underneath the Flamingo Parkway bridge. Scan the large sculpture of Neptune.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Washington Beach", "Position your camera under the Flamingo Pkway bridge in Washington Beach to scan the large Neptune sculpture.". allthings.how (tier B to C): entries "Neptune Rises Flamingo Island"; "Neptune Rises is a huge stone figure lying on its back under the causeway from Flamingo Island, at the end where the road comes down beside the beach."; "One stone arm sticks straight up at one end."; "On the pause map, the street label there reads “Dominoe St”."; "1 Go beneath the bridge and head for the red-brick plaza on the road’s east side."; "Once you reach it, the “WAiNK” notice with “Nearby Scan Detected” appears."; "Neptune Rises Under the Flamingo Island causeway, Dominoe St On foot, from the red-brick plaza across the road". gtaboss (tier C): "Neptune Rises Vice Beach Police Department, Washington Island, Vice Beach, Vice-Dale County". Street detail agreed: Dominoe St, a road (VIFG; allthings.how''s pause-map label). Same name for the same spot in each (matched text: allthings.how "On the pause map, the street label there reads Dominoe St"; allthings.how "Under the Flamingo Island causeway, Dominoe St"; Gfinity "Underneath the Flamingo Parkway bridge"; finalboss "under the Flamingo Pkway bridge in Washington Beach"). Position detail agreed too: under the bridge to Flamingo Island (VIFG ''under the southern bridge to Flamingo Island''; allthings.how ''under the causeway from Flamingo Island''; Gfinity and finalboss ''under the Flamingo Parkway bridge'', read as the same bridge: all four put the figure beneath a bridge, and the Flamingo name is in all four). Not agreed: ''southern'' bridge (VIFG only); Neptune gripping a wrecked car (VIFG only); the huge stone figure on its back with one arm up, and the red-brick plaza on the road''s east side (allthings.how only); gtaboss''s Vice Beach Police Department and Washington Island. Basis best-guess, as the underwater landmark ruling (ADR 0023 amendment) and owner ruling 2 (2026-12-08): the name and district rest on PowerPyx and the VI Field Guide, the street or landmark detail on the VI Field Guide agreeing with an independent guide. Conflict (district): PowerPyx: Washington Beach; VIFG: Washington Beach; Gfinity: none (underneath the Flamingo Parkway bridge); finalboss: Washington Beach; allthings.how: Flamingo Island; gtaboss: Washington Island, Vice Beach. The row follows: Washington Beach (PowerPyx, VIFG, finalboss). Conflict (the bridge): VIFG: the southern bridge to Flamingo Island; Gfinity: the Flamingo Parkway bridge; finalboss: the Flamingo Pkway bridge; allthings.how: the causeway from Flamingo Island. The row follows: the bridge to Flamingo Island, no compass side. Area: Washington Beach has no area of its own, so the row takes vice-beach; precedent: cards-narcos-01, cards-narcos-15 and cards-narcos-18 (Washington Beach, vice-beach), and the POI y-hotel-fitness-club (the Y Hotel in Washington Beach, vice-beach) (street art ruling 4 rule: the finest existing area). Gate: welcome-to-vice-city. Vice-Dale County default (Welcome to Vice City, which opens Vice City; the card sets'' and Ahol street art rows for Vice City, Vice Beach and Vice-Dale County take it); no POI or mission shares the name (checked: pois.yaml, missions.yaml, items, areas). gtaboss''s Vice Beach Police Department is in no data file. No POI or mission named in the sources for this row is gated later than it. The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/
+            title: "PowerPyx: all sculptures scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-sculptures
+            title: "gtaboss: GTA 6 WAiNK sculptures"
+            accessed: 2026-12-08
+      - id: waink-vice-museum-of-art-sculpture
+        area: vice-beach
+        section: "Sculptures"
+        location: "Vice Museum of Art Sculpture: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: 'Vice Museum of Art Sculpture, Washington Beach: PowerPyx (number 20 on its sculptures page; Vice Beach > Washington Beach) and the VI Field Guide (Sculptures #20; Vice Beach, Washington Beach) print the same in-game name; county and district are the same in both. VI Field Guide direction text: "A stack of smiley faces in the south of Washington Beach, visible from Atlantic Ave." Gfinity (tier C): "Southern Washington Beach. Scan the sculpture made out of emojis outside the Vice Museum of Art.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Washington Beach", "Photograph the emoji sculpture located outside the Vice Museum of Art in southern Washington Beach.". allthings.how (tier B to C): entries "Vice Museum of Art Sculpture Oldby Island"; "On a round plaza in the park beside the Vice Museum of Art, you’ll see a stack of large emoji faces."; "It includes a crying-laughing face, a smiling face, and purple and mint faces."; "The card names it “VICE MUSEUM OF ART SCULPTURE” and shows “WAiNK Sculptures 1 / 23”."; "Vice Museum of Art Sculpture Round plaza in the park beside the Vice Museum of Art On foot". gtaboss (tier C): "Vice Museum of Art Sculpture One Stop Liquor, Ocean Beach, Vice Beach, Vice-Dale County". No street, business or landmark agrees: none of the roads, businesses or landmarks in the VI Field Guide''s text is named for this spot by gtaboss, allthings.how or Gfinity and finalboss, and a different business nearby is not agreement. Owner ruling 2 (2026-12-08), applied by the lead to positions as well as streets, businesses and landmarks: basis best-guess on the agreed position: the south of Washington Beach (VIFG ''in the south of Washington Beach''; Gfinity ''Southern Washington Beach''; finalboss ''southern Washington Beach'') (matched text: Gfinity "Southern Washington Beach"; finalboss "the emoji sculpture located outside the Vice Museum of Art in southern Washington Beach"). Not agreed: Atlantic Ave and ''visible from'' it (VIFG only); smiley faces (VIFG) against emojis (Gfinity, finalboss) and large emoji faces (allthings.how): the same stack under different words, so no word is counted; outside / beside the Vice Museum of Art, on a round plaza in the park (Gfinity, finalboss, allthings.how; VIFG names no museum); gtaboss''s One Stop Liquor label. Conflict (district): PowerPyx: Washington Beach; VIFG: Washington Beach; Gfinity: Southern Washington Beach; finalboss: Washington Beach; allthings.how: Oldby Island; gtaboss: Ocean Beach, Vice Beach. The row follows: Washington Beach (PowerPyx, VIFG, Gfinity, finalboss). Area: Washington Beach has no area of its own, so the row takes vice-beach; precedent: cards-narcos-01, cards-narcos-15 and cards-narcos-18 (Washington Beach, vice-beach), and the POI y-hotel-fitness-club (the Y Hotel in Washington Beach, vice-beach) (street art ruling 4 rule: the finest existing area). Gate: welcome-to-vice-city. Vice-Dale County default (Welcome to Vice City, which opens Vice City; the card sets'' and Ahol street art rows for Vice City, Vice Beach and Vice-Dale County take it); no POI or mission shares the name (checked: pois.yaml, missions.yaml, items, areas). The Vice Museum of Art, named in the lead and in Gfinity, finalboss and allthings.how, is in no data file; gtaboss''s One Stop Liquor is in none either. Ocean Beach is a main mission title (ocean-beach, number 60) gated later than this row''s gate (34), so no line names it; it appears here only as a source''s word. Later-gated names in the sources for this row, never named in its line: Ocean Beach (names the mission Ocean Beach, number 60; this row''s gate welcome-to-vice-city is number 34). The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/
+            title: "PowerPyx: all sculptures scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-sculptures
+            title: "gtaboss: GTA 6 WAiNK sculptures"
+            accessed: 2026-12-08
       - id: waink-the-wonder-whale
         area: key-lento
         section: "Sculptures"
@@ -11768,6 +12338,36 @@ sets:
             accessed: 2026-12-08
           - url: https://www.gtaboss.gg/gta-6/collectibles/waink-sculptures
             title: "gtaboss: GTA 6 WAiNK sculptures"
+            accessed: 2026-12-08
+      - id: waink-princess-robot-bubblegum-statue
+        area: vice-beach
+        section: "Sculptures"
+        location: "Princess Robot Bubblegum Statue: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: 'Princess Robot Bubblegum Statue, Washington Beach: PowerPyx (number 22 on its sculptures page; Vice Beach > Washington Beach) and the VI Field Guide (Sculptures #22; Vice Beach, Washington Beach) print the same in-game name; county and district are the same in both. VI Field Guide direction text: "To the right of the main entrance to the Y Hotel." Gfinity (tier C): "Southeastern Washington Beach. Scan the three statues in front of the Y Hotel next to the parking lot.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Washington Beach", "Frame the three character statues standing in front of the Y Hotel next to the parking lot in southeastern Washington Beach.". allthings.how (tier B to C): entries "Princess Robot Bubblegum Statue Oldby Island"; "At the Y Hotel, head to the valet canopy."; "Three gold sculptures on stone plinths stand near the gold “Y” sculpture, the VALET posts and the black SUVs at the curb."; "Scan the large gold anime girl’s head ."; "A skull with crossbones in gold and a helmeted gold head are beside it."; "Princess Robot Bubblegum Statue Y Hotel valet canopy On foot". gtaboss (tier C): "Princess Robot Bubblegum Statue Y Hotel, Vice Beach, Vice-Dale County". GameWith (tier A) lists it by name on its map (プリンセス・ロボット・バブルガムの像, filed as a sculpture), with no text, spelling Princess. Street detail agreed: the Y Hotel, a landmark and business (VIFG; Gfinity, finalboss, allthings.how and gtaboss). Same name for the same spot in each (matched text: Gfinity "in front of the Y Hotel next to the parking lot"; finalboss "standing in front of the Y Hotel next to the parking lot in southeastern Washington Beach"; allthings.how "At the Y Hotel, head to the valet canopy"; gtaboss "Y Hotel, Vice Beach, Vice-Dale County"). Not agreed: to the right of the main entrance (VIFG only); three statues / three gold sculptures on stone plinths, in front of the hotel next to the parking lot (Gfinity and finalboss) and by the valet canopy (allthings.how): VIFG says none of it; southeastern Washington Beach (Gfinity, finalboss only); scan the large gold anime girl''s head (allthings.how only). Basis best-guess, as the underwater landmark ruling (ADR 0023 amendment) and owner ruling 2 (2026-12-08): the name and district rest on PowerPyx and the VI Field Guide, the street or landmark detail on the VI Field Guide agreeing with an independent guide. Conflict (spelling of the name): PowerPyx: Princes Robot Bubblegum Statue (a typo); VIFG: Princess Robot Bubblegum Statue; Gfinity: Princess Robot Bubblegum Statue; finalboss: Princess Robot Bubblegum Statue; allthings.how: Princess Robot Bubblegum Statue (and the game''s scan card, as it prints it); gtaboss: Princess Robot Bubblegum Statue; GameWith: プリンセス・ロボット・バブルガムの像 (Princess). The row follows: Princess Robot Bubblegum Statue (VIFG, tier A GameWith, and every other guide); PowerPyx''s Princes is a typo. Conflict (district): PowerPyx: Washington Beach; VIFG: Washington Beach; finalboss: Washington Beach (southeastern); Gfinity: Southeastern Washington Beach; allthings.how: Oldby Island; gtaboss: Vice Beach. The row follows: Washington Beach (PowerPyx, VIFG, Gfinity, finalboss). Area: Washington Beach has no area of its own, so the row takes vice-beach; precedent: cards-narcos-01, cards-narcos-15 and cards-narcos-18 (Washington Beach, vice-beach), and the POI y-hotel-fitness-club (the Y Hotel in Washington Beach, vice-beach) (street art ruling 4 rule: the finest existing area). Gate: welcome-to-vice-city. Vice-Dale County default (Welcome to Vice City, which opens Vice City; the card sets'' and Ahol street art rows for Vice City, Vice Beach and Vice-Dale County take it). Decision: the row keeps welcome-to-vice-city and the line may name the Y Hotel, because the POI y-hotel-fitness-club (Y Hotel Fitness Club, vice-beach, on the Y Hotel''s second floor) is gated welcome-to-vice-city (34), the same as this default, so the hotel''s name is already visible at the row''s gate. The words Y Hotel also sit inside the item y-hotel-cars (Take the Y Hotel driveway cars), gated dealers-choice (35, the next main mission), which the line does not name; no POI or mission shares the lead name. Later-gated words allowed in its line: Y Hotel (words inside the item Take the Y Hotel driveway cars, number 35; this row''s gate welcome-to-vice-city is number 34); the POI Y Hotel Fitness Club (welcome-to-vice-city, 34) already shows the Y Hotel at this row''s gate, so the line may name it. The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/
+            title: "PowerPyx: all sculptures scan locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/collectibles/waink-sculptures
+            title: "gtaboss: GTA 6 WAiNK sculptures"
+            accessed: 2026-12-08
+          - url: https://gamewith.jp/gta6/588308
+            title: "GameWith: WAiNK locations (JP)"
             accessed: 2026-12-08
       - id: waink-monument-of-leonidan-supremacy
         area: kelly-county
@@ -11807,6 +12407,30 @@ sets:
         evidence:
           basis: best-guess
           note: 'Peewees billboard: Mariana County: no in-game name (the game counts billboards only, PowerPyx). PowerPyx (Billboard number 1 on its billboard page; Mariana County > Grassrivers/North Mariana County) and the VI Field Guide (Peewees Billboards; Mariana County, Grassrivers) both give one billboard for this county. VI Field Guide direction text: "On US-82 at the northern edge of Grassrivers, west of Richardson Hunting Supplies." PowerPyx text: "East of Richardson Hunting Supplies gun store in Grassrivers, scan the west side of the billboard that is between the highway lanes right on the border of Grassrivers and North Mariana County." Gfinity (tier C): "Between North Mariana County and Grassrivers, scan the billboard in the median on US-82.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "US-82", "Look for the billboard in the median between North Mariana County and Grassrivers.". allthings.how (tier B to C): table row(s) "Mariana County Billboard Big Pine". Street detail agreed: US-82, a road (VIFG, Gfinity/finalboss). Same name for the same spot in each (matched text: Gfinity "Between North Mariana County and Grassrivers, scan the billboard in the median on US-82"; finalboss "the billboard in the median between North Mariana County and Grassrivers"). Not agreed: Richardson Hunting Supplies (VIFG and PowerPyx name it, on opposite sides of the billboard; no independent guide does). Basis best-guess, as the underwater landmark ruling (ADR 0023 amendment) and owner ruling 2 (2026-12-08): the name and district rest on PowerPyx and the VI Field Guide, the street or landmark detail on the VI Field Guide agreeing with an independent guide. Agreed positions (owner ruling 5, best-guess): northern edge of Grassrivers, on the border with North Mariana County (VIFG, PowerPyx, Gfinity/finalboss); in the median between the lanes (PowerPyx, Gfinity/finalboss). Conflict (side of Richardson Hunting Supplies): VIFG: billboard is west of Richardson Hunting Supplies; PowerPyx: billboard is east of Richardson Hunting Supplies. The row follows: shop not named. Conflict (district): PowerPyx: Grassrivers/North Mariana County; VIFG: Grassrivers; Gfinity: between North Mariana County and Grassrivers; finalboss: US-82 between North Mariana County and Grassrivers; allthings.how: Big Pine. The row follows: Grassrivers (VIFG; PowerPyx on the border). Area: Grassrivers/North Mariana County has no area of its own, so the row takes grassrivers, the finest existing area (street art ruling 4 rule); precedent: cards-manatees-14, cards-corkers-09 (Grassrivers, grassrivers). Gate: gone-fishing. Mariana County default. A later-gated POI sits near it in VIFG''s and PowerPyx''s text (richardson-hunting-supplies, gear-up): a spot near a later-gated POI keeps its own gate, and the line does not name the POI. No source says a billboard cannot be scanned before the Snapmatic post: VIFG says the post starts the puzzle, allthings.how quotes the game''s own Snapmatic challenge text, and no guide gates the scan. Later-gated names in the sources for this row, never named in its line: Richardson Hunting Supplies (names the poi Richardson Hunting Supplies, number 3; this row''s gate gone-fishing is number 2). The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08) Line (2026-12-08): between the highway lanes rests on PowerPyx (tier A, between the lanes) and Gfinity/finalboss (the median), which meets the bar (ADR 0008 spot rule); Grassrivers'' northern edge on PowerPyx (the Grassrivers–North Mariana County border) and the VI Field Guide (northern edge of Grassrivers); US-82 on the VI Field Guide and Gfinity/finalboss agreeing (ruling 2), so best-guess. Left out: Richardson Hunting Supplies (gated later; PowerPyx says east of it, the VI Field Guide west), PowerPyx''s west face (PowerPyx only). The game gives billboards no names, so the lead is ''Peewees billboard (Mariana)''.'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-peewees-billboard-locations/
+            title: "PowerPyx: all Peewees billboard locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+          - url: https://allthings.how/gta-6-waink-locations/
+            title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+      - id: waink-peewees-billboard-vice-dale
+        area: vice-dale-county
+        section: "Peewees Billboards"
+        location: "Peewees billboard (Vice-Dale): placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: 'Peewees billboard: Vice-Dale County: no in-game name (the game counts billboards only, PowerPyx). PowerPyx (Billboard number 2 on its billboard page; Vice City > Balsero) and the VI Field Guide (Peewees Billboards; Vice-Dale County, Balsero) both give one billboard for this county. VI Field Guide direction text: "Northwest of Randy’s Leonida Auto World, where US-35 runs on to US-10, west of the Ron Stop’n’Snack." PowerPyx text: "Northwest of Ron Stop’n’Snack – Balsero, scan the west side of the billboard on the south of the highway ramp." Gfinity (tier C): "Western Balsero, scan the billboard over the US-10 ramp.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): area column "Balsero", "Scan the pink Peewees sign above the US-10 ramp on the west side of Balsero.". allthings.how (tier B to C): entries "Vice-Dale Billboard Balsero". Street detail agreed: US-10, a road (VIFG, Gfinity, finalboss); the Ron Stop''n''Snack, a business (VIFG and PowerPyx: tier B and tier A, which meets the bar as for Lake Leonida on the Leonard billboard). Same name for the same spot in each (matched text: Gfinity "the billboard over the US-10 ramp"; finalboss "the pink Peewees sign above the US-10 ramp on the west side of Balsero"; PowerPyx "Northwest of Ron Stop’n’Snack – Balsero, ... on the south of the highway ramp"). Position detail agreed too: west of the Ron Stop''n''Snack (the part both give: VIFG ''west of the Ron Stop''n''Snack'', PowerPyx ''northwest of Ron Stop''n''Snack''); by the US-10 ramp (PowerPyx ''the highway ramp''; Gfinity and finalboss ''the US-10 ramp'': PowerPyx plus an independent guide meet the bar, as for the Mariana billboard''s median). Not agreed: northwest of Randy''s Leonida Auto World, and where US-35 runs on to US-10 (VIFG only); ''north'' of the Ron Stop''n''Snack (PowerPyx only); scan the west side of the billboard, south of the ramp (PowerPyx only); over / above the ramp (Gfinity and finalboss) against south of it (PowerPyx); western Balsero (Gfinity, finalboss only); the pink sign (finalboss only). Basis best-guess, as the underwater landmark ruling (ADR 0023 amendment) and owner ruling 2 (2026-12-08): the name and district rest on PowerPyx and the VI Field Guide, the street or landmark detail on the VI Field Guide agreeing with an independent guide. Conflict (side of the Ron Stop''n''Snack): VIFG: west of the Ron Stop''n''Snack; PowerPyx: northwest of Ron Stop''n''Snack. The row follows: west of the Ron Stop''n''Snack, the component both give. Conflict (position against the ramp): PowerPyx: on the south of the highway ramp; Gfinity: over the US-10 ramp; finalboss: above the US-10 ramp. The row follows: by the US-10 ramp, no side. Conflict (county label): PowerPyx: Vice City > Balsero (its own heading says Vice-Dale Billboard); VIFG: Vice-Dale County, Balsero; finalboss: Vice-Dale County, Balsero. The row follows: Balsero, Vice-Dale County (VIFG, finalboss and PowerPyx''s own heading); PowerPyx''s Vice City in the county slot is the one outlier. Area: Balsero has no area of its own, so the row takes vice-dale-county; precedent: cards-flamingos-06, cards-futbol-30, cards-swingers-03 and cards-corkers-20 (Balsero, vice-dale-county) and the Ahol street art row street-art-fridge-49 (Balsero, vice-dale-county) (street art ruling 4 rule: the finest existing area). Gate: welcome-to-vice-city. Vice-Dale County default (Welcome to Vice City, which opens Vice City; the card sets'' and Ahol street art rows for Vice City, Vice Beach and Vice-Dale County take it); no POI or mission shares the name or is named in the sources: the VI Field Guide''s Randy''s Leonida Auto World and the Ron Stop''n''Snack are in no data file (checked: pois.yaml, missions.yaml, items, areas), but Randy''s starts the optional mission Randy''s Wish List (randys-wish-list, opens after steal-the-zorrusso-for-randy, number 49), later than this row''s gate (34): only VIFG names the auto world, no independent guide agrees, so the line does not name it. No source says a billboard cannot be scanned before the Snapmatic post: VIFG says the post starts the puzzle, allthings.how quotes the game''s own Snapmatic challenge text, and no guide gates the scan. Later-gated names in the sources for this row, never named in its line: Randy''s (starts the optional title Randy''s Wish List, number 49; this row''s gate welcome-to-vice-city is number 34). The spot is outdoors (PowerPyx: every WAiNK scan is found outside buildings) and no source describes a break-in. (2026-12-08)'
         sources:
           - url: https://www.powerpyx.com/gta-6-all-peewees-billboard-locations/
             title: "PowerPyx: all Peewees billboard locations"
@@ -11870,6 +12494,399 @@ sets:
             accessed: 2026-12-08
           - url: https://allthings.how/gta-6-waink-locations/
             title: "allthings.how: GTA 6 WAiNK locations"
+            accessed: 2026-12-08
+      - id: waink-no-flusher-tag-maritime-court
+        area: vice-beach
+        section: "No Flusher Tags"
+        location: "No Flusher tag (Maritime Court): placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: 'No Flusher tag (Maritime Court): no in-game name (the game counts tags only; PowerPyx: the progress menu does not track individual locations, and The Click: it does not identify them). The row is named for the business or street the guides give for it, owner ruling 3 (2026-12-08): 3 independent guides name Maritime Court for this tag (The Click, HoldToReset, Gfinity, finalboss, gtaboss; The Click and HoldToReset count as one lineage, Gfinity and finalboss as one). PowerPyx (tier A) backs the county only: its page puts all 15 No Flusher Tags (Utility Markings) in Vice-Dale County and lists them as tag 1 to 15 with images and no text, so no PowerPyx number can be matched to this tag; the row''s place in the section follows The Click''s list order. The VI Field Guide does not list this tag (it lists two tags only, the Banana Hole one and one at The Buckingham). The Click (tier X, a PowerPyx-chain copy): "Maritime Court Luxury Apartments: find the dead-end street branching from Harborside Avenue in the northwest.". HoldToReset (unranked; its list is near-identical to The Click''s, so the two count as one lineage): "This tag sits on a sidewalk by the cul-de-sac off Harborside Avenue. It is outside the Maritime Court Luxury Apartments in northwestern Ocean Beach. Check the ground near the apartment entrance.". gtaboss (tier C): "Harborside Ave cul-de-sac sidewalk outside Maritime Court, on the northwest bay shore.". Gfinity (tier C): "Northwestern Ocean Beach, scan the tag on the sidewalk next to the cul-de-sac off of Harborside Ave outside the Maritime Court Luxury Apartments.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): name column "Maritime Court Apartments", area column "Ocean Beach", "Take the dead end off Harborside Avenue. Check the pavement by the apartments.". District per guide: The Click: Ocean Beach (heading), the northwest; HoldToReset: Ocean Beach, northwestern; Gfinity: Northwestern Ocean Beach; finalboss: Ocean Beach; gtaboss: none named (the northwest bay shore). Street detail per guide: Harborside Ave, a cul-de-sac / dead end off it (The Click, HoldToReset, Gfinity, finalboss, gtaboss). Basis best-guess (owner ruling 3, 2026-12-08): PowerPyx (tier A) backs only the county, so the business, street and district rest on the independent guides above. Conflict (business label): The Click: Maritime Court Luxury Apartments; HoldToReset: Maritime Court Luxury Apartments; Gfinity: Maritime Court Luxury Apartments; finalboss: Maritime Court Apartments; gtaboss: Maritime Court. The row follows: Maritime Court (the part all five give). Area: Ocean Beach has no area of its own, so the row takes vice-beach; precedent: cards-flamingos-11, cards-manatees-24 and cards-futbol-01 (Ocean Beach, vice-beach) and the Ahol street art rows in Vice Beach. Gate: welcome-to-vice-city. Vice-Dale County default (Welcome to Vice City, which opens Vice City; the card sets'' and Ahol street art rows for Vice City, Vice Beach and Vice-Dale County take it); no POI or mission shares the name (checked: pois.yaml, missions.yaml, items, areas). The business and street names in the guides'' text are in no data file. Ocean Beach is a main mission title (ocean-beach, number 60) gated later than this row''s gate (34), so no line names it; it appears here only as a source''s word. Later-gated names in the sources for this row, never named in its line: Ocean Beach (names the mission Ocean Beach, number 60; this row''s gate welcome-to-vice-city is number 34). The tag is chalk or paint on a sidewalk or road, outdoors, and no source describes a break-in. Lines say Vice Beach and never Ocean Beach. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/
+            title: "PowerPyx: all No Flusher Tag (Utility Markings) locations"
+            accessed: 2026-12-08
+          - url: https://www.theclick.gg/gta-6-no-flusher-tag-locations/
+            title: "The Click: GTA 6 No Flusher tag locations"
+            accessed: 2026-12-08
+          - url: https://holdtoreset.com/gta-6-no-flusher-tags-all-15-locations/
+            title: "HoldToReset: GTA 6 No Flusher tags, all 15 locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/guides/gta-6-no-flusher-tags
+            title: "gtaboss: GTA 6 No Flusher tags"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+      - id: waink-no-flusher-tag-portside-lane
+        area: vice-beach
+        section: "No Flusher Tags"
+        location: "No Flusher tag (Portside Lane): placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: 'No Flusher tag (Portside Lane): no in-game name (the game counts tags only; PowerPyx: the progress menu does not track individual locations, and The Click: it does not identify them). The row is named for the business or street the guides give for it, owner ruling 3 (2026-12-08): 2 independent guides name Portside Lane for this tag (The Click, HoldToReset, Gfinity, finalboss; The Click and HoldToReset count as one lineage, Gfinity and finalboss as one). PowerPyx (tier A) backs the county only: its page puts all 15 No Flusher Tags (Utility Markings) in Vice-Dale County and lists them as tag 1 to 15 with images and no text, so no PowerPyx number can be matched to this tag; the row''s place in the section follows The Click''s list order. The VI Field Guide does not list this tag (it lists two tags only, the Banana Hole one and one at The Buckingham). The Click (tier X, a PowerPyx-chain copy): "Portside Lane: look where the road bends beside the white-and-blue apartments.". HoldToReset (unranked; its list is near-identical to The Click''s, so the two count as one lineage): "Walk along Portside Lane where it curves around the blue and white apartment complex in western Ocean Beach. The tag is painted on the ground in the middle of the road there.". gtaboss (tier C) has no entry for this tag (its route lists 10 of the 15). It names Portside Lane only for the storage unit where the group''s hideout marker sits, not for a tag. Gfinity (tier C): "Western Ocean Beach, scan the tag on Portside Ln on the curve around the blue and white apartment complex.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): name column "Portside Lane", area column "Ocean Beach", "Follow the curve by the blue-and-white apartment buildings. Aim down at the utility paint.". District per guide: The Click: Ocean Beach (heading); HoldToReset: Ocean Beach, western; Gfinity: Western Ocean Beach; finalboss: Ocean Beach; gtaboss: no entry for this tag (it names Portside Lane only for the group''s storage-unit meeting marker). Street detail per guide: Portside Lane, where it curves around the blue and white apartments (The Click, HoldToReset, Gfinity, finalboss). Basis best-guess (owner ruling 3, 2026-12-08): PowerPyx (tier A) backs only the county, so the business, street and district rest on the independent guides above. Conflict (colour order of the apartments): The Click: white-and-blue; HoldToReset: blue and white; Gfinity: blue and white; finalboss: blue-and-white. The row follows: blue and white (three of four). Area: Ocean Beach has no area of its own, so the row takes vice-beach; precedent: cards-flamingos-11, cards-manatees-24 and cards-futbol-01 (Ocean Beach, vice-beach) and the Ahol street art rows in Vice Beach. Gate: welcome-to-vice-city. Vice-Dale County default (Welcome to Vice City, which opens Vice City; the card sets'' and Ahol street art rows for Vice City, Vice Beach and Vice-Dale County take it); no POI or mission shares the name (checked: pois.yaml, missions.yaml, items, areas). The business and street names in the guides'' text are in no data file. Ocean Beach is a main mission title (ocean-beach, number 60) gated later than this row''s gate (34), so no line names it; it appears here only as a source''s word. Later-gated names in the sources for this row, never named in its line: Ocean Beach (names the mission Ocean Beach, number 60; this row''s gate welcome-to-vice-city is number 34). The tag is chalk or paint on a sidewalk or road, outdoors, and no source describes a break-in. Lines say Vice Beach and never Ocean Beach. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/
+            title: "PowerPyx: all No Flusher Tag (Utility Markings) locations"
+            accessed: 2026-12-08
+          - url: https://www.theclick.gg/gta-6-no-flusher-tag-locations/
+            title: "The Click: GTA 6 No Flusher tag locations"
+            accessed: 2026-12-08
+          - url: https://holdtoreset.com/gta-6-no-flusher-tags-all-15-locations/
+            title: "HoldToReset: GTA 6 No Flusher tags, all 15 locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+      - id: waink-no-flusher-tag-banana-hole
+        area: vice-beach
+        section: "No Flusher Tags"
+        location: "No Flusher tag (Banana Hole): placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: 'No Flusher tag (Banana Hole): no in-game name (the game counts tags only; PowerPyx: the progress menu does not track individual locations, and The Click: it does not identify them). The row is named for the business or street the guides give for it, owner ruling 3 (2026-12-08): 4 independent guides name Banana Hole for this tag (VIFG, The Click, HoldToReset, Gfinity, finalboss, gtaboss; The Click and HoldToReset count as one lineage, Gfinity and finalboss as one). PowerPyx (tier A) backs the county only: its page puts all 15 No Flusher Tags (Utility Markings) in Vice-Dale County and lists them as tag 1 to 15 with images and no text, so no PowerPyx number can be matched to this tag; the row''s place in the section follows The Click''s list order. VI Field Guide (tier B): No Flusher tag: Banana Hole (No Flusher Tags #1; Ocean Beach, Vice Beach), direction text: "On Shore Dr, just east of The Banana Hole’s main bar." The Click (tier X, a PowerPyx-chain copy): "Banana Hole: check the pavement east of the main bar, where Shore Drive meets Huevo Street.". HoldToReset (unranked; its list is near-identical to The Click''s, so the two count as one lineage): "Head to the corner of Shore Drive and Huevo Street, outside The Banana Hole bar in eastern Ocean Beach. The tag sits on the sidewalk just east of the main bar.". gtaboss (tier C): "Sidewalk at Shore Dr and Huevo St outside The Banana Hole.". Gfinity (tier C): "Eastern Ocean Beach, scan the tag on the sidewalk on the corner of Shore Dr and Huevo St outside the Banana Hole bar.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): name column "The Banana Hole", area column "Ocean Beach", "Walk to the Shore Drive intersection outside the bar and look down just east of the entrance.". District per guide: VIFG: Ocean Beach (Vice Beach group); The Click: Ocean Beach (heading); HoldToReset: Ocean Beach, eastern; Gfinity: Eastern Ocean Beach; finalboss: Ocean Beach; gtaboss: none named. Street detail per guide: Shore Dr (VIFG, The Click, HoldToReset, Gfinity, finalboss, gtaboss); Huevo St (The Click, HoldToReset, Gfinity, gtaboss). Position detail agreed too: just east of the main bar (VIFG ''just east of The Banana Hole''s main bar''; The Click ''east of the main bar''; HoldToReset ''just east of the main bar''; finalboss ''just east of the entrance''). The Buckingham: VI Field Guide lists a second tag on the ground on Shore Dr across the road from The Buckingham; The Click says to check the pavement opposite The Buckingham on Shore Drive too and that its relationship to the Hathaway Apartments marker is unclear, so it does not count it as an extra tag; HoldToReset, Gfinity, finalboss and gtaboss do not mention it. No row is added for it. Basis best-guess (owner ruling 3, 2026-12-08): PowerPyx (tier A) backs only the county, so the business, street and district rest on the independent guides above. Conflict (business label): VIFG: The Banana Hole; The Click: Banana Hole; HoldToReset: The Banana Hole bar; Gfinity: the Banana Hole bar; finalboss: The Banana Hole; gtaboss: The Banana Hole. The row follows: Banana Hole. Area: Ocean Beach has no area of its own, so the row takes vice-beach; precedent: cards-flamingos-11, cards-manatees-24 and cards-futbol-01 (Ocean Beach, vice-beach) and the Ahol street art rows in Vice Beach. Gate: welcome-to-vice-city. Vice-Dale County default (Welcome to Vice City, which opens Vice City; the card sets'' and Ahol street art rows for Vice City, Vice Beach and Vice-Dale County take it); no POI or mission shares the name (checked: pois.yaml, missions.yaml, items, areas). The business and street names in the guides'' text are in no data file. Ocean Beach is a main mission title (ocean-beach, number 60) gated later than this row''s gate (34), so no line names it; it appears here only as a source''s word. Later-gated names in the sources for this row, never named in its line: Ocean Beach (names the mission Ocean Beach, number 60; this row''s gate welcome-to-vice-city is number 34). The tag is chalk or paint on a sidewalk or road, outdoors, and no source describes a break-in. Lines say Vice Beach and never Ocean Beach. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/
+            title: "PowerPyx: all No Flusher Tag (Utility Markings) locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/waink-locations/
+            title: "VI Field Guide: WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://www.theclick.gg/gta-6-no-flusher-tag-locations/
+            title: "The Click: GTA 6 No Flusher tag locations"
+            accessed: 2026-12-08
+          - url: https://holdtoreset.com/gta-6-no-flusher-tags-all-15-locations/
+            title: "HoldToReset: GTA 6 No Flusher tags, all 15 locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/guides/gta-6-no-flusher-tags
+            title: "gtaboss: GTA 6 No Flusher tags"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+      - id: waink-no-flusher-tag-fuji-kitchen
+        area: vice-beach
+        section: "No Flusher Tags"
+        location: "No Flusher tag (Fuji Kitchen): placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: 'No Flusher tag (Fuji Kitchen): no in-game name (the game counts tags only; PowerPyx: the progress menu does not track individual locations, and The Click: it does not identify them). The row is named for the business or street the guides give for it, owner ruling 3 (2026-12-08): 3 independent guides name Fuji Kitchen for this tag (The Click, HoldToReset, Gfinity, finalboss, gtaboss; The Click and HoldToReset count as one lineage, Gfinity and finalboss as one). PowerPyx (tier A) backs the county only: its page puts all 15 No Flusher Tags (Utility Markings) in Vice-Dale County and lists them as tag 1 to 15 with images and no text, so no PowerPyx number can be matched to this tag; the row''s place in the section follows The Click''s list order. The VI Field Guide does not list this tag (it lists two tags only, the Banana Hole one and one at The Buckingham). The Click (tier X, a PowerPyx-chain copy): "Fuji Kitchen: look outside the restaurant at Atlantic Avenue and D Street.". HoldToReset (unranked; its list is near-identical to The Click''s, so the two count as one lineage): "Go to the corner of D Street and Atlantic Avenue, outside the Fuji Kitchen restaurant in northern Ocean Beach. The tag is on the sidewalk by the restaurant.". gtaboss (tier C): "Sidewalk at D St and Atlantic Ave outside Fuji Kitchen, northeast of the park.". Gfinity (tier C): "Northern Ocean Beach, scan the tag on the sidewalk on the corner of D St and Atlantic Ave outside the Fuji Kitchen restaurant.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): name column "Fuji Kitchen", area column "Ocean Beach", "Scan the sidewalk outside the restaurant at Atlantic Avenue and D Street.". District per guide: The Click: Ocean Beach (heading); HoldToReset: Ocean Beach, northern; Gfinity: Northern Ocean Beach; finalboss: Ocean Beach; gtaboss: none named (northeast of the park). Street detail per guide: D St and Atlantic Ave, the corner (The Click, HoldToReset, Gfinity, finalboss, gtaboss). Basis best-guess (owner ruling 3, 2026-12-08): PowerPyx (tier A) backs only the county, so the business, street and district rest on the independent guides above. Area: Ocean Beach has no area of its own, so the row takes vice-beach; precedent: cards-flamingos-11, cards-manatees-24 and cards-futbol-01 (Ocean Beach, vice-beach) and the Ahol street art rows in Vice Beach. Gate: welcome-to-vice-city. Vice-Dale County default (Welcome to Vice City, which opens Vice City; the card sets'' and Ahol street art rows for Vice City, Vice Beach and Vice-Dale County take it); no POI or mission shares the name (checked: pois.yaml, missions.yaml, items, areas). The business and street names in the guides'' text are in no data file. Ocean Beach is a main mission title (ocean-beach, number 60) gated later than this row''s gate (34), so no line names it; it appears here only as a source''s word. Later-gated names in the sources for this row, never named in its line: Ocean Beach (names the mission Ocean Beach, number 60; this row''s gate welcome-to-vice-city is number 34). The tag is chalk or paint on a sidewalk or road, outdoors, and no source describes a break-in. Lines say Vice Beach and never Ocean Beach. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/
+            title: "PowerPyx: all No Flusher Tag (Utility Markings) locations"
+            accessed: 2026-12-08
+          - url: https://www.theclick.gg/gta-6-no-flusher-tag-locations/
+            title: "The Click: GTA 6 No Flusher tag locations"
+            accessed: 2026-12-08
+          - url: https://holdtoreset.com/gta-6-no-flusher-tags-all-15-locations/
+            title: "HoldToReset: GTA 6 No Flusher tags, all 15 locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/guides/gta-6-no-flusher-tags
+            title: "gtaboss: GTA 6 No Flusher tags"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+      - id: waink-no-flusher-tag-positano-towers
+        area: vice-beach
+        section: "No Flusher Tags"
+        location: "No Flusher tag (Positano Towers): placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: 'No Flusher tag (Positano Towers): no in-game name (the game counts tags only; PowerPyx: the progress menu does not track individual locations, and The Click: it does not identify them). The row is named for the business or street the guides give for it, owner ruling 3 (2026-12-08): 3 independent guides name Positano Towers for this tag (The Click, HoldToReset, Gfinity, finalboss, gtaboss; The Click and HoldToReset count as one lineage, Gfinity and finalboss as one). PowerPyx (tier A) backs the county only: its page puts all 15 No Flusher Tags (Utility Markings) in Vice-Dale County and lists them as tag 1 to 15 with images and no text, so no PowerPyx number can be matched to this tag; the row''s place in the section follows The Click''s list order. The VI Field Guide does not list this tag (it lists two tags only, the Banana Hole one and one at The Buckingham). The Click (tier X, a PowerPyx-chain copy): "Positano Towers: pavement on Shore Drive beside the towers in southern Ocean Beach.". HoldToReset (unranked; its list is near-identical to The Click''s, so the two count as one lineage): "Look on the Shore Drive sidewalk outside the Positano Towers in southern Ocean Beach. The tag sits on the pavement in front of the building. The light blue chalk stands out on the dark pavement at night.". gtaboss (tier C): "Shore Dr sidewalk outside Positano Towers, at the south tip of Ocean Beach.". Gfinity (tier C): "Southern Ocean Beach, scan the tag on the sidewalk along Shore Dr outside the Positano Towers.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): name column "Positano Towers", area column "Ocean Beach", "Walk along Shore Drive and look by the planters and scooters outside the towers.". District per guide: The Click: Ocean Beach, southern; HoldToReset: Ocean Beach, southern; Gfinity: Southern Ocean Beach; finalboss: Ocean Beach; gtaboss: the south tip of Ocean Beach. Street detail per guide: Shore Dr (The Click, HoldToReset, Gfinity, finalboss, gtaboss). Basis best-guess (owner ruling 3, 2026-12-08): PowerPyx (tier A) backs only the county, so the business, street and district rest on the independent guides above. Area: Ocean Beach has no area of its own, so the row takes vice-beach; precedent: cards-flamingos-11, cards-manatees-24 and cards-futbol-01 (Ocean Beach, vice-beach) and the Ahol street art rows in Vice Beach. Gate: welcome-to-vice-city. Vice-Dale County default (Welcome to Vice City, which opens Vice City; the card sets'' and Ahol street art rows for Vice City, Vice Beach and Vice-Dale County take it); no POI or mission shares the name (checked: pois.yaml, missions.yaml, items, areas). The business and street names in the guides'' text are in no data file. Ocean Beach is a main mission title (ocean-beach, number 60) gated later than this row''s gate (34), so no line names it; it appears here only as a source''s word. Later-gated names in the sources for this row, never named in its line: Ocean Beach (names the mission Ocean Beach, number 60; this row''s gate welcome-to-vice-city is number 34). The tag is chalk or paint on a sidewalk or road, outdoors, and no source describes a break-in. Lines say Vice Beach and never Ocean Beach. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/
+            title: "PowerPyx: all No Flusher Tag (Utility Markings) locations"
+            accessed: 2026-12-08
+          - url: https://www.theclick.gg/gta-6-no-flusher-tag-locations/
+            title: "The Click: GTA 6 No Flusher tag locations"
+            accessed: 2026-12-08
+          - url: https://holdtoreset.com/gta-6-no-flusher-tags-all-15-locations/
+            title: "HoldToReset: GTA 6 No Flusher tags, all 15 locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/guides/gta-6-no-flusher-tags
+            title: "gtaboss: GTA 6 No Flusher tags"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+      - id: waink-no-flusher-tag-luxx-artemis-heights
+        area: vice-beach
+        section: "No Flusher Tags"
+        location: "No Flusher tag (Luxx Artemis Heights): placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: 'No Flusher tag (Luxx Artemis Heights): no in-game name (the game counts tags only; PowerPyx: the progress menu does not track individual locations, and The Click: it does not identify them). The row is named for the business or street the guides give for it, owner ruling 3 (2026-12-08): 3 independent guides name Luxx Artemis Heights for this tag (The Click, HoldToReset, Gfinity, finalboss, gtaboss; The Click and HoldToReset count as one lineage, Gfinity and finalboss as one). PowerPyx (tier A) backs the county only: its page puts all 15 No Flusher Tags (Utility Markings) in Vice-Dale County and lists them as tag 1 to 15 with images and no text, so no PowerPyx number can be matched to this tag; the row''s place in the section follows The Click''s list order. The VI Field Guide does not list this tag (it lists two tags only, the Banana Hole one and one at The Buckingham). The Click (tier X, a PowerPyx-chain copy): "Luxx Artemis Heights: southwest Ocean Beach, at Admiral Causeway and Koko Boulevard.". HoldToReset (unranked; its list is near-identical to The Click''s, so the two count as one lineage): "Head to the corner of Koko Boulevard and Admiral Causeway, outside the Luxx Artemis Heights building in southwestern Ocean Beach. The tag is on the sidewalk there. It is painted around a manhole cover on the sidewalk.". gtaboss (tier C): "Sidewalk at Koko Blvd and Admiral Causeway outside Luxx Artemis Heights, by the marina.". Gfinity (tier C): "Southwestern Ocean Beach, scan the tag on the sidewalk on the corner of Koko Blvd and Admiral Cswy outside Luxx Artemis Heights Building.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): name column "Lux Artemis Heights", area column "Ocean Beach", "Scan the pink pavement where Cocoa Boulevard meets Admiral Causeway.". District per guide: The Click: Southwest Ocean Beach; HoldToReset: Southwestern Ocean Beach; Gfinity: Southwestern Ocean Beach; finalboss: Ocean Beach; gtaboss: none named (by the marina). Street detail per guide: Admiral Causeway (The Click, HoldToReset, Gfinity, finalboss, gtaboss); Koko Blvd, the corner (The Click, HoldToReset, Gfinity, gtaboss). Basis best-guess (owner ruling 3, 2026-12-08): PowerPyx (tier A) backs only the county, so the business, street and district rest on the independent guides above. Conflict (spelling): The Click: Luxx; Koko Boulevard; HoldToReset: Luxx; Koko Boulevard; Gfinity: Luxx; Koko Blvd; gtaboss: Luxx; Koko Blvd; finalboss: Lux; Cocoa Boulevard. The row follows: Luxx and Koko (four of five; finalboss''s Lux and Cocoa read as typos). Area: Ocean Beach has no area of its own, so the row takes vice-beach; precedent: cards-flamingos-11, cards-manatees-24 and cards-futbol-01 (Ocean Beach, vice-beach) and the Ahol street art rows in Vice Beach. Gate: welcome-to-vice-city. Vice-Dale County default (Welcome to Vice City, which opens Vice City; the card sets'' and Ahol street art rows for Vice City, Vice Beach and Vice-Dale County take it); no POI or mission shares the name (checked: pois.yaml, missions.yaml, items, areas). The business and street names in the guides'' text are in no data file. Ocean Beach is a main mission title (ocean-beach, number 60) gated later than this row''s gate (34), so no line names it; it appears here only as a source''s word. Later-gated names in the sources for this row, never named in its line: Ocean Beach (names the mission Ocean Beach, number 60; this row''s gate welcome-to-vice-city is number 34). The tag is chalk or paint on a sidewalk or road, outdoors, and no source describes a break-in. Lines say Vice Beach and never Ocean Beach. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/
+            title: "PowerPyx: all No Flusher Tag (Utility Markings) locations"
+            accessed: 2026-12-08
+          - url: https://www.theclick.gg/gta-6-no-flusher-tag-locations/
+            title: "The Click: GTA 6 No Flusher tag locations"
+            accessed: 2026-12-08
+          - url: https://holdtoreset.com/gta-6-no-flusher-tags-all-15-locations/
+            title: "HoldToReset: GTA 6 No Flusher tags, all 15 locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/guides/gta-6-no-flusher-tags
+            title: "gtaboss: GTA 6 No Flusher tags"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+      - id: waink-no-flusher-tag-hathaway-apartments
+        area: vice-beach
+        section: "No Flusher Tags"
+        location: "No Flusher tag (Hathaway Apartments): placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: 'No Flusher tag (Hathaway Apartments): no in-game name (the game counts tags only; PowerPyx: the progress menu does not track individual locations, and The Click: it does not identify them). The row is named for the business or street the guides give for it, owner ruling 3 (2026-12-08): 3 independent guides name Hathaway Apartments for this tag (The Click, HoldToReset, Gfinity, finalboss, gtaboss; The Click and HoldToReset count as one lineage, Gfinity and finalboss as one). PowerPyx (tier A) backs the county only: its page puts all 15 No Flusher Tags (Utility Markings) in Vice-Dale County and lists them as tag 1 to 15 with images and no text, so no PowerPyx number can be matched to this tag; the row''s place in the section follows The Click''s list order. The VI Field Guide does not list this tag (it lists two tags only, the Banana Hole one and one at The Buckingham). The Click (tier X, a PowerPyx-chain copy): "Hathaway Apartments: intersection of Shore Drive and Seaview Boulevard.". HoldToReset (unranked; its list is near-identical to The Click''s, so the two count as one lineage): "Go to the corner of Seaview Boulevard and Shore Drive, outside the Hathaway Apartments. The tag sits on the sidewalk by the building. The chalk is faint here, so check the ground by the parked bicycles near the entrance.". gtaboss (tier C): "Sidewalk at Seaview Blvd and Shore Dr outside Hathaway Apartments.". Gfinity (tier C): "Ocean Beach, scan the tag on the sidewalk on the corner of Seaview Blvd and Shore Dr outside the Hathaway Apartments.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): name column "Hathaway Apartments", area column "Ocean Beach", "Go to CVU Boulevard and Shore Drive. The marks are on the pink sidewalk by the bikes and scooters.". District per guide: The Click: Ocean Beach (heading); HoldToReset: Ocean Beach (no part given); Gfinity: Ocean Beach (no part given); finalboss: Ocean Beach; gtaboss: none named. Street detail per guide: Shore Dr, the corner (The Click, HoldToReset, Gfinity, finalboss, gtaboss); Seaview Blvd, the corner (The Click, HoldToReset, Gfinity, gtaboss). The Buckingham: VI Field Guide lists a second tag on the ground on Shore Dr across the road from The Buckingham; The Click says to check the pavement opposite The Buckingham on Shore Drive too and that its relationship to the Hathaway Apartments marker is unclear, so it does not count it as an extra tag; HoldToReset, Gfinity, finalboss and gtaboss do not mention it. No row is added for it. Basis best-guess (owner ruling 3, 2026-12-08): PowerPyx (tier A) backs only the county, so the business, street and district rest on the independent guides above. Conflict (cross street): The Click: Seaview Boulevard; HoldToReset: Seaview Boulevard; Gfinity: Seaview Blvd; gtaboss: Seaview Blvd; finalboss: CVU Boulevard. The row follows: Seaview Blvd (four of five; finalboss''s CVU reads as a typo). Area: Ocean Beach has no area of its own, so the row takes vice-beach; precedent: cards-flamingos-11, cards-manatees-24 and cards-futbol-01 (Ocean Beach, vice-beach) and the Ahol street art rows in Vice Beach. Gate: welcome-to-vice-city. Vice-Dale County default (Welcome to Vice City, which opens Vice City; the card sets'' and Ahol street art rows for Vice City, Vice Beach and Vice-Dale County take it); no POI or mission shares the name (checked: pois.yaml, missions.yaml, items, areas). The business and street names in the guides'' text are in no data file. Ocean Beach is a main mission title (ocean-beach, number 60) gated later than this row''s gate (34), so no line names it; it appears here only as a source''s word. Later-gated names in the sources for this row, never named in its line: Ocean Beach (names the mission Ocean Beach, number 60; this row''s gate welcome-to-vice-city is number 34). The tag is chalk or paint on a sidewalk or road, outdoors, and no source describes a break-in. Lines say Vice Beach and never Ocean Beach. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/
+            title: "PowerPyx: all No Flusher Tag (Utility Markings) locations"
+            accessed: 2026-12-08
+          - url: https://www.theclick.gg/gta-6-no-flusher-tag-locations/
+            title: "The Click: GTA 6 No Flusher tag locations"
+            accessed: 2026-12-08
+          - url: https://holdtoreset.com/gta-6-no-flusher-tags-all-15-locations/
+            title: "HoldToReset: GTA 6 No Flusher tags, all 15 locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/guides/gta-6-no-flusher-tags
+            title: "gtaboss: GTA 6 No Flusher tags"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+      - id: waink-no-flusher-tag-jollies
+        area: vice-beach
+        section: "No Flusher Tags"
+        location: "No Flusher tag (Jollies): placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: 'No Flusher tag (Jollies): no in-game name (the game counts tags only; PowerPyx: the progress menu does not track individual locations, and The Click: it does not identify them). The row is named for the business or street the guides give for it, owner ruling 3 (2026-12-08): 3 independent guides name Jollies for this tag (The Click, HoldToReset, Gfinity, finalboss, gtaboss; The Click and HoldToReset count as one lineage, Gfinity and finalboss as one). PowerPyx (tier A) backs the county only: its page puts all 15 No Flusher Tags (Utility Markings) in Vice-Dale County and lists them as tag 1 to 15 with images and no text, so no PowerPyx number can be matched to this tag; the row''s place in the section follows The Click''s list order. The VI Field Guide does not list this tag (it lists two tags only, the Banana Hole one and one at The Buckingham). The Click (tier X, a PowerPyx-chain copy): "Jollies: on Grape Street beside the business.". HoldToReset (unranked; its list is near-identical to The Click''s, so the two count as one lineage): "Walk along the Grape Street sidewalk outside the Jollies in Ocean Beach. The tag is painted on the ground there. Look for it by the bicycle locked to the pole at the corner.". gtaboss (tier C): "Grape St sidewalk outside Jollies.". Gfinity (tier C): "Ocean Beach, scan the tag on the sidewalk on the side of Grape St outside the Jollies.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): name column "Jolli’s", area column "Ocean Beach", "Walk up Grape Street and check the sidewalk in front of the shop.". District per guide: The Click: Ocean Beach (heading); HoldToReset: Ocean Beach (no part given); Gfinity: Ocean Beach (no part given); finalboss: Ocean Beach; gtaboss: none named. Street detail per guide: Grape St (The Click, HoldToReset, Gfinity, finalboss, gtaboss). Basis best-guess (owner ruling 3, 2026-12-08): PowerPyx (tier A) backs only the county, so the business, street and district rest on the independent guides above. Conflict (business spelling): The Click: Jollies; HoldToReset: the Jollies; Gfinity: the Jollies; gtaboss: Jollies; finalboss: Jolli’s. The row follows: Jollies (four of five). Area: Ocean Beach has no area of its own, so the row takes vice-beach; precedent: cards-flamingos-11, cards-manatees-24 and cards-futbol-01 (Ocean Beach, vice-beach) and the Ahol street art rows in Vice Beach. Gate: welcome-to-vice-city. Vice-Dale County default (Welcome to Vice City, which opens Vice City; the card sets'' and Ahol street art rows for Vice City, Vice Beach and Vice-Dale County take it); no POI or mission shares the name (checked: pois.yaml, missions.yaml, items, areas). The business and street names in the guides'' text are in no data file. Ocean Beach is a main mission title (ocean-beach, number 60) gated later than this row''s gate (34), so no line names it; it appears here only as a source''s word. Later-gated names in the sources for this row, never named in its line: Ocean Beach (names the mission Ocean Beach, number 60; this row''s gate welcome-to-vice-city is number 34). The tag is chalk or paint on a sidewalk or road, outdoors, and no source describes a break-in. Lines say Vice Beach and never Ocean Beach. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/
+            title: "PowerPyx: all No Flusher Tag (Utility Markings) locations"
+            accessed: 2026-12-08
+          - url: https://www.theclick.gg/gta-6-no-flusher-tag-locations/
+            title: "The Click: GTA 6 No Flusher tag locations"
+            accessed: 2026-12-08
+          - url: https://holdtoreset.com/gta-6-no-flusher-tags-all-15-locations/
+            title: "HoldToReset: GTA 6 No Flusher tags, all 15 locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/guides/gta-6-no-flusher-tags
+            title: "gtaboss: GTA 6 No Flusher tags"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+      - id: waink-no-flusher-tag-tootsie-katz
+        area: vice-beach
+        section: "No Flusher Tags"
+        location: "No Flusher tag (Tootsie Katz): placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: 'No Flusher tag (Tootsie Katz): no in-game name (the game counts tags only; PowerPyx: the progress menu does not track individual locations, and The Click: it does not identify them). The row is named for the business or street the guides give for it, owner ruling 3 (2026-12-08): 3 independent guides name Tootsie Katz for this tag (The Click, HoldToReset, Gfinity, finalboss, gtaboss; The Click and HoldToReset count as one lineage, Gfinity and finalboss as one). PowerPyx (tier A) backs the county only: its page puts all 15 No Flusher Tags (Utility Markings) in Vice-Dale County and lists them as tag 1 to 15 with images and no text, so no PowerPyx number can be matched to this tag; the row''s place in the section follows The Click''s list order. The VI Field Guide does not list this tag (it lists two tags only, the Banana Hole one and one at The Buckingham). The Click (tier X, a PowerPyx-chain copy): "Tootsie Katz Shrimp House: northern Ocean Beach on Cabega Street.". HoldToReset (unranked; its list is near-identical to The Click''s, so the two count as one lineage): "Head to the Cabega Street sidewalk outside the Tootsie Katz Shrimp House in northern Ocean Beach. Look for the chalk marking on the pavement. It is painted on a square utility cover by the outdoor cafe tables.". gtaboss (tier C): "Cabega St sidewalk outside Tootsie Katz, north of the park.". Gfinity (tier C): "Northern Ocean Beach, scan the tag on the sidewalk on the side of Cabega St outside the Tootsie Katz Shrimp House.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): name column "Tootsie Cat Shrimp House", area column "Ocean Beach", "Look for the lines on the sidewalk outside the restaurant on Cabega Street.". District per guide: The Click: Ocean Beach, northern; HoldToReset: Ocean Beach, northern; Gfinity: Northern Ocean Beach; finalboss: Ocean Beach; gtaboss: none named (north of the park). Street detail per guide: Cabega St (The Click, HoldToReset, Gfinity, finalboss, gtaboss). Basis best-guess (owner ruling 3, 2026-12-08): PowerPyx (tier A) backs only the county, so the business, street and district rest on the independent guides above. Conflict (business spelling): The Click: Tootsie Katz Shrimp House; HoldToReset: Tootsie Katz Shrimp House; Gfinity: Tootsie Katz Shrimp House; gtaboss: Tootsie Katz; finalboss: Tootsie Cat Shrimp House. The row follows: Tootsie Katz (four of five; finalboss''s Cat reads as a typo). Area: Ocean Beach has no area of its own, so the row takes vice-beach; precedent: cards-flamingos-11, cards-manatees-24 and cards-futbol-01 (Ocean Beach, vice-beach) and the Ahol street art rows in Vice Beach. Gate: welcome-to-vice-city. Vice-Dale County default (Welcome to Vice City, which opens Vice City; the card sets'' and Ahol street art rows for Vice City, Vice Beach and Vice-Dale County take it); no POI or mission shares the name (checked: pois.yaml, missions.yaml, items, areas). The business and street names in the guides'' text are in no data file. Ocean Beach is a main mission title (ocean-beach, number 60) gated later than this row''s gate (34), so no line names it; it appears here only as a source''s word. Later-gated names in the sources for this row, never named in its line: Ocean Beach (names the mission Ocean Beach, number 60; this row''s gate welcome-to-vice-city is number 34). The tag is chalk or paint on a sidewalk or road, outdoors, and no source describes a break-in. Lines say Vice Beach and never Ocean Beach. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/
+            title: "PowerPyx: all No Flusher Tag (Utility Markings) locations"
+            accessed: 2026-12-08
+          - url: https://www.theclick.gg/gta-6-no-flusher-tag-locations/
+            title: "The Click: GTA 6 No Flusher tag locations"
+            accessed: 2026-12-08
+          - url: https://holdtoreset.com/gta-6-no-flusher-tags-all-15-locations/
+            title: "HoldToReset: GTA 6 No Flusher tags, all 15 locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/guides/gta-6-no-flusher-tags
+            title: "gtaboss: GTA 6 No Flusher tags"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+      - id: waink-no-flusher-tag-bean-machine
+        area: vice-beach
+        section: "No Flusher Tags"
+        location: "No Flusher tag (Bean Machine): placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: 'No Flusher tag (Bean Machine): no in-game name (the game counts tags only; PowerPyx: the progress menu does not track individual locations, and The Click: it does not identify them). The row is named for the business or street the guides give for it, owner ruling 3 (2026-12-08): 3 independent guides name Bean Machine for this tag (The Click, HoldToReset, Gfinity, finalboss, gtaboss; The Click and HoldToReset count as one lineage, Gfinity and finalboss as one). PowerPyx (tier A) backs the county only: its page puts all 15 No Flusher Tags (Utility Markings) in Vice-Dale County and lists them as tag 1 to 15 with images and no text, so no PowerPyx number can be matched to this tag; the row''s place in the section follows The Click''s list order. The VI Field Guide does not list this tag (it lists two tags only, the Banana Hole one and one at The Buckingham). The Click (tier X, a PowerPyx-chain copy): "Bean Machine Coffee: pavement beside the café on Huevo Street.". HoldToReset (unranked; its list is near-identical to The Click''s, so the two count as one lineage): "Head to the Huevo Street sidewalk outside the Bean Machine Coffee building in Ocean Beach. The tag is on the ground by the shop. It is painted on a round manhole cover set into a circular concrete pad.". gtaboss (tier C): "Huevo St sidewalk outside Bean Machine.". Gfinity (tier C): "Ocean Beach, scan the tag on the sidewalk on the side of Huevo St outside the Bean Machine Coffee building.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): name column "Bean Machine", area column "Ocean Beach", "Check the pavement outside the coffee shop on Vavo Street.". District per guide: The Click: Ocean Beach (heading); HoldToReset: Ocean Beach (no part given); Gfinity: Ocean Beach (no part given); finalboss: Ocean Beach; gtaboss: none named. Street detail per guide: Huevo St (The Click, HoldToReset, Gfinity, gtaboss); Vavo Street, finalboss''s spelling of it (finalboss). Basis best-guess (owner ruling 3, 2026-12-08): PowerPyx (tier A) backs only the county, so the business, street and district rest on the independent guides above. Conflict (street spelling): The Click: Huevo Street; HoldToReset: Huevo Street; Gfinity: Huevo St; gtaboss: Huevo St; finalboss: Vavo Street. The row follows: Huevo St (four of five; finalboss''s Vavo reads as a typo). Area: Ocean Beach has no area of its own, so the row takes vice-beach; precedent: cards-flamingos-11, cards-manatees-24 and cards-futbol-01 (Ocean Beach, vice-beach) and the Ahol street art rows in Vice Beach. Gate: welcome-to-vice-city. Vice-Dale County default (Welcome to Vice City, which opens Vice City; the card sets'' and Ahol street art rows for Vice City, Vice Beach and Vice-Dale County take it); no POI or mission shares the name (checked: pois.yaml, missions.yaml, items, areas). The business and street names in the guides'' text are in no data file. Ocean Beach is a main mission title (ocean-beach, number 60) gated later than this row''s gate (34), so no line names it; it appears here only as a source''s word. Later-gated names in the sources for this row, never named in its line: Ocean Beach (names the mission Ocean Beach, number 60; this row''s gate welcome-to-vice-city is number 34). The tag is chalk or paint on a sidewalk or road, outdoors, and no source describes a break-in. Lines say Vice Beach and never Ocean Beach. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/
+            title: "PowerPyx: all No Flusher Tag (Utility Markings) locations"
+            accessed: 2026-12-08
+          - url: https://www.theclick.gg/gta-6-no-flusher-tag-locations/
+            title: "The Click: GTA 6 No Flusher tag locations"
+            accessed: 2026-12-08
+          - url: https://holdtoreset.com/gta-6-no-flusher-tags-all-15-locations/
+            title: "HoldToReset: GTA 6 No Flusher tags, all 15 locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/guides/gta-6-no-flusher-tags
+            title: "gtaboss: GTA 6 No Flusher tags"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+      - id: waink-no-flusher-tag-high-tide-hotel
+        area: vice-beach
+        section: "No Flusher Tags"
+        location: "No Flusher tag (High Tide Hotel): placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: 'No Flusher tag (High Tide Hotel): no in-game name (the game counts tags only; PowerPyx: the progress menu does not track individual locations, and The Click: it does not identify them). The row is named for the business or street the guides give for it, owner ruling 3 (2026-12-08): 2 independent guides name High Tide Hotel for this tag (The Click, HoldToReset, Gfinity, finalboss; The Click and HoldToReset count as one lineage, Gfinity and finalboss as one). PowerPyx (tier A) backs the county only: its page puts all 15 No Flusher Tags (Utility Markings) in Vice-Dale County and lists them as tag 1 to 15 with images and no text, so no PowerPyx number can be matched to this tag; the row''s place in the section follows The Click''s list order. The VI Field Guide does not list this tag (it lists two tags only, the Banana Hole one and one at The Buckingham). The Click (tier X, a PowerPyx-chain copy): "High Tide Hotel: side street off Shorebeach Road in eastern Washington Beach.". HoldToReset (unranked; its list is near-identical to The Click''s, so the two count as one lineage): "You will find this tag on a sidewalk off Shorebeach Road, outside the High Tide Hotel in eastern Washington Beach. Look for the chalk marking on the ground near the hotel.". gtaboss (tier C) has no entry for this tag (its route lists 10 of the 15). Gfinity (tier C): "Eastern Washington Beach, scan the tag on the sidewalk on a side road off of Shorebeach Rd outside the High Tide Hotel.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): name column "High Tide Hotel", area column "Washington Beach", "Turn off Shore Beach Road and check the sidewalk outside the hotel.". District per guide: The Click: Washington Beach, eastern; HoldToReset: Washington Beach, eastern; Gfinity: Eastern Washington Beach; finalboss: Washington Beach; gtaboss: no entry for this tag. Street detail per guide: Shorebeach Rd, a side street off it (The Click, HoldToReset, Gfinity, finalboss). Basis best-guess (owner ruling 3, 2026-12-08): PowerPyx (tier A) backs only the county, so the business, street and district rest on the independent guides above. Conflict (road spelling): The Click: Shorebeach Road; HoldToReset: Shorebeach Road; Gfinity: Shorebeach Rd; finalboss: Shore Beach Road. The row follows: Shorebeach Rd (three of four). Area: Washington Beach has no area of its own, so the row takes vice-beach; precedent: cards-narcos-01, cards-narcos-15 and cards-narcos-18 (Washington Beach, vice-beach). Gate: welcome-to-vice-city. Vice-Dale County default (Welcome to Vice City, which opens Vice City; the card sets'' and Ahol street art rows for Vice City, Vice Beach and Vice-Dale County take it); no POI or mission shares the name (checked: pois.yaml, missions.yaml, items, areas). The business and street names in the guides'' text are in no data file. No POI or mission named in the sources for this row is gated later than it. The tag is chalk or paint on a sidewalk or road, outdoors, and no source describes a break-in. Lines say Vice Beach and never Ocean Beach. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/
+            title: "PowerPyx: all No Flusher Tag (Utility Markings) locations"
+            accessed: 2026-12-08
+          - url: https://www.theclick.gg/gta-6-no-flusher-tag-locations/
+            title: "The Click: GTA 6 No Flusher tag locations"
+            accessed: 2026-12-08
+          - url: https://holdtoreset.com/gta-6-no-flusher-tags-all-15-locations/
+            title: "HoldToReset: GTA 6 No Flusher tags, all 15 locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+      - id: waink-no-flusher-tag-mariposa-ave-apartments
+        area: vice-beach
+        section: "No Flusher Tags"
+        location: "No Flusher tag (Mariposa Ave apartments): placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: 'No Flusher tag (Mariposa Ave apartments): no in-game name (the game counts tags only; PowerPyx: the progress menu does not track individual locations, and The Click: it does not identify them). The row is named for the business or street the guides give for it, owner ruling 3 (2026-12-08): 2 independent guides name Mariposa Ave apartments for this tag (The Click, HoldToReset, Gfinity, finalboss; The Click and HoldToReset count as one lineage, Gfinity and finalboss as one). PowerPyx (tier A) backs the county only: its page puts all 15 No Flusher Tags (Utility Markings) in Vice-Dale County and lists them as tag 1 to 15 with images and no text, so no PowerPyx number can be matched to this tag; the row''s place in the section follows The Click''s list order. The VI Field Guide does not list this tag (it lists two tags only, the Banana Hole one and one at The Buckingham). The Click (tier X, a PowerPyx-chain copy): "Mariposa Avenue: outside the tan-and-teal apartments in the north.". HoldToReset (unranked; its list is near-identical to The Click''s, so the two count as one lineage): "Walk the Mariposa Avenue sidewalk outside the tan and teal apartment complex in northern Washington Beach. The tag is painted on the ground there.". gtaboss (tier C) has no entry for this tag (its route lists 10 of the 15). Gfinity (tier C): "Northern Washington Beach, scan the tag on the sidewalk on Mariposa Ave outside the tan and teal apartment complex.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): name column "Tan & Teal Apartments", area column "Washington Beach", "On Mariposa Avenue, check the sidewalk in front of the apartments.". District per guide: The Click: Washington Beach (heading), the north; HoldToReset: Washington Beach, northern; Gfinity: Northern Washington Beach; finalboss: Washington Beach; gtaboss: no entry for this tag. Street detail per guide: Mariposa Ave (The Click, HoldToReset, Gfinity, finalboss). Basis best-guess (owner ruling 3, 2026-12-08): PowerPyx (tier A) backs only the county, so the business, street and district rest on the independent guides above. Conflict (how the building is named): The Click: Mariposa Avenue, the tan-and-teal apartments; HoldToReset: Mariposa Avenue, the tan and teal apartment complex; Gfinity: Mariposa Ave, the tan and teal apartment complex; finalboss: Tan & Teal Apartments, on Mariposa Avenue. The row follows: the Mariposa Ave apartments (no guide gives the building a business name; all four agree on the street and the tan and teal colours). Area: Washington Beach has no area of its own, so the row takes vice-beach; precedent: cards-narcos-01, cards-narcos-15 and cards-narcos-18 (Washington Beach, vice-beach). Gate: welcome-to-vice-city. Vice-Dale County default (Welcome to Vice City, which opens Vice City; the card sets'' and Ahol street art rows for Vice City, Vice Beach and Vice-Dale County take it); no POI or mission shares the name (checked: pois.yaml, missions.yaml, items, areas). The business and street names in the guides'' text are in no data file. No POI or mission named in the sources for this row is gated later than it. The tag is chalk or paint on a sidewalk or road, outdoors, and no source describes a break-in. Lines say Vice Beach and never Ocean Beach. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/
+            title: "PowerPyx: all No Flusher Tag (Utility Markings) locations"
+            accessed: 2026-12-08
+          - url: https://www.theclick.gg/gta-6-no-flusher-tag-locations/
+            title: "The Click: GTA 6 No Flusher tag locations"
+            accessed: 2026-12-08
+          - url: https://holdtoreset.com/gta-6-no-flusher-tags-all-15-locations/
+            title: "HoldToReset: GTA 6 No Flusher tags, all 15 locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+      - id: waink-no-flusher-tag-sea-scoop-cafe
+        area: vice-beach
+        section: "No Flusher Tags"
+        location: "No Flusher tag (Sea Scoop Cafe): placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: 'No Flusher tag (Sea Scoop Cafe): no in-game name (the game counts tags only; PowerPyx: the progress menu does not track individual locations, and The Click: it does not identify them). The row is named for the business or street the guides give for it, owner ruling 3 (2026-12-08): 3 independent guides name Sea Scoop Cafe for this tag (The Click, HoldToReset, Gfinity, finalboss, gtaboss; The Click and HoldToReset count as one lineage, Gfinity and finalboss as one). PowerPyx (tier A) backs the county only: its page puts all 15 No Flusher Tags (Utility Markings) in Vice-Dale County and lists them as tag 1 to 15 with images and no text, so no PowerPyx number can be matched to this tag; the row''s place in the section follows The Click''s list order. The VI Field Guide does not list this tag (it lists two tags only, the Banana Hole one and one at The Buckingham). The Click (tier X, a PowerPyx-chain copy): "Sea Scoop Cafe: Barlow Street, close to the southeastern coastline.". HoldToReset (unranked; its list is near-identical to The Click''s, so the two count as one lineage): "Go to the Barlow Street sidewalk near the coast, outside the Sea Scoop Cafe in southeastern Washington Beach. The tag sits on the ground by the cafe. It is painted on a square pavement slab by the cafe entrance, next to a manhole cover.". gtaboss (tier C): "Barlow St sidewalk outside Sea Scoop Cafe, where Ocean Beach meets Washington Beach.". Gfinity (tier C): "Southeastern Washington Beach, scan the tag on the sidewalk on the side of Barlow St near the coast outside the Sea Scoop Cafe.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): name column "Sea Scoop Cafe", area column "Washington Beach", "Go down Barlo Street toward the coast. Scan the pavement in front of the cafe.". District per guide: The Click: Washington Beach (heading), the southeast coast; HoldToReset: Washington Beach, southeastern; Gfinity: Southeastern Washington Beach; finalboss: Washington Beach; gtaboss: where Ocean Beach meets Washington Beach. Street detail per guide: Barlow St (The Click, HoldToReset, Gfinity, gtaboss); Barlo Street, finalboss''s spelling of it (finalboss). Basis best-guess (owner ruling 3, 2026-12-08): PowerPyx (tier A) backs only the county, so the business, street and district rest on the independent guides above. Conflict (district): The Click: Washington Beach; HoldToReset: Washington Beach; Gfinity: Washington Beach; finalboss: Washington Beach; gtaboss: where Ocean Beach meets Washington Beach. The row follows: Washington Beach (four of five). Conflict (street spelling): The Click: Barlow Street; HoldToReset: Barlow Street; Gfinity: Barlow St; gtaboss: Barlow St; finalboss: Barlo Street. The row follows: Barlow St (four of five). Area: Washington Beach has no area of its own, so the row takes vice-beach; precedent: cards-narcos-01, cards-narcos-15 and cards-narcos-18 (Washington Beach, vice-beach). Gate: welcome-to-vice-city. Vice-Dale County default (Welcome to Vice City, which opens Vice City; the card sets'' and Ahol street art rows for Vice City, Vice Beach and Vice-Dale County take it); no POI or mission shares the name (checked: pois.yaml, missions.yaml, items, areas). The business and street names in the guides'' text are in no data file. gtaboss''s where Ocean Beach meets Washington Beach also names Ocean Beach, a source''s word only. Later-gated names in the sources for this row, never named in its line: Ocean Beach (names the mission Ocean Beach, number 60; this row''s gate welcome-to-vice-city is number 34). The tag is chalk or paint on a sidewalk or road, outdoors, and no source describes a break-in. Lines say Vice Beach and never Ocean Beach. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/
+            title: "PowerPyx: all No Flusher Tag (Utility Markings) locations"
+            accessed: 2026-12-08
+          - url: https://www.theclick.gg/gta-6-no-flusher-tag-locations/
+            title: "The Click: GTA 6 No Flusher tag locations"
+            accessed: 2026-12-08
+          - url: https://holdtoreset.com/gta-6-no-flusher-tags-all-15-locations/
+            title: "HoldToReset: GTA 6 No Flusher tags, all 15 locations"
+            accessed: 2026-12-08
+          - url: https://www.gtaboss.gg/gta-6/guides/gta-6-no-flusher-tags
+            title: "gtaboss: GTA 6 No Flusher tags"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+      - id: waink-no-flusher-tag-wash-haus
+        area: vice-beach
+        section: "No Flusher Tags"
+        location: "No Flusher tag (Wash Haus): placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: 'No Flusher tag (Wash Haus): no in-game name (the game counts tags only; PowerPyx: the progress menu does not track individual locations, and The Click: it does not identify them). The row is named for the business or street the guides give for it, owner ruling 3 (2026-12-08): 2 independent guides name Wash Haus for this tag (The Click, HoldToReset, Gfinity, finalboss; The Click and HoldToReset count as one lineage, Gfinity and finalboss as one). PowerPyx (tier A) backs the county only: its page puts all 15 No Flusher Tags (Utility Markings) in Vice-Dale County and lists them as tag 1 to 15 with images and no text, so no PowerPyx number can be matched to this tag; the row''s place in the section follows The Click''s list order. The VI Field Guide does not list this tag (it lists two tags only, the Banana Hole one and one at The Buckingham). The Click (tier X, a PowerPyx-chain copy): "Wash Haus: pavement near Northside Avenue.". HoldToReset (unranked; its list is near-identical to The Click''s, so the two count as one lineage): "Walk to the sidewalk near Northside Avenue, in front of the Wash Haus in Washington Beach. The tag is painted on a round manhole cover on the brick paving in front of the building. The same building holds the FIB SM-69 sniper rifle on its roof at night.". gtaboss (tier C) has no entry for this tag (its route lists 10 of the 15). Gfinity (tier C): "Washington Beach, scan the tag on the sidewalk near Northside Ave in front of the Wash Haus.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): name column "The Wash House", area column "Washington Beach", "On Northside Avenue, point the camera down at the utility covers and chalk lines outside.". District per guide: The Click: Washington Beach (heading); HoldToReset: Washington Beach (no part given); Gfinity: Washington Beach (no part given); finalboss: Washington Beach; gtaboss: no entry for this tag. Street detail per guide: Northside Ave (The Click, HoldToReset, Gfinity, finalboss). Basis best-guess (owner ruling 3, 2026-12-08): PowerPyx (tier A) backs only the county, so the business, street and district rest on the independent guides above. Conflict (business spelling): The Click: Wash Haus; HoldToReset: Wash Haus; Gfinity: Wash Haus; finalboss: The Wash House. The row follows: Wash Haus (three of four). Area: Washington Beach has no area of its own, so the row takes vice-beach; precedent: cards-narcos-01, cards-narcos-15 and cards-narcos-18 (Washington Beach, vice-beach). Gate: welcome-to-vice-city. Vice-Dale County default (Welcome to Vice City, which opens Vice City; the card sets'' and Ahol street art rows for Vice City, Vice Beach and Vice-Dale County take it); no POI or mission shares the name (checked: pois.yaml, missions.yaml, items, areas). The business and street names in the guides'' text are in no data file. HoldToReset''s FIB SM-69 sniper rifle on the roof is no item in the data (checked: items). No POI or mission named in the sources for this row is gated later than it. The tag is chalk or paint on a sidewalk or road, outdoors, and no source describes a break-in. Lines say Vice Beach and never Ocean Beach. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/
+            title: "PowerPyx: all No Flusher Tag (Utility Markings) locations"
+            accessed: 2026-12-08
+          - url: https://www.theclick.gg/gta-6-no-flusher-tag-locations/
+            title: "The Click: GTA 6 No Flusher tag locations"
+            accessed: 2026-12-08
+          - url: https://holdtoreset.com/gta-6-no-flusher-tags-all-15-locations/
+            title: "HoldToReset: GTA 6 No Flusher tags, all 15 locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
+            accessed: 2026-12-08
+      - id: waink-no-flusher-tag-hotel-sapphire
+        area: vice-beach
+        section: "No Flusher Tags"
+        location: "No Flusher tag (Hotel Sapphire): placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: 'No Flusher tag (Hotel Sapphire): no in-game name (the game counts tags only; PowerPyx: the progress menu does not track individual locations, and The Click: it does not identify them). The row is named for the business or street the guides give for it, owner ruling 3 (2026-12-08): 2 independent guides name Hotel Sapphire for this tag (The Click, HoldToReset, Gfinity, finalboss; The Click and HoldToReset count as one lineage, Gfinity and finalboss as one). PowerPyx (tier A) backs the county only: its page puts all 15 No Flusher Tags (Utility Markings) in Vice-Dale County and lists them as tag 1 to 15 with images and no text, so no PowerPyx number can be matched to this tag; the row''s place in the section follows The Click''s list order. The VI Field Guide does not list this tag (it lists two tags only, the Banana Hole one and one at The Buckingham). The Click (tier X, a PowerPyx-chain copy): "Visit Hotel Sapphire and inspect the pavement where Oleander Boulevard crosses SW 4th Street. This tag is the one to check if you have cleared the beach districts and still have a missing scan. Oldby Island is the only stop outside the two main beach districts in this reported checklist.". HoldToReset (unranked; its list is near-identical to The Click''s, so the two count as one lineage): "Cross to Oldby Island and go to the corner of Oleander Boulevard and Southwest 4th Street, outside Hotel Sapphire. The tag is on the sidewalk by the hotel. The chalk is faint, so check the pavement by the palm trees outside the hotel.". gtaboss (tier C) has no entry for this tag (its route lists 10 of the 15). Gfinity (tier C): "Oldby Island, scan the tag on the sidewalk on the corner of Oleander Blvd and SW 4th St outside Hotel Sapphire.". finalboss.io (unranked; its sentences echo Gfinity, so the two count as one lineage): name column "Hotel Sapphire", area column "Old Bay Island", "Check the sidewalk at Oleander Boulevard and SW 4th Street, beside the hotel.". District per guide: The Click: Oldby Island (heading); HoldToReset: Oldby Island; Gfinity: Oldby Island; finalboss: Old Bay Island (a misspelling of Oldby Island); gtaboss: no entry for this tag. Street detail per guide: Oleander Blvd and SW 4th St, the corner (The Click, HoldToReset, Gfinity, finalboss). Basis best-guess (owner ruling 3, 2026-12-08): PowerPyx (tier A) backs only the county, so the business, street and district rest on the independent guides above. Conflict (island spelling): The Click: Oldby Island; HoldToReset: Oldby Island; Gfinity: Oldby Island; finalboss: Old Bay Island. The row follows: Oldby Island (three of four). Area: Oldby Island has no area of its own, so the row takes vice-beach; precedent: cards-swingers-08, cards-wrath-11 and cards-futbol-04 (Oldby Island, vice-beach). Gate: welcome-to-vice-city. Vice-Dale County default (Welcome to Vice City, which opens Vice City; the card sets'' and Ahol street art rows for Vice City, Vice Beach and Vice-Dale County take it); no POI or mission shares the name (checked: pois.yaml, missions.yaml, items, areas). The business and street names in the guides'' text are in no data file. No POI or mission named in the sources for this row is gated later than it. The tag is chalk or paint on a sidewalk or road, outdoors, and no source describes a break-in. Lines say Vice Beach and never Ocean Beach. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/
+            title: "PowerPyx: all No Flusher Tag (Utility Markings) locations"
+            accessed: 2026-12-08
+          - url: https://www.theclick.gg/gta-6-no-flusher-tag-locations/
+            title: "The Click: GTA 6 No Flusher tag locations"
+            accessed: 2026-12-08
+          - url: https://holdtoreset.com/gta-6-no-flusher-tags-all-15-locations/
+            title: "HoldToReset: GTA 6 No Flusher tags, all 15 locations"
+            accessed: 2026-12-08
+          - url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+            title: "Gfinity: all WAiNK locations"
+            accessed: 2026-12-08
+          - url: https://finalboss.io/gta-6-waink-scan-locations
+            title: "FinalBoss: GTA 6 WAiNK scan locations"
             accessed: 2026-12-08
   - id: ahol-street-art
     name: Ahol street art
