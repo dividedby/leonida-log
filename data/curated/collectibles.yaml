@@ -18131,7 +18131,7 @@ sets:
     visible_after_mission: gone-fishing
     evidence:
       basis: best-guess
-      note: "PowerPyx's 100% checklist (tier A) backs 100 total and 90 for 100%, and GTABase repeats them; neither gives timing. VI Field Guide only for the timing (available from the start, one shot at each hoop), which is below the bar, so Gone Fishing stays as the latest plausible gate (ADR 0008). Whether Slam Dunk introduces the hoops is untested. 100 hoops with no in-game names (PowerPyx), tracked per county under Progress > Activities > Sports > Basketball (PowerPyx, The Click), so each spot's `section` is its county and the set lists them by county: Mariana County 18, Vice-Dale County 49, Leonard County 14, Kelly County 14, Lummox County 5 (PowerPyx, VI Field Guide). Owner rulings (2026-12-08): 1 spots, by county (the set counts spots: `total: 100`, `completion_target: 90` unchanged, no `counts`, no `unit`; ids `hoop-NNN` in PowerPyx's numbering); 2 agreed detail, best-guess (county and PowerPyx's description rest on PowerPyx and the VI Field Guide, two-sources; a district, street, business or landmark goes in a line only where the VI Field Guide and one other guide, The Click, Push Square, mapmaster or GameTrek, clearly point to the same hoop and agree on it, best-guess; otherwise the line has the county and the description only); 3 three PRs: Mariana and Leonard counties (32), Kelly and Lummox (19), Vice-Dale County (49). Listed so far: Mariana and Leonard counties (32 of 100); Kelly and Lummox, then Vice-Dale County, follow."
+      note: "PowerPyx's 100% checklist (tier A) backs 100 total and 90 for 100%, and GTABase repeats them; neither gives timing. VI Field Guide only for the timing (available from the start, one shot at each hoop), which is below the bar, so Gone Fishing stays as the latest plausible gate (ADR 0008). Whether Slam Dunk introduces the hoops is untested. 100 hoops with no in-game names (PowerPyx), tracked per county under Progress > Activities > Sports > Basketball (PowerPyx, The Click), so each spot's `section` is its county and the set lists them by county: Mariana County 18, Vice-Dale County 49, Leonard County 14, Kelly County 14, Lummox County 5 (PowerPyx, VI Field Guide). Owner rulings (2026-12-08): 1 spots, by county (the set counts spots: `total: 100`, `completion_target: 90` unchanged, no `counts`, no `unit`; ids `hoop-NNN` in PowerPyx's numbering); 2 agreed detail, best-guess (county and PowerPyx's description rest on PowerPyx and the VI Field Guide, two-sources; a district, street, business or landmark goes in a line only where the VI Field Guide and one other guide, The Click, Push Square, mapmaster or GameTrek, clearly point to the same hoop and agree on it, best-guess; otherwise the line has the county and the description only); 3 three PRs: Mariana and Leonard counties (32), Kelly and Lummox (19), Vice-Dale County (49). Listed so far: Mariana, Leonard, Kelly and Lummox counties (51 of 100); Vice-Dale County follows."
     sources:
       - url: https://vifieldguide.com/guides/100-percent-route/
         title: "VI Field Guide: 100% route guide"
@@ -18709,6 +18709,363 @@ sets:
             accessed: 2026-12-08
           - url: https://vifieldguide.com/collectibles/basketball-hoops/
             title: "VI Field Guide: basketball hoops"
+            accessed: 2026-12-08
+      - id: hoop-082
+        area: kelly-county
+        section: "Kelly County"
+        location: "Hoop 082: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: 'Hoop 082, Kelly County: PowerPyx (tier A, number 82): "To the right of the house at the end of the road, outside the large white garage door." VI Field Guide (tier B), entry "House at the end of the road" (listed Around Kelly County, no district): "Right of the last house on a road, outside its large white garage door." Match: sure (right of the house; end of the road / last house on a road; large white garage door). No other guide''s entry is matched to this hoop. Basis two-sources: county and PowerPyx''s description rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-08); no district, street or landmark beyond them agrees, so the line takes the county and the description only. Area: kelly-county (no district passes ruling 2, so the county slug; precedent: cards-pounders-23 (Manifest Canyon, kelly-county) and waink-farmer-scrumpys-apple-orchard (Manifest Canyon, kelly-county)). Gate: gone-fishing. Kelly County default (the set''s gate, as the card sets'' and WAiNK''s Kelly rows). The phrase end of the road, in PowerPyx''s text, is also the title of a later main mission (The End of the Road); the line must not use it and says where the road ends (the last house) instead. The hoop is outdoors and no source describes a break-in or a fight. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/
+            title: "PowerPyx: all basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/basketball-hoops/
+            title: "VI Field Guide: basketball hoops"
+            accessed: 2026-12-08
+      - id: hoop-083
+        area: kelly-county
+        section: "Kelly County"
+        location: "Hoop 083: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: 'Hoop 083, Kelly County: PowerPyx (tier A, number 83): "Mounted on a backboard above a large white garage door with an American flag above." VI Field Guide (tier B), entry "Garage with a flag" (listed Around Kelly County, no district): "On a backboard above a large white garage door. An American flag hangs above it." Match: sure (backboard above a large white garage door; American flag above). No other guide''s entry is matched to this hoop. Basis two-sources: county and PowerPyx''s description rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-08); no district, street or landmark beyond them agrees, so the line takes the county and the description only. Area: kelly-county (no district passes ruling 2, so the county slug; precedent: cards-pounders-23 (Manifest Canyon, kelly-county) and waink-farmer-scrumpys-apple-orchard (Manifest Canyon, kelly-county)). Gate: gone-fishing. Kelly County default (the set''s gate, as the card sets'' and WAiNK''s Kelly rows). No POI or mission named in the sources for this row is gated later than it. The hoop is outdoors and no source describes a break-in or a fight. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/
+            title: "PowerPyx: all basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/basketball-hoops/
+            title: "VI Field Guide: basketball hoops"
+            accessed: 2026-12-08
+      - id: hoop-084
+        area: kelly-county
+        section: "Kelly County"
+        location: "Hoop 084: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: 'Hoop 084, Kelly County: PowerPyx (tier A, number 84): "2 hoops are located here on a basketball court (one at either end)." VI Field Guide (tier B), entry "Single court (1 of 2)" (listed Around Kelly County, no district): "A court on its own with a hoop at each end." Match: sure (one court, a hoop at either end). The two are the same court; which is which is arbitrary (this row takes 1 of 2). No other guide''s entry is matched to this hoop. Basis two-sources: county and PowerPyx''s description rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-08); no district, street or landmark beyond them agrees, so the line takes the county and the description only. Area: kelly-county (no district passes ruling 2, so the county slug; precedent: cards-pounders-23 (Manifest Canyon, kelly-county) and waink-farmer-scrumpys-apple-orchard (Manifest Canyon, kelly-county)). Gate: gone-fishing. Kelly County default (the set''s gate, as the card sets'' and WAiNK''s Kelly rows). No POI or mission named in the sources for this row is gated later than it. The hoop is outdoors and no source describes a break-in or a fight. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/
+            title: "PowerPyx: all basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/basketball-hoops/
+            title: "VI Field Guide: basketball hoops"
+            accessed: 2026-12-08
+      - id: hoop-085
+        area: kelly-county
+        section: "Kelly County"
+        location: "Hoop 085: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: 'Hoop 085, Kelly County: PowerPyx (tier A, number 85): "2 hoops are located here on a basketball court (one at either end)." VI Field Guide (tier B), entry "Single court (2 of 2)" (listed Around Kelly County, no district): "The other end of the same court." Match: sure (one court, a hoop at either end). The two are the same court; which is which is arbitrary (this row takes 2 of 2). No other guide''s entry is matched to this hoop. Basis two-sources: county and PowerPyx''s description rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-08); no district, street or landmark beyond them agrees, so the line takes the county and the description only. Area: kelly-county (no district passes ruling 2, so the county slug; precedent: cards-pounders-23 (Manifest Canyon, kelly-county) and waink-farmer-scrumpys-apple-orchard (Manifest Canyon, kelly-county)). Gate: gone-fishing. Kelly County default (the set''s gate, as the card sets'' and WAiNK''s Kelly rows). No POI or mission named in the sources for this row is gated later than it. The hoop is outdoors and no source describes a break-in or a fight. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/
+            title: "PowerPyx: all basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/basketball-hoops/
+            title: "VI Field Guide: basketball hoops"
+            accessed: 2026-12-08
+      - id: hoop-086
+        area: kelly-county
+        section: "Kelly County"
+        location: "Hoop 086: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: 'Hoop 086, Kelly County: PowerPyx (tier A, number 86): "Outside a two-story house, on the driveway." VI Field Guide (tier B), entry "Two-storey house" (listed Around Kelly County, no district): "On the driveway outside a two-storey house." Match: sure (outside a two-story house; on the driveway). No other guide''s entry is matched to this hoop. Basis two-sources: county and PowerPyx''s description rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-08); no district, street or landmark beyond them agrees, so the line takes the county and the description only. Area: kelly-county (no district passes ruling 2, so the county slug; precedent: cards-pounders-23 (Manifest Canyon, kelly-county) and waink-farmer-scrumpys-apple-orchard (Manifest Canyon, kelly-county)). Gate: gone-fishing. Kelly County default (the set''s gate, as the card sets'' and WAiNK''s Kelly rows). No POI or mission named in the sources for this row is gated later than it. The hoop is outdoors and no source describes a break-in or a fight. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/
+            title: "PowerPyx: all basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/basketball-hoops/
+            title: "VI Field Guide: basketball hoops"
+            accessed: 2026-12-08
+      - id: hoop-087
+        area: kelly-county
+        section: "Kelly County"
+        location: "Hoop 087: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: 'Hoop 087, Kelly County: PowerPyx (tier A, number 87): "Down the side of the house on the driveway is the basketball hoop." VI Field Guide (tier B), entry "Side driveway" (listed Around Kelly County, no district): "Down the side of a house, on the driveway." Match: sure (down the side of the house; on the driveway). No other guide''s entry is matched to this hoop. Basis two-sources: county and PowerPyx''s description rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-08); no district, street or landmark beyond them agrees, so the line takes the county and the description only. Area: kelly-county (no district passes ruling 2, so the county slug; precedent: cards-pounders-23 (Manifest Canyon, kelly-county) and waink-farmer-scrumpys-apple-orchard (Manifest Canyon, kelly-county)). Gate: gone-fishing. Kelly County default (the set''s gate, as the card sets'' and WAiNK''s Kelly rows). No POI or mission named in the sources for this row is gated later than it. The hoop is outdoors and no source describes a break-in or a fight. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/
+            title: "PowerPyx: all basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/basketball-hoops/
+            title: "VI Field Guide: basketball hoops"
+            accessed: 2026-12-08
+      - id: hoop-088
+        area: kelly-county
+        section: "Kelly County"
+        location: "Hoop 088: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: 'Hoop 088, Kelly County: PowerPyx (tier A, number 88): "At the Airfield, outside the Avery Allen & Co. Aviation Services, next to a large door." VI Field Guide (tier B), entry "Avery Allen & Co. Aviation" (listed under North Kelly County): "In front of the big windows of the main building, east of Manifest Canyon." Match: sure (Avery Allen & Co. Aviation (Services)). The Click (tier X, a PowerPyx-chain copy): "Other stops (3): Magnolia Road duplex, Avery Allen & Co. Aviation Services east of Manifest Canyon and Leonida State Prison yard." Push Square (tier X, the same chain; WIP page, "Avery Allen & Co. Aviation Services Basketball Hoop Location"): "In front of the main building''s large windows at Avery Allen & Co. Aviation Services in North Kelly County, east of Manifest Canyon:" GameTrek (tier C): "Avery Allen & Co. Aviation Services, Kelly County (east of Manifest Canyon)". All four guides put the hoop at Avery Allen & Co. Aviation Services east of Manifest Canyon; VIFG and Push Square both add North Kelly County and the front of the main building''s big windows (GameTrek says Kelly County). Conflict (description): PowerPyx says next to a large door, where VIFG and Push Square say in front of the main building''s large windows; same building, so no conflict of place, and the row keeps both as description. The business name is in PowerPyx''s own words, so it stands on PowerPyx and VIFG. Owner ruling 2 (2026-12-08): VIFG, The Click, Push Square and GameTrek agree on east of Manifest Canyon (and VIFG and Push Square on North Kelly County and the windows), so the line may take them as best-guess. Basis best-guess. Area: kelly-county (North Kelly County has no area slug of its own, so the row takes kelly-county; precedent: the POI thrillbilly-mud-club (North Kelly County in the VI Field Guide and PowerPyx, kelly-county), cards-pounders-23 and cards-nine1nine-08 (Manifest Canyon, kelly-county)). Gate: gone-fishing. Kelly County default (the set''s gate, as the card sets'' and WAiNK''s Kelly rows). Avery Allen & Co. is named in the objective labels of Pete''s Deliveries (the missions.yaml note of The Last Mile: Hostile Takeover, Chapter 4); it is not a POI, item or area, so the at-POI rule has no gate to apply and the row keeps the county gate. Flagged for the line. The hoop is outdoors and no source describes a break-in or a fight. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/
+            title: "PowerPyx: all basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/basketball-hoops/
+            title: "VI Field Guide: basketball hoops"
+            accessed: 2026-12-08
+          - url: https://www.theclick.gg/gta-6-basketball-hoop-locations/
+            title: "The Click: GTA 6 basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://www.pushsquare.com/guides/gta-6-basketball-hoop-locations
+            title: "Push Square: GTA 6 basketball hoop locations (WIP)"
+            accessed: 2026-12-08
+          - url: https://gmtreks.com/gta6/page/01M871CAQJJEVCZQ4B1K9QZSGP
+            title: "GameTrek: basketball hoop locations"
+            accessed: 2026-12-08
+      - id: hoop-089
+        area: kelly-county
+        section: "Kelly County"
+        location: "Hoop 089: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: 'Hoop 089, Kelly County: PowerPyx (tier A, number 89): "4 hoops are found here in this location on two basketball courts." VI Field Guide (tier B), entry "Twin courts (1 of 4)" (listed Around Kelly County, no district): "Two courts next to each other, four hoops in all. This is the first." Match: sure (two courts, four hoops). The four are the same pair of courts; which is which is arbitrary (this row takes 1 of 4). The Click (tier X, a PowerPyx-chain copy): "Port Gellhorn (6): four on the double court near Gellhorn Avenue and Washburn Avenue, Orchard Avenue house and mobile home near Tanglewood Lane." Push Square (tier X, the same chain; WIP page, "Kelly Hoops #2 Location"): "In the basketball court on Gellhorn Ave. One of four hoops in this area:" GameTrek (tier C): "Basketball courts near Washburn Ave" (Port Gellhorn, Kelly County). All three put four hoops on a double court in Port Gellhorn, which is the only four-hoop group in Kelly County, so they are matched to the four (likely); the existing row cards-narcos-07 also puts the Port Gellhorn basketball courts off Washburn Ave. VIFG names no place for these four (listed Around Kelly County), so Port Gellhorn, Gellhorn Ave and Washburn Ave are one-sided and stay out; the streets differ among the guides (Push Square Gellhorn Ave, GameTrek Washburn Ave, The Click both). The four VIFG entries are the same pair of courts and PowerPyx has one sentence for all four, so which number is which hoop is arbitrary; this row takes number 1 of 4 in order. Basis two-sources: county and PowerPyx''s description rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-08); the line takes the county and the description only. Area: kelly-county (no district passes ruling 2, so the county slug; precedent: cards-pounders-23 (Manifest Canyon, kelly-county) and waink-farmer-scrumpys-apple-orchard (Manifest Canyon, kelly-county)). Gate: gone-fishing. Kelly County default (the set''s gate, as the card sets'' and WAiNK''s Kelly rows). The word Gellhorn (Gellhorn Ave, one-sided and not used) also sits inside the later-gated POIs Gellhorn Outfitters, Gellhorn International Raceway and Gellhorn Fun Fair (Ambulance Chaser) and the mission Gellhorn''s Missing Tourists; Port Gellhorn itself is an area open from the prologue. The hoop is outdoors and no source describes a break-in or a fight. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/
+            title: "PowerPyx: all basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/basketball-hoops/
+            title: "VI Field Guide: basketball hoops"
+            accessed: 2026-12-08
+          - url: https://www.theclick.gg/gta-6-basketball-hoop-locations/
+            title: "The Click: GTA 6 basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://www.pushsquare.com/guides/gta-6-basketball-hoop-locations
+            title: "Push Square: GTA 6 basketball hoop locations (WIP)"
+            accessed: 2026-12-08
+          - url: https://gmtreks.com/gta6/page/01M871CAQJJEVCZQ4B1K9QZSGP
+            title: "GameTrek: basketball hoop locations"
+            accessed: 2026-12-08
+      - id: hoop-090
+        area: kelly-county
+        section: "Kelly County"
+        location: "Hoop 090: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: 'Hoop 090, Kelly County: PowerPyx (tier A, number 90): "4 hoops are found here in this location on two basketball courts." VI Field Guide (tier B), entry "Twin courts (2 of 4)" (listed Around Kelly County, no district): "Same pair of courts." Match: sure (two courts, four hoops). The four are the same pair of courts; which is which is arbitrary (this row takes 2 of 4). The Click (tier X, a PowerPyx-chain copy): "Port Gellhorn (6): four on the double court near Gellhorn Avenue and Washburn Avenue, Orchard Avenue house and mobile home near Tanglewood Lane." Push Square (tier X, the same chain; WIP page, "Kelly Hoops #3 Location"): "In the basketball court on Gellhorn Ave. One of four hoops in this area:" GameTrek (tier C): "Basketball courts near Washburn Ave" (Port Gellhorn, Kelly County). All three put four hoops on a double court in Port Gellhorn, which is the only four-hoop group in Kelly County, so they are matched to the four (likely); the existing row cards-narcos-07 also puts the Port Gellhorn basketball courts off Washburn Ave. VIFG names no place for these four (listed Around Kelly County), so Port Gellhorn, Gellhorn Ave and Washburn Ave are one-sided and stay out; the streets differ among the guides (Push Square Gellhorn Ave, GameTrek Washburn Ave, The Click both). The four VIFG entries are the same pair of courts and PowerPyx has one sentence for all four, so which number is which hoop is arbitrary; this row takes number 2 of 4 in order. Basis two-sources: county and PowerPyx''s description rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-08); the line takes the county and the description only. Area: kelly-county (no district passes ruling 2, so the county slug; precedent: cards-pounders-23 (Manifest Canyon, kelly-county) and waink-farmer-scrumpys-apple-orchard (Manifest Canyon, kelly-county)). Gate: gone-fishing. Kelly County default (the set''s gate, as the card sets'' and WAiNK''s Kelly rows). The word Gellhorn (Gellhorn Ave, one-sided and not used) also sits inside the later-gated POIs Gellhorn Outfitters, Gellhorn International Raceway and Gellhorn Fun Fair (Ambulance Chaser) and the mission Gellhorn''s Missing Tourists; Port Gellhorn itself is an area open from the prologue. The hoop is outdoors and no source describes a break-in or a fight. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/
+            title: "PowerPyx: all basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/basketball-hoops/
+            title: "VI Field Guide: basketball hoops"
+            accessed: 2026-12-08
+          - url: https://www.theclick.gg/gta-6-basketball-hoop-locations/
+            title: "The Click: GTA 6 basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://www.pushsquare.com/guides/gta-6-basketball-hoop-locations
+            title: "Push Square: GTA 6 basketball hoop locations (WIP)"
+            accessed: 2026-12-08
+          - url: https://gmtreks.com/gta6/page/01M871CAQJJEVCZQ4B1K9QZSGP
+            title: "GameTrek: basketball hoop locations"
+            accessed: 2026-12-08
+      - id: hoop-091
+        area: kelly-county
+        section: "Kelly County"
+        location: "Hoop 091: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: 'Hoop 091, Kelly County: PowerPyx (tier A, number 91): "4 hoops are found here in this location on two basketball courts." VI Field Guide (tier B), entry "Twin courts (3 of 4)" (listed Around Kelly County, no district): "Same pair of courts." Match: sure (two courts, four hoops). The four are the same pair of courts; which is which is arbitrary (this row takes 3 of 4). The Click (tier X, a PowerPyx-chain copy): "Port Gellhorn (6): four on the double court near Gellhorn Avenue and Washburn Avenue, Orchard Avenue house and mobile home near Tanglewood Lane." Push Square (tier X, the same chain; WIP page, "Kelly Hoops #4 Location"): "In the basketball court on Gellhorn Ave. One of four hoops in this area:" GameTrek (tier C): "Basketball courts near Washburn Ave" (Port Gellhorn, Kelly County). All three put four hoops on a double court in Port Gellhorn, which is the only four-hoop group in Kelly County, so they are matched to the four (likely); the existing row cards-narcos-07 also puts the Port Gellhorn basketball courts off Washburn Ave. VIFG names no place for these four (listed Around Kelly County), so Port Gellhorn, Gellhorn Ave and Washburn Ave are one-sided and stay out; the streets differ among the guides (Push Square Gellhorn Ave, GameTrek Washburn Ave, The Click both). The four VIFG entries are the same pair of courts and PowerPyx has one sentence for all four, so which number is which hoop is arbitrary; this row takes number 3 of 4 in order. Basis two-sources: county and PowerPyx''s description rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-08); the line takes the county and the description only. Area: kelly-county (no district passes ruling 2, so the county slug; precedent: cards-pounders-23 (Manifest Canyon, kelly-county) and waink-farmer-scrumpys-apple-orchard (Manifest Canyon, kelly-county)). Gate: gone-fishing. Kelly County default (the set''s gate, as the card sets'' and WAiNK''s Kelly rows). The word Gellhorn (Gellhorn Ave, one-sided and not used) also sits inside the later-gated POIs Gellhorn Outfitters, Gellhorn International Raceway and Gellhorn Fun Fair (Ambulance Chaser) and the mission Gellhorn''s Missing Tourists; Port Gellhorn itself is an area open from the prologue. The hoop is outdoors and no source describes a break-in or a fight. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/
+            title: "PowerPyx: all basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/basketball-hoops/
+            title: "VI Field Guide: basketball hoops"
+            accessed: 2026-12-08
+          - url: https://www.theclick.gg/gta-6-basketball-hoop-locations/
+            title: "The Click: GTA 6 basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://www.pushsquare.com/guides/gta-6-basketball-hoop-locations
+            title: "Push Square: GTA 6 basketball hoop locations (WIP)"
+            accessed: 2026-12-08
+          - url: https://gmtreks.com/gta6/page/01M871CAQJJEVCZQ4B1K9QZSGP
+            title: "GameTrek: basketball hoop locations"
+            accessed: 2026-12-08
+      - id: hoop-092
+        area: kelly-county
+        section: "Kelly County"
+        location: "Hoop 092: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: 'Hoop 092, Kelly County: PowerPyx (tier A, number 92): "4 hoops are found here in this location on two basketball courts." VI Field Guide (tier B), entry "Twin courts (4 of 4)" (listed Around Kelly County, no district): "Same pair of courts." Match: sure (two courts, four hoops). The four are the same pair of courts; which is which is arbitrary (this row takes 4 of 4). The Click (tier X, a PowerPyx-chain copy): "Port Gellhorn (6): four on the double court near Gellhorn Avenue and Washburn Avenue, Orchard Avenue house and mobile home near Tanglewood Lane." Push Square (tier X, the same chain; WIP page, "Kelly Hoops #5 Location"): "In the basketball court on Gellhorn Ave. One of four hoops in this area:" GameTrek (tier C): "Basketball courts near Washburn Ave" (Port Gellhorn, Kelly County). All three put four hoops on a double court in Port Gellhorn, which is the only four-hoop group in Kelly County, so they are matched to the four (likely); the existing row cards-narcos-07 also puts the Port Gellhorn basketball courts off Washburn Ave. VIFG names no place for these four (listed Around Kelly County), so Port Gellhorn, Gellhorn Ave and Washburn Ave are one-sided and stay out; the streets differ among the guides (Push Square Gellhorn Ave, GameTrek Washburn Ave, The Click both). The four VIFG entries are the same pair of courts and PowerPyx has one sentence for all four, so which number is which hoop is arbitrary; this row takes number 4 of 4 in order. Basis two-sources: county and PowerPyx''s description rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-08); the line takes the county and the description only. Area: kelly-county (no district passes ruling 2, so the county slug; precedent: cards-pounders-23 (Manifest Canyon, kelly-county) and waink-farmer-scrumpys-apple-orchard (Manifest Canyon, kelly-county)). Gate: gone-fishing. Kelly County default (the set''s gate, as the card sets'' and WAiNK''s Kelly rows). The word Gellhorn (Gellhorn Ave, one-sided and not used) also sits inside the later-gated POIs Gellhorn Outfitters, Gellhorn International Raceway and Gellhorn Fun Fair (Ambulance Chaser) and the mission Gellhorn''s Missing Tourists; Port Gellhorn itself is an area open from the prologue. The hoop is outdoors and no source describes a break-in or a fight. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/
+            title: "PowerPyx: all basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/basketball-hoops/
+            title: "VI Field Guide: basketball hoops"
+            accessed: 2026-12-08
+          - url: https://www.theclick.gg/gta-6-basketball-hoop-locations/
+            title: "The Click: GTA 6 basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://www.pushsquare.com/guides/gta-6-basketball-hoop-locations
+            title: "Push Square: GTA 6 basketball hoop locations (WIP)"
+            accessed: 2026-12-08
+          - url: https://gmtreks.com/gta6/page/01M871CAQJJEVCZQ4B1K9QZSGP
+            title: "GameTrek: basketball hoop locations"
+            accessed: 2026-12-08
+      - id: hoop-093
+        area: port-gellhorn
+        section: "Kelly County"
+        location: "Hoop 093: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: 'Hoop 093, Kelly County: PowerPyx (tier A, number 93): "Outside a motor home on a rough terrain, the hoop can be found hanging on a dedicated post." VI Field Guide (tier B), entry "Trailer park" (listed under Port Gellhorn): "In the trailer park just north of Sarena''s bargain store." Match: likely (motor home ~ trailer park; by elimination the only VIFG Kelly entry left after 82-92, 94, 95; The Click: mobile home). Push Square (tier X, the same chain; WIP page, "Kelly Hoops #1 Location"): "In the trailer park area of Port Gellhorn, almost immediately north of Sarena''s Bargian Store, as shown:" (sic: Bargian). GameTrek (tier C): "Trailer park north of Sarena''s Bargain Store" (listed under Port Gellhorn, Kelly County). The Click (tier X, a PowerPyx-chain copy): "Port Gellhorn (6): four on the double court near Gellhorn Avenue and Washburn Avenue, Orchard Avenue house and mobile home near Tanglewood Lane." Its mobile home ties to PowerPyx''s motor home; near Tanglewood Lane is The Click only (VIFG gives no street) so it stays out, and nothing puts Tanglewood Lane for or against north of Sarena''s, so there is no conflict. PowerPyx gives no place; the match to VIFG''s trailer park is by elimination (VIFG''s other 13 Kelly entries pair to 82 to 92, 94 and 95) and motor home against trailer park, so likely. VIFG, Push Square and GameTrek agree on the trailer park in Port Gellhorn, north of Sarena''s Bargain Store; no conflict. Owner ruling 2 (2026-12-08): VIFG and two other guides agree on the district and the landmark, so the line may take them as best-guess. Basis best-guess. Area: port-gellhorn (port-gellhorn is an area of its own and the trailer park is in Port Gellhorn (VIFG, Push Square, GameTrek); precedent: cards-ratface-16 (riverside trailer park off Gellhorn Ave, port-gellhorn), cards-right-wing-35 (a trailer in north Port Gellhorn, port-gellhorn) and cards-ed-comics-10 (the trailer area, port-gellhorn)). Gate: gone-fishing. Kelly County default (the set''s gate, as the card sets'' and WAiNK''s Kelly rows). No POI or mission named in the sources for this row is gated later than it. The hoop is outdoors and no source describes a break-in or a fight. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/
+            title: "PowerPyx: all basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/basketball-hoops/
+            title: "VI Field Guide: basketball hoops"
+            accessed: 2026-12-08
+          - url: https://www.theclick.gg/gta-6-basketball-hoop-locations/
+            title: "The Click: GTA 6 basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://www.pushsquare.com/guides/gta-6-basketball-hoop-locations
+            title: "Push Square: GTA 6 basketball hoop locations (WIP)"
+            accessed: 2026-12-08
+          - url: https://gmtreks.com/gta6/page/01M871CAQJJEVCZQ4B1K9QZSGP
+            title: "GameTrek: basketball hoop locations"
+            accessed: 2026-12-08
+      - id: hoop-094
+        area: port-gellhorn
+        section: "Kelly County"
+        location: "Hoop 094: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: 'Hoop 094, Kelly County: PowerPyx (tier A, number 94): "In the south of Port Gellhorn." VI Field Guide (tier B), entry "South Port Gellhorn" (listed under Port Gellhorn): "In the south of Port Gellhorn. This is not the trailer park hoop, which is further north." Match: sure (in the south of Port Gellhorn (word for word)). No other guide''s entry is matched to this hoop. Basis two-sources: county and PowerPyx''s description rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-08); Port Gellhorn and the south are in PowerPyx''s own words and VIFG repeats them, so the district stands on both. VIFG adds that this is not the trailer park hoop, which is further north (hoop 093). Area: port-gellhorn (port-gellhorn is an area of its own and PowerPyx and the VI Field Guide both say the south of Port Gellhorn (owner ruling 2: PowerPyx''s own words stand on PowerPyx plus the VI Field Guide); precedent: cards-narcos-07 (the basketball courts off Washburn Ave, port-gellhorn) and cards-right-wing-06 (west of Leonida State Prison, port-gellhorn)). Gate: gone-fishing. Kelly County default (the set''s gate, as the card sets'' and WAiNK''s Kelly rows). No POI or mission named in the sources for this row is gated later than it. The hoop is outdoors and no source describes a break-in or a fight. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/
+            title: "PowerPyx: all basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/basketball-hoops/
+            title: "VI Field Guide: basketball hoops"
+            accessed: 2026-12-08
+      - id: hoop-095
+        area: kelly-county
+        section: "Kelly County"
+        location: "Hoop 095: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: 'Hoop 095, Kelly County: PowerPyx (tier A, number 95): "In the yard of Leonida State Prison." VI Field Guide (tier B), entry "Leonida State Prison" (listed Around Kelly County, no district): "In the yard of Leonida State Prison." Match: sure (in the yard of Leonida State Prison (word for word)). The Click (tier X, a PowerPyx-chain copy): "Other stops (3): Magnolia Road duplex, Avery Allen & Co. Aviation Services east of Manifest Canyon and Leonida State Prison yard." It agrees with PowerPyx and VIFG on Leonida State Prison''s yard (their own words). Basis two-sources: county and PowerPyx''s description rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-08); the prison yard stands on PowerPyx and VIFG, The Click agrees. Area: kelly-county (no guide here puts the prison in a district other than Kelly County (cards-right-wing-06 puts a Port Gellhorn water tower west of it, which does not place the prison itself), so the county slug; precedent: cards-pounders-23 and waink-farmer-scrumpys-apple-orchard (kelly-county)). Gate: gone-fishing. Kelly County default (the set''s gate, as the card sets'' and WAiNK''s Kelly rows). Leonida State Prison is not a POI. A prison yard reached over a wall or by helicopter is not a building break-in, and no source here describes how to reach this one, so the row keeps the county gate. The hoop is outdoors and no source describes a break-in or a fight. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/
+            title: "PowerPyx: all basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/basketball-hoops/
+            title: "VI Field Guide: basketball hoops"
+            accessed: 2026-12-08
+          - url: https://www.theclick.gg/gta-6-basketball-hoop-locations/
+            title: "The Click: GTA 6 basketball hoop locations"
+            accessed: 2026-12-08
+      - id: hoop-096
+        area: lummox-county
+        section: "Lummox County"
+        location: "Hoop 096: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Hoop 096, Lummox County: PowerPyx (tier A, number 96): "In the yard of a greenhouse. It is in the far corner across from where the garage is." VI Field Guide (tier B), entry "Greenhouse yard" (listed Around Lummox County, no district): "In a yard with greenhouses, in the far corner across from the garage." Match: sure (yard of a greenhouse / yard with greenhouses; far corner across from the garage). The Click (tier X, a PowerPyx-chain copy): "Chestnut Drive near I-297: green house." It is the only one of The Click''s five Lummox entries left once the boatyard, sawmill, dog house and red shed are paired, so it is matched by elimination (likely). Conflict (description): The Click reads a green house where PowerPyx has the yard of a greenhouse and VIFG a yard with greenhouses; the row follows PowerPyx and VIFG, the two that agree. Chestnut Drive and I-297 are The Click only (VIFG names no place for Lummox), so they stay out. Basis two-sources: county and PowerPyx''s description rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-08); the line takes the county and the description only. Area: lummox-county (no district passes ruling 2, so the county slug; precedent: cards-manatees-07 (Overkeel Boatyard & Marina, east Lummox coast, lummox-county), waink-hoffman-observatory and waink-peewees-billboard-lummox (lummox-county)). Gate: welcome-to-vice-city. Lummox County default (no chapter in the north before Chapter 3, as the card sets'' and WAiNK''s Lummox rows). No POI or mission named in the sources for this row is gated later than it. The hoop is outdoors and no source describes a break-in or a fight. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/
+            title: "PowerPyx: all basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/basketball-hoops/
+            title: "VI Field Guide: basketball hoops"
+            accessed: 2026-12-08
+          - url: https://www.theclick.gg/gta-6-basketball-hoop-locations/
+            title: "The Click: GTA 6 basketball hoop locations"
+            accessed: 2026-12-08
+      - id: hoop-097
+        area: lummox-county
+        section: "Lummox County"
+        location: "Hoop 097: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Hoop 097, Lummox County: PowerPyx (tier A, number 97): "In a garden that is full of various dogs. The hoop is at the front of the house." VI Field Guide (tier B), entry "House with the dogs" (listed Around Lummox County, no district): "In the front garden of a house with a lot of dogs about." Match: sure (garden full of dogs; front of the house). The Click (tier X, a PowerPyx-chain copy): "East of Lake Tallaloko: house with dogs in its garden." It matches the dogs in the garden; Lake Tallaloko is The Click only (VIFG names no place for Lummox), so it stays out. Basis two-sources: county and PowerPyx''s description rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-08); the line takes the county and the description only. Area: lummox-county (no district passes ruling 2, so the county slug; precedent: cards-manatees-07 (Overkeel Boatyard & Marina, east Lummox coast, lummox-county), waink-hoffman-observatory and waink-peewees-billboard-lummox (lummox-county)). Gate: welcome-to-vice-city. Lummox County default (no chapter in the north before Chapter 3, as the card sets'' and WAiNK''s Lummox rows). No POI or mission named in the sources for this row is gated later than it. The hoop is outdoors and no source describes a break-in or a fight. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/
+            title: "PowerPyx: all basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/basketball-hoops/
+            title: "VI Field Guide: basketball hoops"
+            accessed: 2026-12-08
+          - url: https://www.theclick.gg/gta-6-basketball-hoop-locations/
+            title: "The Click: GTA 6 basketball hoop locations"
+            accessed: 2026-12-08
+      - id: hoop-098
+        area: lummox-county
+        section: "Lummox County"
+        location: "Hoop 098: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Hoop 098, Lummox County: PowerPyx (tier A, number 98): "Enter the boatyard and mounted on the wall of a white building in the far corner behind a white truck you will find the basketball hoop." VI Field Guide (tier B), entry "Boatyard" (listed Around Lummox County, no district): "In a boatyard, on the wall of a white building in the far corner, behind a white truck." Match: sure (boatyard; wall of a white building in the far corner; behind a white truck). The Click (tier X, a PowerPyx-chain copy): "Overkeel Boatyard & Marina: wall in the yard." It matches the boatyard wall; the name is The Click only (VIFG names no place for Lummox), so it stays out. The existing row cards-manatees-07 names Overkeel Boatyard & Marina on the east Lummox coast. Basis two-sources: county and PowerPyx''s description rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-08); the line takes the county and the description only. Area: lummox-county (no district passes ruling 2, so the county slug; precedent: cards-manatees-07 (Overkeel Boatyard & Marina, east Lummox coast, lummox-county), waink-hoffman-observatory and waink-peewees-billboard-lummox (lummox-county)). Gate: welcome-to-vice-city. Lummox County default (no chapter in the north before Chapter 3, as the card sets'' and WAiNK''s Lummox rows). No POI or mission named in the sources for this row is gated later than it. The hoop is outdoors and no source describes a break-in or a fight. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/
+            title: "PowerPyx: all basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/basketball-hoops/
+            title: "VI Field Guide: basketball hoops"
+            accessed: 2026-12-08
+          - url: https://www.theclick.gg/gta-6-basketball-hoop-locations/
+            title: "The Click: GTA 6 basketball hoop locations"
+            accessed: 2026-12-08
+      - id: hoop-099
+        area: lummox-county
+        section: "Lummox County"
+        location: "Hoop 099: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Hoop 099, Lummox County: PowerPyx (tier A, number 99): "The hoop is inside a red shed, which can be found at the side of the road. It is mounted on the wall to the left as you enter." VI Field Guide (tier B), entry "Red roadside shed" (listed Around Lummox County, no district): "Inside a red shed at the side of the road, on the left wall as you walk in." Match: sure (inside a red shed at the side of the road; left wall as you enter). The Click (tier X, a PowerPyx-chain copy): "Northern Kalaga hills: inside a red shed beside the road." It matches the red shed by the road; the Kalaga hills are The Click only (VIFG names no place for Lummox), so they stay out. Basis two-sources: county and PowerPyx''s description rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-08); the line takes the county and the description only. Area: lummox-county (no district passes ruling 2, so the county slug; precedent: cards-manatees-07 (Overkeel Boatyard & Marina, east Lummox coast, lummox-county), waink-hoffman-observatory and waink-peewees-billboard-lummox (lummox-county)). Gate: welcome-to-vice-city. Lummox County default (no chapter in the north before Chapter 3, as the card sets'' and WAiNK''s Lummox rows). No POI or mission named in the sources for this row is gated later than it. The hoop is outdoors and no source describes a break-in or a fight. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/
+            title: "PowerPyx: all basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/basketball-hoops/
+            title: "VI Field Guide: basketball hoops"
+            accessed: 2026-12-08
+          - url: https://www.theclick.gg/gta-6-basketball-hoop-locations/
+            title: "The Click: GTA 6 basketball hoop locations"
+            accessed: 2026-12-08
+      - id: hoop-100
+        area: lummox-county
+        section: "Lummox County"
+        location: "Hoop 100: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Hoop 100, Lummox County: PowerPyx (tier A, number 100): "The basketball hoop is fixed to the wall of a sawmill building." VI Field Guide (tier B), entry "Sawmill" (listed Around Lummox County, no district): "Fixed to the wall of a sawmill building." Match: sure (fixed to the wall of a sawmill building). The Click (tier X, a PowerPyx-chain copy): "Stone Hill Sawmill: building exterior in northern Mount Kalaga." It matches the sawmill building; the sawmill''s name and Mount Kalaga are The Click only (VIFG names no place for Lummox), so they stay out. The existing row cards-wrath-20 puts a sawmill (Stone Hills Sawmill) on mount-kalaga. Basis two-sources: county and PowerPyx''s description rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-08); the line takes the county and the description only. Area: lummox-county (no district passes ruling 2, so the county slug; precedent: cards-manatees-07 (Overkeel Boatyard & Marina, east Lummox coast, lummox-county), waink-hoffman-observatory and waink-peewees-billboard-lummox (lummox-county)). Gate: welcome-to-vice-city. Lummox County default (no chapter in the north before Chapter 3, as the card sets'' and WAiNK''s Lummox rows). No POI or mission named in the sources for this row is gated later than it. The hoop is outdoors and no source describes a break-in or a fight. (2026-12-08)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/
+            title: "PowerPyx: all basketball hoop locations"
+            accessed: 2026-12-08
+          - url: https://vifieldguide.com/collectibles/basketball-hoops/
+            title: "VI Field Guide: basketball hoops"
+            accessed: 2026-12-08
+          - url: https://www.theclick.gg/gta-6-basketball-hoop-locations/
+            title: "The Click: GTA 6 basketball hoop locations"
             accessed: 2026-12-08
   - id: stunts
     name: Stunts
