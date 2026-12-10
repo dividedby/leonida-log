@@ -2293,15 +2293,18 @@ pois:
   - id: delights-cabaret
     name: Delights Cabaret
     kind: activity
-    visible_after_mission: ambulance-chaser
+    visible_after_mission: moses
     area: port-gellhorn
     evidence:
-      basis: explicit-source
-      note: A pool opponent in Port Gellhorn. No source ties it to a mission; Kelly County opens as the base in Chapter 2 with Ambulance Chaser, as for the Starlet Motel pool, so that is the latest plausible gate.
+      basis: safe-bound
+      note: "A pool opponent in Port Gellhorn. IGN's Chapter 2 missables guide sends you into Delights in free roam straight after Girls' Trip; no source shows the club open before that, so the gate is the next main mission, the latest plausible (ADR 0008). Round 10 research."
     sources:
       - url: https://www.powerpyx.com/gta-6-all-pool-opponent-locations/
         title: "PowerPyx: all pool opponent locations"
         accessed: "2026-11-29"
+      - url: https://www.ign.com/wikis/gta-6/All_Chapter_2_Missables
+        title: "IGN: all Chapter 2 missables"
+        accessed: "2026-12-10"
   - id: kowaachobee-cafe-and-bar
     name: Kowaachobee Cafe & Bar
     kind: activity

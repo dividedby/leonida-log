@@ -314,16 +314,20 @@ trophies:
       - the-final-flush
       - retest-freddies-defenses
       - audacity-stunts
+      - dodo-rise
     evidence:
       basis: two-sources
-      note: Shown from the start. Links are the last quest of the eight strands PowerPyx counts (Kirk, Kyle, Alvan, Yago, Pete, Merle, Freddie, Papa AudaCity); a strand counts only after its last quest. The AudaCity strand has two later quests not in the repo, so audacity-stunts is the last one entered. At least nine strands qualify (first-hand, Dodos Rising).
+      note: Shown from the start. Links are the last quest of the nine strands PowerPyx counts (Kirk, Kyle, Alvan, Yago, Pete, Merle, Freddie, Papa AudaCity, Dodos Rising); 8 are needed. A strand counts only after its last quest. The AudaCity strand has two later quests not in the repo, so audacity-stunts is the last one entered. Dodos Rising counting is also first-hand from three Reddit players in 1y458ut. gtabase still says exactly eight; it copies PowerPyx's older text. VI Field Guide names only the first eight. Round 10 research.
     sources:
       - url: https://psnprofiles.com/trophies/43531-grand-theft-auto-vi
         title: "PSNProfiles: Grand Theft Auto VI trophies"
         accessed: 2026-11-29
       - url: https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/
         title: "PowerPyx: GTA 6 trophy guide and roadmap"
-        accessed: 2026-11-29
+        accessed: 2026-12-10
+      - url: https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/
+        title: "PowerPyx: all Strangers & Freaks side missions (which strands count)"
+        accessed: 2026-12-10
       - url: https://redd.it/1y458ut
         title: "r/Trophies: which Strangers and Freaks missions count"
         accessed: 2026-11-29
