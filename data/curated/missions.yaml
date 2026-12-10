@@ -513,8 +513,9 @@ missions:
   #   - Out of scope: Caught Slipping (already main), Honest Abe, Unfinished Business.
   #   - Renamed in game text: Bret's Hunting Decks is "Bret's Target Decks". "It's a
   #     Date!" has a lowercase a (PowerPyx writes "It's A Date!"). "Steal Vehicles for
-  #     Moses" title is confirmed on screen. "This is a Free Call From…" uses one
-  #     ellipsis character and a lowercase "is".
+  #     Moses" title is confirmed on screen. "This is a Free Call From…" has a
+  #     lowercase "is" (retail text dump). The dump writes the ellipsis as three
+  #     dots, so the ellipsis glyph is a house choice, not confirmed.
   - slug: get-shirleys-rum
     title: Get Shirley's Rum
     chapter: just-like-paradise
@@ -1159,14 +1160,14 @@ missions:
   - slug: take-out-kitty-litter
     title: Take Out Kitty Litter
     chapter: tits-ass-drug-money
-    kind: strangers-and-freaks
+    kind: optional
     character: jason
     opens_after: here-kitty-kitty
     closes_at: never
     note: Tyrone's lab strand. Jason burns down Kitty Litter labs across Leonida for cash. It stays available after the story.
     evidence:
-      basis: best-guess
-      note: "Guides count 13 or 14 labs."
+      basis: explicit-source
+      note: "Optional, not Strangers & Freaks: PowerPyx's Strangers & Freaks page says Tyrone's strand doesn't count (round 10 research); IGN and GameWith list it as a sub-mission but can't tell optional from Strangers & Freaks. Same ruling as Yasmani's Jewelry Jobs (owner, 2026-12-07). Lab counts differ: guides count 13, 15 or 18."
     sources:
       - url: https://game8.jp/gta6/844570
         title: "Game8 JP: Take Out Kitty Litter (Japanese)"
@@ -1177,10 +1178,13 @@ missions:
       - url: https://gamewith.jp/gta6/583812
         title: "GameWith: sub-mission list (Japanese)"
         accessed: "2026-11-26"
+      - url: https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/
+        title: "PowerPyx: all Strangers & Freaks side missions"
+        accessed: "2026-12-10"
   - slug: spin-on-this
     title: Spin On This
     chapter: tits-ass-drug-money
-    kind: strangers-and-freaks
+    kind: optional
     character: jason
     opens_after: take-out-kitty-litter
     closes_at: never
@@ -1190,7 +1194,7 @@ missions:
     area: grayson
     evidence:
       basis: explicit-source
-      note: "IGN says 15 labs; other guides count 13 or 14 labs in all."
+      note: "Optional, not Strangers & Freaks: PowerPyx lists it under Tyrone, whose strand doesn't count (round 10 research). Lab counts differ: IGN says 15, other guides count 13, 14 or 18 labs in all."
     sources:
       - url: https://www.powerpyx.com/gta-6-spin-on-this-shut-down-the-labs-walkthrough/
         title: "PowerPyx: Spin On This (Shut Down the Labs) walkthrough"
@@ -2287,11 +2291,11 @@ missions:
     character: lucia
     opens_after: party-hard
     closes_at: heavy-lifting
-    note: Lucia only. Shayna, a friend from prison, messages for a ride near Hamlet. It's timed and missable, so go as soon as the call comes.
+    note: Lucia only. Shayna, a friend from prison, calls for a ride near Hamlet. The offer lapses after about a day, and a declined call or failed pickup may not come back, so answer and go straight away.
     area: hamlet
     evidence:
       basis: safe-bound
-      note: "Timed, no closing mission: Game8 JP says it vanishes 1 in-game day after it spawns, VI Field Guide lists it among jobs that only wait so long, and a first-hand r/GTA report has Shayna text that she found a ride once the call was ignored. PowerPyx tags it Time-Sensitive and Missable and GameWith calls it timed. None names a closing story mission, so the next story mission after it opens is kept as a structural bound. Opener is split: PowerPyx's page says after Lawyer Up, PowerPyx's index and VI Field Guide list it after Child's Play, and Game8 JP's Chapter 3 placement is an outlier; party-hard is the curated pick. Round 9 (1-closes-unconfirmed-ch1-2#8): no value change."
+      note: "Timed, no closing mission: Game8 JP says it vanishes 1 in-game day after it spawns, VI Field Guide lists it among jobs that only wait so long, and a first-hand r/GTA report has Shayna text that she found a ride once the call was ignored. PowerPyx tags it Time-Sensitive and Missable and GameWith calls it timed. None names a closing story mission, so the next story mission after it opens is kept as a structural bound. Opener is split: PowerPyx's page says after Lawyer Up, PowerPyx's index and VI Field Guide list it after Child's Play, and Game8 JP's Chapter 3 placement is an outlier; party-hard is the curated pick. Round 9 (1-closes-unconfirmed-ch1-2#8): no value change. Round 10 research: failures split first-hand. Some players got the pickup back after Shayna died or after an arrest, while a declined call ran out the timer, and players whose call was cut off or whose Shayna was scared off had not seen it return, so the note says it may not come back."
     sources:
       - url: https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/
         title: "PowerPyx: all Strangers & Freaks side missions"
@@ -2314,6 +2318,15 @@ missions:
       - url: https://www.reddit.com/comments/1y3xd7c/_/19tduo4ivtav8/
         title: "r/GTA: first-hand report of the Shayna call expiring"
         accessed: "2026-12-03"
+      - url: https://www.reddit.com/comments/1y8rb4u/_/19tpqhxdenmf7/
+        title: "r/GTA6unmoderated: first-hand report of the Shayna pickup resuming after a crash"
+        accessed: "2026-12-10"
+      - url: https://www.reddit.com/comments/1yem7n2/_/19tqqz7fa75mq/
+        title: "r/GirlsGTA: first-hand report of picking Shayna up again after she died"
+        accessed: "2026-12-10"
+      - url: https://github.com/psviethoa/gta6-text-lang
+        title: "psviethoa gta6-text-lang: retail English text dump"
+        accessed: "2026-12-10"
   - slug: ufo-abduction
     title: UFO Abduction
     chapter: paradise-lost
@@ -2340,22 +2353,28 @@ missions:
   - slug: scarlet-sun
     title: Scarlet Sun
     chapter: just-like-paradise
-    kind: strangers-and-freaks
+    kind: optional
     character: both
     opens_after: prologue
     closes_at: never
-    note: Scarlet in Grayson, Lummox County. A second, solo meeting follows a few in-game days later, and it counts toward the Strangers & Freaks trophy.
+    note: Scarlet in Grayson, Lummox County. A second, solo meeting follows a few in-game days later. It doesn't count toward the Strangers & Freaks trophy and pays no reward.
     area: grayson
     evidence:
-      basis: best-guess
-      note: "Single source (PowerPyx: any chapter, either character, unmarked); the earliest anchor is used for an any-chapter trigger. IGN, gtabase and Game8 have no entry."
+      basis: explicit-source
+      note: "Not Strangers & Freaks: PowerPyx's S&F page (2026-12-10) says Scarlet doesn't count, and gta.wiki agrees; kind optional as for Yasmani (owner ruling 2026-12-07). PowerPyx: any chapter, either character, reward none; the earliest anchor is used for an any-chapter trigger. KeenGamer separately places Scarlet Sun's roadside stand in Grayson. IGN and Game8 have no entry. Round 10 research."
     sources:
       - url: https://www.powerpyx.com/gta-6-scarlet-sun-return-to-scarlet-walkthrough/
         title: "PowerPyx: Scarlet Sun (Return to Scarlet) walkthrough"
         accessed: "2026-11-26"
       - url: https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/
         title: "PowerPyx: all Strangers & Freaks side missions"
-        accessed: "2026-11-26"
+        accessed: "2026-12-10"
+      - url: https://www.keengamer.com/articles/guides/gta-6-how-to-find-rita-the-fortune-teller/
+        title: "KeenGamer: how to find Rita the fortune teller (Scarlet Sun in Grayson)"
+        accessed: "2026-12-10"
+      - url: https://gta.wiki/w/Strangers_%26_Freaks_in_GTA_VI
+        title: "gta.wiki: Strangers & Freaks in GTA VI"
+        accessed: "2026-12-10"
       - url: https://gta.wiki/w/Grayson
         title: "gta.wiki: Grayson"
         accessed: "2026-11-29"
