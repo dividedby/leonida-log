@@ -695,14 +695,17 @@ items:
     verified: false
     evidence:
       basis: safe-bound
-      note: "The box still takes bags until Swamped (Game8, VI Field Guide), but first-hand players were never paid for drops made after Clear Skies (r/GTA6unmoderated 1y4lq6x, r/GTA6 1y3mrmk, 1y27lbg), and IGN's Find the Lost Drugs page also ends it at Clear Skies. Payment comes a day later (IGN fence page), so the earliest cutoff is used. Round 10 research."
+      note: "The box still takes bags until Swamped (Game8, VI Field Guide), but first-hand players were never paid for drops made after Clear Skies (r/GTA6unmoderated 1y4lq6x and 1y27lbg), and IGN's Find the Lost Drugs page also ends it at Clear Skies. Other first-hand players near Donnie's exit report unpaid drops without saying when (r/GTA6 1y3mrmk). Payment comes a day later (IGN fence page), so the earliest cutoff is used. Round 10 research."
     how_to: "Donnie's Drop-Off pays more for narcotics than Brian's. Sell any drug packages you find to Donnie as soon as you have them: he pays a day later, and he closes within the next few missions. Goods still in the box once he stops answering your texts are never paid for, so don't hold them back. Afterwards only Brian's lower-paying drop-off is left, until Chapter 1 ends."
     sources:
       - url: https://www.reddit.com/comments/1y4lq6x/_/19t4xqulskxvn/
         title: "Reddit r/GTA6unmoderated (first-hand): no payout for drops after the biker deal"
         accessed: "2026-12-10"
       - url: https://www.reddit.com/comments/1y3mrmk/_/19t320ev4pg84/
-        title: "Reddit r/GTA6 (first-hand): goods left at Donnie's never fenced"
+        title: "Reddit r/GTA6 (first-hand): unpaid drops near Donnie's exit"
+        accessed: "2026-12-10"
+      - url: https://www.reddit.com/comments/1y27lbg/
+        title: "Reddit r/GTA6unmoderated (first-hand): Donnie stopped answering and never paid"
         accessed: "2026-12-10"
       - url: https://www.ign.com/wikis/gta-6/How_to_Sell_Cars,_Collectibles,_and_Stolen_Goods_-_Fence_Contact_Locations
         title: "IGN: fence contact locations"
@@ -716,6 +719,9 @@ items:
       - url: https://game-checklists.com/gta6/guides/missables/
         title: "Game Checklists: GTA 6 missables"
         accessed: "2026-11-26"
+      - url: https://vifieldguide.com/guides/missables/
+        title: "VI Field Guide: missables"
+        accessed: "2026-12-10"
 
   - id: bought-outfits
     title: Treat bought outfits as at risk
