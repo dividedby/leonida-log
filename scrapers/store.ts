@@ -10,6 +10,11 @@ import {
 /** Never-fetched baseline rows carry this fetched_at (the column is not null). */
 export const NEVER_FETCHED = new Date(0);
 
+/** `http_status` for a failure that never got an HTTP answer (timeout, network error, run deadline). */
+export const STATUS_NETWORK_ERROR = 0;
+/** `http_status` for a page that answered 200 but whose extract came out empty (it needs JavaScript, or the selector missed). */
+export const STATUS_EMPTY_EXTRACT = -1;
+
 /** What the writers need; a Drizzle transaction satisfies it too. */
 export type Conn = Pick<Db, "select" | "insert" | "update" | "delete">;
 
@@ -20,6 +25,9 @@ export interface TrackedPage {
   lastModified: string | null;
   remoteModified: string | null;
   contentHash: string | null;
+  httpStatus: number | null;
+  /** Epoch 0 (`NEVER_FETCHED`) until a fetch succeeded. */
+  fetchedAt: Date;
   checkedAt: Date | null;
 }
 
@@ -69,6 +77,8 @@ export function loadTracked(
       lastModified: sources.lastModified,
       remoteModified: sources.remoteModified,
       contentHash: sources.contentHash,
+      httpStatus: sources.httpStatus,
+      fetchedAt: sources.fetchedAt,
       checkedAt: sources.checkedAt,
     })
     .from(sources)

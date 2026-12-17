@@ -12,6 +12,9 @@ export const gtabase: SourceModule = {
   enabled: true,
   hosts: ["www.gtabase.com"],
   method: "sitemap",
+  // 1,483 pages, most never fetched yet. 150 x 6.5 s is about 16 minutes; the
+  // weekly caps together fit the unit timeout (sources.test.ts checks it).
+  maxPagesPerRun: 150,
   async discover(ctx) {
     const index = await readSitemap(ctx.fetch, INDEX);
     const english = index.entries.filter((e) =>

@@ -9,10 +9,13 @@ import {
   insertPage,
   loadExtract,
   loadTracked,
+  STATUS_EMPTY_EXTRACT,
+  STATUS_NETWORK_ERROR,
   updatePage,
   type TrackedPage,
 } from "./store";
 import {
+  DEFAULT_BACKFILL_MAX,
   DEFAULT_MAX_PAGES_PER_RUN,
   type PageRef,
   type SourceModule,
@@ -32,7 +35,7 @@ export interface SourceStats {
   unchanged: number;
   changed: number;
   new: number;
-  /** Recorded without a fetch because older than --since. */
+  /** Recorded without a fetch: older than an explicit --since on a source's first run. */
   baselined: number;
   /** Left for the next run: over maxPagesPerRun, or the host stopped. */
   deferred: number;
@@ -47,8 +50,18 @@ export interface RunOptions {
   curated: CuratedData;
   modules: SourceModule[];
   fetcher: PoliteFetcher;
-  /** YYYY-MM-DD or ISO. Absent: 14 days on a source's first run, otherwise no bound. */
+  /**
+   * YYYY-MM-DD or ISO. Absent: 14 days back on a source's first run (a bound on
+   * discovery only), otherwise none. Only an explicit value baselines pages, and
+   * only on a source's first run.
+   */
   since?: string;
+  /**
+   * `--backfill`: fetch only never-fetched pages, newest first, up to
+   * `backfillMax` per source; store their content but emit no candidates.
+   */
+  backfill?: boolean;
+  backfillMax?: number;
   dryRun?: boolean;
   /** `--feed-only`: modules read only their feed (see `SourceContext.feedOnly`). */
   feedOnly?: boolean;
@@ -123,8 +136,24 @@ function dedupe(refs: PageRef[]): PageRef[] {
   return [...byUrl.values()];
 }
 
-/** Newest remote_modified first; ties and unknowns by least recently checked. */
+/** Never fetched, or fetched only to be recorded as failed. Not a page whose answer is settled (404, empty extract). */
+function isPending(row: TrackedPage): boolean {
+  return (
+    row.fetchedAt.getTime() === 0 &&
+    !(
+      row.httpStatus !== null &&
+      (row.httpStatus === STATUS_EMPTY_EXTRACT || isDefinitive(row.httpStatus))
+    )
+  );
+}
+
+/**
+ * Never-fetched work (no row, or a row without content that isn't settled)
+ * before changed rows; then newest remote_modified first, ties and unknowns by
+ * least recently checked.
+ */
 function priority(a: Queued, b: Queued): number {
+  if (a.pending !== b.pending) return a.pending ? -1 : 1;
   const ra = a.ref.remoteModified
     ? Date.parse(a.ref.remoteModified)
     : -Infinity;
@@ -140,6 +169,8 @@ function priority(a: Queued, b: Queued): number {
 interface Queued {
   ref: PageRef;
   row?: TrackedPage;
+  /** Nothing stored for it yet: deferred earlier, baselined, or failed transiently. */
+  pending: boolean;
 }
 
 /** 404 and similar are answers about this URL; 403, 408, 429 and 5xx are about the moment. */
@@ -160,14 +191,19 @@ export async function runScrape(opts: RunOptions): Promise<SourceStats[]> {
     const { get, stats: fetchStats } = fetcher.forSource(mod.minIntervalMs);
     const tracked = loadTracked(db, mod.id);
 
+    const firstRun = tracked.size === 0;
     const since =
       opts.since ??
-      (tracked.size === 0
+      (firstRun
         ? new Date(clock().getTime() - FIRST_RUN_DAYS * DAY_MS).toISOString()
         : undefined);
     const sinceIso = toIso(since);
     const ctx = { fetch: get, since, feedOnly: opts.feedOnly, log };
 
+    if (mod.watch && opts.backfill) {
+      log(`[${mod.id}] not a page source, nothing to backfill`);
+      continue;
+    }
     if (mod.watch) {
       // The module decides change itself (see watch.ts); no page queue.
       log(`[${mod.id}] watching`);
@@ -189,7 +225,9 @@ export async function runScrape(opts: RunOptions): Promise<SourceStats[]> {
       continue;
     }
 
-    log(`[${mod.id}] discovering${since ? ` (since ${since})` : ""}`);
+    log(
+      `[${mod.id}] ${opts.backfill ? "backfill: " : ""}discovering${since ? ` (since ${since})` : ""}`,
+    );
 
     let refs: PageRef[];
     try {
@@ -204,14 +242,21 @@ export async function runScrape(opts: RunOptions): Promise<SourceStats[]> {
     }
     stats.discovered = refs.length;
 
+    // Baselining skips pages that were already live before the first run's
+    // window. It is first-run only: once a source is tracked, an untracked page
+    // is just one a cap deferred, and baselining it would lose it for good.
+    const baselineIso = firstRun && opts.since ? sinceIso : undefined;
     const queue: Queued[] = [];
     for (const ref of refs) {
       const row = tracked.get(ref.url);
-      if (!row) {
+      const pending = !row || isPending(row);
+      if (opts.backfill) {
+        if (pending) queue.push({ ref, row, pending });
+      } else if (!row) {
         if (
-          sinceIso &&
+          baselineIso &&
           ref.remoteModified &&
-          isLater(sinceIso, ref.remoteModified)
+          isLater(baselineIso, ref.remoteModified)
         ) {
           if (!opts.dryRun) {
             insertPage(db, {
@@ -225,23 +270,57 @@ export async function runScrape(opts: RunOptions): Promise<SourceStats[]> {
           }
           stats.baselined++;
         } else {
-          queue.push({ ref });
+          queue.push({ ref, pending });
         }
       } else if (
+        !pending &&
         ref.remoteModified &&
         row.remoteModified &&
         !isLater(ref.remoteModified, row.remoteModified)
       ) {
         stats.unchanged++;
       } else {
-        queue.push({ ref, row });
+        queue.push({ ref, row, pending });
       }
     }
     queue.sort(priority);
 
-    const maxPages = mod.maxPagesPerRun ?? DEFAULT_MAX_PAGES_PER_RUN;
+    const maxPages = opts.backfill
+      ? (opts.backfillMax ?? DEFAULT_BACKFILL_MAX)
+      : (mod.maxPagesPerRun ?? DEFAULT_MAX_PAGES_PER_RUN);
     const extract = mod.extract ?? extractHtml;
     let fetches = 0;
+
+    /**
+     * Records a failed page so failures are countable and visible to the next
+     * run. A `settled` answer (404, empty extract) also stores the listing's
+     * modified time, so the page waits for it to move; anything else leaves the
+     * page pending or changed, to be tried again.
+     */
+    const recordFailure = (
+      ref: PageRef,
+      row: TrackedPage | undefined,
+      now: Date,
+      httpStatus: number,
+      settled: boolean,
+    ) => {
+      if (opts.dryRun) return;
+      const patch = {
+        httpStatus,
+        checkedAt: now,
+        ...(settled ? { remoteModified: ref.remoteModified } : {}),
+      };
+      if (row) updatePage(db, row.id, patch);
+      else {
+        insertPage(db, {
+          source: mod.id,
+          url: ref.url,
+          host: new URL(ref.url).host,
+          title: ref.title,
+          ...patch,
+        });
+      }
+    };
 
     /** Fetches and stores `items`; returns the ones left because the host stopped. */
     const processQueue = async (items: Queued[]): Promise<Queued[]> => {
@@ -292,25 +371,13 @@ export async function runScrape(opts: RunOptions): Promise<SourceStats[]> {
             log(
               `[${mod.id}] ${ref.url}: ${res.outcome} ${res.status} ${res.error ?? ""}`,
             );
-            if (!opts.dryRun) {
-              const patch = {
-                httpStatus: res.status || undefined,
-                checkedAt: now,
-                ...(isDefinitive(res.status)
-                  ? { remoteModified: ref.remoteModified }
-                  : {}),
-              };
-              if (row) updatePage(db, row.id, patch);
-              else if (isDefinitive(res.status)) {
-                insertPage(db, {
-                  source: mod.id,
-                  url: ref.url,
-                  host: new URL(ref.url).host,
-                  title: ref.title,
-                  ...patch,
-                });
-              }
-            }
+            recordFailure(
+              ref,
+              row,
+              now,
+              res.outcome === "error" ? STATUS_NETWORK_ERROR : res.status,
+              isDefinitive(res.status),
+            );
             continue;
           }
           html = res.text;
@@ -322,11 +389,15 @@ export async function runScrape(opts: RunOptions): Promise<SourceStats[]> {
         } catch (error) {
           stats.errors++;
           log(`[${mod.id}] ${ref.url}: extract failed: ${String(error)}`);
+          recordFailure(ref, row, now, STATUS_EMPTY_EXTRACT, true);
           continue;
         }
         if (!ex.text) {
           stats.errors++;
-          log(`[${mod.id}] ${ref.url}: empty extract, left untouched`);
+          log(
+            `[${mod.id}] ${ref.url}: empty extract, recorded without content`,
+          );
+          recordFailure(ref, row, now, STATUS_EMPTY_EXTRACT, true);
           continue;
         }
 
@@ -354,6 +425,35 @@ export async function runScrape(opts: RunOptions): Promise<SourceStats[]> {
         if (row?.contentHash === ex.hash) {
           if (!opts.dryRun) updatePage(db, row.id, common);
           stats.unchanged++;
+          continue;
+        }
+
+        if (opts.backfill) {
+          // Catching up on pages we never stored: keep the text, but they are
+          // not changes, so no candidate and nothing for the weekly report.
+          stats.new++;
+          if (opts.dryRun) {
+            log(`[${mod.id}] would store: ${ref.url}`);
+            continue;
+          }
+          if (row) {
+            updatePage(db, row.id, {
+              ...common,
+              contentHash: ex.hash,
+              extract: ex.text,
+              changedAt: now,
+            });
+          } else {
+            insertPage(db, {
+              source: mod.id,
+              url: ref.url,
+              host: new URL(ref.url).host,
+              ...common,
+              contentHash: ex.hash,
+              extract: ex.text,
+              changedAt: now,
+            });
+          }
           continue;
         }
 
@@ -422,8 +522,17 @@ export async function runScrape(opts: RunOptions): Promise<SourceStats[]> {
       } catch (error) {
         log(`[${mod.id}] fallback failed: ${String(error)}`);
       }
-      const queued = mapped.map((ref) => ({ ref, row: tracked.get(ref.url) }));
+      const queued = mapped.map((ref) => {
+        const row = tracked.get(ref.url);
+        return { ref, row, pending: !row || isPending(row) };
+      });
       queued.sort(priority);
+      if (opts.backfill) {
+        // Backfill never touches a page that already has text, whatever the module maps.
+        for (let i = queued.length - 1; i >= 0; i--) {
+          if (!queued[i].pending) queued.splice(i, 1);
+        }
+      }
       const taken = new Set(mapped.map((r) => r.url));
       stats.deferred += stopped.filter((q) => !taken.has(q.ref.url)).length;
       log(

@@ -2,6 +2,9 @@
 # container from the deployed image. leonida-log-scrape.timer starts it. A non-zero exit (including 2, a source
 # listing that could not be read) fails the unit, and OnFailure= sends one alert to Discord #attention through the
 # infra repo's host-alert@ template. Installed as it is by deploy/install-host.sh; nothing in it is per-host.
+# TimeoutStartSec: the weekly caps add up to 960 page fetches at about 6.5 s each (5 s host gap plus the response)
+# plus about 5 minutes of discovery, 109 minutes; +25% is 136, rounded up to 150 minutes. scrapers/sources/sources.test.ts
+# reads this value and fails if the caps stop fitting.
 [Unit]
 Description=Leonida Log weekly scrape
 Requires=docker.service
@@ -12,5 +15,5 @@ OnFailure=host-alert@attention:%n.service
 [Service]
 Type=oneshot
 ExecStart=/usr/local/sbin/leonida-log-scrape
-TimeoutStartSec=45min
+TimeoutStartSec=150min
 Nice=10

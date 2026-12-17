@@ -100,7 +100,7 @@ export interface SourceModule {
   hosts: string[];
   /** Per-host minimum gap in ms. Default 5000. */
   minIntervalMs?: number;
-  /** Network page fetches per run. Default 40. */
+  /** Network page fetches per weekly run. Default 40. Never-fetched pages come first; `--backfill` has its own cap. */
   maxPagesPerRun?: number;
   method: "wp-rest" | "sitemap" | "html-index" | "github-api" | "rss";
   /** Has a cheap feed that `--feed-only` polls between full runs (see `SourceContext.feedOnly`). */
@@ -128,3 +128,16 @@ export interface SourceModule {
 }
 
 export const DEFAULT_MAX_PAGES_PER_RUN = 40;
+
+/** `--backfill` page fetches per source per invocation: 300 x 6.5 s is about 33 minutes. */
+export const DEFAULT_BACKFILL_MAX = 300;
+
+/**
+ * Time model for a run. The polite layer starts the host gap (5 s by default)
+ * when the previous response ends, so a fetch costs the gap plus the response:
+ * measured in data/research.db, 5.5 to 6.6 s a fetch, 6.5 s as the planning
+ * figure.
+ */
+export const FETCH_RESPONSE_MS = 1500;
+/** Listings, sitemaps and robots.txt for every source in one run. */
+export const DISCOVERY_MS = 5 * 60_000;

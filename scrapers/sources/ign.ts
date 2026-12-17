@@ -13,7 +13,8 @@ export const ign: SourceModule = {
   enabled: true,
   hosts: ["www.ign.com"],
   method: "sitemap",
-  // VI Field Guide's cap; at the 5 s host gap a full run takes 25+ minutes.
+  // 300 x 6.5 s is about 33 minutes. The weekly caps together set the scrape
+  // unit's TimeoutStartSec (deploy/leonida-log-scrape.service; sources.test.ts).
   maxPagesPerRun: 300,
   async discover(ctx) {
     const sitemap = await readSitemap(ctx.fetch, SITEMAP);
