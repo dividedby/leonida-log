@@ -48,14 +48,18 @@
 #   - Chapter 1, Buck Me before Clean Up After Donnie (KeenGamer's own order, so
 #     no departure; recorded here because the sources split). The owner ruled for
 #     it (#55, 2026-11-29), over the loop's earlier "split, keep the safe bound"
-#     ruling. For: VI Field Guide and KeenGamer (re-read 2026-11-29; an earlier
-#     version of this header wrongly credited KeenGamer with the other order).
-#     Against: PowerPyx, Game8 JP and GameWith, and Game8 JP says the two missions
-#     run in parallel after Coming Home and both are needed for Down to Earth. No
-#     Story Recap frame or ordered first-hand video found. The five cutoffs on
-#     the pair now sit at buck-me, the first mission after Coming Home (the
-#     earliest plausible, since no source says in which of the pair Lucia is
-#     collected), and the five BuckMe-app visibility values stay at buck-me.
+#     ruling. For: VI Field Guide, KeenGamer (re-read 2026-11-29; an earlier
+#     version of this header wrongly credited KeenGamer with the other order) and
+#     a first-hand Story Recap frame (allthings.how
+#     https://allthings.how/gta-6-chapter-1-missions-list/, 2026-12-09: Clean Up
+#     After Donnie is Chapter 1 tile 13 of 22, right after Buck Me). Against:
+#     PowerPyx, Game8 JP, GameWith and Vandal; Game8 JP says the two missions run
+#     in parallel after Coming Home and both are needed for Down to Earth, and
+#     allthings.how says they can trade places in play (recap order is not play
+#     order). Lucia is picked up inside Coming Home (GameWith chart; allthings.how's
+#     PICK UP LUCIA card), so the five cutoffs on the pair sit at buck-me, the
+#     next main mission, and the five BuckMe-app visibility values stay at
+#     buck-me.
 #   - Optional, not moved: Thrillbillies and Twist Wrist, Smash, Grab. VI Field
 #     Guide's own mission pages and KeenGamer both treat them as optional side
 #     jobs. Sources split on where Thrillbillies opens (PowerPyx: after Coffee
@@ -649,7 +653,7 @@ missions:
     area: key-lento
     evidence:
       basis: safe-bound
-      note: "Buck Me now comes before Clean Up After Donnie (owner ruling, #55). No source says in which of the pair Lucia is collected, so the cutoff takes the first mission after Coming Home, buck-me, the earliest plausible (ADR 0008); the entry shows only while Coming Home is current."
+      note: "Lucia is picked up at Hamlet Correctional inside Coming Home (GameWith; allthings.how), so the cutoff is the next main mission, the earliest the gate can hold (ADR 0008); the entry shows only while Coming Home is current."
     sources:
       - url: https://www.powerpyx.com/gta-6-100-completion-checklist-guide/
         title: "PowerPyx: GTA 6 100% completion checklist and guide"
@@ -666,6 +670,12 @@ missions:
       - url: https://www.ign.com/wikis/gta-6/Feng_Shui_Walkthrough
         title: "IGN: Feng Shui walkthrough"
         accessed: "2026-11-26"
+      - url: https://gamewith.jp/gta6/588325
+        title: "GameWith JP: Chapter 1 mission chart (Japanese)"
+        accessed: "2026-12-17"
+      - url: https://allthings.how/gta-6-chapter-1-missions-list/
+        title: "allthings.how: GTA 6 Chapter 1 missions list"
+        accessed: "2026-12-17"
   - slug: buy-lucia-a-necklace
     title: Buy Lucia a Necklace
     chapter: just-like-paradise
@@ -719,7 +729,7 @@ missions:
     area: millport
     evidence:
       basis: two-sources
-      note: "GameWith confirms the 4章パワープレイ開始で消滅 cutoff."
+      note: "closes_at power-play: GameWith 588570 (4章パワープレイ開始で消滅) and IGN All Chapter 4 Missables (must be done before Power Play or it disappears), two independent tier-A sources. Round 11 (7-game8-jp-vanishing-markers#13)."
     sources:
       - url: https://www.gtabase.com/gta-6/strangers/bad-driver
         title: "gtabase: Bad Driver! stranger mission"
@@ -736,6 +746,12 @@ missions:
       - url: https://gamewith.jp/gta6/583812
         title: "GameWith JP: sub-mission list with cutoffs (Japanese)"
         accessed: "2026-11-26"
+      - url: https://gamewith.jp/gta6/588570
+        title: "GameWith JP: Chapter 4 mission list (Japanese)"
+        accessed: "2026-12-17"
+      - url: https://www.ign.com/wikis/gta-6/All_Chapter_4_Missables
+        title: "IGN: All Chapter 4 missables"
+        accessed: "2026-12-17"
   # Chapter 1 (further optional missions)
   - slug: pick-up-groceries
     title: Pick Up Groceries
@@ -748,7 +764,7 @@ missions:
     area: key-lento
     evidence:
       basis: safe-bound
-      note: "IGN says the groceries can wait until Clear Skies; the earlier cutoff is used. Buck Me now comes before Clean Up After Donnie (owner ruling, #55). No source says in which of the pair Lucia is collected, so the cutoff takes the first mission after Coming Home, buck-me, the earliest plausible (ADR 0008); the entry shows only while Coming Home is current."
+      note: "IGN says the groceries can wait longer; the earlier cutoff is used. Lucia is picked up at Hamlet Correctional inside Coming Home (GameWith; allthings.how), so the cutoff is the next main mission, the earliest the gate can hold (ADR 0008); the entry shows only while Coming Home is current."
     sources:
       - url: https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/
         title: "KeenGamer: Chapter 1 missables"
@@ -765,6 +781,12 @@ missions:
       - url: https://www.gtabase.com/gta-6/missions/pick-up-groceries
         title: "gtabase: Pick Up Groceries mission"
         accessed: "2026-11-29"
+      - url: https://gamewith.jp/gta6/588325
+        title: "GameWith JP: Chapter 1 mission chart (Japanese)"
+        accessed: "2026-12-17"
+      - url: https://allthings.how/gta-6-chapter-1-missions-list/
+        title: "allthings.how: GTA 6 Chapter 1 missions list"
+        accessed: "2026-12-17"
   - slug: buy-flowers
     title: Buy Flowers
     chapter: just-like-paradise
@@ -776,7 +798,7 @@ missions:
     area: key-lento
     evidence:
       basis: safe-bound
-      note: "Buck Me now comes before Clean Up After Donnie (owner ruling, #55). No source says in which of the pair Lucia is collected, so the cutoff takes the first mission after Coming Home, buck-me, the earliest plausible (ADR 0008); the entry shows only while Coming Home is current."
+      note: "Lucia is picked up at Hamlet Correctional inside Coming Home (GameWith; allthings.how), so the cutoff is the next main mission, the earliest the gate can hold (ADR 0008); the entry shows only while Coming Home is current."
     sources:
       - url: https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/
         title: "KeenGamer: Chapter 1 missables"
@@ -793,6 +815,12 @@ missions:
       - url: https://www.gtabase.com/gta-6/missions/buy-flowers
         title: "gtabase: Buy Flowers mission"
         accessed: "2026-11-29"
+      - url: https://gamewith.jp/gta6/588325
+        title: "GameWith JP: Chapter 1 mission chart (Japanese)"
+        accessed: "2026-12-17"
+      - url: https://allthings.how/gta-6-chapter-1-missions-list/
+        title: "allthings.how: GTA 6 Chapter 1 missions list"
+        accessed: "2026-12-17"
   - slug: get-the-chop
     title: Get The Chop
     chapter: just-like-paradise
@@ -804,7 +832,7 @@ missions:
     area: key-lento
     evidence:
       basis: safe-bound
-      note: "One guide says it lasts longer; the earlier cutoff is used. Buck Me now comes before Clean Up After Donnie (owner ruling, #55). No source says in which of the pair Lucia is collected, so the cutoff takes the first mission after Coming Home, buck-me, the earliest plausible (ADR 0008); the entry shows only while Coming Home is current."
+      note: "One guide says it lasts longer; the earlier cutoff is used. Lucia is picked up at Hamlet Correctional inside Coming Home (GameWith; allthings.how), so the cutoff is the next main mission, the earliest the gate can hold (ADR 0008); the entry shows only while Coming Home is current."
     sources:
       - url: https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/
         title: "KeenGamer: Chapter 1 missables"
@@ -821,6 +849,12 @@ missions:
       - url: https://www.gtabase.com/gta-6/missions/get-the-chop
         title: "gtabase: Get the Chop mission"
         accessed: "2026-11-29"
+      - url: https://gamewith.jp/gta6/588325
+        title: "GameWith JP: Chapter 1 mission chart (Japanese)"
+        accessed: "2026-12-17"
+      - url: https://allthings.how/gta-6-chapter-1-missions-list/
+        title: "allthings.how: GTA 6 Chapter 1 missions list"
+        accessed: "2026-12-17"
   - slug: clock-out
     title: Clock Out
     chapter: just-like-paradise
@@ -1314,13 +1348,13 @@ missions:
     character: both
     opens_after: company-cars
     closes_at: never
-    note: Eddie invites you at the hotel bar and texts you later; go alone. Paying him gets you nothing, and refusing costs nothing. It stays open after the story.
+    note: Eddie stops Jason at the pool bar during Pool Day and texts you later; go alone. If you walked away and kept ignoring him, he gave up and this party never shows up. Paying him gets you nothing, and refusing costs nothing. It stays open after the story.
     aliases:
       - "Pool Day"
     area: vice-city
     evidence:
       basis: explicit-source
-      note: "The PowerPyx index rule gives never. vAnother Level SFeGsOUCiwo is not cited: its 0:47 frame is a pre-finale story step under a STORY COMPLETE overlay (r7sf-video#3). Eddie stops Jason at the Y Hotel bar after Another Life (and the unmarked Pool Day scene) ends, so the anchor is the next main mission, Company Cars (the same trigger as Pete's call)."
+      note: "The PowerPyx index rule gives never. vAnother Level SFeGsOUCiwo is not cited: its 0:47 frame is a pre-finale story step under a STORY COMPLETE overlay (r7sf-video#3). Eddie stops Jason at the Y Hotel pool bar during the unmarked Pool Day scene after Another Life, so the anchor is the next main mission, Company Cars (the same trigger as Pete's call). Walk-away lockout: IGN alone (Pool Day walkthrough 2026-11-25 and Chapter 4 missables page 2026-12-02, one source): walk off and keep ignoring Eddie and he gives up, so you never get his number or the party. Accepting or declining both add him. PowerPyx covers only accept and decline. One Reddit report (1ycvrxm) retriggered Eddie later after skipping the Pool Day prompt; a walk-away is untested, so the lockout warning is kept (ADR 0008). Round 11 (2-late-chapter-missables#28)."
     sources:
       - url: https://www.powerpyx.com/gta-6-pool-day-walkthrough/
         title: "PowerPyx: GTA 6 Pool Day walkthrough"
@@ -1331,6 +1365,12 @@ missions:
       - url: https://www.gtabase.com/gta-6/strangers/attend-eddie-acostas-party
         title: "gtabase: Attend Eddie Acosta's Party stranger mission"
         accessed: "2026-11-29"
+      - url: https://www.ign.com/wikis/gta-6/All_Chapter_4_Missables
+        title: "IGN: All Chapter 4 missables"
+        accessed: "2026-12-17"
+      - url: https://www.ign.com/wikis/gta-6/Pool_Day_Walkthrough
+        title: "IGN: Pool Day walkthrough"
+        accessed: "2026-12-17"
   # ---- Round 7 build: new optional missions ----
   # opens_after follows the reached rule: an activity that appears after mission X
   # ends opens after the next main mission; one that appears inside X opens after X.
@@ -1668,8 +1708,8 @@ missions:
     note: "Yasmani has new leads: meet him at Cafe Orchidea and tail the security van. It opens the bank vault jobs and stays open after the story."
     area: vice-beach
     evidence:
-      basis: two-sources
-      note: "Opens after VCIA Takedown: PowerPyx ('Complete Chapter 4 VCIA Takedown') and GameWith 588570; VI Field Guide's route agrees. No guide says outright that it stays open. PowerPyx says nothing is missable for 100% and the vault jobs it unlocks are needed for Maximum Withdrawal; Game8 JP gives no lockout. Tailing a security van is its first objective; PowerPyx also has a separate follow-up job of that name, entered as tail-the-security-van. Round 9 (r7sf-official-datamine#8)."
+      basis: explicit-source
+      note: "Opens after VCIA Takedown: PowerPyx ('Complete Chapter 4 VCIA Takedown') and GameWith 588570; first-hand Reddit reports agree. Stays open: PowerPyx's S&F index says questlines are still available after the story unless marked missable, and lists this one under Yasmani with no Missable tag (ADR 0008 index rule, as for tail-the-security-van). Vandal says none of Yasmani's side missions is missable (hedged, indirect); VI Field Guide agrees (tier B, possible copy). Two single Reddit reports of the mission not re-offering after repeated failures read as a bug, not a cutoff; one unranked guide (GamesHorizon) calls it missable at Sunset, not followed. Tailing a security van is its first objective; PowerPyx also has a separate follow-up job of that name, entered as tail-the-security-van. Round 9 (r7sf-official-datamine#8); round 11 (1-never-activities-jobs#11)."
     sources:
       - url: https://www.powerpyx.com/gta-6-thats-where-the-money-is-wait-at-the-cafe-walkthrough/
         title: "PowerPyx: That's Where the Money Is... (Wait at the Cafe) walkthrough"
@@ -1683,6 +1723,9 @@ missions:
       - url: https://gamewith.jp/gta6/588570
         title: "GameWith JP: Chapter 4 mission list (Japanese)"
         accessed: "2026-12-03"
+      - url: https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/
+        title: "PowerPyx: all Strangers & Freaks side missions"
+        accessed: "2026-12-17"
   - slug: tail-the-security-van
     title: Tail the Security Van
     chapter: vice-city-baby

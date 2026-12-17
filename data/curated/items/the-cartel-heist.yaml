@@ -308,8 +308,8 @@ items:
     verified: false
     evidence:
       basis: explicit-source
-      note: "One origin: Game8 638531 with Beebom, MetaForge, Wanted State and Stealthy Gaming. Game8 638531 calls the lockout Chapter 4 only; Game8's own Ocean Beach, Chapter 4 and Chapter 5 pages don't back it."
-    how_to: The cars on the Y Hotel driveway can only be taken before Chapter 4 starts, so take them before the gate while free roam lasts.
+      note: "One origin: Game8 638531 (2026-11-23) with Beebom, MetaForge, Wanted State, Stealthy Gaming, ofzenandcomputing and gtabase (2026-12-12) copying it. Game8's live revision (2026-12-02) drops the loss from its Ocean Beach list and says the cars can be stolen again in Chapter 5, once the hotel is no longer the safehouse; gtabase and ofzenandcomputing copy the withdrawn 11-23 text. Game8's own Ocean Beach, Chapter 4 and Chapter 5 pages don't back a permanent loss, and no first-hand report confirms even the lock. PowerPyx and Reddit 1yld4rc show scripted cars taken from the hotel front during the stay. The row stays as a soft, unverified lock (ADR 0008 earliest cutoff); removing it is an owner decision. Round 11 (3-verified-items-trust-reaudit#1)."
+    how_to: Pricey cars spawn on the Y Hotel driveway. Guides report they can't be taken while the hotel is your home and that they come back later, so grab any you want before the gate.
     location: Y Hotel driveway.
     area: vice-beach
     sources:
@@ -325,6 +325,9 @@ items:
       - url: https://gta.wiki/w/Y_Hotel
         title: "gta.wiki: Y Hotel"
         accessed: "2026-11-28"
+      - url: https://game8.co/games/GTA-6/archives/638531
+        title: "Game8: Missables and points of no return"
+        accessed: "2026-12-17"
 
   - id: dye-pack-jammer
     title: Get the Dye Pack Jammer before robbing

@@ -21,10 +21,11 @@
 # cutoffs live in lost_at_mission.
 # Veteran Hunted, Thrillbillies, Twist Wrist, Smash, Grab, Check Out McKittrick Farm, Collect Chemicals for Kyle, Steal Vehicles for Moses, Collect Moses' Gift and the Circles of Hell encounter are no longer items: they are optional missions that stay open after the story, so they show under 'safe to leave'. moses-car-sales (open-ended sales), avery-pawn-job (its mission card vanishes partway through Chapter 2, per player reports) and kingpin-bowling-job (no cutoff sourced) stay items.
 # Pickups inside a mission are lost_at the next main mission: andys-jacket (Home Sweet Home). motel-rent is a price rise at Slam Dunk, not a loss.
-# Stats: levels are tracked on /stats (ADR 0009). motel-pool-weights is the stat item
-# tied to a loss (the motel goes at the gate; whether the pool does is disputed, so it
-# ships the safe reading, ADR 0008). range-focus and partner-workouts are kept by
-# owner decision although neither names a loss.
+# Stats: levels are tracked on /stats (ADR 0009). The motel stops being your home at
+# the gate, but its grounds, office and pool stay reachable (IGN; first-hand Chapter 3
+# videos) and players report the pool weights still work (round 11), so
+# motel-pool-weights names no loss. It, range-focus and partner-workouts are kept by
+# owner decision.
 # Not listed, on purpose: what to do for Lucia during the escape. It can't be
 # described without giving away the mission.
 
@@ -191,16 +192,15 @@ items:
         accessed: "2026-11-26"
 
   - id: motel-pool-weights
-    title: Use the motel pool weights while it's your base
+    title: Use the free motel pool weights
     category: Stats
     before_gate: checking-out
     visible_after_mission: ambulance-chaser
-    lost_at_mission: checking-out
-    verified: false
+    verified: true
     evidence:
-      basis: best-guess
-      note: "No source says the weights can be used after Checking Out. MapGenie's gym markers leave out the motel and no Chapter 3 footage shows the pool. One guide says nothing is locked out there; lost_at checking-out is kept as the earliest plausible end."
-    how_to: "The Starlet Motel stops being your home at the gate and its pool area may go with it, so use the free weight bench, kettlebells and squat rack there while you can. They train Strength at no cost, so you don't need a gym membership yet, and either character can use them."
+      basis: first-hand
+      note: "Four players in r/GTA6 1ykc2ze say the poolside kit still works after Checking Out. One adds that the partner can't work out alongside you there in Chapter 3. The one 'nothing there now' comment was withdrawn in a reply (it meant the motel no longer runs as a motel). IGN's Chapter 2 missables page and first-hand Chapter 3 return videos show the motel grounds stay reachable. No video shows a workout after the gate. No lost_at. Round 11 (2-unverified-items-checking-out#1)."
+    how_to: "Use the free weight bench, kettlebells and squat rack by the Starlet Motel pool. They train Strength at no cost, so you don't need a gym membership, and either character can use them. After three exercises the kit locks for a while. It stays usable after the motel stops being your home."
     location: Starlet Motel, by the pool fence and loungers.
     poi: starlet-motel-pool
     sources:
@@ -219,6 +219,12 @@ items:
       - url: https://gta.wiki/w/Starlet_Motel
         title: "gta.wiki: Starlet Motel"
         accessed: "2026-11-28"
+      - url: https://www.reddit.com/comments/1ykc2ze/_/19u5slmhvitj9/
+        title: "r/GTA6 1ykc2ze: pool weights still there and usable in Chapter 3 (plus #19u4zhav9wbuo, #19u54haamsi6b, #19u42snk04ft1)"
+        accessed: "2026-12-17"
+      - url: https://www.ign.com/wikis/gta-6/All_Chapter_2_Missables
+        title: "IGN: all Chapter 2 missables"
+        accessed: "2026-12-17"
 
   - id: ditch-the-ambulance
     title: Get rid of the escape ambulance
@@ -417,8 +423,8 @@ items:
     verified: false
     evidence:
       basis: best-guess
-      note: "Not lost at Checking Out: PowerPyx, Game8 JP, GameWith and IGN say the Kingpin alley comes back later. No source affirms the job after the story, so no lost_at is set. Valuables: IGN (editor played it) and Game8 JP both name the Crowex Octane 'Orca' watch and cash in the safe (PowerPyx calls the watch a Style collectible), and the owner's own play (first-hand) confirms the three valuables. IGN and Game8 JP say a code opens the safe without a bomb; the value 0300 is from Game8 JP (The Click agrees), matching the Reddit 'PERFECT' hint. The sticky-bomb wording comes from PowerPyx and VI Field Guide (a possible copy of PowerPyx) and is contradicted by IGN and Game8 JP. The roof hatch near the safe is one player's report and the Chapter 3 return after a cooldown is PowerPyx's alone, so the text states them plainly but only as tips. No source gives a cash amount."
-    how_to: "It's a robbery rather than a stranger job, offered around Coffee Break, and it pays plenty of cash and unique gear, which helps toward the $15,000. Kingpin Bowling is a Kolt & Associates operation with three key valuables. The Crowex Octane 'Orca' luxury watch (a Style collectible) sits on a small corner table in the south-east room beside the lanes. The Gutterball Moreland 850 lies on the north-east pool table. The safe is in the small north-east office, through the Storage door by the staff counter. It holds cash: key in 0300, or blow it with a sticky bomb from Ammu-Nation, though the blast burns some of the cash. Taking all three earns the Let's Go Bowling trophy, which pops shortly after you drive away. Anything you leave behind can be collected later: the alley can be hit again in Chapter 3 after a cooldown. A roof hatch also drops you near the safe."
+      note: "Not lost at Checking Out: Kingpin Bowling is a Kolt & Associates gang operation, and IGN's illegal operations page says these can be done at any time and aren't tied to a chapter, while PowerPyx says a cleared operation respawns after a while (Game8 JP and GameWith also say the alley comes back; KeenGamer agrees, possibly copying PowerPyx). No source says whether the job card itself, with its scenes, lasts after the story, so no lost_at is set. Valuables: IGN (editor played it) and Game8 JP both name the Crowex Octane 'Orca' watch and cash in the safe (PowerPyx calls the watch a Style collectible), and the owner's own play (first-hand) confirms the three valuables. IGN and Game8 JP say a code opens the safe without a bomb; the value 0300 is from Game8 JP (The Click agrees), matching the Reddit 'PERFECT' hint. The sticky-bomb wording comes from PowerPyx and VI Field Guide (a possible copy of PowerPyx) and is contradicted by IGN and Game8 JP. The roof hatch near the safe is one player's report, so the text gives it only as a tip. No source gives a cash amount. Round 11 (1-disputed-windows#6)."
+    how_to: "It's a robbery rather than a stranger job, offered around Coffee Break, and it pays plenty of cash and unique gear, which helps toward the $15,000. Kingpin Bowling is a Kolt & Associates operation with three key valuables. The Crowex Octane 'Orca' luxury watch (a Style collectible) sits on a small corner table in the south-east room beside the lanes. The Gutterball Moreland 850 lies on the north-east pool table. The safe is in the small north-east office, through the Storage door by the staff counter. It holds cash: key in 0300, or blow it with a sticky bomb from Ammu-Nation, though the blast burns some of the cash. Taking all three earns the Let's Go Bowling trophy, which pops shortly after you drive away. Anything you leave behind can be collected later: the alley can be hit again after a cooldown. A roof hatch also drops you near the safe."
     location: Kingpin Bowling Alley.
     area: port-gellhorn
     sources:
@@ -452,6 +458,12 @@ items:
       - url: https://www.reddit.com/comments/1y169y1/_/19t0ggat3waas/
         title: "r/GTA6 Chapter 2 help thread: roof hatch entry"
         accessed: "2026-11-29"
+      - url: https://www.ign.com/wikis/gta-6/Illegal_Operations
+        title: "IGN: Illegal Operations"
+        accessed: "2026-12-17"
+      - url: https://www.powerpyx.com/gta-6-all-illegal-gang-operations-locations/
+        title: "PowerPyx: all illegal gang operations"
+        accessed: "2026-12-17"
 
   - id: dominator-buggy
     title: Pick up the '67 Dominator Buggy (Ultimate Edition)

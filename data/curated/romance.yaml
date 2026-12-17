@@ -281,7 +281,7 @@ stakes:
   id: romance-stakes
   before_gate: sunset
   lines:
-    - "Right after Sunset, Jason and Lucia talk about staying together. Be at level 3 of 4 or higher when it comes."
+    - "Right after Sunset, Jason and Lucia talk about staying together. The choice to split up can still come later, so keep the meter at level 3 of 4 or higher from then on."
     - "At level 3 or 4 no breakup option comes up. At level 2 you can refuse it. At level 1 Lucia raises it and a timeout agrees."
     - "A breakup is permanent. Jason and Lucia stay criminal partners either way."
     - "Neglect can also lock you out of one ending."
@@ -289,7 +289,7 @@ stakes:
   lost_at_mission: sunset
   evidence:
     basis: two-sources
-    note: "IGN's and PowerPyx's Starting From Zero pages give the talk and its branches (as relationship-before-sunset does): at level 3 or 4 no breakup option comes up, at level 2 you can refuse it, at level 1 Lucia raises it and a timeout agrees; a breakup is permanent. KeenGamer, gta.wiki and VGC say the couple can't split for good; they mean Jason and Lucia stay criminal partners, which doesn't conflict with a permanent romantic breakup (ADR 0019). The ending line rests on VGC alone (B), which says neglect makes you miss dialogue and mission options and makes one ending inaccessible; it is kept as a can-line with no confidence word and no source named in the app, names no ending, and the split is here: gtabase (B) says Hot Together is needed for the best ending, KeenGamer does not mention a lost ending, and PowerPyx's hub says relationship status doesn't matter for trophies. The text names Sunset, the block's own before_gate (ADR 0002: a gate may be named, as an item names its own). Gate: Ocean Beach, before Sunset, lost at Sunset, all matching relationship-before-sunset (the late guess, ADR 0008): the warning goes with the row it echoes."
+    note: "IGN's and PowerPyx's Starting From Zero pages give the talk and its branches (as relationship-before-sunset does): at level 3 or 4 no breakup option comes up, at level 2 you can refuse it, at level 1 Lucia raises it and a timeout agrees; a breakup is permanent. Round 11: PowerPyx's Starting From Zero page (re-read 2026-12-17) gives the talk only in its quest description (they will discuss staying together or splitting up) and shows no level branches; the IGN extract could not be re-checked, so those branches rest on IGN alone. Game8 JP 844636 (tier A) and Beebom (independent footage and wording) put the actual split-up option at the start of a later mission, offered only at level 2 of 4 or lower and absent at 3 or higher; Critical Hits agrees. Most likely two scenes: a scripted talk after Sunset and the real choice later, so the text says only that the choice can come later and names no mission (ADR 0002); the warning stays gated at Sunset, the earliest plausible cutoff (ADR 0008). KeenGamer, gta.wiki and VGC say the couple can't split for good; they mean Jason and Lucia stay criminal partners, which doesn't conflict with a permanent romantic breakup (ADR 0019). The ending line rests on VGC alone (B), which says neglect makes you miss dialogue and mission options and makes one ending inaccessible; it is kept as a can-line with no confidence word and no source named in the app, names no ending, and the split is here: gtabase (B) says Hot Together is needed for the best ending, KeenGamer does not mention a lost ending, and PowerPyx's hub says relationship status doesn't matter for trophies. The text names Sunset, the block's own before_gate (ADR 0002: a gate may be named, as an item names its own). Gate: Ocean Beach, before Sunset, lost at Sunset, all matching relationship-before-sunset (the late guess, ADR 0008): the warning goes with the row it echoes."
   sources:
     - url: https://www.ign.com/wikis/gta-6/Starting_From_Zero_Walkthrough
       title: "IGN: Starting From Zero walkthrough"
@@ -303,3 +303,9 @@ stakes:
     - url: https://www.videogameschronicle.com/guide/gta-6-jason-lucia-relationship-levels-explained-how-to-improve-jason-and-lucias-relationship/
       title: "VGC: Jason and Lucia relationship levels explained"
       accessed: "2026-11-30"
+    - url: https://game8.jp/gta6/844636
+      title: "Game8 JP: GTA 6 endings and branch conditions"
+      accessed: "2026-12-17"
+    - url: https://beebom.com/gta-6-jason-lucia-break-up/
+      title: "Beebom: can Jason and Lucia break up"
+      accessed: "2026-12-17"

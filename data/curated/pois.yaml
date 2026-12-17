@@ -310,11 +310,10 @@ pois:
     stats: [Strength]
     fee: Free
     visible_after_mission: ambulance-chaser
-    lost_at_mission: checking-out
     area: port-gellhorn
     evidence:
-      basis: best-guess
-      note: Same entry as the checklist item motel-pool-weights, shown here with its countdown. No source says whether the weights stay usable after Checking Out; checking-out is the earliest plausible end. One first-hand Reddit report has swimming in the pool training Cardio; a single report, so it is not listed. Either character can use the kit.
+      basis: first-hand
+      note: Same entry as the checklist item motel-pool-weights. Four first-hand Reddit reports (r/GTA6 1ykc2ze) say the kit stays usable after Checking Out, so it has no countdown. One first-hand Reddit report has swimming in the pool training Cardio; a single report, so it is not listed. Either character can use the kit.
     sources:
       - url: https://www.youtube.com/watch?v=TuuspTxxL0w
         title: "Accelerated Ideas (YouTube): Chapter 2 gym location, Strength Workout on screen 0:03 and 0:58"
@@ -325,6 +324,9 @@ pois:
       - url: https://www.ign.com/wikis/gta-6/Chapter_2_Walkthrough_and_Guide
         title: "IGN: Chapter 2 walkthrough and guide"
         accessed: "2026-11-26"
+      - url: https://www.reddit.com/comments/1ykc2ze/_/19u5slmhvitj9/
+        title: "r/GTA6 1ykc2ze: pool weights still usable in Chapter 3"
+        accessed: "2026-12-17"
       - url: https://gta.wiki/w/Starlet_Motel
         title: "gta.wiki: Starlet Motel"
         accessed: "2026-11-28"
@@ -2538,10 +2540,10 @@ pois:
     kind: easter-egg
     visible_after_mission: gear-up
     area: capri
-    description: A house in Capri that keeps its Halloween decorations up all year.
+    description: A Halloween-decorated house on the corner of Fortuna St and Viola St in Capri.
     evidence:
-      basis: best-guess
-      note: "PowerPyx's curiosity list (tier A, curiosity 13) backs the place: a WAiNK curiosity scan in Capri, Mariana County. The description (Halloween decorations up all year) rests on VI Field Guide only, below the bar; kept as best-guess by owner ruling 2026-12-07. No source ties it to a mission. Gear Up, the Mariana County shops' gate, is taken as the latest plausible bound (ADR 0008)."
+      basis: two-sources
+      note: "PowerPyx's curiosity list (tier A) names it Halloween House, a WAiNK curiosity scan in Capri, Mariana County; PowerPyx's Leonida Man page parks the Ghosts Exposed Parkland in front of the Halloween-decorated house. IGN's Leonida Man page (tier A, independent) puts it on the corner of Fortuna St and Viola St. VI Field Guide and Postmode's first-hand upload say the decorations stay up all year; left out, as no tier-A source says so. No source ties it to a mission. Gear Up, the Mariana County shops' gate, is taken as the latest plausible bound (ADR 0008). Round 11 (vfg-pois-2544-2560)."
     sources:
       - url: https://vifieldguide.com/collectibles/waink-locations/
         title: "VI Field Guide: WAiNK scan locations"
@@ -2549,15 +2551,21 @@ pois:
       - url: https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/
         title: "PowerPyx: all curiosity scan locations"
         accessed: "2026-12-07"
+      - url: https://www.powerpyx.com/gta-6-leonida-man-standout-vehicle-locations/
+        title: "PowerPyx: Leonida Man standout vehicle locations"
+        accessed: "2026-12-17"
+      - url: https://www.ign.com/wikis/gta-6/Leonida_Man
+        title: "IGN: Leonida Man"
+        accessed: "2026-12-17"
   - id: spaceship-house
     name: Spaceship house
     kind: easter-egg
     visible_after_mission: ambulance-chaser
     area: ambrosia
-    description: A house in Ambrosia built to look like a landed spaceship.
+    description: A house on Cedar St in western Ambrosia with a home-made lunar lander on its roof.
     evidence:
-      basis: best-guess
-      note: "PowerPyx's curiosity list (tier A, curiosity 31) backs the place: a WAiNK curiosity scan in Ambrosia, Kelly County. The description (a house built like a landed spaceship) rests on VI Field Guide only, below the bar; kept as best-guess by owner ruling 2026-12-07. No source ties it to a mission; Kelly County opens as the base in Chapter 2 with Ambulance Chaser, as for the Starlet Motel pool, so that is the latest plausible gate (ADR 0008)."
+      basis: two-sources
+      note: "PowerPyx's curiosity list (tier A) names it Spaceship House, a WAiNK curiosity scan in Ambrosia, Kelly County; PowerPyx's Ratface card list puts a card on top of its lunar lander. IGN's tattoo magazine list (tier A, independent) places the spaceship house on Cedar St in western Ambrosia. First-hand uploads (Postmode, Gameplayrj) show the rooftop module. No source ties it to a mission; Kelly County opens as the base in Chapter 2 with Ambulance Chaser, as for the Starlet Motel pool, so that is the latest plausible gate (ADR 0008). Round 11 (vfg-pois-2544-2560)."
     sources:
       - url: https://vifieldguide.com/collectibles/waink-locations/
         title: "VI Field Guide: WAiNK scan locations"
@@ -2565,6 +2573,15 @@ pois:
       - url: https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/
         title: "PowerPyx: all curiosity scan locations"
         accessed: "2026-12-07"
+      - url: https://www.powerpyx.com/gta-6-the-legends-of-ratface-collectible-card-set-locations/
+        title: "PowerPyx: The Legends of Ratface card locations"
+        accessed: "2026-12-17"
+      - url: https://www.ign.com/wikis/gta-6/All_Tattoo_Magazines
+        title: "IGN: all tattoo magazines"
+        accessed: "2026-12-17"
+      - url: https://www.youtube.com/watch?v=tdf8zzMoTW8
+        title: "Postmode (YouTube): Spaceship House WAiNK curiosity, raw footage"
+        accessed: "2026-12-17"
   - id: tv-killers-apartment
     name: The TV killer's apartment
     kind: easter-egg
