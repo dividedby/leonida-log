@@ -209,12 +209,15 @@ items:
         accessed: "2026-11-28"
 
   - id: montys-pistol
-    title: Grab Monty's 1992 Pistol in The Missing Link
+    title: Grab Monty's 1922 Pistol in The Missing Link
     category: Collectibles
     before_gate: the-cartel-heist
     visible_after_mission: the-missing-link
     lost_at_mission: safe-word
     verified: true
+    evidence:
+      basis: safe-bound
+      note: "Name: IGN (Chapter 3 missables, Unique Pistol Variants heading and text) and PowerPyx's all-weapon list give Monty's 1922; the earlier 1992 was a typo (IGN's variants table also prints 1992). Cutoff re-checked 2026-12-17 against PowerPyx's all-weapon list (tier A), which tags it MISSABLE but adds a fallback: if you missed it and killed Monty at the end by lowering him into the pool, the pistol lies at the side of the pool, with a gator guarding it. That is one source, it applies to the kill ending only, and it gives no end date; IGN (tier A, photo room, missable) and the VI Field Guide (room shut for good once you leave the warehouse) have no fallback. It is not shown that the pistol survives a later mission, so the cutoff stays at the earliest plausible, the next main mission (ADR 0008). The text does not offer the pool as a second chance."
     how_to: After you beat the first enemy in the shootout, go back to the photo room and take the pistol from the floor. It's only there during this mission.
     location: The photo room.
     area: watson-bay
@@ -237,6 +240,18 @@ items:
       - url: https://gta.wiki/w/The_Missing_Link
         title: "gta.wiki: The Missing Link"
         accessed: "2026-11-29"
+      - url: https://www.powerpyx.com/gta-6-all-weapon-variants-locations/
+        title: "PowerPyx: all weapon variants and locations"
+        accessed: "2026-12-17"
+      - url: https://www.ign.com/wikis/gta-6/All_Chapter_3_Missables
+        title: "IGN: all Chapter 3 missables"
+        accessed: "2026-12-17"
+      - url: https://www.ign.com/wikis/gta-6/Unique_Pistol_Variants
+        title: "IGN: unique pistol variants"
+        accessed: "2026-12-17"
+      - url: https://vifieldguide.com/walkthrough/the-missing-link/
+        title: "VI Field Guide: The Missing Link walkthrough"
+        accessed: "2026-12-17"
 
   - id: gils-kalinga
     title: Crack the practice safe for Gil's Kalinga .50
