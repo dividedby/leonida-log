@@ -184,6 +184,7 @@ All notable changes to this project are documented in this file. The format is b
 
 ### Security
 
+- npm minor and patch bumps (Dependabot #195): next and eslint-config-next 16.4.6 → 16.5.1, node-html-parser 9.0.7 → 9.0.21, tsx 4.23.15 → 4.23.16, jsdom 31.0.1 → 31.3.0, prettier 3.10.1 → 3.10.2, eslint-config-prettier 10.1.9 → 10.2.0 and @types/node 26.6.11 → 26.6.12. The lockfile refresh also moves the transitive css-what 6.2.2 → 8.1.0 (Dependabot alerts 4, 5 and 6, moderate) and minimatch 11.0.9 → 11.0.13 (alert 3, low), which clears every open alert.
 - cross-spawn 7.0.6 → 7.1.2 in `pnpm-lock.yaml` (Dependabot alert 2, GHSA-ghv9-86vm-4v8m: command injection when spawning batch files on Windows). ESLint pulls it in, and its `^7.0.6` range already allows the fix, so no override and no `package.json` change. Dev dependency only, and the app runs on Linux.
 
 ## [0.6.0] - 2026-12-01
