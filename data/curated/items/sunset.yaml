@@ -195,10 +195,9 @@ items:
     verified: true
     evidence:
       basis: safe-bound
-      note: 'Area (plan v3 step 6): vice-city, from the VI Field Guide walkthrough line "Area Vice City". The pickup is backed by PowerPyx''s VCIA Takedown walkthrough (tier A), which has Jason defending Andrea at the end; gtabase gives the full name Goodwin Francisco''s LMG 6, says it can''t be modded and lists no purchase route; the VI Field Guide says it is yours to keep. Missable after the mission: the VI Field Guide only (walkthrough page; its missables page says only ''only yours if you pick it up during the last fight''); PowerPyx and gtabase are silent, so the cutoff is the earliest plausible one and is kept as a safe bound (ADR 0008). Real cutoff is the van step inside VCIA Takedown; sunset is the next main mission in missions.yaml (VI Field Guide numbers VCIA Takedown 84 and Sunset 85; the gtabase mission page also names Sunset next, PowerPyx names Tie Up Loose Ends).'
+      note: 'Area (plan v3 step 6): vice-city, from the VI Field Guide walkthrough line "Area Vice City". The pickup is backed by PowerPyx''s VCIA Takedown walkthrough (tier A), which has Jason defending Andrea at the end; gtabase gives the full name Goodwin Francisco''s LMG 6, says it can''t be modded and lists no purchase route; the VI Field Guide says it is yours to keep. Missable after the mission: the VI Field Guide only (walkthrough page; its missables page says only ''only yours if you pick it up during the last fight''); PowerPyx and gtabase are silent, so the cutoff is the earliest plausible one and is kept as a safe bound (ADR 0008). Area dropped (round 11, owner ruling 2026-12-17): it rested on the VI Field Guide alone (tier B). Real cutoff is the van step inside VCIA Takedown; sunset is the next main mission in missions.yaml (VI Field Guide numbers VCIA Takedown 84 and Sunset 85; the gtabase mission page also names Sunset next, PowerPyx names Tie Up Loose Ends).'
     how_to: "In the last shootout as Jason, while you hold off NOOSE so Andrea can load the bags, Francisco's own LMG 6 lies on the ground. Pick it up before you get in the van. It's a unique variant you keep, and you can't come back for it after the mission. The standard LMG 6 at Ammu-Nation is a different gun."
     location: On the ground where Jason defends Andrea.
-    area: vice-city
     sources:
       - url: https://vifieldguide.com/walkthrough/vcia-takedown/
         title: "VI Field Guide: VCIA Takedown walkthrough"
@@ -219,17 +218,41 @@ items:
         title: "gtabase: LMG 6"
         accessed: "2026-11-29"
 
+  - id: hear-out-pool-bar-man
+    title: Hear out the man at the pool bar
+    category: General
+    before_gate: sunset
+    visible_after_mission: another-life
+    lost_at_mission: company-cars
+    verified: true
+    evidence:
+      basis: explicit-source
+      note: "IGN's Pool Day walkthrough (2026-11-25) and All Chapter 4 Missables page (2026-12-02) are one source: when a man approaches Jason at the Y Hotel pool bar, walking off and ignoring him means he gives up, you never get his number and you miss the optional mission he leads to, while accepting or declining both give you his number. PowerPyx covers only accept and decline. One Reddit report (1ycvrxm) retriggered him later in free roam after skipping the prompt; a walk-away is untested, so the warning is kept (ADR 0008). The scene is unmarked and follows Another Life, so visibility is Another Life and the cutoff is the next main mission, Company Cars, the anchor of the mission it leads to (attend-eddie-acostas-party in missions.yaml). The text names neither the optional mission nor its title (ADR 0002). Added round 11, owner ruling 2026-12-17."
+    how_to: At the Y Hotel pool bar a man approaches Jason. Hear him out instead of walking off and ignoring him. Accepting or declining both work, but walking away means you never get his number and miss what he leads to.
+    location: Y Hotel pool bar.
+    area: vice-beach
+    sources:
+      - url: https://www.ign.com/wikis/gta-6/All_Chapter_4_Missables
+        title: "IGN: All Chapter 4 missables"
+        accessed: "2026-12-17"
+      - url: https://www.ign.com/wikis/gta-6/Pool_Day_Walkthrough
+        title: "IGN: Pool Day walkthrough"
+        accessed: "2026-12-17"
+      - url: https://www.powerpyx.com/gta-6-pool-day-walkthrough/
+        title: "PowerPyx: GTA 6 Pool Day walkthrough"
+        accessed: "2026-12-17"
+
   - id: abe-law-firm-fee
     title: Have $75,000 in BuckMe for Abe's law firm
     category: Money
     before_gate: sunset
-    # Visibility: the fee text arrives right after Party Hard (KeenGamer's order, ours) or after Heavy Lifting (PowerPyx's). ADR 0008's latest plausible point, heavy-lifting, is not used: in our order the unpaid fee blocks the story before Heavy Lifting, so the item would never show while it matters. party-hard leaks nothing in either order.
+    # Visibility: the fee text arrives right after Party Hard (KeenGamer's order, ours) or after Heavy Lifting (PowerPyx's). Where the unpaid fee stalls the story is split: PowerPyx and VI Field Guide say straight away; allthings.how only shows the next story entry once the fee is paid; IGN's next-mission page says 'if you haven't paid already', so one more mission may be playable unpaid; save-garage (from guides) puts the wait at a later phone call. ADR 0008's latest plausible point, heavy-lifting, is not used, so the item shows while it matters; party-hard leaks nothing in either order.
     visible_after_mission: party-hard
     verified: true
     evidence:
       basis: two-sources
-      note: "PowerPyx Chapter 4 walkthrough (explicit; its full list agrees) plus an independent r/GTA6 Chapter 4 reply on sending $75k to the lawyers. VI Field Guide agrees fact for fact (timing, amount, BuckMe, story block) and may copy PowerPyx. Paying through BuckMe is stated (PowerPyx says 'via BuckMe'); that it must be a held balance rather than checking is inferred. Separate from the Chapter 5 BuckMe fee ($150,000, first-hand Reddit comment), which falls after every gate. No lost_at_mission: nothing is lost, the story waits."
-    how_to: "Right after Party Hard, Abe's law firm texts you for his fee: $75,000, paid from the BuckMe app. It completes the moment you pay, but the story won't move on until you do, so keep $75,000 in BuckMe."
+      note: "PowerPyx Chapter 4 walkthrough (explicit; its full list agrees) plus an independent r/GTA6 Chapter 4 reply on sending $75k to the lawyers. VI Field Guide agrees fact for fact (timing, amount, BuckMe, story block) and may copy PowerPyx. Paying through BuckMe is stated (PowerPyx says 'via BuckMe'); that it must be a held balance rather than checking is inferred. Separate from the Chapter 5 BuckMe fee ($150,000, first-hand Reddit comment), which falls after every gate. No lost_at_mission: nothing is lost, the story waits. Round 11: GameWith's Chapter 4 chart (independent) and IGN agree on $75,000 to the Lucretia Law Group via BuckMe after Party Hard; IGN says it can be paid in parts. Where the story stalls if it is unpaid is split (PowerPyx and VI Field Guide say straight away; IGN implies the next mission can be played first)."
+    how_to: "Right after Party Hard, Abe's law firm texts you for his fee: $75,000, paid from the BuckMe app. You can pay it in parts; it completes when the full $75,000 is in, and the story stalls until then, so build up $75,000 in BuckMe."
     sources:
       - url: https://www.powerpyx.com/gta-6-pay-abes-fee-walkthrough/
         title: "PowerPyx: Abe's fee (Chapter 4) walkthrough"
@@ -237,6 +260,12 @@ items:
       - url: https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/
         title: "PowerPyx: GTA 6 full walkthrough, all missions"
         accessed: "2026-11-29"
+      - url: https://gamewith.jp/gta6/588570
+        title: "GameWith: Chapter 4 walkthrough chart"
+        accessed: "2026-12-17"
+      - url: https://www.ign.com/wikis/gta-6/Photo/Shoot_Walkthrough
+        title: "IGN: next Chapter 4 mission walkthrough (What to Do Next: Abe's fee)"
+        accessed: "2026-12-17"
       - url: https://vifieldguide.com/guides/missables/
         title: "VI Field Guide: missables"
         accessed: "2026-11-29"

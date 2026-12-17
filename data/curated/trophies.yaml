@@ -804,7 +804,7 @@ trophies:
       - partner-workouts
     evidence:
       basis: two-sources
-      note: "Hidden. Both guides: after coffee-break. The stat levels are on /stats (ADR 0009); jason-gym and motel-pool-weights also train it but go away, so only the partner workouts are linked."
+      note: "Hidden. Both guides: after coffee-break. The stat levels are on /stats (ADR 0009); jason-gym also trains it but goes away, and motel-pool-weights also trains it but no longer names a loss (round 11), so only the partner workouts are linked."
     sources:
       - url: https://psnprofiles.com/trophies/43531-grand-theft-auto-vi
         title: "PSNProfiles: Grand Theft Auto VI trophies"

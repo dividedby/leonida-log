@@ -82,11 +82,12 @@ describe("/stats", () => {
   });
 
   it("shows a reached place with its name, area, stat, fee and countdown", () => {
+    state.current = "down-to-earth";
     const places = section(render(), "Where to train");
-    expect(places).toContain("Starlet Motel pool weights");
-    expect(places).toContain("Port Gellhorn");
+    expect(places).toContain("Jason&#x27;s back-deck weights");
+    expect(places).toContain("Key Lento");
     expect(places).toMatch(/Strength · Free/);
-    expect(places).toContain("Closes in 9 missions");
+    expect(places).toContain("Closes in 6 missions");
     // No checkbox and no chevron on a place.
     expect(places).not.toContain('type="checkbox"');
     expect(places).not.toContain("<a ");
@@ -94,13 +95,13 @@ describe("/stats", () => {
     expect(places).toMatch(/<span class="[^"]*count[^"]*">1<\/span>/);
   });
 
-  // The motel pool weights close at Checking Out, 9 missions on from here.
+  // The back-deck weights close at Tourist Trap, 6 missions on from Down to Earth.
   it.each([
-    { current: "ambulance-chaser", label: "Closes in 9 missions", soon: false },
-    { current: "slam-dunk", label: "Closes in 4 missions", soon: false },
-    { current: "breakfast-run", label: "Closes in 3 missions", soon: true },
+    { current: "down-to-earth", label: "Closes in 6 missions", soon: false },
+    { current: "day-release", label: "Closes in 4 missions", soon: false },
+    { current: "swamped", label: "Closes in 3 missions", soon: true },
     {
-      current: "afternoon-delight",
+      current: "recalibration",
       label: "Do this before your next story mission",
       soon: true,
     },
@@ -113,6 +114,14 @@ describe("/stats", () => {
       expect(places.includes("Soon lost")).toBe(soon);
     },
   );
+
+  it("shows the motel pool weights with no countdown once the motel is reached", () => {
+    const places = section(render(), "Where to train");
+    expect(places).toContain("Starlet Motel pool weights");
+    expect(places).toContain("Port Gellhorn");
+    expect(places).not.toContain("Closes in");
+    expect(places).not.toContain("Soon lost");
+  });
 
   it("shows a place with no countdown and no chips", () => {
     state.current = "making-gainz";
