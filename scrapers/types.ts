@@ -100,7 +100,7 @@ export interface SourceModule {
   hosts: string[];
   /** Per-host minimum gap in ms. Default 5000. */
   minIntervalMs?: number;
-  /** Network page fetches per run. Default 40. */
+  /** Network page fetches per weekly run. Default 40. Never-fetched pages come first; `--backfill` has its own cap. */
   maxPagesPerRun?: number;
   method: "wp-rest" | "sitemap" | "html-index" | "github-api" | "rss";
   /** Has a cheap feed that `--feed-only` polls between full runs (see `SourceContext.feedOnly`). */
@@ -128,3 +128,6 @@ export interface SourceModule {
 }
 
 export const DEFAULT_MAX_PAGES_PER_RUN = 40;
+
+/** `--backfill` page fetches per source per invocation: 300 x 5 s = 25 minutes, inside the 45 minute unit timeout. */
+export const DEFAULT_BACKFILL_MAX = 300;
