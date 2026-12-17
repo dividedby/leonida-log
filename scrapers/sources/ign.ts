@@ -13,8 +13,9 @@ export const ign: SourceModule = {
   enabled: true,
   hosts: ["www.ign.com"],
   method: "sitemap",
-  // VI Field Guide's cap; at the 5 s host gap a full run takes 25+ minutes.
-  maxPagesPerRun: 300,
+  // Weekly cap, 40 x 5 s is about 3 minutes; the never-fetched backlog (about
+  // 1,600 pages) is for `pnpm scrape --backfill --source ign`.
+  maxPagesPerRun: 40,
   async discover(ctx) {
     const sitemap = await readSitemap(ctx.fetch, SITEMAP);
     return sitemap.entries.map((e) => ({

@@ -3,7 +3,11 @@ import { gzipSync } from "node:zlib";
 import { describe, expect, it } from "vitest";
 import { createPoliteFetcher } from "../fetch/politeFetch";
 import { fakeNetwork, type FakeRoutes } from "../test-helpers";
-import type { PageRef, SourceModule } from "../types";
+import {
+  DEFAULT_MAX_PAGES_PER_RUN,
+  type PageRef,
+  type SourceModule,
+} from "../types";
 import { SOURCES } from "./index";
 import { game8jp } from "./game8jp";
 import { gamewith } from "./gamewith";
@@ -412,5 +416,26 @@ describe("vifieldguide", () => {
     expect(vifieldguide.extract!(bumped, "u").hash).toBe(
       vifieldguide.extract!(html, "u").hash,
     );
+  });
+});
+
+describe("weekly fetch caps", () => {
+  it("gives the two large sitemap sources 150 page fetches a run", () => {
+    expect(gtabase.maxPagesPerRun).toBe(150);
+    expect(gamewith.maxPagesPerRun).toBe(150);
+  });
+
+  it("keeps the worst case of one weekly run's page fetches inside the 45 minute unit timeout, with room for discovery and retries", () => {
+    const FETCH_BUDGET_MS = 37 * 60_000;
+    const worstCase = SOURCES.filter(
+      (m) => m.enabled && ["sitemap", "html-index"].includes(m.method),
+    ).reduce(
+      (sum, m) =>
+        sum +
+        (m.maxPagesPerRun ?? DEFAULT_MAX_PAGES_PER_RUN) *
+          (m.minIntervalMs ?? 5000),
+      0,
+    );
+    expect(worstCase).toBeLessThanOrEqual(FETCH_BUDGET_MS);
   });
 });
