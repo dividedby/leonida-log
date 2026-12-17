@@ -446,6 +446,43 @@ describe("--backfill", () => {
   });
 });
 
+describe("--backfill with a fallback", () => {
+  it("maps only never-fetched pages, never one that already has text", async () => {
+    const D = "https://guide.test/d";
+    const arch = (u: string) => u.replace("guide.test", "archive.test");
+    const t = setup(
+      {
+        [D]: { body: html("D", "Stored text of D.") },
+        [A]: { status: 403 },
+        [arch(B)]: { body: html("B", "Archived B.") },
+        [arch(D)]: { body: html("D", "Archived D, different.") },
+      },
+      () => [
+        { url: D, remoteModified: "2026-11-25T00:00:00Z" },
+        { url: A, remoteModified: "2026-10-02T00:00:00Z" },
+        { url: B, remoteModified: "2026-10-01T00:00:00Z" },
+      ],
+      {
+        fallback: async () =>
+          [B, D].map((url) => ({
+            url,
+            fetchUrl: arch(url),
+            remoteModified: "2026-11-25T00:00:00Z",
+          })),
+      },
+    );
+    await t.scrape({ since: "2026-11-01" });
+    expect(t.cands()).toHaveLength(1);
+
+    await t.scrape({ backfill: true });
+    expect(t.net.pageCalls().map((c) => c.url)).not.toContain(arch(D));
+    const byUrl = Object.fromEntries(t.rows().map((r) => [r.url, r]));
+    expect(byUrl[D].extract).toContain("Stored text of D.");
+    expect(byUrl[B].extract).toContain("Archived B.");
+    expect(t.cands()).toHaveLength(1);
+  });
+});
+
 describe("recorded failures", () => {
   const EMPTY = "<html><body><main></main></body></html>";
   const failures = [

@@ -527,6 +527,12 @@ export async function runScrape(opts: RunOptions): Promise<SourceStats[]> {
         return { ref, row, pending: !row || isPending(row) };
       });
       queued.sort(priority);
+      if (opts.backfill) {
+        // Backfill never touches a page that already has text, whatever the module maps.
+        for (let i = queued.length - 1; i >= 0; i--) {
+          if (!queued[i].pending) queued.splice(i, 1);
+        }
+      }
       const taken = new Set(mapped.map((r) => r.url));
       stats.deferred += stopped.filter((q) => !taken.has(q.ref.url)).length;
       log(

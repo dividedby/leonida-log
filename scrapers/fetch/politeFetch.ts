@@ -23,8 +23,8 @@ const RETRY_BACKOFF_MS = 10_000;
 /**
  * Retries across the whole run, all sources and hosts. Each costs at most its
  * wait plus one request (60 s + 30 s), so retries add at most 12 min to a run.
- * The first server run took ~23 min with none, under the scrape unit's 45 min
- * TimeoutStartSec.
+ * The weekly worst case is 109 min with every cap spent (scrapers/README.md,
+ * Run time), inside the scrape unit's 150 min TimeoutStartSec.
  */
 const RETRY_BUDGET_PER_RUN = 8;
 

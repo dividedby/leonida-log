@@ -13,9 +13,9 @@ export const ign: SourceModule = {
   enabled: true,
   hosts: ["www.ign.com"],
   method: "sitemap",
-  // Weekly cap, 40 x 5 s is about 3 minutes; the never-fetched backlog (about
-  // 1,600 pages) is for `pnpm scrape --backfill --source ign`.
-  maxPagesPerRun: 40,
+  // 300 x 6.5 s is about 33 minutes. The weekly caps together set the scrape
+  // unit's TimeoutStartSec (deploy/leonida-log-scrape.service; sources.test.ts).
+  maxPagesPerRun: 300,
   async discover(ctx) {
     const sitemap = await readSitemap(ctx.fetch, SITEMAP);
     return sitemap.entries.map((e) => ({

@@ -5,6 +5,8 @@ import { createPoliteFetcher } from "../fetch/politeFetch";
 import { fakeNetwork, type FakeRoutes } from "../test-helpers";
 import {
   DEFAULT_MAX_PAGES_PER_RUN,
+  DISCOVERY_MS,
+  FETCH_RESPONSE_MS,
   type PageRef,
   type SourceModule,
 } from "../types";
@@ -425,17 +427,23 @@ describe("weekly fetch caps", () => {
     expect(gamewith.maxPagesPerRun).toBe(150);
   });
 
-  it("keeps the worst case of one weekly run's page fetches inside the 45 minute unit timeout, with room for discovery and retries", () => {
-    const FETCH_BUDGET_MS = 37 * 60_000;
-    const worstCase = SOURCES.filter(
+  it("keeps a weekly run with every cap spent, plus a quarter of margin, inside the scrape unit's TimeoutStartSec", () => {
+    const unit = readFileSync(
+      new URL("../../deploy/leonida-log-scrape.service", import.meta.url),
+      "utf8",
+    );
+    const timeoutMs =
+      Number(/^TimeoutStartSec=(\d+)min$/m.exec(unit)?.[1]) * 60_000;
+    const fetchMs = SOURCES.filter(
       (m) => m.enabled && ["sitemap", "html-index"].includes(m.method),
     ).reduce(
       (sum, m) =>
         sum +
         (m.maxPagesPerRun ?? DEFAULT_MAX_PAGES_PER_RUN) *
-          (m.minIntervalMs ?? 5000),
+          ((m.minIntervalMs ?? 5000) + FETCH_RESPONSE_MS),
       0,
     );
-    expect(worstCase).toBeLessThanOrEqual(FETCH_BUDGET_MS);
+    expect(timeoutMs).toBeGreaterThan(0);
+    expect((fetchMs + DISCOVERY_MS) * 1.25).toBeLessThanOrEqual(timeoutMs);
   });
 });

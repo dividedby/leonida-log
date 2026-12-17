@@ -17,8 +17,9 @@ export const vifieldguide: SourceModule = {
   method: "sitemap",
   // The whole site is GTA 6, so every sitemap URL is a guide page. The Atom
   // feed carries summaries only and is not used.
-  // Weekly cap; the first full read of the site is `pnpm scrape --backfill`.
-  maxPagesPerRun: 40,
+  // Covers the whole site. The weekly caps together set the scrape unit's
+  // TimeoutStartSec (deploy/leonida-log-scrape.service; sources.test.ts).
+  maxPagesPerRun: 300,
   reportNote:
     "Tier A until proven otherwise: can carry a value alone; record 'VI Field Guide only' in the evidence note.",
   async discover(ctx) {

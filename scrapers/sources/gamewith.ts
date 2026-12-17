@@ -11,7 +11,7 @@ export const gamewith: SourceModule = {
   enabled: true,
   hosts: ["gamewith.jp"],
   method: "sitemap",
-  // About 12 minutes at the 5 s host gap: see gtabase.
+  // About 16 minutes at 6.5 s a fetch: see gtabase.
   maxPagesPerRun: 150,
   async discover(ctx) {
     const sitemap = await readSitemap(ctx.fetch, SITEMAP);

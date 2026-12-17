@@ -7,7 +7,12 @@ import { DEFAULT_REPORT_DIR, renderReport, writeReport } from "./report";
 import { runScrape, selectSources } from "./run";
 import { SOURCES } from "./sources";
 import { candidatesSince, pruneMisses, purgeSource, topMisses } from "./store";
-import { DEFAULT_BACKFILL_MAX, type SourceModule } from "./types";
+import {
+  DEFAULT_BACKFILL_MAX,
+  DISCOVERY_MS,
+  FETCH_RESPONSE_MS,
+  type SourceModule,
+} from "./types";
 import { captures, rawCaptureUrl } from "./wayback";
 
 const USAGE = `Usage: pnpm scrape [--source x[,y]] [--since YYYY-MM-DD] [--report-only] [--dry-run] [--github-search]
@@ -22,7 +27,7 @@ const USAGE = `Usage: pnpm scrape [--source x[,y]] [--since YYYY-MM-DD] [--repor
   --dry-run      fetch and diff but write nothing (no database rows, no report)
   --github-search  run the github source's repo search now (it otherwise runs once a week)
   --backfill     fetch only pages never fetched (baselines, pages a cap deferred), newest first; stores their text, emits no candidates, writes no report. Run one source per invocation
-  --max          with --backfill: page fetches per source (default ${DEFAULT_BACKFILL_MAX}, about 25 minutes at 5 s a page)
+  --max          with --backfill: page fetches per source (default ${DEFAULT_BACKFILL_MAX}, about 33 minutes at 6.5 s a page)
   --feed-only    poll only the sources that have a feed (keengamer), one request each; writes no report
   --purge        delete a source's tracked pages and candidates (also for ids no longer in the registry); nothing else runs
   --wayback      list Wayback captures of a URL (trailing * means prefix); no database writes
@@ -39,8 +44,12 @@ export const MISS_RETENTION_DAYS = 90;
  */
 export const FEED_DEADLINE_MS = 180_000;
 const FEED_RETRY_BUDGET = 2;
-/** Backfill estimate above this gets a warning; the unit's TimeoutStartSec is 45 minutes, discovery and retries need room. */
-const BACKFILL_UNIT_MINUTES = 38;
+/**
+ * A backfill is run by hand, outside any systemd timeout; an estimate above this
+ * (one source at the default cap is about 38 minutes) gets a warning to run one
+ * source at a time.
+ */
+const BACKFILL_WARN_MINUTES = 45;
 
 export interface CliDeps {
   modules?: SourceModule[];
@@ -204,20 +213,23 @@ export async function runCli(
       return 1;
     }
     if (backfill) {
+      const pageModules = modules.filter((m) => !m.watch);
       const minutes = Math.ceil(
-        modules
-          .filter((m) => !m.watch)
-          .reduce(
-            (sum, m) => sum + backfillMax * (m.minIntervalMs ?? 5000),
+        (DISCOVERY_MS +
+          pageModules.reduce(
+            (sum, m) =>
+              sum +
+              backfillMax * ((m.minIntervalMs ?? 5000) + FETCH_RESPONSE_MS),
             0,
-          ) / 60_000,
+          )) /
+          60_000,
       );
       log(
-        `backfill: up to ${backfillMax} page fetches per source, about ${minutes} minute(s) at most for ${modules.filter((m) => !m.watch).length} source(s)`,
+        `backfill: up to ${backfillMax} page fetches per source, about ${minutes} minute(s) at most for ${pageModules.length} source(s), discovery included`,
       );
-      if (minutes > BACKFILL_UNIT_MINUTES) {
+      if (minutes > BACKFILL_WARN_MINUTES) {
         log(
-          `warning: over ${BACKFILL_UNIT_MINUTES} minutes; the scrape unit is killed at 45. Use --source for one source, or a smaller --max`,
+          `warning: over ${BACKFILL_WARN_MINUTES} minutes. Use --source for one source, or a smaller --max`,
         );
       }
     }
