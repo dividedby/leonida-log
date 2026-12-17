@@ -616,7 +616,7 @@ items:
     romance: true
     evidence:
       basis: safe-bound
-      note: "romance: true (ADR 0019; read 2026-11-30): Game Checklists' missables guide says each repair raises Lucia's relationship level, gtabase's relationship guide lists repairing Jason's house early as a raiser (flagged missable), and KeenGamer's Chapter 1 guide says the repairs raise her level. VGC, GIGA and KeenGamer give the deadline; IGN says repairs can still be made afterwards. Buck Me now comes before Clean Up After Donnie (owner ruling, #55). No source says in which of the pair Lucia is collected, so the cutoff takes the first mission after Coming Home, buck-me, the earliest plausible (ADR 0008); the entry still ends after Coming Home."
+      note: "romance: true (ADR 0019; read 2026-11-30): Game Checklists' missables guide says each repair raises Lucia's relationship level, gtabase's relationship guide lists repairing Jason's house early as a raiser (flagged missable), and KeenGamer's Chapter 1 guide says the repairs raise her level. VGC, GIGA and KeenGamer give the deadline; IGN says repairs can still be made afterwards. Lucia is picked up at Hamlet Correctional inside Coming Home (GameWith; allthings.how), so the cutoff is the next main mission, the earliest the gate can hold (ADR 0008); the entry still ends after Coming Home."
     how_to: Do the repairs around the house (steps, roof, railing and bedroom wall) before you collect Lucia. The relationship bonus only counts if they're done by then, and skipping them lowers her starting level.
     location: Jason's house.
     poi: jasons-house
@@ -651,6 +651,12 @@ items:
       - url: https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/
         title: "KeenGamer: Chapter 1 missables guide"
         accessed: "2026-11-30"
+      - url: https://gamewith.jp/gta6/588325
+        title: "GameWith JP: Chapter 1 mission chart (Japanese)"
+        accessed: "2026-12-17"
+      - url: https://allthings.how/gta-6-chapter-1-missions-list/
+        title: "allthings.how: GTA 6 Chapter 1 missions list"
+        accessed: "2026-12-17"
 
   - id: relationship-building
     title: Build your relationship with Lucia
