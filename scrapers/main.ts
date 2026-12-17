@@ -7,10 +7,11 @@ import { DEFAULT_REPORT_DIR, renderReport, writeReport } from "./report";
 import { runScrape, selectSources } from "./run";
 import { SOURCES } from "./sources";
 import { candidatesSince, pruneMisses, purgeSource, topMisses } from "./store";
-import type { SourceModule } from "./types";
+import { DEFAULT_BACKFILL_MAX, type SourceModule } from "./types";
 import { captures, rawCaptureUrl } from "./wayback";
 
 const USAGE = `Usage: pnpm scrape [--source x[,y]] [--since YYYY-MM-DD] [--report-only] [--dry-run] [--github-search]
+       pnpm scrape --backfill [--source x[,y]] [--max N] [--dry-run]
        pnpm scrape --feed-only [--dry-run]
        pnpm scrape --purge <source>
        pnpm scrape --wayback <url[*]> [--since YYYY-MM-DD]
@@ -20,6 +21,8 @@ const USAGE = `Usage: pnpm scrape [--source x[,y]] [--since YYYY-MM-DD] [--repor
   --report-only  regenerate the changed-since report from the database, no fetching
   --dry-run      fetch and diff but write nothing (no database rows, no report)
   --github-search  run the github source's repo search now (it otherwise runs once a week)
+  --backfill     fetch only pages never fetched (baselines, pages a cap deferred), newest first; stores their text, emits no candidates, writes no report. Run one source per invocation
+  --max          with --backfill: page fetches per source (default ${DEFAULT_BACKFILL_MAX}, about 25 minutes at 5 s a page)
   --feed-only    poll only the sources that have a feed (keengamer), one request each; writes no report
   --purge        delete a source's tracked pages and candidates (also for ids no longer in the registry); nothing else runs
   --wayback      list Wayback captures of a URL (trailing * means prefix); no database writes
@@ -36,6 +39,8 @@ export const MISS_RETENTION_DAYS = 90;
  */
 export const FEED_DEADLINE_MS = 180_000;
 const FEED_RETRY_BUDGET = 2;
+/** Backfill estimate above this gets a warning; the unit's TimeoutStartSec is 45 minutes, discovery and retries need room. */
+const BACKFILL_UNIT_MINUTES = 38;
 
 export interface CliDeps {
   modules?: SourceModule[];
@@ -88,6 +93,8 @@ export async function runCli(
         "dry-run": { type: "boolean", default: false },
         "github-search": { type: "boolean", default: false },
         "feed-only": { type: "boolean", default: false },
+        backfill: { type: "boolean", default: false },
+        max: { type: "string" },
         wayback: { type: "string" },
         purge: { type: "string" },
         help: { type: "boolean", default: false },
@@ -104,6 +111,26 @@ export async function runCli(
   }
   if (values["feed-only"] && (values["report-only"] || values.since)) {
     log(`--feed-only can't be combined with --report-only or --since`);
+    return 1;
+  }
+  const backfill = values.backfill;
+  if (
+    backfill &&
+    (values["feed-only"] || values["report-only"] || values.since)
+  ) {
+    log(
+      `--backfill can't be combined with --feed-only, --report-only or --since`,
+    );
+    return 1;
+  }
+  if (values.max !== undefined && !backfill) {
+    log("--max only applies with --backfill");
+    return 1;
+  }
+  const backfillMax =
+    values.max === undefined ? DEFAULT_BACKFILL_MAX : Number(values.max);
+  if (!Number.isInteger(backfillMax) || backfillMax < 1) {
+    log(`--max must be a positive whole number, got "${values.max}"`);
     return 1;
   }
   if (values.since !== undefined && !/^\d{4}-\d{2}-\d{2}$/.test(values.since)) {
@@ -176,6 +203,24 @@ export async function runCli(
       log((error as Error).message);
       return 1;
     }
+    if (backfill) {
+      const minutes = Math.ceil(
+        modules
+          .filter((m) => !m.watch)
+          .reduce(
+            (sum, m) => sum + backfillMax * (m.minIntervalMs ?? 5000),
+            0,
+          ) / 60_000,
+      );
+      log(
+        `backfill: up to ${backfillMax} page fetches per source, about ${minutes} minute(s) at most for ${modules.filter((m) => !m.watch).length} source(s)`,
+      );
+      if (minutes > BACKFILL_UNIT_MINUTES) {
+        log(
+          `warning: over ${BACKFILL_UNIT_MINUTES} minutes; the scrape unit is killed at 45. Use --source for one source, or a smaller --max`,
+        );
+      }
+    }
     if (feedOnly) {
       modules = modules.filter((m) => m.hasFeed);
       if (modules.length === 0) {
@@ -211,6 +256,8 @@ export async function runCli(
         modules,
         fetcher,
         since: values.since,
+        backfill,
+        backfillMax,
         dryRun,
         feedOnly,
         forceDiscovery: values["github-search"] ? ["github"] : [],
@@ -223,8 +270,9 @@ export async function runCli(
       log("dry run: nothing written");
       return code;
     }
-    // The weekly run owns the report; a feed poll only stores candidates for it.
-    if (feedOnly) return code;
+    // The weekly run owns the report; a feed poll only stores candidates for it,
+    // and a backfill stores text without candidates.
+    if (feedOnly || backfill) return code;
 
     const missTable = hasMissTable(opened);
     const markdown = renderReport({

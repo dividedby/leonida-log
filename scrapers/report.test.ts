@@ -187,6 +187,11 @@ describe("cli arguments", () => {
     [["--bogus"], /Usage/],
     [["--feed-only", "--since", "2026-11-20"], /can't be combined/],
     [["--feed-only", "--source", "ign"], /no enabled source has a feed/],
+    [["--backfill", "--since", "2026-11-20"], /--backfill can't be combined/],
+    [["--backfill", "--feed-only"], /--backfill can't be combined/],
+    [["--max", "5"], /--max only applies with --backfill/],
+    [["--backfill", "--max", "0"], /positive whole number/],
+    [["--backfill", "--max", "lots"], /positive whole number/],
   ])("rejects %j", async (argv, message) => {
     const lines: string[] = [];
     const dir = mkdtempSync(path.join(tmpdir(), "leonida-report-"));
@@ -249,6 +254,55 @@ describe("--feed-only", () => {
     expect(opened.db.select().from(candidates).all()).toHaveLength(1);
     opened.close();
     expect(existsSync(path.join(reportDir, "latest.md"))).toBe(false);
+  });
+});
+
+describe("--backfill", () => {
+  it("stores the text of never-fetched pages, emits no candidates and writes no report", async () => {
+    const file = dbs.fresh();
+    const A = "https://guide.test/a";
+    const mod: SourceModule = {
+      id: "fake",
+      name: "Fake",
+      enabled: true,
+      hosts: ["guide.test"],
+      method: "sitemap",
+      discover: async () => [
+        { url: A, remoteModified: "2026-10-01T00:00:00Z" },
+        { url: "https://guide.test/b", remoteModified: "2026-10-02T00:00:00Z" },
+      ],
+    };
+    const net = fakeNetwork({
+      [A]: { body: "<main><h1>A</h1><p>Backfilled text.</p></main>" },
+      "https://guide.test/b": {
+        body: "<main><h1>B</h1><p>Other text.</p></main>",
+      },
+    });
+    const reportDir = mkdtempSync(path.join(tmpdir(), "leonida-report-"));
+    dirs.push(reportDir);
+    const lines: string[] = [];
+    const code = await runCli(
+      ["--backfill", "--max", "1"],
+      { DATABASE_PATH: file, SCRAPE_REPORT_DIR: reportDir },
+      {
+        curated,
+        modules: [mod],
+        fetchDeps: { ...net.deps },
+        log: (m) => lines.push(m),
+      },
+    );
+
+    expect(code).toBe(0);
+    expect(lines.join("\n")).toMatch(/up to 1 page fetches per source/);
+    expect(existsSync(path.join(reportDir, "latest.md"))).toBe(false);
+    const opened = openDatabase(file);
+    const rows = opened.db.select().from(sources).all();
+    // Newest first: B went before A, and the max of 1 left A for the next call.
+    expect(rows.map((r) => [r.url, r.extract !== null])).toEqual([
+      ["https://guide.test/b", true],
+    ]);
+    expect(opened.db.select().from(candidates).all()).toHaveLength(0);
+    opened.close();
   });
 });
 
