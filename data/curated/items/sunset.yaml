@@ -55,7 +55,7 @@ items:
     verified: true
     evidence:
       basis: first-hand
-      note: "Round 11 (2026-12-17): the r/GTA6 PSA thread 1ym1bmu (2026-12-16, score about 1,850) has the poster and four separate commenters each saying, from their own play, that Save Game stays greyed out from picking up the front-desk note for about 40 minutes to 1 hour 45 (one started at 8:30 and could save properly at 10:15); autosaves still run as missions end. NotHGM/save-garage issue 381 has a matching first-hand comment (no platform stated). A skeptic refuted the wording 'until free roam returns' (the gate's lost list has free roam back much later), so the text gives only the reported duration and says nothing of when saving returns. GuaranteeSalt6982's '95% complete' is ambiguous and is not used for the duration. The earlier sources cover the no-replay save system."
+      note: "Round 11 (2026-12-17): the r/GTA6 PSA thread 1ym1bmu (2026-12-16, score about 1,850) has the poster and four separate commenters each saying, from their own play, that they couldn't save (one: couldn't save properly) from picking up the front-desk note for about 40 minutes to 1 hour 45 (one started at 8:30 and could save properly at 10:15). Autosaves still run as missions end (a separate commenter, 19u729yni4aud). Dissent: one downvoted comment (19u733r2e9sdg) reports a quick save inside the stretch. NotHGM/save-garage issue 381 has a matching first-hand comment (no platform stated). A skeptic refuted the wording 'until free roam returns' (the gate's lost list has free roam back much later), so the text gives only the reported duration and says nothing of when saving returns. GuaranteeSalt6982's '95% complete' is ambiguous and is not used for the duration. The earlier sources cover the no-replay save system."
     how_to: There's no mission replay, so keep a save you won't overwrite. Make a fresh manual save during your last free roam before Sunset. Once you pick up the front-desk note you can't save manually for a long stretch (about 40 minutes to nearly two hours in practice), though the game still autosaves as missions end.
     sources:
       - url: https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/
@@ -87,6 +87,9 @@ items:
         accessed: "2026-12-17"
       - url: https://www.reddit.com/comments/1ym1bmu/_/19u896rujxwiq/
         title: "r/GTA6 (first-hand): started at 8:30, could save properly at 10:15"
+        accessed: "2026-12-17"
+      - url: https://www.reddit.com/comments/1ym1bmu/_/19u729yni4aud/
+        title: "r/GTA6 (first-hand): autosaves still run as missions end"
         accessed: "2026-12-17"
       - url: https://github.com/NotHGM/save-garage/issues/381#issuecomment-7682668216
         title: "save-garage issue 381 (first-hand): no manual save during the stretch"
