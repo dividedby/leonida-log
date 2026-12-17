@@ -48,14 +48,18 @@
 #   - Chapter 1, Buck Me before Clean Up After Donnie (KeenGamer's own order, so
 #     no departure; recorded here because the sources split). The owner ruled for
 #     it (#55, 2026-11-29), over the loop's earlier "split, keep the safe bound"
-#     ruling. For: VI Field Guide and KeenGamer (re-read 2026-11-29; an earlier
-#     version of this header wrongly credited KeenGamer with the other order).
-#     Against: PowerPyx, Game8 JP and GameWith, and Game8 JP says the two missions
-#     run in parallel after Coming Home and both are needed for Down to Earth. No
-#     Story Recap frame or ordered first-hand video found. The five cutoffs on
-#     the pair now sit at buck-me, the first mission after Coming Home (the
-#     earliest plausible, since no source says in which of the pair Lucia is
-#     collected), and the five BuckMe-app visibility values stay at buck-me.
+#     ruling. For: VI Field Guide, KeenGamer (re-read 2026-11-29; an earlier
+#     version of this header wrongly credited KeenGamer with the other order) and
+#     a first-hand Story Recap frame (allthings.how
+#     https://allthings.how/gta-6-chapter-1-missions-list/, 2026-12-09: Clean Up
+#     After Donnie is Chapter 1 tile 13 of 22, right after Buck Me). Against:
+#     PowerPyx, Game8 JP, GameWith and Vandal; Game8 JP says the two missions run
+#     in parallel after Coming Home and both are needed for Down to Earth, and
+#     allthings.how says they can trade places in play (recap order is not play
+#     order). Lucia is picked up inside Coming Home (GameWith chart; allthings.how's
+#     PICK UP LUCIA card), so the five cutoffs on the pair sit at buck-me, the
+#     next main mission, and the five BuckMe-app visibility values stay at
+#     buck-me.
 #   - Optional, not moved: Thrillbillies and Twist Wrist, Smash, Grab. VI Field
 #     Guide's own mission pages and KeenGamer both treat them as optional side
 #     jobs. Sources split on where Thrillbillies opens (PowerPyx: after Coffee
@@ -489,7 +493,8 @@ missions:
   #     Sites), Kelly County Tip Line (a phone contact).
   #   - Kept as items: Donnie's Drop-Off, Meditate with Lucia (balcony-meditation),
   #     Race Against Yago, Collect Felipe's Gift (lost at Power Play, like Bad Driver!),
-  #     Hit Avery Pawn (avery-pawn-job, lost at Afternoon Delight) and Hit Kingpin Bowling (kingpin-bowling-job: no cutoff sourced).
+  #     Hit Avery Pawn (avery-pawn-job, lost at Afternoon Delight).
+  #   - Hit Kingpin Bowling is an optional mission (kingpin-bowling-job, never closes; owner ruling 2026-12-17).
   #   - Not researched in round 7: Donnie's Lost Drugs.
   #   - Story-tab steps, not optional and not numbered here: Send Money to Lorena
   #     and Send More Money to Lorena (Chapter 3 BuckMe transfers of $5,000 each, no
@@ -513,8 +518,9 @@ missions:
   #   - Out of scope: Caught Slipping (already main), Honest Abe, Unfinished Business.
   #   - Renamed in game text: Bret's Hunting Decks is "Bret's Target Decks". "It's a
   #     Date!" has a lowercase a (PowerPyx writes "It's A Date!"). "Steal Vehicles for
-  #     Moses" title is confirmed on screen. "This is a Free Call From…" uses one
-  #     ellipsis character and a lowercase "is".
+  #     Moses" title is confirmed on screen. "This is a Free Call From…" has a
+  #     lowercase "is" (retail text dump). The dump writes the ellipsis as three
+  #     dots, so the ellipsis glyph is a house choice, not confirmed.
   - slug: get-shirleys-rum
     title: Get Shirley's Rum
     chapter: just-like-paradise
@@ -649,7 +655,7 @@ missions:
     area: key-lento
     evidence:
       basis: safe-bound
-      note: "Buck Me now comes before Clean Up After Donnie (owner ruling, #55). No source says in which of the pair Lucia is collected, so the cutoff takes the first mission after Coming Home, buck-me, the earliest plausible (ADR 0008); the entry shows only while Coming Home is current."
+      note: "Lucia is picked up at Hamlet Correctional inside Coming Home (GameWith; allthings.how), so the cutoff is the next main mission, the earliest the gate can hold (ADR 0008); the entry shows only while Coming Home is current."
     sources:
       - url: https://www.powerpyx.com/gta-6-100-completion-checklist-guide/
         title: "PowerPyx: GTA 6 100% completion checklist and guide"
@@ -666,6 +672,12 @@ missions:
       - url: https://www.ign.com/wikis/gta-6/Feng_Shui_Walkthrough
         title: "IGN: Feng Shui walkthrough"
         accessed: "2026-11-26"
+      - url: https://gamewith.jp/gta6/588325
+        title: "GameWith JP: Chapter 1 mission chart (Japanese)"
+        accessed: "2026-12-17"
+      - url: https://allthings.how/gta-6-chapter-1-missions-list/
+        title: "allthings.how: GTA 6 Chapter 1 missions list"
+        accessed: "2026-12-17"
   - slug: buy-lucia-a-necklace
     title: Buy Lucia a Necklace
     chapter: just-like-paradise
@@ -719,7 +731,7 @@ missions:
     area: millport
     evidence:
       basis: two-sources
-      note: "GameWith confirms the 4章パワープレイ開始で消滅 cutoff."
+      note: "closes_at power-play: GameWith 588570 (4章パワープレイ開始で消滅) and IGN All Chapter 4 Missables (must be done before Power Play or it disappears), two independent tier-A sources. Round 11 (7-game8-jp-vanishing-markers#13)."
     sources:
       - url: https://www.gtabase.com/gta-6/strangers/bad-driver
         title: "gtabase: Bad Driver! stranger mission"
@@ -736,6 +748,12 @@ missions:
       - url: https://gamewith.jp/gta6/583812
         title: "GameWith JP: sub-mission list with cutoffs (Japanese)"
         accessed: "2026-11-26"
+      - url: https://gamewith.jp/gta6/588570
+        title: "GameWith JP: Chapter 4 mission list (Japanese)"
+        accessed: "2026-12-17"
+      - url: https://www.ign.com/wikis/gta-6/All_Chapter_4_Missables
+        title: "IGN: All Chapter 4 missables"
+        accessed: "2026-12-17"
   # Chapter 1 (further optional missions)
   - slug: pick-up-groceries
     title: Pick Up Groceries
@@ -748,7 +766,7 @@ missions:
     area: key-lento
     evidence:
       basis: safe-bound
-      note: "IGN says the groceries can wait until Clear Skies; the earlier cutoff is used. Buck Me now comes before Clean Up After Donnie (owner ruling, #55). No source says in which of the pair Lucia is collected, so the cutoff takes the first mission after Coming Home, buck-me, the earliest plausible (ADR 0008); the entry shows only while Coming Home is current."
+      note: "IGN says the groceries can wait longer; the earlier cutoff is used. Lucia is picked up at Hamlet Correctional inside Coming Home (GameWith; allthings.how), so the cutoff is the next main mission, the earliest the gate can hold (ADR 0008); the entry shows only while Coming Home is current."
     sources:
       - url: https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/
         title: "KeenGamer: Chapter 1 missables"
@@ -765,6 +783,12 @@ missions:
       - url: https://www.gtabase.com/gta-6/missions/pick-up-groceries
         title: "gtabase: Pick Up Groceries mission"
         accessed: "2026-11-29"
+      - url: https://gamewith.jp/gta6/588325
+        title: "GameWith JP: Chapter 1 mission chart (Japanese)"
+        accessed: "2026-12-17"
+      - url: https://allthings.how/gta-6-chapter-1-missions-list/
+        title: "allthings.how: GTA 6 Chapter 1 missions list"
+        accessed: "2026-12-17"
   - slug: buy-flowers
     title: Buy Flowers
     chapter: just-like-paradise
@@ -776,7 +800,7 @@ missions:
     area: key-lento
     evidence:
       basis: safe-bound
-      note: "Buck Me now comes before Clean Up After Donnie (owner ruling, #55). No source says in which of the pair Lucia is collected, so the cutoff takes the first mission after Coming Home, buck-me, the earliest plausible (ADR 0008); the entry shows only while Coming Home is current."
+      note: "Lucia is picked up at Hamlet Correctional inside Coming Home (GameWith; allthings.how), so the cutoff is the next main mission, the earliest the gate can hold (ADR 0008); the entry shows only while Coming Home is current."
     sources:
       - url: https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/
         title: "KeenGamer: Chapter 1 missables"
@@ -793,6 +817,12 @@ missions:
       - url: https://www.gtabase.com/gta-6/missions/buy-flowers
         title: "gtabase: Buy Flowers mission"
         accessed: "2026-11-29"
+      - url: https://gamewith.jp/gta6/588325
+        title: "GameWith JP: Chapter 1 mission chart (Japanese)"
+        accessed: "2026-12-17"
+      - url: https://allthings.how/gta-6-chapter-1-missions-list/
+        title: "allthings.how: GTA 6 Chapter 1 missions list"
+        accessed: "2026-12-17"
   - slug: get-the-chop
     title: Get The Chop
     chapter: just-like-paradise
@@ -804,7 +834,7 @@ missions:
     area: key-lento
     evidence:
       basis: safe-bound
-      note: "One guide says it lasts longer; the earlier cutoff is used. Buck Me now comes before Clean Up After Donnie (owner ruling, #55). No source says in which of the pair Lucia is collected, so the cutoff takes the first mission after Coming Home, buck-me, the earliest plausible (ADR 0008); the entry shows only while Coming Home is current."
+      note: "One guide says it lasts longer; the earlier cutoff is used. Lucia is picked up at Hamlet Correctional inside Coming Home (GameWith; allthings.how), so the cutoff is the next main mission, the earliest the gate can hold (ADR 0008); the entry shows only while Coming Home is current."
     sources:
       - url: https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/
         title: "KeenGamer: Chapter 1 missables"
@@ -821,6 +851,12 @@ missions:
       - url: https://www.gtabase.com/gta-6/missions/get-the-chop
         title: "gtabase: Get the Chop mission"
         accessed: "2026-11-29"
+      - url: https://gamewith.jp/gta6/588325
+        title: "GameWith JP: Chapter 1 mission chart (Japanese)"
+        accessed: "2026-12-17"
+      - url: https://allthings.how/gta-6-chapter-1-missions-list/
+        title: "allthings.how: GTA 6 Chapter 1 missions list"
+        accessed: "2026-12-17"
   - slug: clock-out
     title: Clock Out
     chapter: just-like-paradise
@@ -1078,6 +1114,37 @@ missions:
       - url: https://www.gtabase.com/gta-6/strangers/steal-vehicles-for-moses
         title: "gtabase: Steal Vehicles for Moses stranger mission"
         accessed: "2026-11-29"
+  - slug: kingpin-bowling-job
+    title: Hit Kingpin Bowling
+    chapter: paradise-lost
+    kind: side-job
+    character: both
+    opens_after: coffee-break
+    closes_at: never
+    note: A robbery rather than a stranger job, and it pays plenty of cash and unique gear. Kingpin Bowling is a Kolt & Associates operation with three key valuables. The Crowex Octane 'Orca' luxury watch (a Style collectible) sits on a small corner table in the south-east room beside the lanes. The Gutterball Moreland 850 lies on the north-east pool table. The safe is in the small north-east office, through the Storage door by the staff counter. It holds cash; key in 0300, or blow it with a sticky bomb from Ammu-Nation, though the blast burns some of the cash. Taking all three earns the Let's Go Bowling trophy, which pops shortly after you drive away. Anything you leave behind can be collected later, because the alley can be hit again after a cooldown.
+    area: port-gellhorn
+    evidence:
+      basis: best-guess
+      note: "Moved from items/checking-out.yaml to 'safe to leave' by owner ruling 2026-12-17. Not lost at the gate: Kingpin Bowling is a Kolt & Associates gang operation, and IGN's illegal operations page says these can be done at any time and aren't tied to a chapter, while PowerPyx says a cleared operation respawns after a while (Game8 JP and GameWith also say the alley comes back; KeenGamer agrees, possibly copying PowerPyx). No source says whether the job card itself, with its scenes, lasts after the story, so closes_at never is a best guess. Valuables: IGN (editor played it) and Game8 JP both name the Crowex Octane 'Orca' watch and cash in the safe (PowerPyx calls the watch a Style collectible), and the owner's own play (first-hand) confirms the three valuables. IGN and Game8 JP say a code opens the safe without a bomb; the value 0300 is from Game8 JP. The sticky-bomb wording comes from PowerPyx and is contradicted by IGN and Game8 JP. The roof hatch tip (one player's report) is left out. No source gives a cash amount. Round 11 (1-disputed-windows#6)."
+    sources:
+      - url: https://www.powerpyx.com/gta-6-hit-kingpin-bowling-walkthrough/
+        title: "PowerPyx: Hit Kingpin Bowling walkthrough"
+        accessed: "2026-11-26"
+      - url: https://game8.jp/gta6/844704
+        title: "Game8 JP: Kingpin Bowling guide"
+        accessed: "2026-11-29"
+      - url: https://www.ign.com/wikis/gta-6/Kingpin_Bowling
+        title: "IGN: Kingpin Bowling walkthrough"
+        accessed: "2026-11-29"
+      - url: https://www.ign.com/wikis/gta-6/Illegal_Operations
+        title: "IGN: Illegal Operations"
+        accessed: "2026-12-17"
+      - url: https://www.powerpyx.com/gta-6-all-illegal-gang-operations-locations/
+        title: "PowerPyx: all illegal gang operations"
+        accessed: "2026-12-17"
+      - url: https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants
+        title: "IGN: unique weapon variants"
+        accessed: "2026-11-25"
   - slug: circles-of-hell
     title: Circles of Hell encounter
     chapter: paradise-lost
@@ -1159,14 +1226,14 @@ missions:
   - slug: take-out-kitty-litter
     title: Take Out Kitty Litter
     chapter: tits-ass-drug-money
-    kind: strangers-and-freaks
+    kind: optional
     character: jason
     opens_after: here-kitty-kitty
     closes_at: never
     note: Tyrone's lab strand. Jason burns down Kitty Litter labs across Leonida for cash. It stays available after the story.
     evidence:
-      basis: best-guess
-      note: "Guides count 13 or 14 labs."
+      basis: explicit-source
+      note: "Optional, not Strangers & Freaks: PowerPyx's Strangers & Freaks page says Tyrone's strand doesn't count (round 10 research); IGN and GameWith list it as a sub-mission but can't tell optional from Strangers & Freaks. Same ruling as Yasmani's Jewelry Jobs (owner, 2026-12-07). Lab counts differ: guides count 13, 15 or 18."
     sources:
       - url: https://game8.jp/gta6/844570
         title: "Game8 JP: Take Out Kitty Litter (Japanese)"
@@ -1177,10 +1244,13 @@ missions:
       - url: https://gamewith.jp/gta6/583812
         title: "GameWith: sub-mission list (Japanese)"
         accessed: "2026-11-26"
+      - url: https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/
+        title: "PowerPyx: all Strangers & Freaks side missions"
+        accessed: "2026-12-10"
   - slug: spin-on-this
     title: Spin On This
     chapter: tits-ass-drug-money
-    kind: strangers-and-freaks
+    kind: optional
     character: jason
     opens_after: take-out-kitty-litter
     closes_at: never
@@ -1190,7 +1260,7 @@ missions:
     area: grayson
     evidence:
       basis: explicit-source
-      note: "IGN says 15 labs; other guides count 13 or 14 labs in all."
+      note: "Optional, not Strangers & Freaks: PowerPyx lists it under Tyrone, whose strand doesn't count (round 10 research). Lab counts differ: IGN says 15, other guides count 13, 14 or 18 labs in all."
     sources:
       - url: https://www.powerpyx.com/gta-6-spin-on-this-shut-down-the-labs-walkthrough/
         title: "PowerPyx: Spin On This (Shut Down the Labs) walkthrough"
@@ -1314,13 +1384,13 @@ missions:
     character: both
     opens_after: company-cars
     closes_at: never
-    note: Eddie invites you at the hotel bar and texts you later; go alone. Paying him gets you nothing, and refusing costs nothing. It stays open after the story.
+    note: Eddie stops Jason at the pool bar during Pool Day and texts you later; go alone. If you walked away and kept ignoring him, he gave up and this party never shows up. Paying him gets you nothing, and refusing costs nothing. It stays open after the story.
     aliases:
       - "Pool Day"
     area: vice-city
     evidence:
       basis: explicit-source
-      note: "The PowerPyx index rule gives never. vAnother Level SFeGsOUCiwo is not cited: its 0:47 frame is a pre-finale story step under a STORY COMPLETE overlay (r7sf-video#3). Eddie stops Jason at the Y Hotel bar after Another Life (and the unmarked Pool Day scene) ends, so the anchor is the next main mission, Company Cars (the same trigger as Pete's call)."
+      note: "The PowerPyx index rule gives never. vAnother Level SFeGsOUCiwo is not cited: its 0:47 frame is a pre-finale story step under a STORY COMPLETE overlay (r7sf-video#3). Eddie stops Jason at the Y Hotel pool bar during the unmarked Pool Day scene after Another Life, so the anchor is the next main mission, Company Cars (the same trigger as Pete's call). Walk-away lockout: IGN alone (Pool Day walkthrough 2026-11-25 and Chapter 4 missables page 2026-12-02, one source): walk off and keep ignoring Eddie and he gives up, so you never get his number or the party. Accepting or declining both add him. PowerPyx covers only accept and decline. One Reddit report (1ycvrxm) retriggered Eddie later after skipping the Pool Day prompt; a walk-away is untested, so the lockout warning is kept (ADR 0008). Round 11 (2-late-chapter-missables#28)."
     sources:
       - url: https://www.powerpyx.com/gta-6-pool-day-walkthrough/
         title: "PowerPyx: GTA 6 Pool Day walkthrough"
@@ -1331,6 +1401,12 @@ missions:
       - url: https://www.gtabase.com/gta-6/strangers/attend-eddie-acostas-party
         title: "gtabase: Attend Eddie Acosta's Party stranger mission"
         accessed: "2026-11-29"
+      - url: https://www.ign.com/wikis/gta-6/All_Chapter_4_Missables
+        title: "IGN: All Chapter 4 missables"
+        accessed: "2026-12-17"
+      - url: https://www.ign.com/wikis/gta-6/Pool_Day_Walkthrough
+        title: "IGN: Pool Day walkthrough"
+        accessed: "2026-12-17"
   # ---- Round 7 build: new optional missions ----
   # opens_after follows the reached rule: an activity that appears after mission X
   # ends opens after the next main mission; one that appears inside X opens after X.
@@ -1668,8 +1744,8 @@ missions:
     note: "Yasmani has new leads: meet him at Cafe Orchidea and tail the security van. It opens the bank vault jobs and stays open after the story."
     area: vice-beach
     evidence:
-      basis: two-sources
-      note: "Opens after VCIA Takedown: PowerPyx ('Complete Chapter 4 VCIA Takedown') and GameWith 588570; VI Field Guide's route agrees. No guide says outright that it stays open. PowerPyx says nothing is missable for 100% and the vault jobs it unlocks are needed for Maximum Withdrawal; Game8 JP gives no lockout. Tailing a security van is its first objective; PowerPyx also has a separate follow-up job of that name, entered as tail-the-security-van. Round 9 (r7sf-official-datamine#8)."
+      basis: explicit-source
+      note: "Opens after VCIA Takedown: PowerPyx ('Complete Chapter 4 VCIA Takedown') and GameWith 588570; first-hand Reddit reports agree. Stays open: PowerPyx's S&F index says questlines are still available after the story unless marked missable, and lists this one under Yasmani with no Missable tag (ADR 0008 index rule, as for tail-the-security-van). Vandal says none of Yasmani's side missions is missable (hedged, indirect); VI Field Guide agrees (tier B, possible copy). Two single Reddit reports of the mission not re-offering after repeated failures read as a bug, not a cutoff; one unranked guide (GamesHorizon) calls it missable at Sunset, not followed. Tailing a security van is its first objective; PowerPyx also has a separate follow-up job of that name, entered as tail-the-security-van. Round 9 (r7sf-official-datamine#8); round 11 (1-never-activities-jobs#11)."
     sources:
       - url: https://www.powerpyx.com/gta-6-thats-where-the-money-is-wait-at-the-cafe-walkthrough/
         title: "PowerPyx: That's Where the Money Is... (Wait at the Cafe) walkthrough"
@@ -1683,6 +1759,9 @@ missions:
       - url: https://gamewith.jp/gta6/588570
         title: "GameWith JP: Chapter 4 mission list (Japanese)"
         accessed: "2026-12-03"
+      - url: https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/
+        title: "PowerPyx: all Strangers & Freaks side missions"
+        accessed: "2026-12-17"
   - slug: tail-the-security-van
     title: Tail the Security Van
     chapter: vice-city-baby
@@ -2282,17 +2361,23 @@ missions:
         accessed: "2026-11-28"
   - slug: this-is-a-free-call-from
     title: "This is a Free Call From…"
-    chapter: vice-city-baby
+    chapter: tits-ass-drug-money
     kind: hourglass
     character: lucia
-    opens_after: party-hard
+    opens_after: south-leonida-real-estate
     closes_at: heavy-lifting
-    note: Lucia only. Shayna, a friend from prison, messages for a ride near Hamlet. It's timed and missable, so go as soon as the call comes.
+    note: Lucia only. Shayna, a friend from prison, calls for a ride the next time Lucia is in or near Hamlet. The offer lapses after about a day, and a declined call or failed pickup may not come back, so answer and go straight away.
     area: hamlet
     evidence:
       basis: safe-bound
-      note: "Timed, no closing mission: Game8 JP says it vanishes 1 in-game day after it spawns, VI Field Guide lists it among jobs that only wait so long, and a first-hand r/GTA report has Shayna text that she found a ride once the call was ignored. PowerPyx tags it Time-Sensitive and Missable and GameWith calls it timed. None names a closing story mission, so the next story mission after it opens is kept as a structural bound. Opener is split: PowerPyx's page says after Lawyer Up, PowerPyx's index and VI Field Guide list it after Child's Play, and Game8 JP's Chapter 3 placement is an outlier; party-hard is the curated pick. Round 9 (1-closes-unconfirmed-ch1-2#8): no value change."
+      note: "Timed, no closing mission: Game8 JP says it vanishes 1 in-game day after it spawns, VI Field Guide lists it among jobs that only wait so long, and a first-hand r/GTA report has Shayna text that she found a ride once the call was ignored. PowerPyx tags it Time-Sensitive and Missable and GameWith calls it timed. None names a closing story mission, so the next story mission after it opens is kept as a structural bound. Opener was split before round 11: PowerPyx's old page said after Lawyer Up, and PowerPyx's index and VI Field Guide listed it after Child's Play. Round 9 (1-closes-unconfirmed-ch1-2#8): no value change. Round 10 research: failures split first-hand. Some players got the pickup back after Shayna died or after an arrest, while a declined call ran out the timer, and players whose call was cut off or whose Shayna was scared off had not seen it return, so the note says it may not come back. Round 11, owner ruling 2026-12-17: moved to Chapter 3, opening after South Leonida Real Estate. PowerPyx's dedicated page (revised 2026-12-17) now says Chapter 3, requires South Leonida Real Estate and gives a Chapter 3 and 4 window, with the call coming near Hamlet; three first-hand r/GTAVI reports (1ybcoaz) got the call right after that mission's house sale. The Chapter 4 placements trace to PowerPyx's earlier text and its unrevised index. One first-hand report (r/GTA 1y3xd7c) got the call on the way to a mission with Mia, before the house sale, so the call can come earlier; the earlier gate is the owner's call over ADR 0008's latest-plausible default, because a later gate would hide a one-day offer before it shows. closes_at heavy-lifting is unchanged: it stays a structural bound against a one-day timer, no earlier close is sourced, and one first-hand report got the call in Chapter 5, so an early close is the safe direction."
     sources:
+      - url: https://www.powerpyx.com/gta-6-this-is-a-free-call-from-pick-up-shayna-walkthrough/
+        title: "PowerPyx: This is a Free Call From walkthrough"
+        accessed: "2026-12-17"
+      - url: https://www.reddit.com/comments/1ybcoaz/_/19tsxdn4nvwlc/
+        title: "r/GTAVI: first-hand reports of the Shayna call after the house sale"
+        accessed: "2026-12-17"
       - url: https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/
         title: "PowerPyx: all Strangers & Freaks side missions"
         accessed: "2026-11-26"
@@ -2314,6 +2399,21 @@ missions:
       - url: https://www.reddit.com/comments/1y3xd7c/_/19tduo4ivtav8/
         title: "r/GTA: first-hand report of the Shayna call expiring"
         accessed: "2026-12-03"
+      - url: https://www.reddit.com/r/GTAVI/comments/1yein0p/
+        title: "r/GTAVI: first-hand report of the Shayna call cut off by a stunt"
+        accessed: "2026-12-10"
+      - url: https://www.reddit.com/r/GTA6unmoderated/comments/1yei9q2/
+        title: "r/GTA6unmoderated: first-hand report of Shayna scared off mid-pickup"
+        accessed: "2026-12-10"
+      - url: https://www.reddit.com/comments/1y8rb4u/_/19tpqhxdenmf7/
+        title: "r/GTA6unmoderated: first-hand report of the Shayna pickup resuming after a crash"
+        accessed: "2026-12-10"
+      - url: https://www.reddit.com/comments/1yem7n2/_/19tqqz7fa75mq/
+        title: "r/GirlsGTA: first-hand report of picking Shayna up again after she died"
+        accessed: "2026-12-10"
+      - url: https://github.com/psviethoa/gta6-text-lang
+        title: "psviethoa gta6-text-lang: retail English text dump"
+        accessed: "2026-12-10"
   - slug: ufo-abduction
     title: UFO Abduction
     chapter: paradise-lost
@@ -2321,7 +2421,7 @@ missions:
     character: both
     opens_after: whats-in-the-bag
     closes_at: never
-    note: An early-hours event, 1 to 6 AM, from Chapter 2 on. The secret base keypad code is 2314.
+    note: An early-hours event from Chapter 2 on. The secret base keypad code is 2314.
     aliases:
       - "Alien Dreams"
     evidence:
@@ -2340,22 +2440,28 @@ missions:
   - slug: scarlet-sun
     title: Scarlet Sun
     chapter: just-like-paradise
-    kind: strangers-and-freaks
+    kind: optional
     character: both
     opens_after: prologue
     closes_at: never
-    note: Scarlet in Grayson, Lummox County. A second, solo meeting follows a few in-game days later, and it counts toward the Strangers & Freaks trophy.
+    note: Scarlet in Grayson, Lummox County. A second, solo meeting follows a few in-game days later. It doesn't count toward the Strangers & Freaks trophy and pays no reward.
     area: grayson
     evidence:
-      basis: best-guess
-      note: "Single source (PowerPyx: any chapter, either character, unmarked); the earliest anchor is used for an any-chapter trigger. IGN, gtabase and Game8 have no entry."
+      basis: explicit-source
+      note: "Not Strangers & Freaks: PowerPyx's S&F page (2026-12-10) says Scarlet doesn't count, and gta.wiki agrees; kind optional as for Yasmani (owner ruling 2026-12-07). PowerPyx: any chapter, either character, reward none; the earliest anchor is used for an any-chapter trigger. KeenGamer separately places Scarlet Sun's roadside stand in Grayson. IGN and Game8 have no entry. Round 10 research."
     sources:
       - url: https://www.powerpyx.com/gta-6-scarlet-sun-return-to-scarlet-walkthrough/
         title: "PowerPyx: Scarlet Sun (Return to Scarlet) walkthrough"
         accessed: "2026-11-26"
       - url: https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/
         title: "PowerPyx: all Strangers & Freaks side missions"
-        accessed: "2026-11-26"
+        accessed: "2026-12-10"
+      - url: https://www.keengamer.com/articles/guides/gta-6-how-to-find-rita-the-fortune-teller/
+        title: "KeenGamer: how to find Rita the fortune teller (Scarlet Sun in Grayson)"
+        accessed: "2026-12-10"
+      - url: https://gta.wiki/w/Strangers_%26_Freaks_in_GTA_VI
+        title: "gta.wiki: Strangers & Freaks in GTA VI"
+        accessed: "2026-12-10"
       - url: https://gta.wiki/w/Grayson
         title: "gta.wiki: Grayson"
         accessed: "2026-11-29"
@@ -2370,8 +2476,11 @@ missions:
     area: capri
     evidence:
       basis: safe-bound
-      note: "Only gtabase lists it (its hub copies PowerPyx, which has no page); Game8 EN, Game8 JP and IGN omit it and no save id matches. No missable or post-story statement, and it is outside the PowerPyx S&F index, so the chapter gate is used instead of never."
+      note: "IGN's CPD Moreland 850 page confirms the mission, the surrender trigger in Capri and the shotgun in the police car's trunk. Only gtabase gives Chapter 3 and both characters; no source gives a missable or post-story statement, so the chapter gate is used instead of never. Round 11, owner ruling 2026-12-17."
     sources:
       - url: https://www.gtabase.com/gta-6/strangers/by-invitation-only
         title: "gtabase: By Invitation Only (Capri Cops)"
         accessed: "2026-11-26"
+      - url: https://www.ign.com/wikis/gta-6/CPD_Moreland_850
+        title: "IGN: CPD Moreland 850"
+        accessed: "2026-12-17"
