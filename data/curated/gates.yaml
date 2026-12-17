@@ -55,9 +55,13 @@
 # edited 2026-11-25, gtabase, KeenGamer). gtabase's Sunset page says starting it
 # "moves the story into Chapter 5"; PowerPyx's "progresses into Chapter 5" means the
 # same (no free roam), not that Sunset is a Chapter 5 mission.
-# NOT listed because needs-confirmation: manual saves reported blocked during the
-# stretch (one reporter); gtasixvicecity maps the point of no return to the mission
-# after Sunset.
+# Manual saves: Save Game stays greyed out after you pick up the front-desk note for
+# about 40 minutes to 1 hour 45 by player reports (first-hand: r/GTA6 1ym1bmu, the
+# poster and several commenters; save-garage issue 381); autosaves still run as each
+# mission ends. No source says when saving returns, so this is not tied to the free
+# roam line, and it is an advice item (sunset-manual-save), not a lost entry.
+# NOT listed because needs-confirmation: gtasixvicecity maps the point of no return
+# to the mission after Sunset.
 #
 # Not lost at Tourist Trap: Key Lento shops (Rusty Anchor, The Siren's Chest, Chuck's). The area
 # is hostile for part of Chapter 2, then reachable again (IGN, VGC); IGN's 100% guide
