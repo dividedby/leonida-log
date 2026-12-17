@@ -17,15 +17,18 @@
 
 rules:
   - stat: Strength
-    line: Strength rises from weight equipment such as the bench, squat rack and kettlebells. A workout only counts once you complete it, and skipping workouts for long enough costs you a level.
+    line: Strength rises from weight equipment such as the bench, squat rack and kettlebells. A workout only counts once you complete it. Each missed workout window, two in-game days long, costs some progress, and at the top level you can miss two in a row without dropping a level.
     visible_after_mission: prologue
     evidence:
       basis: two-sources
-      note: PowerPyx and IGN agree on weights, Polygon and VI Field Guide on finishing the workout and on missed workout windows costing a level. No source gives a decay rate, so none is stated.
+      note: PowerPyx and IGN agree on weights, Polygon and VI Field Guide on finishing the workout and on missed workout windows costing a level. PowerPyx's challenges guide (Strength Regime, accessed 2026-12-10) says that at the top level two missed windows do not drop a level and that a window takes two in-game days to miss; it does not say the third miss drops one. The top level is not always level 4 (Lucia reaches 5), so the text says top level. Unverified r/GTA6 comments say about three days or a day and a half; the shorter tier A figure stands (ADR 0008). IGN says a missed window loses some progress; no source gives how much, so none is stated. Round 10 research.
     sources:
       - url: https://www.powerpyx.com/gta-6-how-to-increase-character-stats-health-cardio-focus/
         title: "PowerPyx: GTA 6 stats guide"
         accessed: "2026-11-29"
+      - url: https://www.powerpyx.com/gta-6-all-challenges-guide/
+        title: "PowerPyx: GTA 6 all challenges guide"
+        accessed: "2026-12-10"
       - url: https://www.ign.com/wikis/gta-6/Fitness_and_Wellness_Explained
         title: "IGN: fitness and wellness explained"
         accessed: "2026-11-26"

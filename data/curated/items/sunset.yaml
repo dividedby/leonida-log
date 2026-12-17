@@ -156,8 +156,8 @@ items:
     requires: ultimate
     evidence:
       basis: safe-bound
-      note: "PowerPyx says it is only available during Chapter 4 (copied by Tech4Gamers, egamers, Consolyte and gtabase); GameSpot, GamesRadar+, VGC, Red Bull and Game8 EN give no expiry, and no source names a closing mission, so the chapter gate is used. Location and opening are settled."
-    how_to: If you own the Ultimate Edition, claim the Shitzu Squalo from the canal dock just left of the Y Hotel on Washington Beach during this chapter, before the gate.
+      note: "PowerPyx says it is only available during Chapter 4 (copied by Tech4Gamers, egamers, Consolyte and gtabase); GameSpot, GamesRadar+, VGC, Red Bull and Game8 EN give no expiry, and no source names a closing mission, so the chapter gate is used. Location and opening are settled; first-hand Reddit players say the map icon may not show until you are near the Y Hotel (round 10 research)."
+    how_to: If you own the Ultimate Edition, claim the Shitzu Squalo from the canal dock just left of the Y Hotel on Washington Beach during this chapter, before the gate. Its map icon may not appear until you are close to the Y Hotel.
     location: Washington Beach canal, just left of the Y Hotel.
     area: vice-beach
     sources:
@@ -179,6 +179,12 @@ items:
       - url: https://gta.wiki/w/Y_Hotel
         title: "gta.wiki: Y Hotel"
         accessed: "2026-11-29"
+      - url: https://www.reddit.com/comments/1y6hqm5/_/19tabp03rblj7/
+        title: "r/GTAVI (first-hand): the Squalo icon only shows near the Y Hotel"
+        accessed: "2026-12-10"
+      - url: https://www.reddit.com/comments/1ybb2ud/_/19tk25p0z0rt1/
+        title: "r/gtaonlinecommunity (first-hand): the Squalo doesn't always show on the map"
+        accessed: "2026-12-10"
 
   - id: franciscos-lmg-6
     title: Grab Francisco's LMG 6 in VCIA Takedown

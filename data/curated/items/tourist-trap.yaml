@@ -21,9 +21,9 @@
 # wardrobe-saved accessories can be had again; IGN's Tourist Trap walkthrough and
 # KeenGamer say cosmetics carry over, so bought-outfits stays unverified.
 # Collections tabs: guides disagree (PowerPyx lists five).
-# Donnie's Drop-Off: Game8 puts the end later than Game Checklists and The Games
-# Wiki (an AI-drafted lead); lost_at uses the earlier line and the item is
-# unverified.
+# Donnie's Drop-Off: the box takes bags until Swamped, but first-hand players
+# report no payout for drops after Clear Skies; lost_at uses Clear Skies and the
+# item stays unverified (the one-day payment lag blurs the exact window).
 # Spoiler rule (ADR 0002, 2026-11-26): text never names a later mission;
 # cutoffs live in lost_at_mission.
 # Not items any more: Get Shirley's Rum, Steal the Scooter, Ring the Bell!, Clock
@@ -695,18 +695,33 @@ items:
     verified: false
     evidence:
       basis: safe-bound
-      note: "Reports put Donnie's close at Clear Skies or Swamped; the earliest is used."
-    how_to: "Donnie's Drop-Off pays more for narcotics than Brian's. Sell any drug packages you find to Donnie as soon as you have them: he closes within the next few missions, so don't hold them back. Afterwards only Brian's lower-paying drop-off is left, until Chapter 1 ends."
+      note: "The box still takes bags until Swamped (Game8, VI Field Guide), but first-hand players were never paid for drops made after Clear Skies (r/GTA6unmoderated 1y4lq6x and 1y27lbg), and IGN's Find the Lost Drugs page also ends it at Clear Skies. Other first-hand players near Donnie's exit report unpaid drops without saying when (r/GTA6 1y3mrmk). Payment comes a day later (IGN fence page), so the earliest cutoff is used. Round 10 research."
+    how_to: "Donnie's Drop-Off pays more for narcotics than Brian's. Sell any drug packages you find to Donnie as soon as you have them: he pays a day later, and he closes within the next few missions. Goods still in the box once he stops answering your texts are never paid for, so don't hold them back. Afterwards only Brian's lower-paying drop-off is left, until Chapter 1 ends."
     sources:
+      - url: https://www.reddit.com/comments/1y4lq6x/_/19t4xqulskxvn/
+        title: "Reddit r/GTA6unmoderated (first-hand): no payout for drops after the biker deal"
+        accessed: "2026-12-10"
+      - url: https://www.reddit.com/comments/1y3mrmk/_/19t320ev4pg84/
+        title: "Reddit r/GTA6 (first-hand): unpaid drops near Donnie's exit"
+        accessed: "2026-12-10"
+      - url: https://www.reddit.com/comments/1y27lbg/
+        title: "Reddit r/GTA6unmoderated (first-hand): Donnie stopped answering and never paid"
+        accessed: "2026-12-10"
+      - url: https://www.ign.com/wikis/gta-6/How_to_Sell_Cars,_Collectibles,_and_Stolen_Goods_-_Fence_Contact_Locations
+        title: "IGN: fence contact locations"
+        accessed: "2026-12-10"
+      - url: https://www.ign.com/wikis/gta-6/Find_the_Lost_Drugs_Walkthrough
+        title: "IGN: Find the Lost Drugs walkthrough"
+        accessed: "2026-12-10"
       - url: https://game8.co/games/GTA-6/archives/638531
         title: "Game8: missables and points of no return"
         accessed: "2026-11-26"
       - url: https://game-checklists.com/gta6/guides/missables/
         title: "Game Checklists: GTA 6 missables"
         accessed: "2026-11-26"
-      - url: https://thegameswiki.com/gta6/wiki/missable-content-and-points-of-no-return
-        title: "The Games Wiki: missable content and points of no return (AI-drafted lead)"
-        accessed: "2026-11-26"
+      - url: https://vifieldguide.com/guides/missables/
+        title: "VI Field Guide: missables"
+        accessed: "2026-12-10"
 
   - id: bought-outfits
     title: Treat bought outfits as at risk
