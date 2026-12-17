@@ -186,6 +186,36 @@ items:
         title: "r/gtaonlinecommunity (first-hand): the Squalo doesn't always show on the map"
         accessed: "2026-12-10"
 
+  - id: dwnplys-k17
+    title: Grab DWNPLY's K17 at the end of Headliners
+    category: Collectibles
+    before_gate: sunset
+    visible_after_mission: headliners
+    lost_at_mission: vcia-takedown
+    verified: true
+    evidence:
+      basis: two-sources
+      note: "IGN (Headliners walkthrough and All Chapter 4 Missables) and PowerPyx's all-weapon list (MISSABLE), both tier A, give the same route: choose to stay at the end of the mission, then take the pistol from the back room. The VI Field Guide's unique-weapons page lists four missable guns without it (tier B, counted once with its walkthrough, which is silent on the gun). Area: IGN puts the club (Club VYB, inside Doigt d'Or) on the east side of Vice Beach. Cutoff: the pickup is the last step of Headliners and no source offers a later way, so lost_at is the next main mission in missions.yaml order (Fully Catered, Headliners, VCIA Takedown, as PowerPyx, the VI Field Guide and GameWith order them); under KeenGamer's order the next mission differs, which the safe bound already covers (ADR 0008)."
+    how_to: "At the end of Headliners, after the Real Dimez' show, choose to stay in the club instead of leaving. Head left past the stairs and go through the Storage door on your right to the back room where DWNPLY held everyone up. His K17 pistol lies on the floor. It's a unique variant you keep, but if you leave the club or skip the room you can't come back for it."
+    location: The back room off the Storage door, where DWNPLY held everyone up.
+    area: vice-beach
+    sources:
+      - url: https://www.ign.com/wikis/gta-6/Headliners_Walkthrough
+        title: "IGN: Headliners walkthrough"
+        accessed: "2026-12-17"
+      - url: https://www.ign.com/wikis/gta-6/All_Chapter_4_Missables
+        title: "IGN: all Chapter 4 missables"
+        accessed: "2026-12-17"
+      - url: https://www.powerpyx.com/gta-6-all-weapon-variants-locations/
+        title: "PowerPyx: all weapon variants and locations"
+        accessed: "2026-12-17"
+      - url: https://vifieldguide.com/walkthrough/headliners/
+        title: "VI Field Guide: Headliners walkthrough"
+        accessed: "2026-12-17"
+      - url: https://vifieldguide.com/guides/unique-weapons/
+        title: "VI Field Guide: unique weapons"
+        accessed: "2026-12-17"
+
   - id: franciscos-lmg-6
     title: Grab Francisco's LMG 6 in VCIA Takedown
     category: Collectibles
