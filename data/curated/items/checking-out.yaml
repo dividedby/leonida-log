@@ -16,10 +16,10 @@
 # Gaming footage, round 5 cross-check); PowerPyx and Game Checklists shorten it to
 # Wizard Wang, which is likely the collectible-list label.
 # Motel cards: three cards stand (Vicki, Victor Maravilla, Bryson Powers): Vice, Beebom and Jacob Fox's first-hand video description say three and gta.wiki's map pins a motel Bryson Powers copy; VI Field Guide's missables page counts two and PowerPyx lists only Vicki as missable, which a second copy left off a list doesn't contradict. Settled 2026-12-03 in the card-sets PR: Victor Maravilla and Bryson Powers are second copies with permanent ones in the open world, and only Vicki can be lost. Reversed 2026-12-04 by owner ruling: Vicki's row (Delights Dancers 1) names her Southside rooftop copy (IGN, Push Square), so all three cards have later copies and none is lost with the motel (see the item's evidence note). Round 9 (#56) adds KeenGamer (three cards, Bryson Powers on the laundry-room washer), Vandal (three) and VI Field Guide's 100% route (Bryson Powers as a second copy in the laundry room).
-# Kingpin Bowling: the three valuables and code 0300 are two-source (IGN, Game8 JP) and match the owner's own play. VI Field Guide's sticky-bomb advice comes from PowerPyx and is contradicted by IGN and Game8 JP (a code opens the safe), so the code is given and the bomb is optional. The cutoff is unsourced, so the item stays best-guess with no lost_at.
+# Kingpin Bowling: now an optional mission in missions.yaml (kingpin-bowling-job, 'safe to leave'; owner ruling 2026-12-17). The alley is a Kolt & Associates gang operation that IGN says isn't tied to a chapter and PowerPyx says respawns, so nothing here is lost. The three valuables and code 0300 are two-source (IGN, Game8 JP) and match the owner's own play. VI Field Guide's sticky-bomb advice comes from PowerPyx and is contradicted by IGN and Game8 JP (a code opens the safe), so the code is given and the bomb is optional. No source says whether the job card itself lasts after the story.
 # Spoiler rule (ADR 0002, 2026-11-26): text never names a later mission;
 # cutoffs live in lost_at_mission.
-# Veteran Hunted, Thrillbillies, Twist Wrist, Smash, Grab, Check Out McKittrick Farm, Collect Chemicals for Kyle, Steal Vehicles for Moses, Collect Moses' Gift and the Circles of Hell encounter are no longer items: they are optional missions that stay open after the story, so they show under 'safe to leave'. moses-car-sales (open-ended sales), avery-pawn-job (its mission card vanishes partway through Chapter 2, per player reports) and kingpin-bowling-job (no cutoff sourced) stay items.
+# Veteran Hunted, Thrillbillies, Twist Wrist, Smash, Grab, Check Out McKittrick Farm, Collect Chemicals for Kyle, Steal Vehicles for Moses, Collect Moses' Gift, the Circles of Hell encounter and Hit Kingpin Bowling are no longer items: they are optional missions that stay open after the story, so they show under 'safe to leave'. moses-car-sales (open-ended sales), avery-pawn-job (its mission card vanishes partway through Chapter 2, per player reports) stay items.
 # Pickups inside a mission are lost_at the next main mission: andys-jacket (Home Sweet Home). motel-rent is a price rise at Slam Dunk, not a loss.
 # Stats: levels are tracked on /stats (ADR 0009). The motel stops being your home at
 # the gate, but its grounds, office and pool stay reachable (IGN; first-hand Chapter 3
@@ -414,56 +414,6 @@ items:
       - url: https://www.powerpyx.com/gta-6-hit-avery-pawn-walkthrough/
         title: "PowerPyx: Hit Avery Pawn walkthrough"
         accessed: "2026-11-28"
-
-  - id: kingpin-bowling-job
-    title: Take the Hit Kingpin Bowling job
-    category: Side missions
-    before_gate: checking-out
-    visible_after_mission: coffee-break
-    verified: false
-    evidence:
-      basis: best-guess
-      note: "Not lost at Checking Out: Kingpin Bowling is a Kolt & Associates gang operation, and IGN's illegal operations page says these can be done at any time and aren't tied to a chapter, while PowerPyx says a cleared operation respawns after a while (Game8 JP and GameWith also say the alley comes back; KeenGamer agrees, possibly copying PowerPyx). No source says whether the job card itself, with its scenes, lasts after the story, so no lost_at is set. Valuables: IGN (editor played it) and Game8 JP both name the Crowex Octane 'Orca' watch and cash in the safe (PowerPyx calls the watch a Style collectible), and the owner's own play (first-hand) confirms the three valuables. IGN and Game8 JP say a code opens the safe without a bomb; the value 0300 is from Game8 JP (The Click agrees), matching the Reddit 'PERFECT' hint. The sticky-bomb wording comes from PowerPyx and VI Field Guide (a possible copy of PowerPyx) and is contradicted by IGN and Game8 JP. The roof hatch near the safe is one player's report, so the text gives it only as a tip. No source gives a cash amount. Round 11 (1-disputed-windows#6)."
-    how_to: "It's a robbery rather than a stranger job, offered around Coffee Break, and it pays plenty of cash and unique gear, which helps toward the $15,000. Kingpin Bowling is a Kolt & Associates operation with three key valuables. The Crowex Octane 'Orca' luxury watch (a Style collectible) sits on a small corner table in the south-east room beside the lanes. The Gutterball Moreland 850 lies on the north-east pool table. The safe is in the small north-east office, through the Storage door by the staff counter. It holds cash: key in 0300, or blow it with a sticky bomb from Ammu-Nation, though the blast burns some of the cash. Taking all three earns the Let's Go Bowling trophy, which pops shortly after you drive away. Anything you leave behind can be collected later: the alley can be hit again after a cooldown. A roof hatch also drops you near the safe."
-    location: Kingpin Bowling Alley.
-    area: port-gellhorn
-    sources:
-      - url: https://www.eurogamer.net/gta-6-money-making-methods
-        title: "Eurogamer: GTA 6 money-making methods by chapter"
-        accessed: "2026-11-25"
-      - url: https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants
-        title: "IGN: unique weapon variants"
-        accessed: "2026-11-25"
-      - url: https://www.vicecitytracker.com/unique-weapons
-        title: "Vice City Tracker: unique weapons"
-        accessed: "2026-11-25"
-      - url: https://beebom.com/gta-6-legendary-weapons/
-        title: "Beebom: GTA 6 legendary weapons"
-        accessed: "2026-11-25"
-      - url: https://www.powerpyx.com/gta-6-hit-kingpin-bowling-walkthrough/
-        title: "PowerPyx: Hit Kingpin Bowling walkthrough"
-        accessed: "2026-11-26"
-      - url: https://game8.jp/gta6/844704
-        title: "Game8 JP: Kingpin Bowling guide"
-        accessed: "2026-11-29"
-      - url: https://www.ign.com/wikis/gta-6/Kingpin_Bowling
-        title: "IGN: Kingpin Bowling walkthrough"
-        accessed: "2026-11-29"
-      - url: https://vifieldguide.com/trophies/lets-go-bowling/
-        title: "VI Field Guide: Let's Go Bowling trophy"
-        accessed: "2026-11-29"
-      - url: https://www.reddit.com/comments/1y169y1/_/19sxdt9qifuow/
-        title: "r/GTA6 Chapter 2 help thread: Kingpin safe code hint"
-        accessed: "2026-11-29"
-      - url: https://www.reddit.com/comments/1y169y1/_/19t0ggat3waas/
-        title: "r/GTA6 Chapter 2 help thread: roof hatch entry"
-        accessed: "2026-11-29"
-      - url: https://www.ign.com/wikis/gta-6/Illegal_Operations
-        title: "IGN: Illegal Operations"
-        accessed: "2026-12-17"
-      - url: https://www.powerpyx.com/gta-6-all-illegal-gang-operations-locations/
-        title: "PowerPyx: all illegal gang operations"
-        accessed: "2026-12-17"
 
   - id: dominator-buggy
     title: Pick up the '67 Dominator Buggy (Ultimate Edition)

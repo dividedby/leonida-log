@@ -23,6 +23,7 @@
 # a closing mission, so the heist is kept as the earliest plausible bound. Reward settled by
 # footage: $3,800 for first (Freeway Run), $1,500 for second; The Tab's pistol
 # claim is an outlier. The item stays unverified.
+# Not listed, on purpose: the Y Hotel driveway cars (round 11, owner ruling 2026-12-17). Their only origin, Game8 638531 (2026-11-23), listed them as lost at the Chapter 4 move-in and withdrew that on 2026-12-02: the live revision says the cars can be stolen again once the hotel stops being the safehouse. Beebom, Wanted State, Stealthy Gaming, MetaForge, ofzenandcomputing and gtabase copy the withdrawn text, and no first-hand report confirms even the lock. A lock that ends is not a loss (as relationship-before-sunset).
 # Not listed, on purpose: what happens in The Cartel Heist itself, the crates item
 # (Vice Missions only), the bank-job and Yasmani items, and codes (Beebom prints
 # the garage code; the safe code is left out).
@@ -298,36 +299,6 @@ items:
       - url: https://gta.wiki/w/Bricked_Up
         title: "gta.wiki: Bricked Up"
         accessed: "2026-11-29"
-
-  - id: y-hotel-cars
-    title: Take the Y Hotel driveway cars
-    category: Vehicles
-    before_gate: the-cartel-heist
-    visible_after_mission: dealers-choice
-    lost_at_mission: the-cartel-heist
-    verified: false
-    evidence:
-      basis: explicit-source
-      note: "One origin: Game8 638531 (2026-11-23) with Beebom, MetaForge, Wanted State, Stealthy Gaming, ofzenandcomputing and gtabase (2026-12-12) copying it. Game8's live revision (2026-12-02) drops the loss from its Ocean Beach list and says the cars can be stolen again in Chapter 5, once the hotel is no longer the safehouse; gtabase and ofzenandcomputing copy the withdrawn 11-23 text. Game8's own Ocean Beach, Chapter 4 and Chapter 5 pages don't back a permanent loss, and no first-hand report confirms even the lock. PowerPyx and Reddit 1yld4rc show scripted cars taken from the hotel front during the stay. The row stays as a soft, unverified lock (ADR 0008 earliest cutoff); removing it is an owner decision. Round 11 (3-verified-items-trust-reaudit#1)."
-    how_to: Pricey cars spawn on the Y Hotel driveway. Guides report they can't be taken for a while after the gate and that they come back later, so grab any you want before it.
-    location: Y Hotel driveway.
-    area: vice-beach
-    sources:
-      - url: https://wantedstate.com/gta-6/how-to/missables/
-        title: "Wanted State: GTA 6 missables"
-        accessed: "2026-11-25"
-      - url: https://stealthygaming.com/gta-6-missables/
-        title: "Stealthy Gaming: GTA 6 missables"
-        accessed: "2026-11-25"
-      - url: https://metaforge.app/gta-6/gta-6-chapter-3-missables-point-of-no-return
-        title: "Metaforge: Chapter 3 missables and point of no return"
-        accessed: "2026-11-25"
-      - url: https://gta.wiki/w/Y_Hotel
-        title: "gta.wiki: Y Hotel"
-        accessed: "2026-11-28"
-      - url: https://game8.co/games/GTA-6/archives/638531
-        title: "Game8: Missables and points of no return"
-        accessed: "2026-12-17"
 
   - id: dye-pack-jammer
     title: Get the Dye Pack Jammer before robbing

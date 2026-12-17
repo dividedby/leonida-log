@@ -493,7 +493,8 @@ missions:
   #     Sites), Kelly County Tip Line (a phone contact).
   #   - Kept as items: Donnie's Drop-Off, Meditate with Lucia (balcony-meditation),
   #     Race Against Yago, Collect Felipe's Gift (lost at Power Play, like Bad Driver!),
-  #     Hit Avery Pawn (avery-pawn-job, lost at Afternoon Delight) and Hit Kingpin Bowling (kingpin-bowling-job: no cutoff sourced).
+  #     Hit Avery Pawn (avery-pawn-job, lost at Afternoon Delight).
+  #   - Hit Kingpin Bowling is an optional mission (kingpin-bowling-job, never closes; owner ruling 2026-12-17).
   #   - Not researched in round 7: Donnie's Lost Drugs.
   #   - Story-tab steps, not optional and not numbered here: Send Money to Lorena
   #     and Send More Money to Lorena (Chapter 3 BuckMe transfers of $5,000 each, no
@@ -1113,6 +1114,37 @@ missions:
       - url: https://www.gtabase.com/gta-6/strangers/steal-vehicles-for-moses
         title: "gtabase: Steal Vehicles for Moses stranger mission"
         accessed: "2026-11-29"
+  - slug: kingpin-bowling-job
+    title: Hit Kingpin Bowling
+    chapter: paradise-lost
+    kind: side-job
+    character: both
+    opens_after: coffee-break
+    closes_at: never
+    note: A robbery rather than a stranger job, and it pays plenty of cash and unique gear. Kingpin Bowling is a Kolt & Associates operation with three key valuables. The Crowex Octane 'Orca' luxury watch (a Style collectible) sits on a small corner table in the south-east room beside the lanes. The Gutterball Moreland 850 lies on the north-east pool table. The safe is in the small north-east office, through the Storage door by the staff counter. It holds cash; key in 0300, or blow it with a sticky bomb from Ammu-Nation, though the blast burns some of the cash. Taking all three earns the Let's Go Bowling trophy, which pops shortly after you drive away. Anything you leave behind can be collected later, because the alley can be hit again after a cooldown. A roof hatch also drops you near the safe.
+    area: port-gellhorn
+    evidence:
+      basis: best-guess
+      note: "Moved from items/checking-out.yaml to 'safe to leave' by owner ruling 2026-12-17. Not lost at the gate: Kingpin Bowling is a Kolt & Associates gang operation, and IGN's illegal operations page says these can be done at any time and aren't tied to a chapter, while PowerPyx says a cleared operation respawns after a while (Game8 JP and GameWith also say the alley comes back; KeenGamer agrees, possibly copying PowerPyx). No source says whether the job card itself, with its scenes, lasts after the story, so closes_at never is a best guess. Valuables: IGN (editor played it) and Game8 JP both name the Crowex Octane 'Orca' watch and cash in the safe (PowerPyx calls the watch a Style collectible), and the owner's own play (first-hand) confirms the three valuables. IGN and Game8 JP say a code opens the safe without a bomb; the value 0300 is from Game8 JP (The Click agrees). The sticky-bomb wording comes from PowerPyx and VI Field Guide (a possible copy of PowerPyx) and is contradicted by IGN and Game8 JP. The roof hatch near the safe is one player's report, so the text gives it only as a tip. No source gives a cash amount. Round 11 (1-disputed-windows#6)."
+    sources:
+      - url: https://www.powerpyx.com/gta-6-hit-kingpin-bowling-walkthrough/
+        title: "PowerPyx: Hit Kingpin Bowling walkthrough"
+        accessed: "2026-11-26"
+      - url: https://game8.jp/gta6/844704
+        title: "Game8 JP: Kingpin Bowling guide"
+        accessed: "2026-11-29"
+      - url: https://www.ign.com/wikis/gta-6/Kingpin_Bowling
+        title: "IGN: Kingpin Bowling walkthrough"
+        accessed: "2026-11-29"
+      - url: https://www.ign.com/wikis/gta-6/Illegal_Operations
+        title: "IGN: Illegal Operations"
+        accessed: "2026-12-17"
+      - url: https://www.powerpyx.com/gta-6-all-illegal-gang-operations-locations/
+        title: "PowerPyx: all illegal gang operations"
+        accessed: "2026-12-17"
+      - url: https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants
+        title: "IGN: unique weapon variants"
+        accessed: "2026-11-25"
   - slug: circles-of-hell
     title: Circles of Hell encounter
     chapter: paradise-lost
@@ -2329,17 +2361,23 @@ missions:
         accessed: "2026-11-28"
   - slug: this-is-a-free-call-from
     title: "This is a Free Call From…"
-    chapter: vice-city-baby
+    chapter: tits-ass-drug-money
     kind: hourglass
     character: lucia
-    opens_after: party-hard
+    opens_after: south-leonida-real-estate
     closes_at: heavy-lifting
-    note: Lucia only. Shayna, a friend from prison, calls for a ride near Hamlet. The offer lapses after about a day, and a declined call or failed pickup may not come back, so answer and go straight away.
+    note: Lucia only. Shayna, a friend from prison, calls for a ride the next time Lucia is in or near Hamlet. The offer lapses after about a day, and a declined call or failed pickup may not come back, so answer and go straight away.
     area: hamlet
     evidence:
       basis: safe-bound
-      note: "Timed, no closing mission: Game8 JP says it vanishes 1 in-game day after it spawns, VI Field Guide lists it among jobs that only wait so long, and a first-hand r/GTA report has Shayna text that she found a ride once the call was ignored. PowerPyx tags it Time-Sensitive and Missable and GameWith calls it timed. None names a closing story mission, so the next story mission after it opens is kept as a structural bound. Opener is split: PowerPyx's page says after Lawyer Up, PowerPyx's index and VI Field Guide list it after Child's Play, and Game8 JP's Chapter 3 placement is an outlier; party-hard is the curated pick. Round 9 (1-closes-unconfirmed-ch1-2#8): no value change. Round 10 research: failures split first-hand. Some players got the pickup back after Shayna died or after an arrest, while a declined call ran out the timer, and players whose call was cut off or whose Shayna was scared off had not seen it return, so the note says it may not come back."
+      note: "Timed, no closing mission: Game8 JP says it vanishes 1 in-game day after it spawns, VI Field Guide lists it among jobs that only wait so long, and a first-hand r/GTA report has Shayna text that she found a ride once the call was ignored. PowerPyx tags it Time-Sensitive and Missable and GameWith calls it timed. None names a closing story mission, so the next story mission after it opens is kept as a structural bound. Opener is split: PowerPyx's page says after Lawyer Up, PowerPyx's index and VI Field Guide list it after Child's Play, and Game8 JP's Chapter 3 placement is an outlier; party-hard is the curated pick. Round 9 (1-closes-unconfirmed-ch1-2#8): no value change. Round 10 research: failures split first-hand. Some players got the pickup back after Shayna died or after an arrest, while a declined call ran out the timer, and players whose call was cut off or whose Shayna was scared off had not seen it return, so the note says it may not come back. Round 11, owner ruling 2026-12-17: moved to Chapter 3, opening after South Leonida Real Estate. PowerPyx's dedicated page (revised 2026-12-17) now says Chapter 3, requires South Leonida Real Estate and gives a Chapter 3 and 4 window, with the call coming near Hamlet; three first-hand r/GTAVI reports (1ybcoaz) got the call right after that mission's house sale. The Chapter 4 placements trace to PowerPyx's earlier text and its unrevised index. One first-hand report (r/GTA 1y3xd7c) got the call on the way to a mission with Mia, before the house sale, so the call can come earlier; the earlier gate is the owner's call over ADR 0008's latest-plausible default, because a later gate would hide a one-day offer before it shows. closes_at heavy-lifting is unchanged: it stays a structural bound against a one-day timer, no earlier close is sourced, and one first-hand report got the call in Chapter 5, so an early close is the safe direction."
     sources:
+      - url: https://www.powerpyx.com/gta-6-this-is-a-free-call-from-pick-up-shayna-walkthrough/
+        title: "PowerPyx: This is a Free Call From walkthrough"
+        accessed: "2026-12-17"
+      - url: https://www.reddit.com/comments/1ybcoaz/_/19tsxdn4nvwlc/
+        title: "r/GTAVI: first-hand reports of the Shayna call after the house sale"
+        accessed: "2026-12-17"
       - url: https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/
         title: "PowerPyx: all Strangers & Freaks side missions"
         accessed: "2026-11-26"
@@ -2383,7 +2421,7 @@ missions:
     character: both
     opens_after: whats-in-the-bag
     closes_at: never
-    note: An early-hours event, 1 to 6 AM, from Chapter 2 on. The secret base keypad code is 2314.
+    note: An early-hours event from Chapter 2 on. The secret base keypad code is 2314.
     aliases:
       - "Alien Dreams"
     evidence:
@@ -2438,8 +2476,11 @@ missions:
     area: capri
     evidence:
       basis: safe-bound
-      note: "Only gtabase lists it (its hub copies PowerPyx, which has no page); Game8 EN, Game8 JP and IGN omit it and no save id matches. No missable or post-story statement, and it is outside the PowerPyx S&F index, so the chapter gate is used instead of never."
+      note: "IGN's CPD Moreland 850 page confirms the mission, the surrender trigger in Capri and the shotgun in the police car's trunk, and players report the same. Only gtabase gives Chapter 3 and both characters; no source gives a missable or post-story statement, so the chapter gate is used instead of never. Round 11, owner ruling 2026-12-17."
     sources:
       - url: https://www.gtabase.com/gta-6/strangers/by-invitation-only
         title: "gtabase: By Invitation Only (Capri Cops)"
         accessed: "2026-11-26"
+      - url: https://www.ign.com/wikis/gta-6/CPD_Moreland_850
+        title: "IGN: CPD Moreland 850"
+        accessed: "2026-12-17"

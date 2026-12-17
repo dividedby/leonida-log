@@ -195,10 +195,9 @@ items:
     verified: true
     evidence:
       basis: safe-bound
-      note: 'Area (plan v3 step 6): vice-city, from the VI Field Guide walkthrough line "Area Vice City". The pickup is backed by PowerPyx''s VCIA Takedown walkthrough (tier A), which has Jason defending Andrea at the end; gtabase gives the full name Goodwin Francisco''s LMG 6, says it can''t be modded and lists no purchase route; the VI Field Guide says it is yours to keep. Missable after the mission: the VI Field Guide only (walkthrough page; its missables page says only ''only yours if you pick it up during the last fight''); PowerPyx and gtabase are silent, so the cutoff is the earliest plausible one and is kept as a safe bound (ADR 0008). Real cutoff is the van step inside VCIA Takedown; sunset is the next main mission in missions.yaml (VI Field Guide numbers VCIA Takedown 84 and Sunset 85; the gtabase mission page also names Sunset next, PowerPyx names Tie Up Loose Ends).'
+      note: 'Area (plan v3 step 6): vice-city, from the VI Field Guide walkthrough line "Area Vice City". The pickup is backed by PowerPyx''s VCIA Takedown walkthrough (tier A), which has Jason defending Andrea at the end; gtabase gives the full name Goodwin Francisco''s LMG 6, says it can''t be modded and lists no purchase route; the VI Field Guide says it is yours to keep. Missable after the mission: the VI Field Guide only (walkthrough page; its missables page says only ''only yours if you pick it up during the last fight''); PowerPyx and gtabase are silent, so the cutoff is the earliest plausible one and is kept as a safe bound (ADR 0008). Area dropped (round 11, owner ruling 2026-12-17): it rested on the VI Field Guide alone (tier B). Real cutoff is the van step inside VCIA Takedown; sunset is the next main mission in missions.yaml (VI Field Guide numbers VCIA Takedown 84 and Sunset 85; the gtabase mission page also names Sunset next, PowerPyx names Tie Up Loose Ends).'
     how_to: "In the last shootout as Jason, while you hold off NOOSE so Andrea can load the bags, Francisco's own LMG 6 lies on the ground. Pick it up before you get in the van. It's a unique variant you keep, and you can't come back for it after the mission. The standard LMG 6 at Ammu-Nation is a different gun."
     location: On the ground where Jason defends Andrea.
-    area: vice-city
     sources:
       - url: https://vifieldguide.com/walkthrough/vcia-takedown/
         title: "VI Field Guide: VCIA Takedown walkthrough"
@@ -218,6 +217,30 @@ items:
       - url: https://www.gtabase.com/gta-6/weapons/lmg-6
         title: "gtabase: LMG 6"
         accessed: "2026-11-29"
+
+  - id: hear-out-pool-bar-man
+    title: Hear out the man at the pool bar
+    category: General
+    before_gate: sunset
+    visible_after_mission: another-life
+    lost_at_mission: company-cars
+    verified: true
+    evidence:
+      basis: explicit-source
+      note: "IGN's Pool Day walkthrough (2026-11-25) and All Chapter 4 Missables page (2026-12-02) are one source: when a man approaches Jason at the Y Hotel pool bar, walking off and ignoring him means he gives up, you never get his number and you miss the optional mission he leads to, while accepting or declining both give you his number. PowerPyx covers only accept and decline. One Reddit report (1ycvrxm) retriggered him later in free roam after skipping the prompt; a walk-away is untested, so the warning is kept (ADR 0008). The scene is unmarked and follows Another Life, so visibility is Another Life and the cutoff is the next main mission, Company Cars, the anchor of the mission it leads to (attend-eddie-acostas-party in missions.yaml). The text names neither the optional mission nor its title (ADR 0002). Added round 11, owner ruling 2026-12-17."
+    how_to: At the Y Hotel pool bar a man approaches Jason. Hear him out instead of walking off and ignoring him. Accepting or declining both work, but walking away means you never get his number and miss what he leads to.
+    location: Y Hotel pool bar.
+    area: vice-beach
+    sources:
+      - url: https://www.ign.com/wikis/gta-6/All_Chapter_4_Missables
+        title: "IGN: All Chapter 4 missables"
+        accessed: "2026-12-17"
+      - url: https://www.ign.com/wikis/gta-6/Pool_Day_Walkthrough
+        title: "IGN: Pool Day walkthrough"
+        accessed: "2026-12-17"
+      - url: https://www.powerpyx.com/gta-6-pool-day-walkthrough/
+        title: "PowerPyx: GTA 6 Pool Day walkthrough"
+        accessed: "2026-12-17"
 
   - id: abe-law-firm-fee
     title: Have $75,000 in BuckMe for Abe's law firm
