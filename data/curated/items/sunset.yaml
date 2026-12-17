@@ -5,10 +5,12 @@
 # Games Wiki says so in its footer; gaming.net too) never counts as that one
 # explicit source, so items resting only on it stay verified: false.
 # Items here close before the gate in Chapter 4 or advise on the gate itself.
-# Not listed, on purpose: manual-save loss (one report, unconfirmed). The $0
-# checking freeze, the temporary loss of weapons, equipment and outfits, and Suite
-# 701 as home are on the gate's lost list (gates.yaml); nothing here names a
-# mission after Sunset.
+# Manual saving is blocked after the front-desk note (first-hand, several players;
+# see sunset-manual-save) and is folded into that item's how_to, not a separate
+# entry. No source says when saving returns, so the text gives only the reported
+# duration. The $0 checking freeze, the temporary loss of weapons, equipment and
+# outfits, and Suite 701 as home are on the gate's lost list (gates.yaml); nothing
+# here names a mission after Sunset.
 # Headliners brass knuckles: not missable, sold at Ammu-Nation for $95 (MetaForge weapons database) whichever way the Bush bump goes. The Making Gainz steroid choice only changes Lucia's look while her Fitness is 5 or higher (IGN, PowerPyx); no data field holds it (a main mission can't carry a note).
 # visible_after_mission for finish-before-sunset and sunset-manual-save is ocean-beach: IGN's Ocean Beach walkthrough says the Hang Out free roam after The Cartel Heist leads into Ocean Beach, and gtabase puts Ocean Beach next.
 # Bad Driver! is no longer an item: it is an optional mission in missions.yaml
@@ -51,7 +53,10 @@ items:
     # Visibility point not sourced; set to ocean-beach per lead decision.
     visible_after_mission: ocean-beach
     verified: true
-    how_to: There's no mission replay, so keep a save you won't overwrite. Make a fresh manual save during your last free roam before Sunset, since free roam stays closed for a long stretch afterwards.
+    evidence:
+      basis: first-hand
+      note: "Round 11 (2026-12-17): the r/GTA6 PSA thread 1ym1bmu (2026-12-16, score about 1,850) has the poster and four separate commenters each saying, from their own play, that they couldn't save (one: couldn't save properly) from picking up the front-desk note for about 40 minutes to 1 hour 45 (one started at 8:30 and could save properly at 10:15). Autosaves still run as missions end (a separate commenter, 19u729yni4aud). Dissent: one downvoted comment (19u733r2e9sdg) reports a quick save inside the stretch. NotHGM/save-garage issue 381 has a matching first-hand comment (no platform stated). A skeptic refuted the wording 'until free roam returns' (the gate's lost list has free roam back much later), so the text gives only the reported duration and says nothing of when saving returns. GuaranteeSalt6982's '95% complete' is ambiguous and is not used for the duration. The earlier sources cover the no-replay save system."
+    how_to: There's no mission replay, so keep a save you won't overwrite. Make a fresh manual save during your last free roam before Sunset. Once you pick up the front-desk note you can't save manually for a long stretch (about 40 minutes to nearly two hours in practice), though the game still autosaves as missions end.
     sources:
       - url: https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/
         title: "KeenGamer: GTA 6 walkthrough, all chapters and story missions in order"
@@ -71,6 +76,24 @@ items:
       - url: https://www.gtabase.com/gta-6/missions/ocean-beach
         title: "gtabase: Ocean Beach mission"
         accessed: "2026-11-26"
+      - url: https://www.reddit.com/comments/1ym1bmu/
+        title: "r/GTA6 (first-hand): PSA that manual saving is blocked after the front-desk note"
+        accessed: "2026-12-17"
+      - url: https://www.reddit.com/comments/1ym1bmu/_/19u70ko08s1cw/
+        title: "r/GTA6 (first-hand): Save Game unavailable after the note"
+        accessed: "2026-12-17"
+      - url: https://www.reddit.com/comments/1ym1bmu/_/19u784eckr6jl/
+        title: "r/GTA6 (first-hand): no manual save for over an hour"
+        accessed: "2026-12-17"
+      - url: https://www.reddit.com/comments/1ym1bmu/_/19u896rujxwiq/
+        title: "r/GTA6 (first-hand): started at 8:30, could save properly at 10:15"
+        accessed: "2026-12-17"
+      - url: https://www.reddit.com/comments/1ym1bmu/_/19u729yni4aud/
+        title: "r/GTA6 (first-hand): autosaves still run as missions end"
+        accessed: "2026-12-17"
+      - url: https://github.com/NotHGM/save-garage/issues/381#issuecomment-7682668216
+        title: "save-garage issue 381 (first-hand): no manual save during the stretch"
+        accessed: "2026-12-17"
 
   - id: collect-felipes-gift
     title: Collect Felipe's Gift
