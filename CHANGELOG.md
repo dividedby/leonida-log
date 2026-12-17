@@ -168,6 +168,13 @@ All notable changes to this project are documented in this file. The format is b
 
 ### Fixed
 
+- Scraper backlog (owner-approved 2026-12-17). Most tracked pages were never fetched (IGN 1,626 of 2,141, GTABase 1,365 of 1,483, Game8 JP 590 of 630, PowerPyx 378 of 524, GameWith 355 of 462, VI Field Guide 42 of 292): the per-run cap deferred a page without storing it, and the next run's later `--since` recorded it as a baseline, so it was never fetched again.
+  - Baselining is now first-run only and needs an explicit `--since`; a page the cap deferred is found again next run. A row that was never fetched is fetched on the next run even if its modified time hasn't moved, and never-fetched pages are ranked ahead of changed ones.
+  - A 403, 429, 5xx, network error or empty extract is recorded on the page's row (`http_status`, 0 for no answer and -1 for an empty extract, plus `checked_at`; a new page gets a row), so failures can be counted. They count in the Errors column. A 404 or an empty extract waits for the modified time to move; the rest are tried again next run. No migration.
+  - New `pnpm scrape --backfill [--source x] [--max N]` (default 300 fetches a source, about 25 minutes) fetches never-fetched pages newest first and stores their text. It emits no candidates and writes no report. Run one source per invocation.
+  - Weekly caps: GTABase and GameWith 40 to 150 fetches; IGN and VI Field Guide 300 to 40 (their backlog is the backfill's job). The six page sources now total 440 fetches, 37 minutes at 5 s a page, so a full weekly run fits the 45 minute unit timeout (the old caps added up to 62). A test keeps it so.
+  - Docs: scrapers/README.md (flags, how a run works, run time, backfill) and the `pnpm scrape` line in CLAUDE.md.
+  - Tests first: a deferred page is fetched next run even with a later `--since`, a first run with `--since` still baselines, backfill order, max and leaving fetched rows alone, priority, each failure kind recorded, and the caps.
 - Lummox County's evidence note no longer cites a leaked map (ADR 0024); it rests on NotHGM's zone table and PowerPyx's county labels.
 - The evidence note of Jack of Hearts card 11 (`cards-jack-of-hearts-11`) no longer ends with "(flagged for the lead)", a working remark left in the data. Wording only; no gate, area or line changes.
 - Spot lines that copied their guides are rewritten in our own words (ADR 0023): 45 `location` lines across five sets. Each line is built from its facts in a sentence of its own, never the guide's sentence with words swapped, respelled or padded; every fact, street and place name is kept. Data only: ids, gates, areas, sections, evidence and research summaries are unchanged, so ticks carry over.
