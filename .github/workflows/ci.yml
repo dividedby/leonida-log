@@ -92,12 +92,17 @@ jobs:
       - run: pnpm install --frozen-lockfile
       - run: pnpm build
 
-  # Builds and smoke-tests the production image on arm64 (the VPS is aarch64), the same
-  # way deploy-vps.yml does after merge, so a broken image fails the PR. Nothing is pushed.
+  # Builds and smoke-tests the production image on amd64 and arm64, each on a native runner,
+  # the same way deploy-vps.yml does after merge, so a broken image on either fails the PR.
+  # Nothing is pushed.
   image:
     needs: changes
     if: needs.changes.outputs.code == 'true'
-    runs-on: ubuntu-24.04-arm
+    strategy:
+      fail-fast: false
+      matrix:
+        runner: [ubuntu-24.04, ubuntu-24.04-arm]
+    runs-on: ${{ matrix.runner }}
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v7
@@ -105,6 +110,8 @@ jobs:
         run: docker build --build-arg "REVISION=$GITHUB_SHA" --tag "leonida-log:ci" .
       - name: Smoke test
         run: deploy/image-smoke.sh "leonida-log:ci" "$GITHUB_SHA"
+      - name: Image platform
+        run: docker image inspect --format '{{.Os}}/{{.Architecture}}' leonida-log:ci
 
   secret-scan:
     runs-on: ubuntu-latest
