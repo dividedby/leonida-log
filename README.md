@@ -59,7 +59,7 @@ The database is one SQLite file at `DATABASE_PATH`. Migrations never run at app 
 
 ## Deploy
 
-A merge to `main` deploys. `.github/workflows/deploy-vps.yml` re-runs typecheck, lint and tests, builds one image (`Dockerfile`) on an arm64 runner, smoke-tests it, pushes `ghcr.io/dividedby/leonida-log:<sha>`, then tells the VPS over SSH to run that SHA with `compose.yaml`: pull, snapshot the database, migrate, start, and roll back to the previous image if `/api/health` does not report the new SHA. The app listens on `127.0.0.1:5100` behind a Cloudflare Tunnel and Access. A migration must stay readable by the previous release (expand first, contract in a later deploy). The root-run host files are installed by the owner by hand; the runbook is [deploy/README.md](deploy/README.md), the decisions are in [ADR 0005](docs/adr/0005-hosting.md).
+A merge to `main` deploys. `.github/workflows/deploy-vps.yml` re-runs typecheck, lint and tests, builds one image (`Dockerfile`) for linux/amd64 and linux/arm64 on native runners, smoke-tests each, pushes the multi-arch `ghcr.io/dividedby/leonida-log:<sha>`, then tells the VPS over SSH to run that SHA with `compose.yaml`: pull, snapshot the database, migrate, start, and roll back to the previous image if `/api/health` does not report the new SHA. The app listens on `127.0.0.1:5100` behind a Cloudflare Tunnel and Access. A migration must stay readable by the previous release (expand first, contract in a later deploy). The root-run host files are installed by the owner by hand; the runbook is [deploy/README.md](deploy/README.md), the decisions are in [ADR 0005](docs/adr/0005-hosting.md).
 
 `GET /api/health` answers `{"ok":true,"revision":"<sha>"}` once the database has its schema, and 503 otherwise.
 

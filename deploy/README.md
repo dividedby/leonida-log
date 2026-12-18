@@ -4,7 +4,7 @@ Operator runbook for the VPS behind gta.dvdby.cc (ADR 0005). The app runs as a d
 
 How the pieces fit:
 
-- **CI builds, the host only pulls.** `.github/workflows/deploy-vps.yml` builds `ghcr.io/dividedby/leonida-log:<sha>` on a native arm64 runner (the host is aarch64), smoke-tests it, pushes it, then tells the host to deploy that SHA. The package is public, so the host pulls without a token.
+- **CI builds, the host only pulls.** `.github/workflows/deploy-vps.yml` builds `ghcr.io/dividedby/leonida-log:<sha>` for linux/amd64 and linux/arm64, each on a native runner, smoke-tests each, pushes them as one multi-arch image (the host pulls its own arch), then tells the host to deploy that SHA. The package is public, so the host pulls without a token.
 - **One image, three commands** (`Dockerfile`): the app, `node scripts/migrate.mjs` and the scraper CLI. The runtime is the production dependencies plus `.next` and the sources the scripts read, not Next's standalone output.
 - **A root-installed `compose.yaml`.** The host runs `/etc/leonida-log/compose.yaml`, a copy the owner installs. A merge to `main` therefore cannot change what the container may mount or run as; per deploy only the image tag changes. Read-only root, no capabilities, `no-new-privileges`, a 256-process limit, a 384 MB cap, data at `/var/lib/leonida-log` mounted as `/data`.
 - **Docker access is root access**, so the CI key never gets it. It can run one command, `leonida-log-deploy`, as the unprivileged `leonida-log` user, which may run exactly one thing as root: `leonida-log-apply <sha>`. The sudoers rule sets `env_reset`, so nothing the CI key sends changes `apply`'s settings.

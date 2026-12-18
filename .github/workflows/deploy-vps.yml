@@ -3,8 +3,11 @@ name: deploy
 # Deploys main to the VPS (ADR 0005, deploy/README.md). Three jobs:
 #   verify: re-runs typecheck, lint and tests on main, so a bad main never ships (the PR gate already ran, but a
 #           merge can change what main contains).
-#   image:  builds the image on a native arm64 runner (the VPS is aarch64), smoke-tests it before anything is
-#           pushed, then pushes ghcr.io/dividedby/leonida-log:<sha>. No `latest` tag.
+#   image-build: builds the image for linux/amd64 and linux/arm64, each on a native runner (no QEMU), smoke-tests
+#           it before anything is pushed, then pushes it by digest, untagged. Every image we publish runs on either
+#           kind of host.
+#   image:  joins the two digests into one multi-arch ghcr.io/dividedby/leonida-log:<sha> and checks that it lists
+#           both platforms. The SHA is tagged only after both platforms pass. No `latest` tag.
 #   deploy: one SSH connection with a CI-only key that is restricted on the server to one forced command,
 #           deploy/leonida-log-deploy.sh. It takes only a commit SHA that is on origin/main; the host pulls the
 #           image, snapshots the database, migrates, restarts and rolls back if the app does not report that SHA.
@@ -12,7 +15,7 @@ name: deploy
 # Needs these secrets, set on the `production` environment (main only, no reviewers): VPS_HOST, VPS_USER,
 # VPS_SSH_KEY, VPS_SSH_KNOWN_HOSTS. The image push uses the workflow's GITHUB_TOKEN. The only actions are the ones
 # ci.yml uses (actions/checkout, actions/setup-node, pnpm/action-setup), tag-pinned and bumped by Dependabot; the
-# deploy job uses none.
+# image jobs use the runner's own docker buildx, and the deploy job uses none.
 
 on:
   push:
@@ -65,19 +68,40 @@ jobs:
       - run: pnpm lint
       - run: pnpm test --maxWorkers=4
 
-  image:
+  image-build:
     needs: verify
     if: github.repository == 'dividedby/leonida-log' && github.ref == 'refs/heads/main'
-    runs-on: ubuntu-24.04-arm
+    strategy:
+      fail-fast: true
+      matrix:
+        include:
+          - arch: amd64
+            runner: ubuntu-24.04
+          - arch: arm64
+            runner: ubuntu-24.04-arm
+    runs-on: ${{ matrix.runner }}
     timeout-minutes: 20
     permissions:
       contents: read
       packages: write
+    # One output per arch: a matrix job's outputs are the union of what its legs set.
+    outputs:
+      amd64: ${{ steps.push.outputs.amd64 }}
+      arm64: ${{ steps.push.outputs.arm64 }}
+    env:
+      PLATFORM: linux/${{ matrix.arch }}
+      ARCH: ${{ matrix.arch }}
     steps:
       - uses: actions/checkout@v7
 
+      # A BuildKit container builder can push by digest; the default docker driver cannot.
+      - name: Set up the builder
+        run: docker buildx create --name leonida --driver docker-container --use
+
       - name: Build
-        run: docker build --build-arg "REVISION=$GITHUB_SHA" --tag "$IMAGE:$GITHUB_SHA" .
+        run: >-
+          docker buildx build --platform "$PLATFORM" --provenance=false --build-arg "REVISION=$GITHUB_SHA"
+          --tag "$IMAGE:$GITHUB_SHA" --load .
 
       # Runs the image the way compose.yaml does: migrate into a scratch /data, start the app and wait for
       # /api/health to report this SHA, then load the scraper entry point.
@@ -89,8 +113,50 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: echo "$GITHUB_TOKEN" | docker login ghcr.io --username "$GITHUB_ACTOR" --password-stdin
 
-      - name: Push
-        run: docker push "$IMAGE:$GITHUB_SHA"
+      # Same inputs as Build, so every step is a cache hit and the pushed image is the one just smoke-tested.
+      # Untagged: the SHA tag is set only once both platforms have passed.
+      - name: Push by digest
+        id: push
+        run: |
+          docker buildx build --platform "$PLATFORM" --provenance=false --build-arg "REVISION=$GITHUB_SHA" \
+            --metadata-file "$RUNNER_TEMP/metadata.json" \
+            --output "type=image,name=$IMAGE,push-by-digest=true,name-canonical=true,push=true" .
+          digest=$(jq -r '."containerimage.digest"' "$RUNNER_TEMP/metadata.json")
+          [[ $digest == sha256:* ]] || { echo "::error::no digest for $PLATFORM"; exit 1; }
+          echo "$ARCH=$digest" >>"$GITHUB_OUTPUT"
+
+      - name: Log out of GHCR
+        if: always()
+        run: docker logout ghcr.io
+
+  image:
+    needs: image-build
+    if: github.repository == 'dividedby/leonida-log' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      packages: write
+    steps:
+      - name: Log in to GHCR
+        env:
+          TOKEN: ${{ github.token }}
+        run: echo "$TOKEN" | docker login ghcr.io --username "$GITHUB_ACTOR" --password-stdin
+
+      - name: Tag the multi-arch image
+        env:
+          AMD64: ${{ needs.image-build.outputs.amd64 }}
+          ARM64: ${{ needs.image-build.outputs.arm64 }}
+        run: |
+          [[ $AMD64 == sha256:* && $ARM64 == sha256:* ]] || { echo "::error::missing a platform digest"; exit 1; }
+          docker buildx imagetools create --tag "$IMAGE:$GITHUB_SHA" "$IMAGE@$AMD64" "$IMAGE@$ARM64"
+
+      - name: Check both platforms
+        run: |
+          docker buildx imagetools inspect "$IMAGE:$GITHUB_SHA"
+          platforms=$(docker buildx imagetools inspect --raw "$IMAGE:$GITHUB_SHA" |
+            jq -r '.manifests[].platform | "\(.os)/\(.architecture)"' | sort | paste -sd, -)
+          [[ $platforms == linux/amd64,linux/arm64 ]] || { echo "::error::platforms are $platforms"; exit 1; }
 
       - name: Log out of GHCR
         if: always()

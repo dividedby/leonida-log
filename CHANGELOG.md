@@ -93,6 +93,8 @@ All notable changes to this project are documented in this file. The format is b
 
 ### Changed
 
+- The production image is multi-arch: `ghcr.io/dividedby/leonida-log:<sha>` now carries linux/amd64 and linux/arm64, so it runs on an x86_64 or an aarch64 host (owner rule 2026-12-17: every image the owner publishes is built for both). `deploy-vps.yml` builds and smoke-tests each platform on a native runner (no QEMU), pushes each by digest, then tags the SHA as one manifest list and fails unless it lists both platforms. Same tag scheme, still no `latest`, same deploy. The PR gate in `ci.yml` builds and smoke-tests both platforms too. README, deploy/README.md and ADR 0005 follow.
+
 - Round 9 owner rulings (2026-12-07).
   - Romance level 2 is named "Partners in Crime" (ADR 0019 amendment). `name` is now required on all four levels in `lib/curated.ts` (the rule that rejected a name on level 2 is gone), `romanceView` and the Romance screen print it instead of "Level 2", and `romance.yaml` carries it with first-hand evidence (r/GTAVI 1y2yiw9, r/GTA6 1ya2a2t). Not So Hot stays in that entry's evidence as the minority label. Tests came first: the fixture's level 2 is named, the "name on level 2" rejection is now "level 2 without a name", and the Romance, MeterStrip and real-data tests expect the name. docs/design.md, CONTEXT.md and the `sunset` item's evidence note updated.
   - Get Your Wheels and Dre'Quan's Gift keep their cutoffs (`the-cartel-heist`, `sunset`); their evidence notes record the ruling.
