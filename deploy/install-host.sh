@@ -1,16 +1,17 @@
 #!/usr/bin/env bash
 # One-time (and re-runnable) host setup for deploy-on-push. The owner runs it as root on the hosting machine:
 #
-#   bash /root/install-host.sh '<CI public key line>'    # first time: also authorizes the key
-#   bash /root/install-host.sh                            # later: only reinstall the files
-#   bash /root/install-host.sh --enable-scrape            # also enable the weekly scrape timer
+#   bash /root/leonida-log-install/install-host.sh '<CI public key line>'    # first time: also authorizes the key
+#   bash /root/leonida-log-install/install-host.sh                            # later: only reinstall the files
+#   bash /root/leonida-log-install/install-host.sh --enable-scrape            # also enable the weekly scrape timer
 #
 # Run it from a copy that does NOT live in the service user's clone (the `leonida-log` user can rewrite
 # /srv/leonida-log, and this script runs as root): copy deploy/install-host.sh, deploy/leonida-log-deploy.sh,
 # deploy/leonida-log-apply.sh, deploy/leonida-log-scrape.sh, deploy/leonida-log-feed-result.sh, deploy/leonida-log-health.sh,
 # deploy/leonida-log-scrape.service, deploy/leonida-log-scrape.timer, deploy/leonida-log-feed.service, deploy/leonida-log-feed.timer,
 # deploy/leonida-log-health.service, deploy/leonida-log-health.timer and compose.yaml
-# from the owner's own checkout to /root/ (scp). It installs the files sitting next to itself, refuses files or a folder not owned by root, and never runs git as root.
+# from the owner's own checkout to /root/leonida-log-install/ (scp; its own root-only folder, because other projects
+# keep their own /root/install-host.sh). It installs the files sitting next to itself, refuses files or a folder not owned by root, and never runs git as root.
 #
 # Docker, the compose plugin, sqlite3, flock, curl and git must already be installed; this script installs
 # none of them, and refuses to continue if the service user is in the docker group (that group is root).

@@ -93,6 +93,7 @@ All notable changes to this project are documented in this file. The format is b
 
 ### Changed
 
+- Host install files now live in their own root-only folder, `/root/leonida-log-install/`, instead of loose in `/root/`. On box1, `/root/install-host.sh` belongs to another project, and copying ours there would replace it. `deploy/README.md` and the `install-host.sh` header give the new path. It also says agent sessions may run the root scripts when the owner allows it in that session. The installer itself is unchanged, since it already installs the files next to it.
 - The production image is multi-arch: `ghcr.io/dividedby/leonida-log:<sha>` now carries linux/amd64 and linux/arm64, so it runs on an x86_64 or an aarch64 host (owner rule 2026-12-17: every image the owner publishes is built for both). `deploy-vps.yml` builds and smoke-tests each platform on a native runner (no QEMU), pushes each by digest, then tags the SHA as one manifest list and fails unless it lists both platforms. Same tag scheme, still no `latest`, same deploy. The PR gate in `ci.yml` builds and smoke-tests both platforms too. README, deploy/README.md and ADR 0005 follow.
 
 - Round 9 owner rulings (2026-12-07).
