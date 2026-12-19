@@ -6446,6 +6446,7 @@ export const SPOT_SUMMARY_LINES: Record<string, string[]> = {
     "Sunset Dr garden: In the garden of a waterfront house on Sunset Dr, in the flowerbed between the wooden fence and the outside stairs; listed under Key Lento (VIFG).",
     "The birdbath west of Nifty Threads Island Wear (The Click).",
     "In front of the fence of the house next door to the nautical building on Sunset Dr. There are lawn flamingos here, but only one is a Cocaine Flamingo (Push Square).",
+    "Found next to the garden fountain and the wooden fence. The one on the right side contains 3 packages of cocaine. The one on the left doesn't count (mapmaster).",
   ],
   "flamingo-009": [
     "Directly south of Key Lento Kahuna clothing store, in front of a house (PowerPyx).",
