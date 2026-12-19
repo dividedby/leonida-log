@@ -15583,7 +15583,7 @@ sets:
     visible_after_mission: gone-fishing
     evidence:
       basis: two-sources
-      note: "Two sources on the gate (PowerPyx, VI Field Guide) say findable from the start, area by area; the first free-roam mission is used. 125 total and 100 for 100% agree across PowerPyx, VI Field Guide and gta.wiki. No trophy. 125 flamingos with no in-game names, one counter under Progress > Collections > Exploration > Cocaine Flamingos, no map icon (PowerPyx, VI Field Guide). Listed in sections by county in PowerPyx's numbering: Mariana 37, Vice-Dale 39, Kelly 19, Leonard 13, Lummox 17 (PowerPyx); the VI Field Guide agrees, splitting Vice-Dale's 39 into Vice City 16, Vice Beach 4 and the rest of the county 19. Owner rulings (2026-12-18): 1 spots, by county (the set counts spots: `total: 125`, `completion_target: 100` unchanged, no `counts`, no `unit`; each spot's `section` is its county; ids `flamingo-NNN` in PowerPyx's numbering); 2 agreed detail, best-guess (county and PowerPyx's description, with its district label and the places it names, rest on PowerPyx and the VI Field Guide, two-sources; a district, street, business or landmark that PowerPyx does not give goes in a line only where the VI Field Guide and one other guide, The Click, Push Square or mapmaster, clearly point to the same flamingo and agree on it, best-guess; otherwise the line has the county and the description only); 3 four PRs: Mariana County (37), Leonard and Kelly (32), Lummox (17), Vice-Dale County (39, last, completes the set). Listed so far: Mariana, Kelly and Leonard counties (69 of 125); Lummox, then Vice-Dale County follow; until all 125 are listed the set keeps its hand counter."
+      note: "Two sources on the gate (PowerPyx, VI Field Guide) say findable from the start, area by area; the first free-roam mission is used. 125 total and 100 for 100% agree across PowerPyx, VI Field Guide and gta.wiki. No trophy. 125 flamingos with no in-game names, one counter under Progress > Collections > Exploration > Cocaine Flamingos, no map icon (PowerPyx, VI Field Guide). Listed in sections by county in PowerPyx's numbering: Mariana 37, Vice-Dale 39, Kelly 19, Leonard 13, Lummox 17 (PowerPyx); the VI Field Guide agrees, splitting Vice-Dale's 39 into Vice City 16, Vice Beach 4 and the rest of the county 19. Owner rulings (2026-12-18): 1 spots, by county (the set counts spots: `total: 125`, `completion_target: 100` unchanged, no `counts`, no `unit`; each spot's `section` is its county; ids `flamingo-NNN` in PowerPyx's numbering); 2 agreed detail, best-guess (county and PowerPyx's description, with its district label and the places it names, rest on PowerPyx and the VI Field Guide, two-sources; a district, street, business or landmark that PowerPyx does not give goes in a line only where the VI Field Guide and one other guide, The Click, Push Square or mapmaster, clearly point to the same flamingo and agree on it, best-guess; otherwise the line has the county and the description only); 3 four PRs: Mariana County (37), Leonard and Kelly (32), Lummox (17), Vice-Dale County (39, last, completes the set). Listed so far: Mariana, Kelly, Leonard and Lummox counties (86 of 125); Vice-Dale County follows; until all 125 are listed the set keeps its hand counter."
     sources:
       - url: https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/
         title: "PowerPyx: all cocaine flamingo locations"
@@ -16914,6 +16914,312 @@ sets:
         evidence:
           basis: two-sources
           note: 'Flamingo 108, Leonard County: PowerPyx (tier A, number 108): "South of the lighthouse on the north tip of the island, sitting inside a small rocky hole right along the water, slightly north of the previous hole." VI Field Guide (tier B), entry "Rock hole by the lighthouse (2 of 2)" (listed under Little Hardin Island): "Another rocky hole a little further north of the first." Match: sure (Little Hardin Island; south of the lighthouse on the north tip; the rocky hole slightly / a little further north of the previous / first hole). The Click (tier X, a PowerPyx-chain copy, allowed as the second guide by ruling 2): "Look in two rocky hollows at the waterline south of the northern lighthouse; the second is just north of the first." It agrees with PowerPyx and the VI Field Guide and adds no detail. It calls them two rocky hollows at the waterline south of the northern lighthouse, the second just north of the first. No conflict between the guides on the place. Basis two-sources: county and PowerPyx''s description, with its district label and the places it names, rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-18); no district, street, business or landmark beyond them is agreed, so the line takes those and nothing more. Area: leonard-county. Little Hardin Island has no area of its own; the existing rows put it in leonard-county. Precedent: waink-st-lucia-lighthouse and waink-unidentified-building (Little Hardin Island, leonard-county), cards-jack-of-hearts-21 (Little Hardin Island, leonard-county). Gate: welcome-to-vice-city. Leonard County default (no chapter in the north before Chapter 3, as the hoops'', card sets'' and WAiNK''s Leonard rows). St. Lucia Lighthouse (POI and WAiNK, welcome-to-vice-city, the same gate as this row): as for flamingo 107, south of it and not at it; the line may say lighthouse. Words: as for flamingo 107. No source describes a break-in or a fight. (2026-12-18) Line (2026-12-18): Kept: as 107; the northern of the two holes (slightly north of the first). Out: nothing.'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/
+            title: "PowerPyx: all cocaine flamingo locations"
+            accessed: 2026-12-18
+          - url: https://vifieldguide.com/collectibles/cocaine-flamingos/
+            title: "VI Field Guide: cocaine flamingos"
+            accessed: 2026-12-18
+          - url: https://www.theclick.gg/gta-6-cocaine-flamingo-locations/
+            title: "The Click: GTA 6 cocaine flamingo locations"
+            accessed: 2026-12-18
+      - id: flamingo-109
+        area: mount-kalaga
+        section: "Lummox County"
+        location: "Flamingo 109: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Flamingo 109, Lummox County: PowerPyx (tier A, number 109): "Northwest of Mount Kalaga – Cycling Trail race start point, jump off the south side of the bridge and swim into the cave, then the flamingo is in the northeast corner." VI Field Guide (tier B), entry "Cave under the cycling trail bridge" (listed under Mount Kalaga National Park): "Northwest of Mount Kalaga, where the Cycling Trail race starts. Drop off the south side of the bridge, swim into the cave and look in its northeast corner." Match: sure (Mount Kalaga National Park; northwest of Mount Kalaga, at the Cycling Trail race start; south side of the bridge; swim into the cave; northeast corner). The Click (tier X, a PowerPyx-chain copy, allowed as the second guide by ruling 2): "Find the bridge northwest of the cycling trail, approach the cave from the water on its south side and search the cave''s northeast corner." It agrees with PowerPyx and the VI Field Guide on the bridge, the water approach on the south side, the cave and its northeast corner; it puts the bridge northwest of ''the cycling trail'' where PowerPyx and the VI Field Guide say northwest of Mount Kalaga, at the Cycling Trail race start, a wording difference only (no source gives the trail a place of its own). No conflict between the guides on the place. Basis two-sources: county and PowerPyx''s description, with its district label and the places it names, rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-18); no district, street, business or landmark beyond them is agreed, so the line takes those and nothing more. Area: mount-kalaga. Mount Kalaga National Park is an area of its own (mount-kalaga, a region under lummox-county). Precedent: cards-futbol-27 (Mount Kalaga''s trails, mount-kalaga), cards-wrestling-07 (Kalaga National Park, mount-kalaga), cards-wrestling-06 (east Mount Kalaga, mount-kalaga). Gate: welcome-to-vice-city. Lummox County default (no chapter in the north before Chapter 3, as the hoops'', card sets'' and WAiNK''s Lummox rows). No POI, mission or WAiNK row exists for the Cycling Trail race start or the bridge (pois.yaml, missions.yaml, items, areas, collectibles checked), so no gate comes from them. Mount Kalaga National Park is the area mount-kalaga (prologue), not later-gated. Words: National inside the mission Sinfrontera National Bank, Race inside the mission Join a Street Race, Where inside That''s Where the Money Is..., Off inside the trophy You Gotta Know When to Get Off; not whole-title matches. Flag: cave. No source describes a break-in, a fight, an enemy area or an animal there. (2026-12-18)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/
+            title: "PowerPyx: all cocaine flamingo locations"
+            accessed: 2026-12-18
+          - url: https://vifieldguide.com/collectibles/cocaine-flamingos/
+            title: "VI Field Guide: cocaine flamingos"
+            accessed: 2026-12-18
+          - url: https://www.theclick.gg/gta-6-cocaine-flamingo-locations/
+            title: "The Click: GTA 6 cocaine flamingo locations"
+            accessed: 2026-12-18
+      - id: flamingo-110
+        area: grayson
+        section: "Lummox County"
+        location: "Flamingo 110: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Flamingo 110, Lummox County: PowerPyx (tier A, number 110): "Directly northeast of Ledford Motorcycle Workshop mod shop, in the front yard of the house." VI Field Guide (tier B), entry "Front yard by Ledford" (listed under Grayson): "Just northeast of Ledford Motorcycle Workshop, in the front yard of a house." Match: sure (Grayson; (directly / just) northeast of Ledford Motorcycle Workshop; in the front yard (garden) of a house). The Click (tier X, a PowerPyx-chain copy, allowed as the second guide by ruling 2): "Look in the front garden northeast of Ledford Motorcycle Workshop." It agrees with PowerPyx and the VI Field Guide and adds no detail. No conflict between the guides on the place. Basis two-sources: county and PowerPyx''s description, with its district label and the places it names, rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-18); no district, street, business or landmark beyond them is agreed, so the line takes those and nothing more. Area: grayson. Grayson is an area of its own. Precedent: waink-grayson-assembly (near Ledford Motorcycle Workshop in Grayson, grayson), cards-flamingos-13 and cards-manatees-08 (Grayson, grayson). Gate: welcome-to-vice-city. Lummox County default (no chapter in the north before Chapter 3, as the hoops'', card sets'' and WAiNK''s Lummox rows). Ledford Motorcycle Workshop (POI ledford-motorcycle-workshop, welcome-to-vice-city, the same gate as this row): the flamingo is in a house''s front yard northeast of the shop, not at it; the gate is equal either way, so the line may name the shop. The WAiNK Grayson Assembly (waink-grayson-assembly, welcome-to-vice-city) stands near the same shop; no source ties it to this flamingo. No later-gated word found. No source describes a break-in or a fight. (2026-12-18)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/
+            title: "PowerPyx: all cocaine flamingo locations"
+            accessed: 2026-12-18
+          - url: https://vifieldguide.com/collectibles/cocaine-flamingos/
+            title: "VI Field Guide: cocaine flamingos"
+            accessed: 2026-12-18
+          - url: https://www.theclick.gg/gta-6-cocaine-flamingo-locations/
+            title: "The Click: GTA 6 cocaine flamingo locations"
+            accessed: 2026-12-18
+      - id: flamingo-111
+        area: lummox-county
+        section: "Lummox County"
+        location: "Flamingo 111: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Flamingo 111, Lummox County: PowerPyx (tier A, number 111): "Northeast of 247 Gas – West Kalaga, on the north side of the river in the area full of junk, lying on a rock." VI Field Guide (tier B), entry "Junk yard by the river" (listed under Moreau): "Northeast of the 247 gas station in West Kalaga, on the north bank of the river in the area full of junk, lying on a rock." Match: sure (Moreau; northeast of the 247 Gas (gas station) in West Kalaga; north side (bank) of the river; area full of junk; lying on a rock). The Click (tier X, a PowerPyx-chain copy, allowed as the second guide by ruling 2): "Look on the rock in the scrapyard northeast of 247 West Kalaga" It agrees with PowerPyx and the VI Field Guide and adds no detail. It calls the junk area a scrapyard (the VI Field Guide''s entry title says ''Junk yard''); the rock and the position are the same. No conflict between the guides on the place. Basis two-sources: county and PowerPyx''s description, with its district label and the places it names, rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-18); no district, street, business or landmark beyond them is agreed, so the line takes those and nothing more. Area: lummox-county. Moreau has no area of its own; the existing rows put it in lummox-county. Precedent: cards-corkers-04 (Moreau, the ranger station, lummox-county), waink-lawton-co-paper-mill (near West Kalaga''s 247 Gas, Moreau, lummox-county), cards-antm-15 (Moreau''s MacAlister Gold Mine, lummox-county). cards-wrath-20 (south of West Kalaga''s 247 Gas) sits in mount-kalaga, which is not followed: PowerPyx, the VI Field Guide and The Click all file this flamingo under Moreau. Gate: welcome-to-vice-city. Lummox County default (no chapter in the north before Chapter 3, as the hoops'', card sets'' and WAiNK''s Lummox rows). No POI named: the 247 gas stations are not in pois.yaml. The WAiNK Lawton Co. Paper Mill (waink-lawton-co-paper-mill, welcome-to-vice-city, the same gate) stands by the same West Kalaga 247 Gas in Moreau; no source ties it to this flamingo, so nothing is named at a POI. Words: Bank inside the mission Sinfrontera National Bank and the trophy Break the Bank (VIFG''s ''north bank of the river''); not whole-title matches. No source describes a break-in or a fight. (2026-12-18)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/
+            title: "PowerPyx: all cocaine flamingo locations"
+            accessed: 2026-12-18
+          - url: https://vifieldguide.com/collectibles/cocaine-flamingos/
+            title: "VI Field Guide: cocaine flamingos"
+            accessed: 2026-12-18
+          - url: https://www.theclick.gg/gta-6-cocaine-flamingo-locations/
+            title: "The Click: GTA 6 cocaine flamingo locations"
+            accessed: 2026-12-18
+      - id: flamingo-112
+        area: lummox-county
+        section: "Lummox County"
+        location: "Flamingo 112: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Flamingo 112, Lummox County: PowerPyx (tier A, number 112): "Northeast of 247 Gas – West Kalaga, on the north side of the river in the area full of junk, on the opposite side of the train cars northwest of the previous flamingo near the fire pit." VI Field Guide (tier B), entry "Junk yard fire pit" (listed under Moreau): "In the same junk area: cross the train cars to the northwest and look by the fire pit." Match: sure (Moreau; same junk area as flamingo 111; across the train cars to the northwest of the previous flamingo; by the fire pit). The Click (tier X, a PowerPyx-chain copy, allowed as the second guide by ruling 2): "near the fire pit across the railway cars" It agrees with PowerPyx and the VI Field Guide and adds no detail. It leads the three Moreau flamingos with one sentence; the fire pit across the railway cars is this one. No conflict between the guides on the place. Basis two-sources: county and PowerPyx''s description, with its district label and the places it names, rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-18); no district, street, business or landmark beyond them is agreed, so the line takes those and nothing more. Area: lummox-county. Moreau has no area of its own; the existing rows put it in lummox-county. Precedent: cards-corkers-04 (Moreau, the ranger station, lummox-county), waink-lawton-co-paper-mill (near West Kalaga''s 247 Gas, Moreau, lummox-county), cards-antm-15 (Moreau''s MacAlister Gold Mine, lummox-county). cards-wrath-20 (south of West Kalaga''s 247 Gas) sits in mount-kalaga, which is not followed: PowerPyx, the VI Field Guide and The Click all file this flamingo under Moreau. Gate: welcome-to-vice-city. Lummox County default (no chapter in the north before Chapter 3, as the hoops'', card sets'' and WAiNK''s Lummox rows). No POI or mission named. The WAiNK Lawton Co. Paper Mill is as for flamingo 111 and is not named. Words: Cars inside the mission Company Cars (train / railway cars); not a whole-title match. No source describes a break-in or a fight. (2026-12-18)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/
+            title: "PowerPyx: all cocaine flamingo locations"
+            accessed: 2026-12-18
+          - url: https://vifieldguide.com/collectibles/cocaine-flamingos/
+            title: "VI Field Guide: cocaine flamingos"
+            accessed: 2026-12-18
+          - url: https://www.theclick.gg/gta-6-cocaine-flamingo-locations/
+            title: "The Click: GTA 6 cocaine flamingo locations"
+            accessed: 2026-12-18
+      - id: flamingo-113
+        area: lummox-county
+        section: "Lummox County"
+        location: "Flamingo 113: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Flamingo 113, Lummox County: PowerPyx (tier A, number 113): "East of Buck Creek Country Store gas station, on the shore east of the ranger station with a bunch of other plastic flamingos." VI Field Guide (tier B), entry "Shore by the ranger station" (listed under Moreau): "East of the Buck Creek Country Store gas station, on the shore east of the ranger station, with other plastic flamingos." Match: sure (Moreau; east of the Buck Creek Country Store gas station; on the shore east of the ranger station; other plastic flamingos around). The Click (tier X, a PowerPyx-chain copy, allowed as the second guide by ruling 2): "along the shore east of the ranger station near Buck Creek Country Store." It agrees with PowerPyx and the VI Field Guide and adds no detail. No conflict between the guides on the place. Basis two-sources: county and PowerPyx''s description, with its district label and the places it names, rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-18); no district, street, business or landmark beyond them is agreed, so the line takes those and nothing more. Area: lummox-county. Moreau has no area of its own; the existing rows put it in lummox-county. Precedent: cards-corkers-04 (Moreau, the ranger station, lummox-county), waink-lawton-co-paper-mill (near West Kalaga''s 247 Gas, Moreau, lummox-county), cards-antm-15 (Moreau''s MacAlister Gold Mine, lummox-county). cards-wrath-20 (south of West Kalaga''s 247 Gas) sits in mount-kalaga, which is not followed: PowerPyx, the VI Field Guide and The Click all file this flamingo under Moreau. Gate: welcome-to-vice-city. Lummox County default (no chapter in the north before Chapter 3, as the hoops'', card sets'' and WAiNK''s Lummox rows). No POI or mission named: Buck Creek Country Store and the ranger station are not in pois.yaml (cards-corkers-04 stands round the back of a Moreau ranger station, welcome-to-vice-city, the same gate; no source says it is this one). No later-gated word found. No source describes a break-in or a fight. (2026-12-18)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/
+            title: "PowerPyx: all cocaine flamingo locations"
+            accessed: 2026-12-18
+          - url: https://vifieldguide.com/collectibles/cocaine-flamingos/
+            title: "VI Field Guide: cocaine flamingos"
+            accessed: 2026-12-18
+          - url: https://www.theclick.gg/gta-6-cocaine-flamingo-locations/
+            title: "The Click: GTA 6 cocaine flamingo locations"
+            accessed: 2026-12-18
+      - id: flamingo-114
+        area: lummox-county
+        section: "Lummox County"
+        location: "Flamingo 114: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Flamingo 114, Lummox County: PowerPyx (tier A, number 114): "Northeast of Buck Creek Country Store gas station, on the southern island in the Saint Attaway Islands area. On the west side near the sand on the map there is a cave with a bunch of plastic flamingos inside. The first flamingo is just inside the cave. You can use Focus + while not aiming to highlight to correct flamingos if you are having trouble spotting them in the cave." VI Field Guide (tier B), entry "Island cave (1 of 2)" (listed under Saint Attaway Islands): "Northeast of the Buck Creek Country Store, on the southern island: a cave on the west side, by the sand, is full of plastic flamingos. The first real one is just inside." Match: sure (Saint Attaway Islands; northeast of Buck Creek Country Store; southern island; cave on the west side by the sand, full of plastic flamingos; the first one is just inside; VIFG 1 of 2). The Click (tier X, a PowerPyx-chain copy, allowed as the second guide by ruling 2): "On the southern island, enter the cave from the west coast. One is near the entrance and one farther inside; use Focus if the ornaments overlap." It agrees with PowerPyx and the VI Field Guide and adds no detail. It says ''enter the cave from the west coast'' and ''one is near the entrance and one farther inside'', one clause for both flamingos here; it does not give the Buck Creek Country Store bearing or the sand. No conflict between the guides on the place. Flamingos 114 and 115 are the two flamingos of one cave: PowerPyx says the first is just inside and the second slightly further in; the VI Field Guide (1 of 2, 2 of 2) and The Click (near the entrance, farther inside) agree on the order. Basis two-sources: county and PowerPyx''s description, with its district label and the places it names, rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-18); no district, street, business or landmark beyond them is agreed, so the line takes those and nothing more. Area: lummox-county. Saint Attaway Islands has no area of its own and no existing row names it (cards, hoops, WAiNK, underwater, Kenton checked), so the row takes its county: lummox-county, as the other Lummox island group, Featherstone Islands (waink-wreck-of-the-meerwunder, waink-c0-b8-debris, cards-jack-of-hearts-23, lummox-county). Gate: welcome-to-vice-city. Lummox County default (no chapter in the north before Chapter 3, as the hoops'', card sets'' and WAiNK''s Lummox rows). No POI or mission named: Buck Creek Country Store is not in pois.yaml and Saint Attaway Islands is not an area. Words: Real inside the mission South Leonida Real Estate (VIFG''s ''the first real one'') and First inside the mission First Impressions; not whole-title matches. Flag: cave. No source describes a break-in, a fight, an enemy area or an animal there. (2026-12-18)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/
+            title: "PowerPyx: all cocaine flamingo locations"
+            accessed: 2026-12-18
+          - url: https://vifieldguide.com/collectibles/cocaine-flamingos/
+            title: "VI Field Guide: cocaine flamingos"
+            accessed: 2026-12-18
+          - url: https://www.theclick.gg/gta-6-cocaine-flamingo-locations/
+            title: "The Click: GTA 6 cocaine flamingo locations"
+            accessed: 2026-12-18
+      - id: flamingo-115
+        area: lummox-county
+        section: "Lummox County"
+        location: "Flamingo 115: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Flamingo 115, Lummox County: PowerPyx (tier A, number 115): "Same as above, slightly further into the cave possible underneath a couple other flamingos." VI Field Guide (tier B), entry "Island cave (2 of 2)" (listed under Saint Attaway Islands): "Deeper in the same cave, possibly under a few of the plastic ones." Match: sure (Saint Attaway Islands; same cave as flamingo 114; slightly further in / deeper, possibly under a few other flamingos; VIFG 2 of 2). The Click (tier X, a PowerPyx-chain copy, allowed as the second guide by ruling 2): "On the southern island, enter the cave from the west coast. One is near the entrance and one farther inside; use Focus if the ornaments overlap." It agrees with PowerPyx and the VI Field Guide and adds no detail. It says ''one farther inside'' in the clause it shares with flamingo 114. No conflict between the guides on the place. Flamingos 114 and 115 are the two flamingos of one cave: PowerPyx says the first is just inside and the second slightly further in; the VI Field Guide (1 of 2, 2 of 2) and The Click (near the entrance, farther inside) agree on the order. Basis two-sources: county and PowerPyx''s description, with its district label and the places it names, rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-18); no district, street, business or landmark beyond them is agreed, so the line takes those and nothing more. Area: lummox-county. Saint Attaway Islands has no area of its own and no existing row names it (cards, hoops, WAiNK, underwater, Kenton checked), so the row takes its county: lummox-county, as the other Lummox island group, Featherstone Islands (waink-wreck-of-the-meerwunder, waink-c0-b8-debris, cards-jack-of-hearts-23, lummox-county). Gate: welcome-to-vice-city. Lummox County default (no chapter in the north before Chapter 3, as the hoops'', card sets'' and WAiNK''s Lummox rows). No POI or mission named. Words: none found for this entry. Saint Attaway Islands and the Buck Creek Country Store are as for flamingo 114. Flag: cave. No source describes a break-in, a fight, an enemy area or an animal there. (2026-12-18)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/
+            title: "PowerPyx: all cocaine flamingo locations"
+            accessed: 2026-12-18
+          - url: https://vifieldguide.com/collectibles/cocaine-flamingos/
+            title: "VI Field Guide: cocaine flamingos"
+            accessed: 2026-12-18
+          - url: https://www.theclick.gg/gta-6-cocaine-flamingo-locations/
+            title: "The Click: GTA 6 cocaine flamingo locations"
+            accessed: 2026-12-18
+      - id: flamingo-116
+        area: lummox-county
+        section: "Lummox County"
+        location: "Flamingo 116: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Flamingo 116, Lummox County: PowerPyx (tier A, number 116): "Northwest of the town on the opposite pier from the robbery location, on the rocks near a bunch of other plastic flamingos." VI Field Guide (tier B), entry "Rocks by the pier" (listed under Bonanza): "Northwest of town, on the rocks by the pier across from the robbery spot, among other plastic flamingos." Match: sure (Bonanza; northwest of the town; on the rocks by the pier opposite the robbery location (spot); among other plastic flamingos). The Click (tier X, a PowerPyx-chain copy, allowed as the second guide by ruling 2): "Search the rocky pier opposite the robbery location" It agrees with PowerPyx and the VI Field Guide and adds no detail. It does not mention the other plastic flamingos. No conflict between the guides on the place. Basis two-sources: county and PowerPyx''s description, with its district label and the places it names, rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-18); no district, street, business or landmark beyond them is agreed, so the line takes those and nothing more. Area: lummox-county. Bonanza has no area of its own; the existing rows put it in lummox-county. Precedent: waink-bonanza-giant (Bonanza, lummox-county), cards-antm-11 (Bonanza''s southwest shore, lummox-county), cards-delights-09 (south of Bonanza, lummox-county). Gate: welcome-to-vice-city. Lummox County default (no chapter in the north before Chapter 3, as the hoops'', card sets'' and WAiNK''s Lummox rows). No POI or mission named: the robbery location is not a curated POI, mission or WAiNK row (the only ''robbery'' title is the mission Dunk''s Robbery Tips, Breakfast Run, earlier than this row''s gate and unrelated). The line need not name it. No later-gated word found. No source describes a break-in or a fight. (2026-12-18)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/
+            title: "PowerPyx: all cocaine flamingo locations"
+            accessed: 2026-12-18
+          - url: https://vifieldguide.com/collectibles/cocaine-flamingos/
+            title: "VI Field Guide: cocaine flamingos"
+            accessed: 2026-12-18
+          - url: https://www.theclick.gg/gta-6-cocaine-flamingo-locations/
+            title: "The Click: GTA 6 cocaine flamingo locations"
+            accessed: 2026-12-18
+      - id: flamingo-117
+        area: lummox-county
+        section: "Lummox County"
+        location: "Flamingo 117: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Flamingo 117, Lummox County: PowerPyx (tier A, number 117): "Southwest of the town on the small island on the south edge of the region border, on the west tip of the island slightly away from the rest of the flamingos." VI Field Guide (tier B), entry "South islet" (listed under Bonanza): "Southwest of town, on the west tip of a small island at the southern edge of the county, away from the other plastic flamingos." Match: sure (Bonanza; southwest of the town; west tip of a small island at the southern edge (PP: of the region border; V: of the county); away from the other plastic flamingos). The Click (tier X, a PowerPyx-chain copy, allowed as the second guide by ruling 2): "the western end of the small island at the southern edge." It agrees with PowerPyx and the VI Field Guide and adds no detail. It gives the small island at the southern edge and its western end; not the bearing from the town or the other flamingos. Conflict: wording: PowerPyx puts the small island on the south edge of the region border, the VI Field Guide at the southern edge of the county; The Click says the southern edge; all agree on the south edge, so the row takes ''the southern edge''. Basis two-sources: county and PowerPyx''s description, with its district label and the places it names, rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-18); no district, street, business or landmark beyond them is agreed, so the line takes those and nothing more. Area: lummox-county. Bonanza has no area of its own; the existing rows put it in lummox-county. Precedent: waink-bonanza-giant (Bonanza, lummox-county), cards-antm-11 (Bonanza''s southwest shore, lummox-county), cards-delights-09 (south of Bonanza, lummox-county). Gate: welcome-to-vice-city. Lummox County default (no chapter in the north before Chapter 3, as the hoops'', card sets'' and WAiNK''s Lummox rows). No POI or mission named. No later-gated word found. No source describes a break-in or a fight. (2026-12-18)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/
+            title: "PowerPyx: all cocaine flamingo locations"
+            accessed: 2026-12-18
+          - url: https://vifieldguide.com/collectibles/cocaine-flamingos/
+            title: "VI Field Guide: cocaine flamingos"
+            accessed: 2026-12-18
+          - url: https://www.theclick.gg/gta-6-cocaine-flamingo-locations/
+            title: "The Click: GTA 6 cocaine flamingo locations"
+            accessed: 2026-12-18
+      - id: flamingo-118
+        area: lummox-county
+        section: "Lummox County"
+        location: "Flamingo 118: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Flamingo 118, Lummox County: PowerPyx (tier A, number 118): "At the Wreck of the Meerwunder, on the east side of the ship by the long metal arm on the ground." VI Field Guide (tier B), entry "Wreck of the Meerwunder (1 of 5)" (listed under Featherstone Islands): "On the east side of the stranded Meerwunder, on the ground beside a long metal arm. Five flamingos are round the wreck." Match: sure (Featherstone Islands; Wreck of the Meerwunder; east side of the ship; on the ground by the long metal arm; VIFG 1 of 5). The Click (tier X, a PowerPyx-chain copy, allowed as the second guide by ruling 2): "At the Wreck of the Meerwunder, check the metal arm on the east side" It agrees with PowerPyx and the VI Field Guide and adds no detail. It names the metal arm on the east side, first of the five at the wreck. No conflict between the guides on the place. Basis two-sources: county and PowerPyx''s description, with its district label and the places it names, rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-18); no district, street, business or landmark beyond them is agreed, so the line takes those and nothing more. Area: lummox-county. Featherstone Islands has no area of its own; the existing rows put it in lummox-county. Precedent: waink-wreck-of-the-meerwunder (Featherstone Islands, lummox-county), waink-c0-b8-debris (Featherstone Islands, lummox-county), cards-jack-of-hearts-23 (the southeast Featherstone island''s north coast, lummox-county). Gate: welcome-to-vice-city. Lummox County default (no chapter in the north before Chapter 3, as the hoops'', card sets'' and WAiNK''s Lummox rows). At-POI rule: the flamingo stands at the Wreck of the Meerwunder, the WAiNK curiosity waink-wreck-of-the-meerwunder (welcome-to-vice-city, the same gate as this row), so the line may name it. Words: Five inside a later Snapmatic item title (VIFG''s ''Five flamingos are round the wreck''); not a whole-title match. No source describes a break-in or a fight. (2026-12-18)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/
+            title: "PowerPyx: all cocaine flamingo locations"
+            accessed: 2026-12-18
+          - url: https://vifieldguide.com/collectibles/cocaine-flamingos/
+            title: "VI Field Guide: cocaine flamingos"
+            accessed: 2026-12-18
+          - url: https://www.theclick.gg/gta-6-cocaine-flamingo-locations/
+            title: "The Click: GTA 6 cocaine flamingo locations"
+            accessed: 2026-12-18
+      - id: flamingo-119
+        area: lummox-county
+        section: "Lummox County"
+        location: "Flamingo 119: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Flamingo 119, Lummox County: PowerPyx (tier A, number 119): "At the Wreck of the Meerwunder, slightly west of the previous flamingo on top of a container." VI Field Guide (tier B), entry "Wreck of the Meerwunder (2 of 5)" (listed under Featherstone Islands): "A little west of the first, standing on top of a container." Match: sure (Featherstone Islands; Wreck of the Meerwunder; slightly / a little west of the previous flamingo; on top of a container; VIFG 2 of 5). The Click (tier X, a PowerPyx-chain copy, allowed as the second guide by ruling 2): "the top of the nearby container" It agrees with PowerPyx and the VI Field Guide and adds no detail. It names the top of the nearby container. No conflict between the guides on the place. Basis two-sources: county and PowerPyx''s description, with its district label and the places it names, rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-18); no district, street, business or landmark beyond them is agreed, so the line takes those and nothing more. Area: lummox-county. Featherstone Islands has no area of its own; the existing rows put it in lummox-county. Precedent: waink-wreck-of-the-meerwunder (Featherstone Islands, lummox-county), waink-c0-b8-debris (Featherstone Islands, lummox-county), cards-jack-of-hearts-23 (the southeast Featherstone island''s north coast, lummox-county). Gate: welcome-to-vice-city. Lummox County default (no chapter in the north before Chapter 3, as the hoops'', card sets'' and WAiNK''s Lummox rows). At-POI rule: the flamingo stands at the Wreck of the Meerwunder, the WAiNK curiosity waink-wreck-of-the-meerwunder (welcome-to-vice-city, the same gate as this row), so the line may name it. Words: Top inside the missions Top Billing and the trophy Top of the World, Ma, First inside First Impressions (VIFG''s ''west of the first''); not whole-title matches. No source describes a break-in or a fight. (2026-12-18)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/
+            title: "PowerPyx: all cocaine flamingo locations"
+            accessed: 2026-12-18
+          - url: https://vifieldguide.com/collectibles/cocaine-flamingos/
+            title: "VI Field Guide: cocaine flamingos"
+            accessed: 2026-12-18
+          - url: https://www.theclick.gg/gta-6-cocaine-flamingo-locations/
+            title: "The Click: GTA 6 cocaine flamingo locations"
+            accessed: 2026-12-18
+      - id: flamingo-120
+        area: lummox-county
+        section: "Lummox County"
+        location: "Flamingo 120: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Flamingo 120, Lummox County: PowerPyx (tier A, number 120): "At the Wreck of the Meerwunder, between the two side by side containers slightly in the water." VI Field Guide (tier B), entry "Wreck of the Meerwunder (3 of 5)" (listed under Featherstone Islands): "Between two containers that sit side by side, partly in the water." Match: sure (Featherstone Islands; Wreck of the Meerwunder; between two side-by-side containers; slightly / partly in the water; VIFG 3 of 5). The Click (tier X, a PowerPyx-chain copy, allowed as the second guide by ruling 2): "the gap between the submerged containers" It agrees with PowerPyx and the VI Field Guide and adds no detail. It says ''the gap between the submerged containers'', where PowerPyx says slightly in the water and the VI Field Guide partly in the water: a wording difference, the same containers in the water. No conflict between the guides on the place. Basis two-sources: county and PowerPyx''s description, with its district label and the places it names, rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-18); no district, street, business or landmark beyond them is agreed, so the line takes those and nothing more. Area: lummox-county. Featherstone Islands has no area of its own; the existing rows put it in lummox-county. Precedent: waink-wreck-of-the-meerwunder (Featherstone Islands, lummox-county), waink-c0-b8-debris (Featherstone Islands, lummox-county), cards-jack-of-hearts-23 (the southeast Featherstone island''s north coast, lummox-county). Gate: welcome-to-vice-city. Lummox County default (no chapter in the north before Chapter 3, as the hoops'', card sets'' and WAiNK''s Lummox rows). At-POI rule: the flamingo stands at the Wreck of the Meerwunder, the WAiNK curiosity waink-wreck-of-the-meerwunder (welcome-to-vice-city, the same gate as this row), so the line may name it. No later-gated word found. No source describes a break-in or a fight. (2026-12-18)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/
+            title: "PowerPyx: all cocaine flamingo locations"
+            accessed: 2026-12-18
+          - url: https://vifieldguide.com/collectibles/cocaine-flamingos/
+            title: "VI Field Guide: cocaine flamingos"
+            accessed: 2026-12-18
+          - url: https://www.theclick.gg/gta-6-cocaine-flamingo-locations/
+            title: "The Click: GTA 6 cocaine flamingo locations"
+            accessed: 2026-12-18
+      - id: flamingo-121
+        area: lummox-county
+        section: "Lummox County"
+        location: "Flamingo 121: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Flamingo 121, Lummox County: PowerPyx (tier A, number 121): "At the Wreck of the Meerwunder, west of the containers on the beach." VI Field Guide (tier B), entry "Wreck of the Meerwunder (4 of 5)" (listed under Featherstone Islands): "On the beach west of the containers. Two flamingos stand here; this is the first." Match: sure (Featherstone Islands; Wreck of the Meerwunder; on the beach west of the containers; VIFG 4 of 5 (two stand here, this is the first)). The Click (tier X, a PowerPyx-chain copy, allowed as the second guide by ruling 2): "two on the beach to their west." It agrees with PowerPyx and the VI Field Guide and adds no detail. It says two on the beach west of the containers. No conflict between the guides on the place. Flamingos 121 and 122 are the two flamingos on one beach: PowerPyx''s two entries are word for word the same, VIFG says two stand here (4 of 5 and 5 of 5) and The Click says two, so which row is which is not sourced. Basis two-sources: county and PowerPyx''s description, with its district label and the places it names, rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-18); no district, street, business or landmark beyond them is agreed, so the line takes those and nothing more. Area: lummox-county. Featherstone Islands has no area of its own; the existing rows put it in lummox-county. Precedent: waink-wreck-of-the-meerwunder (Featherstone Islands, lummox-county), waink-c0-b8-debris (Featherstone Islands, lummox-county), cards-jack-of-hearts-23 (the southeast Featherstone island''s north coast, lummox-county). Gate: welcome-to-vice-city. Lummox County default (no chapter in the north before Chapter 3, as the hoops'', card sets'' and WAiNK''s Lummox rows). At-POI rule: the flamingo stands at the Wreck of the Meerwunder, the WAiNK curiosity waink-wreck-of-the-meerwunder (welcome-to-vice-city, the same gate as this row), so the line may name it. Words: Here inside the mission Here, Kitty Kitty (VIFG''s ''Two flamingos stand here''), First inside First Impressions, Beach inside the mission Ocean Beach; not whole-title matches. No source describes a break-in or a fight. (2026-12-18)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/
+            title: "PowerPyx: all cocaine flamingo locations"
+            accessed: 2026-12-18
+          - url: https://vifieldguide.com/collectibles/cocaine-flamingos/
+            title: "VI Field Guide: cocaine flamingos"
+            accessed: 2026-12-18
+          - url: https://www.theclick.gg/gta-6-cocaine-flamingo-locations/
+            title: "The Click: GTA 6 cocaine flamingo locations"
+            accessed: 2026-12-18
+      - id: flamingo-122
+        area: lummox-county
+        section: "Lummox County"
+        location: "Flamingo 122: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Flamingo 122, Lummox County: PowerPyx (tier A, number 122): "At the Wreck of the Meerwunder, west of the containers on the beach." VI Field Guide (tier B), entry "Wreck of the Meerwunder (5 of 5)" (listed under Featherstone Islands): "The second flamingo on the beach west of the containers." Match: sure (Featherstone Islands; Wreck of the Meerwunder; on the beach west of the containers; VIFG 5 of 5 (the second flamingo there)). The Click (tier X, a PowerPyx-chain copy, allowed as the second guide by ruling 2): "two on the beach to their west." It agrees with PowerPyx and the VI Field Guide and adds no detail. It says two on the beach west of the containers. No conflict between the guides on the place. Flamingos 121 and 122 are the two flamingos on one beach: PowerPyx''s two entries are word for word the same, VIFG says two stand here (4 of 5 and 5 of 5) and The Click says two, so which row is which is not sourced. Basis two-sources: county and PowerPyx''s description, with its district label and the places it names, rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-18); no district, street, business or landmark beyond them is agreed, so the line takes those and nothing more. Area: lummox-county. Featherstone Islands has no area of its own; the existing rows put it in lummox-county. Precedent: waink-wreck-of-the-meerwunder (Featherstone Islands, lummox-county), waink-c0-b8-debris (Featherstone Islands, lummox-county), cards-jack-of-hearts-23 (the southeast Featherstone island''s north coast, lummox-county). Gate: welcome-to-vice-city. Lummox County default (no chapter in the north before Chapter 3, as the hoops'', card sets'' and WAiNK''s Lummox rows). At-POI rule: the flamingo stands at the Wreck of the Meerwunder, the WAiNK curiosity waink-wreck-of-the-meerwunder (welcome-to-vice-city, the same gate as this row), so the line may name it. Words: Beach inside the mission Ocean Beach; not a whole-title match. No source describes a break-in or a fight. (2026-12-18)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/
+            title: "PowerPyx: all cocaine flamingo locations"
+            accessed: 2026-12-18
+          - url: https://vifieldguide.com/collectibles/cocaine-flamingos/
+            title: "VI Field Guide: cocaine flamingos"
+            accessed: 2026-12-18
+          - url: https://www.theclick.gg/gta-6-cocaine-flamingo-locations/
+            title: "The Click: GTA 6 cocaine flamingo locations"
+            accessed: 2026-12-18
+      - id: flamingo-123
+        area: lummox-county
+        section: "Lummox County"
+        location: "Flamingo 123: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Flamingo 123, Lummox County: PowerPyx (tier A, number 123): "Northwest of the Wreck of the Meerwunder on the next island, on the beach with a large number of other plastic flamingos." VI Field Guide (tier B), entry "Northern island, south beach" (listed under Featherstone Islands): "On the south beach of the northern Featherstone island." Match: likely (Featherstone Islands; northwest of the Wreck of the Meerwunder, on the next island = the northern island (V); on its south beach (V) against the beach with a large number of plastic flamingos (PP); VIFG''s third Featherstone-island entry by order). The Click (tier X, a PowerPyx-chain copy, allowed as the second guide by ruling 2): "On the island northwest of the wreck, search the flamingo-covered beach" It agrees with PowerPyx and the VI Field Guide and adds no detail. It says ''the island northwest of the wreck'' and ''the flamingo-covered beach''; it gives no ''south'' for the beach. Conflict: detail: the VI Field Guide calls the beach the south beach of the northern island and does not mention the flock; PowerPyx and The Click give the flock and no side of the island; not a contradiction (the match rests on the island, the beach and the order: 123 the beach, 124 the bay north of it, 125 the far tip). Basis two-sources: county and PowerPyx''s description, with its district label and the places it names, rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-18); no district, street, business or landmark beyond them is agreed, so the line takes those and nothing more. Area: lummox-county. Featherstone Islands has no area of its own; the existing rows put it in lummox-county. Precedent: waink-wreck-of-the-meerwunder (Featherstone Islands, lummox-county), waink-c0-b8-debris (Featherstone Islands, lummox-county), cards-jack-of-hearts-23 (the southeast Featherstone island''s north coast, lummox-county). Gate: welcome-to-vice-city. Lummox County default (no chapter in the north before Chapter 3, as the hoops'', card sets'' and WAiNK''s Lummox rows). The flamingo is on another island, northwest of the Wreck of the Meerwunder (WAiNK waink-wreck-of-the-meerwunder, welcome-to-vice-city, the same gate), not at the wreck, so the gate is equal either way and the line may name it. Words: Beach inside the mission Ocean Beach; not a whole-title match. No source describes a break-in or a fight. (2026-12-18)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/
+            title: "PowerPyx: all cocaine flamingo locations"
+            accessed: 2026-12-18
+          - url: https://vifieldguide.com/collectibles/cocaine-flamingos/
+            title: "VI Field Guide: cocaine flamingos"
+            accessed: 2026-12-18
+          - url: https://www.theclick.gg/gta-6-cocaine-flamingo-locations/
+            title: "The Click: GTA 6 cocaine flamingo locations"
+            accessed: 2026-12-18
+      - id: flamingo-124
+        area: lummox-county
+        section: "Lummox County"
+        location: "Flamingo 124: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: two-sources
+          note: 'Flamingo 124, Lummox County: PowerPyx (tier A, number 124): "Northwest of the Wreck of the Meerwunder on the next island, on the beach in the bay north of the prior flamingo on the ground." VI Field Guide (tier B), entry "Northern island, southeast shore" (listed under Featherstone Islands): "On the southeast shore of the northern Featherstone island." Match: likely (Featherstone Islands; same northwest island as flamingo 123; on the beach in the bay north of the prior flamingo (PP, C) against the southeast shore of the northern island (V); VIFG''s fourth Featherstone-island entry by order). The Click (tier X, a PowerPyx-chain copy, allowed as the second guide by ruling 2): "the bay north of it." It agrees with PowerPyx and the VI Field Guide and adds no detail. It says ''the bay north of it'', the beach of flamingo 123. Conflict: detail: PowerPyx and The Click put it in the bay north of flamingo 123; the VI Field Guide puts it on the southeast shore of the northern island; the two fit one island shore (south beach, then the bay to its north round the southeast) and are not contradictory, but the VI Field Guide gives no bay. Basis two-sources: county and PowerPyx''s description, with its district label and the places it names, rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-18); no district, street, business or landmark beyond them is agreed, so the line takes those and nothing more. Area: lummox-county. Featherstone Islands has no area of its own; the existing rows put it in lummox-county. Precedent: waink-wreck-of-the-meerwunder (Featherstone Islands, lummox-county), waink-c0-b8-debris (Featherstone Islands, lummox-county), cards-jack-of-hearts-23 (the southeast Featherstone island''s north coast, lummox-county). Gate: welcome-to-vice-city. Lummox County default (no chapter in the north before Chapter 3, as the hoops'', card sets'' and WAiNK''s Lummox rows). On the island northwest of the Wreck of the Meerwunder, not at the wreck (WAiNK waink-wreck-of-the-meerwunder, welcome-to-vice-city, the same gate), so the line may name it. Words: Beach inside the mission Ocean Beach; not a whole-title match. No source describes a break-in or a fight. (2026-12-18)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/
+            title: "PowerPyx: all cocaine flamingo locations"
+            accessed: 2026-12-18
+          - url: https://vifieldguide.com/collectibles/cocaine-flamingos/
+            title: "VI Field Guide: cocaine flamingos"
+            accessed: 2026-12-18
+          - url: https://www.theclick.gg/gta-6-cocaine-flamingo-locations/
+            title: "The Click: GTA 6 cocaine flamingo locations"
+            accessed: 2026-12-18
+      - id: flamingo-125
+        area: lummox-county
+        section: "Lummox County"
+        location: "Flamingo 125: placeholder."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: 'Flamingo 125, Lummox County: PowerPyx (tier A, number 125): "On the very northeast tip of the large island, standing in the water near a bunch of other plastic flamingos." VI Field Guide (tier B), entry "Northern island, north point" (listed under Featherstone Islands): "On the beach at the northernmost tip of the northern Featherstone island." Match: likely (Featherstone Islands; the last Featherstone entry in both guides (by order and the shared island tip); PowerPyx''s northeast tip of the large island, standing in the water, against the VI Field Guide''s northernmost tip of the northern island, on the beach). The Click (tier X, a PowerPyx-chain copy, allowed as the second guide by ruling 2): "Find the eighth in the shallows at the large island''s northeastern tip." It agrees with PowerPyx (the large island''s northeastern tip, in the shallows) and, like PowerPyx, calls the island ''the large island'' where it called flamingos 123 and 124''s island ''the island northwest of the wreck''; it is a PowerPyx-chain copy and does not settle the VI Field Guide''s match. Conflict: shore: PowerPyx and The Click have the flamingo standing in the water (shallows) at the island''s northeast tip, the VI Field Guide on the beach at its northernmost tip; island: PowerPyx and The Click say ''the large island'' (PowerPyx''s flamingos 123 and 124 are on ''the next island''), the VI Field Guide the northern island for all three; whether they are one island is not sourced. Basis best-guess (builder, 2026-12-18, under owner ruling 2 and the first PR''s precedent for flamingos 002 and 019): the VI Field Guide entry is matched by order and the island tip only (likely), and the guides differ on the shore (in the water against on the beach), the direction (northeast against northernmost) and whether the island is the one of flamingos 123 and 124, so PowerPyx''s description rests on PowerPyx alone (The Click, a PowerPyx-chain copy, repeats it); the district (Featherstone Islands) and the island''s tip are agreed by the VI Field Guide and The Click, with PowerPyx. Area: lummox-county. Featherstone Islands has no area of its own; the existing rows put it in lummox-county. Precedent: waink-wreck-of-the-meerwunder (Featherstone Islands, lummox-county), waink-c0-b8-debris (Featherstone Islands, lummox-county), cards-jack-of-hearts-23 (the southeast Featherstone island''s north coast, lummox-county). Gate: welcome-to-vice-city. Lummox County default (no chapter in the north before Chapter 3, as the hoops'', card sets'' and WAiNK''s Lummox rows). On the large island, not at the Wreck of the Meerwunder (WAiNK waink-wreck-of-the-meerwunder, welcome-to-vice-city, the same gate); no source says it is in sight of the wreck, so the line need not name it. Words: Beach inside the mission Ocean Beach (VIFG); not a whole-title match. No source describes a break-in or a fight. (2026-12-18)'
         sources:
           - url: https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/
             title: "PowerPyx: all cocaine flamingo locations"
