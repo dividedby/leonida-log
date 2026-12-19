@@ -6602,6 +6602,202 @@ export const SPOT_SUMMARY_LINES: Record<string, string[]> = {
     "North dock (2 of 2): The second flamingo at the north dock, next to the house standing in the water; listed under Belpoint (VIFG).",
     "Finish at the northern dock by the house standing in the water (The Click).",
   ],
+  "flamingo-038": [
+    "West of T.H. Power Station in the vertical line swamp area, on the 6th lower row from the right, on the north tip near the pair of islands. Watch out for all of the gators in this area (PowerPyx).",
+    "Swamp west of the power station: West of the T.H. Power Station, out in the swamp near its north tip, by a pair of small islands. Watch for alligators; listed under South Vice-Dale County (VIFG).",
+    "Head into the marsh west of T.H. Power Station. Look at the northern tip of the sixth narrow southern strip from the east, close to two small islets (The Click).",
+  ],
+  "flamingo-039": [
+    "West of Hamlet Thrift, in front of the green house directly west of the Hamlet Police Department building (PowerPyx).",
+    "Green house by the police station: West of Hamlet Thrift, in front of the green house just west of the Hamlet Police Department; listed under Hamlet (VIFG).",
+    "Look outside the green house west of the police station (The Click).",
+  ],
+  "flamingo-040": [
+    "West of Ramon's Groceries store, on the southeast corner of the eastern L shaped house in the group of 3 (PowerPyx).",
+    "L-shaped house: West of Ramon's Groceries stand three houses together. It's at the southeast corner of the eastern one, the L-shaped house; listed under Hamlet (VIFG).",
+    "The southeast corner of the easternmost of the three L-shaped houses west of Ramon's Groceries (The Click).",
+  ],
+  "flamingo-041": [
+    "West of Hamlet – BMX Stunt Run race start point, in an empty yard filled with trash (PowerPyx).",
+    "BMX Stunt Run start: Where the BMX Stunt Run race starts, in an empty yard full of rubbish; listed under Hamlet (VIFG).",
+    "The abandoned yard west of the BMX start (The Click).",
+  ],
+  "flamingo-042": [
+    "West of Phil's Ammu-Nation, in a shipping container near a group of white gazebos (PowerPyx).",
+    "Container by the gazebos: West of Phil's Ammu-Nation, inside a shipping container near some white gazebos; listed under Bluegrass (VIFG).",
+    "Search the container beside the white shelters west of Phil's Ammu-Nation (The Click).",
+  ],
+  "flamingo-043": [
+    "North of the Peacock Estates island, in the yard of a stone church building near a bunch of other plastic flamingos around a pond (PowerPyx).",
+    "Church pond: North of the Peacock Estates island, in the grounds of a stone church, by a pond ringed with plastic flamingos; listed under Peacock Bay (VIFG).",
+    "Check the stone church's pond north of Peacock Estates (The Click).",
+  ],
+  "flamingo-044": [
+    "Northwest of Joyeria Empeños pawn shop, in front of a house on the east side of the road (PowerPyx).",
+    "House by Joyeria Empeños: Northwest of the Joyeria Empeños pawn shop, in front of a house on the east side of the street; listed under Southside (VIFG).",
+    "Look at the house northwest of Joyeria Empeños on the east side of the street (The Click).",
+  ],
+  "flamingo-045": [
+    "North of Reggie's Family Soul Food restaurant, in the empty corner lot by a pile of trash (PowerPyx).",
+    "Empty corner lot: North of Reggie's Family Soul Food, in an empty corner lot next to a pile of rubbish; listed under Southside (VIFG).",
+    "The rubbish-filled corner plot north of Reggie's Family Soul Food (The Click).",
+  ],
+  "flamingo-046": [
+    "Directly north of Kamar Devon Community Center robbery location, in front of a house (PowerPyx).",
+    "North of the community center: Straight north of the Kamar Devon Community Center (a robbery spot), in front of a house; listed under Southside (VIFG).",
+    "The house north of Kamar Devon Community Center (The Click).",
+  ],
+  "flamingo-047": [
+    "Southeast of Los Bollos – Peacock Bay, in front of a house directly across the street from the Colossus WAiNK scan (PowerPyx).",
+    "Across from the Colossus: Southeast of Los Bollos, in front of the house opposite the Colossus WAiNK spot; listed under Peacock Bay (VIFG).",
+    "The house across from the Colossus scan southeast of Los Bollos (The Click).",
+  ],
+  "flamingo-048": [
+    "Inside the aquarium area, on the north side of the long pond area with flamingos inside, beside a green cart (PowerPyx).",
+    "Aquarium pond (1 of 2): In the aquarium grounds, on the north side of the long flamingo pond, beside a green cart. Two flamingos stand here; shoot both; listed under Catalan Key (VIFG).",
+    "At the Oceanarium, find both beside the green cart at the north end of the flamingo pond (The Click).",
+  ],
+  "flamingo-049": [
+    "Inside the aquarium area, on the north side of the long pond area with flamingos inside, beside a green cart (PowerPyx).",
+    "Aquarium pond (2 of 2): The second flamingo by the green cart at the aquarium's flamingo pond; listed under Catalan Key (VIFG).",
+    "At the Oceanarium, find both beside the green cart at the north end of the flamingo pond (The Click).",
+  ],
+  "flamingo-050": [
+    "On the beach in the bay south of the water treatment plant, standing nearby a group of other plastic flamingos on the ground (PowerPyx).",
+    "Beach below the treatment plant: On the beach in the bay south of the water treatment plant, among plastic flamingos lying on the sand; listed under Gloriana Key (VIFG).",
+    "Look along the shore south of the water-treatment facility (The Click).",
+  ],
+  "flamingo-051": [
+    "East of Fleeca – Tequesta, on top of a rock water feature in front of the square building (PowerPyx).",
+    "Rock water feature: East of the Fleeca bank, on a rock water feature in front of a square building; listed under Tequesta (VIFG).",
+    "Check the stone water feature east of Fleeca, outside the square building (The Click).",
+  ],
+  "flamingo-052": [
+    "West of Marbles – Salton, in front of the yellow house (PowerPyx).",
+    "Yellow house: West of Marbles, in front of the yellow house; listed under Salton (VIFG).",
+    "Look outside the yellow house west of Marbles (The Click).",
+  ],
+  "flamingo-053": [
+    "East of Vice City Firearms, inside the angular building on the edge of the river. Break open one of the garage doors on the back and the flamingo is inside near some other plastic flamingos (PowerPyx).",
+    "Riverside building: East of Vice City Firearms, inside the angular building by the river. Break open the garage door at the back to get in; listed under Salton (VIFG).",
+    "Inside the angular building by the river east of Vice City Firearms, accessed by breaking open a rear garage door (The Click).",
+  ],
+  "flamingo-054": [
+    "West of 247 – West Vice-Dale County, on the corner of the green bathroom building (PowerPyx).",
+    "Green restroom block: West of the 247 store, on the corner of the green restroom building; listed under West Vice-Dale County (VIFG).",
+    "One is beside the green toilets west of 247 (The Click).",
+  ],
+  "flamingo-055": [
+    "Northeast of Pay'n'Spray – West Vice-Dale County, in the northeast corner of the construction site near a couple other plastic flamingos (PowerPyx).",
+    "Construction site: Northeast of the Pay 'n' Spray, in the northeast corner of a building site, among other plastic flamingos; listed under West Vice-Dale County (VIFG).",
+    "The other is at the northeast edge of the construction site northeast of Pay 'N' Spray (The Click).",
+  ],
+  "flamingo-056": [
+    "Southwest of Little Cuba Souvenir Store, in the front yard of a beige house (PowerPyx).",
+    "Beige house: Southwest of the Little Cuba Souvenir Store, in the front garden of a beige house; listed under Little Cuba (VIFG).",
+    "Look in the garden of the beige house southwest of the souvenir shop (The Click).",
+  ],
+  "flamingo-057": [
+    "South of Top Fun Drones – Downtown start point, on the east side of the orange tent structures (PowerPyx).",
+    "Drone race start: South of Top Fun Drones, at the Downtown start point, on the east side of the orange tents; listed under Downtown (VIFG).",
+    "Check the eastern edge of the orange tent area south of the Top Fun Drones starting point (The Click).",
+  ],
+  "flamingo-058": [
+    "South of Cuban Food Counter (in the large flea market area) in an area with a bunch of plants, but the electrical box at the south fence (PowerPyx).",
+    "Flea market, south fence: In the flea market south of the Cuban Food Counter, among the plants by an electrical box on the south fence; listed under Balsero (VIFG).",
+    "The electrical equipment at the plant section's southern fence (The Click).",
+  ],
+  "flamingo-059": [
+    "West of Crown Jewels (in the large flea market area) beside another plastic flamingo in one of the pathways between stalls (PowerPyx).",
+    "Flea market path: In the flea market west of Crown Jewels, on a path between the stalls next to another plastic flamingo; listed under Balsero (VIFG).",
+    "A stall aisle west of Crown Jewels (The Click).",
+  ],
+  "flamingo-060": [
+    "West of Crown Jewels (in the large flea market area) on a shelf in a hallway leading to the outer wall of the area (PowerPyx).",
+    "Flea market corridor: West of Crown Jewels, on a shelf in the corridor that runs out to the market's outer wall; listed under Balsero (VIFG).",
+    "A shelf on the passage towards the outer wall (The Click).",
+  ],
+  "flamingo-061": [
+    "South of Zotico's bar (in the large flea market area) by a concrete barrier beside the road (PowerPyx).",
+    "Flea market roadside: South of Zotico's bar by the flea market, beside a concrete barrier at the edge of the road; listed under Balsero (VIFG).",
+    "A roadside barrier south of Zotico's (The Click).",
+  ],
+  "flamingo-062": [
+    "West of Salon Belle hair salon, along the river edge near a bunch more plastic flamingos (PowerPyx).",
+    "Riverbank: West of Salon Belle, along the edge of the river among more plastic flamingos; listed under Rockridge (VIFG).",
+    "Check the riverbank west of Salon Belle (The Click).",
+  ],
+  "flamingo-063": [
+    "Inside Dorado Pawn Shop, in the back hallway leaning against the wall (PowerPyx).",
+    "Dorado Pawn Shop: Inside Dorado Pawn Shop, leaning against the wall in the back corridor; listed under Rockridge (VIFG).",
+    "The rear passage of Dorado Pawn Shop (The Click).",
+  ],
+  "flamingo-064": [
+    "Southeast of Aldernaey Joe's – Bayside, in the Sumerian Hotel building. Take the elevator in the lobby up to the 5th floor area, then it is to the south by a large chess board (PowerPyx).",
+    "Sumerian Hotel, 5th floor: Southeast of Aldernaey Joe's, inside the Sumerian Hotel. Ride the lobby lift to the 5th floor and head south to the giant chessboard; listed under Bayside (VIFG).",
+    "Ride the Sumerian Hotel lift to the fifth floor and check the oversized chess set (The Click).",
+  ],
+  "flamingo-065": [
+    "East of Cross My Heart Tattoos, in the empty lot directly behind the building (PowerPyx).",
+    "Lot behind the tattoo shop: East of Cross My Heart Tattoos, in the empty lot right behind the building; listed under Crosstown (VIFG).",
+    "The vacant ground behind Cross My Heart Tattoos (The Click).",
+    "Found beside the dumpster behind the tattoo shop (mapmaster).",
+  ],
+  "flamingo-066": [
+    'Southeast of Jack of Hearts, in an empty corner lot by a "For Sale" sign (PowerPyx).',
+    "For Sale lot: Southeast of the Jack of Hearts club, in an empty corner lot next to a For Sale sign; listed under Crosstown (VIFG).",
+    "The corner property with the For Sale sign southeast of Jack of Hearts (The Click).",
+  ],
+  "flamingo-067": [
+    "Southeast of Aunt Zola's Soul Food restaurant, in the front yard of a house with other lawn decorations (PowerPyx).",
+    "House with lawn ornaments: Southeast of Aunt Zola's Soul Food, in the front garden of a house full of lawn decorations; listed under La Perle (VIFG).",
+    "Visit the decorated garden southeast of Aunt Zola's (The Click).",
+  ],
+  "flamingo-068": [
+    'Northwest of the apartment where Tyrone is located, in the center of the "C" shaped building on ground level (PowerPyx).',
+    "C-shaped building: Northwest of the apartment block where Tyrone lives, on the ground in the middle of the C-shaped building; listed under La Perle (VIFG).",
+    "The courtyard of the C-shaped block northwest of Tyrone's apartment (The Click).",
+  ],
+  "flamingo-069": [
+    "West of Drip Drops clothing store by the bridge between Balsero and La Perle, lying down on one of the wooden walkways beneath the bridge (PowerPyx).",
+    "Under the La Perle bridge: West of Drip Drops, lying on a wooden walkway under the bridge between Balsero and La Perle; listed under Balsero (VIFG).",
+    "The fifth is under the La Perle bridge, on the wooden walkway west of Drip Drops (The Click).",
+  ],
+  "flamingo-070": [
+    "Northeast of Zak's Liquor in the large warehouse yard, along the north wall in a group of other plastic flamingos (PowerPyx).",
+    "Warehouse yard: Northeast of Zak's Liquor, along the north wall of the big warehouse yard, among other plastic flamingos; listed under La Perle (VIFG).",
+    "The warehouse compound northeast of Zak's Liquor (north wall) (The Click).",
+  ],
+  "flamingo-071": [
+    "Southwest of Nola – Decor District, on the rooftop of the building in a grassy area. You can reach the roof of the building with the escalator and stairwell east of the store (PowerPyx).",
+    "Grass rooftop by Nola: Southwest of the Nola store, on a grassy rooftop. Take the escalator and then the stairwell east of the store to get up; listed under Decor District (VIFG).",
+    "Reach the planted roof southwest of Nola via the escalator and staircase east of the shop (The Click).",
+  ],
+  "flamingo-072": [
+    "East of LTD Gas – Ocean Beach, on the southwest corner of the thin apartment building (PowerPyx).",
+    "Narrow apartment block: East of the LTD gas station, at the southwest corner of a narrow apartment building; listed under Ocean Beach (VIFG).",
+    "Search the southwest corner of the narrow apartments east of LTD (The Click).",
+  ],
+  "flamingo-073": [
+    "West of Callus – Ocean Beach shoe store, on the balcony of a building. You can reach it with the stairs on the east side of the building (PowerPyx).",
+    "Balcony by Callus: West of the Callus shoe store, on a balcony. The stairs up are on the east side of the building; listed under Ocean Beach (VIFG).",
+    "Climb the eastern staircase to the balcony west of Callus (The Click).",
+  ],
+  "flamingo-074": [
+    "South of WHS – Ocean Beach shoe store, in front of a house backing the park (PowerPyx).",
+    "House by the park: South of WHS, in front of a house whose back faces the park; listed under Ocean Beach (VIFG).",
+    "Check the park-side house south of WHS (The Click).",
+  ],
+  "flamingo-075": [
+    "On the south end of Vespucci Island in the construction area, it is sitting right on the rocks off the edge of the island. Be careful of the construction workers calling the police on you (PowerPyx).",
+    "Vespucci Island building site: At the south end of the construction area on Vespucci Island, on the rocks at the water's edge. The workers there may call the police; listed under Vespucci Island (VIFG).",
+    "Check the rocks at Vespucci Island's southern construction site (The Click).",
+  ],
+  "flamingo-076": [
+    "On Washington Island southeast of Pay'n'Spray – Washington Beach, in front of a long building hiding in the corner behind a bush (PowerPyx).",
+    "Behind a bush on Washington Island: On Washington Island, southeast of the Pay 'n' Spray, in front of a long building, tucked behind a bush in the corner; listed under Washington Beach (VIFG).",
+    "Look behind the shrub against the long building southeast of Washington Island's Pay 'N' Spray (The Click).",
+  ],
   "flamingo-077": [
     "Northeast of Kowaachobee Cafe & Bar in the swamp north of the road, in the middle of a wrecked campsite (PowerPyx).",
     "Wrecked campsite: Northeast of Kowaachobee Cafe & Bar, in the swamp north of the road, in the middle of a wrecked campsite; listed under Buckskin Swamp (VIFG).",
