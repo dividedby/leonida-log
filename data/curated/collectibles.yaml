@@ -15583,7 +15583,7 @@ sets:
     visible_after_mission: gone-fishing
     evidence:
       basis: two-sources
-      note: Two sources on the gate (PowerPyx, VI Field Guide) say findable from the start, area by area; the first free-roam mission is used. 125 total and 100 for 100% agree across PowerPyx, VI Field Guide and gta.wiki. No trophy.
+      note: "Two sources on the gate (PowerPyx, VI Field Guide) say findable from the start, area by area; the first free-roam mission is used. 125 total and 100 for 100% agree across PowerPyx, VI Field Guide and gta.wiki. No trophy. 125 flamingos with no in-game names, one counter under Progress > Collections > Exploration > Cocaine Flamingos, no map icon (PowerPyx, VI Field Guide). Listed in sections by county in PowerPyx's numbering: Mariana 37, Vice-Dale 39, Kelly 19, Leonard 13, Lummox 17 (PowerPyx); the VI Field Guide agrees, splitting Vice-Dale's 39 into Vice City 16, Vice Beach 4 and the rest of the county 19. Owner rulings (2026-12-18): 1 spots, by county (the set counts spots: `total: 125`, `completion_target: 100` unchanged, no `counts`, no `unit`; each spot's `section` is its county; ids `flamingo-NNN` in PowerPyx's numbering); 2 agreed detail, best-guess (county and PowerPyx's description, with its district label and the places it names, rest on PowerPyx and the VI Field Guide, two-sources; a district, street, business or landmark that PowerPyx does not give goes in a line only where the VI Field Guide and one other guide, The Click, Push Square or mapmaster, clearly point to the same flamingo and agree on it, best-guess; otherwise the line has the county and the description only); 3 four PRs: Mariana County (37), Leonard and Kelly (32), Lummox (17), Vice-Dale County (39, last, completes the set). Listed so far: Mariana County (37 of 125); Leonard and Kelly, Lummox, then Vice-Dale County follow; until all 125 are listed the set keeps its hand counter."
     sources:
       - url: https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/
         title: "PowerPyx: all cocaine flamingo locations"
@@ -15597,6 +15597,718 @@ sets:
       - url: https://gta.wiki/w/Cocaine_Flamingos
         title: "gta.wiki: Cocaine Flamingos"
         accessed: 2026-11-29
+    spots:
+      - id: flamingo-001
+        area: leonida-keys
+        section: "Mariana County"
+        location: "Flamingo 001: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: 'Flamingo 001, Mariana County: PowerPyx (tier A, number 1): "On the larger island directly west of Mile Zero Air Station, inside a building directly east of the round radar structure." VI Field Guide (tier B), entry "Radar dome island" (listed under Riquezas Keys): "On the big southwestern island with the radar dome, west of Mile Zero Air Station. It is inside one of the buildings east of the dome." Match: sure (Riquezas Keys; the island west of Mile Zero Air Station; a building east of the radar dome (round radar structure)). The Click (tier X, a PowerPyx-chain copy, allowed as the second guide by ruling 2): "On the big island west of Mile Zero, enter the building east of the circular radar installation." It agrees with PowerPyx and the VI Field Guide and adds no detail. No conflict between the guides on the place. Basis two-sources: county and PowerPyx''s description, with its district label and the places it names, rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-18); no district, street, business or landmark beyond them is agreed, so the line takes those and nothing more. Area: leonida-keys. Riquezas Keys has no area of its own; the existing rows put it in leonida-keys. Precedent: waink-riquezas-keys-radome (Riquezas Keys, leonida-keys), cards-penetrators-24 (the radar dome island, leonida-keys), cards-antm-18 (north Riquezas Keys, leonida-keys). Gate: gone-fishing. Mariana County default (the set''s gate, as the card sets'' and WAiNK''s Mariana rows). Mile Zero Air Station has no POI row; Riquezas Keys has the WAiNK Riquezas Keys Radome (gone-fishing, the same gate), which no source ties to this flamingo, so nothing is named at a POI. Words: Zero inside the later main mission title Starting From Zero and Mile inside The Last Mile missions (not whole-title matches). The flamingo is inside a building; no source describes a break-in or a fight. (2026-12-18)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/
+            title: "PowerPyx: all cocaine flamingo locations"
+            accessed: 2026-12-18
+          - url: https://vifieldguide.com/collectibles/cocaine-flamingos/
+            title: "VI Field Guide: cocaine flamingos"
+            accessed: 2026-12-18
+          - url: https://www.theclick.gg/gta-6-cocaine-flamingo-locations/
+            title: "The Click: GTA 6 cocaine flamingo locations"
+            accessed: 2026-12-18
+      - id: flamingo-002
+        area: leonida-keys
+        section: "Mariana County"
+        location: "Flamingo 002: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: 'Flamingo 002, Mariana County: PowerPyx (tier A, number 2): "In front of a shack at the same location as the Beach Party Site WAiNK scan." VI Field Guide (tier B), entry "Beach Party Site house" (listed under Permit Keys): "Outside the house southwest of the Beach Party Site, on the central island." Match: sure (Permit Keys; Beach Party Site; outside / in front of a building at the site). The Click (tier X, a PowerPyx-chain copy, allowed as the second guide by ruling 2): "Look outside the beach-party shack, where you can also make the Beach Party Site WAiNK scan." It agrees with PowerPyx that the flamingo is at the shack of the Beach Party Site and the WAiNK scan, and differs from the VI Field Guide, which says a house southwest of the site. mapmaster (unranked): "Found in front of the shack at the Beach Party Site." It agrees with PowerPyx and The Click: the shack at the Beach Party Site. Conflict: shack at the Beach Party Site (PowerPyx, The Click, mapmaster) against a house southwest of the Beach Party Site (VIFG). Basis best-guess: the district (Permit Keys) and the landmark (Beach Party Site) rest on PowerPyx and the VI Field Guide, but the two differ on what the flamingo stands at: a shack at the same location as the WAiNK scan (PowerPyx; The Click and mapmaster agree on the shack) against a house southwest of the site (VIFG). The row follows PowerPyx, the three guides that agree, so the shack and the position at the site rest on PowerPyx, The Click and mapmaster and not on the VI Field Guide; no two-source description is claimed. The central island is VIFG only and stays out of the line. Area: leonida-keys. Permit Keys has no area of its own; the existing rows put it in leonida-keys. Precedent: waink-beach-party-site (Permit Keys'' central island, leonida-keys), waink-fingerpost (Permit Keys, leonida-keys), cards-jack-of-hearts-32 (Permit Keys'' central island, leonida-keys). Gate: gone-fishing. Mariana County default (the set''s gate, as the card sets'' and WAiNK''s Mariana rows). At-POI rule: the flamingo is at the Beach Party Site WAiNK scan (waink-beach-party-site, gone-fishing), the same gate as this row''s default, so the row keeps gone-fishing and the line may name the Beach Party Site. Words: Beach inside the later titles Beach Please and Ocean Beach, Party inside Party Hard and Attend Eddie Acosta''s Party (not whole-title matches). No source describes a break-in or a fight. (2026-12-18)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/
+            title: "PowerPyx: all cocaine flamingo locations"
+            accessed: 2026-12-18
+          - url: https://vifieldguide.com/collectibles/cocaine-flamingos/
+            title: "VI Field Guide: cocaine flamingos"
+            accessed: 2026-12-18
+          - url: https://www.theclick.gg/gta-6-cocaine-flamingo-locations/
+            title: "The Click: GTA 6 cocaine flamingo locations"
+            accessed: 2026-12-18
+          - url: https://mapmaster.io/games/grand-theft-auto-6/guides/Cocaine%20Flamingo
+            title: "MapMaster: GTA 6 cocaine flamingos"
+            accessed: 2026-12-18
+      - id: flamingo-003
+        area: leonida-keys
+        section: "Mariana County"
+        location: "Flamingo 003: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: 'Flamingo 003, Mariana County: PowerPyx (tier A, number 3): "Southwest of the military base near the broken bridge, in a small shack." VI Field Guide (tier B), entry "Abandoned shed" (listed under Goose Key): "Southwest of Mile Zero Air Station, close to the broken old bridge: inside a small abandoned shed down by the water." Match: sure (southwest of Mile Zero Air Station; near the broken / old bridge; a small shack / abandoned shed). The Click (tier X, a PowerPyx-chain copy, allowed as the second guide by ruling 2): "Search near the ruined bridge southwest of the base: one in the hut and one on the shore immediately south." It agrees with PowerPyx and puts both flamingos at Mile Zero Air Station (the ruined bridge southwest of the base): the hut here, the shore south of it for the next. Conflict (district name): PowerPyx and The Click name Mile Zero Air Station, VIFG files the entry under Goose Key while its text says southwest of Mile Zero Air Station. Goose Key is the wider key that holds the base (hoop-002''s note; no curated area or gta.wiki line names it otherwise), so the two name one place. The row follows Mile Zero Air Station: PowerPyx''s own label, repeated in VIFG''s text and in The Click, and the district the existing WAiNK row (waink-goose-key-carcass) and the Burg Facility rows use; Goose Key is VIFG only and stays out of the line. mapmaster''s two Mile Zero pins (an abandoned building and rocks behind a seawall, both on the eastern side of the base) say east where PowerPyx and VIFG say southwest, so they are matched to neither. Basis two-sources: county and PowerPyx''s description, with its district label and the places it names, rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-18); no district, street, business or landmark beyond them is agreed, so the line takes those and nothing more. Area: leonida-keys. Mile Zero Air Station has no area of its own; the existing rows put it in leonida-keys. Precedent: waink-goose-key-carcass (Mile Zero base, leonida-keys), underwater-01 and underwater-25 (Mile Zero base, leonida-keys). Gate: gone-fishing. Mariana County default (the set''s gate, as the card sets'' and WAiNK''s Mariana rows). No POI row for Mile Zero Air Station; the WAiNK Goose Key Carcass at the base is gone-fishing (the same gate). Words: Zero inside Starting From Zero, Mile inside The Last Mile missions, Shack inside Knick Knack Paddle Shack (an item, later), none a whole-title match. No source describes a break-in or a fight. (2026-12-18)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/
+            title: "PowerPyx: all cocaine flamingo locations"
+            accessed: 2026-12-18
+          - url: https://vifieldguide.com/collectibles/cocaine-flamingos/
+            title: "VI Field Guide: cocaine flamingos"
+            accessed: 2026-12-18
+          - url: https://www.theclick.gg/gta-6-cocaine-flamingo-locations/
+            title: "The Click: GTA 6 cocaine flamingo locations"
+            accessed: 2026-12-18
+      - id: flamingo-004
+        area: leonida-keys
+        section: "Mariana County"
+        location: "Flamingo 004: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: 'Flamingo 004, Mariana County: PowerPyx (tier A, number 4): "Southwest of the military base near the broken bridge, on the beach south of the shack." VI Field Guide (tier B), entry "Pool by the shed" (listed under Goose Key): "On the beach just south of the abandoned shed, in the small pool next to the excavators." Match: sure (southwest of Mile Zero Air Station by the broken bridge; the beach just south of the shack / shed). The Click (tier X, a PowerPyx-chain copy, allowed as the second guide by ruling 2): "Search near the ruined bridge southwest of the base: one in the hut and one on the shore immediately south." It agrees with PowerPyx and the VI Field Guide: one on the shore immediately south of the hut. Conflict (district name): as for flamingo 003, PowerPyx and The Click say Mile Zero Air Station and VIFG files it under Goose Key; the row follows Mile Zero Air Station and Goose Key stays out of the line. The small pool next to the excavators is VIFG only and stays out. Basis two-sources: county and PowerPyx''s description, with its district label and the places it names, rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-18); no district, street, business or landmark beyond them is agreed, so the line takes those and nothing more. Area: leonida-keys. Mile Zero Air Station has no area of its own; the existing rows put it in leonida-keys. Precedent: waink-goose-key-carcass (Mile Zero base, leonida-keys), underwater-01 and underwater-25 (Mile Zero base, leonida-keys). Gate: gone-fishing. Mariana County default (the set''s gate, as the card sets'' and WAiNK''s Mariana rows). No POI row for Mile Zero Air Station; the WAiNK Goose Key Carcass at the base is gone-fishing (the same gate). Words: Zero inside Starting From Zero, Mile inside The Last Mile missions, Pool inside later item titles (Hear out the man at the pool bar), none a whole-title match. No source describes a break-in or a fight. (2026-12-18)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/
+            title: "PowerPyx: all cocaine flamingo locations"
+            accessed: 2026-12-18
+          - url: https://vifieldguide.com/collectibles/cocaine-flamingos/
+            title: "VI Field Guide: cocaine flamingos"
+            accessed: 2026-12-18
+          - url: https://www.theclick.gg/gta-6-cocaine-flamingo-locations/
+            title: "The Click: GTA 6 cocaine flamingo locations"
+            accessed: 2026-12-18
+      - id: flamingo-005
+        area: leonida-keys
+        section: "Mariana County"
+        location: "Flamingo 005: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: 'Flamingo 005, Mariana County: PowerPyx (tier A, number 5): "South of the road along the shore, in a group of a bunch of other plastic flamingos." VI Field Guide (tier B), entry "Shore by the bridge" (listed under Abismo Key): "On the Abismo Key shore near the bridge to Key Lento, standing among other beach ornaments." Match: sure (Abismo Key; shore / along the shore; among other plastic flamingos (beach ornaments)). The Click (tier X, a PowerPyx-chain copy, allowed as the second guide by ruling 2): "Find the ornamental flock on the coast south of the road." It agrees with PowerPyx (the coast south of the road, a flock of ornaments). Push Square (tier X, the same chain; WIP page): "On the south-eastern corner of Abismo Key, there''s a group of discarded flamingos. Look for the one standing upright with a white beak." Match: likely. It agrees on a group of other flamingos along the shore; the south-eastern corner is Push Square only and VIFG''s near the bridge to Key Lento is VIFG only, so neither is agreed and both stay out. No conflict between the guides on the place. Basis two-sources: county and PowerPyx''s description, with its district label and the places it names, rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-18); no district, street, business or landmark beyond them is agreed, so the line takes those and nothing more. Area: leonida-keys. Abismo Key has no area of its own; the existing rows put it in leonida-keys. Precedent: waink-abismo-key-carcass and waink-thicc-herbie (Abismo Key, leonida-keys), cards-flamingos-08 and cards-right-wing-22 (Abismo Key, leonida-keys). Gate: gone-fishing. Mariana County default (the set''s gate, as the card sets'' and WAiNK''s Mariana rows). No POI or mission named. Abismo Key has WAiNK rows at gone-fishing (the same gate). No source describes a break-in or a fight. (2026-12-18)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/
+            title: "PowerPyx: all cocaine flamingo locations"
+            accessed: 2026-12-18
+          - url: https://vifieldguide.com/collectibles/cocaine-flamingos/
+            title: "VI Field Guide: cocaine flamingos"
+            accessed: 2026-12-18
+          - url: https://www.theclick.gg/gta-6-cocaine-flamingo-locations/
+            title: "The Click: GTA 6 cocaine flamingo locations"
+            accessed: 2026-12-18
+          - url: https://www.pushsquare.com/guides/gta-6-cocaine-flamingo-locations
+            title: "Push Square: GTA 6 cocaine flamingo locations"
+            accessed: 2026-12-18
+      - id: flamingo-006
+        area: key-lento
+        section: "Mariana County"
+        location: "Flamingo 006: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: 'Flamingo 006, Mariana County: PowerPyx (tier A, number 6): "South of The Wonder Whale clothing store, in front of a house decorated with a bunch of animals." VI Field Guide (tier B), entry "Decorated house" (listed under Key Lento): "South of The Wonder Whale clothing store, at the house covered in bright animal decorations. Check the beaks: only one of the flamingos out front is the real thing." Match: sure (south of The Wonder Whale; a house covered in animal decorations). The Click (tier X, a PowerPyx-chain copy, allowed as the second guide by ruling 2): "Visit the animal-decorated house south of The Wonder Whale" It agrees with PowerPyx and the VI Field Guide (the animal-decorated house south of The Wonder Whale). Push Square (tier X, the same chain; WIP page): "In front of the house with elaborate decorations outside on Surfside Dr. There are two flamingos here, but you only need to shoot the one on the right." Match: likely. Entry 5 of its five Key Lento flamingos, matched likely on the decorated house. It agrees with VIFG that decoy flamingos stand out front and only one is real (Push Square: two, shoot the right-hand one). The street (Surfside Dr) and the right-hand bird are Push Square only and stay out. No conflict between the guides on the place. Basis best-guess: VIFG ("only one of the flamingos out front is the real thing") and Push Square ("two flamingos here, you only need the one on the right") agree that decoys stand beside the real one, a detail PowerPyx does not give (owner ruling 2, 2026-12-18); county, district and PowerPyx''s description otherwise rest on PowerPyx and the VI Field Guide. Area: key-lento. Key Lento is an area of its own. Precedent: waink-the-wonder-whale and cards-ratface-27 (The Wonder Whale, key-lento), cards-nine1nine-01 (The Rusty Anchor, key-lento), hoop-006 and hoop-008 (key-lento). Gate: gone-fishing. Mariana County default (the set''s gate, as the card sets'' and WAiNK''s Mariana rows). The Wonder Whale (POI the-wonder-whale and WAiNK waink-the-wonder-whale, both gear-up, later than gone-fishing): the flamingo is south of the shop, at a house, not at the POI, so the row keeps its own gate and the line does not name the shop. No source describes a break-in or a fight. (2026-12-18)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/
+            title: "PowerPyx: all cocaine flamingo locations"
+            accessed: 2026-12-18
+          - url: https://vifieldguide.com/collectibles/cocaine-flamingos/
+            title: "VI Field Guide: cocaine flamingos"
+            accessed: 2026-12-18
+          - url: https://www.theclick.gg/gta-6-cocaine-flamingo-locations/
+            title: "The Click: GTA 6 cocaine flamingo locations"
+            accessed: 2026-12-18
+          - url: https://www.pushsquare.com/guides/gta-6-cocaine-flamingo-locations
+            title: "Push Square: GTA 6 cocaine flamingo locations"
+            accessed: 2026-12-18
+      - id: flamingo-007
+        area: key-lento
+        section: "Mariana County"
+        location: "Flamingo 007: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: 'Flamingo 007, Mariana County: PowerPyx (tier A, number 7): "Northwest of The Wonder Whale clothing store, on the rocks along the shore." VI Field Guide (tier B), entry "Sunset Dr shore" (listed under Key Lento): "Northwest of The Wonder Whale, behind the houses on Sunset Dr, on the rocks at the water''s edge. Plastic flamingos float in the water just off the rocks." Match: sure (northwest of The Wonder Whale; on the rocks at the shore / water''s edge). The Click (tier X, a PowerPyx-chain copy, allowed as the second guide by ruling 2): "the coastal rocks northwest of that shop" It agrees with PowerPyx and the VI Field Guide (coastal rocks northwest of the shop). Push Square (tier X, the same chain; WIP page): "North of The Wonder Whale, there''s a rocky area with many flamingos floating in the water. The Cocaine Flamingo is the one standing up next to the rocks." Match: sure. Entry 4 of its five Key Lento flamingos. It agrees with VIFG on the plastic flamingos floating in the water by the rocks; its "north" against PowerPyx''s and VIFG''s northwest is a compass difference, not a conflict. mapmaster (unranked): "Found on the rocks by the water. Shoot the one standing, because the rest don''t count, and they don''t have anything inside." Matched likely (no district; rocks by the water, the one standing). It agrees with Push Square that the real bird is the standing one. No conflict between the guides on the place. Basis best-guess: VIFG ("plastic flamingos float in the water just off the rocks") and Push Square ("many flamingos floating in the water", the real one standing next to the rocks) agree on decoys in the water off the rocks, a detail PowerPyx does not give; mapmaster agrees on the standing real bird (owner ruling 2, 2026-12-18). VIFG''s Sunset Dr (behind the houses on Sunset Dr) is VIFG only. Area: key-lento. Key Lento is an area of its own. Precedent: waink-the-wonder-whale and cards-ratface-27 (The Wonder Whale, key-lento), cards-nine1nine-01 (The Rusty Anchor, key-lento), hoop-006 and hoop-008 (key-lento). Gate: gone-fishing. Mariana County default (the set''s gate, as the card sets'' and WAiNK''s Mariana rows). The Wonder Whale (gear-up, later): the flamingo is on the shore northwest of it, not at it, so the row keeps its own gate and the line does not name it. VIFG''s Sunset Dr contains the later main mission title Sunset (hoop-008''s precedent): it is VIFG only here and stays out. No source describes a break-in or a fight. (2026-12-18)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/
+            title: "PowerPyx: all cocaine flamingo locations"
+            accessed: 2026-12-18
+          - url: https://vifieldguide.com/collectibles/cocaine-flamingos/
+            title: "VI Field Guide: cocaine flamingos"
+            accessed: 2026-12-18
+          - url: https://www.theclick.gg/gta-6-cocaine-flamingo-locations/
+            title: "The Click: GTA 6 cocaine flamingo locations"
+            accessed: 2026-12-18
+          - url: https://www.pushsquare.com/guides/gta-6-cocaine-flamingo-locations
+            title: "Push Square: GTA 6 cocaine flamingo locations"
+            accessed: 2026-12-18
+          - url: https://mapmaster.io/games/grand-theft-auto-6/guides/Cocaine%20Flamingo
+            title: "MapMaster: GTA 6 cocaine flamingos"
+            accessed: 2026-12-18
+      - id: flamingo-008
+        area: key-lento
+        section: "Mariana County"
+        location: "Flamingo 008: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: 'Flamingo 008, Mariana County: PowerPyx (tier A, number 8): "West of Nifty Threads Island Wear clothing store, in the front yard of a house by a birdbath." VI Field Guide (tier B), entry "Sunset Dr garden" (listed under Key Lento): "In the garden of a waterfront house on Sunset Dr, in the flowerbed between the wooden fence and the outside stairs." Match: unsure (Key Lento''s fifth flamingo by elimination (VIFG''s five Key Lento entries against PowerPyx''s five); PowerPyx''s birdbath and Nifty Threads are not in VIFG''s entry). The Click (tier X, a PowerPyx-chain copy, allowed as the second guide by ruling 2): "the birdbath west of Nifty Threads Island Wear" It agrees with PowerPyx (the birdbath west of Nifty Threads Island Wear). Push Square (tier X, the same chain; WIP page): "In front of the fence of the house next door to the nautical building on Sunset Dr. There are lawn flamingos here, but only one is a Cocaine Flamingo." Match: sure to VIFG (Sunset Dr, fence); to PowerPyx by elimination only. Entry 3 of its five Key Lento flamingos. It ties to VIFG''s entry on Sunset Dr and the fence (sure), and to PowerPyx''s number only by elimination. Conflict: description: PowerPyx front yard by a birdbath, west of Nifty Threads Island Wear, against VIFG a waterfront garden on Sunset Dr between a wooden fence and outside stairs (the match is by elimination). Basis best-guess (lead, 2026-12-18, under owner ruling 2): the VI Field Guide entry is matched by elimination only, so PowerPyx''s description (front yard, birdbath, west of Nifty Threads Island Wear) rests on PowerPyx alone; county and district (Key Lento) are agreed by VIFG, The Click and Push Square, which list five Key Lento flamingos each. VIFG and Push Square agree on a fence on Sunset Dr, but without a word tying them to this PowerPyx number the fence and the street are not claimed as agreed detail, and Sunset (a later main mission title) could not be named in a line. Area: key-lento. Key Lento is an area of its own. Precedent: waink-the-wonder-whale and cards-ratface-27 (The Wonder Whale, key-lento), cards-nine1nine-01 (The Rusty Anchor, key-lento), hoop-006 and hoop-008 (key-lento). Gate: gone-fishing. Mariana County default (the set''s gate, as the card sets'' and WAiNK''s Mariana rows). Nifty Threads Island Wear (POI, gear-up, later): the flamingo is west of the shop, in a yard, not at it, so the row keeps its own gate and the line does not name the shop. Sunset (main mission, much later) is inside VIFG''s and Push Square''s Sunset Dr: not used. No source describes a break-in or a fight. (2026-12-18)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/
+            title: "PowerPyx: all cocaine flamingo locations"
+            accessed: 2026-12-18
+          - url: https://vifieldguide.com/collectibles/cocaine-flamingos/
+            title: "VI Field Guide: cocaine flamingos"
+            accessed: 2026-12-18
+          - url: https://www.theclick.gg/gta-6-cocaine-flamingo-locations/
+            title: "The Click: GTA 6 cocaine flamingo locations"
+            accessed: 2026-12-18
+          - url: https://www.pushsquare.com/guides/gta-6-cocaine-flamingo-locations
+            title: "Push Square: GTA 6 cocaine flamingo locations"
+            accessed: 2026-12-18
+      - id: flamingo-009
+        area: key-lento
+        section: "Mariana County"
+        location: "Flamingo 009: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: 'Flamingo 009, Mariana County: PowerPyx (tier A, number 9): "Directly south of Key Lento Kahuna clothing store, in front of a house." VI Field Guide (tier B), entry "White house on Surfside Dr" (listed under Key Lento): "At the corner of a white house on Surfside Dr, just south of Key Lento Kahuna, next to an empty boat trailer." Match: sure (directly south of Key Lento Kahuna; a house). The Click (tier X, a PowerPyx-chain copy, allowed as the second guide by ruling 2): "the house south of Key Lento Kahuna" It agrees with PowerPyx (the house south of Key Lento Kahuna). Push Square (tier X, the same chain; WIP page): "By the corner of the white house on Surfside Dr, just south of Key Lento Kahuna." Match: sure. Entry 2 of its five Key Lento flamingos. It agrees with VIFG on all three details: the white house, its corner and Surfside Dr; PowerPyx''s "in front of a house" is compatible with the corner. No conflict between the guides on the place. Basis best-guess: VIFG ("at the corner of a white house on Surfside Dr, just south of Key Lento Kahuna") and Push Square (same words) agree on the street, the white house and its corner, details PowerPyx does not give (Push Square is a PowerPyx-chain copy, allowed as the second guide by ruling 2); the empty boat trailer is VIFG only and stays out (owner ruling 2, 2026-12-18). Area: key-lento. Key Lento is an area of its own. Precedent: waink-the-wonder-whale and cards-ratface-27 (The Wonder Whale, key-lento), cards-nine1nine-01 (The Rusty Anchor, key-lento), hoop-006 and hoop-008 (key-lento). Gate: gone-fishing. Mariana County default (the set''s gate, as the card sets'' and WAiNK''s Mariana rows). Key Lento Kahuna (POI, gear-up, later): the flamingo is south of the shop, at a house, not at it, so the row keeps its own gate and the line does not name the shop. Surfside is in no curated name. No source describes a break-in or a fight. (2026-12-18)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/
+            title: "PowerPyx: all cocaine flamingo locations"
+            accessed: 2026-12-18
+          - url: https://vifieldguide.com/collectibles/cocaine-flamingos/
+            title: "VI Field Guide: cocaine flamingos"
+            accessed: 2026-12-18
+          - url: https://www.theclick.gg/gta-6-cocaine-flamingo-locations/
+            title: "The Click: GTA 6 cocaine flamingo locations"
+            accessed: 2026-12-18
+          - url: https://www.pushsquare.com/guides/gta-6-cocaine-flamingo-locations
+            title: "Push Square: GTA 6 cocaine flamingo locations"
+            accessed: 2026-12-18
+      - id: flamingo-010
+        area: key-lento
+        section: "Mariana County"
+        location: "Flamingo 010: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: 'Flamingo 010, Mariana County: PowerPyx (tier A, number 10): "East of The Rusty Anchor, lying down beside the road." VI Field Guide (tier B), entry "North Key Lento, by the hydrant" (listed under Key Lento): "At the north end of Key Lento, on the ground between two trees next to a fire hydrant." Match: likely (north end of Key Lento (The Rusty Anchor is in northern Key Lento, cards-nine1nine-01); on the ground; the fifth Key Lento entry by elimination). The Click (tier X, a PowerPyx-chain copy, allowed as the second guide by ruling 2): "the roadside east of The Rusty Anchor" It agrees with PowerPyx (the roadside east of The Rusty Anchor). Push Square (tier X, the same chain; WIP page): "Just east of the Rusty Anchor, lying on the grass near some litter." Match: sure. Entry 1 of its five Key Lento flamingos. It agrees with PowerPyx on the Rusty Anchor and the flamingo lying down; VIFG''s entry does not name the bar. Conflict: description: PowerPyx beside the road east of The Rusty Anchor against VIFG on the ground between two trees by a fire hydrant at the north end of Key Lento (compatible: the bar is in northern Key Lento). Basis two-sources: county and PowerPyx''s description, with its district label and the places it names, rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-18); no district, street, business or landmark beyond them is agreed, so the line takes those and nothing more. The match is likely and not sure: VIFG''s entry shares no object with PowerPyx''s description, and is tied to this number by the Key Lento count (5 against 5, the other four matched on shared words) and by the north end. Area: key-lento. Key Lento is an area of its own. Precedent: waink-the-wonder-whale and cards-ratface-27 (The Wonder Whale, key-lento), cards-nine1nine-01 (The Rusty Anchor, key-lento), hoop-006 and hoop-008 (key-lento). Gate: gone-fishing. Mariana County default (the set''s gate, as the card sets'' and WAiNK''s Mariana rows). The Rusty Anchor (POI the-rusty-anchor, gate swamped, 17th main mission, later): the flamingo is east of the bar beside the road, not at it, so the row keeps its own gate and the line does not name the bar. The hydrant and the two trees are VIFG only. No source describes a break-in or a fight. (2026-12-18)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/
+            title: "PowerPyx: all cocaine flamingo locations"
+            accessed: 2026-12-18
+          - url: https://vifieldguide.com/collectibles/cocaine-flamingos/
+            title: "VI Field Guide: cocaine flamingos"
+            accessed: 2026-12-18
+          - url: https://www.theclick.gg/gta-6-cocaine-flamingo-locations/
+            title: "The Click: GTA 6 cocaine flamingo locations"
+            accessed: 2026-12-18
+          - url: https://www.pushsquare.com/guides/gta-6-cocaine-flamingo-locations
+            title: "Push Square: GTA 6 cocaine flamingo locations"
+            accessed: 2026-12-18
+      - id: flamingo-011
+        area: mariana-county
+        section: "Mariana County"
+        location: "Flamingo 011: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: 'Flamingo 011, Mariana County: PowerPyx (tier A, number 11): "At the south tip of Corsair Key, in the swamp area where a bunch of real flamingos will be standing in the water." VI Field Guide (tier B), entry "Corsair Key swamp" (listed under Corsair Key): "At the southern tip of Corsair Key, in the swampy patch where real flamingos wade." Match: sure (south tip of Corsair Key; swamp / swampy patch; real flamingos wading). The Click (tier X, a PowerPyx-chain copy, allowed as the second guide by ruling 2): "Search the wetlands at the southern end of the island, among the live birds." It agrees with PowerPyx and the VI Field Guide (the wetlands at the southern end among live birds). Push Square (tier X, the same chain; WIP page): "In the area of shallow muddy water at the southern tip of Corsair Key, find the group of real-life flamingoes and shoot the Cocaine Flamingo among them." Match: sure. It agrees; "shallow" and "muddy" are Push Square only and stay out. No conflict between the guides on the place. Basis two-sources: county and PowerPyx''s description, with its district label and the places it names, rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-18); no district, street, business or landmark beyond them is agreed, so the line takes those and nothing more. Area: mariana-county. Corsair Key has no area of its own; the existing rows put it in mariana-county. Precedent: waink-triangler-sculpture (Corsair Key, mariana-county), cards-manatees-16 and cards-ratface-14 (Corsair Key, mariana-county). Gate: gone-fishing. Mariana County default (the set''s gate, as the card sets'' and WAiNK''s Mariana rows). No POI or mission named. Corsair Key has WAiNK and card rows at gone-fishing (the same gate). No source describes a break-in or a fight. (2026-12-18)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/
+            title: "PowerPyx: all cocaine flamingo locations"
+            accessed: 2026-12-18
+          - url: https://vifieldguide.com/collectibles/cocaine-flamingos/
+            title: "VI Field Guide: cocaine flamingos"
+            accessed: 2026-12-18
+          - url: https://www.theclick.gg/gta-6-cocaine-flamingo-locations/
+            title: "The Click: GTA 6 cocaine flamingo locations"
+            accessed: 2026-12-18
+          - url: https://www.pushsquare.com/guides/gta-6-cocaine-flamingo-locations
+            title: "Push Square: GTA 6 cocaine flamingo locations"
+            accessed: 2026-12-18
+      - id: flamingo-012
+        area: grassrivers
+        section: "Mariana County"
+        location: "Flamingo 012: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: 'Flamingo 012, Mariana County: PowerPyx (tier A, number 12): "Southwest of Cottonmouth Lake, west of the group of burned out buildings." VI Field Guide (tier B), entry "Burned Houses, Find the Lost Drugs" (listed under Grassrivers): "Southwest of Cottonmouth Lake, just west of a cluster of burned-out houses. This is the Burned Houses search zone of the optional job Find the Lost Drugs, at the spot where men turn up by boat and attack. Shoot it while you''re there for Donnie''s packages." Match: sure (southwest of Cottonmouth Lake; west of the burned-out buildings (houses)). The Click (tier X, a PowerPyx-chain copy, allowed as the second guide by ruling 2): "One is near the burnt buildings southwest of Cottonmouth Lake" It agrees with PowerPyx and the VI Field Guide (near the burnt buildings southwest of Cottonmouth Lake). Conflict: VIFG ties the spot to the optional job Find the Lost Drugs (Burned Houses search zone, where men attack by boat); PowerPyx and The Click do not. Job: VIFG''s entry (title "Burned Houses, Find the Lost Drugs") says this is the Burned Houses search zone of the optional job Find the Lost Drugs, where men turn up by boat and attack, and to "shoot it while you''re there for Donnie''s packages". Find the Lost Drugs is an optional mission that opens after Down to Earth (the 14th main mission, later than Gone Fishing). The flamingo does not need the job: PowerPyx lists it as an open-world flamingo with no job mentioned, VIFG''s wording is an aside for a player already there, and no source says it appears only during the job. So the row keeps gone-fishing, and the line never names the job, the Burned Houses zone or Donnie; the ambush belongs to the job, not to the flamingo. Basis two-sources: county and PowerPyx''s description, with its district label and the places it names, rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-18); no district, street, business or landmark beyond them is agreed, so the line takes those and nothing more. Area: grassrivers. Grassrivers is an area of its own. Precedent: cards-pounders-19 (Cottonmouth Lake, grassrivers), cards-jack-of-hearts-10 (Gullet Marsh, grassrivers), cards-antm-20 and cards-nine1nine-24 (Big Pine, grassrivers), waink-vibrant-pond (Cottonmouth Lake, grassrivers). Gate: gone-fishing. Mariana County default (the set''s gate, as the card sets'' and WAiNK''s Mariana rows). Find the Lost Drugs (optional mission, opens after down-to-earth, later) is the only later-gated name; see the job note. Words: Lost inside Paradise Lost (chapter name) and Lost Mines Souvenirs, Find, Drugs and Search inside other titles, none a whole-title match. VIFG describes an ambush during the optional job (men arrive by boat and attack); the flamingo itself needs no job and no source describes a fight for it outside the job. (2026-12-18)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/
+            title: "PowerPyx: all cocaine flamingo locations"
+            accessed: 2026-12-18
+          - url: https://vifieldguide.com/collectibles/cocaine-flamingos/
+            title: "VI Field Guide: cocaine flamingos"
+            accessed: 2026-12-18
+          - url: https://www.theclick.gg/gta-6-cocaine-flamingo-locations/
+            title: "The Click: GTA 6 cocaine flamingo locations"
+            accessed: 2026-12-18
+      - id: flamingo-013
+        area: grassrivers
+        section: "Mariana County"
+        location: "Flamingo 013: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: 'Flamingo 013, Mariana County: PowerPyx (tier A, number 13): "In the north of Gullet Marsh in the middle of the swamp, lying down in the water near a bunch of other plastic flamingos." VI Field Guide (tier B), entry "Gullet Marsh, in the water" (listed under Grassrivers): "North of Gullet Marsh, lying in the water among other plastic flamingos." Match: sure (north of Gullet Marsh; lying in the water among other plastic flamingos). The Click (tier X, a PowerPyx-chain copy, allowed as the second guide by ruling 2): "two are in northern Gullet Marsh (one in the water, the other in a box)" It agrees with PowerPyx and the VI Field Guide (two in northern Gullet Marsh, one of them in the water). No conflict between the guides on the place. Basis two-sources: county and PowerPyx''s description, with its district label and the places it names, rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-18); no district, street, business or landmark beyond them is agreed, so the line takes those and nothing more. Area: grassrivers. Grassrivers is an area of its own. Precedent: cards-pounders-19 (Cottonmouth Lake, grassrivers), cards-jack-of-hearts-10 (Gullet Marsh, grassrivers), cards-antm-20 and cards-nine1nine-24 (Big Pine, grassrivers), waink-vibrant-pond (Cottonmouth Lake, grassrivers). Gate: gone-fishing. Mariana County default (the set''s gate, as the card sets'' and WAiNK''s Mariana rows). No POI or mission named. mapmaster has a pin "inside a crate in the swamp" and another "in the swamp beside the other lawn flamingos", neither naming Gullet Marsh or a district, so they are matched to no number. No source describes a break-in or a fight. (2026-12-18)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/
+            title: "PowerPyx: all cocaine flamingo locations"
+            accessed: 2026-12-18
+          - url: https://vifieldguide.com/collectibles/cocaine-flamingos/
+            title: "VI Field Guide: cocaine flamingos"
+            accessed: 2026-12-18
+          - url: https://www.theclick.gg/gta-6-cocaine-flamingo-locations/
+            title: "The Click: GTA 6 cocaine flamingo locations"
+            accessed: 2026-12-18
+      - id: flamingo-014
+        area: grassrivers
+        section: "Mariana County"
+        location: "Flamingo 014: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: 'Flamingo 014, Mariana County: PowerPyx (tier A, number 14): "In the north of Gullet Marsh in the middle of the swamp, standing inside a box near a bunch of other plastic flamingos." VI Field Guide (tier B), entry "Gullet Marsh, in a box" (listed under Grassrivers): "Same spot north of Gullet Marsh, standing inside a box next to the others." Match: sure (north of Gullet Marsh; standing inside a box next to the others). The Click (tier X, a PowerPyx-chain copy, allowed as the second guide by ruling 2): "two are in northern Gullet Marsh (one in the water, the other in a box)" It agrees with PowerPyx and the VI Field Guide (two in northern Gullet Marsh, the other in a box). No conflict between the guides on the place. Basis two-sources: county and PowerPyx''s description, with its district label and the places it names, rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-18); no district, street, business or landmark beyond them is agreed, so the line takes those and nothing more. Area: grassrivers. Grassrivers is an area of its own. Precedent: cards-pounders-19 (Cottonmouth Lake, grassrivers), cards-jack-of-hearts-10 (Gullet Marsh, grassrivers), cards-antm-20 and cards-nine1nine-24 (Big Pine, grassrivers), waink-vibrant-pond (Cottonmouth Lake, grassrivers). Gate: gone-fishing. Mariana County default (the set''s gate, as the card sets'' and WAiNK''s Mariana rows). No POI or mission named. mapmaster''s "inside a crate in the swamp" pin names no district (crate against box), so it is not matched. No source describes a break-in or a fight. (2026-12-18)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/
+            title: "PowerPyx: all cocaine flamingo locations"
+            accessed: 2026-12-18
+          - url: https://vifieldguide.com/collectibles/cocaine-flamingos/
+            title: "VI Field Guide: cocaine flamingos"
+            accessed: 2026-12-18
+          - url: https://www.theclick.gg/gta-6-cocaine-flamingo-locations/
+            title: "The Click: GTA 6 cocaine flamingo locations"
+            accessed: 2026-12-18
+      - id: flamingo-015
+        area: watson-bay
+        section: "Mariana County"
+        location: "Flamingo 015: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: 'Flamingo 015, Mariana County: PowerPyx (tier A, number 15): "On the eastern edge of the Watson Bay area, on the southwest corner of the motel building surrounded by a bunch of trash." VI Field Guide (tier B), entry "Motel" (listed under Watson Bay): "On the east edge of Watson Bay, at the southwest corner of a motel building with rubbish piled all round it." Match: sure (east edge of Watson Bay; southwest corner of a motel building; rubbish / trash around it). The Click (tier X, a PowerPyx-chain copy, allowed as the second guide by ruling 2): "Check the motel''s southwest corner" It agrees with PowerPyx and the VI Field Guide (the motel''s southwest corner). mapmaster (unranked): "Found in the back of the Paradise Motel in Watson Bay." Matched likely on a motel in Watson Bay. The name Paradise Motel and "in the back" are mapmaster only and stay out. No conflict between the guides on the place. Basis two-sources: county and PowerPyx''s description, with its district label and the places it names, rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-18); no district, street, business or landmark beyond them is agreed, so the line takes those and nothing more. Area: watson-bay. Watson Bay is an area of its own. Precedent: cards-delights-18 (Kingston Rd, north Watson Bay, watson-bay), cards-pounders-01 (Kingston Rd, north Watson Bay, watson-bay), cards-wrestling-10 (Watson Bay''s northern waterfront, watson-bay). Gate: gone-fishing. Mariana County default (the set''s gate, as the card sets'' and WAiNK''s Mariana rows). Paradise Motel has no POI row (the Starlet Motel POIs are in Kelly County, gated later and a different motel); the word motel is inside the later POI names Starlet Motel and Starlet Motel pool weights and in motel items, so the line should not use it as a name. No source describes a break-in or a fight. (2026-12-18)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/
+            title: "PowerPyx: all cocaine flamingo locations"
+            accessed: 2026-12-18
+          - url: https://vifieldguide.com/collectibles/cocaine-flamingos/
+            title: "VI Field Guide: cocaine flamingos"
+            accessed: 2026-12-18
+          - url: https://www.theclick.gg/gta-6-cocaine-flamingo-locations/
+            title: "The Click: GTA 6 cocaine flamingo locations"
+            accessed: 2026-12-18
+          - url: https://mapmaster.io/games/grand-theft-auto-6/guides/Cocaine%20Flamingo
+            title: "MapMaster: GTA 6 cocaine flamingos"
+            accessed: 2026-12-18
+      - id: flamingo-016
+        area: watson-bay
+        section: "Mariana County"
+        location: "Flamingo 016: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: 'Flamingo 016, Mariana County: PowerPyx (tier A, number 16): "Southeast of Globe Oil Gas – Watson Bay, behind the boarded up house in a pit." VI Field Guide (tier B), entry "Pit behind the boarded-up house" (listed under Watson Bay): "Southeast of the Globe Oil gas station, in a pit behind a boarded-up house." Match: sure (southeast of the Globe Oil gas station; in a pit behind a boarded-up house). The Click (tier X, a PowerPyx-chain copy, allowed as the second guide by ruling 2): "the hole behind the boarded house southeast of Globe Oil" It agrees with PowerPyx and the VI Field Guide (the hole behind the boarded house southeast of Globe Oil; hole for pit). No conflict between the guides on the place. Basis two-sources: county and PowerPyx''s description, with its district label and the places it names, rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-18); no district, street, business or landmark beyond them is agreed, so the line takes those and nothing more. Area: watson-bay. Watson Bay is an area of its own. Precedent: cards-delights-18 (Kingston Rd, north Watson Bay, watson-bay), cards-pounders-01 (Kingston Rd, north Watson Bay, watson-bay), cards-wrestling-10 (Watson Bay''s northern waterfront, watson-bay). Gate: gone-fishing. Mariana County default (the set''s gate, as the card sets'' and WAiNK''s Mariana rows). Globe Oil has no POI row, so there is no gate; the flamingo is southeast of the station, not at it. No source describes a break-in or a fight. (2026-12-18)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/
+            title: "PowerPyx: all cocaine flamingo locations"
+            accessed: 2026-12-18
+          - url: https://vifieldguide.com/collectibles/cocaine-flamingos/
+            title: "VI Field Guide: cocaine flamingos"
+            accessed: 2026-12-18
+          - url: https://www.theclick.gg/gta-6-cocaine-flamingo-locations/
+            title: "The Click: GTA 6 cocaine flamingo locations"
+            accessed: 2026-12-18
+      - id: flamingo-017
+        area: watson-bay
+        section: "Mariana County"
+        location: "Flamingo 017: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: 'Flamingo 017, Mariana County: PowerPyx (tier A, number 17): "West of Pay''n''Spray – Watson, on the small deck between the two buildings on the road between the water." VI Field Guide (tier B), entry "Deck between two buildings" (listed under Watson Bay): "West of the Pay ''n'' Spray, on a small deck squeezed between two buildings." Match: sure (west of Pay ''n'' Spray; a small deck squeezed between two buildings). The Click (tier X, a PowerPyx-chain copy, allowed as the second guide by ruling 2): "the deck between buildings west of Pay ''N'' Spray" It agrees with PowerPyx and the VI Field Guide (the deck between buildings west of Pay ''N'' Spray). No conflict between the guides on the place. Basis two-sources: county and PowerPyx''s description, with its district label and the places it names, rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-18); no district, street, business or landmark beyond them is agreed, so the line takes those and nothing more. Area: watson-bay. Watson Bay is an area of its own. Precedent: cards-delights-18 (Kingston Rd, north Watson Bay, watson-bay), cards-pounders-01 (Kingston Rd, north Watson Bay, watson-bay), cards-wrestling-10 (Watson Bay''s northern waterfront, watson-bay). Gate: gone-fishing. Mariana County default (the set''s gate, as the card sets'' and WAiNK''s Mariana rows). Pay ''n'' Spray - Watson Bay (POI pay-n-spray-watson-bay, welcome-to-vice-city, the 34th main mission, later): the flamingo is on a deck west of it, not at it, so the row keeps its own gate and the line does not name it. PowerPyx''s "on the road between the water" is PowerPyx only (VIFG: squeezed between two buildings). No source describes a break-in or a fight. (2026-12-18)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/
+            title: "PowerPyx: all cocaine flamingo locations"
+            accessed: 2026-12-18
+          - url: https://vifieldguide.com/collectibles/cocaine-flamingos/
+            title: "VI Field Guide: cocaine flamingos"
+            accessed: 2026-12-18
+          - url: https://www.theclick.gg/gta-6-cocaine-flamingo-locations/
+            title: "The Click: GTA 6 cocaine flamingo locations"
+            accessed: 2026-12-18
+      - id: flamingo-018
+        area: watson-bay
+        section: "Mariana County"
+        location: "Flamingo 018: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: 'Flamingo 018, Mariana County: PowerPyx (tier A, number 18): "North of Jim''s Mini Mart store, in front of a house with flags on the balcony." VI Field Guide (tier B), entry "House with balcony flags" (listed under Watson Bay): "North of Jim''s Mini Mart, in front of the house with flags hanging from its balcony." Match: sure (north of Jim''s Mini Mart; in front of a house with flags on / hanging from the balcony). The Click (tier X, a PowerPyx-chain copy, allowed as the second guide by ruling 2): "the flag-covered house north of Jim''s Mini Mart" It agrees with PowerPyx and the VI Field Guide (the flag-covered house north of Jim''s Mini Mart). No conflict between the guides on the place. Basis two-sources: county and PowerPyx''s description, with its district label and the places it names, rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-18); no district, street, business or landmark beyond them is agreed, so the line takes those and nothing more. Area: watson-bay. Watson Bay is an area of its own. Precedent: cards-delights-18 (Kingston Rd, north Watson Bay, watson-bay), cards-pounders-01 (Kingston Rd, north Watson Bay, watson-bay), cards-wrestling-10 (Watson Bay''s northern waterfront, watson-bay). Gate: gone-fishing. Mariana County default (the set''s gate, as the card sets'' and WAiNK''s Mariana rows). Jim''s Mini Mart has no POI row; no gate. No source describes a break-in or a fight. (2026-12-18)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/
+            title: "PowerPyx: all cocaine flamingo locations"
+            accessed: 2026-12-18
+          - url: https://vifieldguide.com/collectibles/cocaine-flamingos/
+            title: "VI Field Guide: cocaine flamingos"
+            accessed: 2026-12-18
+          - url: https://www.theclick.gg/gta-6-cocaine-flamingo-locations/
+            title: "The Click: GTA 6 cocaine flamingo locations"
+            accessed: 2026-12-18
+      - id: flamingo-019
+        area: watson-bay
+        section: "Mariana County"
+        location: "Flamingo 019: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: 'Flamingo 019, Mariana County: PowerPyx (tier A, number 19): "On the north side of Watson Bay, on the eastern corner of a shabby looking house." VI Field Guide (tier B), entry "North end, back garden" (listed under Watson Bay): "At the north end of Watson Bay, behind the house next door to the one that holds the Chip card (Delights Dancers)." Match: unsure (north side / end of Watson Bay; the only remaining Watson Bay entry by elimination; PowerPyx''s eastern corner of a shabby house against VIFG''s back garden of the house next to the Chip card house). The Click (tier X, a PowerPyx-chain copy, allowed as the second guide by ruling 2): "the eastern corner of a rundown house in northern Watson Bay" It agrees with PowerPyx (the eastern corner of a rundown house in northern Watson Bay); it is a PowerPyx-chain copy and does not settle the VIFG match. Conflict: description: PowerPyx the eastern corner of a shabby house against VIFG the back garden of the house next door to the Chip card house (the match is by elimination). Basis best-guess (lead, 2026-12-18, under owner ruling 2): the VI Field Guide entry is matched by elimination and the north end of Watson Bay only (unsure), and the two descriptions differ (eastern corner of a shabby house against the back garden of the house next door to the Chip card house), so PowerPyx''s description rests on PowerPyx alone; the district (Watson Bay, north) is agreed by VIFG and The Click. Area: watson-bay. Watson Bay is an area of its own. Precedent: cards-delights-18 (Kingston Rd, north Watson Bay, watson-bay), cards-pounders-01 (Kingston Rd, north Watson Bay, watson-bay), cards-wrestling-10 (Watson Bay''s northern waterfront, watson-bay). Gate: gone-fishing. Mariana County default (the set''s gate, as the card sets'' and WAiNK''s Mariana rows). VIFG names the Chip card (Delights Dancers): the card row cards-delights-18 (Kingston Rd, north Watson Bay) is gone-fishing, the same gate; the set name Delights Dancers and the POI Delights Cabaret (moses, later) are not named in a line. The word Delights is inside that POI''s name. No source describes a break-in or a fight. (2026-12-18)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/
+            title: "PowerPyx: all cocaine flamingo locations"
+            accessed: 2026-12-18
+          - url: https://vifieldguide.com/collectibles/cocaine-flamingos/
+            title: "VI Field Guide: cocaine flamingos"
+            accessed: 2026-12-18
+          - url: https://www.theclick.gg/gta-6-cocaine-flamingo-locations/
+            title: "The Click: GTA 6 cocaine flamingo locations"
+            accessed: 2026-12-18
+      - id: flamingo-020
+        area: watson-bay
+        section: "Mariana County"
+        location: "Flamingo 020: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: 'Flamingo 020, Mariana County: PowerPyx (tier A, number 20): "On the north side of Watson Bay, on the deck of a small white house on the north side of the road." VI Field Guide (tier B), entry "Small white house deck" (listed under Watson Bay): "On the north side of Watson Bay, on the deck of a small white house on the north side of the road." Match: sure (north side of Watson Bay; the deck of a small white house on the north side of the road). The Click (tier X, a PowerPyx-chain copy, allowed as the second guide by ruling 2): "the roadside deck of a little white house farther north" It agrees with PowerPyx and the VI Field Guide (the roadside deck of a little white house farther north). No conflict between the guides on the place. Basis two-sources: county and PowerPyx''s description, with its district label and the places it names, rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-18); no district, street, business or landmark beyond them is agreed, so the line takes those and nothing more. Area: watson-bay. Watson Bay is an area of its own. Precedent: cards-delights-18 (Kingston Rd, north Watson Bay, watson-bay), cards-pounders-01 (Kingston Rd, north Watson Bay, watson-bay), cards-wrestling-10 (Watson Bay''s northern waterfront, watson-bay). Gate: gone-fishing. Mariana County default (the set''s gate, as the card sets'' and WAiNK''s Mariana rows). No POI or mission named. No source describes a break-in or a fight. (2026-12-18)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/
+            title: "PowerPyx: all cocaine flamingo locations"
+            accessed: 2026-12-18
+          - url: https://vifieldguide.com/collectibles/cocaine-flamingos/
+            title: "VI Field Guide: cocaine flamingos"
+            accessed: 2026-12-18
+          - url: https://www.theclick.gg/gta-6-cocaine-flamingo-locations/
+            title: "The Click: GTA 6 cocaine flamingo locations"
+            accessed: 2026-12-18
+      - id: flamingo-021
+        area: grassrivers
+        section: "Mariana County"
+        location: "Flamingo 021: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: 'Flamingo 021, Mariana County: PowerPyx (tier A, number 21): "Northwest of Animal Crackers – Big Pine race location, in the cave between the two small ponds." VI Field Guide (tier B), entry "Cave between the ponds" (listed under Grassrivers): "Northwest of the Animal Crackers race start at Big Pine, in a cave between two ponds." Match: sure (northwest of the Animal Crackers race at Big Pine; a cave between two ponds). The Click (tier X, a PowerPyx-chain copy, allowed as the second guide by ruling 2): "one is in the cave between ponds northwest of the Animal Crackers Big Pine race" It agrees with PowerPyx and the VI Field Guide (the cave between ponds northwest of the Animal Crackers Big Pine race). No conflict between the guides on the place. Basis two-sources: county and PowerPyx''s description, with its district label and the places it names, rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-18); no district, street, business or landmark beyond them is agreed, so the line takes those and nothing more. Area: grassrivers. Grassrivers is an area of its own. Precedent: cards-pounders-19 (Cottonmouth Lake, grassrivers), cards-jack-of-hearts-10 (Gullet Marsh, grassrivers), cards-antm-20 and cards-nine1nine-24 (Big Pine, grassrivers), waink-vibrant-pond (Cottonmouth Lake, grassrivers). Gate: gone-fishing. Mariana County default (the set''s gate, as the card sets'' and WAiNK''s Mariana rows). Animal Crackers (the Big Pine race) has no race or POI row in the curated data, so there is no gate; the flamingo is northwest of the race start, not at it. The word Animal is inside the later set name Animals discovered (moses) and the WAiNK Unidentified Animal Pen (gone-fishing); Race is inside later items (Join a Street Race); not whole-title matches. No source describes a break-in or a fight. (2026-12-18)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/
+            title: "PowerPyx: all cocaine flamingo locations"
+            accessed: 2026-12-18
+          - url: https://vifieldguide.com/collectibles/cocaine-flamingos/
+            title: "VI Field Guide: cocaine flamingos"
+            accessed: 2026-12-18
+          - url: https://www.theclick.gg/gta-6-cocaine-flamingo-locations/
+            title: "The Click: GTA 6 cocaine flamingo locations"
+            accessed: 2026-12-18
+      - id: flamingo-022
+        area: capri
+        section: "Mariana County"
+        location: "Flamingo 022: placeholder."
+        visible_after_mission: gear-up
+        evidence:
+          basis: two-sources
+          note: 'Flamingo 022, Mariana County: PowerPyx (tier A, number 22): "North of Capri Classic mod shop, in the front yard of the house that is also the Halloween House WAiNK scan." VI Field Guide (tier B), entry "Halloween house" (listed under Capri): "North of the Capri Classic mod shop, in the front garden of the house done up for Halloween, in the streets south of Tortoise Lake. The house is a WAiNK curiosity too." Match: sure (north of the Capri Classic mod shop; the front yard / garden of the house that is also the Halloween House (WAiNK curiosity)). The Click (tier X, a PowerPyx-chain copy, allowed as the second guide by ruling 2): "Search the Halloween House garden north of Capri Classic" It agrees with PowerPyx and the VI Field Guide (the Halloween House garden north of Capri Classic). mapmaster (unranked): "Found outside the Halloween House on Fortuna Street." It agrees on the Halloween House. Fortuna Street is mapmaster only (VIFG says the streets south of Tortoise Lake), so it stays out; gta.wiki''s lead list (not cited) also puts a flamingo in the Halloween House''s front yard and adds nothing agreed. Conflict: street: mapmaster Fortuna Street against VIFG the streets south of Tortoise Lake (each one guide; both stay out). Basis two-sources: county and PowerPyx''s description, with its district label and the places it names, rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-18); no district, street, business or landmark beyond them is agreed, so the line takes those and nothing more. Area: capri. Capri is an area of its own. Precedent: waink-halloween-house and reading-08 (the Halloween House, capri), cards-narcos-09 (Hair by Clair, capri), cards-wrath-07 (the Jackals'' field, capri). Gate: gear-up. At-POI rule: the flamingo is in the yard of the Halloween House, which is both a POI (halloween-house, gear-up) and a WAiNK curiosity (waink-halloween-house, gear-up), a later gate than the Mariana County default (gone-fishing), so the row takes the POI''s gate, Gear Up, and the line may name the Halloween House. Capri Classic (POI capri-classic, gear-up) is the same gate; the flamingo is north of the shop, not at it. Tortoise Lake and Fortuna Street are in no curated name. No source describes a break-in or a fight. (2026-12-18)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/
+            title: "PowerPyx: all cocaine flamingo locations"
+            accessed: 2026-12-18
+          - url: https://vifieldguide.com/collectibles/cocaine-flamingos/
+            title: "VI Field Guide: cocaine flamingos"
+            accessed: 2026-12-18
+          - url: https://www.theclick.gg/gta-6-cocaine-flamingo-locations/
+            title: "The Click: GTA 6 cocaine flamingo locations"
+            accessed: 2026-12-18
+          - url: https://mapmaster.io/games/grand-theft-auto-6/guides/Cocaine%20Flamingo
+            title: "MapMaster: GTA 6 cocaine flamingos"
+            accessed: 2026-12-18
+      - id: flamingo-023
+        area: capri
+        section: "Mariana County"
+        location: "Flamingo 023: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: 'Flamingo 023, Mariana County: PowerPyx (tier A, number 23): "Southwest of Hair by Clair beauty salon, on the front lawn of the hotel building near a couple other plastic flamingos." VI Field Guide (tier B), entry "Southwest Capri hotel" (listed under Capri): "Southwest of the Hair by Clair salon, on the front lawn of a hotel, next to a few plastic flamingos." Match: sure (southwest of Hair by Clair; the front lawn of a hotel (building); a few / couple of other plastic flamingos). The Click (tier X, a PowerPyx-chain copy, allowed as the second guide by ruling 2): "the hotel grounds southwest of Hair by Clair" It agrees with PowerPyx and the VI Field Guide (the hotel grounds southwest of Hair by Clair). No conflict between the guides on the place. Basis two-sources: county and PowerPyx''s description, with its district label and the places it names, rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-18); no district, street, business or landmark beyond them is agreed, so the line takes those and nothing more. Area: capri. Capri is an area of its own. Precedent: waink-halloween-house and reading-08 (the Halloween House, capri), cards-narcos-09 (Hair by Clair, capri), cards-wrath-07 (the Jackals'' field, capri). Gate: gone-fishing. Mariana County default (the set''s gate, as the card sets'' and WAiNK''s Mariana rows). Hair by Clair has no POI row (cards-narcos-09 places it in Capri at gone-fishing); no gate. mapmaster''s pin "at the entrance to La Costa Beach & Pool Resort" is a Capri hotel but gives no direction from Hair by Clair, so it is matched to nothing. The word Hotel is inside later names (Ocean View Hotel, the No Flusher hotel tags). No source describes a break-in or a fight. (2026-12-18)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/
+            title: "PowerPyx: all cocaine flamingo locations"
+            accessed: 2026-12-18
+          - url: https://vifieldguide.com/collectibles/cocaine-flamingos/
+            title: "VI Field Guide: cocaine flamingos"
+            accessed: 2026-12-18
+          - url: https://www.theclick.gg/gta-6-cocaine-flamingo-locations/
+            title: "The Click: GTA 6 cocaine flamingo locations"
+            accessed: 2026-12-18
+      - id: flamingo-024
+        area: capri
+        section: "Mariana County"
+        location: "Flamingo 024: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: 'Flamingo 024, Mariana County: PowerPyx (tier A, number 24): "West of Volcano Coffee Co. – Capri coffee shop, in the front yard of a house with a bunch of other plastic flamingos." VI Field Guide (tier B), entry "West of Volcano Coffee Co." (listed under Capri): "In the front garden of the house just west of Volcano Coffee Co., among the lawn ornaments." Match: sure (west of Volcano Coffee Co.; the front yard / garden of a house with other lawn flamingos / ornaments). The Click (tier X, a PowerPyx-chain copy, allowed as the second guide by ruling 2): "the garden west of Volcano Coffee" It agrees with PowerPyx and the VI Field Guide (the garden west of Volcano Coffee). No conflict between the guides on the place. Basis two-sources: county and PowerPyx''s description, with its district label and the places it names, rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-18); no district, street, business or landmark beyond them is agreed, so the line takes those and nothing more. Area: capri. Capri is an area of its own. Precedent: waink-halloween-house and reading-08 (the Halloween House, capri), cards-narcos-09 (Hair by Clair, capri), cards-wrath-07 (the Jackals'' field, capri). Gate: gone-fishing. Mariana County default (the set''s gate, as the card sets'' and WAiNK''s Mariana rows). Volcano Coffee Co. has no POI row; no gate. The word Coffee is inside the later main mission title Coffee Break (the 31st main mission); the whole title is not named. No source describes a break-in or a fight. (2026-12-18)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/
+            title: "PowerPyx: all cocaine flamingo locations"
+            accessed: 2026-12-18
+          - url: https://vifieldguide.com/collectibles/cocaine-flamingos/
+            title: "VI Field Guide: cocaine flamingos"
+            accessed: 2026-12-18
+          - url: https://www.theclick.gg/gta-6-cocaine-flamingo-locations/
+            title: "The Click: GTA 6 cocaine flamingo locations"
+            accessed: 2026-12-18
+      - id: flamingo-025
+        area: capri
+        section: "Mariana County"
+        location: "Flamingo 025: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: 'Flamingo 025, Mariana County: PowerPyx (tier A, number 25): "West of LTD Gas – Capri, in front of a row of closed shops." VI Field Guide (tier B), entry "Shuttered shops" (listed under Capri): "West of the LTD gas station, in front of a row of shuttered shops." Match: sure (west of the LTD gas station; in front of a row of closed (shuttered) shops). The Click (tier X, a PowerPyx-chain copy, allowed as the second guide by ruling 2): "three more west of LTD, at the shuttered shops" It agrees with PowerPyx and the VI Field Guide (west of LTD, at the shuttered shops). No conflict between the guides on the place. Basis two-sources: county and PowerPyx''s description, with its district label and the places it names, rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-18); no district, street, business or landmark beyond them is agreed, so the line takes those and nothing more. Area: capri. Capri is an area of its own. Precedent: waink-halloween-house and reading-08 (the Halloween House, capri), cards-narcos-09 (Hair by Clair, capri), cards-wrath-07 (the Jackals'' field, capri). Gate: gone-fishing. Mariana County default (the set''s gate, as the card sets'' and WAiNK''s Mariana rows). LTD Gas - Capri has no POI row; no gate. Flamingos 025 to 027 share the LTD anchor; the three are told apart by their own details. No source describes a break-in or a fight. (2026-12-18)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/
+            title: "PowerPyx: all cocaine flamingo locations"
+            accessed: 2026-12-18
+          - url: https://vifieldguide.com/collectibles/cocaine-flamingos/
+            title: "VI Field Guide: cocaine flamingos"
+            accessed: 2026-12-18
+          - url: https://www.theclick.gg/gta-6-cocaine-flamingo-locations/
+            title: "The Click: GTA 6 cocaine flamingo locations"
+            accessed: 2026-12-18
+      - id: flamingo-026
+        area: capri
+        section: "Mariana County"
+        location: "Flamingo 026: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: 'Flamingo 026, Mariana County: PowerPyx (tier A, number 26): "West of LTD Gas – Capri, under the northeast corner of the bridge." VI Field Guide (tier B), entry "Under the bridge" (listed under Capri): "West of the LTD gas station, tucked under the northeast corner of the bridge." Match: sure (west of the LTD gas station; under the northeast corner of the bridge). The Click (tier X, a PowerPyx-chain copy, allowed as the second guide by ruling 2): "beneath the northeast end of the bridge" It agrees with PowerPyx and the VI Field Guide (beneath the northeast end of the bridge). mapmaster (unranked): "Found under the northern bridge in Capri." Matched on under a bridge in Capri. It agrees; "northern" against PowerPyx''s northeast corner adds nothing agreed. No conflict between the guides on the place. Basis two-sources: county and PowerPyx''s description, with its district label and the places it names, rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-18); no district, street, business or landmark beyond them is agreed, so the line takes those and nothing more. Area: capri. Capri is an area of its own. Precedent: waink-halloween-house and reading-08 (the Halloween House, capri), cards-narcos-09 (Hair by Clair, capri), cards-wrath-07 (the Jackals'' field, capri). Gate: gone-fishing. Mariana County default (the set''s gate, as the card sets'' and WAiNK''s Mariana rows). LTD Gas - Capri has no POI row; no gate. No source describes a break-in or a fight. (2026-12-18)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/
+            title: "PowerPyx: all cocaine flamingo locations"
+            accessed: 2026-12-18
+          - url: https://vifieldguide.com/collectibles/cocaine-flamingos/
+            title: "VI Field Guide: cocaine flamingos"
+            accessed: 2026-12-18
+          - url: https://www.theclick.gg/gta-6-cocaine-flamingo-locations/
+            title: "The Click: GTA 6 cocaine flamingo locations"
+            accessed: 2026-12-18
+          - url: https://mapmaster.io/games/grand-theft-auto-6/guides/Cocaine%20Flamingo
+            title: "MapMaster: GTA 6 cocaine flamingos"
+            accessed: 2026-12-18
+      - id: flamingo-027
+        area: capri
+        section: "Mariana County"
+        location: "Flamingo 027: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: 'Flamingo 027, Mariana County: PowerPyx (tier A, number 27): "West of LTD Gas – Capri, on the west side of the house covered in colourful paint." VI Field Guide (tier B), entry "Painted house" (listed under Capri): "West of the LTD gas station, on the west side of a brightly painted house." Match: sure (west of the LTD gas station; the west side of a brightly painted house). The Click (tier X, a PowerPyx-chain copy, allowed as the second guide by ruling 2): "beside the painted house" It agrees with PowerPyx and the VI Field Guide (beside the painted house). mapmaster (unranked): "Discovered behind the grill outside the house, painted in rainbow colors." Matched likely on the painted house. It agrees on a brightly painted house; the grill is mapmaster only and stays out. No conflict between the guides on the place. Basis two-sources: county and PowerPyx''s description, with its district label and the places it names, rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-18); no district, street, business or landmark beyond them is agreed, so the line takes those and nothing more. Area: capri. Capri is an area of its own. Precedent: waink-halloween-house and reading-08 (the Halloween House, capri), cards-narcos-09 (Hair by Clair, capri), cards-wrath-07 (the Jackals'' field, capri). Gate: gone-fishing. Mariana County default (the set''s gate, as the card sets'' and WAiNK''s Mariana rows). LTD Gas - Capri has no POI row; no gate. No source describes a break-in or a fight. (2026-12-18)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/
+            title: "PowerPyx: all cocaine flamingo locations"
+            accessed: 2026-12-18
+          - url: https://vifieldguide.com/collectibles/cocaine-flamingos/
+            title: "VI Field Guide: cocaine flamingos"
+            accessed: 2026-12-18
+          - url: https://www.theclick.gg/gta-6-cocaine-flamingo-locations/
+            title: "The Click: GTA 6 cocaine flamingo locations"
+            accessed: 2026-12-18
+          - url: https://mapmaster.io/games/grand-theft-auto-6/guides/Cocaine%20Flamingo
+            title: "MapMaster: GTA 6 cocaine flamingos"
+            accessed: 2026-12-18
+      - id: flamingo-028
+        area: leonida-keys
+        section: "Mariana County"
+        location: "Flamingo 028: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: 'Flamingo 028, Mariana County: PowerPyx (tier A, number 28): "On the dock on the south-east end of Belpoint island." VI Field Guide (tier B), entry "Belpoint docks" (listed under Belpoint): "On the docks at the southeast end of Belpoint." Match: sure (south-east end of Belpoint; the docks / dock). The Click (tier X, a PowerPyx-chain copy, allowed as the second guide by ruling 2): "Begin on the southeast dock." It agrees with PowerPyx and the VI Field Guide (the southeast dock). No conflict between the guides on the place. Basis two-sources: county and PowerPyx''s description, with its district label and the places it names, rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-18); no district, street, business or landmark beyond them is agreed, so the line takes those and nothing more. Area: leonida-keys. Belpoint has no area of its own; the existing rows put the island in leonida-keys. Precedent: waink-belpoint-lighthouse (Belpoint Lighthouse, leonida-keys), underwater-29 (the Capri Sound carcass off Belpoint''s south end, leonida-keys). kenton-31 to kenton-35 (Belpoint Strait, mariana-county) are dive sites in the water, not the island, so they are not followed. Gate: gone-fishing. Mariana County default (the set''s gate, as the card sets'' and WAiNK''s Mariana rows). No POI or mission named. Belpoint''s WAiNK lighthouse is gone-fishing (the same gate). mapmaster has several dock pins (next to the corpse on the dock, in front of the dock, by the stairs of the dock) but none names an end of the island, so none is matched here. No source describes a break-in or a fight. (2026-12-18)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/
+            title: "PowerPyx: all cocaine flamingo locations"
+            accessed: 2026-12-18
+          - url: https://vifieldguide.com/collectibles/cocaine-flamingos/
+            title: "VI Field Guide: cocaine flamingos"
+            accessed: 2026-12-18
+          - url: https://www.theclick.gg/gta-6-cocaine-flamingo-locations/
+            title: "The Click: GTA 6 cocaine flamingo locations"
+            accessed: 2026-12-18
+      - id: flamingo-029
+        area: leonida-keys
+        section: "Mariana County"
+        location: "Flamingo 029: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: 'Flamingo 029, Mariana County: PowerPyx (tier A, number 29): "At the houses on the southeast end of Belpoint island where flamingos are being burned, it stands in front of the big white house on the southeast." VI Field Guide (tier B), entry "Burning yard, big house" (listed under Belpoint): "Southeast Belpoint has a group of houses where flamingos are being burned. This one is in front of the big white house." Match: sure (the houses at the southeast end where flamingos are burned; in front of the big white house). The Click (tier X, a PowerPyx-chain copy, allowed as the second guide by ruling 2): "Check outside the large white house and against the smaller one nearby" It agrees with PowerPyx and the VI Field Guide (outside the large white house). No conflict between the guides on the place. Basis two-sources: county and PowerPyx''s description, with its district label and the places it names, rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-18); no district, street, business or landmark beyond them is agreed, so the line takes those and nothing more. Area: leonida-keys. Belpoint has no area of its own; the existing rows put the island in leonida-keys. Precedent: waink-belpoint-lighthouse (Belpoint Lighthouse, leonida-keys), underwater-29 (the Capri Sound carcass off Belpoint''s south end, leonida-keys). kenton-31 to kenton-35 (Belpoint Strait, mariana-county) are dive sites in the water, not the island, so they are not followed. Gate: gone-fishing. Mariana County default (the set''s gate, as the card sets'' and WAiNK''s Mariana rows). No POI or mission named. mapmaster''s "in front of the house''s porch" and "in the corner of the house" pins name no district and the same words recur for Key Lento pins, so they are matched to nothing. No source describes a break-in or a fight. (2026-12-18)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/
+            title: "PowerPyx: all cocaine flamingo locations"
+            accessed: 2026-12-18
+          - url: https://vifieldguide.com/collectibles/cocaine-flamingos/
+            title: "VI Field Guide: cocaine flamingos"
+            accessed: 2026-12-18
+          - url: https://www.theclick.gg/gta-6-cocaine-flamingo-locations/
+            title: "The Click: GTA 6 cocaine flamingo locations"
+            accessed: 2026-12-18
+      - id: flamingo-030
+        area: leonida-keys
+        section: "Mariana County"
+        location: "Flamingo 030: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: 'Flamingo 030, Mariana County: PowerPyx (tier A, number 30): "At the houses on the southeast end of Belpoint island where flamingos are being burned, it stands at the corner of the small white house on the southwest." VI Field Guide (tier B), entry "Burning yard, small house" (listed under Belpoint): "Same group of houses, at the corner of the small white house." Match: sure (the same group of houses at the southeast end; the corner of the small white house). The Click (tier X, a PowerPyx-chain copy, allowed as the second guide by ruling 2): "Check outside the large white house and against the smaller one nearby" It agrees with PowerPyx and the VI Field Guide (against the smaller white house). No conflict between the guides on the place. Basis two-sources: county and PowerPyx''s description, with its district label and the places it names, rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-18); no district, street, business or landmark beyond them is agreed, so the line takes those and nothing more. Area: leonida-keys. Belpoint has no area of its own; the existing rows put the island in leonida-keys. Precedent: waink-belpoint-lighthouse (Belpoint Lighthouse, leonida-keys), underwater-29 (the Capri Sound carcass off Belpoint''s south end, leonida-keys). kenton-31 to kenton-35 (Belpoint Strait, mariana-county) are dive sites in the water, not the island, so they are not followed. Gate: gone-fishing. Mariana County default (the set''s gate, as the card sets'' and WAiNK''s Mariana rows). No POI or mission named. mapmaster''s "in the corner of the house" pin names no district and the words recur for Key Lento, so it is matched to nothing. No source describes a break-in or a fight. (2026-12-18)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/
+            title: "PowerPyx: all cocaine flamingo locations"
+            accessed: 2026-12-18
+          - url: https://vifieldguide.com/collectibles/cocaine-flamingos/
+            title: "VI Field Guide: cocaine flamingos"
+            accessed: 2026-12-18
+          - url: https://www.theclick.gg/gta-6-cocaine-flamingo-locations/
+            title: "The Click: GTA 6 cocaine flamingo locations"
+            accessed: 2026-12-18
+      - id: flamingo-031
+        area: leonida-keys
+        section: "Mariana County"
+        location: "Flamingo 031: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: 'Flamingo 031, Mariana County: PowerPyx (tier A, number 31): "At the houses on the southeast end of Belpoint island where flamingos are being burned, it is at the top of the lighthouse that is also the Belpoint Lighthouse WAiNK scan." VI Field Guide (tier B), entry "Lighthouse top" (listed under Belpoint): "Right at the top of the lighthouse by the burning-flamingo houses. The lighthouse is a WAiNK landmark too." Match: sure (the top of the lighthouse by the burning-flamingo houses; the lighthouse is also the WAiNK scan). The Click (tier X, a PowerPyx-chain copy, allowed as the second guide by ruling 2): "climb the lighthouse" It agrees with PowerPyx and the VI Field Guide (climb the lighthouse). mapmaster (unranked): "Found on top of the Belpoint Lighthouse." Matched on the lighthouse. It agrees. No conflict between the guides on the place. Basis two-sources: county and PowerPyx''s description, with its district label and the places it names, rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-18); no district, street, business or landmark beyond them is agreed, so the line takes those and nothing more. Area: leonida-keys. Belpoint has no area of its own; the existing rows put the island in leonida-keys. Precedent: waink-belpoint-lighthouse (Belpoint Lighthouse, leonida-keys), underwater-29 (the Capri Sound carcass off Belpoint''s south end, leonida-keys). kenton-31 to kenton-35 (Belpoint Strait, mariana-county) are dive sites in the water, not the island, so they are not followed. Gate: gone-fishing. Mariana County default (the set''s gate, as the card sets'' and WAiNK''s Mariana rows). At-POI rule: the flamingo is at the Belpoint Lighthouse WAiNK scan (waink-belpoint-lighthouse, gone-fishing), the same gate as this row''s default, so the row keeps gone-fishing and the line may name the lighthouse. The word Lighthouse is inside the later POI St. Lucia Lighthouse (welcome-to-vice-city); a line naming the Belpoint lighthouse is not that name. No source describes a break-in or a fight. (2026-12-18)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/
+            title: "PowerPyx: all cocaine flamingo locations"
+            accessed: 2026-12-18
+          - url: https://vifieldguide.com/collectibles/cocaine-flamingos/
+            title: "VI Field Guide: cocaine flamingos"
+            accessed: 2026-12-18
+          - url: https://www.theclick.gg/gta-6-cocaine-flamingo-locations/
+            title: "The Click: GTA 6 cocaine flamingo locations"
+            accessed: 2026-12-18
+          - url: https://mapmaster.io/games/grand-theft-auto-6/guides/Cocaine%20Flamingo
+            title: "MapMaster: GTA 6 cocaine flamingos"
+            accessed: 2026-12-18
+      - id: flamingo-032
+        area: leonida-keys
+        section: "Mariana County"
+        location: "Flamingo 032: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: 'Flamingo 032, Mariana County: PowerPyx (tier A, number 32): "On the bay northwest of the the houses on Belpoint island, beside the tipped over boat." VI Field Guide (tier B), entry "Boat on its side" (listed under Belpoint): "In the bay northwest of the burning-flamingo houses, next to a boat lying on its side." Match: sure (the bay northwest of the burning houses; a tipped-over / sideways boat). The Click (tier X, a PowerPyx-chain copy, allowed as the second guide by ruling 2): "then look by the overturned boat in the bay" It agrees with PowerPyx and the VI Field Guide (by the overturned boat in the bay). No conflict between the guides on the place. Basis two-sources: county and PowerPyx''s description, with its district label and the places it names, rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-18); no district, street, business or landmark beyond them is agreed, so the line takes those and nothing more. Area: leonida-keys. Belpoint has no area of its own; the existing rows put the island in leonida-keys. Precedent: waink-belpoint-lighthouse (Belpoint Lighthouse, leonida-keys), underwater-29 (the Capri Sound carcass off Belpoint''s south end, leonida-keys). kenton-31 to kenton-35 (Belpoint Strait, mariana-county) are dive sites in the water, not the island, so they are not followed. Gate: gone-fishing. Mariana County default (the set''s gate, as the card sets'' and WAiNK''s Mariana rows). No POI or mission named. mapmaster''s "wrecked yacht on Southern Belpoint Island" pin puts a boat in the south; PowerPyx and VIFG say northwest, so it is matched to nothing. No source describes a break-in or a fight. (2026-12-18)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/
+            title: "PowerPyx: all cocaine flamingo locations"
+            accessed: 2026-12-18
+          - url: https://vifieldguide.com/collectibles/cocaine-flamingos/
+            title: "VI Field Guide: cocaine flamingos"
+            accessed: 2026-12-18
+          - url: https://www.theclick.gg/gta-6-cocaine-flamingo-locations/
+            title: "The Click: GTA 6 cocaine flamingo locations"
+            accessed: 2026-12-18
+      - id: flamingo-033
+        area: leonida-keys
+        section: "Mariana County"
+        location: "Flamingo 033: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: 'Flamingo 033, Mariana County: PowerPyx (tier A, number 33): "On the west beach of Belpoint island where the containers and burning flamingos are located, beside the burning pile." VI Field Guide (tier B), entry "Beach container, by the fire" (listed under Belpoint): "Same beach, on the ground beside the fire, next to the body and the tipped-over camping chair." Match: sure (the west beach with the containers and the burning flamingos; beside the fire (burning pile)). The Click (tier X, a PowerPyx-chain copy, allowed as the second guide by ruling 2): "At the western beach, find one by the fire" It agrees with PowerPyx and the VI Field Guide (at the western beach, by the fire). mapmaster (unranked): "Found next to the corpse on the beach, several steps away from the fire." Matched likely on a body on the beach by the fire. It agrees with VIFG that a body lies next to the flamingo; it says several steps from the fire where PowerPyx and VIFG say beside it. Conflict: distance from the fire: PowerPyx and VIFG beside the fire / burning pile, mapmaster several steps away from it. Basis best-guess: VIFG ("next to the body and the tipped-over camping chair") and mapmaster ("next to the corpse on the beach") agree that a body lies next to the flamingo, a detail PowerPyx does not give (owner ruling 2, 2026-12-18); the camping chair is VIFG only. The two differ on how far the fire is, so the line keeps PowerPyx''s and VIFG''s beside the fire. Area: leonida-keys. Belpoint has no area of its own; the existing rows put the island in leonida-keys. Precedent: waink-belpoint-lighthouse (Belpoint Lighthouse, leonida-keys), underwater-29 (the Capri Sound carcass off Belpoint''s south end, leonida-keys). kenton-31 to kenton-35 (Belpoint Strait, mariana-county) are dive sites in the water, not the island, so they are not followed. Gate: gone-fishing. Mariana County default (the set''s gate, as the card sets'' and WAiNK''s Mariana rows). No POI or mission named. The word Body is inside the later item Body Copy; Beach inside Ocean Beach and Beach Please; Container inside later item titles; not whole-title matches. A body lies beside it; no source describes a break-in or a fight. (2026-12-18)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/
+            title: "PowerPyx: all cocaine flamingo locations"
+            accessed: 2026-12-18
+          - url: https://vifieldguide.com/collectibles/cocaine-flamingos/
+            title: "VI Field Guide: cocaine flamingos"
+            accessed: 2026-12-18
+          - url: https://www.theclick.gg/gta-6-cocaine-flamingo-locations/
+            title: "The Click: GTA 6 cocaine flamingo locations"
+            accessed: 2026-12-18
+          - url: https://mapmaster.io/games/grand-theft-auto-6/guides/Cocaine%20Flamingo
+            title: "MapMaster: GTA 6 cocaine flamingos"
+            accessed: 2026-12-18
+      - id: flamingo-034
+        area: leonida-keys
+        section: "Mariana County"
+        location: "Flamingo 034: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: 'Flamingo 034, Mariana County: PowerPyx (tier A, number 34): "On the west beach of Belpoint island where the containers and burning flamingos are located, inside the open container." VI Field Guide (tier B), entry "Beach container, inside" (listed under Belpoint): "On the beach there''s a container full of burning flamingos. One is inside the container." Match: sure (the west beach with the containers and burning flamingos; inside the open container). The Click (tier X, a PowerPyx-chain copy, allowed as the second guide by ruling 2): "one inside the shipping container" It agrees with PowerPyx and the VI Field Guide (inside the shipping container). No conflict between the guides on the place. Basis two-sources: county and PowerPyx''s description, with its district label and the places it names, rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-18); no district, street, business or landmark beyond them is agreed, so the line takes those and nothing more. Area: leonida-keys. Belpoint has no area of its own; the existing rows put the island in leonida-keys. Precedent: waink-belpoint-lighthouse (Belpoint Lighthouse, leonida-keys), underwater-29 (the Capri Sound carcass off Belpoint''s south end, leonida-keys). kenton-31 to kenton-35 (Belpoint Strait, mariana-county) are dive sites in the water, not the island, so they are not followed. Gate: gone-fishing. Mariana County default (the set''s gate, as the card sets'' and WAiNK''s Mariana rows). No POI or mission named. mapmaster''s "inside the container on the beach" pin agrees, nothing new (not cited). No source describes a break-in or a fight. (2026-12-18)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/
+            title: "PowerPyx: all cocaine flamingo locations"
+            accessed: 2026-12-18
+          - url: https://vifieldguide.com/collectibles/cocaine-flamingos/
+            title: "VI Field Guide: cocaine flamingos"
+            accessed: 2026-12-18
+          - url: https://www.theclick.gg/gta-6-cocaine-flamingo-locations/
+            title: "The Click: GTA 6 cocaine flamingo locations"
+            accessed: 2026-12-18
+      - id: flamingo-035
+        area: leonida-keys
+        section: "Mariana County"
+        location: "Flamingo 035: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: 'Flamingo 035, Mariana County: PowerPyx (tier A, number 35): "On the west beach of Belpoint island where the containers and burning flamingos are located, on top of the yellow container sitting partially in the water." VI Field Guide (tier B), entry "Beach container, in the water" (listed under Belpoint): "Same beach, standing on the yellow container out in the water." Match: sure (the west beach with the containers; on the yellow container sitting in the water). The Click (tier X, a PowerPyx-chain copy, allowed as the second guide by ruling 2): "one on the yellow container in the water" It agrees with PowerPyx and the VI Field Guide (on the yellow container in the water). No conflict between the guides on the place. Basis two-sources: county and PowerPyx''s description, with its district label and the places it names, rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-18); no district, street, business or landmark beyond them is agreed, so the line takes those and nothing more. Area: leonida-keys. Belpoint has no area of its own; the existing rows put the island in leonida-keys. Precedent: waink-belpoint-lighthouse (Belpoint Lighthouse, leonida-keys), underwater-29 (the Capri Sound carcass off Belpoint''s south end, leonida-keys). kenton-31 to kenton-35 (Belpoint Strait, mariana-county) are dive sites in the water, not the island, so they are not followed. Gate: gone-fishing. Mariana County default (the set''s gate, as the card sets'' and WAiNK''s Mariana rows). No POI or mission named. mapmaster''s "on top of the container in the water" pin agrees, nothing new (not cited). No source describes a break-in or a fight. (2026-12-18)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/
+            title: "PowerPyx: all cocaine flamingo locations"
+            accessed: 2026-12-18
+          - url: https://vifieldguide.com/collectibles/cocaine-flamingos/
+            title: "VI Field Guide: cocaine flamingos"
+            accessed: 2026-12-18
+          - url: https://www.theclick.gg/gta-6-cocaine-flamingo-locations/
+            title: "The Click: GTA 6 cocaine flamingo locations"
+            accessed: 2026-12-18
+      - id: flamingo-036
+        area: leonida-keys
+        section: "Mariana County"
+        location: "Flamingo 036: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: 'Flamingo 036, Mariana County: PowerPyx (tier A, number 36): "At the north end of Belpoint island, by the dock near the house in the water." VI Field Guide (tier B), entry "North dock (1 of 2)" (listed under Belpoint): "At the north end of the island, by the dock next to a house standing in the water. Two flamingos stand here; shoot both." Match: sure (north end of Belpoint; the dock by the house standing in the water; two flamingos (VIFG 1 of 2)). The Click (tier X, a PowerPyx-chain copy, allowed as the second guide by ruling 2): "Finish at the northern dock by the house standing in the water." It agrees with PowerPyx and the VI Field Guide (the northern dock by the house standing in the water); one clause covers both flamingos here. No conflict between the guides on the place. PowerPyx''s #36 and #37 read the same and VIFG lists two entries (1 of 2, 2 of 2) with no way to tell them apart; they are paired in order and are interchangeable, so the two rows carry the same facts and the line for each should say there are two here. Basis two-sources: county and PowerPyx''s description, with its district label and the places it names, rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-18); no district, street, business or landmark beyond them is agreed, so the line takes those and nothing more. Area: leonida-keys. Belpoint has no area of its own; the existing rows put the island in leonida-keys. Precedent: waink-belpoint-lighthouse (Belpoint Lighthouse, leonida-keys), underwater-29 (the Capri Sound carcass off Belpoint''s south end, leonida-keys). kenton-31 to kenton-35 (Belpoint Strait, mariana-county) are dive sites in the water, not the island, so they are not followed. Gate: gone-fishing. Mariana County default (the set''s gate, as the card sets'' and WAiNK''s Mariana rows). No POI or mission named. mapmaster''s "in front of the dock" and "by the stairs of the dock" pins name no end of the island, so they are matched to nothing. No source describes a break-in or a fight. (2026-12-18)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/
+            title: "PowerPyx: all cocaine flamingo locations"
+            accessed: 2026-12-18
+          - url: https://vifieldguide.com/collectibles/cocaine-flamingos/
+            title: "VI Field Guide: cocaine flamingos"
+            accessed: 2026-12-18
+          - url: https://www.theclick.gg/gta-6-cocaine-flamingo-locations/
+            title: "The Click: GTA 6 cocaine flamingo locations"
+            accessed: 2026-12-18
+      - id: flamingo-037
+        area: leonida-keys
+        section: "Mariana County"
+        location: "Flamingo 037: placeholder."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: two-sources
+          note: 'Flamingo 037, Mariana County: PowerPyx (tier A, number 37): "At the north end of Belpoint island, by the dock near the house in the water." VI Field Guide (tier B), entry "North dock (2 of 2)" (listed under Belpoint): "The second flamingo at the north dock, next to the house standing in the water." Match: sure (north end of Belpoint; the dock by the house standing in the water; two flamingos (VIFG 2 of 2)). The Click (tier X, a PowerPyx-chain copy, allowed as the second guide by ruling 2): "Finish at the northern dock by the house standing in the water." It agrees with PowerPyx and the VI Field Guide (the northern dock by the house standing in the water); one clause covers both flamingos here. No conflict between the guides on the place. PowerPyx''s #36 and #37 read the same and VIFG lists two entries (1 of 2, 2 of 2) with no way to tell them apart; they are paired in order and are interchangeable, so the two rows carry the same facts and the line for each should say there are two here. Basis two-sources: county and PowerPyx''s description, with its district label and the places it names, rest on PowerPyx and the VI Field Guide (owner ruling 2, 2026-12-18); no district, street, business or landmark beyond them is agreed, so the line takes those and nothing more. Area: leonida-keys. Belpoint has no area of its own; the existing rows put the island in leonida-keys. Precedent: waink-belpoint-lighthouse (Belpoint Lighthouse, leonida-keys), underwater-29 (the Capri Sound carcass off Belpoint''s south end, leonida-keys). kenton-31 to kenton-35 (Belpoint Strait, mariana-county) are dive sites in the water, not the island, so they are not followed. Gate: gone-fishing. Mariana County default (the set''s gate, as the card sets'' and WAiNK''s Mariana rows). No POI or mission named. mapmaster''s "in front of the dock" and "by the stairs of the dock" pins name no end of the island, so they are matched to nothing. No source describes a break-in or a fight. (2026-12-18)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/
+            title: "PowerPyx: all cocaine flamingo locations"
+            accessed: 2026-12-18
+          - url: https://vifieldguide.com/collectibles/cocaine-flamingos/
+            title: "VI Field Guide: cocaine flamingos"
+            accessed: 2026-12-18
+          - url: https://www.theclick.gg/gta-6-cocaine-flamingo-locations/
+            title: "The Click: GTA 6 cocaine flamingo locations"
+            accessed: 2026-12-18
   - id: meditation-spots
     name: Meditation spots
     group: exploration
