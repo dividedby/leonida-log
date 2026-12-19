@@ -216,7 +216,10 @@ describe("/more/collections", () => {
   });
 
   it("posts each stepper the stored count one off, clamped, with the set id", () => {
-    const view = collectionsView(real, "ambulance-chaser", new Map());
+    // The last mission, so enough hand-counted sets are visible as more sets
+    // list all their spots.
+    state.current = real.missions[real.missions.length - 1].slug;
+    const view = collectionsView(real, state.current, new Map());
     // Hand-counted sets only: a complete set's count is read-only (ADR 0023).
     const rows = view.groups.flatMap((g) => g.rows).filter((r) => !r.complete);
     // One at 0, one at the total, the rest in between.
