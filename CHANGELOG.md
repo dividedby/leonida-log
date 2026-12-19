@@ -93,6 +93,10 @@ All notable changes to this project are documented in this file. The format is b
 
 ### Changed
 
+- Round 11 close-out (owner rulings 2026-12-18), evidence and comments only, no rendered text or gate changes:
+  - Romance stakes: IGN's Starting From Zero page, re-read from the server copy, confirms the level-1 branch (Lucia raises the breakup and a timeout agrees), so the evidence note no longer calls it unchecked.
+  - Ring the Bell!: the evidence note records the VI Field Guide (Swamped) against GameWith (Recalibration) contest as closed. The shipped window already shows the job only while Swamped is current, the earliest cutoff the model can express. A first-hand report of doing the job after Swamped reopens it. IGN, VI Field Guide side contacts and the first-hand Reddit report join its sources.
+  - gates.yaml: a comment records Chapter 5 character switching as inferred from free roam (back after the Honest Abe cutscene, open until Protective Custody), since no source names switching, with the single earlier Reddit report kept as a lead.
 - Host install files now live in their own root-only folder, `/root/leonida-log-install/`, instead of loose in `/root/`. On box1, `/root/install-host.sh` belongs to another project, and copying ours there would replace it. `deploy/README.md` and the `install-host.sh` header give the new path. It also says agent sessions may run the root scripts when the owner allows it in that session. The installer itself is unchanged, since it already installs the files next to it.
 - The production image is multi-arch: `ghcr.io/dividedby/leonida-log:<sha>` now carries linux/amd64 and linux/arm64, so it runs on an x86_64 or an aarch64 host (owner rule 2026-12-17: every image the owner publishes is built for both). `deploy-vps.yml` builds and smoke-tests each platform on a native runner (no QEMU), pushes each by digest, then tags the SHA as one manifest list and fails unless it lists both platforms. Same tag scheme, still no `latest`, same deploy. The PR gate in `ci.yml` builds and smoke-tests both platforms too. README, deploy/README.md and ADR 0005 follow.
 
