@@ -6,6 +6,10 @@ All notable changes to this project are documented in this file. The format is b
 
 ## [Unreleased]
 
+## [0.7.0] - 2026-12-18
+
+Collectible spots, search aliases and research rounds 9 to 11. A collectible set can list its spots: each set with spots gets a page of tickable spots grouped by area or section, area sheets and search show them, and a complete set counts its ticks. Underwater discoveries, the Kenton sets, meditation spots, reading material, all 18 card sets, Ahol street art, WAiNK locations and basketball hoops are listed in full. Search finds aliases, places and main missions you have reached, and a search with no results is logged for the weekly report. The story position picker marks completed missions, gains a Completed button, mission descriptions and "Any order" groups. More > Settings asks what you own (Ultimate Edition, GTA+) and hides what you don't. Curated data takes research rounds 9, 10 and 11 and their owner rulings, with VI Field Guide moved to tier B (ADR 0008 amendment) and game data allowed as research input (ADR 0024). The host gains an alerting health timer, a multi-arch image and a scraper that works through its backlog.
+
 ### Added
 
 - Sunset manual saves confirmed (round 11, 2026-12-17): `sunset-manual-save` now warns that manual saving is blocked for a long stretch after the front-desk note (players report about 40 minutes to nearly two hours; autosaves still run), with first-hand r/GTA6 and save-garage sources and `evidence`. No source says when saving returns, so the text doesn't. The sunset.yaml and gates.yaml comments and the docs/design.md Sunset bullet no longer call it an unconfirmed single report.
