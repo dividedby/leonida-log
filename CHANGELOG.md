@@ -176,6 +176,7 @@ All notable changes to this project are documented in this file. The format is b
 
 ### Fixed
 
+- Plan status lines in docs/plans: v4 (and its three sub-plans), v6 and v7 now say they shipped (0.4.0, 0.5.0, 0.6.0), and v8 says all three of its PRs are merged (#132, #134, #135). Each still described steps as unbuilt.
 - Scraper backlog (owner-approved 2026-12-17). Most tracked pages were never fetched (IGN 1,626 of 2,141, GTABase 1,365 of 1,483, Game8 JP 590 of 630, PowerPyx 378 of 524, GameWith 355 of 462, VI Field Guide 42 of 292): the per-run cap deferred a page without storing it, and the next run's later `--since` recorded it as a baseline, so it was never fetched again.
   - Baselining is now first-run only and needs an explicit `--since`; a page the cap deferred is found again next run. A row that was never fetched is fetched on the next run even if its modified time hasn't moved, and never-fetched pages are ranked ahead of changed ones.
   - A 403, 429, 5xx, network error or empty extract is recorded on the page's row (`http_status`, 0 for no answer and -1 for an empty extract, plus `checked_at`; a new page gets a row), so failures can be counted. They count in the Errors column. A 404 or an empty extract waits for the modified time to move; the rest are tried again next run. No migration.
