@@ -6774,4 +6774,89 @@ export const SPOT_SUMMARY_LINES: Record<string, string[]> = {
     "Rock hole by the lighthouse (2 of 2): Another rocky hole a little further north of the first; listed under Little Hardin Island (VIFG).",
     "Look in two rocky hollows at the waterline south of the northern lighthouse; the second is just north of the first (The Click).",
   ],
+  "flamingo-109": [
+    "Northwest of Mount Kalaga – Cycling Trail race start point, jump off the south side of the bridge and swim into the cave, then the flamingo is in the northeast corner (PowerPyx).",
+    "Cave under the cycling trail bridge: Northwest of Mount Kalaga, where the Cycling Trail race starts. Drop off the south side of the bridge, swim into the cave and look in its northeast corner; listed under Mount Kalaga National Park (VIFG).",
+    "Find the bridge northwest of the cycling trail, approach the cave from the water on its south side and search the cave's northeast corner (The Click).",
+  ],
+  "flamingo-110": [
+    "Directly northeast of Ledford Motorcycle Workshop mod shop, in the front yard of the house (PowerPyx).",
+    "Front yard by Ledford: Just northeast of Ledford Motorcycle Workshop, in the front yard of a house; listed under Grayson (VIFG).",
+    "Look in the front garden northeast of Ledford Motorcycle Workshop (The Click).",
+  ],
+  "flamingo-111": [
+    "Northeast of 247 Gas – West Kalaga, on the north side of the river in the area full of junk, lying on a rock (PowerPyx).",
+    "Junk yard by the river: Northeast of the 247 gas station in West Kalaga, on the north bank of the river in the area full of junk, lying on a rock; listed under Moreau (VIFG).",
+    "Look on the rock in the scrapyard northeast of 247 West Kalaga (The Click).",
+  ],
+  "flamingo-112": [
+    "Northeast of 247 Gas – West Kalaga, on the north side of the river in the area full of junk, on the opposite side of the train cars northwest of the previous flamingo near the fire pit (PowerPyx).",
+    "Junk yard fire pit: In the same junk area: cross the train cars to the northwest and look by the fire pit; listed under Moreau (VIFG).",
+    "Near the fire pit across the railway cars (The Click).",
+  ],
+  "flamingo-113": [
+    "East of Buck Creek Country Store gas station, on the shore east of the ranger station with a bunch of other plastic flamingos (PowerPyx).",
+    "Shore by the ranger station: East of the Buck Creek Country Store gas station, on the shore east of the ranger station, with other plastic flamingos; listed under Moreau (VIFG).",
+    "Along the shore east of the ranger station near Buck Creek Country Store (The Click).",
+  ],
+  "flamingo-114": [
+    "Northeast of Buck Creek Country Store gas station, on the southern island in the Saint Attaway Islands area. On the west side near the sand on the map there is a cave with a bunch of plastic flamingos inside. The first flamingo is just inside the cave. You can use Focus + while not aiming to highlight to correct flamingos if you are having trouble spotting them in the cave (PowerPyx).",
+    "Island cave (1 of 2): Northeast of the Buck Creek Country Store, on the southern island: a cave on the west side, by the sand, is full of plastic flamingos. The first real one is just inside; listed under Saint Attaway Islands (VIFG).",
+    "On the southern island, enter the cave from the west coast. One is near the entrance and one farther inside; use Focus if the ornaments overlap (The Click).",
+  ],
+  "flamingo-115": [
+    "Same as above, slightly further into the cave possible underneath a couple other flamingos (PowerPyx).",
+    "Island cave (2 of 2): Deeper in the same cave, possibly under a few of the plastic ones; listed under Saint Attaway Islands (VIFG).",
+    "On the southern island, enter the cave from the west coast. One is near the entrance and one farther inside; use Focus if the ornaments overlap (The Click).",
+  ],
+  "flamingo-116": [
+    "Northwest of the town on the opposite pier from the robbery location, on the rocks near a bunch of other plastic flamingos (PowerPyx).",
+    "Rocks by the pier: Northwest of town, on the rocks by the pier across from the robbery spot, among other plastic flamingos; listed under Bonanza (VIFG).",
+    "Search the rocky pier opposite the robbery location (The Click).",
+  ],
+  "flamingo-117": [
+    "Southwest of the town on the small island on the south edge of the region border, on the west tip of the island slightly away from the rest of the flamingos (PowerPyx).",
+    "South islet: Southwest of town, on the west tip of a small island at the southern edge of the county, away from the other plastic flamingos; listed under Bonanza (VIFG).",
+    "The western end of the small island at the southern edge (The Click).",
+  ],
+  "flamingo-118": [
+    "At the Wreck of the Meerwunder, on the east side of the ship by the long metal arm on the ground (PowerPyx).",
+    "Wreck of the Meerwunder (1 of 5): On the east side of the stranded Meerwunder, on the ground beside a long metal arm. Five flamingos are round the wreck; listed under Featherstone Islands (VIFG).",
+    "At the Wreck of the Meerwunder, check the metal arm on the east side (The Click).",
+  ],
+  "flamingo-119": [
+    "At the Wreck of the Meerwunder, slightly west of the previous flamingo on top of a container (PowerPyx).",
+    "Wreck of the Meerwunder (2 of 5): A little west of the first, standing on top of a container; listed under Featherstone Islands (VIFG).",
+    "The top of the nearby container (The Click).",
+  ],
+  "flamingo-120": [
+    "At the Wreck of the Meerwunder, between the two side by side containers slightly in the water (PowerPyx).",
+    "Wreck of the Meerwunder (3 of 5): Between two containers that sit side by side, partly in the water; listed under Featherstone Islands (VIFG).",
+    "The gap between the submerged containers (The Click).",
+  ],
+  "flamingo-121": [
+    "At the Wreck of the Meerwunder, west of the containers on the beach (PowerPyx).",
+    "Wreck of the Meerwunder (4 of 5): On the beach west of the containers. Two flamingos stand here; this is the first; listed under Featherstone Islands (VIFG).",
+    "Two on the beach to their west (The Click).",
+  ],
+  "flamingo-122": [
+    "At the Wreck of the Meerwunder, west of the containers on the beach (PowerPyx).",
+    "Wreck of the Meerwunder (5 of 5): The second flamingo on the beach west of the containers; listed under Featherstone Islands (VIFG).",
+    "Two on the beach to their west (The Click).",
+  ],
+  "flamingo-123": [
+    "Northwest of the Wreck of the Meerwunder on the next island, on the beach with a large number of other plastic flamingos (PowerPyx).",
+    "Northern island, south beach: On the south beach of the northern Featherstone island; listed under Featherstone Islands (VIFG).",
+    "On the island northwest of the wreck, search the flamingo-covered beach (The Click).",
+  ],
+  "flamingo-124": [
+    "Northwest of the Wreck of the Meerwunder on the next island, on the beach in the bay north of the prior flamingo on the ground (PowerPyx).",
+    "Northern island, southeast shore: On the southeast shore of the northern Featherstone island; listed under Featherstone Islands (VIFG).",
+    "The bay north of it (The Click).",
+  ],
+  "flamingo-125": [
+    "On the very northeast tip of the large island, standing in the water near a bunch of other plastic flamingos (PowerPyx).",
+    "Northern island, north point: On the beach at the northernmost tip of the northern Featherstone island; listed under Featherstone Islands (VIFG).",
+    "Find the eighth in the shallows at the large island's northeastern tip (The Click).",
+  ],
 };
