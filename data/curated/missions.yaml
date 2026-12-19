@@ -615,8 +615,17 @@ missions:
     area: key-lento
     evidence:
       basis: two-sources
-      note: "kind optional, not hourglass: GameWith 590188 (no map objective) and GIGA.de (not marked as a mission) both say there is no marker, and VI Field Guide groups it with the jobs that close when the story moves past them, not the ones that only wait so long. GameStar confirms the hourglass mechanic but names no mission; no frame shows an icon. closes_at don-gone stays: IGN's Ring the Bell! page allows a late text, but the earliest cutoff is used. Opener: the evidence (round 9 findings, Walkthrio) points to Day Release, but owner ruling 2026-12-07 kept opens_after swamped as the safe, later bound. Round 9 (3-hourglass-timer-missions#6, 2-source-independence-audit#8)."
+      note: "kind optional, not hourglass: GameWith 590188 (no map objective) and GIGA.de (not marked as a mission) both say there is no marker, and VI Field Guide groups it with the jobs that close when the story moves past them, not the ones that only wait so long. GameStar confirms the hourglass mechanic but names no mission; no frame shows an icon. closes_at don-gone stays: IGN's Ring the Bell! page allows a late text, but the earliest cutoff is used. Opener: the evidence (round 9 findings, Walkthrio) points to Day Release, but owner ruling 2026-12-07 kept opens_after swamped as the safe, later bound. Round 9 (3-hourglass-timer-missions#6, 2-source-independence-audit#8). Close, round 11 (7-game8-jp-vanishing-markers#13): VI Field Guide (optional jobs, side contacts, missables) says the job is gone once Swamped starts; GameWith 590188 and chart 588325 (tier A) keep it until Recalibration is cleared, and IGN lets Cal's text come as late as before Tourist Trap. No first-hand play after Swamped settles it (Reddit 1y169al: the player reloaded a pre-Swamped save). The pair already shows the job only while Swamped is current, the earliest cutoff the model can express (ADR 0008), so no value changes; owner ruling 2026-12-18 closed the contest. A first-hand report of doing the job after Swamped reopens it."
     sources:
+      - url: https://www.ign.com/wikis/gta-6/Ring_the_Bell!_Walkthrough
+        title: "IGN: Ring the Bell! walkthrough"
+        accessed: "2026-12-18"
+      - url: https://vifieldguide.com/guides/side-contacts/
+        title: "VI Field Guide: side contacts"
+        accessed: "2026-12-18"
+      - url: https://www.reddit.com/comments/1y169al/_/19tutk9u0evr4/
+        title: "r/GTA6: Ring the Bell! text before Swamped (first-hand)"
+        accessed: "2026-12-18"
       - url: https://www.gtabase.com/gta-6/missions/ring-the-bell
         title: "gtabase: Ring the Bell! mission"
         accessed: "2026-11-26"
