@@ -35,11 +35,13 @@ import {
   itemOptionalNameLeaks,
   itemTitleLeaks,
   itemTrophyNameLeaks,
+  missionNames,
   namesTitle,
   optionalChapterNameLeaks,
   optionalMissionOptionalNameLeaks,
   optionalMissionTitleLeaks,
   optionalTrophyNameLeaks,
+  titleNames,
 } from "./item-text";
 import {
   itemPoiNameLeaks,
@@ -441,8 +443,8 @@ describe("real curated data", () => {
 
   it("no gate lost entry names a mission (the app shows it as a countdown)", () => {
     const titles = [
-      ...data.missions.flatMap((m) => [m.title, ...(m.aliases ?? [])]),
-      ...data.optionalMissions.map((m) => m.title),
+      ...data.missions.flatMap(missionNames),
+      ...data.optionalMissions.flatMap(titleNames),
     ];
     const leaks: string[] = [];
     for (const gate of data.gates) {

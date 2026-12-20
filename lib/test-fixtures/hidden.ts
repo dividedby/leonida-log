@@ -20,7 +20,8 @@ import {
  * reference. Gates after the next one keep their mission and order, but their
  * `lost` entries and sources are replaced too: only the next gate's list is ever
  * shown. A later mission also loses its description and aliases, which search
- * reads for a reached mission only (ADR 0020, amended 2026-12-04). The slugs of later missions and unreached chapters are renamed too
+ * reads for a reached mission only (ADR 0020, amended 2026-12-04), and its title
+ * words, which only the text rules read (ADR 0002, amended 2026-12-20). The slugs of later missions and unreached chapters are renamed too
  * (`mission-12`, `chapter-3`), everywhere they appear, because the real slugs
  * are the titles in kebab case. Trophies and training, which search does not
  * read, are emptied, and so are Romance and the Criminal profile (ADR 0019),
@@ -69,6 +70,7 @@ export function withoutHidden(data: CuratedData, current: string): CuratedData {
       return {
         ...m,
         aliases: undefined,
+        titleWords: undefined,
         slug: r(m.slug),
         chapter: r(m.chapter),
         title: `Mission ${m.order}`,
@@ -270,6 +272,7 @@ export function leakQueries(data: CuratedData, current: string): string[] {
     ...hiddenOptionals.flatMap((o) => [
       o.title,
       ...(o.aliases ?? []),
+      ...(o.titleWords ?? []),
       o.note ?? "",
       ...forms(o.slug),
       ...o.sources.map((src) => src.title),
@@ -286,6 +289,7 @@ export function leakQueries(data: CuratedData, current: string): string[] {
       m.title,
       ...(m.description === null ? [] : [m.description]),
       ...(m.aliases ?? []),
+      ...(m.titleWords ?? []),
       ...forms(m.slug),
     ]),
     ...unreached.flatMap((c) => [c.title, ...forms(c.slug)]),
@@ -338,8 +342,8 @@ export function mixedFound(data: CuratedData): Set<string> {
 
 /**
  * The titles and names a page must not carry at `mission`, as [kind, text]
- * pairs: later missions (title, description and aliases), hidden items and unopened optional missions (title
- * and aliases), unreached areas (name and aliases), unreached chapters, hidden collectible sets (name
+ * pairs: later missions (title, description, aliases and title words), hidden items and unopened optional missions (title,
+ * aliases and title words), unreached areas (name and aliases), unreached chapters, hidden collectible sets (name
  * and id, hyphenated and spaced), hidden POIs (name, aliases, description, id
  * hyphenated and spaced), hidden collectible spots (location, id hyphenated and
  * spaced), the section labels no visible spot carries (kind "section") and hidden Romance and Criminal profile entries (level
@@ -361,7 +365,12 @@ export function bannedAt(
     ...data.missions
       .filter((m) => m.order > current.order)
       .flatMap((m) =>
-        [m.title, m.description ?? "", ...(m.aliases ?? [])]
+        [
+          m.title,
+          m.description ?? "",
+          ...(m.aliases ?? []),
+          ...(m.titleWords ?? []),
+        ]
           .filter((t) => t !== "")
           .map((t): [string, string] => ["mission", t]),
       ),
@@ -376,10 +385,9 @@ export function bannedAt(
     ...data.optionalMissions
       .filter((o) => !isTickable(data, o.slug, mission))
       .flatMap((o) =>
-        [o.title, ...(o.aliases ?? [])].map((t): [string, string] => [
-          "optional",
-          t,
-        ]),
+        [o.title, ...(o.aliases ?? []), ...(o.titleWords ?? [])].map(
+          (t): [string, string] => ["optional", t],
+        ),
       ),
     ...data.areas
       .filter((a) => !isAreaVisible(data, a, mission))

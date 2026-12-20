@@ -29,9 +29,18 @@ export function namesTitle(text: string, title: string): boolean {
   );
 }
 
-/** A main mission's names: its title and its aliases (ADR 0020, amended 2026-12-04). */
-export function missionNames(m: { title: string; aliases?: string[] }) {
-  return [m.title, ...(m.aliases ?? [])];
+/** A mission's title and its title words (ADR 0002, amended 2026-12-20): what text may not name before it shows. */
+export function titleNames(m: { title: string; titleWords?: string[] }) {
+  return [m.title, ...(m.titleWords ?? [])];
+}
+
+/** A main mission's names: its title, title words and aliases (ADR 0020, amended 2026-12-04). */
+export function missionNames(m: {
+  title: string;
+  titleWords?: string[];
+  aliases?: string[];
+}) {
+  return [...titleNames(m), ...(m.aliases ?? [])];
 }
 
 /**
@@ -117,7 +126,7 @@ export function itemTitleLeaks(data: CuratedData): string[] {
 
 /**
  * Every item text (title, how_to, location and each alias, ADR 0020) that
- * contains the title or an alias of a main mission after the item's
+ * contains the title, a title word or an alias of a main mission after the item's
  * visible_after_mission, except the item's own gate, or one of `extra` (off-list objective titles the
  * data tests add). A plain substring of the normalised text, stricter than the
  * whole-word rules above.
@@ -149,8 +158,8 @@ export function itemMissionTitleLeaks(
 }
 
 /**
- * Every item text (aliases included) that contains the title of an optional
- * mission that opens after the item's visible_after_mission.
+ * Every item text (aliases included) that contains the title or a title word
+ * of an optional mission that opens after the item's visible_after_mission.
  */
 export function itemOptionalNameLeaks(data: CuratedData): string[] {
   const orderOf = missionOrderOf(data);
@@ -162,7 +171,7 @@ export function itemOptionalNameLeaks(data: CuratedData): string[] {
       for (const o of data.optionalMissions) {
         if (
           o.opensOrder > visible &&
-          norm.includes(normalizeAreaName(o.title))
+          titleNames(o).some((n) => norm.includes(normalizeAreaName(n)))
         ) {
           leaks.push(`${item.id} names ${o.title}`);
         }
@@ -174,7 +183,7 @@ export function itemOptionalNameLeaks(data: CuratedData): string[] {
 
 /**
  * Every optional mission text (title, note and each alias, ADR 0020) that
- * contains the title or an alias of a main mission after its `opens_after`
+ * contains the title, a title word or an alias of a main mission after its `opens_after`
  * anchor, except the first gate at or after its `closes_at` (the mission it is bound to), or
  * one of `extra`.
  */
@@ -207,7 +216,7 @@ export function optionalMissionTitleLeaks(
 
 /**
  * Every optional mission text (title, note and each alias, ADR 0020) that
- * contains the title of another optional mission that opens after its own
+ * contains the title or a title word of another optional mission that opens after its own
  * `opens_after` anchor, as the item rule above does for items.
  */
 export function optionalMissionOptionalNameLeaks(data: CuratedData): string[] {
@@ -218,7 +227,7 @@ export function optionalMissionOptionalNameLeaks(data: CuratedData): string[] {
       for (const other of data.optionalMissions) {
         if (
           other.opensOrder > o.opensOrder &&
-          norm.includes(normalizeAreaName(other.title))
+          titleNames(other).some((n) => norm.includes(normalizeAreaName(n)))
         ) {
           leaks.push(`${o.slug} names ${other.title}`);
         }
@@ -353,7 +362,10 @@ export function missionTitleLeaks(
       }
     }
     for (const o of data.optionalMissions) {
-      if (o.opensOrder > showsAt && namesTitle(t.text, o.title)) {
+      if (
+        o.opensOrder > showsAt &&
+        titleNames(o).some((name) => namesTitle(t.text, name))
+      ) {
         leaks.push(`${t.where} names optional ${o.slug}`);
       }
     }

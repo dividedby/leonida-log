@@ -492,3 +492,89 @@ describe("optionalMissionOptionalNameLeaks", () => {
     expect(optionalMissionOptionalNameLeaks(parseCurated(raw))).toEqual([]);
   });
 });
+
+// Title words (ADR 0002, amended 2026-12-20): m5 is "Crosstown Traffic" with the
+// word Crosstown, and o4 (opens at m5) "Midnight Harbour Swim" with Harbour.
+// Item a shows at m1, item d at m5; o1 opens at m1.
+describe("title words in the main and optional mission rules", () => {
+  const withWords = (edit: (r: FixtureRaw) => void) => {
+    const raw = fixtureRaw();
+    raw.missions.missions[4].title = "Crosstown Traffic";
+    raw.missions.missions[4].title_words = ["Crosstown"];
+    raw.missions.missions[11].title = "Midnight Harbour Swim";
+    raw.missions.missions[11].title_words = ["Harbour"];
+    edit(raw);
+    return parseCurated(raw);
+  };
+
+  it("is empty for the fixture with the words and no text naming them", () => {
+    const data = withWords(() => {});
+    expect(itemMissionTitleLeaks(data)).toEqual([]);
+    expect(itemOptionalNameLeaks(data)).toEqual([]);
+    expect(optionalMissionTitleLeaks(data)).toEqual([]);
+    expect(optionalMissionOptionalNameLeaks(data)).toEqual([]);
+  });
+
+  it.each([
+    {
+      name: "an item how_to before a later main mission",
+      rule: itemMissionTitleLeaks,
+      edit: (r: FixtureRaw) =>
+        (r.itemFiles.m3.items[0].how_to = "Head into Crosstown first."),
+      leak: "a names Crosstown",
+    },
+    {
+      name: "an item alias before a later main mission",
+      rule: itemMissionTitleLeaks,
+      edit: (r: FixtureRaw) =>
+        (r.itemFiles.m3.items[0].aliases = ["Crosstown bike"]),
+      leak: "a names Crosstown",
+    },
+    {
+      name: "an item how_to before an optional mission opens",
+      rule: itemOptionalNameLeaks,
+      edit: (r: FixtureRaw) =>
+        (r.itemFiles.m3.items[0].how_to = "Ride past the harbour."),
+      leak: "a names Midnight Harbour Swim",
+    },
+    {
+      name: "an optional mission note before a later main mission",
+      rule: optionalMissionTitleLeaks,
+      edit: (r: FixtureRaw) =>
+        (r.missions.missions[8].note = "Wait until Crosstown."),
+      leak: "o1 names Crosstown",
+    },
+    {
+      name: "an optional mission note before another optional mission opens",
+      rule: optionalMissionOptionalNameLeaks,
+      edit: (r: FixtureRaw) =>
+        (r.missions.missions[8].note = "Down at the Harbour."),
+      leak: "o1 names Midnight Harbour Swim",
+    },
+  ])("flags $name", ({ rule, edit, leak }) => {
+    expect(rule(withWords(edit))).toContain(leak);
+  });
+
+  it.each([
+    {
+      name: "an item shown with the main mission",
+      rule: itemMissionTitleLeaks,
+      edit: (r: FixtureRaw) =>
+        (r.itemFiles.m7.items[0].how_to = "Crosstown is behind you."),
+    },
+    {
+      name: "an item shown once the optional mission opens",
+      rule: itemOptionalNameLeaks,
+      edit: (r: FixtureRaw) =>
+        (r.itemFiles.m7.items[0].how_to = "Ride past the harbour."),
+    },
+    {
+      name: "an optional mission opened with the main mission",
+      rule: optionalMissionTitleLeaks,
+      edit: (r: FixtureRaw) =>
+        (r.missions.missions[11].note = "Crosstown is open."),
+    },
+  ])("allows the word in $name", ({ rule, edit }) => {
+    expect(rule(withWords(edit))).toEqual([]);
+  });
+});
