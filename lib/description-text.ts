@@ -1,6 +1,11 @@
 import type { CuratedData, Mission } from "./curated";
 import { namesArea } from "./area-text";
-import { missionOrderOf, namesTitle } from "./item-text";
+import {
+  missionNames,
+  missionOrderOf,
+  namesTitle,
+  titleNames,
+} from "./item-text";
 import { nearCopies } from "./trophy-text";
 
 /**
@@ -31,7 +36,7 @@ export function descriptionLeaks(data: CuratedData): string[] {
     for (const other of data.missions) {
       const allowed =
         other.chapter === m.chapter && other.chapterOrder <= m.chapterOrder;
-      if (!allowed && namesTitle(text, other.title)) {
+      if (!allowed && titleNames(other).some((n) => namesTitle(text, n))) {
         leaks.push(`${where} names mission ${other.slug}`);
       }
     }
@@ -55,7 +60,9 @@ export function descriptionLeaks(data: CuratedData): string[] {
     for (const o of data.optionalMissions) {
       if (
         o.opensOrder > FIRST_MISSION_ORDER &&
-        [o.title, ...(o.aliases ?? [])].some((n) => namesTitle(text, n))
+        [...titleNames(o), ...(o.aliases ?? [])].some((n) =>
+          namesTitle(text, n),
+        )
       ) {
         leaks.push(`${where} names optional ${o.slug}`);
       }
@@ -112,17 +119,14 @@ export function missionSearchTextLeaks(data: CuratedData): string[] {
     for (const text of missionSearchTexts(m)) {
       const where = `mission ${m.slug}`;
       for (const other of data.missions) {
-        if (
-          other.order > m.order &&
-          namesAny(text, [other.title, ...(other.aliases ?? [])])
-        ) {
+        if (other.order > m.order && namesAny(text, missionNames(other))) {
           leaks.push(`${where} names mission ${other.slug}`);
         }
       }
       for (const o of data.optionalMissions) {
         if (
           o.opensOrder > m.order &&
-          namesAny(text, [o.title, ...(o.aliases ?? [])])
+          namesAny(text, [...titleNames(o), ...(o.aliases ?? [])])
         ) {
           leaks.push(`${where} names optional ${o.slug}`);
         }

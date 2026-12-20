@@ -503,6 +503,8 @@ const missionSchema = z
     parallel_group: slug.optional(),
     /** Other names, found by search (ADR 0020); shown on the detail page of an optional mission. A main mission's are search-only. */
     aliases: aliasList.optional(),
+    /** Words of the title that curated text must not name before the mission shows (ADR 0002, amended 2026-12-20). Never searched or shown. */
+    title_words: aliasList.optional(),
     /** Collectible set ids the detail page links (ADR 0023); optional missions only. */
     collections: collectionList.optional(),
     area: slug.optional(),
@@ -656,6 +658,8 @@ export interface Mission {
   description: string | null;
   /** Other names for it, such as an in-game objective (ADR 0020, amended 2026-12-04). Search only. */
   aliases?: string[];
+  /** Words of the title the text rules also ban before it shows (ADR 0002, amended 2026-12-20). Server only: never rendered, sent or searched. */
+  titleWords?: string[];
   /** Slug of the group of missions playable in either order (ADR 0022). Server only: never rendered or sent to the client. */
   parallelGroup: string | null;
 }
@@ -674,6 +678,8 @@ export interface OptionalMission {
   note?: string;
   /** Other names for it (ADR 0020). */
   aliases?: string[];
+  /** Words of the title the text rules also ban before it opens (ADR 0002, amended 2026-12-20). Server only. */
+  titleWords?: string[];
   /** Collectible set ids related to it (ADR 0023). */
   collections?: string[];
   /** Slug of the area it starts in; unset means Anywhere. */
@@ -1034,6 +1040,40 @@ function aliasIssues(
       issues.push(`${where} has alias "${alias}" equal to its own ${own.kind}`);
     } else if (seen.has(key)) {
       issues.push(`${where} has alias "${alias}" more than once`);
+    }
+    seen.add(key);
+  }
+  return issues;
+}
+
+/**
+ * The title word rules of a main or optional mission (ADR 0002, amended
+ * 2026-12-20): each word has a letter or digit, occurs in the mission's own
+ * title as whole words (same normalisation as the text rules), is not the whole
+ * title (the title is banned already) and is unique within the mission.
+ */
+function titleWordIssues(
+  where: string,
+  title: string,
+  words: readonly string[] | undefined,
+): string[] {
+  const issues: string[] = [];
+  const seen = new Set<string>();
+  const ownTitle = normalizeAreaName(title);
+  for (const word of words ?? []) {
+    const key = normalizeAreaName(word);
+    if (key === "") {
+      issues.push(
+        `${where} has title word "${word}" with no letters or digits`,
+      );
+    } else if (key === ownTitle) {
+      issues.push(`${where} has title word "${word}" equal to its whole title`);
+    } else if (!` ${ownTitle} `.includes(` ${key} `)) {
+      issues.push(
+        `${where} has title word "${word}" which is not in its title`,
+      );
+    } else if (seen.has(key)) {
+      issues.push(`${where} has title word "${word}" more than once`);
     }
     seen.add(key);
   }
@@ -1448,6 +1488,7 @@ export function parseCurated(raw: CuratedRaw): CuratedData {
     const where = `missions.yaml: optional mission "${o.slug}"`;
     issues.push(
       ...aliasIssues(where, { kind: "title", text: o.title }, o.aliases),
+      ...titleWordIssues(where, o.title, o.title_words),
       ...collectionIssues(where, o.collections),
     );
     const closesAt = o.closes_at as string;
@@ -1922,6 +1963,7 @@ export function parseCurated(raw: CuratedRaw): CuratedData {
     const where = `missions.yaml: mission "${m.slug}"`;
     issues.push(
       ...aliasIssues(where, { kind: "title", text: m.title }, m.aliases),
+      ...titleWordIssues(where, m.title, m.title_words),
     );
     for (const alias of m.aliases ?? []) {
       const key = normalizeAreaName(alias);
@@ -2046,6 +2088,7 @@ export function parseCurated(raw: CuratedRaw): CuratedData {
       chapterOrder,
       description: m.description ?? null,
       ...(m.aliases === undefined ? {} : { aliases: m.aliases }),
+      ...(m.title_words === undefined ? {} : { titleWords: m.title_words }),
       parallelGroup: m.parallel_group ?? null,
     };
   });
@@ -2063,6 +2106,7 @@ export function parseCurated(raw: CuratedRaw): CuratedData {
         character: o.character as Character,
         ...(o.note === undefined ? {} : { note: o.note }),
         ...(o.aliases === undefined ? {} : { aliases: o.aliases }),
+        ...(o.title_words === undefined ? {} : { titleWords: o.title_words }),
         ...(o.collections === undefined ? {} : { collections: o.collections }),
         ...(o.area === undefined ? {} : { area: o.area }),
         ...(o.romance === undefined ? {} : { romance: o.romance }),

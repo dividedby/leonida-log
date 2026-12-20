@@ -1936,6 +1936,86 @@ describe("parseCurated", () => {
     });
   });
 
+  describe("title words (ADR 0002, amended 2026-12-20)", () => {
+    // m1 is missions.0 ("Mission m1"); optional o1 is missions.8 ("Optional o1").
+    it("is kept on a main and an optional mission, and absent elsewhere", () => {
+      const raw = fixtureRaw();
+      raw.missions.missions[0].title_words = ["Mission"];
+      raw.missions.missions[8].title_words = ["Optional"];
+      const data = parseCurated(raw);
+      expect(data.missions[0].titleWords).toEqual(["Mission"]);
+      expect(data.missions[1]).not.toHaveProperty("titleWords");
+      expect(
+        data.optionalMissions.find((o) => o.slug === "o1")?.titleWords,
+      ).toEqual(["Optional"]);
+      expect(
+        data.optionalMissions.find((o) => o.slug === "o2"),
+      ).not.toHaveProperty("titleWords");
+    });
+
+    it("accepts a phrase of the title and is read as whole words, however it is written", () => {
+      const raw = fixtureRaw();
+      raw.missions.missions[0].title = "The Big Crosstown Job";
+      raw.missions.missions[0].title_words = ["crosstown", "BIG  crosstown!"];
+      expect(() => parseCurated(raw)).not.toThrow();
+    });
+
+    it.each([
+      [
+        "an empty list",
+        [] as string[],
+        "missions.yaml: missions.0.title_words",
+      ],
+      ["a blank word", [" "], "missions.yaml: missions.0.title_words"],
+      [
+        "a word with no letter or digit",
+        ["Crosstown", "?!"],
+        'missions.yaml: mission "m1" has title word "?!" with no letters or digits',
+      ],
+      [
+        "a word that is not in the title",
+        ["Harbour"],
+        'missions.yaml: mission "m1" has title word "Harbour" which is not in its title',
+      ],
+      [
+        "part of a word of the title",
+        ["Cross"],
+        'missions.yaml: mission "m1" has title word "Cross" which is not in its title',
+      ],
+      [
+        "the whole title",
+        ["the BIG crosstown job."],
+        'missions.yaml: mission "m1" has title word "the BIG crosstown job." equal to its whole title',
+      ],
+      [
+        "a repeated word",
+        ["Crosstown", "CROSSTOWN"],
+        'missions.yaml: mission "m1" has title word "CROSSTOWN" more than once',
+      ],
+    ])("rejects %s on a main mission", (_name, words, error) => {
+      const raw = fixtureRaw();
+      raw.missions.missions[0].title = "The Big Crosstown Job";
+      raw.missions.missions[0].title_words = words;
+      expect(() => parseCurated(raw)).toThrow(error);
+    });
+
+    it("rejects a word that is not in an optional mission's title", () => {
+      const raw = fixtureRaw();
+      raw.missions.missions[8].title_words = ["Harbour"];
+      expect(() => parseCurated(raw)).toThrow(
+        'missions.yaml: optional mission "o1" has title word "Harbour" which is not in its title',
+      );
+    });
+
+    it("is rejected on an entry that is not a mission", () => {
+      const raw = fixtureRaw();
+      raw.itemFiles.m3.items[0].title_words = ["Item"];
+      expect(() => parseCurated(raw)).toThrow(
+        'items/m3.yaml: items.0: Unrecognized key: "title_words"',
+      );
+    });
+  });
+
   describe("aliases (ADR 0020)", () => {
     // Item a is items/m3.yaml index 0, optional o1 is missions.8 and POI p1 is
     // pois.0.

@@ -146,6 +146,55 @@ describe("the text rules over a spot's location", () => {
   });
 });
 
+// Title words (ADR 0002, amended 2026-12-20): m5 "Crosstown Traffic" with the
+// word Crosstown, and o4 (opens at m5) "Midnight Harbour Swim" with Harbour.
+// sp1-01 shows at m1, sp1-03 at m5.
+describe("title words over a spot's location", () => {
+  const buildWords = (location: string, id = "sp1-01") => {
+    const raw = addSpots(fixtureRaw());
+    raw.missions.missions[4].title = "Crosstown Traffic";
+    raw.missions.missions[4].title_words = ["Crosstown"];
+    raw.missions.missions[11].title = "Midnight Harbour Swim";
+    raw.missions.missions[11].title_words = ["Harbour"];
+    const spot = raw.collectibles.sets
+      .flatMap((s) => (s.spots ?? []) as { id: string; location: string }[])
+      .find((s) => s.id === id)!;
+    spot.location = location;
+    return parseCurated(raw);
+  };
+
+  it.each([
+    {
+      name: "a later main mission",
+      text: "Crosstown: behind the fish market.",
+      leak: "spot sp1-01 names mission m5",
+    },
+    {
+      name: "a later optional mission",
+      text: "Down by the harbour wall.",
+      leak: "spot sp1-01 names optional o4",
+    },
+  ])("flag a word of $name", ({ text, leak }) => {
+    expect(spotMissionTitleLeaks(buildWords(text))).toContain(leak);
+  });
+
+  it.each([
+    {
+      name: "at the mission that owns the word",
+      id: "sp1-03",
+      text: "Crosstown: behind the fish market.",
+    },
+    { name: "after it", id: "sp1-03", text: "Down by the harbour wall." },
+    {
+      name: "as part of a longer word",
+      id: "sp1-01",
+      text: "Crosstowns and harbours.",
+    },
+  ])("allow the word $name", ({ id, text }) => {
+    expect(spotMissionTitleLeaks(buildWords(text, id))).toEqual([]);
+  });
+});
+
 describe("the text rules over a spot's section", () => {
   // addSections: sec1-01 shows at m2 (Harbour Quay Zone), sec1-02 at m3
   // (Foghorn Reach); the set itself opens at m2.

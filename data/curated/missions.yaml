@@ -331,6 +331,8 @@ missions:
   - slug: crosstown-traffic
     title: Crosstown Traffic
     chapter: tits-ass-drug-money
+    # Crosstown is also a district; the text rules ban it before this mission (ADR 0002, amended 2026-12-20; owner ruling 5, 2026-12-04).
+    title_words: [Crosstown]
   - slug: credit-check
     title: Credit Check
     chapter: tits-ass-drug-money

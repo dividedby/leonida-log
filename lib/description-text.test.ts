@@ -208,6 +208,33 @@ describe("missionSearchTextLeaks (ADR 0020, amended 2026-12-04)", () => {
     ).toContain("mission m2 names mission m3");
   });
 
+  // Title words (ADR 0002, amended 2026-12-20): m3 is "Crosstown Traffic" and
+  // o4 (opens at m5) "Midnight Harbour Swim".
+  it.each([
+    ["a later main mission", "Skip Crosstown", "mission m3"],
+    ["an optional mission that opens later", "By the harbour", "optional o4"],
+  ])("flags an alias naming a title word of %s", (_name, text, named) => {
+    expect(
+      leaksOf((r) => {
+        r.missions.missions[2].title = "Crosstown Traffic";
+        r.missions.missions[2].title_words = ["Crosstown"];
+        r.missions.missions[11].title = "Midnight Harbour Swim";
+        r.missions.missions[11].title_words = ["Harbour"];
+        nameM2(text)(r);
+      }),
+    ).toContain(`mission m2 names ${named}`);
+  });
+
+  it("allows an alias naming the title word of its own mission", () => {
+    expect(
+      leaksOf((r) => {
+        r.missions.missions[1].title = "Crosstown Traffic";
+        r.missions.missions[1].title_words = ["Crosstown"];
+        nameM2("Crosstown again")(r);
+      }),
+    ).toEqual([]);
+  });
+
   it.each([
     ["its own title", "Mission m2 again"],
     ["an earlier mission", "Mission m1 again"],
