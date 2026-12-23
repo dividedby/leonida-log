@@ -49,6 +49,10 @@ All notable changes to this project are documented in this file. The format is b
   - Six jumps (050, 055 to 057, 059 and 061) drop "Ocean Beach" from the in-game name and say Vice Beach, since Ocean Beach is a later main mission title (owner ruling 4, 2026-12-23).
   - Areas: Downtown Vice City (045), Vice City (048, 064, 067), La Perle (069), Vice Beach (049 to 062), otherwise Vice-Dale County. Lines: type, name and place only.
   - Sources: PowerPyx, The Click and MapMaster on every row, and PowerPyx's knife flight page on 051 (it lists Harrison Harbor under Vice Beach); `lib/test-fixtures/spot-summaries.ts` gains their research notes. The source-text check flags 0 of 28 against each jump's own entries, with the in-game name taken out of the source, including The Click's short form "7777 Ocean Beach" for 059 (with it, 059 flags on that name). It leaves out guide sentences that describe the county's or city's ramps as a whole.
+- Stunts lists the stunt jumps in Kelly and Lummox counties (`stunt-jump-086` to `stunt-jump-130`; fourth of about 12 PRs): 130 of 397, so all stunt jumps are listed, all best-guess.
+  - Gates: Gone Fishing for Kelly County, Welcome to Vice City for Lummox County. Three jumps open later, as each in-game name is or holds the name of a later place: Gellhorn International Raceway (088) at Ambulance Chaser, Starlet Motel Construction (099) at What's in the Bag? and Mud Club Pond (110) at Afternoon Delight.
+  - Areas: Port Gellhorn (087 to 090, 094 and 096 to 099), Ambrosia (103, 104), Emerald Springs (100), Mount Kalaga (115, 118), Millport (117), Grayson (123), otherwise Kelly or Lummox County. Lines: type, name and county only.
+  - Sources: PowerPyx, The Click and MapMaster on every row; `lib/test-fixtures/spot-summaries.ts` gains their research notes. The source-text check flags 0 of 45 against each jump's own entries and the guide sentences that name the jump or its site, with in-game names and their short forms taken out of the source. It leaves out guide sentences that describe a county's ramps as a whole.
 
 ### Fixed
 
