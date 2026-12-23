@@ -45,6 +45,10 @@ All notable changes to this project are documented in this file. The format is b
   - Areas: Hamlet (019), Salton (037), Vice City (038 to 040, Tequesta), Downtown Vice City (042), otherwise Vice-Dale County. Lines: type, name and place only.
   - Conflict: MapMaster lists West Vice-Dale County Broken Bridge (027) under Kelly County; the row follows PowerPyx and The Click.
   - Sources: PowerPyx, The Click and MapMaster on every row; `lib/test-fixtures/spot-summaries.ts` gains their research notes. The source-text check flags 0 of 27 against each jump's own entries. It leaves out four guide sentences that describe the county's or city's ramps as a whole and name no jump; with them it flags 9, on common words such as stunt, jump and Vice City.
+- Stunts lists the rest of Vice-Dale County's stunt jumps (`stunt-jump-045` to `stunt-jump-072`; third of about 12 PRs): 85 of 397, all best-guess, gated at Welcome to Vice City.
+  - Six jumps (050, 055 to 057, 059 and 061) drop "Ocean Beach" from the in-game name and say Vice Beach, since Ocean Beach is a later main mission title (owner ruling 4, 2026-12-23).
+  - Areas: Downtown Vice City (045), Vice City (048, 064, 067), La Perle (069), Vice Beach (049 to 062), otherwise Vice-Dale County. Lines: type, name and place only.
+  - Sources: PowerPyx, The Click and MapMaster on every row, and PowerPyx's knife flight page on 051 (it lists Harrison Harbor under Vice Beach); `lib/test-fixtures/spot-summaries.ts` gains their research notes. The source-text check flags 0 of 28 against each jump's own entries, with the in-game name taken out of the source, including The Click's short form "7777 Ocean Beach" for 059 (with it, 059 flags on that name). It leaves out guide sentences that describe the county's or city's ramps as a whole.
 
 ### Fixed
 
