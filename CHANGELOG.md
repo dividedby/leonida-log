@@ -40,6 +40,11 @@ All notable changes to this project are documented in this file. The format is b
   - Lines: type, name and district or county. Three carry an agreed detail: Saltrock Bridge West and East (003, 004, the route linking Mile Zero with Abismo Key) and Ocean Sound Road (008, the construction site on Corsair Key).
   - Conflicts: MapMaster lists Lake Leonida Lock South (073) under Kelly County, where PowerPyx and The Click say Leonard, and spells Thundergulf (080) "Thundergolf"; the rows follow PowerPyx and The Click. The Click puts Goliath Global Quarry (012 to 016) in the Keys in one place and in northern Mariana in another; no other guide places it, so those rows take Mariana County.
   - Sources: PowerPyx, The Click and MapMaster on every row. `lib/test-fixtures/spot-summaries.ts` gains the research notes for the near-copy test, which passes. The source-text check against the guides' own text flags 0 of 30: its shared-run check reads the full line, and its overlap ratio flags a line only when it fails both with and without the in-game name, which ruling 2 requires in the line.
+- Stunts lists Vice-Dale County's first 27 stunt jumps (`stunt-jump-018` to `stunt-jump-044`; second of about 12 PRs): 57 of 397, all best-guess, gated at Welcome to Vice City.
+  - Four airport jumps (031 to 033 and 036) drop "VCIA" from the in-game name and say Vice City airport, since VCIA is a word of the later main mission title VCIA Takedown (owner ruling 4, 2026-12-23).
+  - Areas: Hamlet (019), Salton (037), Vice City (038 to 040, Tequesta), Downtown Vice City (042), otherwise Vice-Dale County. Lines: type, name and place only.
+  - Conflict: MapMaster lists West Vice-Dale County Broken Bridge (027) under Kelly County; the row follows PowerPyx and The Click.
+  - Sources: PowerPyx, The Click and MapMaster on every row; `lib/test-fixtures/spot-summaries.ts` gains their research notes. The source-text check flags 9 of 27, the lines that say Vice City, on overlap with guide sentences about the city's ramps as a group; the shared words are the type, the name and the place.
 
 ### Fixed
 
