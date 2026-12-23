@@ -22279,7 +22279,7 @@ sets:
     visible_after_mission: gone-fishing
     evidence:
       basis: best-guess
-      note: 'One counter for all four types (130 stunt jumps, 202 under-the-bridges, 40 knife flights, 25 base jumps), because the 100% figure and the trophy count any mix (PowerPyx, KeenGamer). No source gates stunts to a mission, so the first free-roam mission is used. Cunning Stunts is already visible from the prologue in trophies.yaml. The VI Field Guide route row "free roam, after the credits" is route advice, not a gate. Trophy wording varies between 250 stunt jumps and 250 unique stunts. Every stunt has an in-game name, shown on Map > Exploration > Stunt Spots by type (PowerPyx). Owner rulings (2026-12-20): 1 spots, section by type (`total: 397`, `completion_target: 300` unchanged, no `counts`, no `unit`; each spot''s `section` is Stunt Jumps, Under the Bridges, Knife Flights or Base Jumps; ids `stunt-jump-NNN`, `bridge-NNN`, `knife-flight-NN`, `base-jump-NN` in PowerPyx''s order, the bridges in its route order, 001 to 202; `area` per row); 2 name and county, best-guess (each row rests on PowerPyx plus one other guide, The Click, MapMaster or gta.wiki, agreeing on the name; basis best-guess since The Click copies PowerPyx; the line is type, in-game name and district or county, with no description unless two guides agree on it); 3 about 12 PRs: jumps 4 by county (Mariana and Leonard 30, Vice-Dale 55 in two, Kelly and Lummox 45), bridges 6 (about 34 each), knife flights 1 (40), base jumps 1 (25); a PR may exceed 40. Ruling 4 (2026-12-23, popup, "Reword the name"): an in-game name holding a word of a later main mission title is reworded in the line, and the row keeps its Vice-Dale gate; the four VCIA names (031 to 033 and 036; VCIA Takedown) drop VCIA and say Vice City airport, and the six Ocean Beach names, in Vice-Dale''s second half, say Vice Beach. The VI Field Guide has no stunt pages, so there is no second independent source. Listed so far: stunt jumps in Mariana and Leonard counties and Vice-Dale County''s first 27 (57 of 397); until all 397 are listed the set keeps its hand counter.'
+      note: 'One counter for all four types (130 stunt jumps, 202 under-the-bridges, 40 knife flights, 25 base jumps), because the 100% figure and the trophy count any mix (PowerPyx, KeenGamer). No source gates stunts to a mission, so the first free-roam mission is used. Cunning Stunts is already visible from the prologue in trophies.yaml. The VI Field Guide route row "free roam, after the credits" is route advice, not a gate. Trophy wording varies between 250 stunt jumps and 250 unique stunts. Every stunt has an in-game name, shown on Map > Exploration > Stunt Spots by type (PowerPyx). Owner rulings (2026-12-20): 1 spots, section by type (`total: 397`, `completion_target: 300` unchanged, no `counts`, no `unit`; each spot''s `section` is Stunt Jumps, Under the Bridges, Knife Flights or Base Jumps; ids `stunt-jump-NNN`, `bridge-NNN`, `knife-flight-NN`, `base-jump-NN` in PowerPyx''s order, the bridges in its route order, 001 to 202; `area` per row); 2 name and county, best-guess (each row rests on PowerPyx plus one other guide, The Click, MapMaster or gta.wiki, agreeing on the name; basis best-guess since The Click copies PowerPyx; the line is type, in-game name and district or county, with no description unless two guides agree on it); 3 about 12 PRs: jumps 4 by county (Mariana and Leonard 30, Vice-Dale 55 in two, Kelly and Lummox 45), bridges 6 (about 34 each), knife flights 1 (40), base jumps 1 (25); a PR may exceed 40. Ruling 4 (2026-12-23, popup, "Reword the name"): an in-game name holding a word of a later main mission title is reworded in the line, and the row keeps its Vice-Dale gate; the four VCIA names (031 to 033 and 036; VCIA Takedown) drop VCIA and say Vice City airport, and the six Ocean Beach names, in Vice-Dale''s second half, say Vice Beach. The VI Field Guide has no stunt pages, so there is no second independent source. Listed so far: stunt jumps in Mariana, Leonard and Vice-Dale counties (85 of 397); until all 397 are listed the set keeps its hand counter.'
     sources:
       - url: https://www.powerpyx.com/gta-6-all-stunt-jump-locations/
         title: "PowerPyx: all stunt jump locations"
@@ -23076,6 +23076,513 @@ sets:
         evidence:
           basis: best-guess
           note: "Valdemar on the River Parking South: PowerPyx (tier A) number 44, Vice-Dale County. The Click and MapMaster print the same name and county. The Click is a PowerPyx-chain copy and MapMaster is unranked, so best-guess (owner ruling 2, 2026-12-20). Neither The Click nor MapMaster ties a place beyond the county to this jump. Area: vice-dale-county; PowerPyx gives the county and no district. Gate: welcome-to-vice-city, as the Vice-Dale flamingo, hoop, card, WAiNK and street art rows (hoop-025). Line: type, name and Vice-Dale County only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-stunt-jump-locations/
+            title: "PowerPyx: all stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-stunt-jump-locations/
+            title: "The Click: GTA 6 stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://mapmaster.io/games/grand-theft-auto-6/guides/Stunt%20Jump
+            title: "MapMaster: GTA 6 stunt jumps"
+            accessed: 2026-12-20
+      - id: stunt-jump-045
+        area: downtown-vice-city
+        section: "Stunt Jumps"
+        location: "Stunt jump: Downtown MVP Park, Vice City."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Downtown MVP Park: PowerPyx (tier A) number 45, Vice-Dale County. The Click and MapMaster print the same name and county. The Click is a PowerPyx-chain copy and MapMaster is unranked, so best-guess (owner ruling 2, 2026-12-20). Neither The Click nor MapMaster says where it is beyond the county, apart from the name. Area: downtown-vice-city, by the in-game name; street-art-pallet-307 has an MVP Park in Downtown. Gate: welcome-to-vice-city, as the Vice-Dale flamingo, hoop, card, WAiNK and street art rows (hoop-025). Line: type, name and Vice City only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-stunt-jump-locations/
+            title: "PowerPyx: all stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-stunt-jump-locations/
+            title: "The Click: GTA 6 stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://mapmaster.io/games/grand-theft-auto-6/guides/Stunt%20Jump
+            title: "MapMaster: GTA 6 stunt jumps"
+            accessed: 2026-12-20
+      - id: stunt-jump-046
+        area: vice-dale-county
+        section: "Stunt Jumps"
+        location: "Stunt jump: Shoreline Park Amphitheater, Vice-Dale County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Shoreline Park Amphitheater: PowerPyx (tier A) number 46, Vice-Dale County. The Click and MapMaster print the same name and county. The Click is a PowerPyx-chain copy and MapMaster is unranked, so best-guess (owner ruling 2, 2026-12-20). Neither The Click nor MapMaster ties a place beyond the county to this jump. Area: vice-dale-county; PowerPyx gives the county and no district, and no stunt guide read ties a district to this jump. Gate: welcome-to-vice-city, as the Vice-Dale flamingo, hoop, card, WAiNK and street art rows (hoop-025). Line: type, name and Vice-Dale County only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-stunt-jump-locations/
+            title: "PowerPyx: all stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-stunt-jump-locations/
+            title: "The Click: GTA 6 stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://mapmaster.io/games/grand-theft-auto-6/guides/Stunt%20Jump
+            title: "MapMaster: GTA 6 stunt jumps"
+            accessed: 2026-12-20
+      - id: stunt-jump-047
+        area: vice-dale-county
+        section: "Stunt Jumps"
+        location: "Stunt jump: Mariner's Highway, Vice-Dale County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Mariner's Highway: PowerPyx (tier A) number 47, Vice-Dale County. The Click and MapMaster print the same name and county. The Click is a PowerPyx-chain copy and MapMaster is unranked, so best-guess (owner ruling 2, 2026-12-20). Neither The Click nor MapMaster ties a place beyond the county to this jump. Area: vice-dale-county; PowerPyx gives the county and no district, and no stunt guide read ties a district to this jump. Gate: welcome-to-vice-city, as the Vice-Dale flamingo, hoop, card, WAiNK and street art rows (hoop-025). Line: type, name and Vice-Dale County only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-stunt-jump-locations/
+            title: "PowerPyx: all stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-stunt-jump-locations/
+            title: "The Click: GTA 6 stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://mapmaster.io/games/grand-theft-auto-6/guides/Stunt%20Jump
+            title: "MapMaster: GTA 6 stunt jumps"
+            accessed: 2026-12-20
+      - id: stunt-jump-048
+        area: vice-city
+        section: "Stunt Jumps"
+        location: "Stunt jump: Port Vice City Plus Parking, Vice City."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Port Vice City Plus Parking: PowerPyx (tier A) number 48, Vice-Dale County. The Click and MapMaster print the same name and county. The Click is a PowerPyx-chain copy and MapMaster is unranked, so best-guess (owner ruling 2, 2026-12-20). Neither The Click nor MapMaster says where it is beyond the county, apart from the name. Area: vice-city. Port Vice City has no area of its own; precedent cards-swingers-23. Gate: welcome-to-vice-city, as the Vice-Dale flamingo, hoop, card, WAiNK and street art rows (hoop-025). Line: type, name and Vice City only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-stunt-jump-locations/
+            title: "PowerPyx: all stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-stunt-jump-locations/
+            title: "The Click: GTA 6 stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://mapmaster.io/games/grand-theft-auto-6/guides/Stunt%20Jump
+            title: "MapMaster: GTA 6 stunt jumps"
+            accessed: 2026-12-20
+      - id: stunt-jump-049
+        area: vice-beach
+        section: "Stunt Jumps"
+        location: "Stunt jump: Dalton Island Sculpture Park, Vice Beach."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Dalton Island Sculpture Park: PowerPyx (tier A) number 49, Vice-Dale County. The Click and MapMaster print the same name and county. The Click is a PowerPyx-chain copy and MapMaster is unranked, so best-guess (owner ruling 2, 2026-12-20). Neither The Click nor MapMaster says where it is beyond the county, apart from the name. Area: vice-beach. Dalton Island has no area of its own; precedent waink-big-entrance. Gate: welcome-to-vice-city, as the Vice-Dale flamingo, hoop, card, WAiNK and street art rows (hoop-025). Line: type, name and Vice Beach only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-stunt-jump-locations/
+            title: "PowerPyx: all stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-stunt-jump-locations/
+            title: "The Click: GTA 6 stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://mapmaster.io/games/grand-theft-auto-6/guides/Stunt%20Jump
+            title: "MapMaster: GTA 6 stunt jumps"
+            accessed: 2026-12-20
+      - id: stunt-jump-050
+        area: vice-beach
+        section: "Stunt Jumps"
+        location: "Stunt jump: Marina, Vice Beach."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: 'Ocean Beach Marina: PowerPyx (tier A) number 50, Vice-Dale County. The Click and MapMaster print the same name and county. The Click is a PowerPyx-chain copy and MapMaster is unranked, so best-guess (owner ruling 2, 2026-12-20). Neither The Click nor MapMaster says where it is beyond the county, apart from the name. Area: vice-beach, by the in-game name. Ocean Beach has no area of its own; precedent cards-futbol-01. Gate: welcome-to-vice-city, as the Vice-Dale flamingo, hoop, card, WAiNK and street art rows (hoop-025). Line: Ocean Beach is the title of a later main mission, so the in-game name Ocean Beach Marina reads Marina, Vice Beach (owner ruling 4, 2026-12-23, popup, "Reword the name"). (2026-12-23)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-stunt-jump-locations/
+            title: "PowerPyx: all stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-stunt-jump-locations/
+            title: "The Click: GTA 6 stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://mapmaster.io/games/grand-theft-auto-6/guides/Stunt%20Jump
+            title: "MapMaster: GTA 6 stunt jumps"
+            accessed: 2026-12-20
+      - id: stunt-jump-051
+        area: vice-beach
+        section: "Stunt Jumps"
+        location: "Stunt jump: Harrison Harbor Parking, Vice Beach."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Harrison Harbor Parking: PowerPyx (tier A) number 51, Vice-Dale County. The Click and MapMaster print the same name and county. The Click is a PowerPyx-chain copy and MapMaster is unranked, so best-guess (owner ruling 2, 2026-12-20). Neither The Click nor MapMaster ties a place beyond the county to this jump. Area: vice-beach; PowerPyx's knife flight page lists Harrison Harbor under Vice Beach. Gate: welcome-to-vice-city, as the Vice-Dale flamingo, hoop, card, WAiNK and street art rows (hoop-025). Line: type, name and Vice Beach only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-stunt-jump-locations/
+            title: "PowerPyx: all stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-stunt-jump-locations/
+            title: "The Click: GTA 6 stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://mapmaster.io/games/grand-theft-auto-6/guides/Stunt%20Jump
+            title: "MapMaster: GTA 6 stunt jumps"
+            accessed: 2026-12-20
+          - url: https://www.powerpyx.com/gta-6-all-knife-flight-locations/
+            title: "PowerPyx: all knife flight locations"
+            accessed: 2026-12-20
+      - id: stunt-jump-052
+        area: vice-beach
+        section: "Stunt Jumps"
+        location: "Stunt jump: Vice Beach Police Headquarters, Vice Beach."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Vice Beach Police Headquarters: PowerPyx (tier A) number 52, Vice-Dale County. The Click and MapMaster print the same name and county. The Click is a PowerPyx-chain copy and MapMaster is unranked, so best-guess (owner ruling 2, 2026-12-20). Neither The Click nor MapMaster says where it is beyond the county, apart from the name. Area: vice-beach, by the in-game name; precedent cards-ed-comics-33. Gate: welcome-to-vice-city, as the Vice-Dale flamingo, hoop, card, WAiNK and street art rows (hoop-025). Line: type, name and Vice Beach only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-stunt-jump-locations/
+            title: "PowerPyx: all stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-stunt-jump-locations/
+            title: "The Click: GTA 6 stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://mapmaster.io/games/grand-theft-auto-6/guides/Stunt%20Jump
+            title: "MapMaster: GTA 6 stunt jumps"
+            accessed: 2026-12-20
+      - id: stunt-jump-053
+        area: vice-beach
+        section: "Stunt Jumps"
+        location: "Stunt jump: Cruda Y Asi, Vice Beach."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Cruda Y Asi: PowerPyx (tier A) number 53, Vice-Dale County. The Click and MapMaster print the same name and county. The Click is a PowerPyx-chain copy and MapMaster is unranked, so best-guess (owner ruling 2, 2026-12-20). Neither The Click nor MapMaster ties a place beyond the county to this jump. Area: vice-beach; precedent street-art-pallet-253, where The Click puts Cruda y Asi's parking in Ocean Beach. Gate: welcome-to-vice-city, as the Vice-Dale flamingo, hoop, card, WAiNK and street art rows (hoop-025). Line: type, name and Vice Beach only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-stunt-jump-locations/
+            title: "PowerPyx: all stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-stunt-jump-locations/
+            title: "The Click: GTA 6 stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://mapmaster.io/games/grand-theft-auto-6/guides/Stunt%20Jump
+            title: "MapMaster: GTA 6 stunt jumps"
+            accessed: 2026-12-20
+      - id: stunt-jump-054
+        area: vice-beach
+        section: "Stunt Jumps"
+        location: "Stunt jump: Sixth & Harper Parking, Vice Beach."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Sixth & Harper Parking: PowerPyx (tier A) number 54, Vice-Dale County. The Click and MapMaster print the same name and county. The Click is a PowerPyx-chain copy and MapMaster is unranked, so best-guess (owner ruling 2, 2026-12-20). Neither The Click nor MapMaster ties a place beyond the county to this jump. Area: vice-beach; precedent cards-jack-of-hearts-08, the Sixth & Harper roof. Gate: welcome-to-vice-city, as the Vice-Dale flamingo, hoop, card, WAiNK and street art rows (hoop-025). Line: type, name and Vice Beach only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-stunt-jump-locations/
+            title: "PowerPyx: all stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-stunt-jump-locations/
+            title: "The Click: GTA 6 stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://mapmaster.io/games/grand-theft-auto-6/guides/Stunt%20Jump
+            title: "MapMaster: GTA 6 stunt jumps"
+            accessed: 2026-12-20
+      - id: stunt-jump-055
+        area: vice-beach
+        section: "Stunt Jumps"
+        location: "Stunt jump: Plus Parking, Vice Beach."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: 'Ocean Beach Plus Parking: PowerPyx (tier A) number 55, Vice-Dale County. The Click and MapMaster print the same name and county. The Click is a PowerPyx-chain copy and MapMaster is unranked, so best-guess (owner ruling 2, 2026-12-20). Neither The Click nor MapMaster says where it is beyond the county, apart from the name. Area: vice-beach, by the in-game name. Ocean Beach has no area of its own; precedent cards-futbol-01. Gate: welcome-to-vice-city, as the Vice-Dale flamingo, hoop, card, WAiNK and street art rows (hoop-025). Line: Ocean Beach is the title of a later main mission, so the in-game name Ocean Beach Plus Parking reads Plus Parking, Vice Beach (owner ruling 4, 2026-12-23, popup, "Reword the name"). (2026-12-23)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-stunt-jump-locations/
+            title: "PowerPyx: all stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-stunt-jump-locations/
+            title: "The Click: GTA 6 stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://mapmaster.io/games/grand-theft-auto-6/guides/Stunt%20Jump
+            title: "MapMaster: GTA 6 stunt jumps"
+            accessed: 2026-12-20
+      - id: stunt-jump-056
+        area: vice-beach
+        section: "Stunt Jumps"
+        location: "Stunt jump: MVP Park South, Vice Beach."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: 'Ocean Beach MVP Park South: PowerPyx (tier A) number 56, Vice-Dale County. The Click and MapMaster print the same name and county. The Click is a PowerPyx-chain copy and MapMaster is unranked, so best-guess (owner ruling 2, 2026-12-20). Neither The Click nor MapMaster says where it is beyond the county, apart from the name. Area: vice-beach, by the in-game name. Ocean Beach has no area of its own; precedent cards-futbol-01. Gate: welcome-to-vice-city, as the Vice-Dale flamingo, hoop, card, WAiNK and street art rows (hoop-025). Line: Ocean Beach is the title of a later main mission, so the in-game name Ocean Beach MVP Park South reads MVP Park South, Vice Beach (owner ruling 4, 2026-12-23, popup, "Reword the name"). (2026-12-23)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-stunt-jump-locations/
+            title: "PowerPyx: all stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-stunt-jump-locations/
+            title: "The Click: GTA 6 stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://mapmaster.io/games/grand-theft-auto-6/guides/Stunt%20Jump
+            title: "MapMaster: GTA 6 stunt jumps"
+            accessed: 2026-12-20
+      - id: stunt-jump-057
+        area: vice-beach
+        section: "Stunt Jumps"
+        location: "Stunt jump: Vice City Parking Department, Vice Beach."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: 'Vice City Parking Department Ocean Beach: PowerPyx (tier A) number 57, Vice-Dale County. The Click and MapMaster print the same name and county. The Click is a PowerPyx-chain copy and MapMaster is unranked, so best-guess (owner ruling 2, 2026-12-20). Neither The Click nor MapMaster says where it is beyond the county, apart from the name. Area: vice-beach, by the in-game name. Ocean Beach has no area of its own; precedent cards-futbol-01. Gate: welcome-to-vice-city, as the Vice-Dale flamingo, hoop, card, WAiNK and street art rows (hoop-025). Line: Ocean Beach is the title of a later main mission, so the in-game name Vice City Parking Department Ocean Beach reads Vice City Parking Department, Vice Beach (owner ruling 4, 2026-12-23, popup, "Reword the name"). (2026-12-23)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-stunt-jump-locations/
+            title: "PowerPyx: all stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-stunt-jump-locations/
+            title: "The Click: GTA 6 stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://mapmaster.io/games/grand-theft-auto-6/guides/Stunt%20Jump
+            title: "MapMaster: GTA 6 stunt jumps"
+            accessed: 2026-12-20
+      - id: stunt-jump-058
+        area: vice-beach
+        section: "Stunt Jumps"
+        location: "Stunt jump: Vice Beach Park In, Vice Beach."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Vice Beach Park In: PowerPyx (tier A) number 58, Vice-Dale County. The Click and MapMaster print the same name and county. The Click is a PowerPyx-chain copy and MapMaster is unranked, so best-guess (owner ruling 2, 2026-12-20). Neither The Click nor MapMaster says where it is beyond the county, apart from the name. Area: vice-beach, by the in-game name. Gate: welcome-to-vice-city, as the Vice-Dale flamingo, hoop, card, WAiNK and street art rows (hoop-025). Line: type, name and Vice Beach only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-stunt-jump-locations/
+            title: "PowerPyx: all stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-stunt-jump-locations/
+            title: "The Click: GTA 6 stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://mapmaster.io/games/grand-theft-auto-6/guides/Stunt%20Jump
+            title: "MapMaster: GTA 6 stunt jumps"
+            accessed: 2026-12-20
+      - id: stunt-jump-059
+        area: vice-beach
+        section: "Stunt Jumps"
+        location: "Stunt jump: 7777 Parking, Vice Beach."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: '7777 Ocean Beach Parking: PowerPyx (tier A) number 59, Vice-Dale County. The Click and MapMaster print the same name and county. The Click is a PowerPyx-chain copy and MapMaster is unranked, so best-guess (owner ruling 2, 2026-12-20). Left out, The Click only: a challenge on the Nolan Center jump that links it with this one while Honey FM plays. Area: vice-beach, by the in-game name. Ocean Beach has no area of its own; precedent cards-futbol-01. Gate: welcome-to-vice-city, as the Vice-Dale flamingo, hoop, card, WAiNK and street art rows (hoop-025). Line: Ocean Beach is the title of a later main mission, so the in-game name 7777 Ocean Beach Parking reads 7777 Parking, Vice Beach (owner ruling 4, 2026-12-23, popup, "Reword the name"). (2026-12-23)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-stunt-jump-locations/
+            title: "PowerPyx: all stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-stunt-jump-locations/
+            title: "The Click: GTA 6 stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://mapmaster.io/games/grand-theft-auto-6/guides/Stunt%20Jump
+            title: "MapMaster: GTA 6 stunt jumps"
+            accessed: 2026-12-20
+      - id: stunt-jump-060
+        area: vice-beach
+        section: "Stunt Jumps"
+        location: "Stunt jump: Nolan Center Parking, Vice Beach."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Nolan Center Parking: PowerPyx (tier A) number 60, Vice-Dale County. The Click and MapMaster print the same name and county. The Click is a PowerPyx-chain copy and MapMaster is unranked, so best-guess (owner ruling 2, 2026-12-20). Left out, The Click only: the wooden launch board on the upper deck towards Cabega Street, and a challenge that links it with 7777 Ocean Beach. Area: vice-beach. The Click's board points towards Cabega Street, which cards-futbol-18 has in vice-beach. Gate: welcome-to-vice-city, as the Vice-Dale flamingo, hoop, card, WAiNK and street art rows (hoop-025). Line: type, name and Vice Beach only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-stunt-jump-locations/
+            title: "PowerPyx: all stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-stunt-jump-locations/
+            title: "The Click: GTA 6 stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://mapmaster.io/games/grand-theft-auto-6/guides/Stunt%20Jump
+            title: "MapMaster: GTA 6 stunt jumps"
+            accessed: 2026-12-20
+      - id: stunt-jump-061
+        area: vice-beach
+        section: "Stunt Jumps"
+        location: "Stunt jump: MVP Park North, Vice Beach."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: 'Ocean Beach MVP Park North: PowerPyx (tier A) number 61, Vice-Dale County. The Click and MapMaster print the same name and county. The Click is a PowerPyx-chain copy and MapMaster is unranked, so best-guess (owner ruling 2, 2026-12-20). Neither The Click nor MapMaster says where it is beyond the county, apart from the name. Area: vice-beach, by the in-game name. Ocean Beach has no area of its own; precedent cards-futbol-01. Gate: welcome-to-vice-city, as the Vice-Dale flamingo, hoop, card, WAiNK and street art rows (hoop-025). Line: Ocean Beach is the title of a later main mission, so the in-game name Ocean Beach MVP Park North reads MVP Park North, Vice Beach (owner ruling 4, 2026-12-23, popup, "Reword the name"). (2026-12-23)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-stunt-jump-locations/
+            title: "PowerPyx: all stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-stunt-jump-locations/
+            title: "The Click: GTA 6 stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://mapmaster.io/games/grand-theft-auto-6/guides/Stunt%20Jump
+            title: "MapMaster: GTA 6 stunt jumps"
+            accessed: 2026-12-20
+      - id: stunt-jump-062
+        area: vice-beach
+        section: "Stunt Jumps"
+        location: "Stunt jump: Hoopla Construction, Vice Beach."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Hoopla Construction: PowerPyx (tier A) number 62, Vice-Dale County. The Click and MapMaster print the same name and county. The Click is a PowerPyx-chain copy and MapMaster is unranked, so best-guess (owner ruling 2, 2026-12-20). Neither The Click nor MapMaster ties a place beyond the county to this jump. Area: vice-beach; precedent street-art-buckets-437, where The Click puts Hoopla construction in Washington Beach. Gate: welcome-to-vice-city, as the Vice-Dale flamingo, hoop, card, WAiNK and street art rows (hoop-025). Line: type, name and Vice Beach only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-stunt-jump-locations/
+            title: "PowerPyx: all stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-stunt-jump-locations/
+            title: "The Click: GTA 6 stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://mapmaster.io/games/grand-theft-auto-6/guides/Stunt%20Jump
+            title: "MapMaster: GTA 6 stunt jumps"
+            accessed: 2026-12-20
+      - id: stunt-jump-063
+        area: vice-dale-county
+        section: "Stunt Jumps"
+        location: "Stunt jump: Dolly and Darrel Zimmermann Parking, Vice-Dale County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Dolly and Darrel Zimmermann Parking: PowerPyx (tier A) number 63, Vice-Dale County. The Click and MapMaster print the same name and county. The Click is a PowerPyx-chain copy and MapMaster is unranked, so best-guess (owner ruling 2, 2026-12-20). Neither The Click nor MapMaster ties a place beyond the county to this jump. Area: vice-dale-county; PowerPyx gives the county and no district, and no stunt guide read ties a district to this jump. Gate: welcome-to-vice-city, as the Vice-Dale flamingo, hoop, card, WAiNK and street art rows (hoop-025). Line: type, name and Vice-Dale County only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-stunt-jump-locations/
+            title: "PowerPyx: all stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-stunt-jump-locations/
+            title: "The Click: GTA 6 stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://mapmaster.io/games/grand-theft-auto-6/guides/Stunt%20Jump
+            title: "MapMaster: GTA 6 stunt jumps"
+            accessed: 2026-12-20
+      - id: stunt-jump-064
+        area: vice-city
+        section: "Stunt Jumps"
+        location: "Stunt jump: Opulence Construction, Vice City."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Opulence Construction: PowerPyx (tier A) number 64, Vice-Dale County. The Click and MapMaster print the same name and county. The Click is a PowerPyx-chain copy and MapMaster is unranked, so best-guess (owner ruling 2, 2026-12-20). Neither The Click nor MapMaster ties a place beyond the county to this jump. Area: vice-city. The Click puts Opulence construction in the Decor District (street-art-cone-435), whose rows take vice-city. Gate: welcome-to-vice-city, as the Vice-Dale flamingo, hoop, card, WAiNK and street art rows (hoop-025). Line: type, name and Vice City only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-stunt-jump-locations/
+            title: "PowerPyx: all stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-stunt-jump-locations/
+            title: "The Click: GTA 6 stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://mapmaster.io/games/grand-theft-auto-6/guides/Stunt%20Jump
+            title: "MapMaster: GTA 6 stunt jumps"
+            accessed: 2026-12-20
+      - id: stunt-jump-065
+        area: vice-dale-county
+        section: "Stunt Jumps"
+        location: "Stunt jump: Interstate 97 West, Vice-Dale County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Interstate 97 West: PowerPyx (tier A) number 65, Vice-Dale County. The Click and MapMaster print the same name and county. The Click is a PowerPyx-chain copy and MapMaster is unranked, so best-guess (owner ruling 2, 2026-12-20). Neither The Click nor MapMaster ties a place beyond the county to this jump. Area: vice-dale-county; PowerPyx gives the county and no district, and no stunt guide read ties a district to this jump. Gate: welcome-to-vice-city, as the Vice-Dale flamingo, hoop, card, WAiNK and street art rows (hoop-025). Line: type, name and Vice-Dale County only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-stunt-jump-locations/
+            title: "PowerPyx: all stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-stunt-jump-locations/
+            title: "The Click: GTA 6 stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://mapmaster.io/games/grand-theft-auto-6/guides/Stunt%20Jump
+            title: "MapMaster: GTA 6 stunt jumps"
+            accessed: 2026-12-20
+      - id: stunt-jump-066
+        area: vice-dale-county
+        section: "Stunt Jumps"
+        location: "Stunt jump: Interstate 97 East, Vice-Dale County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Interstate 97 East: PowerPyx (tier A) number 66, Vice-Dale County. The Click and MapMaster print the same name and county. The Click is a PowerPyx-chain copy and MapMaster is unranked, so best-guess (owner ruling 2, 2026-12-20). Neither The Click nor MapMaster ties a place beyond the county to this jump. Area: vice-dale-county; PowerPyx gives the county and no district, and no stunt guide read ties a district to this jump. Gate: welcome-to-vice-city, as the Vice-Dale flamingo, hoop, card, WAiNK and street art rows (hoop-025). Line: type, name and Vice-Dale County only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-stunt-jump-locations/
+            title: "PowerPyx: all stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-stunt-jump-locations/
+            title: "The Click: GTA 6 stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://mapmaster.io/games/grand-theft-auto-6/guides/Stunt%20Jump
+            title: "MapMaster: GTA 6 stunt jumps"
+            accessed: 2026-12-20
+      - id: stunt-jump-067
+        area: vice-city
+        section: "Stunt Jumps"
+        location: "Stunt jump: Mastodon U.S.A, Vice City."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Mastodon U.S.A: PowerPyx (tier A) number 67, Vice-Dale County. The Click and MapMaster print the same name and county. The Click is a PowerPyx-chain copy and MapMaster is unranked, so best-guess (owner ruling 2, 2026-12-20). Neither The Click nor MapMaster ties a place beyond the county to this jump. Area: vice-city. The Click puts a Mastodon factory in Crosstown (street-art-cone-246), whose rows take vice-city. Gate: welcome-to-vice-city, as the Vice-Dale flamingo, hoop, card, WAiNK and street art rows (hoop-025). Line: type, name and Vice City only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-stunt-jump-locations/
+            title: "PowerPyx: all stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-stunt-jump-locations/
+            title: "The Click: GTA 6 stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://mapmaster.io/games/grand-theft-auto-6/guides/Stunt%20Jump
+            title: "MapMaster: GTA 6 stunt jumps"
+            accessed: 2026-12-20
+      - id: stunt-jump-068
+        area: vice-dale-county
+        section: "Stunt Jumps"
+        location: "Stunt jump: Blackwell Sandrock, Vice-Dale County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Blackwell Sandrock: PowerPyx (tier A) number 68, Vice-Dale County. The Click and MapMaster print the same name and county. The Click is a PowerPyx-chain copy and MapMaster is unranked, so best-guess (owner ruling 2, 2026-12-20). Neither The Click nor MapMaster ties a place beyond the county to this jump. Area: vice-dale-county; PowerPyx gives the county and no district, and no stunt guide read ties a district to this jump. Gate: welcome-to-vice-city, as the Vice-Dale flamingo, hoop, card, WAiNK and street art rows (hoop-025). Line: type, name and Vice-Dale County only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-stunt-jump-locations/
+            title: "PowerPyx: all stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-stunt-jump-locations/
+            title: "The Click: GTA 6 stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://mapmaster.io/games/grand-theft-auto-6/guides/Stunt%20Jump
+            title: "MapMaster: GTA 6 stunt jumps"
+            accessed: 2026-12-20
+      - id: stunt-jump-069
+        area: la-perle
+        section: "Stunt Jumps"
+        location: "Stunt jump: La Perle Parking Lot, Vice City."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "La Perle Parking Lot: PowerPyx (tier A) number 69, Vice-Dale County. The Click and MapMaster print the same name and county. The Click is a PowerPyx-chain copy and MapMaster is unranked, so best-guess (owner ruling 2, 2026-12-20). Neither The Click nor MapMaster says where it is beyond the county, apart from the name. Area: la-perle, by the in-game name. Gate: welcome-to-vice-city, as the Vice-Dale flamingo, hoop, card, WAiNK and street art rows (hoop-025). Line: type, name and Vice City only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-stunt-jump-locations/
+            title: "PowerPyx: all stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-stunt-jump-locations/
+            title: "The Click: GTA 6 stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://mapmaster.io/games/grand-theft-auto-6/guides/Stunt%20Jump
+            title: "MapMaster: GTA 6 stunt jumps"
+            accessed: 2026-12-20
+      - id: stunt-jump-070
+        area: vice-dale-county
+        section: "Stunt Jumps"
+        location: "Stunt jump: Vice-Dale Police Parking, Vice-Dale County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Vice-Dale Police Parking: PowerPyx (tier A) number 70, Vice-Dale County. The Click and MapMaster print the same name and county. The Click is a PowerPyx-chain copy and MapMaster is unranked, so best-guess (owner ruling 2, 2026-12-20). Neither The Click nor MapMaster ties a place beyond the county to this jump. Area: vice-dale-county; PowerPyx gives the county and no district, and no stunt guide read ties a district to this jump. Gate: welcome-to-vice-city, as the Vice-Dale flamingo, hoop, card, WAiNK and street art rows (hoop-025). Line: type, name and Vice-Dale County only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-stunt-jump-locations/
+            title: "PowerPyx: all stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-stunt-jump-locations/
+            title: "The Click: GTA 6 stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://mapmaster.io/games/grand-theft-auto-6/guides/Stunt%20Jump
+            title: "MapMaster: GTA 6 stunt jumps"
+            accessed: 2026-12-20
+      - id: stunt-jump-071
+        area: vice-dale-county
+        section: "Stunt Jumps"
+        location: "Stunt jump: Apollo Aggregates South, Vice-Dale County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Apollo Aggregates South: PowerPyx (tier A) number 71, Vice-Dale County. The Click and MapMaster print the same name and county. The Click is a PowerPyx-chain copy and MapMaster is unranked, so best-guess (owner ruling 2, 2026-12-20). Neither The Click nor MapMaster ties a place beyond the county to this jump. Area: vice-dale-county, as stunt-jump-021; PowerPyx gives the county and no district. cards-narcos-23 has Apollo Aggregates' warehouse in vice-dale-county. Gate: welcome-to-vice-city, as the Vice-Dale flamingo, hoop, card, WAiNK and street art rows (hoop-025). Line: type, name and Vice-Dale County only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-stunt-jump-locations/
+            title: "PowerPyx: all stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-stunt-jump-locations/
+            title: "The Click: GTA 6 stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://mapmaster.io/games/grand-theft-auto-6/guides/Stunt%20Jump
+            title: "MapMaster: GTA 6 stunt jumps"
+            accessed: 2026-12-20
+      - id: stunt-jump-072
+        area: vice-dale-county
+        section: "Stunt Jumps"
+        location: "Stunt jump: Leone Street, Vice-Dale County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Leone Street: PowerPyx (tier A) number 72, Vice-Dale County. The Click and MapMaster print the same name and county. The Click is a PowerPyx-chain copy and MapMaster is unranked, so best-guess (owner ruling 2, 2026-12-20). Neither The Click nor MapMaster ties a place beyond the county to this jump. Area: vice-dale-county; PowerPyx gives the county and no district, and no stunt guide read ties a district to this jump. Gate: welcome-to-vice-city, as the Vice-Dale flamingo, hoop, card, WAiNK and street art rows (hoop-025). Line: type, name and Vice-Dale County only. (2026-12-23)"
         sources:
           - url: https://www.powerpyx.com/gta-6-all-stunt-jump-locations/
             title: "PowerPyx: all stunt jump locations"
