@@ -44,7 +44,7 @@ All notable changes to this project are documented in this file. The format is b
   - Four airport jumps (031 to 033 and 036) drop "VCIA" from the in-game name and say Vice City airport, since VCIA is a word of the later main mission title VCIA Takedown (owner ruling 4, 2026-12-23).
   - Areas: Hamlet (019), Salton (037), Vice City (038 to 040, Tequesta), Downtown Vice City (042), otherwise Vice-Dale County. Lines: type, name and place only.
   - Conflict: MapMaster lists West Vice-Dale County Broken Bridge (027) under Kelly County; the row follows PowerPyx and The Click.
-  - Sources: PowerPyx, The Click and MapMaster on every row; `lib/test-fixtures/spot-summaries.ts` gains their research notes. The source-text check flags 0 of 27 against each jump's own entries; it leaves out four guide sentences that describe the county's or city's ramps as a whole and name no jump.
+  - Sources: PowerPyx, The Click and MapMaster on every row; `lib/test-fixtures/spot-summaries.ts` gains their research notes. The source-text check flags 0 of 27 against each jump's own entries. It leaves out four guide sentences that describe the county's or city's ramps as a whole and name no jump; with them it flags 9, on common words such as stunt, jump and Vice City.
 
 ### Fixed
 
