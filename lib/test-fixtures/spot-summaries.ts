@@ -7162,6 +7162,147 @@ export const SPOT_SUMMARY_LINES: Record<string, string[]> = {
     "Listed under Mariana County (MapMaster).",
     "A bend in the river, where a thin strip of land divides road and water (The Click).",
   ],
+  "stunt-jump-018": [
+    "Vice-Dale County, number 18 (PowerPyx).",
+    "In the Vice-Dale County list (The Click).",
+    "Listed under Vice-Dale County (MapMaster).",
+  ],
+  "stunt-jump-019": [
+    "Vice-Dale County, number 19 (PowerPyx).",
+    "In the Vice-Dale County list (The Click).",
+    "Listed under Vice-Dale County (MapMaster).",
+  ],
+  "stunt-jump-020": [
+    "Vice-Dale County, number 20 (PowerPyx).",
+    "In the Vice-Dale County list (The Click).",
+    "Listed under Vice-Dale County (MapMaster).",
+  ],
+  "stunt-jump-021": [
+    "Vice-Dale County, number 21 (PowerPyx).",
+    "In the Vice-Dale County list (The Click).",
+    "Listed under Vice-Dale County (MapMaster).",
+  ],
+  "stunt-jump-022": [
+    "Vice-Dale County, number 22 (PowerPyx).",
+    "In the Vice-Dale County list (The Click).",
+    "Listed under Vice-Dale County (MapMaster).",
+    "In Southside; go up the garage to its roof, where a wooden ramp waits (The Click).",
+  ],
+  "stunt-jump-023": [
+    "Vice-Dale County, number 23 (PowerPyx).",
+    "In the Vice-Dale County list (The Click).",
+    "Listed under Vice-Dale County (MapMaster).",
+  ],
+  "stunt-jump-024": [
+    "Vice-Dale County, number 24 (PowerPyx).",
+    "In the Vice-Dale County list (The Click).",
+    "Listed under Vice-Dale County (MapMaster).",
+  ],
+  "stunt-jump-025": [
+    "Vice-Dale County, number 25 (PowerPyx).",
+    "In the Vice-Dale County list (The Click).",
+    "Listed under Vice-Dale County (MapMaster).",
+  ],
+  "stunt-jump-026": [
+    "Vice-Dale County, number 26 (PowerPyx).",
+    "In the Vice-Dale County list (The Click).",
+    "Listed under Vice-Dale County (MapMaster).",
+  ],
+  "stunt-jump-027": [
+    "Vice-Dale County, number 27 (PowerPyx).",
+    "In the Vice-Dale County list (The Click).",
+    "Listed under Kelly County (MapMaster).",
+  ],
+  "stunt-jump-028": [
+    "Vice-Dale County, number 28 (PowerPyx).",
+    "In the Vice-Dale County list (The Click).",
+    "Listed under Vice-Dale County (MapMaster).",
+  ],
+  "stunt-jump-029": [
+    "Vice-Dale County, number 29 (PowerPyx).",
+    "In the Vice-Dale County list (The Click).",
+    "Listed under Vice-Dale County (MapMaster).",
+  ],
+  "stunt-jump-030": [
+    "Vice-Dale County, number 30 (PowerPyx).",
+    "In the Vice-Dale County list (The Click).",
+    "Listed under Vice-Dale County (MapMaster).",
+  ],
+  "stunt-jump-031": [
+    "Vice-Dale County, number 31 (PowerPyx).",
+    "In the Vice-Dale County list (The Click).",
+    "Listed under Vice-Dale County (MapMaster).",
+    "One of a few airport ramps bunched closely together (MapMaster).",
+  ],
+  "stunt-jump-032": [
+    "Vice-Dale County, number 32 (PowerPyx).",
+    "In the Vice-Dale County list (The Click).",
+    "Listed under Vice-Dale County (MapMaster).",
+    "The jump goes from the roof of this car park over to the Manatee one (The Click).",
+  ],
+  "stunt-jump-033": [
+    "Vice-Dale County, number 33 (PowerPyx).",
+    "In the Vice-Dale County list (The Click).",
+    "Listed under Vice-Dale County (MapMaster).",
+    "One of a few airport ramps bunched closely together (MapMaster).",
+  ],
+  "stunt-jump-034": [
+    "Vice-Dale County, number 34 (PowerPyx).",
+    "In the Vice-Dale County list (The Click).",
+    "Listed under Vice-Dale County (MapMaster).",
+  ],
+  "stunt-jump-035": [
+    "Vice-Dale County, number 35 (PowerPyx).",
+    "In the Vice-Dale County list (The Click).",
+    "Listed under Vice-Dale County (MapMaster).",
+  ],
+  "stunt-jump-036": [
+    "Vice-Dale County, number 36 (PowerPyx).",
+    "In the Vice-Dale County list (The Click).",
+    "Listed under Vice-Dale County (MapMaster).",
+    "Take off at the building site next door and fly across El Joven Boulevard (The Click).",
+    "One of a few airport ramps bunched closely together (MapMaster).",
+  ],
+  "stunt-jump-037": [
+    "Vice-Dale County, number 37 (PowerPyx).",
+    "In the Vice-Dale County list (The Click).",
+    "Listed under Vice-Dale County (MapMaster).",
+  ],
+  "stunt-jump-038": [
+    "Vice-Dale County, number 38 (PowerPyx).",
+    "In the Vice-Dale County list (The Click).",
+    "Listed under Vice-Dale County (MapMaster).",
+  ],
+  "stunt-jump-039": [
+    "Vice-Dale County, number 39 (PowerPyx).",
+    "In the Vice-Dale County list (The Click).",
+    "Listed under Vice-Dale County (MapMaster).",
+  ],
+  "stunt-jump-040": [
+    "Vice-Dale County, number 40 (PowerPyx).",
+    "In the Vice-Dale County list (The Click).",
+    "Listed under Vice-Dale County (MapMaster).",
+  ],
+  "stunt-jump-041": [
+    "Vice-Dale County, number 41 (PowerPyx).",
+    "In the Vice-Dale County list (The Click).",
+    "Listed under Vice-Dale County (MapMaster).",
+  ],
+  "stunt-jump-042": [
+    "Vice-Dale County, number 42 (PowerPyx).",
+    "In the Vice-Dale County list (The Click).",
+    "Listed under Vice-Dale County (MapMaster).",
+  ],
+  "stunt-jump-043": [
+    "Vice-Dale County, number 43 (PowerPyx).",
+    "In the Vice-Dale County list (The Click).",
+    "Listed under Vice-Dale County (MapMaster).",
+  ],
+  "stunt-jump-044": [
+    "Vice-Dale County, number 44 (PowerPyx).",
+    "In the Vice-Dale County list (The Click).",
+    "Listed under Vice-Dale County (MapMaster).",
+  ],
   "stunt-jump-073": [
     "Leonard County, number 73 (PowerPyx).",
     "In the Leonard County list (The Click).",
