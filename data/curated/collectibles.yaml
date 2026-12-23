@@ -22333,11 +22333,11 @@ sets:
       - id: stunt-jump-003
         area: leonida-keys
         section: "Stunt Jumps"
-        location: "Stunt jump: Saltrock Bridge West, between Abismo Key and the Mile Zero base, Leonida Keys."
+        location: "Stunt jump: Saltrock Bridge West, on the route linking Mile Zero with Abismo Key, Leonida Keys."
         visible_after_mission: gone-fishing
         evidence:
           basis: best-guess
-          note: "Saltrock Bridge West: PowerPyx (tier A) number 3, Mariana County. The Click and MapMaster print the same name and county. The Click is a PowerPyx-chain copy and MapMaster is unranked, so best-guess (owner ruling 2, 2026-12-20). Agreed detail, in the line: The Click has the crossing running from Abismo Key to Mile Zero Air Station, and MapMaster puts it on the lower road of the bridge connecting the two. Left out: abandoned, south of the main highway and the western broken span (The Click only); lower road (MapMaster only). Area: leonida-keys, between Abismo Key and Mile Zero; precedents flamingo-003, flamingo-005. Gate: gone-fishing, the set's gate; no source read locks this jump behind a mission. (2026-12-23)"
+          note: "Saltrock Bridge West: PowerPyx (tier A) number 3, Mariana County. The Click and MapMaster print the same name and county. The Click is a PowerPyx-chain copy and MapMaster is unranked, so best-guess (owner ruling 2, 2026-12-20). Agreed detail, in the line: The Click has the crossing running from Abismo Key to Mile Zero Air Station, and MapMaster puts it on the lower road of the bridge connecting the two. The line says Mile Zero, not Air Station, for the copy rule. Left out: abandoned, south of the main highway and the western broken span (The Click only); lower road (MapMaster only). Area: leonida-keys, between Abismo Key and Mile Zero; precedents flamingo-003, flamingo-005. Gate: gone-fishing, the set's gate; no source read locks this jump behind a mission. (2026-12-23)"
         sources:
           - url: https://www.powerpyx.com/gta-6-all-stunt-jump-locations/
             title: "PowerPyx: all stunt jump locations"
@@ -22351,11 +22351,11 @@ sets:
       - id: stunt-jump-004
         area: leonida-keys
         section: "Stunt Jumps"
-        location: "Stunt jump: Saltrock Bridge East, between Abismo Key and the Mile Zero base, Leonida Keys."
+        location: "Stunt jump: Saltrock Bridge East, on the route linking Mile Zero with Abismo Key, Leonida Keys."
         visible_after_mission: gone-fishing
         evidence:
           basis: best-guess
-          note: "Saltrock Bridge East: PowerPyx (tier A) number 4, Mariana County. The Click and MapMaster print the same name and county. The Click is a PowerPyx-chain copy and MapMaster is unranked, so best-guess (owner ruling 2, 2026-12-20). Agreed detail, in the line: The Click has the crossing running from Abismo Key to Mile Zero Air Station, and MapMaster puts it on the lower road of the bridge connecting the two. Left out: the eastern break above the water, away from the airfield (The Click only); lower road (MapMaster only). Area: leonida-keys, between Abismo Key and Mile Zero; precedents flamingo-003, flamingo-005. Gate: gone-fishing, the set's gate; no source read locks this jump behind a mission. (2026-12-23)"
+          note: "Saltrock Bridge East: PowerPyx (tier A) number 4, Mariana County. The Click and MapMaster print the same name and county. The Click is a PowerPyx-chain copy and MapMaster is unranked, so best-guess (owner ruling 2, 2026-12-20). Agreed detail, in the line: The Click has the crossing running from Abismo Key to Mile Zero Air Station, and MapMaster puts it on the lower road of the bridge connecting the two. The line says Mile Zero, not Air Station, for the copy rule. Left out: the eastern break above the water, away from the airfield (The Click only); lower road (MapMaster only). Area: leonida-keys, between Abismo Key and Mile Zero; precedents flamingo-003, flamingo-005. Gate: gone-fishing, the set's gate; no source read locks this jump behind a mission. (2026-12-23)"
         sources:
           - url: https://www.powerpyx.com/gta-6-all-stunt-jump-locations/
             title: "PowerPyx: all stunt jump locations"
