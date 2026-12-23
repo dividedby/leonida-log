@@ -22279,7 +22279,7 @@ sets:
     visible_after_mission: gone-fishing
     evidence:
       basis: best-guess
-      note: One counter for all four types (130 stunt jumps, 202 under-the-bridges, 40 knife flights, 25 base jumps), because the 100% figure and the trophy count any mix (PowerPyx, KeenGamer). No source gates stunts to a mission, so the first free-roam mission is used. Cunning Stunts is already visible from the prologue in trophies.yaml. The VI Field Guide route row "free roam, after the credits" is route advice, not a gate. Trophy wording varies between 250 stunt jumps and 250 unique stunts.
+      note: 'One counter for all four types (130 stunt jumps, 202 under-the-bridges, 40 knife flights, 25 base jumps), because the 100% figure and the trophy count any mix (PowerPyx, KeenGamer). No source gates stunts to a mission, so the first free-roam mission is used. Cunning Stunts is already visible from the prologue in trophies.yaml. The VI Field Guide route row "free roam, after the credits" is route advice, not a gate. Trophy wording varies between 250 stunt jumps and 250 unique stunts. Every stunt has an in-game name, shown on Map > Exploration > Stunt Spots by type (PowerPyx). Owner rulings (2026-12-20): 1 spots, section by type (`total: 397`, `completion_target: 300` unchanged, no `counts`, no `unit`; each spot''s `section` is Stunt Jumps, Under the Bridges, Knife Flights or Base Jumps; ids `stunt-jump-NNN`, `bridge-NNN`, `knife-flight-NN`, `base-jump-NN` in PowerPyx''s order, the bridges in its route order, 001 to 202; `area` per row); 2 name and county, best-guess (each row rests on PowerPyx plus one other guide, The Click, MapMaster or gta.wiki, agreeing on the name; basis best-guess since The Click copies PowerPyx; the line is type, in-game name and district or county, with no description unless two guides agree on it); 3 about 12 PRs: jumps 4 by county (Mariana and Leonard 30, Vice-Dale 55 in two, Kelly and Lummox 45), bridges 6 (about 34 each), knife flights 1 (40), base jumps 1 (25); a PR may exceed 40. The VI Field Guide has no stunt pages, so there is no second independent source. Listed so far: stunt jumps in Mariana and Leonard counties (30 of 397); until all 397 are listed the set keeps its hand counter.'
     sources:
       - url: https://www.powerpyx.com/gta-6-all-stunt-jump-locations/
         title: "PowerPyx: all stunt jump locations"
@@ -22293,6 +22293,547 @@ sets:
       - url: https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/
         title: "KeenGamer: GTA 6 trophy guide and platinum roadmap"
         accessed: 2026-11-29
+    spots:
+      - id: stunt-jump-001
+        area: leonida-keys
+        section: "Stunt Jumps"
+        location: "Stunt jump: Mile Zero Air Station South, Leonida Keys."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "Mile Zero Air Station South: PowerPyx (tier A) number 1, Mariana County. The Click and MapMaster print the same name and county. The Click is a PowerPyx-chain copy and MapMaster is unranked, so best-guess (owner ruling 2, 2026-12-20). Neither The Click nor MapMaster gives a place beyond the county. Area: leonida-keys. The Mile Zero base has no area of its own; precedent flamingo-003. Gate: gone-fishing, the set's gate; no source read locks this jump behind a mission. Line: type, name and Leonida Keys only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-stunt-jump-locations/
+            title: "PowerPyx: all stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-stunt-jump-locations/
+            title: "The Click: GTA 6 stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://mapmaster.io/games/grand-theft-auto-6/guides/Stunt%20Jump
+            title: "MapMaster: GTA 6 stunt jumps"
+            accessed: 2026-12-20
+      - id: stunt-jump-002
+        area: leonida-keys
+        section: "Stunt Jumps"
+        location: "Stunt jump: Mile Zero Air Station Southeast, Leonida Keys."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "Mile Zero Air Station Southeast: PowerPyx (tier A) number 2, Mariana County. The Click and MapMaster print the same name and county. The Click is a PowerPyx-chain copy and MapMaster is unranked, so best-guess (owner ruling 2, 2026-12-20). Left out, The Click only: a dirt mound near the southern access road leading over the perimeter fence, and a possible wanted level on landing inside. Area: leonida-keys. The Mile Zero base has no area of its own; precedent flamingo-003. Gate: gone-fishing, the set's gate; no source read locks this jump behind a mission. Line: type, name and Leonida Keys only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-stunt-jump-locations/
+            title: "PowerPyx: all stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-stunt-jump-locations/
+            title: "The Click: GTA 6 stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://mapmaster.io/games/grand-theft-auto-6/guides/Stunt%20Jump
+            title: "MapMaster: GTA 6 stunt jumps"
+            accessed: 2026-12-20
+      - id: stunt-jump-003
+        area: leonida-keys
+        section: "Stunt Jumps"
+        location: "Stunt jump: Saltrock Bridge West, between Abismo Key and the Mile Zero base, Leonida Keys."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "Saltrock Bridge West: PowerPyx (tier A) number 3, Mariana County. The Click and MapMaster print the same name and county. The Click is a PowerPyx-chain copy and MapMaster is unranked, so best-guess (owner ruling 2, 2026-12-20). Agreed detail, in the line: The Click has the crossing running from Abismo Key to Mile Zero Air Station, and MapMaster puts it on the lower road of the bridge connecting the two. Left out: abandoned, south of the main highway and the western broken span (The Click only); lower road (MapMaster only). Area: leonida-keys, between Abismo Key and Mile Zero; precedents flamingo-003, flamingo-005. Gate: gone-fishing, the set's gate; no source read locks this jump behind a mission. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-stunt-jump-locations/
+            title: "PowerPyx: all stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-stunt-jump-locations/
+            title: "The Click: GTA 6 stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://mapmaster.io/games/grand-theft-auto-6/guides/Stunt%20Jump
+            title: "MapMaster: GTA 6 stunt jumps"
+            accessed: 2026-12-20
+      - id: stunt-jump-004
+        area: leonida-keys
+        section: "Stunt Jumps"
+        location: "Stunt jump: Saltrock Bridge East, between Abismo Key and the Mile Zero base, Leonida Keys."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "Saltrock Bridge East: PowerPyx (tier A) number 4, Mariana County. The Click and MapMaster print the same name and county. The Click is a PowerPyx-chain copy and MapMaster is unranked, so best-guess (owner ruling 2, 2026-12-20). Agreed detail, in the line: The Click has the crossing running from Abismo Key to Mile Zero Air Station, and MapMaster puts it on the lower road of the bridge connecting the two. Left out: the eastern break above the water, away from the airfield (The Click only); lower road (MapMaster only). Area: leonida-keys, between Abismo Key and Mile Zero; precedents flamingo-003, flamingo-005. Gate: gone-fishing, the set's gate; no source read locks this jump behind a mission. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-stunt-jump-locations/
+            title: "PowerPyx: all stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-stunt-jump-locations/
+            title: "The Click: GTA 6 stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://mapmaster.io/games/grand-theft-auto-6/guides/Stunt%20Jump
+            title: "MapMaster: GTA 6 stunt jumps"
+            accessed: 2026-12-20
+      - id: stunt-jump-005
+        area: key-lento
+        section: "Stunt Jumps"
+        location: "Stunt jump: Key Lento Bridge West, Leonida Keys."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "Key Lento Bridge West: PowerPyx (tier A) number 5, Mariana County. The Click and MapMaster print the same name and county. The Click is a PowerPyx-chain copy and MapMaster is unranked, so best-guess (owner ruling 2, 2026-12-20). Left out: the damaged narrow bridge beside the main one and the gap on its southwest (The Click only); the lower road of the Key Lento to Abismo Key bridge (MapMaster only). MapMaster alone says it can be done during Hey Arnold!; that is no lock, so it is left out. Area: key-lento, by the in-game name; precedent flamingo-006. Gate: gone-fishing, the set's gate; no source read locks this jump behind a mission. Line: type, name and Leonida Keys only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-stunt-jump-locations/
+            title: "PowerPyx: all stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-stunt-jump-locations/
+            title: "The Click: GTA 6 stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://mapmaster.io/games/grand-theft-auto-6/guides/Stunt%20Jump
+            title: "MapMaster: GTA 6 stunt jumps"
+            accessed: 2026-12-20
+      - id: stunt-jump-006
+        area: key-lento
+        section: "Stunt Jumps"
+        location: "Stunt jump: Key Lento Bridge East, Leonida Keys."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "Key Lento Bridge East: PowerPyx (tier A) number 6, Mariana County. The Click and MapMaster print the same name and county. The Click is a PowerPyx-chain copy and MapMaster is unranked, so best-guess (owner ruling 2, 2026-12-20). Left out: the same narrow span and its eastern marker (The Click only); the lower road of the Key Lento to Abismo Key bridge (MapMaster only). MapMaster alone says it can be done during Hey Arnold!; that is no lock, so it is left out. Area: key-lento, by the in-game name; precedent flamingo-006. Gate: gone-fishing, the set's gate; no source read locks this jump behind a mission. Line: type, name and Leonida Keys only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-stunt-jump-locations/
+            title: "PowerPyx: all stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-stunt-jump-locations/
+            title: "The Click: GTA 6 stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://mapmaster.io/games/grand-theft-auto-6/guides/Stunt%20Jump
+            title: "MapMaster: GTA 6 stunt jumps"
+            accessed: 2026-12-20
+      - id: stunt-jump-007
+        area: key-lento
+        section: "Stunt Jumps"
+        location: "Stunt jump: Schlott Construction Key Lento, Leonida Keys."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "Schlott Construction Key Lento: PowerPyx (tier A) number 7, Mariana County. The Click and MapMaster print the same name and county. The Click is a PowerPyx-chain copy and MapMaster is unranked, so best-guess (owner ruling 2, 2026-12-20). Left out, The Click only: a dumpster ramp at the unfinished flats in central Key Lento. Area: key-lento, by the in-game name; precedent flamingo-006. Gate: gone-fishing, the set's gate; no source read locks this jump behind a mission. Line: type, name and Leonida Keys only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-stunt-jump-locations/
+            title: "PowerPyx: all stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-stunt-jump-locations/
+            title: "The Click: GTA 6 stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://mapmaster.io/games/grand-theft-auto-6/guides/Stunt%20Jump
+            title: "MapMaster: GTA 6 stunt jumps"
+            accessed: 2026-12-20
+      - id: stunt-jump-008
+        area: mariana-county
+        section: "Stunt Jumps"
+        location: "Stunt jump: Ocean Sound Road, at the construction site on Corsair Key, Mariana County."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "Ocean Sound Road: PowerPyx (tier A) number 8, Mariana County. The Click and MapMaster print the same name and county. The Click is a PowerPyx-chain copy and MapMaster is unranked, so best-guess (owner ruling 2, 2026-12-20). Agreed detail, in the line: The Click names a construction site on southern Corsair Key, and MapMaster a construction yard off the Corsair Key highway (it spells it Carsair). Left out: the southern end and dumpster ramp (The Click only); the parking lot and the road to Vice-Dale County (MapMaster only). Area: mariana-county; Corsair Key precedent flamingo-011. Gate: gone-fishing, the set's gate; no source read locks this jump behind a mission. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-stunt-jump-locations/
+            title: "PowerPyx: all stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-stunt-jump-locations/
+            title: "The Click: GTA 6 stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://mapmaster.io/games/grand-theft-auto-6/guides/Stunt%20Jump
+            title: "MapMaster: GTA 6 stunt jumps"
+            accessed: 2026-12-20
+      - id: stunt-jump-009
+        area: mariana-county
+        section: "Stunt Jumps"
+        location: "Stunt jump: Southpoint Airfield, Mariana County."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "Southpoint Airfield: PowerPyx (tier A) number 9, Mariana County. The Click and MapMaster print the same name and county. The Click is a PowerPyx-chain copy and MapMaster is unranked, so best-guess (owner ruling 2, 2026-12-20). Left out, The Click only: a dirt mound at the southern end of the runway area. Area: mariana-county. PowerPyx gives the county and no district, and no guide read gives one. Gate: gone-fishing, the set's gate; no source read locks this jump behind a mission. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-stunt-jump-locations/
+            title: "PowerPyx: all stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-stunt-jump-locations/
+            title: "The Click: GTA 6 stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://mapmaster.io/games/grand-theft-auto-6/guides/Stunt%20Jump
+            title: "MapMaster: GTA 6 stunt jumps"
+            accessed: 2026-12-20
+      - id: stunt-jump-010
+        area: grassrivers
+        section: "Stunt Jumps"
+        location: "Stunt jump: Longneck Trail, Mariana County."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "Longneck Trail: PowerPyx (tier A) number 10, Mariana County. The Click and MapMaster print the same name and county. The Click is a PowerPyx-chain copy and MapMaster is unranked, so best-guess (owner ruling 2, 2026-12-20). Left out: the water gap between the trail's two road forks (The Click only); the dirt road in southeastern Cottonmouth Lake Swamp (MapMaster only). Area: grassrivers; waink-vibrant-pond's note has Longneck Trl at Cottonmouth Lake (VI Field Guide), an area that row puts in grassrivers. Gate: gone-fishing, the set's gate; no source read locks this jump behind a mission. Line: type, name and Mariana County only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-stunt-jump-locations/
+            title: "PowerPyx: all stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-stunt-jump-locations/
+            title: "The Click: GTA 6 stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://mapmaster.io/games/grand-theft-auto-6/guides/Stunt%20Jump
+            title: "MapMaster: GTA 6 stunt jumps"
+            accessed: 2026-12-20
+      - id: stunt-jump-011
+        area: mariana-county
+        section: "Stunt Jumps"
+        location: "Stunt jump: US Route 82 Construction, Mariana County."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "US Route 82 Construction: PowerPyx (tier A) number 11, Mariana County. The Click and MapMaster print the same name and county. The Click is a PowerPyx-chain copy and MapMaster is unranked, so best-guess (owner ruling 2, 2026-12-20). Neither The Click nor MapMaster gives a place beyond the county. Area: mariana-county. PowerPyx gives the county and no district, and no guide read gives one. Gate: gone-fishing, the set's gate; no source read locks this jump behind a mission. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-stunt-jump-locations/
+            title: "PowerPyx: all stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-stunt-jump-locations/
+            title: "The Click: GTA 6 stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://mapmaster.io/games/grand-theft-auto-6/guides/Stunt%20Jump
+            title: "MapMaster: GTA 6 stunt jumps"
+            accessed: 2026-12-20
+      - id: stunt-jump-012
+        area: mariana-county
+        section: "Stunt Jumps"
+        location: "Stunt jump: Goliath Global Quarry Railroad, Mariana County."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "Goliath Global Quarry Railroad: PowerPyx (tier A) number 12, Mariana County. The Click and MapMaster print the same name and county. The Click is a PowerPyx-chain copy and MapMaster is unranked, so best-guess (owner ruling 2, 2026-12-20). Left out, The Click only: the small rise beside the tracks at the southern end. Area: mariana-county. No guide read gives the quarry a district, so it takes the county. Gate: gone-fishing, the set's gate; no source read locks this jump behind a mission. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-stunt-jump-locations/
+            title: "PowerPyx: all stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-stunt-jump-locations/
+            title: "The Click: GTA 6 stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://mapmaster.io/games/grand-theft-auto-6/guides/Stunt%20Jump
+            title: "MapMaster: GTA 6 stunt jumps"
+            accessed: 2026-12-20
+      - id: stunt-jump-013
+        area: mariana-county
+        section: "Stunt Jumps"
+        location: "Stunt jump: Goliath Global Quarry Storage, Mariana County."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "Goliath Global Quarry Storage: PowerPyx (tier A) number 13, Mariana County. The Click and MapMaster print the same name and county. The Click is a PowerPyx-chain copy and MapMaster is unranked, so best-guess (owner ruling 2, 2026-12-20). Left out, The Click only: the large rock pile near the centre of the site. Area: mariana-county. No guide read gives the quarry a district, so it takes the county. Gate: gone-fishing, the set's gate; no source read locks this jump behind a mission. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-stunt-jump-locations/
+            title: "PowerPyx: all stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-stunt-jump-locations/
+            title: "The Click: GTA 6 stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://mapmaster.io/games/grand-theft-auto-6/guides/Stunt%20Jump
+            title: "MapMaster: GTA 6 stunt jumps"
+            accessed: 2026-12-20
+      - id: stunt-jump-014
+        area: mariana-county
+        section: "Stunt Jumps"
+        location: "Stunt jump: Goliath Global Quarry Heap, Mariana County."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "Goliath Global Quarry Heap: PowerPyx (tier A) number 14, Mariana County. The Click and MapMaster print the same name and county. The Click is a PowerPyx-chain copy and MapMaster is unranked, so best-guess (owner ruling 2, 2026-12-20). Left out, The Click only: metal ramp sheets along the central quarry's cliff track. Area: mariana-county. No guide read gives the quarry a district, so it takes the county. Gate: gone-fishing, the set's gate; no source read locks this jump behind a mission. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-stunt-jump-locations/
+            title: "PowerPyx: all stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-stunt-jump-locations/
+            title: "The Click: GTA 6 stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://mapmaster.io/games/grand-theft-auto-6/guides/Stunt%20Jump
+            title: "MapMaster: GTA 6 stunt jumps"
+            accessed: 2026-12-20
+      - id: stunt-jump-015
+        area: mariana-county
+        section: "Stunt Jumps"
+        location: "Stunt jump: Goliath Global Quarry Lakeside, Mariana County."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "Goliath Global Quarry Lakeside: PowerPyx (tier A) number 15, Mariana County. The Click and MapMaster print the same name and county. The Click is a PowerPyx-chain copy and MapMaster is unranked, so best-guess (owner ruling 2, 2026-12-20). Left out, The Click only: the sand pile against the west-side brick wall. Area: mariana-county. No guide read gives the quarry a district, so it takes the county. Gate: gone-fishing, the set's gate; no source read locks this jump behind a mission. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-stunt-jump-locations/
+            title: "PowerPyx: all stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-stunt-jump-locations/
+            title: "The Click: GTA 6 stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://mapmaster.io/games/grand-theft-auto-6/guides/Stunt%20Jump
+            title: "MapMaster: GTA 6 stunt jumps"
+            accessed: 2026-12-20
+      - id: stunt-jump-016
+        area: mariana-county
+        section: "Stunt Jumps"
+        location: "Stunt jump: Goliath Global Quarry Conveyor, Mariana County."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "Goliath Global Quarry Conveyor: PowerPyx (tier A) number 16, Mariana County. The Click and MapMaster print the same name and county. The Click is a PowerPyx-chain copy and MapMaster is unranked, so best-guess (owner ruling 2, 2026-12-20). Left out, The Click only: the mound by the main warehouse, launching across the conveyor towards the roof. Area: mariana-county. No guide read gives the quarry a district, so it takes the county. Gate: gone-fishing, the set's gate; no source read locks this jump behind a mission. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-stunt-jump-locations/
+            title: "PowerPyx: all stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-stunt-jump-locations/
+            title: "The Click: GTA 6 stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://mapmaster.io/games/grand-theft-auto-6/guides/Stunt%20Jump
+            title: "MapMaster: GTA 6 stunt jumps"
+            accessed: 2026-12-20
+      - id: stunt-jump-017
+        area: mariana-county
+        section: "Stunt Jumps"
+        location: "Stunt jump: Nehrling River, Mariana County."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "Nehrling River: PowerPyx (tier A) number 17, Mariana County. The Click and MapMaster print the same name and county. The Click is a PowerPyx-chain copy and MapMaster is unranked, so best-guess (owner ruling 2, 2026-12-20). Left out, The Click only: the river bend where a narrow strip of land separates road and water. Area: mariana-county; Nehrling River precedent cards-ratface-05. Gate: gone-fishing, the set's gate; no source read locks this jump behind a mission. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-stunt-jump-locations/
+            title: "PowerPyx: all stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-stunt-jump-locations/
+            title: "The Click: GTA 6 stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://mapmaster.io/games/grand-theft-auto-6/guides/Stunt%20Jump
+            title: "MapMaster: GTA 6 stunt jumps"
+            accessed: 2026-12-20
+      - id: stunt-jump-073
+        area: leonard-county
+        section: "Stunt Jumps"
+        location: "Stunt jump: Lake Leonida Lock South, Leonard County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Lake Leonida Lock South: PowerPyx (tier A) number 73, Leonard County. The Click and MapMaster print the same name. The Click is a PowerPyx-chain copy and MapMaster is unranked, so best-guess (owner ruling 2, 2026-12-20). Conflict: MapMaster alone lists it under Kelly County; the row follows PowerPyx and The Click, Leonard County. Neither The Click nor MapMaster gives any other place. Area: leonard-county. Gate: welcome-to-vice-city, as the flamingo, hoop, card and WAiNK Leonard County rows (flamingo-098). Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-stunt-jump-locations/
+            title: "PowerPyx: all stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-stunt-jump-locations/
+            title: "The Click: GTA 6 stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://mapmaster.io/games/grand-theft-auto-6/guides/Stunt%20Jump
+            title: "MapMaster: GTA 6 stunt jumps"
+            accessed: 2026-12-20
+      - id: stunt-jump-074
+        area: leonard-county
+        section: "Stunt Jumps"
+        location: "Stunt jump: Waste Transfer Services Lake, Leonard County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Waste Transfer Services Lake: PowerPyx (tier A) number 74, Leonard County. The Click and MapMaster print the same name and county. The Click is a PowerPyx-chain copy and MapMaster is unranked, so best-guess (owner ruling 2, 2026-12-20). Left out, MapMaster only: by the lake on the northern side of South Leonard County. Area: leonard-county; PowerPyx gives the county and no district. Gate: welcome-to-vice-city, as the flamingo, hoop, card and WAiNK Leonard County rows (flamingo-098). Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-stunt-jump-locations/
+            title: "PowerPyx: all stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-stunt-jump-locations/
+            title: "The Click: GTA 6 stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://mapmaster.io/games/grand-theft-auto-6/guides/Stunt%20Jump
+            title: "MapMaster: GTA 6 stunt jumps"
+            accessed: 2026-12-20
+      - id: stunt-jump-075
+        area: leonard-county
+        section: "Stunt Jumps"
+        location: "Stunt jump: Waste Transfer Services Pond, Leonard County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Waste Transfer Services Pond: PowerPyx (tier A) number 75, Leonard County. The Click and MapMaster print the same name and county. The Click is a PowerPyx-chain copy and MapMaster is unranked, so best-guess (owner ruling 2, 2026-12-20). Left out, MapMaster only: next to a pond on the south side of Leonard County. Area: leonard-county; PowerPyx gives the county and no district. Gate: welcome-to-vice-city, as the flamingo, hoop, card and WAiNK Leonard County rows (flamingo-098). Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-stunt-jump-locations/
+            title: "PowerPyx: all stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-stunt-jump-locations/
+            title: "The Click: GTA 6 stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://mapmaster.io/games/grand-theft-auto-6/guides/Stunt%20Jump
+            title: "MapMaster: GTA 6 stunt jumps"
+            accessed: 2026-12-20
+      - id: stunt-jump-076
+        area: leonard-county
+        section: "Stunt Jumps"
+        location: "Stunt jump: Waste Transfer Services North, Leonard County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Waste Transfer Services North: PowerPyx (tier A) number 76, Leonard County. The Click and MapMaster print the same name and county. The Click is a PowerPyx-chain copy and MapMaster is unranked, so best-guess (owner ruling 2, 2026-12-20). Left out, MapMaster only: the northern end of an unpaved road on the south side of Leonard County. Area: leonard-county; PowerPyx gives the county and no district. Gate: welcome-to-vice-city, as the flamingo, hoop, card and WAiNK Leonard County rows (flamingo-098). Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-stunt-jump-locations/
+            title: "PowerPyx: all stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-stunt-jump-locations/
+            title: "The Click: GTA 6 stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://mapmaster.io/games/grand-theft-auto-6/guides/Stunt%20Jump
+            title: "MapMaster: GTA 6 stunt jumps"
+            accessed: 2026-12-20
+      - id: stunt-jump-077
+        area: leonard-county
+        section: "Stunt Jumps"
+        location: "Stunt jump: Waste Transfer Services South, Leonard County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Waste Transfer Services South: PowerPyx (tier A) number 77, Leonard County. The Click and MapMaster print the same name and county. The Click is a PowerPyx-chain copy and MapMaster is unranked, so best-guess (owner ruling 2, 2026-12-20). Left out, MapMaster only: the southern end of an unpaved road on the south side of Leonard County. Area: leonard-county; PowerPyx gives the county and no district. Gate: welcome-to-vice-city, as the flamingo, hoop, card and WAiNK Leonard County rows (flamingo-098). Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-stunt-jump-locations/
+            title: "PowerPyx: all stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-stunt-jump-locations/
+            title: "The Click: GTA 6 stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://mapmaster.io/games/grand-theft-auto-6/guides/Stunt%20Jump
+            title: "MapMaster: GTA 6 stunt jumps"
+            accessed: 2026-12-20
+      - id: stunt-jump-078
+        area: leonard-county
+        section: "Stunt Jumps"
+        location: "Stunt jump: Lake Bonner Construction East, Leonard County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Lake Bonner Construction East: PowerPyx (tier A) number 78, Leonard County. The Click and MapMaster print the same name and county. The Click is a PowerPyx-chain copy and MapMaster is unranked, so best-guess (owner ruling 2, 2026-12-20). Neither The Click nor MapMaster gives a place beyond the county. Area: leonard-county; PowerPyx gives the county and no district. Gate: welcome-to-vice-city, as the flamingo, hoop, card and WAiNK Leonard County rows (flamingo-098). Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-stunt-jump-locations/
+            title: "PowerPyx: all stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-stunt-jump-locations/
+            title: "The Click: GTA 6 stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://mapmaster.io/games/grand-theft-auto-6/guides/Stunt%20Jump
+            title: "MapMaster: GTA 6 stunt jumps"
+            accessed: 2026-12-20
+      - id: stunt-jump-079
+        area: leonard-county
+        section: "Stunt Jumps"
+        location: "Stunt jump: Lake Bonner Construction West, Leonard County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Lake Bonner Construction West: PowerPyx (tier A) number 79, Leonard County. The Click and MapMaster print the same name and county. The Click is a PowerPyx-chain copy and MapMaster is unranked, so best-guess (owner ruling 2, 2026-12-20). Neither The Click nor MapMaster gives a place beyond the county. Area: leonard-county; PowerPyx gives the county and no district. Gate: welcome-to-vice-city, as the flamingo, hoop, card and WAiNK Leonard County rows (flamingo-098). Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-stunt-jump-locations/
+            title: "PowerPyx: all stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-stunt-jump-locations/
+            title: "The Click: GTA 6 stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://mapmaster.io/games/grand-theft-auto-6/guides/Stunt%20Jump
+            title: "MapMaster: GTA 6 stunt jumps"
+            accessed: 2026-12-20
+      - id: stunt-jump-080
+        area: leonard-county
+        section: "Stunt Jumps"
+        location: "Stunt jump: Thundergulf, Leonard County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Thundergulf: PowerPyx (tier A) number 80, Leonard County. The Click prints the same name and county; MapMaster spells it Thundergolf, and the line follows PowerPyx and The Click. The Click is a PowerPyx-chain copy and MapMaster is unranked, so best-guess (owner ruling 2, 2026-12-20). Neither The Click nor MapMaster gives a place beyond the county. Area: leonard-county; PowerPyx gives the county and no district. Gate: welcome-to-vice-city, as the flamingo, hoop, card and WAiNK Leonard County rows (flamingo-098). Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-stunt-jump-locations/
+            title: "PowerPyx: all stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-stunt-jump-locations/
+            title: "The Click: GTA 6 stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://mapmaster.io/games/grand-theft-auto-6/guides/Stunt%20Jump
+            title: "MapMaster: GTA 6 stunt jumps"
+            accessed: 2026-12-20
+      - id: stunt-jump-081
+        area: leonard-county
+        section: "Stunt Jumps"
+        location: "Stunt jump: Lake Leonida Lock East, Leonard County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Lake Leonida Lock East: PowerPyx (tier A) number 81, Leonard County. The Click and MapMaster print the same name and county. The Click is a PowerPyx-chain copy and MapMaster is unranked, so best-guess (owner ruling 2, 2026-12-20). Left out, MapMaster only: by the river on the north side of Belville. No second guide names Belville, so the area stays leonard-county. Area: leonard-county. Gate: welcome-to-vice-city, as the flamingo, hoop, card and WAiNK Leonard County rows (flamingo-098). Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-stunt-jump-locations/
+            title: "PowerPyx: all stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-stunt-jump-locations/
+            title: "The Click: GTA 6 stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://mapmaster.io/games/grand-theft-auto-6/guides/Stunt%20Jump
+            title: "MapMaster: GTA 6 stunt jumps"
+            accessed: 2026-12-20
+      - id: stunt-jump-082
+        area: leonard-county
+        section: "Stunt Jumps"
+        location: "Stunt jump: Richard Barebone Overpass South, Leonard County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Richard Barebone Overpass South: PowerPyx (tier A) number 82, Leonard County. The Click and MapMaster print the same name and county. The Click is a PowerPyx-chain copy and MapMaster is unranked, so best-guess (owner ruling 2, 2026-12-20). Left out, MapMaster only: near the I-97 highway on the north side of Leonard County. Area: leonard-county; PowerPyx gives the county and no district. Gate: welcome-to-vice-city, as the flamingo, hoop, card and WAiNK Leonard County rows (flamingo-098). Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-stunt-jump-locations/
+            title: "PowerPyx: all stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-stunt-jump-locations/
+            title: "The Click: GTA 6 stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://mapmaster.io/games/grand-theft-auto-6/guides/Stunt%20Jump
+            title: "MapMaster: GTA 6 stunt jumps"
+            accessed: 2026-12-20
+      - id: stunt-jump-083
+        area: leonard-county
+        section: "Stunt Jumps"
+        location: "Stunt jump: Richard Barebone Overpass North, Leonard County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Richard Barebone Overpass North: PowerPyx (tier A) number 83, Leonard County. The Click and MapMaster print the same name and county. The Click is a PowerPyx-chain copy and MapMaster is unranked, so best-guess (owner ruling 2, 2026-12-20). Left out, MapMaster only: near the I-97 highway on the north side of Leonard County. Area: leonard-county; PowerPyx gives the county and no district. Gate: welcome-to-vice-city, as the flamingo, hoop, card and WAiNK Leonard County rows (flamingo-098). Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-stunt-jump-locations/
+            title: "PowerPyx: all stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-stunt-jump-locations/
+            title: "The Click: GTA 6 stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://mapmaster.io/games/grand-theft-auto-6/guides/Stunt%20Jump
+            title: "MapMaster: GTA 6 stunt jumps"
+            accessed: 2026-12-20
+      - id: stunt-jump-084
+        area: leonard-county
+        section: "Stunt Jumps"
+        location: "Stunt jump: The Free State of Henry Perculay, Leonard County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "The Free State of Henry Perculay: PowerPyx (tier A) number 84, Leonard County. The Click and MapMaster print the same name and county. The Click is a PowerPyx-chain copy and MapMaster is unranked, so best-guess (owner ruling 2, 2026-12-20). Left out, MapMaster only: above a small pond in the northwestern part of North Leonard County. Area: leonard-county; PowerPyx gives the county and no district. Gate: welcome-to-vice-city, as the flamingo, hoop, card and WAiNK Leonard County rows (flamingo-098). Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-stunt-jump-locations/
+            title: "PowerPyx: all stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-stunt-jump-locations/
+            title: "The Click: GTA 6 stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://mapmaster.io/games/grand-theft-auto-6/guides/Stunt%20Jump
+            title: "MapMaster: GTA 6 stunt jumps"
+            accessed: 2026-12-20
+      - id: stunt-jump-085
+        area: leonard-county
+        section: "Stunt Jumps"
+        location: "Stunt jump: Kalaga River, Leonard County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Kalaga River: PowerPyx (tier A) number 85, Leonard County. The Click and MapMaster print the same name and county. The Click is a PowerPyx-chain copy and MapMaster is unranked, so best-guess (owner ruling 2, 2026-12-20). Left out, MapMaster only: along the road on the western edge of North Leonard County. Area: leonard-county; PowerPyx gives the county and no district. Gate: welcome-to-vice-city, as the flamingo, hoop, card and WAiNK Leonard County rows (flamingo-098). Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-stunt-jump-locations/
+            title: "PowerPyx: all stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-stunt-jump-locations/
+            title: "The Click: GTA 6 stunt jump locations"
+            accessed: 2026-12-20
+          - url: https://mapmaster.io/games/grand-theft-auto-6/guides/Stunt%20Jump
+            title: "MapMaster: GTA 6 stunt jumps"
+            accessed: 2026-12-20
   - id: vehicles
     name: Vehicles discovered
     group: discovery
