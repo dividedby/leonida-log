@@ -42,11 +42,14 @@
 # (parseCurated rejects it), so the post-credits return point lives here only
 # (open question in docs/design.md).
 #
-# Sunset: free roam is closed from Starting
-# From Zero until the Honest Abe cutscene at the end of the closed stretch: it
-# triggers the first time you leave the penthouse after Operation Savage Glory
-# (gtabase, PowerPyx, WarFuel video 6:52). Checking shows $0 greyed out from the
-# opening of Starting From Zero and is restored after Operation Savage Glory
+# Sunset: free roam is closed from Starting From Zero until Honest Abe, at the end
+# of the closed stretch. That mission starts the first time you leave the penthouse
+# after Operation Savage Glory; its cutscene plays at Abe's office, and the open
+# world is fully back when you walk out (IGN, PowerPyx; gtabase repeats PowerPyx;
+# WarFuel video 6:52). GameWith puts the return one step earlier, on clearing
+# Operation Savage Glory; the later line is kept (ADR 0008). Checking shows $0
+# greyed out from the opening of Starting From Zero and is restored after Operation
+# Savage Glory
 # (frozen, not lost). Weapons, equipment and outfits come back at the end of
 # Operation Savage Glory in the Pegassi penthouse (PowerPyx, gtabase, HUD toast).
 # Suite 701 stops being home at the end of Starting From Zero (IGN, gtabase, PowerPyx).
@@ -63,16 +66,31 @@
 # possibly a hangout edge case; a lead only, not curated until a second report agrees.
 # Manual saves: manual saving is unavailable after you pick up the front-desk note for
 # about 40 minutes to 1 hour 45 by player reports (first-hand: r/GTA6 1ym1bmu, the
-# poster and several commenters; save-garage issue 381); autosaves still run as each
-# mission ends. No source says when saving returns, so this is not tied to the free
-# roam line, and it is an advice item (sunset-manual-save), not a lost entry.
-# NOT listed because needs-confirmation: gtasixvicecity maps the point of no return
-# to the mission after Sunset.
+# poster and several commenters; save-garage issue 381; r/GTAVI 1ynv5kp reports the
+# same lock without a duration); autosaves still run as each mission ends. It returns
+# between Chapter 5 missions, before free roam does: a first-hand stream
+# (SideArms4Reason yqKLWAK_N_I) makes a manual save in a new slot after VC Baby
+# (2:37:50 to 2:38:10), before Operation Savage Glory. At 1:39:40 in the same stream
+# a mission (Bird in the Hand) is active and the frames show no greyed-out Save
+# Game, so that moment is no proof of the block (saving is usually off during any
+# mission, PowerPyx). It may return as early as the end of Taking Liberties, where
+# IGN says the long string of missions ends; no source shows a save there. So this
+# is not tied to the free roam line, and it is an advice item (sunset-manual-save),
+# not a lost entry.
+# The point of no return stays at Sunset: gtasixvicecity puts it one mission later,
+# but that mission starts as soon as Sunset ends (IGN), and KeenGamer names Sunset.
 #
-# Not lost at Tourist Trap: Key Lento shops (Rusty Anchor, The Siren's Chest, Chuck's). The area
-# is hostile for part of Chapter 2, then reachable again (IGN, VGC); IGN's 100% guide
-# still counts The Siren's Chest among the Smash 'n' Grabs. The Rusty Anchor merch
-# stays in stock; only the Ring the Bell! offer ends.
+# Not lost at Tourist Trap: Key Lento shops (Rusty Anchor, The Siren's Chest, Chuck's). IGN calls
+# the area's activities off limits throughout Chapter 2 because the pair are Wanted there, but a
+# player reports buying clothes back at the thrift store in that chapter (Reddit 1ys1n8y, the
+# original post; 1ysdj50 is a repost). The zone clears in Chapter 3: at Car Service (PowerPyx, the
+# later and safer bound) or Meet the Heders (Push Square, "from our experience").
+# Rusty Anchor: two players used it in Chapter 4 (Reddit 1ys1n8y comment 19ukthrn2u9z8, 1y49xen
+# comment 19ttfhq06hg10). The Siren's Chest: jewelry stores only become robbable in Chapter 3
+# (PowerPyx), and IGN's 100% guide counts it among the Smash 'n' Grabs; that shows it can be robbed,
+# not that the clerk still sells. Chuck's: IGN's Chapter 3 sticky bomb advice names it (single
+# source); no first-hand visit after the gate found. The Rusty Anchor merch stays in stock; only the
+# Ring the Bell! offer ends. Round 12 (6-tourist-trap-lost-list-completeness#2).
 #
 # Tourist Trap: free roam returns after Recalibration; Chapter 1 free roam ends only when you approach Lucia, which starts Tourist Trap (IGN's Recalibration and Tourist Trap walkthroughs, gtabase, Leonipedia, VGC). PowerPyx's "last chance" sentence is templated on both pages and its own body contradicts it. Items use the gate itself as the line.
 # The Cartel Heist: Beebom, gta.wiki (a fan MediaWiki with revision history) and
@@ -196,6 +214,9 @@ gates:
       - url: https://www.powerpyx.com/gta-6-honest-abe-negotiate-a-deal-with-abe-walkthrough/
         title: "PowerPyx: Honest Abe (Negotiate a Deal with Abe) walkthrough"
         accessed: "2026-11-26"
+      - url: https://www.ign.com/wikis/gta-6/Honest_Abe_Walkthrough
+        title: "IGN: Honest Abe walkthrough"
+        accessed: "2026-12-24"
       - url: https://gameta.gg/gta6/guides/bank-account-buckme/
         title: "gameta: BuckMe bank account guide"
         accessed: "2026-11-26"

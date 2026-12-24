@@ -17,9 +17,10 @@
 # Not listed, on purpose: the Moreland 850 pickup inside Tourist Trap itself.
 # It can't be described without giving away the mission, and it falls after
 # the lock-in point.
-# Outfits: Playtheory's own save kept only the starting outfit; gameta says
-# wardrobe-saved accessories can be had again; IGN's Tourist Trap walkthrough and
-# KeenGamer say cosmetics carry over, so bought-outfits stays unverified.
+# Outfits: Playtheory's own save lost its bought clothes and kept a few items
+# (Tourist T-Shirt and Shorts named); Savia's video and a December Reddit player
+# report the same loss, so bought-outfits is verified. Which unique pieces stay
+# is unsettled, so none is named.
 # Collections tabs: guides disagree (PowerPyx lists five).
 # Donnie's Drop-Off: the box takes bags until Swamped, but first-hand players
 # report no payout for drops after Clear Skies; lost_at uses Clear Skies and the
@@ -668,7 +669,7 @@ items:
     evidence:
       basis: two-sources
       note: "romance: true (ADR 0019; read 2026-11-30): this is the meter's own how-to. KeenGamer, VGC and gtabase describe the four-level meter and what raises and lowers it; the 3-of-4 advice is IGN's. The Romance screen lists this row."
-    how_to: Answer her calls and texts, buy her food, drinks and clothes, do activities together and never leave her behind. Check the level in the Jason & Lucia menu. The meter can't drop below Running on Empty, but one story choice can end the romance for good, so keep it at level 3 of 4 or higher. Neglect can also lock you out of one ending.
+    how_to: Answer her calls and texts, buy her food, drinks and clothes, do activities together and never leave her behind. Check the level in the Jason & Lucia menu. The meter can't drop below Running on Empty, but a story choice can end the romance for good, so keep it at level 3 of 4 or higher. Neglect can also lock you out of one ending.
     sources:
       - url: https://www.gtabase.com/articles/gta-6/gta-6-jason-and-lucia-s-relationship-system-explained
         title: "gtabase: Jason and Lucia's relationship system explained"
@@ -735,24 +736,33 @@ items:
     before_gate: tourist-trap
     visible_after_mission: buck-me
     lost_at_mission: tourist-trap
-    verified: false
+    verified: true
     evidence:
-      basis: safe-bound
-      note: "IGN says cosmetics carry over; gameta suggests hats and glasses saved to the wardrobe stay (ambiguous wording). Playtheory's save lost bought clothes, so the loss is kept. The loss is a chapter-end rule, so no mission in the pair matters; the entry stays with the money items at buck-me. Buck Me now comes before Clean Up After Donnie (owner ruling, #55); the text names neither it nor anything later."
+      basis: first-hand
+      note: "Players report losing store-bought clothes at the chapter's end: Playtheory's own PS5 Pro save, Savia's own-game video, a second-playthrough player (r/GTA6 1ynynac, 2026-12-18) and several more in r/GTA6 1y2u982. Dissent: TheGamer and VI Field Guide's money page say bought clothing is kept, neither with a stated test, and gta6bugs credits one player with keeping everything. IGN's stored Tourist Trap page has no line on clothes carrying over, so the earlier 'IGN says cosmetics carry over' note is dropped. The November 30 patch fixed clothes vanishing from the wardrobe, so earlier reports may include that bug. Which unique pieces survive is mixed (yard-sale shirt, bar shirts, found hats), so none is named. The loss is a chapter-end rule, so no mission in the pair matters; the entry stays with the money items at buck-me. Buck Me now comes before Clean Up After Donnie (owner ruling, #55); the text names neither it nor anything later."
     how_to: "Outfits you buy in this chapter don't carry over, though a few wardrobe items do. Tattoos and haircuts carry over."
     sources:
       - url: https://playtheorymedia.com/gta-6-before-you-finish-chapter-1/
         title: "Playtheory Media: before you finish Chapter 1 (own PS5 Pro save)"
-        accessed: "2026-11-25"
+        accessed: "2026-12-24"
       - url: https://gameta.gg/gta6/guides/missables/
         title: "gameta: GTA 6 missables"
         accessed: "2026-11-26"
-      - url: https://www.ign.com/wikis/gta-6/Tourist_Trap_Walkthrough
-        title: "IGN: Tourist Trap walkthrough"
-        accessed: "2026-11-26"
       - url: https://www.thegamer.com/gta-6s-act-1-has-a-big-point-of-no-return-and-youll-lose-everything/
         title: "TheGamer: Act 1's point of no return"
-        accessed: "2026-11-26"
+        accessed: "2026-12-24"
+      - url: https://www.youtube.com/watch?v=igR9Zm9dA9Y
+        title: "Savia (YouTube): Chapter 1 outfits gone in Chapter 2, tested in own game; description read"
+        accessed: "2026-12-24"
+      - url: https://www.reddit.com/comments/1ynynac/
+        title: "Reddit r/GTA6 (first-hand): store clothes gone on a second playthrough"
+        accessed: "2026-12-24"
+      - url: https://www.reddit.com/comments/1y2u982/
+        title: "Reddit r/GTA6 (first-hand): several players lost store-bought clothes after Chapter 1"
+        accessed: "2026-12-24"
+      - url: https://vifieldguide.com/guides/money/
+        title: "VI Field Guide: money (dissent, says clothes stay)"
+        accessed: "2026-12-24"
 
   - id: mandys-cigars
     title: Pick up Mandy's cigar box

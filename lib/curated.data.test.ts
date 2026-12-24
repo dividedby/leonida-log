@@ -1190,7 +1190,7 @@ describe("real curated data", () => {
     it("names Sunset, its own gate, as the talk's mission and no other mission", () => {
       const first = romance.stakes.lines[0];
       expect(first).toMatch(
-        /^Right after Sunset, Jason and Lucia talk about staying together\./,
+        /^Right after Sunset, Jason and Lucia talk about staying together,/,
       );
       const all = romance.stakes.lines.join(" ");
       const named = data.missions

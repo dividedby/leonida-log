@@ -344,7 +344,7 @@ items:
     before_gate: checking-out
     visible_after_mission: daily-driver
     verified: true
-    how_to: "Moses only registers cars with no tracker. Get the car resprayed at his shop, then register it. The first registration is free; later ones cost a fee based on the car's value. To keep more cars you need an empty garage slot: buy garages in the Real Estate app, the cheapest at about $4,000. Cars with a standard tracker can be cleaned elsewhere, but only later in the story. Registered cars stay yours after the gate, but they start the next chapter in the Port Gellhorn impound: collect them once the town's heat dies down, or have Scooter Bros Premium fetch one, which uses all three free daily drop-offs."
+    how_to: "Moses only registers cars with no tracker. Get the car resprayed at his shop, then register it. The first registration is free; later ones cost a fee based on the car's value. To keep more cars you need an empty garage slot: buy garages in the Real Estate app, the cheapest at $5,000. Cars with a standard tracker can be cleaned elsewhere, but only later in the story. Registered cars stay yours after the gate, but they start the next chapter in the Port Gellhorn impound: collect them once the town's heat dies down, or have Scooter Bros Premium fetch one, which uses all three free daily drop-offs."
     location: Moses' auto shop, Port Gellhorn.
     poi: moses-auto-shop
     sources:
@@ -378,6 +378,9 @@ items:
       - url: https://www.gtabase.com/gta-6/strangers/collect-moses-gift
         title: "gtabase: Collect Moses' Gift stranger mission"
         accessed: "2026-11-29"
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-garage-locations-and-prices/
+        title: "KeenGamer: all garage locations and prices"
+        accessed: "2026-12-24"
 
   - id: avery-pawn-job
     title: Take the Hit Avery Pawn job
@@ -497,24 +500,26 @@ items:
         title: "gta.wiki: Key Lento"
         accessed: "2026-11-29"
   - id: mud-club-vendors
-    title: Use the Mud Club vendors and merch stand
+    title: Buy from the Mud Club merch stand
     category: Money
     before_gate: checking-out
     visible_after_mission: afternoon-delight
-    lost_at_mission: checking-out
-    verified: false
+    verified: true
     evidence:
-      basis: best-guess
-      note: "Game Checklists relays player reports (given as player claims) that the Mud Club BBQ tent, merch stand and yard-sale Genuine Cowboy Hat ($35) stop after Chapter 2; PowerPyx lists the stalls with no chapter limit; Beebom and Output Lag say Billy's questline carries on. Sirloin's run shows no return after Checking Out. The earliest plausible end is kept."
-    how_to: Buy anything you want from the Mud Club's BBQ tent, merch stand and yard sale, including the $35 Genuine Cowboy Hat, before you leave the motel for good.
+      basis: first-hand
+      note: "The merch stand is not lost at the gate: two players in r/GTAoutfits 1ynrb7k bought there in Chapter 4, against Game Checklists' relayed claim that it stops after Chapter 2. No one reports a visit after the credits. The south-west entrance rests on one player; others put the stand elsewhere in the grounds. The BBQ tent has no reliable evidence either way, so the text says to use it now instead of the item carrying a close. The yard-sale hat was never at the Mud Club and is its own item, cowboy-hat. Round 12 (3-early-chapter-mission-scoped-missables#18, 4-post-story-unlocks#12)."
+    how_to: "The merch stand sells Mud Club clothes and accessories for Jason and Lucia. It isn't marked on the map and is easy to miss: look near the south-west entrance, well in from the road. It keeps selling, so there's no rush. If you want something from the BBQ tent, get it while you're here, because it may not stay."
     location: The Mud Club, Kelly County.
     area: ambrosia
     sources:
-      - url: https://game-checklists.com/gta6/guides/missables/
-        title: "Game Checklists: GTA 6 missables"
-        accessed: "2026-11-26"
+      - url: https://www.reddit.com/comments/1ynrb7k/_/19uawerer5g2t/
+        title: "r/GTAoutfits 1ynrb7k: first-hand, bought at the merch stand late in Chapter 4 (plus #19uawwjrktfhe)"
+        accessed: "2026-12-24"
       - url: https://www.powerpyx.com/gta-6-all-street-food-vendors-locations/
         title: "PowerPyx: all street food vendors locations"
+        accessed: "2026-11-26"
+      - url: https://game-checklists.com/gta6/guides/missables/
+        title: "Game Checklists: GTA 6 missables"
         accessed: "2026-11-26"
       - url: https://beebom.com/gta-6-chapter-2-missables-items/
         title: "Beebom: GTA 6 Chapter 2 missable items"
@@ -522,3 +527,43 @@ items:
       - url: https://gta.wiki/w/Mud_Club
         title: "gta.wiki: Mud Club"
         accessed: "2026-11-28"
+
+  - id: cowboy-hat
+    title: Buy the Genuine Cowboy Hat at the yard sale
+    category: Collectibles
+    before_gate: checking-out
+    visible_after_mission: afternoon-delight
+    verified: true
+    evidence:
+      basis: two-sources
+      note: "Not lost at the gate: Vandal says the hat can't be missed, and players bought it in Chapters 3 and 4 and after the story (r/GirlsGTA 1yoefn9, Reddit 1y09alw and 1ykicdt). Others never got the sale to return in Chapter 3 or later, so the text says to buy it on sight. IGN and VGC open it in Chapter 2; the shipped afternoon-delight is kept as the later bound. Price: Vandal gives $5 for Jason and $35 for Lucia, and allthings.how also gives $5 for Jason; Beebom, VGC and KeenGamer give only $35. Split from mud-club-vendors in round 12 (3-early-chapter-mission-scoped-missables#18)."
+    how_to: "Look for a daytime yard sale outside a blue house with a tall American flag. The hat is on the couch, on top of a guitar case. Jason pays $5 and Lucia pays $35, and one purchase puts it in both wardrobes. The sale isn't always there: if the lawn is empty, come back another day. Buy the hat the first time you see it, because the sale can be slow to return."
+    location: The bend of Orchard Avenue, southern Port Gellhorn, north of the raceway and south of Moses' auto shop.
+    area: port-gellhorn
+    aliases:
+      - "Arthur Morgan's hat"
+    sources:
+      - url: https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/sombrero-de-arthur-morgan
+        title: "Vandal: Arthur Morgan's hat (Spanish)"
+        accessed: "2026-12-24"
+      - url: https://www.ign.com/wikis/gta-6/How_to_Get_Arthur_Morgan%27s_Hat
+        title: "IGN: how to get Arthur Morgan's hat"
+        accessed: "2026-12-24"
+      - url: https://www.videogameschronicle.com/guide/gta-6-arthur-morgan-hat-location/
+        title: "VGC: Arthur Morgan hat location"
+        accessed: "2026-12-24"
+      - url: https://beebom.com/gta-6-arthur-morgans-hat/
+        title: "Beebom: Arthur Morgan's hat"
+        accessed: "2026-12-24"
+      - url: https://allthings.how/gta-6-cowboy-hat-location/
+        title: "allthings.how: cowboy hat location"
+        accessed: "2026-12-24"
+      - url: https://www.reddit.com/comments/1yoefn9/_/19uhvxf4yvbr4/
+        title: "r/GirlsGTA 1yoefn9: first-hand, hat bought several hours into Chapter 3"
+        accessed: "2026-12-24"
+      - url: https://www.reddit.com/comments/1y09alw/_/19to8ngcrkl6t/
+        title: "r/GTA6 1y09alw: first-hand, yard sale found at the end of Chapter 4"
+        accessed: "2026-12-24"
+      - url: https://www.reddit.com/comments/1ykicdt/_/19u3yiv1aw03m/
+        title: "Reddit 1ykicdt: first-hand, hat bought after the story"
+        accessed: "2026-12-24"

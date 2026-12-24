@@ -971,7 +971,7 @@ trophies:
     links: []
     evidence:
       basis: two-sources
-      note: "Only the eight purchasable garages count ($160,000 in all); the free and reward garages do not. PowerPyx: they unlock after daily-driver. Forum threads report the trophy possibly bugged."
+      note: "Only the eight purchasable garages count ($200,000 in all, or $160,000 with the 20% BuckMe Gold discount); the free and reward garages do not. PowerPyx: they unlock after daily-driver. Forum threads report the trophy possibly bugged."
     sources:
       - url: https://psnprofiles.com/trophies/43531-grand-theft-auto-vi
         title: "PSNProfiles: Grand Theft Auto VI trophies"
@@ -979,6 +979,9 @@ trophies:
       - url: https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/
         title: "KeenGamer: GTA 6 trophy guide and platinum roadmap"
         accessed: 2026-11-29
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-garage-locations-and-prices/
+        title: "KeenGamer: all garage locations and prices"
+        accessed: 2026-12-24
   - id: on-the-spot
     name: On the Spot
     grade: Bronze
