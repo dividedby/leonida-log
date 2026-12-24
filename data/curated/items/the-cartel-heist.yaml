@@ -119,7 +119,10 @@ items:
     visible_after_mission: dubious-provenance
     lost_at_mission: the-cartel-heist
     verified: true
-    how_to: "If you turned down Halifax's offer for the statue, he texts about a day later. Call him and agree before this chapter ends, or the rest of his job is gone for good. If he doesn't pick up, keep calling. If you handed the statue over, nothing expires here, but finishing his job before the heist is the safe line."
+    evidence:
+      basis: two-sources
+      note: "Watch (round 12): IGN (choice page, Chapter 3 missables and walkthrough) and KeenGamer's Halifax guide say he offers the Crowex Octane 'Bobby Ambrose' only the first time; IGN's walkthrough says he doesn't leave it as a guarantee, meaning collateral, on the callback. Three first-hand players who refused and then went back to him report no watch (1y2dquj, through the end of his line; 1y5wbuz; 1yfc6c3). Whether another copy exists is disputed: IGN's watch list and PowerPyx label the Palmer Fishing Warehouse watch 'Elite' 'Bobby Ambrose' Gold and KeenGamer's watch guide treats it as the same collectible, but KeenGamer's robbery page calls it a women's watch for Lucia. In 1ypj3oq a player who refused Halifax looted the warehouse and the watch didn't show in his inventory; a commenter, not clearly first-hand, says it is the separate gold and black Elite, and the player agreed from a map, so that thread is not proof. The text therefore doesn't say the watch is lost for good. It isn't needed for 100%: any 70 of 79 styles count (PowerPyx)."
+    how_to: "Halifax offers his own watch, a Crowex Octane, in exchange for the statue only the first time he asks, so hand the statue over then if you want it from him. If you turned him down, he texts about a day later. Call him and agree before this chapter ends, or the rest of his job is gone for good. If he doesn't pick up, keep calling. If you handed the statue over, his job doesn't expire here, but finishing it before the heist is the safe line."
     sources:
       - url: https://www.gtabase.com/gta-6/missions/dubious-provenance
         title: "gtabase: Dubious Provenance mission"
@@ -133,6 +136,30 @@ items:
       - url: https://metaforge.app/gta-6/gta-6-dubious-provenance-walkthrough
         title: "MetaForge: Dubious Provenance walkthrough"
         accessed: "2026-11-26"
+      - url: https://www.ign.com/wikis/gta-6/Trust_or_Don%27t_Trust_Halifax
+        title: "IGN: trust or don't trust Halifax"
+        accessed: "2026-12-24"
+      - url: https://www.ign.com/wikis/gta-6/All_Chapter_3_Missables
+        title: "IGN: all Chapter 3 missables"
+        accessed: "2026-12-24"
+      - url: https://www.keengamer.com/articles/guides/gta-6-benedict-halifax-full-dubious-provenance-walkthrough/
+        title: "KeenGamer: Benedict Halifax and Dubious Provenance walkthrough"
+        accessed: "2026-12-24"
+      - url: https://www.powerpyx.com/gta-6-all-luxury-watches-locations/
+        title: "PowerPyx: all luxury watches locations"
+        accessed: "2026-12-24"
+      - url: https://www.reddit.com/comments/1y5wbuz/
+        title: "Reddit r/GTA6unmoderated: first-hand, no watch after refusing and calling back"
+        accessed: "2026-12-24"
+      - url: https://www.reddit.com/comments/1y2dquj/
+        title: "Reddit r/GTA6unmoderated: first-hand, refused, handed the statue over later and never got the watch"
+        accessed: "2026-12-24"
+      - url: https://www.reddit.com/comments/1yfc6c3/_/19ts102fh0u82/
+        title: "Reddit r/GTAVI: accepted after first refusing and never got the watch"
+        accessed: "2026-12-24"
+      - url: https://www.reddit.com/comments/1ypj3oq/
+        title: "Reddit r/GTA: refused Halifax, looted the warehouse watch and it didn't show in the inventory"
+        accessed: "2026-12-24"
 
   - id: race-against-yago
     title: Win Race Against Yago when the hourglass appears

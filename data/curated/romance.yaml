@@ -20,7 +20,7 @@
 # first-hand players in two threads name it, as do IGN, VGC, Polygon and
 # GamesRadar. Not So Hot (KeenGamer, gtabase, Insider Gaming) is the minority
 # label and lives only in that entry's `evidence`. No entry names an ending. The
-# one ending line rests on VGC alone, so it reads "can" and names none.
+# one ending line reads "can" and names none; see the stakes evidence.
 #
 # Gate: Coming Home for every entry but the stakes block (owner ruling). The
 # stakes block matches relationship-before-sunset: visible from Ocean Beach,
@@ -281,15 +281,15 @@ stakes:
   id: romance-stakes
   before_gate: sunset
   lines:
-    - "Right after Sunset, Jason and Lucia talk about staying together. The choice to split up can still come later, so keep the meter at level 3 of 4 or higher from then on."
-    - "At level 3 or 4 no breakup option comes up. At level 2 you can refuse it. At level 1 Lucia raises it and a timeout agrees."
+    - "Right after Sunset, Jason and Lucia talk about staying together, and at level 1 or 2 of 4 they can split up there. The same choice can come up again later, so keep the meter at level 3 or higher from then on."
+    - "At level 3 or 4 no breakup option comes up. At level 1 or 2 you can refuse it, but at level 1 Lucia raises it and a timeout agrees."
     - "A breakup is permanent. Jason and Lucia stay criminal partners either way."
     - "Neglect can also lock you out of one ending."
   visible_after_mission: ocean-beach
   lost_at_mission: sunset
   evidence:
     basis: two-sources
-    note: "IGN's and PowerPyx's Starting From Zero pages give the talk, and IGN gives its branches (as relationship-before-sunset does): at level 3 or 4 no breakup option comes up, at level 2 you can refuse it, at level 1 Lucia raises it and a timeout agrees; a breakup is permanent. Round 11: PowerPyx's Starting From Zero page (re-read 2026-12-17) gives the talk only in its quest description (they will discuss staying together or splitting up) and shows no level branches; IGN's page, re-read 2026-12-18 from the server copy, confirms the branches: at level 2 you can refuse, choosing to split brings a second ask, and a timeout there keeps them together; at level 1 Lucia floats the breakup and a timeout agrees to it. The branches rest on IGN alone (tier A). Game8 JP 844636 (tier A) and Beebom (independent footage and wording) put the actual split-up option at the start of a later mission, offered only at level 2 of 4 or lower and absent at 3 or higher; Critical Hits agrees. Most likely two scenes: a scripted talk after Sunset and the real choice later, so the text says only that the choice can come later and names no mission (ADR 0002); the warning stays gated at Sunset, the earliest plausible cutoff (ADR 0008). KeenGamer, gta.wiki and VGC say the couple can't split for good; they mean Jason and Lucia stay criminal partners, which doesn't conflict with a permanent romantic breakup (ADR 0019). The ending line rests on VGC alone (B), which says neglect makes you miss dialogue and mission options and makes one ending inaccessible; it is kept as a can-line with no confidence word and no source named in the app, names no ending, and the split is here: gtabase (B) says Hot Together is needed for the best ending, KeenGamer does not mention a lost ending, and PowerPyx's hub says relationship status doesn't matter for trophies. The text names Sunset, the block's own before_gate (ADR 0002: a gate may be named, as an item names its own). Gate: Ocean Beach, before Sunset, lost at Sunset, all matching relationship-before-sunset (the late guess, ADR 0008): the warning goes with the row it echoes."
+    note: "Two scenes, both with a real choice (round 12). First, Starting From Zero, right after Sunset: IGN (tier A) gives the prompts and KeenGamer's choices page (tier A, 2026-12-19) lists a stay-or-split choice there that only appears at a low level. IGN alone gives the branches: nothing at level 3 or 4; at level 2 you can refuse, and choosing to split brings a second ask where a timeout keeps them together; at level 1 Lucia raises it, you can still refuse, and a timeout agrees. PowerPyx's page has the talk only in its quest description. Second, the start of a later mission: Game8 JP 844636 and KeenGamer's endings guide (tier A) offer the split at level 2 or lower and not at 3 or higher. Beebom (B) also puts a stay-or-split prompt at that mission's meeting, with no numeric level and an image credited to another channel's video, so it carries no weight here. PowerPyx's all-endings guide says the couple break up before the ending at the worst level; IGN and KeenGamer show a choice there, so the text keeps the choice. The text says only that the choice can come up again and names no mission (ADR 0002); the warning stays gated at Sunset, where the first choice falls. Permanent: IGN says outright that the decision is final and the level becomes Breakdown, which cannot be changed. No second independent source says so for the first scene; KeenGamer says a split there makes certain endings unavailable. Gamertweak (2026-12-18, unranked, unsourced) says that talk isn't necessarily the final breakup, without saying a chosen split can be undone; it calls the later split irreversible. KeenGamer's relationship guide, gta.wiki and VGC say the couple can't split for good; they mean Jason and Lucia stay criminal partners (Game8 JP 844562 and GameWith 585610 say the same), which doesn't conflict with a permanent romantic breakup (ADR 0019). Ending line: Game8 JP 844636, PowerPyx's all-endings guide, GameWith 583253 and KeenGamer's endings guide (four tier A) need level 4 for the best ending. Player reports on Reddit (1yd91pw, 1ypltrk, Dec 2026) claim it at level 3 and level 1 without footage. The line holds on either reading, since neglect opens the split and the split rules that ending out (KeenGamer). It names no ending or level (ADR 0019). The text names Sunset, the block's own before_gate (ADR 0002). Gate: Ocean Beach, before Sunset, lost at Sunset, all matching relationship-before-sunset."
   sources:
     - url: https://www.ign.com/wikis/gta-6/Starting_From_Zero_Walkthrough
       title: "IGN: Starting From Zero walkthrough"
@@ -309,3 +309,15 @@ stakes:
     - url: https://beebom.com/gta-6-jason-lucia-break-up/
       title: "Beebom: can Jason and Lucia break up"
       accessed: "2026-12-17"
+    - url: https://www.keengamer.com/articles/guides/gta-6-all-story-mission-choices-and-consequences/
+      title: "KeenGamer: all story mission choices and consequences"
+      accessed: "2026-12-24"
+    - url: https://www.keengamer.com/articles/guides/gta-6-endings-guide-all-endings-and-how-to-get-the-best-one/
+      title: "KeenGamer: endings guide"
+      accessed: "2026-12-24"
+    - url: https://www.powerpyx.com/gta-6-all-endings-guide/
+      title: "PowerPyx: all endings guide"
+      accessed: "2026-12-24"
+    - url: https://gamewith.jp/gta6/583253
+      title: "GameWith JP: endings and conditions (Japanese)"
+      accessed: "2026-12-24"

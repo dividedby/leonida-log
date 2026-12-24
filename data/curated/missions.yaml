@@ -21,7 +21,10 @@
 #     VI Field Guide; PowerPyx (Bricked Up requires Hidden Charges); Trophygamers
 #     Part 78 then 80 and StoryDriven #46 then #47 (first-hand play order).
 #     Against: KeenGamer, Dexerto and XCageGame (one chain), VGC (tier B, no
-#     frame), Gfinity. boobies-red-bag's cutoff moves to the-cartel-heist.
+#     frame), Gfinity, and allthings.how's Story Recap (Bricked Up 25, Hidden
+#     Charges 26; its 27/27 frame pictures a cell tower at tile 26, which fits
+#     Hidden Charges). Recap order is not play order, so the first-hand play
+#     order stands. boobies-red-bag's cutoff moves to the-cartel-heist.
 #   - Chapter 4, Too Much Baggage before Dirty Work (KeenGamer: Dirty Work
 #     first). VI Field Guide; PowerPyx (Dirty Work requires Too Much Baggage);
 #     StoryDriven #60 then #64, Game Time Live #79 then #82, Trophygamers Part 95
@@ -87,7 +90,24 @@
 #     "Starting from Zero"; the game-text title of steal-the-zorrusso-for-randy is
 #     "Clonin' Keys, Makin' Gs" (NotHGM game text, IGN), the old title was its first
 #     objective. Slugs keep the old names.
-#   - 95: VGC (adds the same three, keeps Caught Slipping).
+#   - 95: VGC (22/13/28/25/7: adds the same three plus Spin on This, keeps
+#     Caught Slipping).
+#   - 94: our sum, not a published total: allthings.how's recap tiles for
+#     Chapters 1 to 4 (22/13/27/25) plus its seven Chapter 5 story missions (that
+#     page lists no recap tiles). It is the 91 plus Thrillbillies, Twist Wrist,
+#     Smash, Grab and Kitty Litter Labs. Frames show counters of 22, 13 and 27
+#     for Chapters 1 to 3 (round 12, 2026-12-24); Chapter 4 is page text only.
+#     The titles of the three extra tiles come from page text.
+#     The counter is tiles earned in that save, not a fixed total: allthings.how
+#     says each finished mission adds a tile and the counter rises with it (15 /
+#     15 partway through Chapter 4), so a frame is a snapshot of one save. The 27
+#     was taken before Chapter 5 opened and does not rule out VGC's Spin on This
+#     tile. Optional jobs finished or skipped may explain why lists differ
+#     (Chapter 3: VI Field Guide 26, IGN and Gfinity 27, VGC 28); that is our
+#     inference. All three extras are optional below, so a recap tile does not
+#     make a mission main and the 91 stands. IGN's 27 has Yasmani's Jewelry Jobs
+#     in place of Kitty Litter Labs, and its order does not match the frames
+#     (Tyrone is tile 7, not 5).
 # Game Rant and gtabase tag Billy's two jobs Optional; The Tab says it leaves out
 # Optional-tagged entries. The save writes Thrillbillies and Twist Wrist, Smash,
 # Grab as CompletionType 3 (counts for story completion and optional tasks), so
@@ -97,7 +117,7 @@
 # Game-text story titles outside the 91 (Overnight Charges, Play Nurse, Behind on
 # Payments, Blood Sweat and Gear; Save Garage owner labels, IGN lists all four as
 # mains) are not entered: likely sub-steps, and no Story Recap frame shows their
-# cards. Round 4 checks against a completed in-game Story Recap.
+# cards. Still uncaptured: a finished Chapter 4 or 5 recap frame.
 #
 # Second source, not adopted: gtabase's mission index
 # (https://gtabase.com/gta-6/missions, accessed 2026-11-25) counts 109 story
@@ -497,7 +517,6 @@ missions:
   #     Race Against Yago, Collect Felipe's Gift (lost at Power Play, like Bad Driver!),
   #     Hit Avery Pawn (avery-pawn-job, lost at Afternoon Delight).
   #   - Hit Kingpin Bowling is an optional mission (kingpin-bowling-job, never closes; owner ruling 2026-12-17).
-  #   - Not researched in round 7: Donnie's Lost Drugs.
   #   - Story-tab steps, not optional and not numbered here: Send Money to Lorena
   #     and Send More Money to Lorena (Chapter 3 BuckMe transfers of $5,000 each, no
   #     deadline). PowerPyx calls them main; IGN tracks them in the story missions
@@ -899,6 +918,34 @@ missions:
       - url: https://gamewith.jp/gta6/588509
         title: "GameWith JP: Clock Out (退勤の時間)"
         accessed: "2026-12-03"
+  - slug: donnies-lost-drugs
+    title: Donnie's Lost Drugs
+    chapter: just-like-paradise
+    kind: optional
+    character: jason
+    opens_after: don-gone
+    closes_at: tourist-trap
+    note: Donnie's boat sank off the north coast of Key Lento with drugs on board. Take a boat out, dive in the south-east part of the search area and open the compartment at the back of the wreck. Brian's lockup pays $1,200 for the bag. Sell it straight away.
+    area: key-lento
+    evidence:
+      basis: safe-bound
+      note: "Opener, place and payout: PowerPyx and GameWith JP (588325) agree independently, and Vandal lists the job right after Swamped. It unlocks when Swamped ends, so opens_after is the next main mission, Don Gone (reached rule). Closer: VI Field Guide (tier B) says it is gone once Tourist Trap starts. First-hand players in r/GTA6unmoderated 1y1rugp fit that: one about to start Tourist Trap still had the job and was paid $1,200, the poster had no marker in Chapter 2 or 3, and another had none in Chapter 3. One player there says he got the drugs in Chapter 2, and elsewhere in the thread in Chapter 3, without mentioning a marker, so tourist-trap is kept as the earliest plausible cutoff (ADR 0008). IGN and GameWith do not list it as missable. Round 12."
+    sources:
+      - url: https://www.powerpyx.com/gta-6-donnies-lost-drugs-walkthrough/
+        title: "PowerPyx: Donnie's Lost Drugs walkthrough"
+        accessed: "2026-12-24"
+      - url: https://gamewith.jp/gta6/588325
+        title: "GameWith JP: Chapter 1 mission chart (Japanese)"
+        accessed: "2026-12-24"
+      - url: https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/historia-y-misiones
+        title: "Vandal: story and mission list (Spanish)"
+        accessed: "2026-12-24"
+      - url: https://vifieldguide.com/guides/optional-jobs/
+        title: "VI Field Guide: every optional mission"
+        accessed: "2026-12-24"
+      - url: https://www.reddit.com/comments/1y1rugp/
+        title: "Reddit r/GTA6unmoderated (first-hand): is Donnie's Lost Drugs missable?"
+        accessed: "2026-12-24"
   - slug: find-the-lost-drugs
     title: Find the Lost Drugs
     chapter: just-like-paradise
@@ -946,10 +993,10 @@ missions:
     title: Search the Dive Sites
     chapter: just-like-paradise
     kind: strangers-and-freaks
-    character: both
+    character: jason
     opens_after: feng-shui
     closes_at: never
-    note: Kenton calls a few hours after Island Dreams. He goes quiet after Chapter 1 and returns later; all his quests stay available after the story.
+    note: Kenton calls Jason a few hours after Island Dreams. He goes quiet after Chapter 1 and returns later; all his quests stay available after the story.
     aliases:
       - "Kenton's Treasure"
     collections:
@@ -957,7 +1004,7 @@ missions:
       - underwater-discoveries
     evidence:
       basis: best-guess
-      note: "Guides put Kenton's return in Chapter 2 or 3. Kenton calls a few hours after Island Dreams ends, so the anchor is the next main mission, Feng Shui."
+      note: "Guides put Kenton's return in Chapter 2 or 3. Kenton calls a few hours after Island Dreams ends, so the anchor is the next main mission, Feng Shui; GameWith also puts his first call some time after Feng Shui. Character: KeenGamer says Lucia cannot start any Kenton mission, and GameWith lists Jason on all eight dive-site pages. Reddit players have dived and picked up treasure as Lucia, but two report they could not sell it to Kenton as her (1y22cx8), so this is about who gets and hands in the job, not who can dive. Round 12 (r12-new-kenton-jason-only)."
     sources:
       - url: https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/
         title: "PowerPyx: GTA 6 trophy guide and roadmap"
@@ -965,6 +1012,15 @@ missions:
       - url: https://www.keengamer.com/articles/guides/gta-6-all-7-kentons-treasure-set-locations-and-rewards/
         title: "KeenGamer: all 7 Kenton's Treasure set locations and rewards"
         accessed: "2026-11-26"
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-kenton-rees-missions-walkthrough/
+        title: "KeenGamer: all Kenton Rees missions walkthrough"
+        accessed: "2026-12-24"
+      - url: https://gamewith.jp/gta6/588356
+        title: "GameWith: Nuestra Señora de La Ética Laxa dive site"
+        accessed: "2026-12-24"
+      - url: https://www.reddit.com/comments/1y22cx8/
+        title: "Reddit: first-hand reports of diving for treasure as Lucia"
+        accessed: "2026-12-24"
   - slug: the-final-flush
     title: The Final Flush
     chapter: just-like-paradise
@@ -1179,6 +1235,37 @@ missions:
         title: "PhillyBeatzGames (YouTube): Satan encounter, 9:21"
         accessed: "2026-11-26"
   # Chapters 3 and 4
+  - slug: hyde-island
+    title: Hyde Island hunt
+    chapter: tits-ass-drug-money
+    kind: optional
+    character: both
+    opens_after: welcome-to-vice-city
+    closes_at: never
+    note: Go alone by boat to Hyde Island, in the far north of Lummox County, and walk inland until you're knocked out. Helping a woman load a couch in Vice City can land you there too. Bank your cash first, because dying costs you some. You wake without your gear and have to kill the hunter. Take the Island Poacher FF-50 from his body before you head for the boathouse, as it isn't handed to you and the hunt doesn't come back once you win. Your gear and a cash prize are on the boat; go in through the gate, don't swim. If you die, go back to the island to try again.
+    area: lummox-county
+    evidence:
+      basis: best-guess
+      note: "Both ways in, the rifle on the hunter's body and the boathouse: PowerPyx and IGN (tier A, independent). KeenGamer agrees but tracks PowerPyx closely, so it isn't counted as a third source. Rifle can be left behind: PowerPyx tags it MISSABLE ('if picked up before leaving the island'). No repeat after a win: one first-hand player went back a few times and found the island empty (r/GTA 1yr4sfr). One unverified comment (1y3cvdg) says a forgotten rifle turns up in the boathouse, so the text doesn't say it is gone for good. Alone: IGN's rifle page ('solo'), VI Field Guide, Hold To Reset and players. Cash is split, so no figure: IGN $20,000; PowerPyx $30,000 (half by BuckMe); VI Field Guide $15,000; players $20,000 to $25,000. Opening: PowerPyx says any chapter, gtabase Chapter 2; Welcome to Vice City is the latest plausible bound (ADR 0008). closes_at never is a best guess: no source gives a cutoff, and one player met the couch woman again well after the end game (Reddit 1yhyhul, comment 19ua8yi7xwz34), though he didn't replay the hunt. Round 12 (r12-new-hyde-island)."
+    sources:
+      - url: https://www.powerpyx.com/gta-6-hyde-island-kidnapping-easter-egg/
+        title: "PowerPyx: Hyde Island kidnapping easter egg"
+        accessed: "2026-12-24"
+      - url: https://www.powerpyx.com/gta-6-all-weapon-variants-locations/
+        title: "PowerPyx: all weapon variants locations"
+        accessed: "2026-12-24"
+      - url: https://www.ign.com/wikis/gta-6/How_to_Find_and_Survive_the_Hyde_Island_Trap
+        title: "IGN: how to find and survive the Hyde Island trap"
+        accessed: "2026-12-24"
+      - url: https://www.ign.com/wikis/gta-6/Island_Poacher_FF-50
+        title: "IGN: Island Poacher FF-50"
+        accessed: "2026-12-24"
+      - url: https://www.keengamer.com/articles/guides/gta-6-manhunt-mission-walkthrough/
+        title: "KeenGamer: Manhunt mission walkthrough"
+        accessed: "2026-12-24"
+      - url: https://vifieldguide.com/guides/secret-missions/
+        title: "VI Field Guide: secret missions"
+        accessed: "2026-12-24"
   - slug: join-a-street-race
     title: Join a Street Race
     chapter: tits-ass-drug-money
@@ -1241,10 +1328,10 @@ missions:
     character: jason
     opens_after: here-kitty-kitty
     closes_at: never
-    note: Tyrone's lab strand. Jason burns down Kitty Litter labs across Leonida for cash. It stays available after the story.
+    note: Tyrone's lab strand. Jason burns down Kitty Litter labs across Vice City for cash; there are 20. It stays available after the story, but labs you leave may be shut after Tyrone's last job, so clear the ones you want first.
     evidence:
       basis: explicit-source
-      note: "Optional, not Strangers & Freaks: PowerPyx's Strangers & Freaks page says Tyrone's strand doesn't count (round 10 research); IGN and GameWith list it as a sub-mission but can't tell optional from Strangers & Freaks. Same ruling as Yasmani's Jewelry Jobs (owner, 2026-12-07). Lab counts differ: guides count 13, 15 or 18."
+      note: "Optional, not Strangers & Freaks: PowerPyx's Strangers & Freaks page says Tyrone's strand doesn't count (round 10 research); IGN and GameWith list it as a sub-mission but can't tell optional from Strangers & Freaks. Same ruling as Yasmani's Jewelry Jobs (owner, 2026-12-07). 20 labs in all, all in Vice City: IGN, KeenGamer, GIGA, VI Field Guide and a first-hand video list (round 12); PowerPyx says 14 and describes 13. Leftover labs: see spin-on-this."
     sources:
       - url: https://game8.jp/gta6/844570
         title: "Game8 JP: Take Out Kitty Litter (Japanese)"
@@ -1258,6 +1345,21 @@ missions:
       - url: https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/
         title: "PowerPyx: all Strangers & Freaks side missions"
         accessed: "2026-12-10"
+      - url: https://www.ign.com/wikis/gta-6/Take_Out_Kitty_Litter_-_All_Lab_Locations
+        title: "IGN: Take Out Kitty Litter, all lab locations"
+        accessed: "2026-12-24"
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-20-kitty-litter-lab-locations-and-how-to-destroy-them/
+        title: "KeenGamer: all 20 Kitty Litter lab locations"
+        accessed: "2026-12-24"
+      - url: https://www.giga.de/games/gta-6-alle-20-katzenstreulabore-finden--01M9DE8HS8MGWBTXF39FDBAGEY
+        title: "GIGA: all 20 Kitty Litter labs (German)"
+        accessed: "2026-12-24"
+      - url: https://vifieldguide.com/guides/side-contacts/
+        title: "VI Field Guide: side contacts"
+        accessed: "2026-12-24"
+      - url: https://www.youtube.com/watch?v=7KTgz1ZOHbE
+        title: "Gamerpillar (YouTube): all 20 Kitty Litter labs, timestamped"
+        accessed: "2026-12-24"
   - slug: spin-on-this
     title: Spin On This
     chapter: tits-ass-drug-money
@@ -1265,13 +1367,13 @@ missions:
     character: jason
     opens_after: take-out-kitty-litter
     closes_at: never
-    note: Tyrone calls once enough labs are down and it starts at a diner outside Grayson. It pays $10,000, and the remaining labs stay open afterwards.
+    note: Tyrone calls by the time 15 of the 20 labs are down, sometimes sooner, and it starts at a diner outside Grayson. It pays $10,000. Leftover labs may be shut afterwards, so destroy the ones you want first.
     aliases:
       - "Shut Down the Labs"
     area: grayson
     evidence:
       basis: explicit-source
-      note: "Optional, not Strangers & Freaks: PowerPyx lists it under Tyrone, whose strand doesn't count (round 10 research). Lab counts differ: IGN says 15, other guides count 13, 14 or 18 labs in all."
+      note: "Optional, not Strangers & Freaks: PowerPyx lists it under Tyrone, whose strand doesn't count (round 10 research). The call comes at 15 of 20 labs: IGN, KeenGamer, VI Field Guide and a first-hand Reddit report (round 12). IGN alone says 13 is enough with four clues; GIGA got it after 14 in its own play, and Preferred by Pete's PS5 video finished the job with 13 labs and lists three of those clues. PowerPyx gives no number. Leftover labs: IGN says they stay open; GIGA and a Reddit player found them shut after the mission, so the note takes the safe side (ADR 0008)."
     sources:
       - url: https://www.powerpyx.com/gta-6-spin-on-this-shut-down-the-labs-walkthrough/
         title: "PowerPyx: Spin On This (Shut Down the Labs) walkthrough"
@@ -1281,10 +1383,25 @@ missions:
         accessed: "2026-11-26"
       - url: https://www.ign.com/wikis/gta-6/Take_Out_Kitty_Litter_-_All_Lab_Locations
         title: "IGN: Take Out Kitty Litter, all lab locations"
-        accessed: "2026-11-26"
+        accessed: "2026-12-24"
       - url: https://gta.wiki/w/Grayson
         title: "gta.wiki: Grayson"
         accessed: "2026-11-29"
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-20-kitty-litter-lab-locations-and-how-to-destroy-them/
+        title: "KeenGamer: all 20 Kitty Litter lab locations"
+        accessed: "2026-12-24"
+      - url: https://www.giga.de/games/gta-6-alle-20-katzenstreulabore-finden--01M9DE8HS8MGWBTXF39FDBAGEY
+        title: "GIGA: all 20 Kitty Litter labs (German)"
+        accessed: "2026-12-24"
+      - url: https://www.youtube.com/watch?v=PBFg5mtdlIE
+        title: "Preferred by Pete: Take Out Kitty Litter guide, 13 labs (video)"
+        accessed: "2026-12-24"
+      - url: https://www.reddit.com/comments/1yqzv96/
+        title: "r/GTA6: Tyrone's last mission (Kitty Litter Labs)"
+        accessed: "2026-12-24"
+      - url: https://www.reddit.com/comments/1y81i3i/_/19thvmwtjcu01/
+        title: "Reddit: remaining labs locked after Tyrone's last mission"
+        accessed: "2026-12-24"
   - slug: mall-rats
     title: Mall Rats
     chapter: tits-ass-drug-money
@@ -1573,7 +1690,7 @@ missions:
     area: port-gellhorn
     evidence:
       basis: two-sources
-      note: "PowerPyx says the trophy-room return starts the next mission 'Missing Person', and Vandal's Chapter 2 list has 'Persona desaparecida' as its own entry; IGN's 'Missing Person Mission Ending' heading and gta.wiki agree. Output Lag, Polygon, KeenGamer and GTA6Bugs say Missing Persons, likely from the 'missing persons tip line'. No in-game title card or datamine string. The slug stays missing-persons because trophy and tick keys use it. Round 9 (1-never-exploration#9)."
+      note: "The game's own title is singular: the en-US text dump (tier A for exact wording, cited by repository) has 'Missing Person' under label css_miscl, whose description label covers the mine objective, and a screenshot on allthings.how shows the same title on the pause-map card. PowerPyx, Vandal, IGN's ending heading and gta.wiki agree. The earlier bunker marker card reads Return to the Trophy Room (allthings.how). Output Lag, Polygon, KeenGamer and GTA6Bugs say Missing Persons, likely from the 'missing persons tip line'. The slug stays missing-persons because trophy and tick keys use it. Rounds 9 and 12 (1-never-exploration#9, 5-save-table-mission-ids#12)."
     sources:
       - url: https://www.powerpyx.com/gta-6-missing-person-return-to-the-trophy-room-walkthrough/
         title: "PowerPyx: Missing Person (Return to the Trophy Room) walkthrough"
@@ -1590,6 +1707,12 @@ missions:
       - url: https://www.youtube.com/watch?v=wWL-ZOgXgoo
         title: "HarryNinetyFour (YouTube): Missing Persons strand"
         accessed: "2026-11-26"
+      - url: https://github.com/psviethoa/gta6-text-lang
+        title: "psviethoa/gta6-text-lang: en-US text, build 1.0.2.1"
+        accessed: "2026-12-24"
+      - url: https://allthings.how/gta-6-missing-person-walkthrough/
+        title: "allthings.how: Missing Person walkthrough (map card screenshot)"
+        accessed: "2026-12-24"
   # -- Moses --
   - slug: collect-moses-gift
     title: Collect Moses' Gift
@@ -1821,11 +1944,11 @@ missions:
     character: jason
     opens_after: company-cars
     closes_at: never
-    note: Jason only. Pete calls early in the chapter about recovering his plane from Sundown Airfield, which pays $12,000, and his flying jobs follow. They stay open after the story.
+    note: Jason only. Pete calls early in the chapter about recovering his plane from Sundown Airfield, which pays $12,000, and his flying jobs follow. They stay open after the story. Before you take off, go through the red door at the back of the hangar and take Pete's KZ-59, a unique rifle, from the table. Don't count on finding it there later.
     area: leonard-county
     evidence:
       basis: explicit-source
-      note: "Opens after Another Life (and the unmarked Pool Day scene) ends. Rests on PowerPyx's index rule; vAnother Level SFeGsOUCiwo is not cited (its 0:47 frame is a pre-finale story step, not post-credits). IGN says abandoning Pete in a Chapter 3 mission locks unnamed optional content; no strand page repeats it."
+      note: "Opens after Another Life (and the unmarked Pool Day scene) ends. Rests on PowerPyx's index rule; vAnother Level SFeGsOUCiwo is not cited (its 0:47 frame is a pre-finale story step, not post-credits). IGN says abandoning Pete in a Chapter 3 mission locks unnamed optional content; no strand page repeats it. Pete's KZ-59 (round 12): PowerPyx's variants page marks it missable and KeenGamer gives the deadline as before takeoff (both tier A). VI Field Guide agrees but may copy PowerPyx. IGN gives the same pickup and doesn't say whether it can be missed. PowerPyx says only that the majority of mission variants can't be had elsewhere, and Pete's last job uses the same hangar again (gtabase), so whether the rifle stays there is untested. Takeoff is the earliest plausible cutoff (ADR 0008)."
     sources:
       - url: https://www.powerpyx.com/gta-6-the-last-mile-passing-the-torch-recover-petes-plane-walkthrough/
         title: "PowerPyx: The Last Mile: Passing the Torch walkthrough"
@@ -1836,6 +1959,15 @@ missions:
       - url: https://gta.wiki/w/Strangers_&_Freaks_in_GTA_VI
         title: "gta.wiki: Strangers & Freaks in GTA VI"
         accessed: "2026-11-26"
+      - url: https://www.powerpyx.com/gta-6-all-weapon-variants-locations/
+        title: "PowerPyx: all weapon variants and locations"
+        accessed: "2026-12-24"
+      - url: https://www.keengamer.com/articles/guides/gta-6-chapter-4-guide-all-missables-and-things-to-do-before-sunset/
+        title: "KeenGamer: Chapter 4 missables and things to do before Sunset"
+        accessed: "2026-12-24"
+      - url: https://www.ign.com/wikis/gta-6/Pete%27s_KZ-59
+        title: "IGN: Pete's KZ-59"
+        accessed: "2026-12-24"
   - slug: the-last-mile-backseat-pilot
     title: "The Last Mile: Backseat Pilot"
     chapter: vice-city-baby
@@ -1934,13 +2066,13 @@ missions:
     character: both
     opens_after: welcome-to-vice-city
     closes_at: never
-    note: Rosebud at the Oceanarium starts the Dodos Rising protest strand. This and Bring Out the Chimp come first, in either order.
+    note: "Rosebud at the Oceanarium starts the Dodos Rising protest strand. This and Bring Out the Chimp come first, in either order. Study the Oceanarium's orca for your animal log before you start, because you may not find one afterwards. It isn't needed for 100%."
     aliases:
       - "Help Free the Orca"
     area: vice-city
     evidence:
       basis: best-guess
-      note: "gtabase puts the strand in Chapter 3; IGN's Sisters of the Sea page now says as early as Chapter 1 and PowerPyx's index says Any Chapter. A video of it was uploaded before the Chapter 3 move. The later start is kept. First-hand PSNProfiles reports count the strand for the S&F trophy. PowerPyx says Strangers & Freaks questlines not marked missable stay open after the story, and none in this strand is marked missable, which alone gives never. Round 9 (1-never-activities-jobs#6)."
+      note: "gtabase puts the strand in Chapter 3; IGN's Sisters of the Sea page now says as early as Chapter 1 and PowerPyx's index says Any Chapter. A video of it was uploaded before the Chapter 3 move. The later start is kept. First-hand PSNProfiles reports count the strand for the S&F trophy. PowerPyx says Strangers & Freaks questlines not marked missable stay open after the story, and none in this strand is marked missable, which alone gives never. Round 9 (1-never-activities-jobs#6). Orca study (first-hand): several r/GTAVI players have no entry after the mission; one found none at the park or at sea. Two others studied it inside the Oceanarium before the night mission. Reports split on studying it during the mission: at least three players could not, at least two say they did while it was on the truck, so before is the safe advice. IGN places the orca at the Oceanarium; Gfinity says it registers there. Unconfirmed claims of orcas heard or seen at sea, so the note doesn't say it is gone for good. PowerPyx: any 100 of 255 animals are enough. Round 12 (r12-new-orca-study)."
     sources:
       - url: https://www.powerpyx.com/gta-6-sisters-of-the-sea-help-free-the-orca-walkthrough/
         title: "PowerPyx: Sisters of the Sea (Help Free the Orca) walkthrough"
@@ -1954,6 +2086,24 @@ missions:
       - url: https://www.gtabase.com/gta-6/strangers/sisters-of-the-sea
         title: "gtabase: Sisters of the Sea"
         accessed: "2026-11-26"
+      - url: https://www.reddit.com/comments/1ybgzv0/
+        title: "Reddit: first-hand reports of no orca to study after the mission"
+        accessed: "2026-12-24"
+      - url: https://www.reddit.com/comments/1yird70/_/19uhpxm0dakis/
+        title: "Reddit: first-hand report of failing to study the orca during the mission (others in 1yqjd43 managed it)"
+        accessed: "2026-12-24"
+      - url: https://www.ign.com/wikis/gta-6/Orca
+        title: "IGN: Orca"
+        accessed: "2026-12-24"
+      - url: https://www.gfinityesports.com/article/gta-6-all-vice-city-oceanarium-animals
+        title: "Gfinity: all Vice City Oceanarium animals"
+        accessed: "2026-12-24"
+      - url: https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/
+        title: "PowerPyx: GTA 6 trophy guide and roadmap"
+        accessed: "2026-12-24"
+      - url: https://www.reddit.com/comments/1yqjd43/
+        title: "Reddit: first-hand reports of studying the orca before and during the mission"
+        accessed: "2026-12-24"
   - slug: bring-out-the-chimp
     title: Bring Out the Chimp
     chapter: tits-ass-drug-money
@@ -2330,8 +2480,8 @@ missions:
     note: A map objective for Dre'Quan's thank-you gift, KD's unique Nagasaki SFB 1000, which costs about $3,150 to register. Collect it before the chapter ends.
     area: la-perle
     evidence:
-      basis: safe-bound
-      note: "No source gives a deadline or says the gift stays open; PowerPyx says many optional missions disappear after a while. The chapter gate is used. Opens after Photo Shoot (PowerPyx, Game8). Owner ruling (2026-12-07): the cutoff stays sunset; closing at never would have rested only on VI Field Guide's omission of it from its missables list, and VI Field Guide is now tier B (ADR 0008)."
+      basis: explicit-source
+      note: "Cutoff: KeenGamer's Chapter 4 missables table (2026-12-19) gives KD's SFB 1000 the deadline Sunset, and its text says skipped Chapter 4 side jobs are gone after it. It describes no test, and the row may follow from that blanket line, which looks too broad. Beebom (tier B, 2026-12-02) also lists the free SFB 1000 with the deadline 'Before Chapter 4 ends' and names Sunset as the point of no return; its list mixes in things that aren't really missable, and the two lists overlap, so they are not counted as proven independent. No source found says the gift stays open; IGN leaves it off its Chapter 4 missables list, which is not evidence (docs/sources.md). Opens after Photo Shoot (PowerPyx, Game8), a few in-game days later (PowerPyx, KeenGamer). Owner ruling (2026-12-07): the cutoff stays sunset; closing at never would have rested only on VI Field Guide's omission of it from its missables list, and VI Field Guide is now tier B (ADR 0008). Round 12 backs that value."
     sources:
       - url: https://www.powerpyx.com/gta-6-drequans-gift-walkthrough/
         title: "PowerPyx: Dre'Quan's Gift walkthrough"
@@ -2345,6 +2495,12 @@ missions:
       - url: https://gta.wiki/w/Vice_City
         title: "gta.wiki: Vice City"
         accessed: "2026-11-28"
+      - url: https://www.keengamer.com/articles/guides/gta-6-chapter-4-guide-all-missables-and-things-to-do-before-sunset/
+        title: "KeenGamer: Chapter 4 missables and things to do before Sunset"
+        accessed: "2026-12-24"
+      - url: https://beebom.com/gta-6-chapter-4-missables-items/
+        title: "Beebom: Chapter 4 missables and items"
+        accessed: "2026-12-24"
   - slug: its-a-date
     title: "It's a Date!"
     chapter: vice-city-baby
@@ -2352,24 +2508,36 @@ missions:
     character: both
     opens_after: photo-shoot
     closes_at: making-gainz
-    note: A date at the Courtyard Bar in Stockyard, $20 cover. Do it before your next story mission, because after that the couple can't be seen together in public for a while.
+    note: "A date at the Courtyard Bar in Stockyard, $20 cover. Go with both of them as soon as it shows up, because the marker can vanish from the map. Do it before your next story mission: after that the couple can't be seen together in public for a while."
     area: stockyard
     evidence:
       basis: safe-bound
-      note: "Zero1 says the public-contact block starts when Making Gainz starts, PowerPyx says when it ends; the start is used. HoneyBeeMC says do it before Making Gainz. Zero1 calls the block temporary; no guide says the date stays playable after it. Opens after Photo/Shoot (opens_after photo-shoot)."
+      note: "closes_at is the safe bound. The public-contact block starts when Making Gainz ends, per the in-game help box (in allthings.how's end-of-mission screenshot) and PowerPyx; Zero1 alone says its start. closes_at stays making-gainz as the last safe point to do the date. KeenGamer (2026-12-19) runs the block to VCIA Takedown and calls it temporary, without naming the date; HoneyBeeMC says do the date before Making Gainz. No source found says the date is playable after the block. Opener: it is marked when Heavy Lifting ends, so the anchor is the next main mission, Photo/Shoot (reached rule). PowerPyx (immediately after Heavy Lifting), GameWith (once it is cleared; can only be accepted while the couple are together) and three first-hand Reddit reports (1y9nevs and a reply, 1y16b3w). The 2026-11-30 patch notes list a fix for the vanishing marker, but players still reported it in December (1yg22rc, 1yik4c0), so it is not evidence of a designed close. Round 12."
     sources:
       - url: https://www.powerpyx.com/gta-6-its-a-date-walkthrough/
         title: "PowerPyx: It's a Date! walkthrough"
-        accessed: "2026-11-26"
-      - url: https://zero1.gg/guides/gta-6-chapter-4-walkthrough
+        accessed: "2026-12-24"
+      - url: https://zero1gaming.io/guides/gta-6-chapter-4-walkthrough
         title: "Zero1: GTA 6 Chapter 4 walkthrough"
-        accessed: "2026-11-26"
+        accessed: "2026-12-24"
       - url: https://www.youtube.com/watch?v=cA3KAjzW_yY
         title: "HoneyBeeMC (YouTube): It's a Date!"
         accessed: "2026-11-26"
       - url: https://gta.wiki/w/Stockyard
         title: "gta.wiki: Stockyard"
         accessed: "2026-11-28"
+      - url: https://gamewith.jp/gta6/588570
+        title: "GameWith: Chapter 4 chart (Japanese)"
+        accessed: "2026-12-24"
+      - url: https://www.keengamer.com/articles/guides/gta-6-chapter-4-guide-all-missables-and-things-to-do-before-sunset/
+        title: "KeenGamer: Chapter 4 missables and things to do before Sunset"
+        accessed: "2026-12-24"
+      - url: https://allthings.how/gta-6-making-gainz-walkthrough/
+        title: "allthings.how: Making Gainz walkthrough"
+        accessed: "2026-12-24"
+      - url: https://www.reddit.com/comments/1y9nevs/
+        title: "r/GTA6unmoderated: first-hand reports of the It's a Date! marker"
+        accessed: "2026-12-24"
   - slug: this-is-a-free-call-from
     title: "This is a Free Call From…"
     chapter: tits-ass-drug-money
@@ -2432,22 +2600,43 @@ missions:
     character: both
     opens_after: whats-in-the-bag
     closes_at: never
-    note: An early-hours event from Chapter 2 on. The secret base keypad code is 2314.
+    note: "An early-hours event from Chapter 2 on. The secret base keypad code differs between saves: count the light bars in each group above the keypad in the dream, left to right, and write it down."
     aliases:
       - "Alien Dreams"
     evidence:
-      basis: best-guess
-      note: "Outside PowerPyx's S&F rule (it calls this an Easter egg). No source states post-story availability; it is tied to The Truth Is Out There, and PowerPyx lists no missable trophies."
+      basis: explicit-source
+      note: "closes_at never: PowerPyx's trophy guide lists 0 missable trophies, free roam after the story and no mission replay, and ties The Truth Is Out There to this encounter, so it must stay available. VI Field Guide corroborates only: it says skipped secret missions and stat boosts stay open after the ending and counts the alien rescue as a boost, but doesn't name the abduction. First-hand: a player who had beaten the game a week earlier then got the dream stage (r/GTA6unmoderated); no first-hand post-credits abduction trigger was found. Keypad code: GameWith JP and KeenGamer say it differs per save or playthrough; VGC got 2431, IGN always got 2314 but says it may vary. First-hand codes differ too (3142, 4213, 4312, 2431). Round 12 (1-never-exploration#11)."
     sources:
       - url: https://www.ign.com/wikis/gta-6/UFO_Abduction_Walkthrough
         title: "IGN: UFO Abduction walkthrough"
-        accessed: "2026-11-26"
+        accessed: "2026-12-24"
       - url: https://www.keengamer.com/articles/guides/gta-6-alien-dreams-walkthrough-ufo-abduction/
         title: "KeenGamer: Alien Dreams (UFO Abduction) walkthrough"
-        accessed: "2026-11-26"
+        accessed: "2026-12-24"
       - url: https://www.youtube.com/watch?v=5OgDGkUdeDw
         title: "HarryNinetyFour (YouTube): UFO Abduction, keypad at 11:56"
         accessed: "2026-11-26"
+      - url: https://gamewith.jp/gta6/589684
+        title: "GameWith JP: UFO event (Japanese)"
+        accessed: "2026-12-24"
+      - url: https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/
+        title: "PowerPyx: GTA 6 trophy guide and roadmap"
+        accessed: "2026-12-24"
+      - url: https://vifieldguide.com/guides/after-the-story/
+        title: "VI Field Guide: what to do after the ending"
+        accessed: "2026-12-24"
+      - url: https://vifieldguide.com/guides/stat-boosts/
+        title: "VI Field Guide: permanent stat boosts"
+        accessed: "2026-12-24"
+      - url: https://www.videogameschronicle.com/guide/gta-6-full-alien-ufo-questline-walkthrough/
+        title: "VGC: full alien UFO questline walkthrough"
+        accessed: "2026-12-24"
+      - url: https://www.reddit.com/comments/1y31cfh/_/19tzuvtcdj6td/
+        title: "r/GTA6unmoderated: first-hand report of the dream after finishing the story"
+        accessed: "2026-12-24"
+      - url: https://www.reddit.com/comments/1y0r07d/_/19t8sv64j1ymb/
+        title: "r/GTAVI: first-hand report of a different keypad code (4312)"
+        accessed: "2026-12-24"
   - slug: scarlet-sun
     title: Scarlet Sun
     chapter: just-like-paradise
@@ -2495,3 +2684,37 @@ missions:
       - url: https://www.ign.com/wikis/gta-6/CPD_Moreland_850
         title: "IGN: CPD Moreland 850"
         accessed: "2026-12-17"
+  - slug: no-paws-clause
+    title: No Paws Clause
+    chapter: tits-ass-drug-money
+    kind: optional
+    character: both
+    opens_after: welcome-to-vice-city
+    closes_at: never
+    note: "A secret job with no map marker. After about 9 pm, look for a police helicopter over a man in a fox costume; the streets near the Bayside apartment are a good start. Keep driving if you're not ready, and he can turn up another night. Once you stop, offer him a ride at once: if he dies, the job can be gone for good. Use a car with a free seat, not a motorcycle, and drive carefully, because a crash can kill him too. Quitting partway can also lose the job. Pays the Furry DW-9 or cash."
+    area: vice-city
+    evidence:
+      basis: explicit-source
+      note: "Opener: KeenGamer and Beebom say Chapter 3 onward; PowerPyx says any chapter, so the later opening is used (ADR 0008). Permanent failure: PowerPyx is explicit; Gfinity (tier C) and VI Field Guide (possible copy) agree. PowerPyx says passing by is safe and several first-hand Reddit reports agree, against KeenGamer's line that driving away gets him shot, which one player reports. Players also report losing the job after a crash killed him. Quitting partway is mixed: one player never saw it again, another did many hours later. Never: a first-hand Reddit report has it completed after the story, and no source names a story cutoff. IGN met him in Rockridge, so no single street is given. Cash is $12,500 on IGN and up to $15,000 on PowerPyx. Round 12."
+    sources:
+      - url: https://www.powerpyx.com/gta-6-no-paws-clause-walkthrough-furry-easter-egg-mission/
+        title: "PowerPyx: No Paws Clause walkthrough"
+        accessed: "2026-12-24"
+      - url: https://www.keengamer.com/articles/guides/gta-6-no-paws-clause-furry-mission-walkthrough-location-and-furry-dw-9/
+        title: "KeenGamer: No Paws Clause walkthrough"
+        accessed: "2026-12-24"
+      - url: https://www.ign.com/wikis/gta-6/Unique_Submachine_Gun_Variants
+        title: "IGN: unique submachine gun variants"
+        accessed: "2026-12-24"
+      - url: https://beebom.com/gta-6-furry-mission-location-furry-dw-9-reward/
+        title: "Beebom: furry mission location and reward"
+        accessed: "2026-12-24"
+      - url: https://www.reddit.com/comments/1yg3aph/_/19ttoc5o0248z/
+        title: "Reddit: No Paws Clause completed after the story (first-hand)"
+        accessed: "2026-12-24"
+      - url: https://www.reddit.com/comments/1yg3aph/_/19tto2ryr8rup/
+        title: "Reddit: drove past the encounter many times and it came back (first-hand)"
+        accessed: "2026-12-24"
+      - url: https://www.reddit.com/comments/1yozww1/
+        title: "Reddit: never came back after Chase died in a crash (first-hand)"
+        accessed: "2026-12-24"
