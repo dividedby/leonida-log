@@ -11,6 +11,12 @@
 # Scooter Bros Premium. Rare Thief (own save) and KeenGamer also say kept; Leonida
 # Streets and Gamertag Mythras cite KeenGamer (one origin). PowerPyx has owned cars
 # parked at the new safehouse (mild conflict).
+# Unregistered cars at the motel: first-hand reports split (Reddit 1y97nvl: one
+# lost, one moved to the next home; 1yhmk2j: more losses, parking spot or
+# registration not always stated). IGN calls safehouse parking temporary. The safe
+# reading (may be lost) ships (owner ruling 2026-12-28). A garage is not offered
+# as a fallback: players report unregistered cars vanishing inside garages
+# (1y2a2f0).
 # Thrillbillies and Twist Wrist, Smash, Grab are optional missions (save CompletionType 3) entered in missions.yaml. The mission count is an open question (docs/design.md).
 # Motel magazine: the cover reads Children of Wizard Wang on screen (Cavaliers
 # Gaming footage, round 5 cross-check); PowerPyx and Game Checklists shorten it to
@@ -174,7 +180,10 @@ items:
     visible_after_mission: ambulance-chaser
     lost_at_mission: checking-out
     verified: true
-    how_to: Wear the outfits you want and take out anything you stored there. You lose the motel as a home at the gate.
+    evidence:
+      basis: safe-bound
+      note: "The loss of the motel is settled; what happens to bought clothes is not. Most first-hand players kept theirs into the next chapter (r/GTA6 1y2u982, 1y169y1), but three report losing them (1y2u982, r/GTA 1y3u2o4). IGN's Chapter 2 missables list no clothing loss. The November 30 patch fixed clothes vanishing from the wardrobe, which may explain early losses, but that is untested. The advice is to save outfits first and promises nothing (owner ruling 2026-12-28)."
+    how_to: Save any outfit you want to keep at the wardrobe, and take out anything you stored there. You lose the motel as a home at the gate.
     location: Starlet Motel.
     poi: starlet-motel
     sources:
@@ -190,6 +199,12 @@ items:
       - url: https://www.youtube.com/watch?v=o5Najqm2tog
         title: "Jacob Fox (YouTube): Starlet Motel safehouse removed at Checking Out; description read"
         accessed: "2026-11-26"
+      - url: https://www.reddit.com/comments/1y2u982/_/19t3edl0mm9k1/
+        title: "Reddit r/GTA6 (first-hand): bought Chapter 2 outfits still available"
+        accessed: "2026-12-17"
+      - url: https://www.reddit.com/comments/1y2u982/_/19t4aeoipb8bp/
+        title: "Reddit r/GTA6 (first-hand): clothes lost again at the chapter change"
+        accessed: "2026-12-17"
 
   - id: motel-pool-weights
     title: Use the free motel pool weights
@@ -314,6 +329,36 @@ items:
         title: "IGN: Girls' Trip walkthrough"
         accessed: "2026-11-26"
 
+  - id: vickis-dance
+    title: Watch Vicki dance at Delights
+    category: General
+    before_gate: checking-out
+    visible_after_mission: girls-trip
+    lost_at_mission: moses
+    verified: true
+    evidence:
+      basis: safe-bound
+      note: "The scene and its start are two-source (IGN; first-hand players in r/GTA 1y4a5kf and r/GTA6unmoderated 1ymv77y; VI Field Guide agrees). The end is split: IGN says any later than straight after Girls' Trip and it's missed, VI Field Guide says before another story mission, Vida Extra says until Afternoon Delight starts and XboxPlay until it is completed. One player saw it after the Moses tutorial on a third try and another probably did; a third did the tutorial first and never saw it. The earliest plausible end is kept (ADR 0008). Some guides give 3 to 6 PM, but one player saw it at almost 8 PM and others after dark, so no hours are given. No known reward. Round 12 (r12-new-vicki-dance), owner ruling 2026-12-28."
+    how_to: "When Girls' Trip ends, save, then go straight to Delights as Lucia before you do anything else in the story. Wait near the main stage until Vicki is called up; it can take until the evening. You can tip her while she dances. She doesn't always appear, so reload the save if she never comes on. Picking up her pay during the mission doesn't count as the show."
+    location: Delights, the strip club in Port Gellhorn, at the main stage.
+    area: port-gellhorn
+    sources:
+      - url: https://www.ign.com/wikis/gta-6/All_Chapter_2_Missables
+        title: "IGN: all Chapter 2 missables"
+        accessed: "2026-12-24"
+      - url: https://vifieldguide.com/guides/missables/
+        title: "VI Field Guide: missables"
+        accessed: "2026-12-24"
+      - url: https://www.reddit.com/comments/1y4a5kf/_/19td8gmysnh6r/
+        title: "r/GTA 1y4a5kf: first-hand, the show after Girls' Trip (plus #19ti13rkx93gk, #19t9ian08x0w4, #19t8uk9hl2k04)"
+        accessed: "2026-12-24"
+      - url: https://www.reddit.com/comments/1ymv77y/_/19u8ugorvjlwk/
+        title: "r/GTA6unmoderated 1ymv77y: first-hand, the show at the end of Girls' Trip"
+        accessed: "2026-12-24"
+      - url: https://www.vidaextra.com/guias-y-trucos/gta-6-como-conseguir-baile-especial-vicki-evitar-perderlo
+        title: "Vida Extra: how to see Vicki's dance"
+        accessed: "2026-12-24"
+
   - id: partner-workouts
     title: Work out with your partner
     category: Stats
@@ -344,7 +389,7 @@ items:
     before_gate: checking-out
     visible_after_mission: daily-driver
     verified: true
-    how_to: "Moses only registers cars with no tracker. Get the car resprayed at his shop, then register it. The first registration is free; later ones cost a fee based on the car's value. To keep more cars you need an empty garage slot: buy garages in the Real Estate app, the cheapest at about $4,000. Cars with a standard tracker can be cleaned elsewhere, but only later in the story. Registered cars stay yours after the gate, but they start the next chapter in the Port Gellhorn impound: collect them once the town's heat dies down, or have Scooter Bros Premium fetch one, which uses all three free daily drop-offs."
+    how_to: "Moses only registers cars with no tracker. Get the car resprayed at his shop, then register it. The first registration is free; later ones cost a fee based on the car's value. To keep more cars you need an empty garage slot: buy garages in the Real Estate app, the cheapest at $5,000. Cars with a standard tracker can be cleaned elsewhere, but only later in the story. Registered cars stay yours after the gate, but they start the next chapter in the Port Gellhorn impound: collect them once the town's heat dies down, or have Scooter Bros Premium fetch one, which uses all three free daily drop-offs. Register any car you want to keep before you go: the motel spot only holds an unregistered one for a while, and it may be gone after the gate."
     location: Moses' auto shop, Port Gellhorn.
     poi: moses-auto-shop
     sources:
@@ -378,6 +423,18 @@ items:
       - url: https://www.gtabase.com/gta-6/strangers/collect-moses-gift
         title: "gtabase: Collect Moses' Gift stranger mission"
         accessed: "2026-11-29"
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-garage-locations-and-prices/
+        title: "KeenGamer: all garage locations and prices"
+        accessed: "2026-12-24"
+      - url: https://www.ign.com/wikis/gta-6/How_to_Keep_Stolen_Cars
+        title: "IGN: how to keep stolen cars (safehouse parking is temporary)"
+        accessed: "2026-12-24"
+      - url: https://www.reddit.com/comments/1y97nvl/
+        title: "Reddit r/grandtheftauto (first-hand): unregistered motel car gone after the gate; one reply says theirs moved"
+        accessed: "2026-12-24"
+      - url: https://www.reddit.com/comments/1yhmk2j/
+        title: "Reddit (first-hand): unregistered car gone after the last Chapter 2 mission"
+        accessed: "2026-12-24"
 
   - id: avery-pawn-job
     title: Take the Hit Avery Pawn job
@@ -497,24 +554,26 @@ items:
         title: "gta.wiki: Key Lento"
         accessed: "2026-11-29"
   - id: mud-club-vendors
-    title: Use the Mud Club vendors and merch stand
+    title: Buy from the Mud Club merch stand
     category: Money
     before_gate: checking-out
     visible_after_mission: afternoon-delight
-    lost_at_mission: checking-out
-    verified: false
+    verified: true
     evidence:
-      basis: best-guess
-      note: "Game Checklists relays player reports (given as player claims) that the Mud Club BBQ tent, merch stand and yard-sale Genuine Cowboy Hat ($35) stop after Chapter 2; PowerPyx lists the stalls with no chapter limit; Beebom and Output Lag say Billy's questline carries on. Sirloin's run shows no return after Checking Out. The earliest plausible end is kept."
-    how_to: Buy anything you want from the Mud Club's BBQ tent, merch stand and yard sale, including the $35 Genuine Cowboy Hat, before you leave the motel for good.
+      basis: first-hand
+      note: "The merch stand is not lost at the gate: two players in r/GTAoutfits 1ynrb7k bought there in Chapter 4, against Game Checklists' relayed claim that it stops after Chapter 2. No one reports a visit after the credits. The south-west entrance rests on one player; others put the stand elsewhere in the grounds. The BBQ tent has no reliable evidence either way, so the text says to use it now instead of the item carrying a close. The yard-sale hat was never at the Mud Club and is its own item, cowboy-hat. Round 12 (3-early-chapter-mission-scoped-missables#18, 4-post-story-unlocks#12)."
+    how_to: "The merch stand sells Mud Club clothes and accessories for Jason and Lucia. It isn't marked on the map and is easy to miss: look near the south-west entrance, well in from the road. It keeps selling, so there's no rush. If you want something from the BBQ tent, get it while you're here, because it may not stay."
     location: The Mud Club, Kelly County.
     area: ambrosia
     sources:
-      - url: https://game-checklists.com/gta6/guides/missables/
-        title: "Game Checklists: GTA 6 missables"
-        accessed: "2026-11-26"
+      - url: https://www.reddit.com/comments/1ynrb7k/_/19uawerer5g2t/
+        title: "r/GTAoutfits 1ynrb7k: first-hand, bought at the merch stand late in Chapter 4 (plus #19uawwjrktfhe)"
+        accessed: "2026-12-24"
       - url: https://www.powerpyx.com/gta-6-all-street-food-vendors-locations/
         title: "PowerPyx: all street food vendors locations"
+        accessed: "2026-11-26"
+      - url: https://game-checklists.com/gta6/guides/missables/
+        title: "Game Checklists: GTA 6 missables"
         accessed: "2026-11-26"
       - url: https://beebom.com/gta-6-chapter-2-missables-items/
         title: "Beebom: GTA 6 Chapter 2 missable items"
@@ -522,3 +581,43 @@ items:
       - url: https://gta.wiki/w/Mud_Club
         title: "gta.wiki: Mud Club"
         accessed: "2026-11-28"
+
+  - id: cowboy-hat
+    title: Buy the Genuine Cowboy Hat at the yard sale
+    category: Collectibles
+    before_gate: checking-out
+    visible_after_mission: afternoon-delight
+    verified: true
+    evidence:
+      basis: two-sources
+      note: "Not lost at the gate: Vandal says the hat can't be missed, and players bought it in Chapters 3 and 4 and after the story (r/GirlsGTA 1yoefn9, Reddit 1y09alw and 1ykicdt). Others never got the sale to return in Chapter 3 or later, so the text says to buy it on sight. IGN and VGC open it in Chapter 2; the shipped afternoon-delight is kept as the later bound. Price: Vandal gives $5 for Jason and $35 for Lucia, and allthings.how also gives $5 for Jason; Beebom, VGC and KeenGamer give only $35. Split from mud-club-vendors in round 12 (3-early-chapter-mission-scoped-missables#18)."
+    how_to: "Look for a daytime yard sale outside a blue house with a tall American flag. The hat is on the couch, on top of a guitar case. Jason pays $5 and Lucia pays $35, and one purchase puts it in both wardrobes. The sale isn't always there: if the lawn is empty, come back another day. Buy the hat the first time you see it, because the sale can be slow to return."
+    location: The bend of Orchard Avenue, southern Port Gellhorn, north of the raceway and south of Moses' auto shop.
+    area: port-gellhorn
+    aliases:
+      - "Arthur Morgan's hat"
+    sources:
+      - url: https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/sombrero-de-arthur-morgan
+        title: "Vandal: Arthur Morgan's hat (Spanish)"
+        accessed: "2026-12-24"
+      - url: https://www.ign.com/wikis/gta-6/How_to_Get_Arthur_Morgan%27s_Hat
+        title: "IGN: how to get Arthur Morgan's hat"
+        accessed: "2026-12-24"
+      - url: https://www.videogameschronicle.com/guide/gta-6-arthur-morgan-hat-location/
+        title: "VGC: Arthur Morgan hat location"
+        accessed: "2026-12-24"
+      - url: https://beebom.com/gta-6-arthur-morgans-hat/
+        title: "Beebom: Arthur Morgan's hat"
+        accessed: "2026-12-24"
+      - url: https://allthings.how/gta-6-cowboy-hat-location/
+        title: "allthings.how: cowboy hat location"
+        accessed: "2026-12-24"
+      - url: https://www.reddit.com/comments/1yoefn9/_/19uhvxf4yvbr4/
+        title: "r/GirlsGTA 1yoefn9: first-hand, hat bought several hours into Chapter 3"
+        accessed: "2026-12-24"
+      - url: https://www.reddit.com/comments/1y09alw/_/19to8ngcrkl6t/
+        title: "r/GTA6 1y09alw: first-hand, yard sale found at the end of Chapter 4"
+        accessed: "2026-12-24"
+      - url: https://www.reddit.com/comments/1ykicdt/_/19u3yiv1aw03m/
+        title: "Reddit 1ykicdt: first-hand, hat bought after the story"
+        accessed: "2026-12-24"

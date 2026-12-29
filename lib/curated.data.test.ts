@@ -761,7 +761,7 @@ describe("real curated data", () => {
         expect(byId.get(id)?.links, id).toContain(optional);
       }
       expect(gateOf("road-to-rehabilitation")).toBe("car-service");
-      expect(gateOf("this-was-no-boat-accident")).toBe("welcome-to-vice-city");
+      expect(gateOf("this-was-no-boat-accident")).toBe("meet-the-heders");
       expect(gateOf("spin-on-this-trophy")).toBe("here-kitty-kitty");
     });
 
@@ -1190,7 +1190,7 @@ describe("real curated data", () => {
     it("names Sunset, its own gate, as the talk's mission and no other mission", () => {
       const first = romance.stakes.lines[0];
       expect(first).toMatch(
-        /^Right after Sunset, Jason and Lucia talk about staying together\./,
+        /^Right after Sunset, Jason and Lucia talk about staying together,/,
       );
       const all = romance.stakes.lines.join(" ");
       const named = data.missions
