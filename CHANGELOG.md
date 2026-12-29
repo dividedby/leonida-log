@@ -67,6 +67,7 @@ All notable changes to this project are documented in this file. The format is b
   - Second source: The Click, a PowerPyx-chain copy, which prints the same 33 names and the same five county totals, so best-guess. It writes "Ajax Gym / Lawton Theater"; the line keeps PowerPyx's "Ajax Gym/Lawton Theater".
   - Areas: Downtown Vice City (072, 073), Vice City (071, 074, 080), Vice Beach (084 to 093), La Perle (100), otherwise Vice-Dale County. Lines: type, name and county only. Flamingo Parkway South and North (094, 095) follow PowerPyx's Vice-Dale County, though the earlier card rows on Flamingo Pkwy are in Leonard County. Delamore Bridge (097) and Catalan Boulevard (099) take the county, since earlier rows about those roads sit in different areas.
   - Sources: PowerPyx and The Click on every row; `lib/test-fixtures/spot-summaries.ts` gains their research notes. The source-text check flags 0 of 33 against each bridge's county, travel heading and the guide sentences that name it or its group, with in-game names and their short forms taken out of the source. It leaves out guide sentences that describe a region's bridges and name none.
+  - Evidence notes only: bridge 051 says which remark of The Click's doesn't apply to it, 058 and 059 separate two remarks, and 065 cites a second row by the Pelican River. No area or line changes.
 
 ### Fixed
 
