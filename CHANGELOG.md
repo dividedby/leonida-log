@@ -85,6 +85,7 @@ All notable changes to this project are documented in this file. The format is b
   - Romance: the stakes lines and `relationship-before-sunset` say the couple can already split in the first talk at a low level, and can be refused at level 1 or 2.
   - Background only: evidence, comments and sources for the story recap counts, the Sunset free roam and manual save facts, the Key Lento shops, the not-seen-together window, Missing Person and the garage trophy. docs/design.md follows.
 - Three location lines named Crosstown, part of the later main mission title Crosstown Traffic, before that mission: flamingo spots 065 and 066 and the fifth mural in `1010-murals` (shown from Dealer's Choice). Owner ruling 5 (2026-12-04) keeps the district out of lines gated earlier, as the Crosstown card rows already do. The flamingo lines drop the district; the mural's stop is named by its subway line instead. The text tests catch only a whole mission title, so they missed it.
+- The Places leak test no longer times out on a slow CI runner: it gathers the hidden text once per mission instead of once per area. It checks the same text.
 
 ## [0.7.0] - 2026-12-18
 
