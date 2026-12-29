@@ -334,11 +334,11 @@ items:
     category: General
     before_gate: checking-out
     visible_after_mission: girls-trip
-    lost_at_mission: moses
+    lost_at_mission: daily-driver
     verified: true
     evidence:
       basis: safe-bound
-      note: "The scene and its start are two-source (IGN; first-hand players in r/GTA 1y4a5kf and r/GTA6unmoderated 1ymv77y; VI Field Guide agrees). The end is split: IGN says any later than straight after Girls' Trip and it's missed, VI Field Guide says before another story mission, Vida Extra says until Afternoon Delight starts and XboxPlay until it is completed. One player saw it after the Moses tutorial on a third try and another probably did; a third did the tutorial first and never saw it. The earliest plausible end is kept (ADR 0008). Some guides give 3 to 6 PM, but one player saw it at almost 8 PM and others after dark, so no hours are given. No known reward. Round 12 (r12-new-vicki-dance), owner ruling 2026-12-28."
+      note: "The scene and its start are two-source (IGN; first-hand players in r/GTA 1y4a5kf and r/GTA6unmoderated 1ymv77y; VI Field Guide agrees). The end is split: IGN says any later than straight after Girls' Trip and it's missed, VI Field Guide says before another story mission, Vida Extra says until Afternoon Delight starts and XboxPlay until it is completed. One player saw it after the Moses tutorial on a third try and another probably did; a third did the tutorial first and never saw it. The cutoff is daily-driver (owner ruling 2026-12-28): the current mission is the one reached, so closing at moses would hide the row as soon as Girls' Trip is done, which is when the show starts. That is one mission looser than IGN and VI Field Guide, so how_to says to go straight there. Some guides give 3 to 6 PM, but one player saw it at almost 8 PM and others after dark, so no hours are given. No known reward. Round 12 (r12-new-vicki-dance)."
     how_to: "When Girls' Trip ends, save, then go straight to Delights as Lucia before you do anything else in the story. Wait near the main stage until Vicki is called up; it can take until the evening. You can tip her while she dances. She doesn't always appear, so reload the save if she never comes on. Picking up her pay during the mission doesn't count as the show."
     location: Delights, the strip club in Port Gellhorn, at the main stage.
     area: port-gellhorn
