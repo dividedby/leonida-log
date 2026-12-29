@@ -22279,7 +22279,7 @@ sets:
     visible_after_mission: gone-fishing
     evidence:
       basis: best-guess
-      note: 'One counter for all four types (130 stunt jumps, 202 under-the-bridges, 40 knife flights, 25 base jumps), because the 100% figure and the trophy count any mix (PowerPyx, KeenGamer). No source gates stunts to a mission, so the first free-roam mission is used. Cunning Stunts is already visible from the prologue in trophies.yaml. The VI Field Guide route row "free roam, after the credits" is route advice, not a gate. Trophy wording varies between 250 stunt jumps and 250 unique stunts. Every stunt has an in-game name, shown on Map > Exploration > Stunt Spots by type (PowerPyx). Owner rulings (2026-12-20): 1 spots, section by type (`total: 397`, `completion_target: 300` unchanged, no `counts`, no `unit`; each spot''s `section` is Stunt Jumps, Under the Bridges, Knife Flights or Base Jumps; ids `stunt-jump-NNN`, `bridge-NNN`, `knife-flight-NN`, `base-jump-NN` in PowerPyx''s order, the bridges in its route order, 001 to 202; `area` per row); 2 name and county, best-guess (each row rests on PowerPyx plus one other guide, The Click, MapMaster or gta.wiki, agreeing on the name; basis best-guess since The Click copies PowerPyx; the line is type, in-game name and district or county, with no description unless two guides agree on it); 3 about 12 PRs: jumps 4 by county (Mariana and Leonard 30, Vice-Dale 55 in two, Kelly and Lummox 45), bridges 6 (about 34 each), knife flights 1 (40), base jumps 1 (25); a PR may exceed 40. Ruling 4 (2026-12-23, popup, "Reword the name"): the ten in-game names that hold VCIA or Ocean Beach, from later main mission titles, are reworded in the line, and the rows keep their Vice-Dale gate; the four VCIA names (031 to 033 and 036; VCIA Takedown) drop VCIA and say Vice City airport, and the six Ocean Beach names, in Vice-Dale''s second half, say Vice Beach. The VI Field Guide has no stunt pages, so there is no second independent source. Listed so far: all 130 stunt jumps and all 202 under-the-bridges stunts (332 of 397); until all 397 are listed the set keeps its hand counter.'
+      note: 'One counter for all four types (130 stunt jumps, 202 under-the-bridges, 40 knife flights, 25 base jumps), because the 100% figure and the trophy count any mix (PowerPyx, KeenGamer). No source gates stunts to a mission, so the first free-roam mission is used. Cunning Stunts is already visible from the prologue in trophies.yaml. The VI Field Guide route row "free roam, after the credits" is route advice, not a gate. Trophy wording varies between 250 stunt jumps and 250 unique stunts. Every stunt has an in-game name, shown on Map > Exploration > Stunt Spots by type (PowerPyx). Owner rulings (2026-12-20): 1 spots, section by type (`total: 397`, `completion_target: 300` unchanged, no `counts`, no `unit`; each spot''s `section` is Stunt Jumps, Under the Bridges, Knife Flights or Base Jumps; ids `stunt-jump-NNN`, `bridge-NNN`, `knife-flight-NN`, `base-jump-NN` in PowerPyx''s order, the bridges in its route order, 001 to 202; `area` per row); 2 name and county, best-guess (each row rests on PowerPyx plus one other guide, The Click, MapMaster or gta.wiki, agreeing on the name; basis best-guess since The Click copies PowerPyx; the line is type, in-game name and district or county, with no description unless two guides agree on it); 3 about 12 PRs: jumps 4 by county (Mariana and Leonard 30, Vice-Dale 55 in two, Kelly and Lummox 45), bridges 6 (about 34 each), knife flights 1 (40), base jumps 1 (25); a PR may exceed 40. Ruling 4 (2026-12-23, popup, "Reword the name"): the ten in-game names that hold VCIA or Ocean Beach, from later main mission titles, are reworded in the line, and the rows keep their Vice-Dale gate; the four VCIA names (031 to 033 and 036; VCIA Takedown) drop VCIA and say Vice City airport, and the six Ocean Beach names, in Vice-Dale''s second half, say Vice Beach. The VI Field Guide has no stunt pages, so there is no second independent source. Listed so far: all 130 stunt jumps, all 202 under-the-bridges stunts and all 40 knife flights (372 of 397); until all 397 are listed the set keeps its hand counter.'
     sources:
       - url: https://www.powerpyx.com/gta-6-all-stunt-jump-locations/
         title: "PowerPyx: all stunt jump locations"
@@ -27667,6 +27667,606 @@ sets:
           - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
             title: "The Click: GTA 6 under the bridges locations"
             accessed: 2026-12-23
+      - id: knife-flight-01
+        area: vice-city
+        section: "Knife Flights"
+        location: "Knife flight: Peacock Bay Luxury Condominiums South, Vice City."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Peacock Bay Luxury Condominiums South: PowerPyx (tier A), knife flight number 1, under Vice City. The Click prints the same name (under its neighbourhood heading Peacock Bay). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The Click gives the same split: 31 mainland flights and 9 along Vice Beach. Left out, The Click only: which gap (the condo's two southern towers) and that its building has several similarly named flights through different openings. Area: vice-city, by PowerPyx's heading. The Click's neighbourhood is one guide only. Gate: welcome-to-vice-city, the gate of Vice City's rows (precedent hoop-025). Line: type, name and Vice City only. (2026-12-28)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-knife-flight-locations/
+            title: "PowerPyx: all knife flight locations"
+            accessed: 2026-12-28
+          - url: https://www.theclick.gg/gta-6-knife-flight-locations/
+            title: "The Click: GTA 6 knife flight locations"
+            accessed: 2026-12-28
+      - id: knife-flight-02
+        area: vice-city
+        section: "Knife Flights"
+        location: "Knife flight: Peacock Bay Luxury Condominiums North, Vice City."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Peacock Bay Luxury Condominiums North: PowerPyx (tier A), knife flight number 2, under Vice City. The Click prints the same name (under its neighbourhood heading Peacock Bay). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The Click gives the same split: 31 mainland flights and 9 along Vice Beach. Left out, The Click only: which gap (the condo's two northern towers) and that its building has several similarly named flights through different openings. Area: vice-city, by PowerPyx's heading. The Click's neighbourhood is one guide only. Gate: welcome-to-vice-city, the gate of Vice City's rows (precedent hoop-025). Line: type, name and Vice City only. (2026-12-28)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-knife-flight-locations/
+            title: "PowerPyx: all knife flight locations"
+            accessed: 2026-12-28
+          - url: https://www.theclick.gg/gta-6-knife-flight-locations/
+            title: "The Click: GTA 6 knife flight locations"
+            accessed: 2026-12-28
+      - id: knife-flight-03
+        area: vice-city
+        section: "Knife Flights"
+        location: "Knife flight: The Fitz-Gerald, Vice City."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "The Fitz-Gerald: PowerPyx (tier A), knife flight number 3, under Vice City. The Click prints the same name (under its neighbourhood heading Peacock Bay). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The Click gives the same split: 31 mainland flights and 9 along Vice Beach. Left out, The Click only: which gap (the building's own pair of towers) and that its building has several similarly named flights through different openings. Area: vice-city, by PowerPyx's heading. The Click's neighbourhood is one guide only. Gate: welcome-to-vice-city, the gate of Vice City's rows (precedent hoop-025). Line: type, name and Vice City only. (2026-12-28)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-knife-flight-locations/
+            title: "PowerPyx: all knife flight locations"
+            accessed: 2026-12-28
+          - url: https://www.theclick.gg/gta-6-knife-flight-locations/
+            title: "The Click: GTA 6 knife flight locations"
+            accessed: 2026-12-28
+      - id: knife-flight-04
+        area: vice-city
+        section: "Knife Flights"
+        location: "Knife flight: The Fitz-Gerald North, Vice City."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "The Fitz-Gerald North: PowerPyx (tier A), knife flight number 4, under Vice City. The Click prints the same name (under its neighbourhood heading Peacock Bay). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The Click gives the same split: 31 mainland flights and 9 along Vice Beach. Left out, The Click only: which gap (from it to the northern Peacock Bay tower, over South Vice Avenue) and that its building has several similarly named flights through different openings. Area: vice-city, by PowerPyx's heading. The Click's neighbourhood is one guide only. Gate: welcome-to-vice-city, the gate of Vice City's rows (precedent hoop-025). Line: type, name and Vice City only. (2026-12-28)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-knife-flight-locations/
+            title: "PowerPyx: all knife flight locations"
+            accessed: 2026-12-28
+          - url: https://www.theclick.gg/gta-6-knife-flight-locations/
+            title: "The Click: GTA 6 knife flight locations"
+            accessed: 2026-12-28
+      - id: knife-flight-05
+        area: vice-city
+        section: "Knife Flights"
+        location: "Knife flight: Peacock Bay Luxury Condominiums East, Vice City."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Peacock Bay Luxury Condominiums East: PowerPyx (tier A), knife flight number 5, under Vice City. The Click prints the same name (under its neighbourhood heading Peacock Bay). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The Click gives the same split: 31 mainland flights and 9 along Vice Beach. Left out, The Click only: which gap (the condo's eastern towers) and that its building has several similarly named flights through different openings. Area: vice-city, by PowerPyx's heading. The Click's neighbourhood is one guide only. Gate: welcome-to-vice-city, the gate of Vice City's rows (precedent hoop-025). Line: type, name and Vice City only. (2026-12-28)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-knife-flight-locations/
+            title: "PowerPyx: all knife flight locations"
+            accessed: 2026-12-28
+          - url: https://www.theclick.gg/gta-6-knife-flight-locations/
+            title: "The Click: GTA 6 knife flight locations"
+            accessed: 2026-12-28
+      - id: knife-flight-06
+        area: vice-city
+        section: "Knife Flights"
+        location: "Knife flight: The Fitz-Gerald South, Vice City."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "The Fitz-Gerald South: PowerPyx (tier A), knife flight number 6, under Vice City. The Click prints the same name (under its neighbourhood heading Peacock Bay). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The Click gives the same split: 31 mainland flights and 9 along Vice Beach. Left out, The Click only: which gap (from its southern tower to the middle Peacock Bay building) and that its building has several similarly named flights through different openings. Area: vice-city, by PowerPyx's heading. The Click's neighbourhood is one guide only. Gate: welcome-to-vice-city, the gate of Vice City's rows (precedent hoop-025). Line: type, name and Vice City only. (2026-12-28)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-knife-flight-locations/
+            title: "PowerPyx: all knife flight locations"
+            accessed: 2026-12-28
+          - url: https://www.theclick.gg/gta-6-knife-flight-locations/
+            title: "The Click: GTA 6 knife flight locations"
+            accessed: 2026-12-28
+      - id: knife-flight-07
+        area: vice-city
+        section: "Knife Flights"
+        location: "Knife flight: Grand Majestic Aparthotel, Vice City."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Grand Majestic Aparthotel: PowerPyx (tier A), knife flight number 7, under Vice City. The Click prints the same name (under its neighbourhood heading Peacock Bay). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The Click gives the same split: 31 mainland flights and 9 along Vice Beach. Left out, The Click only: which gap (from it to International Online Unlimited). Area: vice-city, by PowerPyx's heading; precedent cards-manatees-09 (Grand Majestic). The Click's neighbourhood is one guide only. Gate: welcome-to-vice-city, the gate of Vice City's rows (precedent hoop-025). Line: type, name and Vice City only. (2026-12-28)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-knife-flight-locations/
+            title: "PowerPyx: all knife flight locations"
+            accessed: 2026-12-28
+          - url: https://www.theclick.gg/gta-6-knife-flight-locations/
+            title: "The Click: GTA 6 knife flight locations"
+            accessed: 2026-12-28
+      - id: knife-flight-08
+        area: vice-city
+        section: "Knife Flights"
+        location: "Knife flight: One Stracathro Tower, Vice City."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "One Stracathro Tower: PowerPyx (tier A), knife flight number 8, under Vice City. The Click prints the same name (under its neighbourhood heading Tequesta Retreat). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The Click gives the same split: 31 mainland flights and 9 along Vice Beach. Left out, The Click only: which gap (from it to Penny Haus, over Yucatan Court). Area: vice-city, by PowerPyx's heading. The Click's neighbourhood is one guide only. Gate: welcome-to-vice-city, the gate of Vice City's rows (precedent hoop-025). Line: type, name and Vice City only. (2026-12-28)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-knife-flight-locations/
+            title: "PowerPyx: all knife flight locations"
+            accessed: 2026-12-28
+          - url: https://www.theclick.gg/gta-6-knife-flight-locations/
+            title: "The Click: GTA 6 knife flight locations"
+            accessed: 2026-12-28
+      - id: knife-flight-09
+        area: vice-city
+        section: "Knife Flights"
+        location: "Knife flight: Dock of the Bay Condominiums, Vice City."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Dock of the Bay Condominiums: PowerPyx (tier A), knife flight number 9, under Vice City. The Click prints the same name (under its neighbourhood heading Tequesta Retreat). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The Click gives the same split: 31 mainland flights and 9 along Vice Beach. Left out, The Click only: which gap (the pair of condo blocks on the waterfront). Area: vice-city, by PowerPyx's heading. The Click's neighbourhood is one guide only. Gate: welcome-to-vice-city, the gate of Vice City's rows (precedent hoop-025). Line: type, name and Vice City only. (2026-12-28)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-knife-flight-locations/
+            title: "PowerPyx: all knife flight locations"
+            accessed: 2026-12-28
+          - url: https://www.theclick.gg/gta-6-knife-flight-locations/
+            title: "The Click: GTA 6 knife flight locations"
+            accessed: 2026-12-28
+      - id: knife-flight-10
+        area: vice-city
+        section: "Knife Flights"
+        location: "Knife flight: Neo Paloma Apartments, Vice City."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Neo Paloma Apartments: PowerPyx (tier A), knife flight number 10, under Vice City. The Click prints the same name (under its neighbourhood heading Tequesta Retreat). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The Click gives the same split: 31 mainland flights and 9 along Vice Beach. Left out, The Click only: which gap (from it to Temple Parks Offices). Area: vice-city, by PowerPyx's heading. The Click's neighbourhood is one guide only. Gate: welcome-to-vice-city, the gate of Vice City's rows (precedent hoop-025). Line: type, name and Vice City only. (2026-12-28)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-knife-flight-locations/
+            title: "PowerPyx: all knife flight locations"
+            accessed: 2026-12-28
+          - url: https://www.theclick.gg/gta-6-knife-flight-locations/
+            title: "The Click: GTA 6 knife flight locations"
+            accessed: 2026-12-28
+      - id: knife-flight-11
+        area: vice-city
+        section: "Knife Flights"
+        location: "Knife flight: Tequesta on the Water Apartments, Vice City."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Tequesta on the Water Apartments: PowerPyx (tier A), knife flight number 11, under Vice City. The Click prints the same name (under its neighbourhood heading Tequesta Retreat). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The Click gives the same split: 31 mainland flights and 9 along Vice Beach. Left out, The Click only: which gap (the two towers, with a building site below). Area: vice-city, by PowerPyx's heading. The Click's neighbourhood is one guide only. Gate: welcome-to-vice-city, the gate of Vice City's rows (precedent hoop-025). Line: type, name and Vice City only. (2026-12-28)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-knife-flight-locations/
+            title: "PowerPyx: all knife flight locations"
+            accessed: 2026-12-28
+          - url: https://www.theclick.gg/gta-6-knife-flight-locations/
+            title: "The Click: GTA 6 knife flight locations"
+            accessed: 2026-12-28
+      - id: knife-flight-12
+        area: vice-city
+        section: "Knife Flights"
+        location: "Knife flight: Aurium Condominiums, Vice City."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: 'Aurium Condominiums: PowerPyx (tier A), knife flight number 12, under Vice City. The Click prints it as "Aurum Condominiums (also listed as Aurium)" (under its neighbourhood heading Tequesta Retreat). The line keeps PowerPyx''s spelling. The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The Click gives the same split: 31 mainland flights and 9 along Vice Beach. Left out, The Click only: which gap (the middle opening of the one building), that it is flown through an opening in one structure and not between two towers and that its inner opening needs a different approach from a two-tower gap. Area: vice-city, by PowerPyx''s heading. The Click''s neighbourhood is one guide only. Gate: welcome-to-vice-city, the gate of Vice City''s rows (precedent hoop-025). Line: type, name and Vice City only. (2026-12-28)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-knife-flight-locations/
+            title: "PowerPyx: all knife flight locations"
+            accessed: 2026-12-28
+          - url: https://www.theclick.gg/gta-6-knife-flight-locations/
+            title: "The Click: GTA 6 knife flight locations"
+            accessed: 2026-12-28
+      - id: knife-flight-13
+        area: vice-city
+        section: "Knife Flights"
+        location: "Knife flight: Tequesta Tides Hotel & Spa South, Vice City."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Tequesta Tides Hotel & Spa South: PowerPyx (tier A), knife flight number 13, under Vice City. The Click prints the same name (under its neighbourhood heading Tequesta Retreat). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The Click gives the same split: 31 mainland flights and 9 along Vice Beach. Left out, The Click only: which gap (the hotel's middle and southern towers) and that the north and south flights use different hotel towers. Area: vice-city, by PowerPyx's heading. The Click's neighbourhood is one guide only. Gate: welcome-to-vice-city, the gate of Vice City's rows (precedent hoop-025). Line: type, name and Vice City only. (2026-12-28)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-knife-flight-locations/
+            title: "PowerPyx: all knife flight locations"
+            accessed: 2026-12-28
+          - url: https://www.theclick.gg/gta-6-knife-flight-locations/
+            title: "The Click: GTA 6 knife flight locations"
+            accessed: 2026-12-28
+      - id: knife-flight-14
+        area: vice-city
+        section: "Knife Flights"
+        location: "Knife flight: Tequesta Tides Hotel & Spa North, Vice City."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Tequesta Tides Hotel & Spa North: PowerPyx (tier A), knife flight number 14, under Vice City. The Click prints the same name (under its neighbourhood heading Tequesta Retreat). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The Click gives the same split: 31 mainland flights and 9 along Vice Beach. Left out, The Click only: which gap (the hotel's middle and northern towers) and that the north and south flights use different hotel towers. Area: vice-city, by PowerPyx's heading. The Click's neighbourhood is one guide only. Gate: welcome-to-vice-city, the gate of Vice City's rows (precedent hoop-025). Line: type, name and Vice City only. (2026-12-28)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-knife-flight-locations/
+            title: "PowerPyx: all knife flight locations"
+            accessed: 2026-12-28
+          - url: https://www.theclick.gg/gta-6-knife-flight-locations/
+            title: "The Click: GTA 6 knife flight locations"
+            accessed: 2026-12-28
+      - id: knife-flight-15
+        area: vice-city
+        section: "Knife Flights"
+        location: "Knife flight: Moon, Vice City."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Moon: PowerPyx (tier A), knife flight number 15, under Vice City. The Click prints the same name (under its neighbourhood heading Little Cuba and Ocean Beach, marked Little Cuba). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The Click gives the same split: 31 mainland flights and 9 along Vice Beach. Left out, The Click only: which gap (from Heath Tower to the apartments, over SW 2nd Street) and that it is one of two gaps in Little Cuba. Area: vice-city, by PowerPyx's heading. The Click's neighbourhood is one guide only. Gate: welcome-to-vice-city, the gate of Vice City's rows (precedent hoop-025). Line: type, name and Vice City only. (2026-12-28)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-knife-flight-locations/
+            title: "PowerPyx: all knife flight locations"
+            accessed: 2026-12-28
+          - url: https://www.theclick.gg/gta-6-knife-flight-locations/
+            title: "The Click: GTA 6 knife flight locations"
+            accessed: 2026-12-28
+      - id: knife-flight-16
+        area: vice-city
+        section: "Knife Flights"
+        location: "Knife flight: Rico Huxley Hotels, Vice City."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Rico Huxley Hotels: PowerPyx (tier A), knife flight number 16, under Vice City. The Click prints the same name (under its neighbourhood heading Tequesta Retreat). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The Click gives the same split: 31 mainland flights and 9 along Vice Beach. Left out, The Click only: which gap (from the hotel to Pike Financial Center, over SE 2nd Avenue). Area: vice-city, by PowerPyx's heading. The Click's neighbourhood is one guide only. Gate: welcome-to-vice-city, the gate of Vice City's rows (precedent hoop-025). Line: type, name and Vice City only. (2026-12-28)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-knife-flight-locations/
+            title: "PowerPyx: all knife flight locations"
+            accessed: 2026-12-28
+          - url: https://www.theclick.gg/gta-6-knife-flight-locations/
+            title: "The Click: GTA 6 knife flight locations"
+            accessed: 2026-12-28
+      - id: knife-flight-17
+        area: vice-city
+        section: "Knife Flights"
+        location: "Knife flight: The Clarissa Hotel East, Vice City."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "The Clarissa Hotel East: PowerPyx (tier A), knife flight number 17, under Vice City. The Click prints the same name (under its neighbourhood heading Tequesta Retreat). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The Click gives the same split: 31 mainland flights and 9 along Vice Beach. Left out, The Click only: which gap (from the hotel's southern tower to ShoreFront) and that the hotel has three separate approaches. Area: vice-city, by PowerPyx's heading. The Click's neighbourhood is one guide only. Clarissa is also a card character; here it is the hotel's name. Gate: welcome-to-vice-city, the gate of Vice City's rows (precedent hoop-025). Line: type, name and Vice City only. (2026-12-28)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-knife-flight-locations/
+            title: "PowerPyx: all knife flight locations"
+            accessed: 2026-12-28
+          - url: https://www.theclick.gg/gta-6-knife-flight-locations/
+            title: "The Click: GTA 6 knife flight locations"
+            accessed: 2026-12-28
+      - id: knife-flight-18
+        area: vice-city
+        section: "Knife Flights"
+        location: "Knife flight: The Clarissa Hotel North, Vice City."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "The Clarissa Hotel North: PowerPyx (tier A), knife flight number 18, under Vice City. The Click prints the same name (under its neighbourhood heading Tequesta Retreat). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The Click gives the same split: 31 mainland flights and 9 along Vice Beach. Left out, The Click only: which gap (the hotel's southeastern and northeastern towers) and that the hotel has three separate approaches. Area: vice-city, by PowerPyx's heading. The Click's neighbourhood is one guide only. Clarissa is also a card character; here it is the hotel's name. Gate: welcome-to-vice-city, the gate of Vice City's rows (precedent hoop-025). Line: type, name and Vice City only. (2026-12-28)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-knife-flight-locations/
+            title: "PowerPyx: all knife flight locations"
+            accessed: 2026-12-28
+          - url: https://www.theclick.gg/gta-6-knife-flight-locations/
+            title: "The Click: GTA 6 knife flight locations"
+            accessed: 2026-12-28
+      - id: knife-flight-19
+        area: vice-city
+        section: "Knife Flights"
+        location: "Knife flight: PJ Butlin Baron, Vice City."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "PJ Butlin Baron: PowerPyx (tier A), knife flight number 19, under Vice City. The Click prints the same name (under its neighbourhood heading Little Cuba and Ocean Beach, marked Little Cuba). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The Click gives the same split: 31 mainland flights and 9 along Vice Beach. Left out, The Click only: which gap (the Hobbs Milford towers, above the shop) and that it is one of two gaps in Little Cuba. Area: vice-city, by PowerPyx's heading. The Click's neighbourhood is one guide only. Gate: welcome-to-vice-city, the gate of Vice City's rows (precedent hoop-025). Line: type, name and Vice City only. (2026-12-28)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-knife-flight-locations/
+            title: "PowerPyx: all knife flight locations"
+            accessed: 2026-12-28
+          - url: https://www.theclick.gg/gta-6-knife-flight-locations/
+            title: "The Click: GTA 6 knife flight locations"
+            accessed: 2026-12-28
+      - id: knife-flight-20
+        area: vice-city
+        section: "Knife Flights"
+        location: "Knife flight: BAM1 Condominiums, Vice City."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "BAM1 Condominiums: PowerPyx (tier A), knife flight number 20, under Vice City. The Click prints the same name (under its neighbourhood heading Tequesta Retreat). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The Click gives the same split: 31 mainland flights and 9 along Vice Beach. Left out, The Click only: which gap (from it to Rico Huxley Hotels, over SE 3rd Street). Area: vice-city, by PowerPyx's heading. The live street-art-cone-29 row, a cone The Click puts on a BAM1 condos access road, sits on downtown-vice-city; PowerPyx gives this flight no district, so the row follows its heading. The Click's neighbourhood is one guide only. Gate: welcome-to-vice-city, the gate of Vice City's rows (precedent hoop-025). Line: type, name and Vice City only. (2026-12-28)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-knife-flight-locations/
+            title: "PowerPyx: all knife flight locations"
+            accessed: 2026-12-28
+          - url: https://www.theclick.gg/gta-6-knife-flight-locations/
+            title: "The Click: GTA 6 knife flight locations"
+            accessed: 2026-12-28
+      - id: knife-flight-21
+        area: vice-city
+        section: "Knife Flights"
+        location: "Knife flight: Shorefront HQ, Vice City."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Shorefront HQ: PowerPyx (tier A), knife flight number 21, under Vice City. The Click prints the same name (under its neighbourhood heading Tequesta Retreat). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The Click gives the same split: 31 mainland flights and 9 along Vice Beach. Left out, The Click only: which gap (from it to Pike Financial Center, over Catalan Boulevard). Area: vice-city, by PowerPyx's heading. The Click's neighbourhood is one guide only. Gate: welcome-to-vice-city, the gate of Vice City's rows (precedent hoop-025). Line: type, name and Vice City only. (2026-12-28)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-knife-flight-locations/
+            title: "PowerPyx: all knife flight locations"
+            accessed: 2026-12-28
+          - url: https://www.theclick.gg/gta-6-knife-flight-locations/
+            title: "The Click: GTA 6 knife flight locations"
+            accessed: 2026-12-28
+      - id: knife-flight-22
+        area: vice-city
+        section: "Knife Flights"
+        location: "Knife flight: The Clarissa Hotel South, Vice City."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "The Clarissa Hotel South: PowerPyx (tier A), knife flight number 22, under Vice City. The Click prints the same name (under its neighbourhood heading Tequesta Retreat). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The Click gives the same split: 31 mainland flights and 9 along Vice Beach. Left out, The Click only: which gap (the hotel's southeastern and southwestern towers) and that the hotel has three separate approaches. Area: vice-city, by PowerPyx's heading. The Click's neighbourhood is one guide only. Clarissa is also a card character; here it is the hotel's name. Gate: welcome-to-vice-city, the gate of Vice City's rows (precedent hoop-025). Line: type, name and Vice City only. (2026-12-28)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-knife-flight-locations/
+            title: "PowerPyx: all knife flight locations"
+            accessed: 2026-12-28
+          - url: https://www.theclick.gg/gta-6-knife-flight-locations/
+            title: "The Click: GTA 6 knife flight locations"
+            accessed: 2026-12-28
+      - id: knife-flight-23
+        area: vice-city
+        section: "Knife Flights"
+        location: "Knife flight: LNB HQ, Vice City."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "LNB HQ: PowerPyx (tier A), knife flight number 23, under Vice City. The Click prints the same name (under its neighbourhood heading Shoreline). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The Click gives the same split: 31 mainland flights and 9 along Vice Beach. Left out, The Click only: which gap (from it to the Megamundo tower). Area: vice-city, by PowerPyx's heading. The Click's neighbourhood is one guide only. Gate: welcome-to-vice-city, the gate of Vice City's rows (precedent hoop-025). Line: type, name and Vice City only. (2026-12-28)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-knife-flight-locations/
+            title: "PowerPyx: all knife flight locations"
+            accessed: 2026-12-28
+          - url: https://www.theclick.gg/gta-6-knife-flight-locations/
+            title: "The Click: GTA 6 knife flight locations"
+            accessed: 2026-12-28
+      - id: knife-flight-24
+        area: vice-city
+        section: "Knife Flights"
+        location: "Knife flight: Leonida Point Apartments, Vice City."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Leonida Point Apartments: PowerPyx (tier A), knife flight number 24, under Vice City. The Click prints the same name (under its neighbourhood heading Shoreline). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The Click gives the same split: 31 mainland flights and 9 along Vice Beach. Left out, The Click only: which gap (from the apartments to BuckMe, over East Royale Street). Area: vice-city, by PowerPyx's heading. The Click's neighbourhood is one guide only. Gate: welcome-to-vice-city, the gate of Vice City's rows (precedent hoop-025). Line: type, name and Vice City only. (2026-12-28)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-knife-flight-locations/
+            title: "PowerPyx: all knife flight locations"
+            accessed: 2026-12-28
+          - url: https://www.theclick.gg/gta-6-knife-flight-locations/
+            title: "The Click: GTA 6 knife flight locations"
+            accessed: 2026-12-28
+      - id: knife-flight-25
+        area: vice-city
+        section: "Knife Flights"
+        location: "Knife flight: Arcadia Towers Apartments, Vice City."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Arcadia Towers Apartments: PowerPyx (tier A), knife flight number 25, under Vice City. The Click prints the same name (under its neighbourhood heading Shoreline). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The Click gives the same split: 31 mainland flights and 9 along Vice Beach. Left out, The Click only: which gap (the two apartment towers) and that it is a simpler gap between buildings. Area: vice-city, by PowerPyx's heading. The Click's neighbourhood is one guide only. Gate: welcome-to-vice-city, the gate of Vice City's rows (precedent hoop-025). Line: type, name and Vice City only. (2026-12-28)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-knife-flight-locations/
+            title: "PowerPyx: all knife flight locations"
+            accessed: 2026-12-28
+          - url: https://www.theclick.gg/gta-6-knife-flight-locations/
+            title: "The Click: GTA 6 knife flight locations"
+            accessed: 2026-12-28
+      - id: knife-flight-26
+        area: vice-city
+        section: "Knife Flights"
+        location: "Knife flight: Nauticus Condominiums, Vice City."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Nauticus Condominiums: PowerPyx (tier A), knife flight number 26, under Vice City. The Click prints the same name (under its neighbourhood heading Shoreline). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The Click gives the same split: 31 mainland flights and 9 along Vice Beach. Left out, The Click only: which gap (from it to Derwent Towers, over NE 6th Street). Area: vice-city, by PowerPyx's heading. The Click's neighbourhood is one guide only. Gate: welcome-to-vice-city, the gate of Vice City's rows (precedent hoop-025). Line: type, name and Vice City only. (2026-12-28)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-knife-flight-locations/
+            title: "PowerPyx: all knife flight locations"
+            accessed: 2026-12-28
+          - url: https://www.theclick.gg/gta-6-knife-flight-locations/
+            title: "The Click: GTA 6 knife flight locations"
+            accessed: 2026-12-28
+      - id: knife-flight-27
+        area: vice-city
+        section: "Knife Flights"
+        location: "Knife flight: Derwent Towers, Vice City."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Derwent Towers: PowerPyx (tier A), knife flight number 27, under Vice City. The Click prints the same name (under its neighbourhood heading Shoreline). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The Click gives the same split: 31 mainland flights and 9 along Vice Beach. Left out, The Click only: which gap (from it to Flora Hotel, over NE 7th Street) and that it needs closer attention, running between buildings over NE 7th Street. Area: vice-city, by PowerPyx's heading. The Click's neighbourhood is one guide only. Gate: welcome-to-vice-city, the gate of Vice City's rows (precedent hoop-025). Line: type, name and Vice City only. (2026-12-28)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-knife-flight-locations/
+            title: "PowerPyx: all knife flight locations"
+            accessed: 2026-12-28
+          - url: https://www.theclick.gg/gta-6-knife-flight-locations/
+            title: "The Click: GTA 6 knife flight locations"
+            accessed: 2026-12-28
+      - id: knife-flight-28
+        area: vice-city
+        section: "Knife Flights"
+        location: "Knife flight: Flora Hotel, Vice City."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Flora Hotel: PowerPyx (tier A), knife flight number 28, under Vice City. The Click prints the same name (under its neighbourhood heading Shoreline). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The Click gives the same split: 31 mainland flights and 9 along Vice Beach. Left out, The Click only: which gap (a hole in the hotel's side, above its logo), that it is flown through an opening in one structure and not between two towers, that it needs closer attention, as it goes through the hotel and that its inner opening needs a different approach from a two-tower gap. Area: vice-city, by PowerPyx's heading. The Click's neighbourhood is one guide only. Gate: welcome-to-vice-city, the gate of Vice City's rows (precedent hoop-025). Line: type, name and Vice City only. (2026-12-28)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-knife-flight-locations/
+            title: "PowerPyx: all knife flight locations"
+            accessed: 2026-12-28
+          - url: https://www.theclick.gg/gta-6-knife-flight-locations/
+            title: "The Click: GTA 6 knife flight locations"
+            accessed: 2026-12-28
+      - id: knife-flight-29
+        area: vice-city
+        section: "Knife Flights"
+        location: "Knife flight: Aida Towers, Vice City."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Aida Towers: PowerPyx (tier A), knife flight number 29, under Vice City. The Click prints the same name (under its neighbourhood heading Shoreline). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The Click gives the same split: 31 mainland flights and 9 along Vice Beach. Left out, The Click only: which gap (the two towers) and that it is a simpler gap between buildings. Area: vice-city, by PowerPyx's heading. The Click's neighbourhood is one guide only. Gate: welcome-to-vice-city, the gate of Vice City's rows (precedent hoop-025). Line: type, name and Vice City only. (2026-12-28)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-knife-flight-locations/
+            title: "PowerPyx: all knife flight locations"
+            accessed: 2026-12-28
+          - url: https://www.theclick.gg/gta-6-knife-flight-locations/
+            title: "The Click: GTA 6 knife flight locations"
+            accessed: 2026-12-28
+      - id: knife-flight-30
+        area: vice-city
+        section: "Knife Flights"
+        location: "Knife flight: Archipelago Apartments, Vice City."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Archipelago Apartments: PowerPyx (tier A), knife flight number 30, under Vice City. The Click prints the same name (under its neighbourhood heading Other Coastal Areas, marked Rialto Islands). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The Click gives the same split: 31 mainland flights and 9 along Vice Beach. Left out, The Click only: which gap (the northern two of the apartment towers). Area: vice-city, by PowerPyx's heading. The Click's neighbourhood is one guide only. Gate: welcome-to-vice-city, the gate of Vice City's rows (precedent hoop-025). Line: type, name and Vice City only. (2026-12-28)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-knife-flight-locations/
+            title: "PowerPyx: all knife flight locations"
+            accessed: 2026-12-28
+          - url: https://www.theclick.gg/gta-6-knife-flight-locations/
+            title: "The Click: GTA 6 knife flight locations"
+            accessed: 2026-12-28
+      - id: knife-flight-31
+        area: vice-city
+        section: "Knife Flights"
+        location: "Knife flight: Tidemark, Vice City."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Tidemark: PowerPyx (tier A), knife flight number 31, under Vice City. The Click prints the same name (under its neighbourhood heading Other Coastal Areas, marked Bohemia). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The Click gives the same split: 31 mainland flights and 9 along Vice Beach. Left out, The Click only: which gap (from it to the apartments beside it, over an alley). Area: vice-city, by PowerPyx's heading. The Click's neighbourhood is one guide only. Gate: welcome-to-vice-city, the gate of Vice City's rows (precedent hoop-025). Line: type, name and Vice City only. (2026-12-28)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-knife-flight-locations/
+            title: "PowerPyx: all knife flight locations"
+            accessed: 2026-12-28
+          - url: https://www.theclick.gg/gta-6-knife-flight-locations/
+            title: "The Click: GTA 6 knife flight locations"
+            accessed: 2026-12-28
+      - id: knife-flight-32
+        area: vice-beach
+        section: "Knife Flights"
+        location: "Knife flight: Positano Towers, Vice Beach."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Positano Towers: PowerPyx (tier A), knife flight number 32, under Vice Beach. The Click prints the same name (under its neighbourhood heading Little Cuba and Ocean Beach, marked Ocean Beach). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The Click gives the same split: 31 mainland flights and 9 along Vice Beach. Left out, The Click only: which gap (the two buildings) and that it is by towers in Ocean Beach. Area: vice-beach, by PowerPyx's heading; precedent waink-no-flusher-tag-positano-towers. The Click's neighbourhood is one guide only. Ocean Beach is a later main mission's title, so the line leaves it out. Gate: welcome-to-vice-city, the gate of Vice City's rows (precedent hoop-025). Line: type, name and Vice Beach only. (2026-12-28)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-knife-flight-locations/
+            title: "PowerPyx: all knife flight locations"
+            accessed: 2026-12-28
+          - url: https://www.theclick.gg/gta-6-knife-flight-locations/
+            title: "The Click: GTA 6 knife flight locations"
+            accessed: 2026-12-28
+      - id: knife-flight-33
+        area: vice-beach
+        section: "Knife Flights"
+        location: "Knife flight: Harrison Harbor, Vice Beach."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Harrison Harbor: PowerPyx (tier A), knife flight number 33, under Vice Beach. The Click prints the same name (under its neighbourhood heading Little Cuba and Ocean Beach, marked Ocean Beach). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The Click gives the same split: 31 mainland flights and 9 along Vice Beach. Left out, The Click only: which gap (the two towers) and that it is by towers in Ocean Beach. Area: vice-beach, by PowerPyx's heading; precedent stunt-jump-051 (Harrison Harbor). The Click's neighbourhood is one guide only. Ocean Beach is a later main mission's title, so the line leaves it out. Gate: welcome-to-vice-city, the gate of Vice City's rows (precedent hoop-025). Line: type, name and Vice Beach only. (2026-12-28)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-knife-flight-locations/
+            title: "PowerPyx: all knife flight locations"
+            accessed: 2026-12-28
+          - url: https://www.theclick.gg/gta-6-knife-flight-locations/
+            title: "The Click: GTA 6 knife flight locations"
+            accessed: 2026-12-28
+      - id: knife-flight-34
+        area: vice-beach
+        section: "Knife Flights"
+        location: "Knife flight: The Amalfi, Vice Beach."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "The Amalfi: PowerPyx (tier A), knife flight number 34, under Vice Beach. The Click prints the same name (under its neighbourhood heading Other Coastal Areas, marked Vice Beach). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The Click gives the same split: 31 mainland flights and 9 along Vice Beach. Left out, The Click only: which gap (from it to the building next door, over the alley). Area: vice-beach, by PowerPyx's heading. The Click's neighbourhood is one guide only. Gate: welcome-to-vice-city, the gate of Vice City's rows (precedent hoop-025). Line: type, name and Vice Beach only. (2026-12-28)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-knife-flight-locations/
+            title: "PowerPyx: all knife flight locations"
+            accessed: 2026-12-28
+          - url: https://www.theclick.gg/gta-6-knife-flight-locations/
+            title: "The Click: GTA 6 knife flight locations"
+            accessed: 2026-12-28
+      - id: knife-flight-35
+        area: vice-beach
+        section: "Knife Flights"
+        location: "Knife flight: Lampedusa, Vice Beach."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Lampedusa: PowerPyx (tier A), knife flight number 35, under Vice Beach. The Click prints the same name (under its neighbourhood heading Other Coastal Areas, marked Washington Beach). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The Click gives the same split: 31 mainland flights and 9 along Vice Beach. Left out, The Click only: which gap (the two resort buildings). Area: vice-beach, by PowerPyx's heading. The Click's neighbourhood is one guide only. Gate: welcome-to-vice-city, the gate of Vice City's rows (precedent hoop-025). Line: type, name and Vice Beach only. (2026-12-28)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-knife-flight-locations/
+            title: "PowerPyx: all knife flight locations"
+            accessed: 2026-12-28
+          - url: https://www.theclick.gg/gta-6-knife-flight-locations/
+            title: "The Click: GTA 6 knife flight locations"
+            accessed: 2026-12-28
+      - id: knife-flight-36
+        area: vice-beach
+        section: "Knife Flights"
+        location: "Knife flight: The Zaffre, Vice Beach."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "The Zaffre: PowerPyx (tier A), knife flight number 36, under Vice Beach. The Click prints the same name (under its neighbourhood heading Bay Harbor). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The Click gives the same split: 31 mainland flights and 9 along Vice Beach. Left out, The Click only: which gap (the resort's two towers), that the group's five gaps sit around it and its neighbours and that its tower gap and the Jia opening take separate passes. Area: vice-beach, by PowerPyx's heading. The Click's neighbourhood is one guide only. Gate: welcome-to-vice-city, the gate of Vice City's rows (precedent hoop-025). Line: type, name and Vice Beach only. (2026-12-28)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-knife-flight-locations/
+            title: "PowerPyx: all knife flight locations"
+            accessed: 2026-12-28
+          - url: https://www.theclick.gg/gta-6-knife-flight-locations/
+            title: "The Click: GTA 6 knife flight locations"
+            accessed: 2026-12-28
+      - id: knife-flight-37
+        area: vice-beach
+        section: "Knife Flights"
+        location: "Knife flight: Jia Luxury Condos, Vice Beach."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Jia Luxury Condos: PowerPyx (tier A), knife flight number 37, under Vice Beach. The Click prints the same name (under its neighbourhood heading Bay Harbor). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The Click gives the same split: 31 mainland flights and 9 along Vice Beach. Left out, The Click only: which gap (from it to The Zaffre, over the road), that the group's five gaps sit around it and its neighbours and that its opening and The Zaffre's tower gap take separate passes. Area: vice-beach, by PowerPyx's heading. The Click's neighbourhood is one guide only. Gate: welcome-to-vice-city, the gate of Vice City's rows (precedent hoop-025). Line: type, name and Vice Beach only. (2026-12-28)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-knife-flight-locations/
+            title: "PowerPyx: all knife flight locations"
+            accessed: 2026-12-28
+          - url: https://www.theclick.gg/gta-6-knife-flight-locations/
+            title: "The Click: GTA 6 knife flight locations"
+            accessed: 2026-12-28
+      - id: knife-flight-38
+        area: vice-beach
+        section: "Knife Flights"
+        location: "Knife flight: The Wash Haus, Vice Beach."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "The Wash Haus: PowerPyx (tier A), knife flight number 38, under Vice Beach. The Click prints the same name (under its neighbourhood heading Bay Harbor). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The Click gives the same split: 31 mainland flights and 9 along Vice Beach. Left out, The Click only: which gap (from it to Maison Estaque). Area: vice-beach, by PowerPyx's heading; precedent waink-no-flusher-tag-wash-haus. The Click's neighbourhood is one guide only. Gate: welcome-to-vice-city, the gate of Vice City's rows (precedent hoop-025). Line: type, name and Vice Beach only. (2026-12-28)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-knife-flight-locations/
+            title: "PowerPyx: all knife flight locations"
+            accessed: 2026-12-28
+          - url: https://www.theclick.gg/gta-6-knife-flight-locations/
+            title: "The Click: GTA 6 knife flight locations"
+            accessed: 2026-12-28
+      - id: knife-flight-39
+        area: vice-beach
+        section: "Knife Flights"
+        location: "Knife flight: Maison Estaque, Vice Beach."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Maison Estaque: PowerPyx (tier A), knife flight number 39, under Vice Beach. The Click prints the same name (under its neighbourhood heading Bay Harbor). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The Click gives the same split: 31 mainland flights and 9 along Vice Beach. Left out, The Click only: which gap (from it to Crimson Palms Condominiums) and that the group's five gaps sit around it and its neighbours. Area: vice-beach, by PowerPyx's heading. The Click's neighbourhood is one guide only. Gate: welcome-to-vice-city, the gate of Vice City's rows (precedent hoop-025). Line: type, name and Vice Beach only. (2026-12-28)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-knife-flight-locations/
+            title: "PowerPyx: all knife flight locations"
+            accessed: 2026-12-28
+          - url: https://www.theclick.gg/gta-6-knife-flight-locations/
+            title: "The Click: GTA 6 knife flight locations"
+            accessed: 2026-12-28
+      - id: knife-flight-40
+        area: vice-beach
+        section: "Knife Flights"
+        location: "Knife flight: Brandy Carmine, Vice Beach."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Brandy Carmine: PowerPyx (tier A), knife flight number 40, under Vice Beach. The Click prints the same name (under its neighbourhood heading Bay Harbor). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The Click gives the same split: 31 mainland flights and 9 along Vice Beach. Left out, The Click only: which gap (its own two towers). Area: vice-beach, by PowerPyx's heading. The Click's neighbourhood is one guide only. Gate: welcome-to-vice-city, the gate of Vice City's rows (precedent hoop-025). Line: type, name and Vice Beach only. (2026-12-28)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-knife-flight-locations/
+            title: "PowerPyx: all knife flight locations"
+            accessed: 2026-12-28
+          - url: https://www.theclick.gg/gta-6-knife-flight-locations/
+            title: "The Click: GTA 6 knife flight locations"
+            accessed: 2026-12-28
   - id: vehicles
     name: Vehicles discovered
     group: discovery
