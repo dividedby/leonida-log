@@ -22279,7 +22279,7 @@ sets:
     visible_after_mission: gone-fishing
     evidence:
       basis: best-guess
-      note: 'One counter for all four types (130 stunt jumps, 202 under-the-bridges, 40 knife flights, 25 base jumps), because the 100% figure and the trophy count any mix (PowerPyx, KeenGamer). No source gates stunts to a mission, so the first free-roam mission is used. Cunning Stunts is already visible from the prologue in trophies.yaml. The VI Field Guide route row "free roam, after the credits" is route advice, not a gate. Trophy wording varies between 250 stunt jumps and 250 unique stunts. Every stunt has an in-game name, shown on Map > Exploration > Stunt Spots by type (PowerPyx). Owner rulings (2026-12-20): 1 spots, section by type (`total: 397`, `completion_target: 300` unchanged, no `counts`, no `unit`; each spot''s `section` is Stunt Jumps, Under the Bridges, Knife Flights or Base Jumps; ids `stunt-jump-NNN`, `bridge-NNN`, `knife-flight-NN`, `base-jump-NN` in PowerPyx''s order, the bridges in its route order, 001 to 202; `area` per row); 2 name and county, best-guess (each row rests on PowerPyx plus one other guide, The Click, MapMaster or gta.wiki, agreeing on the name; basis best-guess since The Click copies PowerPyx; the line is type, in-game name and district or county, with no description unless two guides agree on it); 3 about 12 PRs: jumps 4 by county (Mariana and Leonard 30, Vice-Dale 55 in two, Kelly and Lummox 45), bridges 6 (about 34 each), knife flights 1 (40), base jumps 1 (25); a PR may exceed 40. Ruling 4 (2026-12-23, popup, "Reword the name"): the ten in-game names that hold VCIA or Ocean Beach, from later main mission titles, are reworded in the line, and the rows keep their Vice-Dale gate; the four VCIA names (031 to 033 and 036; VCIA Takedown) drop VCIA and say Vice City airport, and the six Ocean Beach names, in Vice-Dale''s second half, say Vice Beach. The VI Field Guide has no stunt pages, so there is no second independent source. Listed so far: all 130 stunt jumps and Mariana County''s 35 bridges (165 of 397); until all 397 are listed the set keeps its hand counter.'
+      note: 'One counter for all four types (130 stunt jumps, 202 under-the-bridges, 40 knife flights, 25 base jumps), because the 100% figure and the trophy count any mix (PowerPyx, KeenGamer). No source gates stunts to a mission, so the first free-roam mission is used. Cunning Stunts is already visible from the prologue in trophies.yaml. The VI Field Guide route row "free roam, after the credits" is route advice, not a gate. Trophy wording varies between 250 stunt jumps and 250 unique stunts. Every stunt has an in-game name, shown on Map > Exploration > Stunt Spots by type (PowerPyx). Owner rulings (2026-12-20): 1 spots, section by type (`total: 397`, `completion_target: 300` unchanged, no `counts`, no `unit`; each spot''s `section` is Stunt Jumps, Under the Bridges, Knife Flights or Base Jumps; ids `stunt-jump-NNN`, `bridge-NNN`, `knife-flight-NN`, `base-jump-NN` in PowerPyx''s order, the bridges in its route order, 001 to 202; `area` per row); 2 name and county, best-guess (each row rests on PowerPyx plus one other guide, The Click, MapMaster or gta.wiki, agreeing on the name; basis best-guess since The Click copies PowerPyx; the line is type, in-game name and district or county, with no description unless two guides agree on it); 3 about 12 PRs: jumps 4 by county (Mariana and Leonard 30, Vice-Dale 55 in two, Kelly and Lummox 45), bridges 6 (about 34 each), knife flights 1 (40), base jumps 1 (25); a PR may exceed 40. Ruling 4 (2026-12-23, popup, "Reword the name"): the ten in-game names that hold VCIA or Ocean Beach, from later main mission titles, are reworded in the line, and the rows keep their Vice-Dale gate; the four VCIA names (031 to 033 and 036; VCIA Takedown) drop VCIA and say Vice City airport, and the six Ocean Beach names, in Vice-Dale''s second half, say Vice Beach. The VI Field Guide has no stunt pages, so there is no second independent source. Listed so far: all 130 stunt jumps, Mariana County''s 35 bridges and Vice-Dale County''s first 34 (199 of 397); until all 397 are listed the set keeps its hand counter.'
     sources:
       - url: https://www.powerpyx.com/gta-6-all-stunt-jump-locations/
         title: "PowerPyx: all stunt jump locations"
@@ -24689,7 +24689,7 @@ sets:
         visible_after_mission: gone-fishing
         evidence:
           basis: best-guess
-          note: "Old Fort Road Bridge: PowerPyx (tier A), bridge 004 in PowerPyx's route order, Mariana County. The Click prints the same name (under its travel heading Key Lento, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. No guide prose names this bridge. Area: mariana-county. The Click alone ties it to Key Lento or the Keys (travel heading and prose), so the county. Gate: gone-fishing, the set's gate; no source read locks this bridge behind a mission. Line: type, name and county only. (2026-12-23)"
+          note: "Old Fort Road Bridge: PowerPyx (tier A), bridge 004 in PowerPyx's route order, Mariana County. The Click prints the same name (under its travel heading Key Lento, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. No guide prose names this bridge. Area: mariana-county. Among the bridge guides The Click alone ties it to Key Lento or the Keys (travel heading and prose), and live rows on Old Fort Rd split between leonida-keys (waink-grassrivers-visitor-center-statue) and grassrivers (cards-pounders-19), so the county. Gate: gone-fishing, the set's gate; no source read locks this bridge behind a mission. Line: type, name and county only. (2026-12-23)"
         sources:
           - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
             title: "PowerPyx: all under the bridges locations"
@@ -24839,7 +24839,7 @@ sets:
         visible_after_mission: gone-fishing
         evidence:
           basis: best-guess
-          note: "Seabell Avenue: PowerPyx (tier A), bridge 014 in PowerPyx's route order, Mariana County. The Click prints the same name (under its travel heading Hamlet, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. No guide prose names this bridge. Area: mariana-county; PowerPyx gives the county and no district. Gate: gone-fishing, the set's gate; no source read locks this bridge behind a mission. Line: type, name and county only. (2026-12-23)"
+          note: "Seabell Avenue: PowerPyx (tier A), bridge 014 in PowerPyx's route order, Mariana County. The Click prints the same name (under its travel heading Hamlet, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. No guide prose names this bridge. Area: mariana-county; PowerPyx gives the county and no district, and live Seabell Ave rows split between watson-bay (cards-corkers-15) and mariana-county (cards-wrestling-04). Gate: gone-fishing, the set's gate; no source read locks this bridge behind a mission. Line: type, name and county only. (2026-12-23)"
         sources:
           - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
             title: "PowerPyx: all under the bridges locations"
@@ -25034,7 +25034,7 @@ sets:
         visible_after_mission: gone-fishing
         evidence:
           basis: best-guess
-          note: "Goliath Global Quarry: PowerPyx (tier A), bridge 027 in PowerPyx's route order, Mariana County. The Click prints the same name (under its travel heading Hamlet, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: that its group forms short flying routes. Area: mariana-county; precedent stunt-jump-012 (Goliath Global Quarry). Gate: gone-fishing, the set's gate; no source read locks this bridge behind a mission. Line: type, name and county only. (2026-12-23)"
+          note: "Goliath Global Quarry: PowerPyx (tier A), bridge 027 in PowerPyx's route order, Mariana County. The Click prints the same name (under its travel heading Hamlet, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: that quarry crossings, which it names under another travel heading, form short flying routes. Area: mariana-county; precedent stunt-jump-012 (Goliath Global Quarry). Gate: gone-fishing, the set's gate; no source read locks this bridge behind a mission. Line: type, name and county only. (2026-12-23)"
         sources:
           - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
             title: "PowerPyx: all under the bridges locations"
@@ -25109,7 +25109,7 @@ sets:
         visible_after_mission: gone-fishing
         evidence:
           basis: best-guess
-          note: "Nehrling River West: PowerPyx (tier A), bridge 032 in PowerPyx's route order, Mariana County. The Click prints the same name (under its travel heading Capri, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: that its river group rounds off the Capri list. Area: mariana-county; precedent stunt-jump-017 (Nehrling River). Gate: gone-fishing, the set's gate; no source read locks this bridge behind a mission. Line: type, name and county only. (2026-12-23)"
+          note: "Nehrling River West: PowerPyx (tier A), bridge 032 in PowerPyx's route order, Mariana County. The Click prints the same name (under its travel heading Capri, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: a line that Nehrling River and Capri Bay railroad bridges round off the Capri list, which may mean only the railroad bridge (033). Area: mariana-county; precedent stunt-jump-017 (Nehrling River). Gate: gone-fishing, the set's gate; no source read locks this bridge behind a mission. Line: type, name and county only. (2026-12-23)"
         sources:
           - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
             title: "PowerPyx: all under the bridges locations"
@@ -25139,7 +25139,7 @@ sets:
         visible_after_mission: gone-fishing
         evidence:
           basis: best-guess
-          note: "Nehrling River East: PowerPyx (tier A), bridge 034 in PowerPyx's route order, Mariana County. The Click prints the same name (under its travel heading Capri, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: that its river group rounds off the Capri list. Area: mariana-county; precedent stunt-jump-017 (Nehrling River). Gate: gone-fishing, the set's gate; no source read locks this bridge behind a mission. Line: type, name and county only. (2026-12-23)"
+          note: "Nehrling River East: PowerPyx (tier A), bridge 034 in PowerPyx's route order, Mariana County. The Click prints the same name (under its travel heading Capri, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: a line that Nehrling River and Capri Bay railroad bridges round off the Capri list, which may mean only the railroad bridge (033). Area: mariana-county; precedent stunt-jump-017 (Nehrling River). Gate: gone-fishing, the set's gate; no source read locks this bridge behind a mission. Line: type, name and county only. (2026-12-23)"
         sources:
           - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
             title: "PowerPyx: all under the bridges locations"
@@ -25155,6 +25155,516 @@ sets:
         evidence:
           basis: best-guess
           note: "Capri Island: PowerPyx (tier A), bridge 035 in PowerPyx's route order, Mariana County. The Click prints the same name (under its travel heading Capri, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. No guide prose names this bridge. Area: capri (Capri Island), by the in-game name. Capri is also a word of the optional mission Capri Cops (By Invitation Only); here it is the area's own name, open from the start. Gate: gone-fishing, the set's gate; no source read locks this bridge behind a mission. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-036
+        area: vice-dale-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Muspachee River East, Vice-Dale County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Muspachee River East: PowerPyx (tier A), bridge 036 in PowerPyx's route order, Vice-Dale County. The Click prints the same name (under its travel heading Capri, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. No guide prose names this bridge. Area: vice-dale-county; PowerPyx gives the county and no district. Gate: welcome-to-vice-city, the county's gate, as its stunt jump rows (precedent hoop-025). Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-037
+        area: vice-dale-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Cargo Road, Vice-Dale County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Cargo Road: PowerPyx (tier A), bridge 037 in PowerPyx's route order, Vice-Dale County. The Click prints the same name (under its travel heading Capri, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. No guide prose names this bridge. Area: vice-dale-county; precedent stunt-jump-025 (Cargo Road). Gate: welcome-to-vice-city, the county's gate, as its stunt jump rows (precedent hoop-025). Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-038
+        area: vice-dale-county
+        section: "Under the Bridges"
+        location: "Under the bridge: West Vice-Dale County Northeast, Vice-Dale County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "West Vice-Dale County Northeast: PowerPyx (tier A), bridge 038 in PowerPyx's route order, Vice-Dale County. The Click prints the same name (under its travel heading Vice City, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. No guide prose names this bridge. Area: vice-dale-county; precedent flamingo-055 (West Vice-Dale). Gate: welcome-to-vice-city, the county's gate, as its stunt jump rows (precedent hoop-025). Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-039
+        area: vice-dale-county
+        section: "Under the Bridges"
+        location: "Under the bridge: West Vice-Dale County South, Vice-Dale County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "West Vice-Dale County South: PowerPyx (tier A), bridge 039 in PowerPyx's route order, Vice-Dale County. The Click prints the same name (under its travel heading Vice City, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. No guide prose names this bridge. Area: vice-dale-county; precedent flamingo-055 (West Vice-Dale). Gate: welcome-to-vice-city, the county's gate, as its stunt jump rows (precedent hoop-025). Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-040
+        area: vice-dale-county
+        section: "Under the Bridges"
+        location: "Under the bridge: West Vice-Dale County North, Vice-Dale County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "West Vice-Dale County North: PowerPyx (tier A), bridge 040 in PowerPyx's route order, Vice-Dale County. The Click prints the same name (under its travel heading Vice City, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. No guide prose names this bridge. Area: vice-dale-county; precedent flamingo-055 (West Vice-Dale). Gate: welcome-to-vice-city, the county's gate, as its stunt jump rows (precedent hoop-025). Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-041
+        area: salton
+        section: "Under the Bridges"
+        location: "Under the bridge: Salton Overpass, Vice-Dale County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Salton Overpass: PowerPyx (tier A), bridge 041 in PowerPyx's route order, Vice-Dale County. The Click prints the same name (under its travel heading Vice City, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. No guide prose names this bridge. Area: salton, by the in-game name; precedent stunt-jump-037. Gate: welcome-to-vice-city, the county's gate, as its stunt jump rows (precedent hoop-025). Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-042
+        area: vice-dale-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Tisha-Wocka Flea Market Bridge, Vice-Dale County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Tisha-Wocka Flea Market Bridge: PowerPyx (tier A), bridge 042 in PowerPyx's route order, Vice-Dale County. The Click prints the same name (under its travel heading Vice City, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: a tip to head there after the first clusters. Area: vice-dale-county; precedent cards-swingers-03 (Tisha-Wocka flea market). Gate: welcome-to-vice-city, the county's gate, as its stunt jump rows (precedent hoop-025). Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-043
+        area: vice-dale-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Balsero Overpass West, Vice-Dale County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Balsero Overpass West: PowerPyx (tier A), bridge 043 in PowerPyx's route order, Vice-Dale County. The Click prints the same name (under its travel heading Vice City, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: a tip to start with its cluster. Area: vice-dale-county; precedent cards-flamingos-06 (Balsero). Gate: welcome-to-vice-city, the county's gate, as its stunt jump rows (precedent hoop-025). Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-044
+        area: vice-dale-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Balsero Overpass Central, Vice-Dale County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Balsero Overpass Central: PowerPyx (tier A), bridge 044 in PowerPyx's route order, Vice-Dale County. The Click prints the same name (under its travel heading Vice City, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: a tip to start with its cluster. Area: vice-dale-county; precedent cards-flamingos-06 (Balsero). Gate: welcome-to-vice-city, the county's gate, as its stunt jump rows (precedent hoop-025). Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-045
+        area: vice-dale-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Tisha-Wocka Flea Market West, Vice-Dale County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Tisha-Wocka Flea Market West: PowerPyx (tier A), bridge 045 in PowerPyx's route order, Vice-Dale County. The Click prints the same name (under its travel heading Vice City, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: a tip to head there after the first clusters. Area: vice-dale-county; precedent cards-swingers-03 (Tisha-Wocka flea market). Gate: welcome-to-vice-city, the county's gate, as its stunt jump rows (precedent hoop-025). Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-046
+        area: vice-dale-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Tisha-Wocka Flea Market Central, Vice-Dale County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Tisha-Wocka Flea Market Central: PowerPyx (tier A), bridge 046 in PowerPyx's route order, Vice-Dale County. The Click prints the same name (under its travel heading Vice City, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: a tip to head there after the first clusters. Area: vice-dale-county; precedent cards-swingers-03 (Tisha-Wocka flea market). Gate: welcome-to-vice-city, the county's gate, as its stunt jump rows (precedent hoop-025). Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-047
+        area: vice-dale-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Tisha-Wocka Flea Market East, Vice-Dale County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Tisha-Wocka Flea Market East: PowerPyx (tier A), bridge 047 in PowerPyx's route order, Vice-Dale County. The Click prints the same name (under its travel heading Vice City, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: a tip to head there after the first clusters. Area: vice-dale-county; precedent cards-swingers-03 (Tisha-Wocka flea market). Gate: welcome-to-vice-city, the county's gate, as its stunt jump rows (precedent hoop-025). Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-048
+        area: vice-dale-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Balsero Overpass South, Vice-Dale County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Balsero Overpass South: PowerPyx (tier A), bridge 048 in PowerPyx's route order, Vice-Dale County. The Click prints the same name (under its travel heading Vice City, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: a tip to start with its cluster. Area: vice-dale-county; precedent cards-flamingos-06 (Balsero). Gate: welcome-to-vice-city, the county's gate, as its stunt jump rows (precedent hoop-025). Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-049
+        area: vice-dale-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Leonida Auto World, Vice-Dale County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Leonida Auto World: PowerPyx (tier A), bridge 049 in PowerPyx's route order, Vice-Dale County. The Click prints the same name (under its travel heading Vice City, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. No guide prose names this bridge. Area: vice-dale-county; PowerPyx gives the county and no district. Gate: welcome-to-vice-city, the county's gate, as its stunt jump rows (precedent hoop-025). Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-050
+        area: vice-dale-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Omega Parkway, Vice-Dale County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Omega Parkway: PowerPyx (tier A), bridge 050 in PowerPyx's route order, Vice-Dale County. The Click prints the same name (under its travel heading Vice City, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. No guide prose names this bridge. Area: vice-dale-county; PowerPyx gives the county and no district. Gate: welcome-to-vice-city, the county's gate, as its stunt jump rows (precedent hoop-025). Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-051
+        area: vice-dale-county
+        section: "Under the Bridges"
+        location: "Under the bridge: S-17 Canal Swing Bridge, Vice-Dale County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "S-17 Canal Swing Bridge: PowerPyx (tier A), bridge 051 in PowerPyx's route order, Vice-Dale County. The Click prints the same name (under its travel heading Vice City, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: a tip to start with its cluster. Area: vice-dale-county; PowerPyx gives the county and no district. Gate: welcome-to-vice-city, the county's gate, as its stunt jump rows (precedent hoop-025). Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-052
+        area: vice-dale-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Leonida Power And Light, Vice-Dale County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: 'Leonida Power And Light: PowerPyx (tier A), bridge 052 in PowerPyx''s route order, Vice-Dale County. The Click prints it as "Leonida Power and Light" (under its travel heading Vice City, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. No guide prose names this bridge. Area: vice-dale-county; PowerPyx gives the county and no district. Gate: welcome-to-vice-city, the county''s gate, as its stunt jump rows (precedent hoop-025). Line: type, name and county only. (2026-12-23)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-053
+        area: vice-dale-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Leonida Canal Southeast, Vice-Dale County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Leonida Canal Southeast: PowerPyx (tier A), bridge 053 in PowerPyx's route order, Vice-Dale County. The Click prints the same name (under its travel heading Vice City, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. No guide prose names this bridge. Area: vice-dale-county; PowerPyx gives the county and no district. The Click's Leonida Canal routing tip sits under its Ambrosia heading, whose list holds the Kelly County canal spans and not this one, so it isn't applied here. Gate: welcome-to-vice-city, the county's gate, as its stunt jump rows (precedent hoop-025). Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-054
+        area: vice-dale-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Leonida Canal Southwest, Vice-Dale County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Leonida Canal Southwest: PowerPyx (tier A), bridge 054 in PowerPyx's route order, Vice-Dale County. The Click prints the same name (under its travel heading Vice City, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. No guide prose names this bridge. Area: vice-dale-county; PowerPyx gives the county and no district. The Click's Leonida Canal routing tip sits under its Ambrosia heading, whose list holds the Kelly County canal spans and not this one, so it isn't applied here. Gate: welcome-to-vice-city, the county's gate, as its stunt jump rows (precedent hoop-025). Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-055
+        area: vice-dale-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Balsero Overpass East, Vice-Dale County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Balsero Overpass East: PowerPyx (tier A), bridge 055 in PowerPyx's route order, Vice-Dale County. The Click prints the same name (under its travel heading Vice City, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: a tip to start with its cluster. Area: vice-dale-county; precedent cards-flamingos-06 (Balsero). Gate: welcome-to-vice-city, the county's gate, as its stunt jump rows (precedent hoop-025). Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-056
+        area: vice-dale-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Ron Gas – Balsero, Vice-Dale County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: 'Ron Gas – Balsero: PowerPyx (tier A), bridge 056 in PowerPyx''s route order, Vice-Dale County. The Click prints it as "RON Gas – Balsero" (under its travel heading Vice City, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. No guide prose names this bridge. Area: vice-dale-county; precedent cards-flamingos-06 (Balsero). Gate: welcome-to-vice-city, the county''s gate, as its stunt jump rows (precedent hoop-025). Line: type, name and county only. (2026-12-23)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-057
+        area: rockridge
+        section: "Under the Bridges"
+        location: "Under the bridge: Fleeca Field Stadium, Vice-Dale County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Fleeca Field Stadium: PowerPyx (tier A), bridge 057 in PowerPyx's route order, Vice-Dale County. The Click prints the same name (under its travel heading Vice City, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. No guide prose names this bridge. Area: rockridge, the area of the POI Fleeca Field (fleeca-field), which the name holds. That POI is gated welcome-to-vice-city, the same gate as this row. Gate: welcome-to-vice-city, the county's gate, as its stunt jump rows (precedent hoop-025). Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-058
+        area: vice-dale-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Vice River North, Vice-Dale County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Vice River North: PowerPyx (tier A), bridge 058 in PowerPyx's route order, Vice-Dale County. The Click prints the same name (under its travel heading Vice City, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: a tip to head there after the first clusters, that the two river passes are checked separately. Area: vice-dale-county; PowerPyx gives the county and no district. Gate: welcome-to-vice-city, the county's gate, as its stunt jump rows (precedent hoop-025). Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-059
+        area: vice-dale-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Vice River South, Vice-Dale County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Vice River South: PowerPyx (tier A), bridge 059 in PowerPyx's route order, Vice-Dale County. The Click prints the same name (under its travel heading Vice City, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: a tip to head there after the first clusters, that the two river passes are checked separately. Area: vice-dale-county; PowerPyx gives the county and no district. Gate: welcome-to-vice-city, the county's gate, as its stunt jump rows (precedent hoop-025). Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-060
+        area: vice-dale-county
+        section: "Under the Bridges"
+        location: "Under the bridge: West Royale Street, Vice-Dale County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "West Royale Street: PowerPyx (tier A), bridge 060 in PowerPyx's route order, Vice-Dale County. The Click prints the same name (under its travel heading Vice City, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. No guide prose names this bridge. Area: vice-dale-county. The live Royale rows are on East Royale Street (cards-delights-07, street-art-chair-135, both downtown-vice-city) and none is on West Royale, so they don't decide it; PowerPyx gives the county and no district. Gate: welcome-to-vice-city, the county's gate, as its stunt jump rows (precedent hoop-025). Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-061
+        area: vice-dale-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Fuzzard Drain Canal Railroad East, Vice-Dale County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Fuzzard Drain Canal Railroad East: PowerPyx (tier A), bridge 061 in PowerPyx's route order, Vice-Dale County. The Click prints the same name (under its travel heading Hamlet, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: that it belongs to a useful nearby group. Area: vice-dale-county; PowerPyx gives the county and no district. Gate: welcome-to-vice-city, the county's gate, as its stunt jump rows (precedent hoop-025). Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-062
+        area: vice-dale-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Southside West, Vice-Dale County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Southside West: PowerPyx (tier A), bridge 062 in PowerPyx's route order, Vice-Dale County. The Click prints the same name (under its travel heading Hamlet, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. No guide prose names this bridge. Area: vice-dale-county; precedent cards-flamingos-04 (Southside). Gate: welcome-to-vice-city, the county's gate, as its stunt jump rows (precedent hoop-025). Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-063
+        area: vice-dale-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Bluegrass Railroad Bridge, Vice-Dale County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Bluegrass Railroad Bridge: PowerPyx (tier A), bridge 063 in PowerPyx's route order, Vice-Dale County. The Click prints the same name (under its travel heading Hamlet, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: that Bluegrass has several crossings. Area: vice-dale-county; precedent cards-futbol-13 (Bluegrass). Gate: welcome-to-vice-city, the county's gate, as its stunt jump rows (precedent hoop-025). Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-064
+        area: vice-dale-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Fuzzard Drain Canal, Vice-Dale County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Fuzzard Drain Canal: PowerPyx (tier A), bridge 064 in PowerPyx's route order, Vice-Dale County. The Click prints the same name (under its travel heading Hamlet, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: that it belongs to a useful nearby group. Area: vice-dale-county; PowerPyx gives the county and no district. Gate: welcome-to-vice-city, the county's gate, as its stunt jump rows (precedent hoop-025). Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-065
+        area: vice-dale-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Pelican River, Vice-Dale County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Pelican River: PowerPyx (tier A), bridge 065 in PowerPyx's route order, Vice-Dale County. The Click prints the same name (under its travel heading Hamlet, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. No guide prose names this bridge. Area: vice-dale-county. The live row about the Pelican River is in Mariana County (cards-right-wing-02, a campsite on the river); PowerPyx lists the bridge under Vice-Dale County, and the row follows PowerPyx's county. Gate: welcome-to-vice-city, the county's gate, as its stunt jump rows (precedent hoop-025). Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-066
+        area: hamlet
+        section: "Under the Bridges"
+        location: "Under the bridge: Hamlet Overpass, Vice-Dale County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Hamlet Overpass: PowerPyx (tier A), bridge 066 in PowerPyx's route order, Vice-Dale County. The Click prints the same name (under its travel heading Hamlet, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. No guide prose names this bridge. Area: hamlet, by the in-game name; precedent stunt-jump-019. Gate: welcome-to-vice-city, the county's gate, as its stunt jump rows (precedent hoop-025). Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-067
+        area: vice-dale-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Bright Maw Pass, Vice-Dale County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Bright Maw Pass: PowerPyx (tier A), bridge 067 in PowerPyx's route order, Vice-Dale County. The Click prints the same name (under its travel heading Hamlet, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. No guide prose names this bridge. Area: vice-dale-county; PowerPyx gives the county and no district. Gate: welcome-to-vice-city, the county's gate, as its stunt jump rows (precedent hoop-025). Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-068
+        area: vice-dale-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Emory Avenue, Vice-Dale County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Emory Avenue: PowerPyx (tier A), bridge 068 in PowerPyx's route order, Vice-Dale County. The Click prints the same name (under its travel heading Hamlet, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. No guide prose names this bridge. Area: vice-dale-county. Live Emory Ave rows split between vice-city (cards-futbol-22, cards-wrath-12) and hamlet (cards-wrath-08), so the county. Gate: welcome-to-vice-city, the county's gate, as its stunt jump rows (precedent hoop-025). Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-069
+        area: vice-dale-county
+        section: "Under the Bridges"
+        location: "Under the bridge: South Vice-Dale County Overpass, Vice-Dale County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "South Vice-Dale County Overpass: PowerPyx (tier A), bridge 069 in PowerPyx's route order, Vice-Dale County. The Click prints the same name (under its travel heading Hamlet, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. No guide prose names this bridge. Area: vice-dale-county; precedent cards-ed-comics-08 (South Vice-Dale County). Gate: welcome-to-vice-city, the county's gate, as its stunt jump rows (precedent hoop-025). Line: type, name and county only. (2026-12-23)"
         sources:
           - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
             title: "PowerPyx: all under the bridges locations"
