@@ -635,8 +635,8 @@ missions:
     note: Cal's text sets it off at the Rusty Anchor. It unlocks a Rusty Anchor shirt and cap that can't be bought if you skip it; take Cal home at the end.
     area: key-lento
     evidence:
-      basis: two-sources
-      note: "kind optional, not hourglass: GameWith 590188 (no map objective) and GIGA.de (not marked as a mission) both say there is no marker, and VI Field Guide groups it with the jobs that close when the story moves past them, not the ones that only wait so long. GameStar confirms the hourglass mechanic but names no mission; no frame shows an icon. closes_at don-gone stays: IGN's Ring the Bell! page allows a late text, but the earliest cutoff is used. Opener: the evidence (round 9 findings, Walkthrio) points to Day Release, but owner ruling 2026-12-07 kept opens_after swamped as the safe, later bound. Round 9 (3-hourglass-timer-missions#6, 2-source-independence-audit#8). Close, round 11 (7-game8-jp-vanishing-markers#13): VI Field Guide (optional jobs, side contacts, missables) says the job is gone once Swamped starts; GameWith 590188 and chart 588325 (tier A) keep it until Recalibration is cleared, and IGN lets Cal's text come as late as before Tourist Trap. No first-hand play after Swamped settles it (Reddit 1y169al: the player reloaded a pre-Swamped save). The pair already shows the job only while Swamped is current, the earliest cutoff the model can express (ADR 0008), so no value changes; owner ruling 2026-12-18 closed the contest. A first-hand report of doing the job after Swamped reopens it."
+      basis: safe-bound
+      note: "kind optional, not hourglass: GameWith 590188 (no map objective) and GIGA.de (not marked as a mission) both say there is no marker, and VI Field Guide groups it with the jobs that close when the story moves past them, not the ones that only wait so long. GameStar confirms the hourglass mechanic but names no mission; no frame shows an icon. Opener: opens_after swamped shows the job once Day Release is done, which is when GameWith, IGN and VI Field Guide put it (owner ruling 2026-12-07 kept it). Close, round 12 (7-game8-jp-vanishing-markers#13): split. Late side: one first-hand post (Reddit 1yqapzx, 2026-12-21; text only, cross-posted, account not checked) describes getting Cal's text and doing the job after Recalibration; GameWith 590188 (revised 2026-12-22, earlier Recalibration cleared) keeps it until Tourist Trap starts; IGN's Ring the Bell! page lets the text come as late as before Tourist Trap. Early side: IGN's All Chapter 1 Missables page says only at the start of Swamped, and VI Field Guide says it is gone once Swamped starts. The Reddit 1y169al player reloaded a pre-Swamped save, which does not show the job was gone. closes_at don-gone is the earliest cutoff the model can express (ADR 0008). Owner ruling 2026-12-28: the early close stays. A second first-hand report, or a video, of the job after Swamped reopens it, and tourist-trap would then be the value."
     sources:
       - url: https://www.ign.com/wikis/gta-6/Ring_the_Bell!_Walkthrough
         title: "IGN: Ring the Bell! walkthrough"
@@ -664,7 +664,7 @@ missions:
         accessed: "2026-11-29"
       - url: https://gamewith.jp/gta6/590188
         title: "GameWith JP: Ring the Bell! (no map objective)"
-        accessed: "2026-12-03"
+        accessed: "2026-12-24"
       - url: https://www.giga.de/games/gta-6-unter-aller-sau-17-loesung-verpassbare-cal-quest--01M87D6JTY378QD7R3HTKWPHM1
         title: "GIGA: Ring the Bell! missable Cal quest"
         accessed: "2026-12-03"
@@ -674,6 +674,15 @@ missions:
       - url: https://www.youtube.com/watch?v=DeGedTSYPjM
         title: "Walkthrio: Swamped walkthrough (first-hand)"
         accessed: "2026-12-03"
+      - url: https://www.reddit.com/comments/1yqapzx/
+        title: "r/GTA6: Ring the Bell! done after Recalibration (first-hand)"
+        accessed: "2026-12-24"
+      - url: https://www.ign.com/wikis/gta-6/All_Chapter_1_Missables
+        title: "IGN: All Chapter 1 missables"
+        accessed: "2026-12-24"
+      - url: https://gamewith.jp/gta6/585654
+        title: "GameWith JP: missables (Japanese)"
+        accessed: "2026-12-24"
   - slug: get-lucias-clothes
     title: Get Lucia's Clothes
     chapter: just-like-paradise

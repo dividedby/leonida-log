@@ -54,7 +54,7 @@ All notable changes to this project are documented in this file. The format is b
 ### Fixed
 
 - Research round 12 (2026-12-24) corrections to curated data:
-  - Cutoffs and verified flags: the Mud Club merch stand no longer closes at Checking Out and is verified; `bought-outfits` is verified on first-hand reports; `drequans-gift` keeps its cutoff, now on an explicit source.
+  - Cutoffs and verified flags: the Mud Club merch stand no longer closes at Checking Out and is verified; `bought-outfits` is verified on first-hand reports; `drequans-gift` keeps its cutoff, now on an explicit source. `ring-the-bell` keeps its early close (owner ruling 2026-12-28); its evidence note and docs/sources.md now record both sides.
   - Prices and places: the cheapest bought garage is $5,000, not about $4,000; the cowboy hat is sold at a Port Gellhorn yard sale, not at the Mud Club; Francisco's LMG 6 gets an area (La Perle).
   - Text: the It's a Date! marker can vanish; the Kitty Litter strand has 20 labs, all in Vice City, and leftover labs may shut after the last job; the secret base keypad code differs between saves; study the Oceanarium's orca before Sisters of the Sea; take Pete's KZ-59 during the first flying job; Kenton's dive jobs are Jason's; Halifax offers his watch only the first time.
   - Romance: the stakes lines and `relationship-before-sunset` say the couple can already split in the first talk at a low level, and can be refused at level 1 or 2.
