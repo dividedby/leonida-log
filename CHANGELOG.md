@@ -62,6 +62,7 @@ All notable changes to this project are documented in this file. The format is b
   - Second source: The Click, a PowerPyx-chain copy, which prints the same 34 names and the same five county totals, so best-guess. It writes "RON Gas – Balsero" and "Leonida Power and Light"; the lines keep PowerPyx's "Ron Gas – Balsero" and "Leonida Power And Light".
   - Areas: Salton (041), Rockridge (057, at Fleeca Field), Hamlet (066), otherwise Vice-Dale County. Lines: type, name and county only. Pelican River (065) follows PowerPyx's Vice-Dale County, though the earlier card row by that river is in Mariana County.
   - Sources: PowerPyx and The Click on every row; `lib/test-fixtures/spot-summaries.ts` gains their research notes. The source-text check flags 0 of 34 against each bridge's county, travel heading and the guide sentences that name it or its group, with in-game names and their short forms taken out of the source. It leaves out guide sentences that describe a region's bridges and name none, and The Click's Leonida Canal routing tip, which is about Kelly County's spans.
+  - Evidence notes only: bridges 004 and 014 record that live rows on their roads split between areas, and 027, 032 and 034 word The Click's group remarks more exactly. No area or line changes.
 
 ### Fixed
 
