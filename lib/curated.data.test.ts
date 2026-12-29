@@ -761,7 +761,7 @@ describe("real curated data", () => {
         expect(byId.get(id)?.links, id).toContain(optional);
       }
       expect(gateOf("road-to-rehabilitation")).toBe("car-service");
-      expect(gateOf("this-was-no-boat-accident")).toBe("meet-the-heders");
+      expect(gateOf("this-was-no-boat-accident")).toBe("dubious-provenance");
       expect(gateOf("spin-on-this-trophy")).toBe("here-kitty-kitty");
     });
 
@@ -923,6 +923,20 @@ describe("real curated data", () => {
       expect(gate("kenton-sets")).toBe("feng-shui");
       for (const id of ["vehicles", "weapons", "animals"]) {
         expect(gate(id), id).toBe("moses");
+      }
+    });
+
+    it("opens the last two Kenton sets with Maritime Disputes, the job they follow", () => {
+      const job = data.optionalMissions.find(
+        (o) => o.slug === "maritime-dispute",
+      );
+      const spots = (byId.get("kenton-sets")?.spots ?? []).filter(
+        (s) =>
+          s.section === "Belpoint Strait" || s.section === "Bobcat Dive Site",
+      );
+      expect(spots).toHaveLength(11);
+      for (const s of spots) {
+        expect(s.visible_after_mission, s.id).toBe(job?.opensAnchor);
       }
     });
 
