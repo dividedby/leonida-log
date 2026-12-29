@@ -57,6 +57,7 @@ All notable changes to this project are documented in this file. The format is b
   - Second source: The Click, a PowerPyx-chain copy, which prints the same 35 names and the same five county totals, so best-guess. Its headings group bridges for travel, not by county, and give no district. MapMaster and gta.wiki have no bridge list we read.
   - Areas: Leonida Keys (001, 002, 024, 025, 031), Key Lento (006), Grassrivers (018), Watson Bay (019, 020, 022), Capri (035), otherwise Mariana County. Lines: type, name and county only. Bluegrass South and North (011, 013) follow PowerPyx's Mariana County, though earlier Bluegrass rows are in Vice-Dale County.
   - Sources: PowerPyx and The Click on every row; `lib/test-fixtures/spot-summaries.ts` gains their research notes. The source-text check flags 0 of 35 against each bridge's county, travel heading and the guide sentences that name it or its group, with in-game names and their short forms taken out of the source. It leaves out guide sentences that describe a region's bridges and name none.
+  - Evidence notes only: stunt jumps 106, 107 and 111 cite a closer Manifest Canyon row, and 119 records that the rows near West Kalaga split between two areas. No area or line changes.
 
 ### Fixed
 
