@@ -22279,7 +22279,7 @@ sets:
     visible_after_mission: gone-fishing
     evidence:
       basis: best-guess
-      note: 'One counter for all four types (130 stunt jumps, 202 under-the-bridges, 40 knife flights, 25 base jumps), because the 100% figure and the trophy count any mix (PowerPyx, KeenGamer). No source gates stunts to a mission, so the first free-roam mission is used. Cunning Stunts is already visible from the prologue in trophies.yaml. The VI Field Guide route row "free roam, after the credits" is route advice, not a gate. Trophy wording varies between 250 stunt jumps and 250 unique stunts. Every stunt has an in-game name, shown on Map > Exploration > Stunt Spots by type (PowerPyx). Owner rulings (2026-12-20): 1 spots, section by type (`total: 397`, `completion_target: 300` unchanged, no `counts`, no `unit`; each spot''s `section` is Stunt Jumps, Under the Bridges, Knife Flights or Base Jumps; ids `stunt-jump-NNN`, `bridge-NNN`, `knife-flight-NN`, `base-jump-NN` in PowerPyx''s order, the bridges in its route order, 001 to 202; `area` per row); 2 name and county, best-guess (each row rests on PowerPyx plus one other guide, The Click, MapMaster or gta.wiki, agreeing on the name; basis best-guess since The Click copies PowerPyx; the line is type, in-game name and district or county, with no description unless two guides agree on it); 3 about 12 PRs: jumps 4 by county (Mariana and Leonard 30, Vice-Dale 55 in two, Kelly and Lummox 45), bridges 6 (about 34 each), knife flights 1 (40), base jumps 1 (25); a PR may exceed 40. Ruling 4 (2026-12-23, popup, "Reword the name"): the ten in-game names that hold VCIA or Ocean Beach, from later main mission titles, are reworded in the line, and the rows keep their Vice-Dale gate; the four VCIA names (031 to 033 and 036; VCIA Takedown) drop VCIA and say Vice City airport, and the six Ocean Beach names, in Vice-Dale''s second half, say Vice Beach. The VI Field Guide has no stunt pages, so there is no second independent source. Listed so far: all 130 stunt jumps, all 202 under-the-bridges stunts and all 40 knife flights (372 of 397); until all 397 are listed the set keeps its hand counter.'
+      note: 'One counter for all four types (130 stunt jumps, 202 under-the-bridges, 40 knife flights, 25 base jumps), because the 100% figure and the trophy count any mix (PowerPyx, KeenGamer). No source gates stunts to a mission, so the first free-roam mission is used. Cunning Stunts is already visible from the prologue in trophies.yaml. The VI Field Guide route row "free roam, after the credits" is route advice, not a gate. Trophy wording varies between 250 stunt jumps and 250 unique stunts. Every stunt has an in-game name, shown on Map > Exploration > Stunt Spots by type (PowerPyx). Owner rulings (2026-12-20): 1 spots, section by type (`total: 397`, `completion_target: 300` unchanged, no `counts`, no `unit`; each spot''s `section` is Stunt Jumps, Under the Bridges, Knife Flights or Base Jumps; ids `stunt-jump-NNN`, `bridge-NNN`, `knife-flight-NN`, `base-jump-NN` in PowerPyx''s order, the bridges in its route order, 001 to 202; `area` per row); 2 name and county, best-guess (each row rests on PowerPyx plus one other guide, The Click, MapMaster or gta.wiki, agreeing on the name; basis best-guess since The Click copies PowerPyx; the line is type, in-game name and district or county, with no description unless two guides agree on it); 3 about 12 PRs: jumps 4 by county (Mariana and Leonard 30, Vice-Dale 55 in two, Kelly and Lummox 45), bridges 6 (about 34 each), knife flights 1 (40), base jumps 1 (25); a PR may exceed 40. Ruling 4 (2026-12-23, popup, "Reword the name"): the ten in-game names that hold VCIA or Ocean Beach, from later main mission titles, are reworded in the line, and the rows keep their Vice-Dale gate; the four VCIA names (031 to 033 and 036; VCIA Takedown) drop VCIA and say Vice City airport, and the six Ocean Beach names, in Vice-Dale''s second half, say Vice Beach. The VI Field Guide has no stunt pages, so there is no second independent source. All 397 listed (PRs 1–12, 2026-12-23 to 2026-12-28); the set counts ticked spots.'
     sources:
       - url: https://www.powerpyx.com/gta-6-all-stunt-jump-locations/
         title: "PowerPyx: all stunt jump locations"
@@ -28266,6 +28266,381 @@ sets:
             accessed: 2026-12-28
           - url: https://www.theclick.gg/gta-6-knife-flight-locations/
             title: "The Click: GTA 6 knife flight locations"
+            accessed: 2026-12-28
+      - id: base-jump-01
+        area: vice-dale-county
+        section: "Base Jumps"
+        location: "Base jump: Bluegrass Antenna Mast, Vice-Dale County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: 'Bluegrass Antenna Mast: PowerPyx (tier A), base jump number 1, under Vice-Dale County. The Click prints the same name (in its "Mount Kalaga and Inland Masts" group). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The Click gives the same total of 25 jumps. Left out, The Click only: the launch point (an open ledge on the mast near Hamlet, about 1,330 feet above sea level), a par time of 1:10, that it starts from a tall antenna mast and that the two masts are different sites. Area: vice-dale-county. PowerPyx gives the county and no district. Bluegrass has no area of its own (precedent cards-futbol-13), and Hamlet is The Click only. Gate: welcome-to-vice-city, the Vice-Dale County rows'' gate (precedent hoop-025). Line: type, name and county only. (2026-12-28)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-base-jump-locations/
+            title: "PowerPyx: all base jump locations"
+            accessed: 2026-12-28
+          - url: https://www.theclick.gg/gta-6-base-jump-locations/
+            title: "The Click: GTA 6 base jump locations"
+            accessed: 2026-12-28
+      - id: base-jump-02
+        area: vice-dale-county
+        section: "Base Jumps"
+        location: "Base jump: Eternity Apartments, Vice-Dale County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: 'Eternity Apartments: PowerPyx (tier A), base jump number 2, under Vice-Dale County. The Click prints the same name (in its "Peacock Bay and the Beach Districts" group). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The Click gives the same total of 25 jumps. Left out, The Click only: the launch point (the edge of the rooftop helipad), the neighbourhood (Peacock Bay), a par time of 0:40 and that it is one of two jumps on Peacock Bay condos. Area: vice-dale-county. PowerPyx gives the county and no district. Gate: welcome-to-vice-city, the Vice-Dale County rows'' gate (precedent hoop-025). Line: type, name and county only. (2026-12-28)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-base-jump-locations/
+            title: "PowerPyx: all base jump locations"
+            accessed: 2026-12-28
+          - url: https://www.theclick.gg/gta-6-base-jump-locations/
+            title: "The Click: GTA 6 base jump locations"
+            accessed: 2026-12-28
+      - id: base-jump-03
+        area: vice-dale-county
+        section: "Base Jumps"
+        location: "Base jump: The Borough Condominiums, Vice-Dale County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: 'The Borough Condominiums: PowerPyx (tier A), base jump number 3, under Vice-Dale County. The Click prints the same name (in its "Peacock Bay and the Beach Districts" group). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The Click gives the same total of 25 jumps. Left out, The Click only: the launch point (the edge of the rooftop helipad), the neighbourhood (Peacock Bay), a par time of 0:30 and that it is one of two jumps on Peacock Bay condos. Area: vice-dale-county. PowerPyx gives the county and no district. Gate: welcome-to-vice-city, the Vice-Dale County rows'' gate (precedent hoop-025). Line: type, name and county only. (2026-12-28)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-base-jump-locations/
+            title: "PowerPyx: all base jump locations"
+            accessed: 2026-12-28
+          - url: https://www.theclick.gg/gta-6-base-jump-locations/
+            title: "The Click: GTA 6 base jump locations"
+            accessed: 2026-12-28
+      - id: base-jump-04
+        area: vice-dale-county
+        section: "Base Jumps"
+        location: "Base jump: Sahara Tower, Vice-Dale County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: 'Sahara Tower: PowerPyx (tier A), base jump number 4, under Vice-Dale County. The Click prints the same name (in its "Tequesta Retreat" group). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The Click gives the same total of 25 jumps. Left out, The Click only: the launch point (the lower roof, not the highest point), the neighbourhood (Tequesta Retreat) and a par time of 0:34. Area: vice-dale-county. PowerPyx gives the county and no district. The live Sahara rows are about the Sahara Arena, a different building, so they set no precedent. Gate: welcome-to-vice-city, the Vice-Dale County rows'' gate (precedent hoop-025). Line: type, name and county only. (2026-12-28)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-base-jump-locations/
+            title: "PowerPyx: all base jump locations"
+            accessed: 2026-12-28
+          - url: https://www.theclick.gg/gta-6-base-jump-locations/
+            title: "The Click: GTA 6 base jump locations"
+            accessed: 2026-12-28
+      - id: base-jump-05
+        area: vice-city
+        section: "Base Jumps"
+        location: "Base jump: Fenestra Plaza, Vice-Dale County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: 'Fenestra Plaza: PowerPyx (tier A), base jump number 5, under Vice-Dale County. The Click prints the same name (in its "Tequesta Retreat" group). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The Click gives the same total of 25 jumps. Left out, The Click only: the launch point (the upper roof walkway beside the helipad), the neighbourhood (Tequesta Retreat) and a par time of 0:41. Area: vice-city. PowerPyx gives only the county here; the live cards-pounders-24 row has Fenestra Plaza in Tequesta, on vice-city, and the row follows it. Gate: welcome-to-vice-city, the Vice-Dale County rows'' gate (precedent hoop-025). Line: type, name and county only. (2026-12-28)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-base-jump-locations/
+            title: "PowerPyx: all base jump locations"
+            accessed: 2026-12-28
+          - url: https://www.theclick.gg/gta-6-base-jump-locations/
+            title: "The Click: GTA 6 base jump locations"
+            accessed: 2026-12-28
+      - id: base-jump-06
+        area: vice-city
+        section: "Base Jumps"
+        location: "Base jump: Tequesta Tides Hotel & Spa South, Vice-Dale County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: 'Tequesta Tides Hotel & Spa South: PowerPyx (tier A), base jump number 6, under Vice-Dale County. The Click prints the same name (in its "Tequesta Retreat" group). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The Click gives the same total of 25 jumps. Left out, The Click only: the launch point (the walkway by the southern building''s helipad), the neighbourhood (Tequesta Retreat), a par time of 0:45 and that the hotel''s three jumps are separate courses. Area: vice-city. PowerPyx gives only the county here; its knife flight page lists the hotel under Vice City (precedent knife-flight-13). Gate: welcome-to-vice-city, the Vice-Dale County rows'' gate (precedent hoop-025). Line: type, name and county only. (2026-12-28)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-base-jump-locations/
+            title: "PowerPyx: all base jump locations"
+            accessed: 2026-12-28
+          - url: https://www.theclick.gg/gta-6-base-jump-locations/
+            title: "The Click: GTA 6 base jump locations"
+            accessed: 2026-12-28
+      - id: base-jump-07
+        area: vice-city
+        section: "Base Jumps"
+        location: "Base jump: Tequesta Tides Hotel & Spa West, Vice-Dale County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: 'Tequesta Tides Hotel & Spa West: PowerPyx (tier A), base jump number 7, under Vice-Dale County. The Click prints the same name (in its "Tequesta Retreat" group). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The Click gives the same total of 25 jumps. Left out, The Click only: the launch point (the helipad edge of the western building), the neighbourhood (Tequesta Retreat), a par time of 0:47 and that the hotel''s three jumps are separate courses. Area: vice-city. PowerPyx gives only the county here; its knife flight page lists the hotel under Vice City (precedent knife-flight-13). Gate: welcome-to-vice-city, the Vice-Dale County rows'' gate (precedent hoop-025). Line: type, name and county only. (2026-12-28)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-base-jump-locations/
+            title: "PowerPyx: all base jump locations"
+            accessed: 2026-12-28
+          - url: https://www.theclick.gg/gta-6-base-jump-locations/
+            title: "The Click: GTA 6 base jump locations"
+            accessed: 2026-12-28
+      - id: base-jump-08
+        area: vice-city
+        section: "Base Jumps"
+        location: "Base jump: Tequesta Tides Hotel & Spa North, Vice-Dale County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: 'Tequesta Tides Hotel & Spa North: PowerPyx (tier A), base jump number 8, under Vice-Dale County. The Click prints the same name (in its "Tequesta Retreat" group). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The Click gives the same total of 25 jumps. Left out, The Click only: the launch point (the upper walkway of the northern building), the neighbourhood (Tequesta Retreat), a par time of 0:44 and that the hotel''s three jumps are separate courses. Area: vice-city. PowerPyx gives only the county here; its knife flight page lists the hotel under Vice City (precedent knife-flight-13). Gate: welcome-to-vice-city, the Vice-Dale County rows'' gate (precedent hoop-025). Line: type, name and county only. (2026-12-28)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-base-jump-locations/
+            title: "PowerPyx: all base jump locations"
+            accessed: 2026-12-28
+          - url: https://www.theclick.gg/gta-6-base-jump-locations/
+            title: "The Click: GTA 6 base jump locations"
+            accessed: 2026-12-28
+      - id: base-jump-09
+        area: vice-city
+        section: "Base Jumps"
+        location: "Base jump: Rico Huxley Hotels, Vice-Dale County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: 'Rico Huxley Hotels: PowerPyx (tier A), base jump number 9, under Vice-Dale County. The Click prints the same name (in its "Tequesta Retreat" group). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The Click gives the same total of 25 jumps. Left out, The Click only: the launch point (the helipad edge on the hotel roof), the neighbourhood (Tequesta Retreat) and a par time of 0:37. Area: vice-city. PowerPyx gives only the county here; its knife flight page lists the hotel under Vice City (precedent knife-flight-16). Gate: welcome-to-vice-city, the Vice-Dale County rows'' gate (precedent hoop-025). Line: type, name and county only. (2026-12-28)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-base-jump-locations/
+            title: "PowerPyx: all base jump locations"
+            accessed: 2026-12-28
+          - url: https://www.theclick.gg/gta-6-base-jump-locations/
+            title: "The Click: GTA 6 base jump locations"
+            accessed: 2026-12-28
+      - id: base-jump-10
+        area: vice-dale-county
+        section: "Base Jumps"
+        location: "Base jump: Pike Financial Center, Vice-Dale County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: 'Pike Financial Center: PowerPyx (tier A), base jump number 10, under Vice-Dale County. The Click prints the same name (in its "Tequesta Retreat" group). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The Click gives the same total of 25 jumps. Left out, The Click only: the launch point (the top of the building by the southern antenna), the neighbourhood (Tequesta Retreat) and a par time of 0:56. Area: vice-dale-county. PowerPyx gives the county and no district. Gate: welcome-to-vice-city, the Vice-Dale County rows'' gate (precedent hoop-025). Line: type, name and county only. (2026-12-28)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-base-jump-locations/
+            title: "PowerPyx: all base jump locations"
+            accessed: 2026-12-28
+          - url: https://www.theclick.gg/gta-6-base-jump-locations/
+            title: "The Click: GTA 6 base jump locations"
+            accessed: 2026-12-28
+      - id: base-jump-11
+        area: vice-dale-county
+        section: "Base Jumps"
+        location: "Base jump: Heath Bank, Vice-Dale County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: 'Heath Bank: PowerPyx (tier A), base jump number 11, under Vice-Dale County. The Click prints the same name (in its "Little Cuba" group). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The Click gives the same total of 25 jumps. Left out, The Click only: the launch point (the edge of the rooftop helipad), the neighbourhood (Little Cuba) and a par time of 0:42. Area: vice-dale-county. PowerPyx gives the county and no district. Gate: welcome-to-vice-city, the Vice-Dale County rows'' gate (precedent hoop-025). Line: type, name and county only. (2026-12-28)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-base-jump-locations/
+            title: "PowerPyx: all base jump locations"
+            accessed: 2026-12-28
+          - url: https://www.theclick.gg/gta-6-base-jump-locations/
+            title: "The Click: GTA 6 base jump locations"
+            accessed: 2026-12-28
+      - id: base-jump-12
+        area: vice-dale-county
+        section: "Base Jumps"
+        location: "Base jump: Valdemar on the River, Vice-Dale County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: 'Valdemar on the River: PowerPyx (tier A), base jump number 12, under Vice-Dale County. The Click prints the same name (in its "Little Cuba" group). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The Click gives the same total of 25 jumps. Left out, The Click only: the launch point (a small part of the roof railing that sticks out), the neighbourhood (Little Cuba) and a par time of 0:32. Area: vice-dale-county; PowerPyx gives the county and no district, as on stunt-jump-043 (Valdemar on the River Parking North). Gate: welcome-to-vice-city, the Vice-Dale County rows'' gate (precedent hoop-025). Line: type, name and county only. (2026-12-28)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-base-jump-locations/
+            title: "PowerPyx: all base jump locations"
+            accessed: 2026-12-28
+          - url: https://www.theclick.gg/gta-6-base-jump-locations/
+            title: "The Click: GTA 6 base jump locations"
+            accessed: 2026-12-28
+      - id: base-jump-13
+        area: downtown-vice-city
+        section: "Base Jumps"
+        location: "Base jump: Vice Civic Center, Vice-Dale County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: 'Vice Civic Center: PowerPyx (tier A), base jump number 13, under Vice-Dale County. The Click prints the same name (in its "Little Cuba" group). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The Click gives the same total of 25 jumps. Left out, The Click only: the launch point (the edge of the rooftop helipad), the neighbourhood (Little Cuba) and a par time of 0:42. Area: downtown-vice-city. PowerPyx gives only the county here; the live cards-swingers-14 row has Vice Civic Center in Downtown, and the row follows it. Gate: welcome-to-vice-city, the Vice-Dale County rows'' gate (precedent hoop-025). Line: type, name and county only. (2026-12-28)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-base-jump-locations/
+            title: "PowerPyx: all base jump locations"
+            accessed: 2026-12-28
+          - url: https://www.theclick.gg/gta-6-base-jump-locations/
+            title: "The Click: GTA 6 base jump locations"
+            accessed: 2026-12-28
+      - id: base-jump-14
+        area: vice-city
+        section: "Base Jumps"
+        location: "Base jump: Arcadia Towers South, Vice-Dale County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: 'Arcadia Towers South: PowerPyx (tier A), base jump number 14, under Vice-Dale County. The Click prints the same name (in its "Little Cuba" group). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The Click gives the same total of 25 jumps. Left out, The Click only: the launch point (a pillar sticking out from the southern tower''s roof), the neighbourhood (Little Cuba), a par time of 0:34 and that it is one of two jumps from these towers. Area: vice-city. PowerPyx gives only the county here; its knife flight page lists the towers under Vice City (precedent knife-flight-25). Gate: welcome-to-vice-city, the Vice-Dale County rows'' gate (precedent hoop-025). Line: type, name and county only. (2026-12-28)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-base-jump-locations/
+            title: "PowerPyx: all base jump locations"
+            accessed: 2026-12-28
+          - url: https://www.theclick.gg/gta-6-base-jump-locations/
+            title: "The Click: GTA 6 base jump locations"
+            accessed: 2026-12-28
+      - id: base-jump-15
+        area: vice-city
+        section: "Base Jumps"
+        location: "Base jump: Arcadia Towers East, Vice-Dale County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: 'Arcadia Towers East: PowerPyx (tier A), base jump number 15, under Vice-Dale County. The Click prints the same name (in its "Shoreline and Rialto Islands" group). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The Click gives the same total of 25 jumps. Left out, The Click only: the launch point (a pillar sticking out from the eastern tower''s roof), the neighbourhood (Shoreline), a par time of 0:37 and that it is one of two jumps from these towers. Area: vice-city. PowerPyx gives only the county here; its knife flight page lists the towers under Vice City (precedent knife-flight-25). Gate: welcome-to-vice-city, the Vice-Dale County rows'' gate (precedent hoop-025). Line: type, name and county only. (2026-12-28)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-base-jump-locations/
+            title: "PowerPyx: all base jump locations"
+            accessed: 2026-12-28
+          - url: https://www.theclick.gg/gta-6-base-jump-locations/
+            title: "The Click: GTA 6 base jump locations"
+            accessed: 2026-12-28
+      - id: base-jump-16
+        area: vice-dale-county
+        section: "Base Jumps"
+        location: "Base jump: Maven Residences, Vice-Dale County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: 'Maven Residences: PowerPyx (tier A), base jump number 16, under Vice-Dale County. The Click prints the same name (in its "Shoreline and Rialto Islands" group). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The Click gives the same total of 25 jumps. Left out, The Click only: the launch point (a corner of the rooftop helipad), the neighbourhood (Shoreline) and a par time of 0:41. Area: vice-dale-county. PowerPyx gives the county and no district. Gate: welcome-to-vice-city, the Vice-Dale County rows'' gate (precedent hoop-025). Line: type, name and county only. (2026-12-28)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-base-jump-locations/
+            title: "PowerPyx: all base jump locations"
+            accessed: 2026-12-28
+          - url: https://www.theclick.gg/gta-6-base-jump-locations/
+            title: "The Click: GTA 6 base jump locations"
+            accessed: 2026-12-28
+      - id: base-jump-17
+        area: vice-city
+        section: "Base Jumps"
+        location: "Base jump: The Sumerian, Vice-Dale County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: 'The Sumerian: PowerPyx (tier A), base jump number 17, under Vice-Dale County. The Click prints the same name (in its "Shoreline and Rialto Islands" group). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The Click gives the same total of 25 jumps. Left out, The Click only: the launch point (a high roof ledge by a ladder), the neighbourhood (Shoreline) and a par time of 0:36. Area: vice-city. PowerPyx gives only the county. The live flamingo-064 row puts the Sumerian Hotel in Bayside and The Click puts this jump in Shoreline, both in Vice City, so the row takes the region. Gate: welcome-to-vice-city, the Vice-Dale County rows'' gate (precedent hoop-025). Line: type, name and county only. (2026-12-28)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-base-jump-locations/
+            title: "PowerPyx: all base jump locations"
+            accessed: 2026-12-28
+          - url: https://www.theclick.gg/gta-6-base-jump-locations/
+            title: "The Click: GTA 6 base jump locations"
+            accessed: 2026-12-28
+      - id: base-jump-18
+        area: vice-city
+        section: "Base Jumps"
+        location: "Base jump: One Stracathro Tower, Vice-Dale County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: 'One Stracathro Tower: PowerPyx (tier A), base jump number 18, under Vice-Dale County. The Click prints the same name (in its "Shoreline and Rialto Islands" group). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The Click gives the same total of 25 jumps. Left out, The Click only: the launch point (a roof overhang above a top-floor balcony), the neighbourhood (Rialto Islands), a par time of 0:36 and that its marker is away from the central helipad. Area: vice-city. PowerPyx gives only the county here; its knife flight page lists the tower under Vice City (precedent knife-flight-08). Gate: welcome-to-vice-city, the Vice-Dale County rows'' gate (precedent hoop-025). Line: type, name and county only. (2026-12-28)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-base-jump-locations/
+            title: "PowerPyx: all base jump locations"
+            accessed: 2026-12-28
+          - url: https://www.theclick.gg/gta-6-base-jump-locations/
+            title: "The Click: GTA 6 base jump locations"
+            accessed: 2026-12-28
+      - id: base-jump-19
+        area: vice-city
+        section: "Base Jumps"
+        location: "Base jump: Archipelago Apartments North, Vice-Dale County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: 'Archipelago Apartments North: PowerPyx (tier A), base jump number 19, under Vice-Dale County. The Click prints the same name (in its "Shoreline and Rialto Islands" group). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The Click gives the same total of 25 jumps. Left out, The Click only: the launch point (an overhang above a top-floor balcony of the northern block), the neighbourhood (Rialto Islands), a par time of 0:42 and that its marker is away from the central helipad. Area: vice-city. PowerPyx gives only the county here; its knife flight page lists the apartments under Vice City (precedent knife-flight-30). Gate: welcome-to-vice-city, the Vice-Dale County rows'' gate (precedent hoop-025). Line: type, name and county only. (2026-12-28)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-base-jump-locations/
+            title: "PowerPyx: all base jump locations"
+            accessed: 2026-12-28
+          - url: https://www.theclick.gg/gta-6-base-jump-locations/
+            title: "The Click: GTA 6 base jump locations"
+            accessed: 2026-12-28
+      - id: base-jump-20
+        area: vice-dale-county
+        section: "Base Jumps"
+        location: "Base jump: High Life Hotel, Vice-Dale County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: 'High Life Hotel: PowerPyx (tier A), base jump number 20, under Vice-Dale County. The Click prints the same name (in its "Peacock Bay and the Beach Districts" group). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The Click gives the same total of 25 jumps. Left out, The Click only: the launch point (the edge of the helipad on the hotel roof), the neighbourhood (Ocean Beach), a par time of 0:41, that it is one of three separate beachfront hotel jumps and that the three hotels are not in one Vice Beach neighbourhood. Area: vice-dale-county. PowerPyx gives the county and no district. The beach is The Click only. Gate: welcome-to-vice-city, the Vice-Dale County rows'' gate (precedent hoop-025). Line: type, name and county only. (2026-12-28)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-base-jump-locations/
+            title: "PowerPyx: all base jump locations"
+            accessed: 2026-12-28
+          - url: https://www.theclick.gg/gta-6-base-jump-locations/
+            title: "The Click: GTA 6 base jump locations"
+            accessed: 2026-12-28
+      - id: base-jump-21
+        area: vice-dale-county
+        section: "Base Jumps"
+        location: "Base jump: La Villette, Vice-Dale County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: 'La Villette: PowerPyx (tier A), base jump number 21, under Vice-Dale County. The Click prints the same name (in its "Peacock Bay and the Beach Districts" group). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The Click gives the same total of 25 jumps. Left out, The Click only: the launch point (the edge of the helipad on the resort roof), the neighbourhood (Washington Beach), a par time of 0:35, that it is one of three separate beachfront hotel jumps and that the three hotels are not in one Vice Beach neighbourhood. Area: vice-dale-county. PowerPyx gives the county and no district. The beach is The Click only. Ocean Beach is a later main mission''s title, so the line leaves it out. Gate: welcome-to-vice-city, the Vice-Dale County rows'' gate (precedent hoop-025). Line: type, name and county only. (2026-12-28)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-base-jump-locations/
+            title: "PowerPyx: all base jump locations"
+            accessed: 2026-12-28
+          - url: https://www.theclick.gg/gta-6-base-jump-locations/
+            title: "The Click: GTA 6 base jump locations"
+            accessed: 2026-12-28
+      - id: base-jump-22
+        area: vice-dale-county
+        section: "Base Jumps"
+        location: "Base jump: Crimson Palms, Vice-Dale County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: 'Crimson Palms: PowerPyx (tier A), base jump number 22, under Vice-Dale County. The Click prints the same name (in its "Peacock Bay and the Beach Districts" group). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The Click gives the same total of 25 jumps. Left out, The Click only: the launch point (the edge of the helipad on the resort roof), the neighbourhood (Bay Harbor), a par time of 0:46, that it is one of three separate beachfront hotel jumps and that the three hotels are not in one Vice Beach neighbourhood. Area: vice-dale-county. PowerPyx gives the county and no district. The beach is The Click only. Gate: welcome-to-vice-city, the Vice-Dale County rows'' gate (precedent hoop-025). Line: type, name and county only. (2026-12-28)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-base-jump-locations/
+            title: "PowerPyx: all base jump locations"
+            accessed: 2026-12-28
+          - url: https://www.theclick.gg/gta-6-base-jump-locations/
+            title: "The Click: GTA 6 base jump locations"
+            accessed: 2026-12-28
+      - id: base-jump-23
+        area: kelly-county
+        section: "Base Jumps"
+        location: "Base jump: Providence Canyon Antenna Mast, Kelly County."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: 'Providence Canyon Antenna Mast: PowerPyx (tier A), base jump number 23, under Kelly County. The Click prints the same name (in its "Mount Kalaga and Inland Masts" group). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The Click gives the same total of 25 jumps. Left out, The Click only: the launch point (a ledge at the top of the mast, in the Mount Kalaga area), a par time of 0:59, that it starts from a tall antenna mast and that the two masts are different sites. Area: kelly-county, by PowerPyx''s county (precedent bridge-161, on Providence Canyon). The Click puts the mast in the Mount Kalaga area; the row follows PowerPyx. Gate: gone-fishing, the set''s gate; no guide read ties base jumps to a mission. Line: type, name and county only. (2026-12-28)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-base-jump-locations/
+            title: "PowerPyx: all base jump locations"
+            accessed: 2026-12-28
+          - url: https://www.theclick.gg/gta-6-base-jump-locations/
+            title: "The Click: GTA 6 base jump locations"
+            accessed: 2026-12-28
+      - id: base-jump-24
+        area: mount-kalaga
+        section: "Base Jumps"
+        location: "Base jump: Mount Kalaga, Lummox County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: 'Mount Kalaga: PowerPyx (tier A), base jump number 24, under Lummox County. The Click prints the same name (in its "Mount Kalaga and Inland Masts" group). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The Click gives the same total of 25 jumps. Left out, The Click only: the launch point (the cliff edge at the summit, in Mount Kalaga National Park), a par time of about 1:07 and that it is a cliff jump. Area: mount-kalaga, by the in-game name (precedent stunt-jump-115). Gate: welcome-to-vice-city, the Lummox County rows'' gate (precedent flamingo-111). Line: type, name and county only. (2026-12-28)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-base-jump-locations/
+            title: "PowerPyx: all base jump locations"
+            accessed: 2026-12-28
+          - url: https://www.theclick.gg/gta-6-base-jump-locations/
+            title: "The Click: GTA 6 base jump locations"
+            accessed: 2026-12-28
+      - id: base-jump-25
+        area: lummox-county
+        section: "Base Jumps"
+        location: "Base jump: Kalaga Outcrop, Lummox County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: 'Kalaga Outcrop: PowerPyx (tier A), base jump number 25, under Lummox County. The Click prints the same name (in its "Mount Kalaga and Inland Masts" group). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The Click gives the same total of 25 jumps. Left out, The Click only: the launch point (a cliff edge near a watchtower in Fairyland Forest), a par time of 0:33 and that it is a cliff jump. Area: lummox-county. PowerPyx gives the county and no district. Kalaga in the name alone doesn''t put it in the national park (precedent stunt-jump-116). Gate: welcome-to-vice-city, the Lummox County rows'' gate (precedent flamingo-111). Line: type, name and county only. (2026-12-28)'
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-base-jump-locations/
+            title: "PowerPyx: all base jump locations"
+            accessed: 2026-12-28
+          - url: https://www.theclick.gg/gta-6-base-jump-locations/
+            title: "The Click: GTA 6 base jump locations"
             accessed: 2026-12-28
   - id: vehicles
     name: Vehicles discovered
