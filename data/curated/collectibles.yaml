@@ -22279,7 +22279,7 @@ sets:
     visible_after_mission: gone-fishing
     evidence:
       basis: best-guess
-      note: 'One counter for all four types (130 stunt jumps, 202 under-the-bridges, 40 knife flights, 25 base jumps), because the 100% figure and the trophy count any mix (PowerPyx, KeenGamer). No source gates stunts to a mission, so the first free-roam mission is used. Cunning Stunts is already visible from the prologue in trophies.yaml. The VI Field Guide route row "free roam, after the credits" is route advice, not a gate. Trophy wording varies between 250 stunt jumps and 250 unique stunts. Every stunt has an in-game name, shown on Map > Exploration > Stunt Spots by type (PowerPyx). Owner rulings (2026-12-20): 1 spots, section by type (`total: 397`, `completion_target: 300` unchanged, no `counts`, no `unit`; each spot''s `section` is Stunt Jumps, Under the Bridges, Knife Flights or Base Jumps; ids `stunt-jump-NNN`, `bridge-NNN`, `knife-flight-NN`, `base-jump-NN` in PowerPyx''s order, the bridges in its route order, 001 to 202; `area` per row); 2 name and county, best-guess (each row rests on PowerPyx plus one other guide, The Click, MapMaster or gta.wiki, agreeing on the name; basis best-guess since The Click copies PowerPyx; the line is type, in-game name and district or county, with no description unless two guides agree on it); 3 about 12 PRs: jumps 4 by county (Mariana and Leonard 30, Vice-Dale 55 in two, Kelly and Lummox 45), bridges 6 (about 34 each), knife flights 1 (40), base jumps 1 (25); a PR may exceed 40. Ruling 4 (2026-12-23, popup, "Reword the name"): the ten in-game names that hold VCIA or Ocean Beach, from later main mission titles, are reworded in the line, and the rows keep their Vice-Dale gate; the four VCIA names (031 to 033 and 036; VCIA Takedown) drop VCIA and say Vice City airport, and the six Ocean Beach names, in Vice-Dale''s second half, say Vice Beach. The VI Field Guide has no stunt pages, so there is no second independent source. Listed so far: all 130 stunt jumps, Mariana County''s 35 bridges, Vice-Dale County''s 67 and Leonard County''s 32 (264 of 397); until all 397 are listed the set keeps its hand counter.'
+      note: 'One counter for all four types (130 stunt jumps, 202 under-the-bridges, 40 knife flights, 25 base jumps), because the 100% figure and the trophy count any mix (PowerPyx, KeenGamer). No source gates stunts to a mission, so the first free-roam mission is used. Cunning Stunts is already visible from the prologue in trophies.yaml. The VI Field Guide route row "free roam, after the credits" is route advice, not a gate. Trophy wording varies between 250 stunt jumps and 250 unique stunts. Every stunt has an in-game name, shown on Map > Exploration > Stunt Spots by type (PowerPyx). Owner rulings (2026-12-20): 1 spots, section by type (`total: 397`, `completion_target: 300` unchanged, no `counts`, no `unit`; each spot''s `section` is Stunt Jumps, Under the Bridges, Knife Flights or Base Jumps; ids `stunt-jump-NNN`, `bridge-NNN`, `knife-flight-NN`, `base-jump-NN` in PowerPyx''s order, the bridges in its route order, 001 to 202; `area` per row); 2 name and county, best-guess (each row rests on PowerPyx plus one other guide, The Click, MapMaster or gta.wiki, agreeing on the name; basis best-guess since The Click copies PowerPyx; the line is type, in-game name and district or county, with no description unless two guides agree on it); 3 about 12 PRs: jumps 4 by county (Mariana and Leonard 30, Vice-Dale 55 in two, Kelly and Lummox 45), bridges 6 (about 34 each), knife flights 1 (40), base jumps 1 (25); a PR may exceed 40. Ruling 4 (2026-12-23, popup, "Reword the name"): the ten in-game names that hold VCIA or Ocean Beach, from later main mission titles, are reworded in the line, and the rows keep their Vice-Dale gate; the four VCIA names (031 to 033 and 036; VCIA Takedown) drop VCIA and say Vice City airport, and the six Ocean Beach names, in Vice-Dale''s second half, say Vice Beach. The VI Field Guide has no stunt pages, so there is no second independent source. Listed so far: all 130 stunt jumps, Mariana County''s 35 bridges, Vice-Dale County''s 67, Leonard County''s 32 and Kelly County''s first 34 (298 of 397); until all 397 are listed the set keeps its hand counter.'
     sources:
       - url: https://www.powerpyx.com/gta-6-all-stunt-jump-locations/
         title: "PowerPyx: all stunt jump locations"
@@ -26640,6 +26640,516 @@ sets:
         evidence:
           basis: best-guess
           note: "South Leonard County Railroad South: PowerPyx (tier A), bridge 134 in PowerPyx's route order, Leonard County. The Click prints the same name (under its travel heading Ambrosia, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. No guide prose names this bridge. Area: leonard-county; precedent cards-delights-05 (South Leonard County). Gate: welcome-to-vice-city, the county's gate, as its stunt jump rows. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-135
+        area: kelly-county
+        section: "Under the Bridges"
+        location: "Under the bridge: North Leonard County Overpass North, Kelly County."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "North Leonard County Overpass North: PowerPyx (tier A), bridge 135 in PowerPyx's route order, Kelly County. The Click prints the same name (under its travel heading Ambrosia, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. No guide prose names this bridge. Area: kelly-county. The name holds Leonard County (precedent cards-jack-of-hearts-25, North Leonard County), but PowerPyx lists the bridge under Kelly County, and the row follows PowerPyx's county. Gate: gone-fishing, the set's gate; no source read locks this bridge behind a mission. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-136
+        area: kelly-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Kalaga River, Kelly County."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "Kalaga River: PowerPyx (tier A), bridge 136 in PowerPyx's route order, Kelly County. The Click prints the same name (under its travel heading Ambrosia, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: a tip to work along its waterway before the distant overpasses. Area: kelly-county. The live stunt jump on the Kalaga River is in Leonard County (stunt-jump-085); PowerPyx lists the bridge under Kelly County, and the row follows PowerPyx's county. Gate: gone-fishing, the set's gate; no source read locks this bridge behind a mission. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-137
+        area: kelly-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Kalaga River Railroad, Kelly County."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "Kalaga River Railroad: PowerPyx (tier A), bridge 137 in PowerPyx's route order, Kelly County. The Click prints the same name (under its travel heading Ambrosia, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: a tip to work along its waterway before the distant overpasses. Area: kelly-county. The live stunt jump on the Kalaga River is in Leonard County (stunt-jump-085); PowerPyx lists the bridge under Kelly County, and the row follows PowerPyx's county. Gate: gone-fishing, the set's gate; no source read locks this bridge behind a mission. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-138
+        area: kelly-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Kalaga River Mouth, Kelly County."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "Kalaga River Mouth: PowerPyx (tier A), bridge 138 in PowerPyx's route order, Kelly County. The Click prints the same name (under its travel heading Ambrosia, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: a tip to work along its waterway before the distant overpasses. Area: kelly-county. The live stunt jump on the Kalaga River is in Leonard County (stunt-jump-085); PowerPyx lists the bridge under Kelly County, and the row follows PowerPyx's county. Gate: gone-fishing, the set's gate; no source read locks this bridge behind a mission. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-139
+        area: kelly-county
+        section: "Under the Bridges"
+        location: "Under the bridge: North Kelly County Overpass East, Kelly County."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "North Kelly County Overpass East: PowerPyx (tier A), bridge 139 in PowerPyx's route order, Kelly County. The Click prints the same name (under its travel heading Ambrosia, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. No guide prose names this bridge. Area: kelly-county; precedent cards-antm-03 (North Kelly County). Gate: gone-fishing, the set's gate; no source read locks this bridge behind a mission. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-140
+        area: kelly-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Saputka River Mouth, Kelly County."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "Saputka River Mouth: PowerPyx (tier A), bridge 140 in PowerPyx's route order, Kelly County. The Click prints the same name (under its travel heading Ambrosia, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: a tip to work along its waterway before the distant overpasses and that its river's spans make a handy cluster. Area: kelly-county; precedent stunt-jump-105 (Saputka River). Gate: gone-fishing, the set's gate; no source read locks this bridge behind a mission. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-141
+        area: kelly-county
+        section: "Under the Bridges"
+        location: "Under the bridge: North Frogswater Railroad, Kelly County."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "North Frogswater Railroad: PowerPyx (tier A), bridge 141 in PowerPyx's route order, Kelly County. The Click prints the same name (under its travel heading Ambrosia, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. No guide prose names this bridge. Area: kelly-county; precedent cards-flamingos-19 (Frogswater). Gate: gone-fishing, the set's gate; no source read locks this bridge behind a mission. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-142
+        area: kelly-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Saputka River Railroad East, Kelly County."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "Saputka River Railroad East: PowerPyx (tier A), bridge 142 in PowerPyx's route order, Kelly County. The Click prints the same name (under its travel heading Ambrosia, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: a tip to work along its waterway before the distant overpasses and that its river's spans make a handy cluster. Area: kelly-county; precedent stunt-jump-105 (Saputka River). Gate: gone-fishing, the set's gate; no source read locks this bridge behind a mission. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-143
+        area: kelly-county
+        section: "Under the Bridges"
+        location: "Under the bridge: North Kelly County Overpass West, Kelly County."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "North Kelly County Overpass West: PowerPyx (tier A), bridge 143 in PowerPyx's route order, Kelly County. The Click prints the same name (under its travel heading Ambrosia, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. No guide prose names this bridge. Area: kelly-county; precedent cards-antm-03 (North Kelly County). Gate: gone-fishing, the set's gate; no source read locks this bridge behind a mission. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-144
+        area: kelly-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Allied Crystal Pipeline, Kelly County."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "Allied Crystal Pipeline: PowerPyx (tier A), bridge 144 in PowerPyx's route order, Kelly County. The Click prints the same name (under its travel heading Ambrosia, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: that the list takes in a pipeline. Area: kelly-county; PowerPyx gives the county and no district. Gate: gone-fishing, the set's gate; no source read locks this bridge behind a mission. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-145
+        area: ambrosia
+        section: "Under the Bridges"
+        location: "Under the bridge: Ambrosia East Railroad North, Kelly County."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "Ambrosia East Railroad North: PowerPyx (tier A), bridge 145 in PowerPyx's route order, Kelly County. The Click prints the same name (under its travel heading Ambrosia, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. No guide prose names this bridge. Area: ambrosia, by the in-game name; precedent stunt-jump-103. Gate: gone-fishing, the set's gate; no source read locks this bridge behind a mission. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-146
+        area: kelly-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Kelly River Railroad West, Kelly County."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "Kelly River Railroad West: PowerPyx (tier A), bridge 146 in PowerPyx's route order, Kelly County. The Click prints the same name (under its travel heading Ambrosia, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: a tip to work along its waterway before the distant overpasses. Area: kelly-county; precedent stunt-jump-102 (Kelly River). Gate: gone-fishing, the set's gate; no source read locks this bridge behind a mission. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-147
+        area: kelly-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Kelly River Railroad East, Kelly County."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "Kelly River Railroad East: PowerPyx (tier A), bridge 147 in PowerPyx's route order, Kelly County. The Click prints the same name (under its travel heading Ambrosia, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: a tip to work along its waterway before the distant overpasses. Area: kelly-county; precedent stunt-jump-102 (Kelly River). Gate: gone-fishing, the set's gate; no source read locks this bridge behind a mission. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-148
+        area: kelly-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Leonida Canal North, Kelly County."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "Leonida Canal North: PowerPyx (tier A), bridge 148 in PowerPyx's route order, Kelly County. The Click prints the same name (under its travel heading Ambrosia, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: a tip to work along its waterway before the distant overpasses. Area: kelly-county; PowerPyx gives the county and no district. The live Leonida Canal bridge rows (bridge-053, bridge-054) are in Vice-Dale County; the row follows PowerPyx's county. Gate: gone-fishing, the set's gate; no source read locks this bridge behind a mission. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-149
+        area: kelly-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Leonida Canal, Kelly County."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "Leonida Canal: PowerPyx (tier A), bridge 149 in PowerPyx's route order, Kelly County. The Click prints the same name (under its travel heading Ambrosia, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: a tip to work along its waterway before the distant overpasses. Area: kelly-county; PowerPyx gives the county and no district. The live Leonida Canal bridge rows (bridge-053, bridge-054) are in Vice-Dale County; the row follows PowerPyx's county. Gate: gone-fishing, the set's gate; no source read locks this bridge behind a mission. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-150
+        area: kelly-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Leonida Canal South, Kelly County."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "Leonida Canal South: PowerPyx (tier A), bridge 150 in PowerPyx's route order, Kelly County. The Click prints the same name (under its travel heading Ambrosia, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: a tip to work along its waterway before the distant overpasses. Area: kelly-county; PowerPyx gives the county and no district. The live Leonida Canal bridge rows (bridge-053, bridge-054) are in Vice-Dale County; the row follows PowerPyx's county. Gate: gone-fishing, the set's gate; no source read locks this bridge behind a mission. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-151
+        area: kelly-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Leonida Canal Railroad, Kelly County."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "Leonida Canal Railroad: PowerPyx (tier A), bridge 151 in PowerPyx's route order, Kelly County. The Click prints the same name (under its travel heading Ambrosia, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: a tip to work along its waterway before the distant overpasses. Area: kelly-county; PowerPyx gives the county and no district. The live Leonida Canal bridge rows (bridge-053, bridge-054) are in Vice-Dale County; the row follows PowerPyx's county. Gate: gone-fishing, the set's gate; no source read locks this bridge behind a mission. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-152
+        area: kelly-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Buckskin Swamp Southeast, Kelly County."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "Buckskin Swamp Southeast: PowerPyx (tier A), bridge 152 in PowerPyx's route order, Kelly County. The Click prints the same name (under its travel heading Vice City, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. No guide prose names this bridge. Area: kelly-county; precedent cards-flamingos-09 (Buckskin Swamp). The POI king-gator-adventure-golf, which its note puts in the swamp, sits on vice-dale-county; PowerPyx lists the bridge under Kelly County, and the row follows PowerPyx's county. Gate: gone-fishing, the set's gate; no source read locks this bridge behind a mission. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-153
+        area: kelly-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Buckskin Swamp Southwest, Kelly County."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "Buckskin Swamp Southwest: PowerPyx (tier A), bridge 153 in PowerPyx's route order, Kelly County. The Click prints the same name (under its travel heading Capri, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. No guide prose names this bridge. Area: kelly-county; precedent cards-flamingos-09 (Buckskin Swamp). The POI king-gator-adventure-golf, which its note puts in the swamp, sits on vice-dale-county; PowerPyx lists the bridge under Kelly County, and the row follows PowerPyx's county. Gate: gone-fishing, the set's gate; no source read locks this bridge behind a mission. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-154
+        area: kelly-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Buckskin Swamp Channels, Kelly County."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "Buckskin Swamp Channels: PowerPyx (tier A), bridge 154 in PowerPyx's route order, Kelly County. The Click prints the same name (under its travel heading Ambrosia, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. No guide prose names this bridge. Area: kelly-county; precedent cards-flamingos-09 (Buckskin Swamp). The POI king-gator-adventure-golf, which its note puts in the swamp, sits on vice-dale-county; PowerPyx lists the bridge under Kelly County, and the row follows PowerPyx's county. Gate: gone-fishing, the set's gate; no source read locks this bridge behind a mission. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-155
+        area: port-gellhorn
+        section: "Under the Bridges"
+        location: "Under the bridge: North Gellhorn Overpass, Kelly County."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "North Gellhorn Overpass: PowerPyx (tier A), bridge 155 in PowerPyx's route order, Kelly County. The Click prints the same name (under its travel heading Port Gellhorn, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. No guide prose names this bridge. Area: port-gellhorn, by the in-game name (Gellhorn is the area's alias); precedent stunt-jump-087. Gate: gone-fishing, the set's gate; no source read locks this bridge behind a mission. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-156
+        area: kelly-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Kelly River South, Kelly County."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "Kelly River South: PowerPyx (tier A), bridge 156 in PowerPyx's route order, Kelly County. The Click prints the same name (under its travel heading Ambrosia, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: a tip to work along its waterway before the distant overpasses. Area: kelly-county; precedent stunt-jump-102 (Kelly River). Gate: gone-fishing, the set's gate; no source read locks this bridge behind a mission. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-157
+        area: kelly-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Graffiti Bridge, Kelly County."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "Graffiti Bridge: PowerPyx (tier A), bridge 157 in PowerPyx's route order, Kelly County. The Click prints the same name (under its travel heading Port Gellhorn, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. No guide prose names this bridge. Area: kelly-county; PowerPyx gives the county and no district. Gate: gone-fishing, the set's gate; no source read locks this bridge behind a mission. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-158
+        area: kelly-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Kelly River North, Kelly County."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "Kelly River North: PowerPyx (tier A), bridge 158 in PowerPyx's route order, Kelly County. The Click prints the same name (under its travel heading Port Gellhorn, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: a tip to work along its waterway before the distant overpasses. Area: kelly-county; precedent stunt-jump-102 (Kelly River). Gate: gone-fishing, the set's gate; no source read locks this bridge behind a mission. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-159
+        area: kelly-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Saputka River Railroad, Kelly County."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "Saputka River Railroad: PowerPyx (tier A), bridge 159 in PowerPyx's route order, Kelly County. The Click prints the same name (under its travel heading Port Gellhorn, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: a tip to work along its waterway before the distant overpasses and that its river's spans make a handy cluster. Area: kelly-county; precedent stunt-jump-105 (Saputka River). Gate: gone-fishing, the set's gate; no source read locks this bridge behind a mission. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-160
+        area: kelly-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Saputka River East, Kelly County."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "Saputka River East: PowerPyx (tier A), bridge 160 in PowerPyx's route order, Kelly County. The Click prints the same name (under its travel heading Port Gellhorn, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: a tip to work along its waterway before the distant overpasses and that its river's spans make a handy cluster. Area: kelly-county; precedent stunt-jump-105 (Saputka River). Gate: gone-fishing, the set's gate; no source read locks this bridge behind a mission. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-161
+        area: kelly-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Providence Canyon Railroad, Kelly County."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "Providence Canyon Railroad: PowerPyx (tier A), bridge 161 in PowerPyx's route order, Kelly County. The Click prints the same name (under its travel heading Port Gellhorn, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. No guide prose names this bridge. Area: kelly-county; PowerPyx gives the county and no district. Gate: gone-fishing, the set's gate; no source read locks this bridge behind a mission. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-162
+        area: kelly-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Draper Island East, Kelly County."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "Draper Island East: PowerPyx (tier A), bridge 162 in PowerPyx's route order, Kelly County. The Click prints the same name (under its travel heading Port Gellhorn, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: that its island's crossings add markers farther out. Area: kelly-county; precedent flamingo-079 (Draper Island). Gate: gone-fishing, the set's gate; no source read locks this bridge behind a mission. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-163
+        area: kelly-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Saputka River, Kelly County."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "Saputka River: PowerPyx (tier A), bridge 163 in PowerPyx's route order, Kelly County. The Click prints the same name (under its travel heading Port Gellhorn, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: a tip to work along its waterway before the distant overpasses and that its river's spans make a handy cluster. Area: kelly-county; precedent stunt-jump-105 (Saputka River). Gate: gone-fishing, the set's gate; no source read locks this bridge behind a mission. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-164
+        area: kelly-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Saputka River West, Kelly County."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "Saputka River West: PowerPyx (tier A), bridge 164 in PowerPyx's route order, Kelly County. The Click prints the same name (under its travel heading Port Gellhorn, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: a tip to work along its waterway before the distant overpasses and that its river's spans make a handy cluster. Area: kelly-county; precedent stunt-jump-105 (Saputka River). Gate: gone-fishing, the set's gate; no source read locks this bridge behind a mission. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-165
+        area: kelly-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Saputka River Railroad West, Kelly County."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "Saputka River Railroad West: PowerPyx (tier A), bridge 165 in PowerPyx's route order, Kelly County. The Click prints the same name (under its travel heading Port Gellhorn, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: a tip to work along its waterway before the distant overpasses and that its river's spans make a handy cluster. Area: kelly-county; precedent stunt-jump-105 (Saputka River). Gate: gone-fishing, the set's gate; no source read locks this bridge behind a mission. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-166
+        area: kelly-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Saputka River Railroad North, Kelly County."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "Saputka River Railroad North: PowerPyx (tier A), bridge 166 in PowerPyx's route order, Kelly County. The Click prints the same name (under its travel heading Port Gellhorn, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: a tip to work along its waterway before the distant overpasses and that its river's spans make a handy cluster. Area: kelly-county; precedent stunt-jump-105 (Saputka River). Gate: gone-fishing, the set's gate; no source read locks this bridge behind a mission. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-167
+        area: kelly-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Draper Island Bridge, Kelly County."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "Draper Island Bridge: PowerPyx (tier A), bridge 167 in PowerPyx's route order, Kelly County. The Click prints the same name (under its travel heading Port Gellhorn, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: that its island's crossings add markers farther out. Area: kelly-county; precedent flamingo-079 (Draper Island). Gate: gone-fishing, the set's gate; no source read locks this bridge behind a mission. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-168
+        area: kelly-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Draper Island South, Kelly County."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "Draper Island South: PowerPyx (tier A), bridge 168 in PowerPyx's route order, Kelly County. The Click prints the same name (under its travel heading Port Gellhorn, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: that its island's crossings add markers farther out. Area: kelly-county; precedent flamingo-079 (Draper Island). Gate: gone-fishing, the set's gate; no source read locks this bridge behind a mission. Line: type, name and county only. (2026-12-23)"
         sources:
           - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
             title: "PowerPyx: all under the bridges locations"
