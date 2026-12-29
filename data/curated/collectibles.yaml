@@ -19084,7 +19084,7 @@ sets:
     visible_after_mission: feng-shui
     evidence:
       basis: explicit-source
-      note: "Kenton calls a few hours after Island Dreams (PowerPyx, VI Field Guide, GTABase), so the gate is the next main mission, Feng Shui, the same anchor as the Search the Dive Sites optional mission (latest plausible, ADR 0008). 7 sets with 41 treasures; 5 sets for 100%, counted in sections (the set is a site, ADR 0023). Sets 1 to 4 open at the set's gate: PowerPyx has the first two at once and the next three (Cinco Torres, Lujuriosa, Santa Sierra) after the optional Check in with Kenton, the VI Field Guide puts three sites in the first batch, and the optional mission itself opens after Search the Dive Sites. Santa Sierra and sets 6 and 7 take Welcome to Vice City (safe bound): KeenGamer says Santa Sierra joins the map later in Kenton's questline, PowerPyx has Kenton message sets 6 and 7 after Maritime Dispute, which opens after Welcome to Vice City, and the VI Field Guide holds only the last set for Kenton's Chapter 3 job. Set order follows KeenGamer and the VI Field Guide; PowerPyx and TechWiser swap sets 1 and 2 and sets 6 and 7. The counter is not completable early. No trophy link, because This Was No Boat Accident is Kenton's job chain and not a count of sets (KeenGamer), though one earlier source read it as 7 shipwrecks."
+      note: "Kenton calls a few hours after Island Dreams (PowerPyx, VI Field Guide, GTABase), so the gate is the next main mission, Feng Shui, the same anchor as the Search the Dive Sites optional mission (latest plausible, ADR 0008). 7 sets with 41 treasures; 5 sets for 100%, counted in sections (the set is a site, ADR 0023). Sets 1 to 4 open at the set's gate: PowerPyx has the first two at once and the next three (Cinco Torres, Lujuriosa, Santa Sierra) after the optional Check in with Kenton, the VI Field Guide puts three sites in the first batch, and the optional mission itself opens after Search the Dive Sites. Santa Sierra takes Welcome to Vice City (safe bound): KeenGamer says it joins the map later in Kenton's questline. Sets 6 and 7 take Dubious Provenance (safe bound, owner ruling 2026-12-28): PowerPyx has Kenton message them after Maritime Dispute, whose anchor that is, and the VI Field Guide holds only the last set for Kenton's Chapter 3 job. Set order follows KeenGamer and the VI Field Guide; PowerPyx and TechWiser swap sets 1 and 2 and sets 6 and 7. The counter is not completable early. No trophy link, because This Was No Boat Accident is Kenton's job chain and not a count of sets (KeenGamer), though one earlier source read it as 7 shipwrecks."
     sources:
       - url: https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/
         title: "PowerPyx: all Kenton sets locations (Search the Dive Sites)"
@@ -19643,10 +19643,10 @@ sets:
         area: mariana-county
         section: "Belpoint Strait"
         location: "Avian Plate: one of the five treasures in Belpoint Strait; search the dive area with the metal detector."
-        visible_after_mission: welcome-to-vice-city
+        visible_after_mission: dubious-provenance
         evidence:
           basis: safe-bound
-          note: "Name, set and site in PowerPyx and KeenGamer, the site also in the VI Field Guide (2026-12-03). Only TechWiser gives the position in the dive area, which is not enough, so the line names the treasure and the site. PowerPyx has Kenton message sets 6 and 7 after Maritime Dispute; the VI Field Guide holds only the last set for Kenton's Chapter 3 job and gives no stage for this one. Maritime Dispute opens after Welcome to Vice City, so that is the safe bound (ADR 0008). PowerPyx and TechWiser list this site as set 7 and Bobcat as set 6; KeenGamer and the VI Field Guide order is used."
+          note: "Name, set and site in PowerPyx and KeenGamer, the site also in the VI Field Guide (2026-12-03). Only TechWiser gives the position in the dive area, which is not enough, so the line names the treasure and the site. PowerPyx has Kenton message sets 6 and 7 after Maritime Dispute; the VI Field Guide holds only the last set for Kenton's Chapter 3 job and gives no stage for this one. Maritime Dispute's anchor is Dubious Provenance, so that is the safe bound (ADR 0008, owner ruling 2026-12-28). PowerPyx and TechWiser list this site as set 7 and Bobcat as set 6; KeenGamer and the VI Field Guide order is used."
         sources:
           - url: https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/
             title: "PowerPyx: all Kenton sets locations (Search the Dive Sites)"
@@ -19661,10 +19661,10 @@ sets:
         area: mariana-county
         section: "Belpoint Strait"
         location: "Ancient Ingot: part of the Belpoint Strait set of five; use the metal detector underwater there."
-        visible_after_mission: welcome-to-vice-city
+        visible_after_mission: dubious-provenance
         evidence:
           basis: safe-bound
-          note: "Name, set and site in PowerPyx and KeenGamer, the site also in the VI Field Guide (2026-12-03). Only TechWiser gives the position in the dive area, which is not enough, so the line names the treasure and the site. PowerPyx has Kenton message sets 6 and 7 after Maritime Dispute; the VI Field Guide holds only the last set for Kenton's Chapter 3 job and gives no stage for this one. Maritime Dispute opens after Welcome to Vice City, so that is the safe bound (ADR 0008). PowerPyx and TechWiser list this site as set 7 and Bobcat as set 6; KeenGamer and the VI Field Guide order is used."
+          note: "Name, set and site in PowerPyx and KeenGamer, the site also in the VI Field Guide (2026-12-03). Only TechWiser gives the position in the dive area, which is not enough, so the line names the treasure and the site. PowerPyx has Kenton message sets 6 and 7 after Maritime Dispute; the VI Field Guide holds only the last set for Kenton's Chapter 3 job and gives no stage for this one. Maritime Dispute's anchor is Dubious Provenance, so that is the safe bound (ADR 0008, owner ruling 2026-12-28). PowerPyx and TechWiser list this site as set 7 and Bobcat as set 6; KeenGamer and the VI Field Guide order is used."
         sources:
           - url: https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/
             title: "PowerPyx: all Kenton sets locations (Search the Dive Sites)"
@@ -19679,10 +19679,10 @@ sets:
         area: mariana-county
         section: "Belpoint Strait"
         location: "Golden Fish: one of the five treasures in Belpoint Strait; search the dive area with the metal detector."
-        visible_after_mission: welcome-to-vice-city
+        visible_after_mission: dubious-provenance
         evidence:
           basis: safe-bound
-          note: "Name, set and site in PowerPyx and KeenGamer, the site also in the VI Field Guide (2026-12-03). Only TechWiser gives the position in the dive area, which is not enough, so the line names the treasure and the site. PowerPyx has Kenton message sets 6 and 7 after Maritime Dispute; the VI Field Guide holds only the last set for Kenton's Chapter 3 job and gives no stage for this one. Maritime Dispute opens after Welcome to Vice City, so that is the safe bound (ADR 0008). PowerPyx and TechWiser list this site as set 7 and Bobcat as set 6; KeenGamer and the VI Field Guide order is used."
+          note: "Name, set and site in PowerPyx and KeenGamer, the site also in the VI Field Guide (2026-12-03). Only TechWiser gives the position in the dive area, which is not enough, so the line names the treasure and the site. PowerPyx has Kenton message sets 6 and 7 after Maritime Dispute; the VI Field Guide holds only the last set for Kenton's Chapter 3 job and gives no stage for this one. Maritime Dispute's anchor is Dubious Provenance, so that is the safe bound (ADR 0008, owner ruling 2026-12-28). PowerPyx and TechWiser list this site as set 7 and Bobcat as set 6; KeenGamer and the VI Field Guide order is used."
         sources:
           - url: https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/
             title: "PowerPyx: all Kenton sets locations (Search the Dive Sites)"
@@ -19697,10 +19697,10 @@ sets:
         area: mariana-county
         section: "Belpoint Strait"
         location: "Lover's Grail: part of the Belpoint Strait set of five; use the metal detector underwater there."
-        visible_after_mission: welcome-to-vice-city
+        visible_after_mission: dubious-provenance
         evidence:
           basis: safe-bound
-          note: "Name, set and site in PowerPyx and KeenGamer, the site also in the VI Field Guide (2026-12-03). Only TechWiser gives the position in the dive area, which is not enough, so the line names the treasure and the site. PowerPyx has Kenton message sets 6 and 7 after Maritime Dispute; the VI Field Guide holds only the last set for Kenton's Chapter 3 job and gives no stage for this one. Maritime Dispute opens after Welcome to Vice City, so that is the safe bound (ADR 0008). PowerPyx and TechWiser list this site as set 7 and Bobcat as set 6; KeenGamer and the VI Field Guide order is used."
+          note: "Name, set and site in PowerPyx and KeenGamer, the site also in the VI Field Guide (2026-12-03). Only TechWiser gives the position in the dive area, which is not enough, so the line names the treasure and the site. PowerPyx has Kenton message sets 6 and 7 after Maritime Dispute; the VI Field Guide holds only the last set for Kenton's Chapter 3 job and gives no stage for this one. Maritime Dispute's anchor is Dubious Provenance, so that is the safe bound (ADR 0008, owner ruling 2026-12-28). PowerPyx and TechWiser list this site as set 7 and Bobcat as set 6; KeenGamer and the VI Field Guide order is used."
         sources:
           - url: https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/
             title: "PowerPyx: all Kenton sets locations (Search the Dive Sites)"
@@ -19715,10 +19715,10 @@ sets:
         area: mariana-county
         section: "Belpoint Strait"
         location: "Ancient Bracelet: one of the five treasures in Belpoint Strait; search the dive area with the metal detector."
-        visible_after_mission: welcome-to-vice-city
+        visible_after_mission: dubious-provenance
         evidence:
           basis: safe-bound
-          note: "Name, set and site in PowerPyx and KeenGamer, the site also in the VI Field Guide (2026-12-03). Only TechWiser gives the position in the dive area, which is not enough, so the line names the treasure and the site. PowerPyx has Kenton message sets 6 and 7 after Maritime Dispute; the VI Field Guide holds only the last set for Kenton's Chapter 3 job and gives no stage for this one. Maritime Dispute opens after Welcome to Vice City, so that is the safe bound (ADR 0008). PowerPyx and TechWiser list this site as set 7 and Bobcat as set 6; KeenGamer and the VI Field Guide order is used."
+          note: "Name, set and site in PowerPyx and KeenGamer, the site also in the VI Field Guide (2026-12-03). Only TechWiser gives the position in the dive area, which is not enough, so the line names the treasure and the site. PowerPyx has Kenton message sets 6 and 7 after Maritime Dispute; the VI Field Guide holds only the last set for Kenton's Chapter 3 job and gives no stage for this one. Maritime Dispute's anchor is Dubious Provenance, so that is the safe bound (ADR 0008, owner ruling 2026-12-28). PowerPyx and TechWiser list this site as set 7 and Bobcat as set 6; KeenGamer and the VI Field Guide order is used."
         sources:
           - url: https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/
             title: "PowerPyx: all Kenton sets locations (Search the Dive Sites)"
@@ -19733,10 +19733,10 @@ sets:
         area: mariana-county
         section: "Bobcat Dive Site"
         location: "Astrolabe: one of the six treasures in the Bobcat Dive Site; search the area with the metal detector."
-        visible_after_mission: welcome-to-vice-city
+        visible_after_mission: dubious-provenance
         evidence:
           basis: safe-bound
-          note: "Name, set and site in PowerPyx and KeenGamer, the site also in the VI Field Guide (2026-12-03). Only TechWiser gives the position in the dive area, which is not enough, so the line names the treasure and the site. PowerPyx has Kenton message sets 6 and 7 after Maritime Dispute; the VI Field Guide holds this set for Kenton's last Chapter 3 job. Maritime Dispute opens after Welcome to Vice City, so that is the safe bound (ADR 0008). PowerPyx and TechWiser list this site as set 6 and Belpoint as set 7; KeenGamer and the VI Field Guide order is used."
+          note: "Name, set and site in PowerPyx and KeenGamer, the site also in the VI Field Guide (2026-12-03). Only TechWiser gives the position in the dive area, which is not enough, so the line names the treasure and the site. PowerPyx has Kenton message sets 6 and 7 after Maritime Dispute; the VI Field Guide holds this set for Kenton's last Chapter 3 job. Maritime Dispute's anchor is Dubious Provenance, so that is the safe bound (ADR 0008, owner ruling 2026-12-28). PowerPyx and TechWiser list this site as set 6 and Belpoint as set 7; KeenGamer and the VI Field Guide order is used."
         sources:
           - url: https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/
             title: "PowerPyx: all Kenton sets locations (Search the Dive Sites)"
@@ -19751,10 +19751,10 @@ sets:
         area: mariana-county
         section: "Bobcat Dive Site"
         location: "Captain's Whistle: part of the Bobcat Dive Site set of six; use the metal detector underwater there."
-        visible_after_mission: welcome-to-vice-city
+        visible_after_mission: dubious-provenance
         evidence:
           basis: safe-bound
-          note: "Name, set and site in PowerPyx and KeenGamer, the site also in the VI Field Guide (2026-12-03). Only TechWiser gives the position in the dive area, which is not enough, so the line names the treasure and the site. PowerPyx has Kenton message sets 6 and 7 after Maritime Dispute; the VI Field Guide holds this set for Kenton's last Chapter 3 job. Maritime Dispute opens after Welcome to Vice City, so that is the safe bound (ADR 0008). PowerPyx and TechWiser list this site as set 6 and Belpoint as set 7; KeenGamer and the VI Field Guide order is used."
+          note: "Name, set and site in PowerPyx and KeenGamer, the site also in the VI Field Guide (2026-12-03). Only TechWiser gives the position in the dive area, which is not enough, so the line names the treasure and the site. PowerPyx has Kenton message sets 6 and 7 after Maritime Dispute; the VI Field Guide holds this set for Kenton's last Chapter 3 job. Maritime Dispute's anchor is Dubious Provenance, so that is the safe bound (ADR 0008, owner ruling 2026-12-28). PowerPyx and TechWiser list this site as set 6 and Belpoint as set 7; KeenGamer and the VI Field Guide order is used."
         sources:
           - url: https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/
             title: "PowerPyx: all Kenton sets locations (Search the Dive Sites)"
@@ -19769,10 +19769,10 @@ sets:
         area: mariana-county
         section: "Bobcat Dive Site"
         location: "Ceramic Pirate: one of the six treasures in the Bobcat Dive Site; search the area with the metal detector."
-        visible_after_mission: welcome-to-vice-city
+        visible_after_mission: dubious-provenance
         evidence:
           basis: safe-bound
-          note: "Name, set and site in PowerPyx and KeenGamer, the site also in the VI Field Guide (2026-12-03). Only TechWiser gives the position in the dive area, which is not enough, so the line names the treasure and the site. PowerPyx has Kenton message sets 6 and 7 after Maritime Dispute; the VI Field Guide holds this set for Kenton's last Chapter 3 job. Maritime Dispute opens after Welcome to Vice City, so that is the safe bound (ADR 0008). PowerPyx and TechWiser list this site as set 6 and Belpoint as set 7; KeenGamer and the VI Field Guide order is used."
+          note: "Name, set and site in PowerPyx and KeenGamer, the site also in the VI Field Guide (2026-12-03). Only TechWiser gives the position in the dive area, which is not enough, so the line names the treasure and the site. PowerPyx has Kenton message sets 6 and 7 after Maritime Dispute; the VI Field Guide holds this set for Kenton's last Chapter 3 job. Maritime Dispute's anchor is Dubious Provenance, so that is the safe bound (ADR 0008, owner ruling 2026-12-28). PowerPyx and TechWiser list this site as set 6 and Belpoint as set 7; KeenGamer and the VI Field Guide order is used."
         sources:
           - url: https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/
             title: "PowerPyx: all Kenton sets locations (Search the Dive Sites)"
@@ -19787,10 +19787,10 @@ sets:
         area: mariana-county
         section: "Bobcat Dive Site"
         location: "Ivory Sundial: part of the Bobcat Dive Site set of six; use the metal detector underwater there."
-        visible_after_mission: welcome-to-vice-city
+        visible_after_mission: dubious-provenance
         evidence:
           basis: safe-bound
-          note: "Name, set and site in PowerPyx and KeenGamer, the site also in the VI Field Guide (2026-12-03). Only TechWiser gives the position in the dive area, which is not enough, so the line names the treasure and the site. PowerPyx has Kenton message sets 6 and 7 after Maritime Dispute; the VI Field Guide holds this set for Kenton's last Chapter 3 job. Maritime Dispute opens after Welcome to Vice City, so that is the safe bound (ADR 0008). PowerPyx and TechWiser list this site as set 6 and Belpoint as set 7; KeenGamer and the VI Field Guide order is used."
+          note: "Name, set and site in PowerPyx and KeenGamer, the site also in the VI Field Guide (2026-12-03). Only TechWiser gives the position in the dive area, which is not enough, so the line names the treasure and the site. PowerPyx has Kenton message sets 6 and 7 after Maritime Dispute; the VI Field Guide holds this set for Kenton's last Chapter 3 job. Maritime Dispute's anchor is Dubious Provenance, so that is the safe bound (ADR 0008, owner ruling 2026-12-28). PowerPyx and TechWiser list this site as set 6 and Belpoint as set 7; KeenGamer and the VI Field Guide order is used."
         sources:
           - url: https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/
             title: "PowerPyx: all Kenton sets locations (Search the Dive Sites)"
@@ -19805,10 +19805,10 @@ sets:
         area: mariana-county
         section: "Bobcat Dive Site"
         location: "Naval Hourglass: one of the six treasures in the Bobcat Dive Site; search the area with the metal detector."
-        visible_after_mission: welcome-to-vice-city
+        visible_after_mission: dubious-provenance
         evidence:
           basis: safe-bound
-          note: "Name, set and site in PowerPyx and KeenGamer, the site also in the VI Field Guide (2026-12-03). Only TechWiser gives the position in the dive area, which is not enough, so the line names the treasure and the site. PowerPyx has Kenton message sets 6 and 7 after Maritime Dispute; the VI Field Guide holds this set for Kenton's last Chapter 3 job. Maritime Dispute opens after Welcome to Vice City, so that is the safe bound (ADR 0008). PowerPyx and TechWiser list this site as set 6 and Belpoint as set 7; KeenGamer and the VI Field Guide order is used."
+          note: "Name, set and site in PowerPyx and KeenGamer, the site also in the VI Field Guide (2026-12-03). Only TechWiser gives the position in the dive area, which is not enough, so the line names the treasure and the site. PowerPyx has Kenton message sets 6 and 7 after Maritime Dispute; the VI Field Guide holds this set for Kenton's last Chapter 3 job. Maritime Dispute's anchor is Dubious Provenance, so that is the safe bound (ADR 0008, owner ruling 2026-12-28). PowerPyx and TechWiser list this site as set 6 and Belpoint as set 7; KeenGamer and the VI Field Guide order is used."
         sources:
           - url: https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/
             title: "PowerPyx: all Kenton sets locations (Search the Dive Sites)"
@@ -19823,10 +19823,10 @@ sets:
         area: mariana-county
         section: "Bobcat Dive Site"
         location: "Pirate's Buckle: part of the Bobcat Dive Site set of six; use the metal detector underwater there."
-        visible_after_mission: welcome-to-vice-city
+        visible_after_mission: dubious-provenance
         evidence:
           basis: safe-bound
-          note: "Name, set and site in PowerPyx and KeenGamer, the site also in the VI Field Guide (2026-12-03). Only TechWiser gives the position in the dive area, which is not enough, so the line names the treasure and the site. PowerPyx has Kenton message sets 6 and 7 after Maritime Dispute; the VI Field Guide holds this set for Kenton's last Chapter 3 job. Maritime Dispute opens after Welcome to Vice City, so that is the safe bound (ADR 0008). PowerPyx and TechWiser list this site as set 6 and Belpoint as set 7; KeenGamer and the VI Field Guide order is used."
+          note: "Name, set and site in PowerPyx and KeenGamer, the site also in the VI Field Guide (2026-12-03). Only TechWiser gives the position in the dive area, which is not enough, so the line names the treasure and the site. PowerPyx has Kenton message sets 6 and 7 after Maritime Dispute; the VI Field Guide holds this set for Kenton's last Chapter 3 job. Maritime Dispute's anchor is Dubious Provenance, so that is the safe bound (ADR 0008, owner ruling 2026-12-28). PowerPyx and TechWiser list this site as set 6 and Belpoint as set 7; KeenGamer and the VI Field Guide order is used."
         sources:
           - url: https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/
             title: "PowerPyx: all Kenton sets locations (Search the Dive Sites)"

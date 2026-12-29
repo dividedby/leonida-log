@@ -926,6 +926,20 @@ describe("real curated data", () => {
       }
     });
 
+    it("opens the last two Kenton sets with Maritime Disputes, the job they follow", () => {
+      const job = data.optionalMissions.find(
+        (o) => o.slug === "maritime-dispute",
+      );
+      const spots = (byId.get("kenton-sets")?.spots ?? []).filter(
+        (s) =>
+          s.section === "Belpoint Strait" || s.section === "Bobcat Dive Site",
+      );
+      expect(spots).toHaveLength(11);
+      for (const s of spots) {
+        expect(s.visible_after_mission, s.id).toBe(job?.opensAnchor);
+      }
+    });
+
     it("gates no set before the first free-roam mission, Gone Fishing", () => {
       const first = order.get("gone-fishing") as number;
       for (const s of sets) {
