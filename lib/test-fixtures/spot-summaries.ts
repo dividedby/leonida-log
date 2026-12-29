@@ -8537,4 +8537,158 @@ export const SPOT_SUMMARY_LINES: Record<string, string[]> = {
     "Under the Port Gellhorn travel heading (The Click).",
     "Its island's crossings are said to add separate markers at a greater distance (The Click).",
   ],
+  "bridge-169": [
+    "Kelly County, in the route list (PowerPyx).",
+    "Under the Port Gellhorn travel heading (The Click).",
+    "Said in the group introduction to add a separate marker at a greater distance (The Click).",
+  ],
+  "bridge-170": [
+    "Kelly County, in the route list (PowerPyx).",
+    "Under the Port Gellhorn travel heading (The Click).",
+    "The group introduction counts its raceway as one of a pair of convenient clusters (The Click).",
+  ],
+  "bridge-171": [
+    "Kelly County, in the route list (PowerPyx).",
+    "Under the Port Gellhorn travel heading (The Click).",
+    "The group introduction counts its raceway as one of a pair of convenient clusters (The Click).",
+  ],
+  "bridge-172": [
+    "Kelly County, in the route list (PowerPyx).",
+    "Under the Port Gellhorn travel heading (The Click).",
+    "The group introduction counts its raceway as one of a pair of convenient clusters (The Click).",
+  ],
+  "bridge-173": [
+    "Kelly County, in the route list (PowerPyx).",
+    "Under the Capri travel heading (The Click).",
+    "The group introduction names it as one more to check besides the three track overpasses (The Click).",
+    "Its raceway is recommended as a follow-up stop, since structures close together allow a number of fly-throughs before touching down (The Click).",
+  ],
+  "bridge-174": [
+    "Kelly County, in the route list (PowerPyx).",
+    "Under the Capri travel heading (The Click).",
+  ],
+  "bridge-175": [
+    "Kelly County, in the route list (PowerPyx).",
+    "Under the Capri travel heading (The Click).",
+    "The group introduction names it as one more to check besides the three track overpasses (The Click).",
+    "Its raceway is recommended as a follow-up stop, since structures close together allow a number of fly-throughs before touching down (The Click).",
+  ],
+  "bridge-176": [
+    "Kelly County, in the route list (PowerPyx).",
+    "Under the Capri travel heading (The Click).",
+  ],
+  "bridge-177": [
+    "Kelly County, in the route list (PowerPyx).",
+    "Under the Capri travel heading (The Click).",
+  ],
+  "bridge-178": [
+    "Kelly County, in the route list (PowerPyx).",
+    "Under the Capri travel heading (The Click).",
+  ],
+  "bridge-179": [
+    "Kelly County, in the route list (PowerPyx).",
+    "Under the Capri travel heading (The Click).",
+    "One of three spans at its track that the group introduction says to check one by one (The Click).",
+    "Its raceway is recommended as a follow-up stop, since structures close together allow a number of fly-throughs before touching down (The Click).",
+  ],
+  "bridge-180": [
+    "Kelly County, in the route list (PowerPyx).",
+    "Under the Capri travel heading (The Click).",
+    "One of three spans at its track that the group introduction says to check one by one (The Click).",
+    "Its raceway is recommended as a follow-up stop, since structures close together allow a number of fly-throughs before touching down (The Click).",
+    "Given as an example of similar names that count as different stunts (The Click).",
+  ],
+  "bridge-181": [
+    "Kelly County, in the route list (PowerPyx).",
+    "Under the Capri travel heading (The Click).",
+    "One of three spans at its track that the group introduction says to check one by one (The Click).",
+    "Its raceway is recommended as a follow-up stop, since structures close together allow a number of fly-throughs before touching down (The Click).",
+    "Given as an example of similar names that count as different stunts (The Click).",
+  ],
+  "bridge-182": [
+    "Kelly County, in the route list (PowerPyx).",
+    "Under the Capri travel heading (The Click).",
+  ],
+  "bridge-183": [
+    "Kelly County, in the route list (PowerPyx).",
+    "Under the Capri travel heading (The Click).",
+  ],
+  "bridge-184": [
+    "Kelly County, in the route list (PowerPyx).",
+    "Under the Capri travel heading (The Click).",
+  ],
+  "bridge-185": [
+    "Kelly County, in the route list (PowerPyx).",
+    "Under the Capri travel heading (The Click).",
+    "Named with a river group as rounding off that part of the list (The Click).",
+  ],
+  "bridge-186": [
+    "Lummox County, in the route list (PowerPyx).",
+    "Under the Port Gellhorn travel heading (The Click).",
+  ],
+  "bridge-187": [
+    "Lummox County, in the route list (PowerPyx).",
+    "Under the Ambrosia travel heading (The Click).",
+  ],
+  "bridge-188": [
+    "Lummox County, in the route list (PowerPyx).",
+    "Under the Ambrosia travel heading (The Click).",
+  ],
+  "bridge-189": [
+    "Lummox County, in the route list (PowerPyx).",
+    "Under the Ambrosia travel heading (The Click).",
+  ],
+  "bridge-190": [
+    "Lummox County, in the route list (PowerPyx).",
+    "Under the Ambrosia travel heading (The Click).",
+  ],
+  "bridge-191": [
+    "Lummox County, in the route list (PowerPyx).",
+    "Under the Ambrosia travel heading (The Click).",
+  ],
+  "bridge-192": [
+    "Lummox County, in the route list (PowerPyx).",
+    "Under the Ambrosia travel heading (The Click).",
+  ],
+  "bridge-193": [
+    "Lummox County, in the route list (PowerPyx).",
+    "Under the Ambrosia travel heading (The Click).",
+  ],
+  "bridge-194": [
+    "Lummox County, in the route list (PowerPyx).",
+    "Under the Ambrosia travel heading (The Click).",
+  ],
+  "bridge-195": [
+    "Lummox County, in the route list (PowerPyx).",
+    "Under the Ambrosia travel heading (The Click).",
+    "Its waterway is among those suggested for working along before moving out to remoter overpasses (The Click).",
+  ],
+  "bridge-196": [
+    "Lummox County, in the route list (PowerPyx).",
+    "Under the Ambrosia travel heading (The Click).",
+  ],
+  "bridge-197": [
+    "Lummox County, in the route list (PowerPyx).",
+    "Under the Ambrosia travel heading (The Click).",
+  ],
+  "bridge-198": [
+    "Lummox County, in the route list (PowerPyx).",
+    "Under the Ambrosia travel heading (The Click).",
+  ],
+  "bridge-199": [
+    "Lummox County, in the route list (PowerPyx).",
+    "Under the Ambrosia travel heading (The Click).",
+  ],
+  "bridge-200": [
+    "Lummox County, in the route list (PowerPyx).",
+    "Under the Waning Sands travel heading (The Click).",
+  ],
+  "bridge-201": [
+    "Lummox County, in the route list (PowerPyx).",
+    "Under the Waning Sands travel heading (The Click).",
+  ],
+  "bridge-202": [
+    "Lummox County, in the route list (PowerPyx).",
+    "Under the Waning Sands travel heading (The Click).",
+  ],
 };
