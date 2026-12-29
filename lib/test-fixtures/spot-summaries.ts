@@ -8370,4 +8370,171 @@ export const SPOT_SUMMARY_LINES: Record<string, string[]> = {
     "Leonard County, in the route list (PowerPyx).",
     "Under the Ambrosia travel heading (The Click).",
   ],
+  "bridge-135": [
+    "Kelly County, in the route list (PowerPyx).",
+    "Under the Ambrosia travel heading (The Click).",
+  ],
+  "bridge-136": [
+    "Kelly County, in the route list (PowerPyx).",
+    "Under the Ambrosia travel heading (The Click).",
+    "Its waterway is among those suggested for working along before moving out to remoter overpasses (The Click).",
+  ],
+  "bridge-137": [
+    "Kelly County, in the route list (PowerPyx).",
+    "Under the Ambrosia travel heading (The Click).",
+    "Its waterway is among those suggested for working along before moving out to remoter overpasses (The Click).",
+  ],
+  "bridge-138": [
+    "Kelly County, in the route list (PowerPyx).",
+    "Under the Ambrosia travel heading (The Click).",
+    "Its waterway is among those suggested for working along before moving out to remoter overpasses (The Click).",
+  ],
+  "bridge-139": [
+    "Kelly County, in the route list (PowerPyx).",
+    "Under the Ambrosia travel heading (The Click).",
+  ],
+  "bridge-140": [
+    "Kelly County, in the route list (PowerPyx).",
+    "Under the Ambrosia travel heading (The Click).",
+    "Its waterway is among those suggested for working along before moving out to remoter overpasses (The Click).",
+    "The group introduction counts its river as one of a pair of convenient clusters (The Click).",
+  ],
+  "bridge-141": [
+    "Kelly County, in the route list (PowerPyx).",
+    "Under the Ambrosia travel heading (The Click).",
+  ],
+  "bridge-142": [
+    "Kelly County, in the route list (PowerPyx).",
+    "Under the Ambrosia travel heading (The Click).",
+    "Its waterway is among those suggested for working along before moving out to remoter overpasses (The Click).",
+    "The group introduction counts its river as one of a pair of convenient clusters (The Click).",
+  ],
+  "bridge-143": [
+    "Kelly County, in the route list (PowerPyx).",
+    "Under the Ambrosia travel heading (The Click).",
+  ],
+  "bridge-144": [
+    "Kelly County, in the route list (PowerPyx).",
+    "Under the Ambrosia travel heading (The Click).",
+    "The opening remarks say the full list goes beyond road bridges and counts a pipeline too (The Click).",
+  ],
+  "bridge-145": [
+    "Kelly County, in the route list (PowerPyx).",
+    "Under the Ambrosia travel heading (The Click).",
+  ],
+  "bridge-146": [
+    "Kelly County, in the route list (PowerPyx).",
+    "Under the Ambrosia travel heading (The Click).",
+    "Its waterway is among those suggested for working along before moving out to remoter overpasses (The Click).",
+  ],
+  "bridge-147": [
+    "Kelly County, in the route list (PowerPyx).",
+    "Under the Ambrosia travel heading (The Click).",
+    "Its waterway is among those suggested for working along before moving out to remoter overpasses (The Click).",
+  ],
+  "bridge-148": [
+    "Kelly County, in the route list (PowerPyx).",
+    "Under the Ambrosia travel heading (The Click).",
+    "Its waterway is among those suggested for working along before moving out to remoter overpasses (The Click).",
+  ],
+  "bridge-149": [
+    "Kelly County, in the route list (PowerPyx).",
+    "Under the Ambrosia travel heading (The Click).",
+    "Its waterway is among those suggested for working along before moving out to remoter overpasses (The Click).",
+  ],
+  "bridge-150": [
+    "Kelly County, in the route list (PowerPyx).",
+    "Under the Ambrosia travel heading (The Click).",
+    "Its waterway is among those suggested for working along before moving out to remoter overpasses (The Click).",
+  ],
+  "bridge-151": [
+    "Kelly County, in the route list (PowerPyx).",
+    "Under the Ambrosia travel heading (The Click).",
+    "Its waterway is among those suggested for working along before moving out to remoter overpasses (The Click).",
+  ],
+  "bridge-152": [
+    "Kelly County, in the route list (PowerPyx).",
+    "Under the Vice City travel heading (The Click).",
+  ],
+  "bridge-153": [
+    "Kelly County, in the route list (PowerPyx).",
+    "Under the Capri travel heading (The Click).",
+  ],
+  "bridge-154": [
+    "Kelly County, in the route list (PowerPyx).",
+    "Under the Ambrosia travel heading (The Click).",
+  ],
+  "bridge-155": [
+    "Kelly County, in the route list (PowerPyx).",
+    "Under the Port Gellhorn travel heading (The Click).",
+  ],
+  "bridge-156": [
+    "Kelly County, in the route list (PowerPyx).",
+    "Under the Ambrosia travel heading (The Click).",
+    "Its waterway is among those suggested for working along before moving out to remoter overpasses (The Click).",
+  ],
+  "bridge-157": [
+    "Kelly County, in the route list (PowerPyx).",
+    "Under the Port Gellhorn travel heading (The Click).",
+  ],
+  "bridge-158": [
+    "Kelly County, in the route list (PowerPyx).",
+    "Under the Port Gellhorn travel heading (The Click).",
+    "Its waterway is among those suggested for working along before moving out to remoter overpasses (The Click).",
+  ],
+  "bridge-159": [
+    "Kelly County, in the route list (PowerPyx).",
+    "Under the Port Gellhorn travel heading (The Click).",
+    "Its waterway is among those suggested for working along before moving out to remoter overpasses (The Click).",
+    "The group introduction counts its river as one of a pair of convenient clusters (The Click).",
+  ],
+  "bridge-160": [
+    "Kelly County, in the route list (PowerPyx).",
+    "Under the Port Gellhorn travel heading (The Click).",
+    "Its waterway is among those suggested for working along before moving out to remoter overpasses (The Click).",
+    "The group introduction counts its river as one of a pair of convenient clusters (The Click).",
+  ],
+  "bridge-161": [
+    "Kelly County, in the route list (PowerPyx).",
+    "Under the Port Gellhorn travel heading (The Click).",
+  ],
+  "bridge-162": [
+    "Kelly County, in the route list (PowerPyx).",
+    "Under the Port Gellhorn travel heading (The Click).",
+    "Its island's crossings are said to add separate markers at a greater distance (The Click).",
+  ],
+  "bridge-163": [
+    "Kelly County, in the route list (PowerPyx).",
+    "Under the Port Gellhorn travel heading (The Click).",
+    "Its waterway is among those suggested for working along before moving out to remoter overpasses (The Click).",
+    "The group introduction counts its river as one of a pair of convenient clusters (The Click).",
+  ],
+  "bridge-164": [
+    "Kelly County, in the route list (PowerPyx).",
+    "Under the Port Gellhorn travel heading (The Click).",
+    "Its waterway is among those suggested for working along before moving out to remoter overpasses (The Click).",
+    "The group introduction counts its river as one of a pair of convenient clusters (The Click).",
+  ],
+  "bridge-165": [
+    "Kelly County, in the route list (PowerPyx).",
+    "Under the Port Gellhorn travel heading (The Click).",
+    "Its waterway is among those suggested for working along before moving out to remoter overpasses (The Click).",
+    "The group introduction counts its river as one of a pair of convenient clusters (The Click).",
+  ],
+  "bridge-166": [
+    "Kelly County, in the route list (PowerPyx).",
+    "Under the Port Gellhorn travel heading (The Click).",
+    "Its waterway is among those suggested for working along before moving out to remoter overpasses (The Click).",
+    "The group introduction counts its river as one of a pair of convenient clusters (The Click).",
+  ],
+  "bridge-167": [
+    "Kelly County, in the route list (PowerPyx).",
+    "Under the Port Gellhorn travel heading (The Click).",
+    "Its island's crossings are said to add separate markers at a greater distance (The Click).",
+  ],
+  "bridge-168": [
+    "Kelly County, in the route list (PowerPyx).",
+    "Under the Port Gellhorn travel heading (The Click).",
+    "Its island's crossings are said to add separate markers at a greater distance (The Click).",
+  ],
 };
