@@ -262,14 +262,14 @@ trophies:
     grade: Bronze
     kind: side
     requirement: Work through Kenton's jobs to the final one.
-    visible_after_mission: welcome-to-vice-city
+    visible_after_mission: meet-the-heders
     links:
       - search-the-dive-sites
       - check-in-with-kenton
       - maritime-dispute
     evidence:
-      basis: two-sources
-      note: Awarded by maritime-dispute, which opens after welcome-to-vice-city; that main mission is the gate.
+      basis: safe-bound
+      note: Awarded by maritime-dispute, which opens after meet-the-heders (safe bound, owner ruling 2026-12-28); that main mission is the gate.
     sources:
       - url: https://psnprofiles.com/trophies/43531-grand-theft-auto-vi
         title: "PSNProfiles: Grand Theft Auto VI trophies"

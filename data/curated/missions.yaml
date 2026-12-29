@@ -1124,8 +1124,11 @@ missions:
     character: both
     opens_after: whats-in-the-bag
     closes_at: never
-    note: Read Kyle's Pilot Wanted flyer by the Starlet Motel office door to start it. Pays $400, and Kyle's strand stays available after the story.
+    note: "Read Kyle's Pilot Wanted flyer by the Starlet Motel office door to start it. Pays $400, and Kyle's strand stays available after the story. Keep Kyle clear of the plane: killing him by accident on this job can lose you the rest of his strand for good."
     area: kelly-county
+    evidence:
+      basis: first-hand
+      note: "The warning rests on separate first-hand Reddit reports of Kyle dying to the plane and his strand ending (1yfyanj, 1yj31ig, 1yn86pm), so it reads 'can', like the Kirk warning. closes_at stays never: a death ends the strand, not a story mission. The Strangers & Freaks trophy is still reachable, because nine strands count and 8 are needed. Rounds 11 and 12 (6-missable-trophies#3), owner ruling 2026-12-28."
     sources:
       - url: https://www.ign.com/wikis/gta-6/McKittrick_Farm_Walkthrough
         title: "IGN: McKittrick Farm walkthrough"
@@ -1136,6 +1139,15 @@ missions:
       - url: https://www.gtabase.com/gta-6/strangers/check-out-mckittrick-farm
         title: "gtabase: Check Out McKittrick Farm stranger mission"
         accessed: "2026-11-26"
+      - url: https://www.reddit.com/comments/1yfyanj/_/19u7ougus8lyb/
+        title: "Reddit r/Trophies: first-hand, Kyle killed with the plane and the strand gone"
+        accessed: "2026-12-17"
+      - url: https://www.reddit.com/comments/1yj31ig/_/19u0ikg3zq2n9/
+        title: "Reddit r/Trophies: first-hand, Kyle died to the propeller on the first job"
+        accessed: "2026-12-24"
+      - url: https://www.reddit.com/comments/1yn86pm/_/19uhc02iut03m/
+        title: "Reddit: first-hand, Kyle killed by the plane on a second playthrough"
+        accessed: "2026-12-24"
   - slug: collect-chemicals-for-kyle
     title: Collect Chemicals for Kyle
     chapter: paradise-lost
@@ -1877,6 +1889,28 @@ missions:
       - url: https://www.powerpyx.com/gta-6-yasmanis-payday-loan-jobs-walkthrough/
         title: "PowerPyx: Yasmani's Payday Loan Jobs walkthrough"
         accessed: "2026-12-03"
+  - slug: steal-the-gold-blammer
+    title: Steal the Gold Blammer
+    chapter: tits-ass-drug-money
+    kind: optional
+    character: both
+    opens_after: yasmanis-payday-loans-jobs
+    closes_at: sunset
+    note: After a round of payday loan jobs, ask Yasmani for more tips. He wants a necklace held in one of four Rockridge stores, and which one varies, so you may have to rob several. He pays $15,000. Take it as soon as he offers it, because his later work can skip it. Nothing for 100% is lost if it goes.
+    area: little-cuba
+    evidence:
+      basis: safe-bound
+      note: "Existence, the four stores and $15,000: PowerPyx's dedicated page and GTABoom's hands-on run, plus first-hand Reddit reports (1yg3pux, 1yimk3t, 1y5db36). Opener: PowerPyx only ('Complete Yasmani's Payday Loan Jobs at least once'), so it follows that job and its Credit Check anchor. Close: PowerPyx says finishing That's Where the Money Is... first may skip it, and its index tags it Skippable, not Missable; VI Field Guide agrees (possible copy); no first-hand report of the skip was found. That job opens once VCIA Takedown is done, so sunset is the earliest plausible cutoff (ADR 0008); the story itself doesn't close it. Start area: PowerPyx. Doesn't count for Strangers & Freaks (PowerPyx). Yasmani's Bank Jobs is not entered. Round 12 (r12-new-steal-the-gold-blammer), owner ruling 2026-12-28."
+    sources:
+      - url: https://www.powerpyx.com/gta-6-yasmani-steal-the-gold-blammer-walkthrough/
+        title: "PowerPyx: Yasmani, Steal the Gold Blammer walkthrough"
+        accessed: "2026-12-24"
+      - url: https://gtaboom.com/gta-6-steal-the-gold-blammer-walkthrough-5de0
+        title: "GTABoom: Steal the Gold Blammer walkthrough"
+        accessed: "2026-12-24"
+      - url: https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/
+        title: "PowerPyx: all Strangers & Freaks side missions"
+        accessed: "2026-12-24"
   - slug: thats-where-the-money-is
     title: That's Where the Money Is...
     chapter: vice-city-baby
@@ -1884,11 +1918,11 @@ missions:
     character: both
     opens_after: vcia-takedown
     closes_at: never
-    note: "Yasmani has new leads: meet him at Cafe Orchidea and tail the security van. It opens the bank vault jobs and stays open after the story."
+    note: "Yasmani has new leads: meet him at Cafe Orchidea and tail the security van. If you still want his Gold Blammer necklace job, do that first, because finishing this one can skip it. It opens the bank vault jobs and stays open after the story."
     area: vice-beach
     evidence:
       basis: explicit-source
-      note: "Opens after VCIA Takedown: PowerPyx ('Complete Chapter 4 VCIA Takedown') and GameWith 588570; first-hand Reddit reports agree. Stays open: PowerPyx's S&F index says questlines are still available after the story unless marked missable, and lists this one under Yasmani with no Missable tag (ADR 0008 index rule, as for tail-the-security-van). Vandal says none of Yasmani's side missions is missable (hedged, indirect); VI Field Guide agrees (tier B, possible copy). Two single Reddit reports of the mission not re-offering after repeated failures read as a bug, not a cutoff; one unranked guide (GamesHorizon) calls it missable at Sunset, not followed. Tailing a security van is its first objective; PowerPyx also has a separate follow-up job of that name, entered as tail-the-security-van. Round 9 (r7sf-official-datamine#8); round 11 (1-never-activities-jobs#11)."
+      note: "Opens after VCIA Takedown: PowerPyx ('Complete Chapter 4 VCIA Takedown') and GameWith 588570; first-hand Reddit reports agree. Stays open: PowerPyx's S&F index says questlines are still available after the story unless marked missable, and lists this one under Yasmani with no Missable tag (ADR 0008 index rule, as for tail-the-security-van). Vandal says none of Yasmani's side missions is missable (hedged, indirect); VI Field Guide agrees (tier B, possible copy). Two single Reddit reports of the mission not re-offering after repeated failures read as a bug, not a cutoff; one unranked guide (GamesHorizon) calls it missable at Sunset, not followed. Tailing a security van is its first objective; PowerPyx also has a separate follow-up job of that name, entered as tail-the-security-van. Round 9 (r7sf-official-datamine#8); round 11 (1-never-activities-jobs#11). Skip warning: PowerPyx only ('may skip'); VI Field Guide agrees (possible copy). Owner ruling 2026-12-28."
     sources:
       - url: https://www.powerpyx.com/gta-6-thats-where-the-money-is-wait-at-the-cafe-walkthrough/
         title: "PowerPyx: That's Where the Money Is... (Wait at the Cafe) walkthrough"
@@ -1905,6 +1939,9 @@ missions:
       - url: https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/
         title: "PowerPyx: all Strangers & Freaks side missions"
         accessed: "2026-12-17"
+      - url: https://www.powerpyx.com/gta-6-yasmani-steal-the-gold-blammer-walkthrough/
+        title: "PowerPyx: Yasmani, Steal the Gold Blammer walkthrough"
+        accessed: "2026-12-24"
   - slug: tail-the-security-van
     title: Tail the Security Van
     chapter: vice-city-baby
@@ -2209,15 +2246,15 @@ missions:
     chapter: tits-ass-drug-money
     kind: strangers-and-freaks
     character: jason
-    opens_after: welcome-to-vice-city
+    opens_after: meet-the-heders
     closes_at: never
     note: Kenton's finale. It needs at least three dive sites and the visit to his shop first, and it earns the This Was No Boat Accident trophy.
     aliases:
       - "Maritime Dispute"
     area: key-lento
     evidence:
-      basis: explicit-source
-      note: "PowerPyx: Chapter 3, started by Jason only, after three dive sites and the shop visit; not missable. Kenton can return in late Chapter 2 but the job waits for Chapter 3, and VI Field Guide's 100% route places it right after welcome-to-vice-city (latest plausible, ADR 0008). A first-hand Reddit report confirms the mission exists. The title is the game's own wording, Maritime Disputes: the en-US text dump (tier A for exact wording, cited by repository) has it, and gtabase and a likely-graded datamine label agree; PowerPyx's singular is kept as an alias (2026-12-07). VI Field Guide alone says Kenton's strand is not part of the Strangers & Freaks trophy; kind is unchanged. Round 9 (6-uncatalogued-strangers-strands#8)."
+      basis: safe-bound
+      note: "Chapter 3, Jason only, after three dive sites: PowerPyx, GameWith and KeenGamer; PowerPyx and KeenGamer also require the shop visit. Not missable. No tier-A source names the main mission: PowerPyx says at some point in Chapter 3, KeenGamer a few in-game days after the requirements are met. GTABoom's hands-on guide says it opens after meet-the-heders, taken as the latest plausible slot (ADR 0008, owner ruling 2026-12-28). VI Field Guide's 100% route lists it right after welcome-to-vice-city, but its side-contacts page says some way into Chapter 3. A first-hand Reddit report confirms the mission exists. The title is the game's own wording, Maritime Disputes: the en-US text dump (tier A for exact wording, cited by repository) has it, and gtabase and a likely-graded datamine label agree; PowerPyx's singular is kept as an alias (2026-12-07). VI Field Guide alone says Kenton's strand is not part of the Strangers & Freaks trophy; kind is unchanged. Rounds 9 and 12 (6-uncatalogued-strangers-strands#8, r12-vfg-maritime-slot)."
     sources:
       - url: https://www.powerpyx.com/gta-6-maritime-dispute-stop-by-kentons-shop-walkthrough/
         title: "PowerPyx: Maritime Dispute (Stop by Kenton's Shop) walkthrough"
@@ -2237,6 +2274,15 @@ missions:
       - url: https://github.com/psviethoa/gta6-text-lang
         title: "psviethoa/gta6-text-lang: en-US text, build 1.0.2.1"
         accessed: "2026-12-07"
+      - url: https://gamewith.jp/gta6/594812
+        title: "GameWith: Maritime Disputes walkthrough"
+        accessed: "2026-12-24"
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-kenton-rees-missions-walkthrough/
+        title: "KeenGamer: all Kenton Rees missions walkthrough"
+        accessed: "2026-12-24"
+      - url: https://www.gtaboom.com/gta-6-maritime-disputes-kenton-walkthrough-43f9
+        title: "GTABoom: Maritime Disputes walkthrough"
+        accessed: "2026-12-24"
   - slug: trial-by-tire
     title: Trial by Tire
     chapter: tits-ass-drug-money

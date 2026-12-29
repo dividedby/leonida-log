@@ -11,6 +11,12 @@
 # Scooter Bros Premium. Rare Thief (own save) and KeenGamer also say kept; Leonida
 # Streets and Gamertag Mythras cite KeenGamer (one origin). PowerPyx has owned cars
 # parked at the new safehouse (mild conflict).
+# Unregistered cars at the motel: first-hand reports split (Reddit 1y97nvl: one
+# lost, one moved to the next home; 1yhmk2j: more losses, parking spot or
+# registration not always stated). IGN calls safehouse parking temporary. The safe
+# reading (may be lost) ships (owner ruling 2026-12-28). A garage is not offered
+# as a fallback: players report unregistered cars vanishing inside garages
+# (1y2a2f0).
 # Thrillbillies and Twist Wrist, Smash, Grab are optional missions (save CompletionType 3) entered in missions.yaml. The mission count is an open question (docs/design.md).
 # Motel magazine: the cover reads Children of Wizard Wang on screen (Cavaliers
 # Gaming footage, round 5 cross-check); PowerPyx and Game Checklists shorten it to
@@ -174,7 +180,10 @@ items:
     visible_after_mission: ambulance-chaser
     lost_at_mission: checking-out
     verified: true
-    how_to: Wear the outfits you want and take out anything you stored there. You lose the motel as a home at the gate.
+    evidence:
+      basis: safe-bound
+      note: "The loss of the motel is settled; what happens to bought clothes is not. Most first-hand players kept theirs into the next chapter (r/GTA6 1y2u982, 1y169y1), but three report losing them (1y2u982, r/GTA 1y3u2o4). IGN's Chapter 2 missables list no clothing loss. The November 30 patch fixed clothes vanishing from the wardrobe, which may explain early losses, but that is untested. The advice is to save outfits first and promises nothing (owner ruling 2026-12-28)."
+    how_to: Save any outfit you want to keep at the wardrobe, and take out anything you stored there. You lose the motel as a home at the gate.
     location: Starlet Motel.
     poi: starlet-motel
     sources:
@@ -190,6 +199,12 @@ items:
       - url: https://www.youtube.com/watch?v=o5Najqm2tog
         title: "Jacob Fox (YouTube): Starlet Motel safehouse removed at Checking Out; description read"
         accessed: "2026-11-26"
+      - url: https://www.reddit.com/comments/1y2u982/_/19t3edl0mm9k1/
+        title: "Reddit r/GTA6 (first-hand): bought Chapter 2 outfits still available"
+        accessed: "2026-12-17"
+      - url: https://www.reddit.com/comments/1y2u982/_/19t4aeoipb8bp/
+        title: "Reddit r/GTA6 (first-hand): clothes lost again at the chapter change"
+        accessed: "2026-12-17"
 
   - id: motel-pool-weights
     title: Use the free motel pool weights
@@ -314,6 +329,36 @@ items:
         title: "IGN: Girls' Trip walkthrough"
         accessed: "2026-11-26"
 
+  - id: vickis-dance
+    title: Watch Vicki dance at Delights
+    category: General
+    before_gate: checking-out
+    visible_after_mission: girls-trip
+    lost_at_mission: moses
+    verified: true
+    evidence:
+      basis: safe-bound
+      note: "The scene and its start are two-source (IGN; first-hand players in r/GTA 1y4a5kf and r/GTA6unmoderated 1ymv77y; VI Field Guide agrees). The end is split: IGN says any later than straight after Girls' Trip and it's missed, VI Field Guide says before another story mission, Vida Extra says until Afternoon Delight starts and XboxPlay until it is completed. One player saw it after the Moses tutorial on a third try and another probably did; a third did the tutorial first and never saw it. The earliest plausible end is kept (ADR 0008). Some guides give 3 to 6 PM, but one player saw it at almost 8 PM and others after dark, so no hours are given. No known reward. Round 12 (r12-new-vicki-dance), owner ruling 2026-12-28."
+    how_to: "When Girls' Trip ends, save, then go straight to Delights as Lucia before you do anything else in the story. Wait near the main stage until Vicki is called up; it can take until the evening. You can tip her while she dances. She doesn't always appear, so reload the save if she never comes on. Picking up her pay during the mission doesn't count as the show."
+    location: Delights, the strip club in Port Gellhorn, at the main stage.
+    area: port-gellhorn
+    sources:
+      - url: https://www.ign.com/wikis/gta-6/All_Chapter_2_Missables
+        title: "IGN: all Chapter 2 missables"
+        accessed: "2026-12-24"
+      - url: https://vifieldguide.com/guides/missables/
+        title: "VI Field Guide: missables"
+        accessed: "2026-12-24"
+      - url: https://www.reddit.com/comments/1y4a5kf/_/19td8gmysnh6r/
+        title: "r/GTA 1y4a5kf: first-hand, the show after Girls' Trip (plus #19ti13rkx93gk, #19t9ian08x0w4, #19t8uk9hl2k04)"
+        accessed: "2026-12-24"
+      - url: https://www.reddit.com/comments/1ymv77y/_/19u8ugorvjlwk/
+        title: "r/GTA6unmoderated 1ymv77y: first-hand, the show at the end of Girls' Trip"
+        accessed: "2026-12-24"
+      - url: https://www.vidaextra.com/guias-y-trucos/gta-6-como-conseguir-baile-especial-vicki-evitar-perderlo
+        title: "Vida Extra: how to see Vicki's dance"
+        accessed: "2026-12-24"
+
   - id: partner-workouts
     title: Work out with your partner
     category: Stats
@@ -344,7 +389,7 @@ items:
     before_gate: checking-out
     visible_after_mission: daily-driver
     verified: true
-    how_to: "Moses only registers cars with no tracker. Get the car resprayed at his shop, then register it. The first registration is free; later ones cost a fee based on the car's value. To keep more cars you need an empty garage slot: buy garages in the Real Estate app, the cheapest at $5,000. Cars with a standard tracker can be cleaned elsewhere, but only later in the story. Registered cars stay yours after the gate, but they start the next chapter in the Port Gellhorn impound: collect them once the town's heat dies down, or have Scooter Bros Premium fetch one, which uses all three free daily drop-offs."
+    how_to: "Moses only registers cars with no tracker. Get the car resprayed at his shop, then register it. The first registration is free; later ones cost a fee based on the car's value. To keep more cars you need an empty garage slot: buy garages in the Real Estate app, the cheapest at $5,000. Cars with a standard tracker can be cleaned elsewhere, but only later in the story. Registered cars stay yours after the gate, but they start the next chapter in the Port Gellhorn impound: collect them once the town's heat dies down, or have Scooter Bros Premium fetch one, which uses all three free daily drop-offs. Register any car you want to keep before you go: the motel spot only holds an unregistered one for a while, and it may be gone after the gate."
     location: Moses' auto shop, Port Gellhorn.
     poi: moses-auto-shop
     sources:
@@ -380,6 +425,15 @@ items:
         accessed: "2026-11-29"
       - url: https://www.keengamer.com/articles/guides/gta-6-all-garage-locations-and-prices/
         title: "KeenGamer: all garage locations and prices"
+        accessed: "2026-12-24"
+      - url: https://www.ign.com/wikis/gta-6/How_to_Keep_Stolen_Cars
+        title: "IGN: how to keep stolen cars (safehouse parking is temporary)"
+        accessed: "2026-12-24"
+      - url: https://www.reddit.com/comments/1y97nvl/
+        title: "Reddit r/grandtheftauto (first-hand): unregistered motel car gone after the gate; one reply says theirs moved"
+        accessed: "2026-12-24"
+      - url: https://www.reddit.com/comments/1yhmk2j/
+        title: "Reddit (first-hand): unregistered car gone after the last Chapter 2 mission"
         accessed: "2026-12-24"
 
   - id: avery-pawn-job

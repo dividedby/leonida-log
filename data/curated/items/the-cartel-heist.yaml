@@ -24,9 +24,11 @@
 # footage: $3,800 for first (Freeway Run), $1,500 for second; The Tab's pistol
 # claim is an outlier. The item stays unverified.
 # Not listed, on purpose: the Y Hotel driveway cars (round 11, owner ruling 2026-12-17). Their only origin, Game8 638531 (2026-11-23), listed them as lost at the Chapter 4 move-in and withdrew that on 2026-12-02: the live revision says the cars can be stolen again once the hotel stops being the safehouse. Beebom, Wanted State, Stealthy Gaming, MetaForge, ofzenandcomputing and gtabase copy the withdrawn text, and no first-hand report confirms even the lock. A lock that ends is not a loss (as relationship-before-sunset).
-# Not listed, on purpose: what happens in The Cartel Heist itself, the crates item
-# (Vice Missions only), the bank-job and Yasmani items, and codes (Beebom prints
-# the garage code; the safe code is left out).
+# Heist prep (crates, Monty, safe practice, towers) is listed by owner ruling
+# 2026-12-28; the text says 'the heist' and gives no vault time or crate count.
+# Not listed, on purpose: what happens in The Cartel Heist itself, the bank-job
+# and Yasmani items, and codes (Beebom prints the garage code; the safe code is
+# left out).
 # The payout: a full success (no alarm, all $10M, armoured-van exit) pays a $150,000 BuckMe advance (IGN; VGC agrees independently, round 9). Other results pay less in proportion to the take: VGC $100,000, gta.wiki $100,000-$120,000, first-hand $110,000 and about $100k. PowerPyx (VI Field Guide matches it, counted once) and Rare Thief's save show $120,000 with no ending stated, read as an imperfect run. There is no single exact figure; any text says "up to $150,000 for a clean full haul, less if the getaway goes wrong". Not listed: Nicole's fate (no later content depends on it; round 10 research settled it: she lives only if every cash stack, loose and trolley cash included, is bagged before the vault timer ends, and otherwise she dies on the bus escape per PowerPyx's Nicole and Cartel Heist pages, VGC and first-hand Reddit, replacing PowerPyx's older "can't be prevented" text) and the Ark Royal Ashore watch (also a Key Valuable at two Illegal Operations).
 # 1010 Murals: no mission removes the post. Its chance of showing falls through Chapter 3 (GameWith ~45-55%, hedged; first-hand finds after Dubious Provenance, Meet the Heders, Car Service and Crosstown Traffic, up to 61%, a few in Chapter 4, and it can vanish and return). VI Field Guide alone gives Sinfrontera National Bank. The earliest first-hand loss, Dubious Provenance, is kept as a conservative warning (ADR 0008 tie-break); the cutoff stays soft. Round 10 research.
 
@@ -311,6 +313,106 @@ items:
       - url: https://gta.wiki/w/Safe_Word
         title: "gta.wiki: Safe Word"
         accessed: "2026-11-29"
+
+  - id: heist-prep-crates
+    title: Keep every crate on Brian's truck
+    category: General
+    before_gate: the-cartel-heist
+    visible_after_mission: company-property
+    lost_at_mission: the-missing-link
+    verified: true
+    evidence:
+      basis: two-sources
+      note: "PC Gamer tested this as required for the best heist result; KeenGamer agrees, and PowerPyx and IGN say lost cargo leaves less gear later. First-hand players who lost cargo and rigged only two towers got about 38-40 seconds in the vault (1y6rpit 19tavbilu0bcx; 1y90f9g 19to2ts4qzlhg). Two others lost cargo and report success without stating a vault time: one lost a couple of boxes and later heard the vault chime (1y5k69n 19th9wufqn56q, 19thbhce5xzpg, 19ti0ejinc4ch), one dropped one box and says it worked first try (19u50nxvhckjl), so the text says 'can'. Crate count is disputed (IGN up to four; PC Gamer and KeenGamer three), so no number is shown. The checkpoint retry is from VI Field Guide. Cutoff is the next main mission, the earliest plausible (ADR 0008). Round 12 (r12-new-perfect-heist-prep), owner ruling 2026-12-28."
+    how_to: "When Lucia is guarding the back of the truck, shoot the cars closest to the bumper before they can ram it. Losing even one crate can leave you short of gear and rule out the best result on the heist. If one falls off, retry the checkpoint before the mission ends; afterwards only an older save brings it back."
+    sources:
+      - url: https://www.pcgamer.com/games/grand-theft-auto/gta-6-perfect-cartel-heist/
+        title: "PC Gamer: how to pull off the perfect Cartel Heist"
+        accessed: "2026-12-24"
+      - url: https://www.keengamer.com/articles/guides/gta-6-cartel-heist-walkthrough-how-to-get-the-perfect-heist-and-save-nicole/
+        title: "KeenGamer: Cartel Heist walkthrough"
+        accessed: "2026-12-24"
+      - url: https://www.ign.com/wikis/gta-6/Company_Property_Walkthrough
+        title: "IGN: Company Property walkthrough"
+        accessed: "2026-12-24"
+      - url: https://vifieldguide.com/walkthrough/company-property/
+        title: "VI Field Guide: Company Property walkthrough"
+        accessed: "2026-12-24"
+
+  - id: heist-prep-monty
+    title: Get every answer out of Monty
+    category: General
+    before_gate: the-cartel-heist
+    visible_after_mission: the-missing-link
+    lost_at_mission: safe-word
+    verified: true
+    evidence:
+      basis: two-sources
+      note: "PC Gamer tested full questioning as required for the best heist result; KeenGamer agrees, and IGN lists it as a prep result. First-hand: a player who fed Monty to the gator got the full 55 seconds (1y6rpit, 19tjtdjuji002), after waiting for Raul's cue (19to6rs22k77o). Cutoff matches montys-pistol. Round 12 (r12-new-perfect-heist-prep), owner ruling 2026-12-28."
+    how_to: While you work the crane, keep Monty out of the water until Raul has all three answers and tells you to deal with him. The answers help with the heist; what you do with him afterwards makes no difference to it.
+    sources:
+      - url: https://www.pcgamer.com/games/grand-theft-auto/gta-6-perfect-cartel-heist/
+        title: "PC Gamer: how to pull off the perfect Cartel Heist"
+        accessed: "2026-12-24"
+      - url: https://www.keengamer.com/articles/guides/gta-6-cartel-heist-walkthrough-how-to-get-the-perfect-heist-and-save-nicole/
+        title: "KeenGamer: Cartel Heist walkthrough"
+        accessed: "2026-12-24"
+      - url: https://www.ign.com/wikis/gta-6/The_Missing_Link_Walkthrough
+        title: "IGN: The Missing Link walkthrough"
+        accessed: "2026-12-24"
+      - url: https://www.reddit.com/comments/1y6rpit/_/19tjtdjuji002/
+        title: "Reddit: first-hand, Monty's fate after the questioning didn't matter"
+        accessed: "2026-12-24"
+
+  - id: heist-prep-safe-practice
+    title: Practise the safe until Nicole calls it perfect
+    category: General
+    before_gate: the-cartel-heist
+    visible_after_mission: safe-word
+    lost_at_mission: the-cartel-heist
+    verified: true
+    evidence:
+      basis: explicit-source
+      note: "IGN: without practice Nicole explains the steps during the job, which wastes time, and you can still practise in the planning room just before it; its Safe Word page says that return is as Lucia. PC Gamer lists practice as advice, not a requirement; KeenGamer says skipping it costs vault time. One first-hand before-and-after comparison supports a perfect run helping (1y6rpit, 19te80kxsd8ci). First-hand reports split on whether a perfect practice run is needed: 1y6rpit 19tc7ai76esud and 1y90f9g 19tgdh3ta2qo2 succeeded without one; 1y5k69n 19u2otvnkjeh0 says it is needed. Worded as help, not as required. Round 12 (r12-new-perfect-heist-prep), owner ruling 2026-12-28."
+    how_to: Repeat the practice safe with Nicole until she says the run was perfect. Skipping it costs you time on the heist. You can come back to it as Lucia at the planning room any time before The Cartel Heist starts.
+    sources:
+      - url: https://www.ign.com/wikis/gta-6/The_Cartel_Heist_Walkthrough
+        title: "IGN: The Cartel Heist walkthrough"
+        accessed: "2026-12-24"
+      - url: https://www.ign.com/wikis/gta-6/Safe_Word_Walkthrough
+        title: "IGN: Safe Word walkthrough"
+        accessed: "2026-12-24"
+      - url: https://www.pcgamer.com/games/grand-theft-auto/gta-6-perfect-cartel-heist/
+        title: "PC Gamer: how to pull off the perfect Cartel Heist"
+        accessed: "2026-12-24"
+      - url: https://www.keengamer.com/articles/guides/gta-6-cartel-heist-walkthrough-how-to-get-the-perfect-heist-and-save-nicole/
+        title: "KeenGamer: Cartel Heist walkthrough"
+        accessed: "2026-12-24"
+
+  - id: heist-prep-towers
+    title: Plant a charge on all three cell towers
+    category: General
+    before_gate: the-cartel-heist
+    visible_after_mission: hidden-charges
+    lost_at_mission: bricked-up
+    verified: true
+    evidence:
+      basis: two-sources
+      note: "KeenGamer says all three are required for the best heist result; IGN and PowerPyx say the number of towers or charges sets your time. PC Gamer's perfect run used Jason and Lucia together and it is unsure whether Lucia can do it alone. The number of charges depends on the crates kept in Company Property. First-hand players with two towers could not bag every stack (1y6rpit 19tazndkfaow2; 1y90f9g 19tl1kh64f7us). Cutoff is the next main mission, the earliest plausible (ADR 0008). Round 12 (r12-new-perfect-heist-prep), owner ruling 2026-12-28."
+    how_to: Plant every charge you have, using both Jason and Lucia. Each tower you rig gives you more time on the heist, and you need all three for the best result. You start with fewer charges if you lost crates in Company Property.
+    sources:
+      - url: https://www.keengamer.com/articles/guides/gta-6-hidden-charges-walkthrough-all-3-cell-tower-locations-and-routes/
+        title: "KeenGamer: Hidden Charges walkthrough"
+        accessed: "2026-12-24"
+      - url: https://www.ign.com/wikis/gta-6/The_Cartel_Heist_Walkthrough
+        title: "IGN: The Cartel Heist walkthrough"
+        accessed: "2026-12-24"
+      - url: https://www.powerpyx.com/gta-6-hidden-charges-walkthrough/
+        title: "PowerPyx: Hidden Charges walkthrough"
+        accessed: "2026-12-24"
+      - url: https://www.pcgamer.com/games/grand-theft-auto/gta-6-perfect-cartel-heist/
+        title: "PC Gamer: how to pull off the perfect Cartel Heist"
+        accessed: "2026-12-24"
 
   - id: boobies-red-bag
     title: Take Boobie's red bag in Bricked Up

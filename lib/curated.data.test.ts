@@ -761,7 +761,7 @@ describe("real curated data", () => {
         expect(byId.get(id)?.links, id).toContain(optional);
       }
       expect(gateOf("road-to-rehabilitation")).toBe("car-service");
-      expect(gateOf("this-was-no-boat-accident")).toBe("welcome-to-vice-city");
+      expect(gateOf("this-was-no-boat-accident")).toBe("meet-the-heders");
       expect(gateOf("spin-on-this-trophy")).toBe("here-kitty-kitty");
     });
 
