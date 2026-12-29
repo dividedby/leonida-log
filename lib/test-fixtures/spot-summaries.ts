@@ -8959,6 +8959,7 @@ export const SPOT_SUMMARY_LINES: Record<string, string[]> = {
     "Starts on a walkway next to the helipad of the building on the south side (The Click).",
     "A par of 0:45 is given (The Click).",
     "One of three courses at the same hotel, each roof needing a run to itself (The Click).",
+    "Its hotel's knife flights, numbers 13 and 14, sit under Vice City (PowerPyx).",
   ],
   "base-jump-07": [
     "Number 7, under the Vice-Dale County heading (PowerPyx).",
@@ -8966,6 +8967,7 @@ export const SPOT_SUMMARY_LINES: Record<string, string[]> = {
     "The start is on the helipad's edge of the building on the west side (The Click).",
     "A par of 0:47 is given (The Click).",
     "One of three courses at the same hotel, each roof needing a run to itself (The Click).",
+    "Its hotel's knife flights, numbers 13 and 14, sit under Vice City (PowerPyx).",
   ],
   "base-jump-08": [
     "Number 8, under the Vice-Dale County heading (PowerPyx).",
@@ -8973,12 +8975,14 @@ export const SPOT_SUMMARY_LINES: Record<string, string[]> = {
     "Starts on a high walkway of the building on the north side (The Click).",
     "A par of 0:44 is given (The Click).",
     "One of three courses at the same hotel, each roof needing a run to itself (The Click).",
+    "Its hotel's knife flights, numbers 13 and 14, sit under Vice City (PowerPyx).",
   ],
   "base-jump-09": [
     "Number 9, under the Vice-Dale County heading (PowerPyx).",
     'Counted in the "Tequesta Retreat" group (The Click).',
     "The start is where the hotel's rooftop helipad ends (The Click).",
     "A par of 0:37 is given (The Click).",
+    "Its hotel's knife flight, number 16, sits under Vice City (PowerPyx).",
   ],
   "base-jump-10": [
     "Number 10, under the Vice-Dale County heading (PowerPyx).",
@@ -9010,6 +9014,7 @@ export const SPOT_SUMMARY_LINES: Record<string, string[]> = {
     "Starts on a pillar that juts off the roof of the tower to the south (The Click).",
     "A par of 0:34 is given (The Click).",
     "One of a pair of jumps from these towers, listed in different neighbourhood groups (The Click).",
+    "Its building's knife flight, number 25, sits under Vice City (PowerPyx).",
   ],
   "base-jump-15": [
     "Number 15, under the Vice-Dale County heading (PowerPyx).",
@@ -9017,6 +9022,7 @@ export const SPOT_SUMMARY_LINES: Record<string, string[]> = {
     "Starts on a pillar that juts off the roof of the tower to the east (The Click).",
     "A par of 0:37 is given (The Click).",
     "One of a pair of jumps from these towers, listed in different neighbourhood groups (The Click).",
+    "Its building's knife flight, number 25, sits under Vice City (PowerPyx).",
   ],
   "base-jump-16": [
     "Number 16, under the Vice-Dale County heading (PowerPyx).",
@@ -9036,6 +9042,7 @@ export const SPOT_SUMMARY_LINES: Record<string, string[]> = {
     "Starts where the roof juts out over a balcony on the highest floor (The Click).",
     "A par of 0:36 is given (The Click).",
     "Its marker is said to sit where the roof juts out, not on a helipad in the middle (The Click).",
+    "Its tower's knife flight, number 8, sits under Vice City (PowerPyx).",
   ],
   "base-jump-19": [
     "Number 19, under the Vice-Dale County heading (PowerPyx).",
@@ -9043,6 +9050,7 @@ export const SPOT_SUMMARY_LINES: Record<string, string[]> = {
     "Starts where the north block juts out over a balcony on its highest floor (The Click).",
     "A par of 0:42 is given (The Click).",
     "Its marker is said to sit where the roof juts out, not on a helipad in the middle (The Click).",
+    "Its building's knife flight, number 30, sits under Vice City (PowerPyx).",
   ],
   "base-jump-20": [
     "Number 20, under the Vice-Dale County heading (PowerPyx).",
