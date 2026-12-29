@@ -25808,13 +25808,13 @@ sets:
             title: "The Click: GTA 6 under the bridges locations"
             accessed: 2026-12-23
       - id: bridge-079
-        area: vice-dale-county
+        area: vice-city
         section: "Under the Bridges"
         location: "Under the bridge: Waxman Island East, Vice-Dale County."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: best-guess
-          note: "Waxman Island East: PowerPyx (tier A), bridge 079 in PowerPyx's route order, Vice-Dale County. The Click prints the same name (under its travel heading Vice Beach, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. No guide prose names this bridge. Area: vice-dale-county; PowerPyx gives the county and no district. Gate: welcome-to-vice-city, the county's gate, as its stunt jump rows (precedent hoop-025). Line: type, name and county only. (2026-12-23)"
+          note: "Waxman Island East: PowerPyx (tier A), bridge 079 in PowerPyx's route order, Vice-Dale County. The Click prints the same name (under its travel heading Vice Beach, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. No guide prose names this bridge. Area: vice-city; precedent the POI pay-n-spray-waxman-island (Waxman Island, which has no area of its own). Gate: welcome-to-vice-city, the county's gate, as its stunt jump rows (precedent hoop-025). Line: type, name and county only. (2026-12-23)"
         sources:
           - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
             title: "PowerPyx: all under the bridges locations"
@@ -25829,7 +25829,7 @@ sets:
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: best-guess
-          note: "Starfish Island: PowerPyx (tier A), bridge 080 in PowerPyx's route order, Vice-Dale County. The Click prints the same name (under its travel heading Vice Beach, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. No guide prose names this bridge. Area: vice-city; precedent street-art-cone-293 (Starfish Island). Gate: welcome-to-vice-city, the county's gate, as its stunt jump rows (precedent hoop-025). Line: type, name and county only. (2026-12-23)"
+          note: "Starfish Island: PowerPyx (tier A), bridge 080 in PowerPyx's route order, Vice-Dale County. The Click prints the same name (under its travel heading Vice Beach, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. No guide prose names this bridge. Area: vice-city; precedent street-art-cone-293 (in-game label Starfish Island). Gate: welcome-to-vice-city, the county's gate, as its stunt jump rows (precedent hoop-025). Line: type, name and county only. (2026-12-23)"
         sources:
           - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
             title: "PowerPyx: all under the bridges locations"
@@ -26144,7 +26144,7 @@ sets:
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: best-guess
-          note: "S-17 Canal Drawbridge Central: PowerPyx (tier A), bridge 101 in PowerPyx's route order, Vice-Dale County. The Click prints the same name (under its travel heading Vice City, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: a tip to start with its cluster, that each canal drawbridge is checked separately. Area: vice-dale-county; PowerPyx gives the county and no district. Gate: welcome-to-vice-city, the county's gate, as its stunt jump rows (precedent hoop-025). Line: type, name and county only. (2026-12-23)"
+          note: "S-17 Canal Drawbridge Central: PowerPyx (tier A), bridge 101 in PowerPyx's route order, Vice-Dale County. The Click prints the same name (under its travel heading Vice City, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: a tip to start with its cluster, and that each canal drawbridge is checked separately. Area: vice-dale-county; PowerPyx gives the county and no district. Gate: welcome-to-vice-city, the county's gate, as its stunt jump rows (precedent hoop-025). Line: type, name and county only. (2026-12-23)"
         sources:
           - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
             title: "PowerPyx: all under the bridges locations"
@@ -26159,7 +26159,7 @@ sets:
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: best-guess
-          note: "S-17 Canal Drawbridge South: PowerPyx (tier A), bridge 102 in PowerPyx's route order, Vice-Dale County. The Click prints the same name (under its travel heading Vice City, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: a tip to start with its cluster, that each canal drawbridge is checked separately. Area: vice-dale-county; PowerPyx gives the county and no district. Gate: welcome-to-vice-city, the county's gate, as its stunt jump rows (precedent hoop-025). Line: type, name and county only. (2026-12-23)"
+          note: "S-17 Canal Drawbridge South: PowerPyx (tier A), bridge 102 in PowerPyx's route order, Vice-Dale County. The Click prints the same name (under its travel heading Vice City, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: a tip to start with its cluster, and that each canal drawbridge is checked separately. Area: vice-dale-county; PowerPyx gives the county and no district. Gate: welcome-to-vice-city, the county's gate, as its stunt jump rows (precedent hoop-025). Line: type, name and county only. (2026-12-23)"
         sources:
           - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
             title: "PowerPyx: all under the bridges locations"
