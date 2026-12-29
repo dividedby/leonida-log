@@ -340,16 +340,18 @@ const datasets: [string, CuratedData][] = [
 ];
 
 /**
- * What serialised view text names that the gates hide at `mission`: hidden
- * POIs' names, descriptions and ids, hidden areas and later missions. Empty
- * when clean. `allowed` is extra fixed text the view may carry.
+ * A check of what serialised view text names that the gates hide at `mission`:
+ * hidden POIs' names, descriptions and ids, hidden areas and later missions.
+ * It returns an empty list when clean. `allowed` is extra fixed text the view
+ * may carry. The hidden text is gathered once here, so build one check per
+ * mission and reuse it for every view: gathering it per view grows with the
+ * whole data set and timed out in CI.
  */
-function leaksInJson(
+function leakCheck(
   data: CuratedData,
   mission: string,
-  json: string,
   allowed: string[] = [],
-): string[] {
+): (json: string) => string[] {
   const at = orders(data).get(mission)!;
   const order = orders(data);
   const hidden = data.pois.filter((p) => !showsAt(data, p, at));
@@ -374,25 +376,23 @@ function leaksInJson(
     ...allowed,
   ].filter((t) => t !== "");
   const hiddenIds = new Set(hidden.map((p) => p.id));
-  const leaks: string[] = [];
-  for (const [kind, text] of bannedAt(data, mission)) {
-    // slugs are checked quoted below: one can sit inside another
-    if (hiddenIds.has(text)) continue;
-    if (shownText.some((s) => s.includes(text))) continue;
-    if (json.includes(text)) leaks.push(`${kind} ${text}`);
-  }
-  for (const p of hidden) {
-    if (json.includes(`"${p.id}"`)) leaks.push(`id ${p.id}`);
-  }
-  for (const a of data.areas.filter(
-    (a) => order.get(a.visible_after_mission)! > at,
-  )) {
-    if (json.includes(`"${a.slug}"`)) leaks.push(`area ${a.slug}`);
-  }
-  for (const m of data.missions.filter((m) => m.order > at)) {
-    if (json.includes(`"${m.slug}"`)) leaks.push(`mission ${m.slug}`);
-  }
-  return leaks;
+  // [text to look for, how a leak of it is reported]
+  const banned: [text: string, label: string][] = [
+    ...bannedAt(data, mission)
+      // slugs are checked quoted below: one can sit inside another
+      .filter(([, text]) => !hiddenIds.has(text))
+      .filter(([, text]) => !shownText.some((s) => s.includes(text)))
+      .map(([kind, text]): [string, string] => [text, `${kind} ${text}`]),
+    ...hidden.map((p): [string, string] => [`"${p.id}"`, `id ${p.id}`]),
+    ...data.areas
+      .filter((a) => order.get(a.visible_after_mission)! > at)
+      .map((a): [string, string] => [`"${a.slug}"`, `area ${a.slug}`]),
+    ...data.missions
+      .filter((m) => m.order > at)
+      .map((m): [string, string] => [`"${m.slug}"`, `mission ${m.slug}`]),
+  ];
+  return (json) =>
+    banned.filter(([text]) => json.includes(text)).map(([, label]) => label);
 }
 
 // The Places sections' fixed titles: a hidden collectible section of the same
@@ -414,14 +414,15 @@ function leaksIn(
   view: PlacesView,
 ): string[] {
   // The only mission a LockedRow may name is its unlock title.
-  return leaksInJson(
+  return leakCheck(
     data,
     mission,
+    SECTION_TITLES,
+  )(
     JSON.stringify({
       ...view,
       sections: view.sections.map((s) => ({ ...s, locked: null })),
     }),
-    SECTION_TITLES,
   );
 }
 
@@ -1001,10 +1002,11 @@ describe("areaPlacesView properties", { timeout: 120_000 }, () => {
     (_name, data) => {
       const every = regimes(data)[1][1];
       for (const mission of data.missions) {
+        const leaks = leakCheck(data, mission.slug, KIND_LABELS);
         for (const area of data.areas) {
           const view = areaPlacesView(data, mission.slug, area.slug, every);
           expect(
-            leaksInJson(data, mission.slug, JSON.stringify(view), KIND_LABELS),
+            leaks(JSON.stringify(view)),
             `${mission.slug} ${area.slug}`,
           ).toEqual([]);
         }
@@ -1025,8 +1027,8 @@ describe("areaPlacesView properties", { timeout: 120_000 }, () => {
         total: 0,
         rows: [] as AreaPlacesView["rows"],
       };
-      const check = (v: unknown) =>
-        leaksInJson(data, first.slug, JSON.stringify(v), KIND_LABELS);
+      const leaks = leakCheck(data, first.slug, KIND_LABELS);
+      const check = (v: unknown) => leaks(JSON.stringify(v));
       expect(check(view)).toEqual([]);
       for (const injected of [hidden.name, hidden.id, later.title]) {
         expect(
