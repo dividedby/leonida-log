@@ -7759,4 +7759,170 @@ export const SPOT_SUMMARY_LINES: Record<string, string[]> = {
     "In the Lummox County list (The Click).",
     "Listed under Lummox County (MapMaster).",
   ],
+  "bridge-001": [
+    "Mariana County, in the route list (PowerPyx).",
+    "Under the Key Lento travel heading (The Click).",
+    "The group introduction says it has a marker to itself (The Click).",
+  ],
+  "bridge-002": [
+    "Mariana County, in the route list (PowerPyx).",
+    "Under the Key Lento travel heading (The Click).",
+    "The group introduction says it has a marker to itself (The Click).",
+    "Suggested for a first attempt, as open water leaves the road overhead easy to see (The Click).",
+  ],
+  "bridge-003": [
+    "Mariana County, in the route list (PowerPyx).",
+    "Under the Key Lento travel heading (The Click).",
+    "The group introduction says it has a marker to itself (The Click).",
+    "Suggested for a first attempt, as open water leaves the road overhead easy to see (The Click).",
+  ],
+  "bridge-004": [
+    "Mariana County, in the route list (PowerPyx).",
+    "Under the Key Lento travel heading (The Click).",
+  ],
+  "bridge-005": [
+    "Mariana County, in the route list (PowerPyx).",
+    "Under the Key Lento travel heading (The Click).",
+    "The group introduction says it has a marker to itself (The Click).",
+    "Suggested for a first attempt, as open water leaves the road overhead easy to see (The Click).",
+    "Given as an example of neighbouring spans that count separately (The Click).",
+  ],
+  "bridge-006": [
+    "Mariana County, in the route list (PowerPyx).",
+    "Under the Key Lento travel heading (The Click).",
+    "Given as an example of neighbouring spans that count separately (The Click).",
+  ],
+  "bridge-007": [
+    "Mariana County, in the route list (PowerPyx).",
+    "Under the Key Lento travel heading (The Click).",
+  ],
+  "bridge-008": [
+    "Mariana County, in the route list (PowerPyx).",
+    "Under the Hamlet travel heading (The Click).",
+  ],
+  "bridge-009": [
+    "Mariana County, in the route list (PowerPyx).",
+    "Under the Gloriana Key travel heading (The Click).",
+  ],
+  "bridge-010": [
+    "Mariana County, in the route list (PowerPyx).",
+    "Under the Hamlet travel heading (The Click).",
+  ],
+  "bridge-011": [
+    "Mariana County, in the route list (PowerPyx).",
+    "Under the Hamlet travel heading (The Click).",
+    "One of several crossings in its area (The Click).",
+  ],
+  "bridge-012": [
+    "Mariana County, in the route list (PowerPyx).",
+    "Under the Hamlet travel heading (The Click).",
+    "Named among groups of passes that sit close together (The Click).",
+  ],
+  "bridge-013": [
+    "Mariana County, in the route list (PowerPyx).",
+    "Under the Hamlet travel heading (The Click).",
+    "One of several crossings in its area (The Click).",
+  ],
+  "bridge-014": [
+    "Mariana County, in the route list (PowerPyx).",
+    "Under the Hamlet travel heading (The Click).",
+  ],
+  "bridge-015": [
+    "Mariana County, in the route list (PowerPyx).",
+    "Under the Hamlet travel heading (The Click).",
+    "Named among groups of passes that sit close together (The Click).",
+  ],
+  "bridge-016": [
+    "Mariana County, in the route list (PowerPyx).",
+    "Under the Hamlet travel heading (The Click).",
+    "Named among groups of passes that sit close together (The Click).",
+  ],
+  "bridge-017": [
+    "Mariana County, in the route list (PowerPyx).",
+    "Under the Hamlet travel heading (The Click).",
+  ],
+  "bridge-018": [
+    "Mariana County, in the route list (PowerPyx).",
+    "Under the Hamlet travel heading (The Click).",
+  ],
+  "bridge-019": [
+    "Mariana County, in the route list (PowerPyx).",
+    "Under the Watson Bay travel heading (The Click).",
+  ],
+  "bridge-020": [
+    "Mariana County, in the route list (PowerPyx).",
+    "Under the Watson Bay travel heading (The Click).",
+  ],
+  "bridge-021": [
+    "Mariana County, in the route list (PowerPyx).",
+    "Under the Watson Bay travel heading (The Click).",
+    "Named among the groups that make short flying routes (The Click).",
+  ],
+  "bridge-022": [
+    "Mariana County, in the route list (PowerPyx).",
+    "Under the Watson Bay travel heading (The Click).",
+  ],
+  "bridge-023": [
+    "Mariana County, in the route list (PowerPyx).",
+    "Under the Watson Bay travel heading (The Click).",
+    "Named among the groups that make short flying routes (The Click).",
+  ],
+  "bridge-024": [
+    "Mariana County, in the route list (PowerPyx).",
+    "Under the Watson Bay travel heading (The Click).",
+    "Named among the groups that make short flying routes (The Click).",
+  ],
+  "bridge-025": [
+    "Mariana County, in the route list (PowerPyx).",
+    "Under the Watson Bay travel heading (The Click).",
+    "Named among the groups that make short flying routes (The Click).",
+  ],
+  "bridge-026": [
+    "Mariana County, in the route list (PowerPyx).",
+    "Under the Watson Bay travel heading (The Click).",
+    "A foot crossing by the station, to look for besides the short routes (The Click).",
+  ],
+  "bridge-027": [
+    "Mariana County, in the route list (PowerPyx).",
+    "Under the Hamlet travel heading (The Click).",
+    "Named among the groups that make short flying routes (The Click).",
+  ],
+  "bridge-028": [
+    "Mariana County, in the route list (PowerPyx).",
+    "Under the Hamlet travel heading (The Click).",
+  ],
+  "bridge-029": [
+    "Mariana County, in the route list (PowerPyx).",
+    "Under the Watson Bay travel heading (The Click).",
+    "Named among the groups that make short flying routes (The Click).",
+  ],
+  "bridge-030": [
+    "Mariana County, in the route list (PowerPyx).",
+    "Under the Capri travel heading (The Click).",
+    "Named among groups of passes that sit close together (The Click).",
+  ],
+  "bridge-031": [
+    "Mariana County, in the route list (PowerPyx).",
+    "Under the Capri travel heading (The Click).",
+    "Named among the groups that make short flying routes (The Click).",
+  ],
+  "bridge-032": [
+    "Mariana County, in the route list (PowerPyx).",
+    "Under the Capri travel heading (The Click).",
+    "Named with a bay rail crossing as rounding off that part of the list (The Click).",
+  ],
+  "bridge-033": [
+    "Mariana County, in the route list (PowerPyx).",
+    "Under the Capri travel heading (The Click).",
+    "Named with a bay rail crossing as rounding off that part of the list (The Click).",
+  ],
+  "bridge-034": [
+    "Mariana County, in the route list (PowerPyx).",
+    "Under the Capri travel heading (The Click).",
+    "Named with a bay rail crossing as rounding off that part of the list (The Click).",
+  ],
+  "bridge-035": [
+    "Mariana County, in the route list (PowerPyx).",
+    "Under the Capri travel heading (The Click).",
+  ],
 };

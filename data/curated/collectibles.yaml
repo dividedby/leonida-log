@@ -22279,7 +22279,7 @@ sets:
     visible_after_mission: gone-fishing
     evidence:
       basis: best-guess
-      note: 'One counter for all four types (130 stunt jumps, 202 under-the-bridges, 40 knife flights, 25 base jumps), because the 100% figure and the trophy count any mix (PowerPyx, KeenGamer). No source gates stunts to a mission, so the first free-roam mission is used. Cunning Stunts is already visible from the prologue in trophies.yaml. The VI Field Guide route row "free roam, after the credits" is route advice, not a gate. Trophy wording varies between 250 stunt jumps and 250 unique stunts. Every stunt has an in-game name, shown on Map > Exploration > Stunt Spots by type (PowerPyx). Owner rulings (2026-12-20): 1 spots, section by type (`total: 397`, `completion_target: 300` unchanged, no `counts`, no `unit`; each spot''s `section` is Stunt Jumps, Under the Bridges, Knife Flights or Base Jumps; ids `stunt-jump-NNN`, `bridge-NNN`, `knife-flight-NN`, `base-jump-NN` in PowerPyx''s order, the bridges in its route order, 001 to 202; `area` per row); 2 name and county, best-guess (each row rests on PowerPyx plus one other guide, The Click, MapMaster or gta.wiki, agreeing on the name; basis best-guess since The Click copies PowerPyx; the line is type, in-game name and district or county, with no description unless two guides agree on it); 3 about 12 PRs: jumps 4 by county (Mariana and Leonard 30, Vice-Dale 55 in two, Kelly and Lummox 45), bridges 6 (about 34 each), knife flights 1 (40), base jumps 1 (25); a PR may exceed 40. Ruling 4 (2026-12-23, popup, "Reword the name"): the ten in-game names that hold VCIA or Ocean Beach, from later main mission titles, are reworded in the line, and the rows keep their Vice-Dale gate; the four VCIA names (031 to 033 and 036; VCIA Takedown) drop VCIA and say Vice City airport, and the six Ocean Beach names, in Vice-Dale''s second half, say Vice Beach. The VI Field Guide has no stunt pages, so there is no second independent source. Listed so far: all 130 stunt jumps (130 of 397); until all 397 are listed the set keeps its hand counter.'
+      note: 'One counter for all four types (130 stunt jumps, 202 under-the-bridges, 40 knife flights, 25 base jumps), because the 100% figure and the trophy count any mix (PowerPyx, KeenGamer). No source gates stunts to a mission, so the first free-roam mission is used. Cunning Stunts is already visible from the prologue in trophies.yaml. The VI Field Guide route row "free roam, after the credits" is route advice, not a gate. Trophy wording varies between 250 stunt jumps and 250 unique stunts. Every stunt has an in-game name, shown on Map > Exploration > Stunt Spots by type (PowerPyx). Owner rulings (2026-12-20): 1 spots, section by type (`total: 397`, `completion_target: 300` unchanged, no `counts`, no `unit`; each spot''s `section` is Stunt Jumps, Under the Bridges, Knife Flights or Base Jumps; ids `stunt-jump-NNN`, `bridge-NNN`, `knife-flight-NN`, `base-jump-NN` in PowerPyx''s order, the bridges in its route order, 001 to 202; `area` per row); 2 name and county, best-guess (each row rests on PowerPyx plus one other guide, The Click, MapMaster or gta.wiki, agreeing on the name; basis best-guess since The Click copies PowerPyx; the line is type, in-game name and district or county, with no description unless two guides agree on it); 3 about 12 PRs: jumps 4 by county (Mariana and Leonard 30, Vice-Dale 55 in two, Kelly and Lummox 45), bridges 6 (about 34 each), knife flights 1 (40), base jumps 1 (25); a PR may exceed 40. Ruling 4 (2026-12-23, popup, "Reword the name"): the ten in-game names that hold VCIA or Ocean Beach, from later main mission titles, are reworded in the line, and the rows keep their Vice-Dale gate; the four VCIA names (031 to 033 and 036; VCIA Takedown) drop VCIA and say Vice City airport, and the six Ocean Beach names, in Vice-Dale''s second half, say Vice Beach. The VI Field Guide has no stunt pages, so there is no second independent source. Listed so far: all 130 stunt jumps and Mariana County''s 35 bridges (165 of 397); until all 397 are listed the set keeps its hand counter.'
     sources:
       - url: https://www.powerpyx.com/gta-6-all-stunt-jump-locations/
         title: "PowerPyx: all stunt jump locations"
@@ -24194,7 +24194,7 @@ sets:
         visible_after_mission: gone-fishing
         evidence:
           basis: best-guess
-          note: "Manifest Canyon Trail East: PowerPyx (tier A) number 106, Kelly County. The Click and MapMaster print the same name and county. The Click is a PowerPyx-chain copy and MapMaster is unranked, so best-guess (owner ruling 2, 2026-12-20). Neither The Click nor MapMaster says where this jump is beyond the county and the name. Area: kelly-county; precedent hoop-088 (Manifest Canyon). Gate: gone-fishing, the set's gate, as the Kelly County flamingo and hoop rows (hoop-088). Line: type, name and county only. (2026-12-23)"
+          note: "Manifest Canyon Trail East: PowerPyx (tier A) number 106, Kelly County. The Click and MapMaster print the same name and county. The Click is a PowerPyx-chain copy and MapMaster is unranked, so best-guess (owner ruling 2, 2026-12-20). Neither The Click nor MapMaster says where this jump is beyond the county and the name. Area: kelly-county; precedent cards-pounders-23 (Manifest Canyon). Gate: gone-fishing, the set's gate, as the Kelly County flamingo and hoop rows (hoop-088). Line: type, name and county only. (2026-12-23)"
         sources:
           - url: https://www.powerpyx.com/gta-6-all-stunt-jump-locations/
             title: "PowerPyx: all stunt jump locations"
@@ -24212,7 +24212,7 @@ sets:
         visible_after_mission: gone-fishing
         evidence:
           basis: best-guess
-          note: "Manifest Canyon Trail West: PowerPyx (tier A) number 107, Kelly County. The Click and MapMaster print the same name and county. The Click is a PowerPyx-chain copy and MapMaster is unranked, so best-guess (owner ruling 2, 2026-12-20). Neither The Click nor MapMaster says where this jump is beyond the county and the name. Area: kelly-county; precedent hoop-088 (Manifest Canyon). Gate: gone-fishing, the set's gate, as the Kelly County flamingo and hoop rows (hoop-088). Line: type, name and county only. (2026-12-23)"
+          note: "Manifest Canyon Trail West: PowerPyx (tier A) number 107, Kelly County. The Click and MapMaster print the same name and county. The Click is a PowerPyx-chain copy and MapMaster is unranked, so best-guess (owner ruling 2, 2026-12-20). Neither The Click nor MapMaster says where this jump is beyond the county and the name. Area: kelly-county; precedent cards-pounders-23 (Manifest Canyon). Gate: gone-fishing, the set's gate, as the Kelly County flamingo and hoop rows (hoop-088). Line: type, name and county only. (2026-12-23)"
         sources:
           - url: https://www.powerpyx.com/gta-6-all-stunt-jump-locations/
             title: "PowerPyx: all stunt jump locations"
@@ -24284,7 +24284,7 @@ sets:
         visible_after_mission: gone-fishing
         evidence:
           basis: best-guess
-          note: "Manifest Canyon: PowerPyx (tier A) number 111, Kelly County. The Click and MapMaster print the same name and county. The Click is a PowerPyx-chain copy and MapMaster is unranked, so best-guess (owner ruling 2, 2026-12-20). Neither The Click nor MapMaster says where this jump is beyond the county and the name. Area: kelly-county; precedent hoop-088 (Manifest Canyon). Gate: gone-fishing, the set's gate, as the Kelly County flamingo and hoop rows (hoop-088). Line: type, name and county only. (2026-12-23)"
+          note: "Manifest Canyon: PowerPyx (tier A) number 111, Kelly County. The Click and MapMaster print the same name and county. The Click is a PowerPyx-chain copy and MapMaster is unranked, so best-guess (owner ruling 2, 2026-12-20). Neither The Click nor MapMaster says where this jump is beyond the county and the name. Area: kelly-county; precedent cards-pounders-23 (Manifest Canyon). Gate: gone-fishing, the set's gate, as the Kelly County flamingo and hoop rows (hoop-088). Line: type, name and county only. (2026-12-23)"
         sources:
           - url: https://www.powerpyx.com/gta-6-all-stunt-jump-locations/
             title: "PowerPyx: all stunt jump locations"
@@ -24428,7 +24428,7 @@ sets:
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: best-guess
-          note: "West Kalaga Logging: PowerPyx (tier A) number 119, Lummox County. The Click and MapMaster print the same name and county. The Click is a PowerPyx-chain copy and MapMaster is unranked, so best-guess (owner ruling 2, 2026-12-20). Neither The Click nor MapMaster says where this jump is beyond the county and the name. Area: lummox-county; precedent flamingo-111 has West Kalaga there. Gate: welcome-to-vice-city, as the Lummox County flamingo rows (flamingo-111). Line: type, name and county only. (2026-12-23)"
+          note: "West Kalaga Logging: PowerPyx (tier A) number 119, Lummox County. The Click and MapMaster print the same name and county. The Click is a PowerPyx-chain copy and MapMaster is unranked, so best-guess (owner ruling 2, 2026-12-20). Neither The Click nor MapMaster says where this jump is beyond the county and the name. Area: lummox-county. Live rows near West Kalaga's 247 Gas split (flamingo-111 lummox-county, cards-wrath-20 mount-kalaga) and no guide places this jump, so the county. Gate: welcome-to-vice-city, as the Lummox County flamingo rows (flamingo-111). Line: type, name and county only. (2026-12-23)"
         sources:
           - url: https://www.powerpyx.com/gta-6-all-stunt-jump-locations/
             title: "PowerPyx: all stunt jump locations"
@@ -24637,6 +24637,531 @@ sets:
           - url: https://mapmaster.io/games/grand-theft-auto-6/guides/Stunt%20Jump
             title: "MapMaster: GTA 6 stunt jumps"
             accessed: 2026-12-20
+      - id: bridge-001
+        area: leonida-keys
+        section: "Under the Bridges"
+        location: "Under the bridge: Saltrock Bridge, Mariana County."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "Saltrock Bridge: PowerPyx (tier A), bridge 001 in PowerPyx's route order, Mariana County. The Click prints the same name (under its travel heading Key Lento, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: a marker of its own. Area: leonida-keys; precedent stunt-jump-003 (Saltrock Bridge). Gate: gone-fishing, the set's gate; no source read locks this bridge behind a mission. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-002
+        area: leonida-keys
+        section: "Under the Bridges"
+        location: "Under the bridge: Permit Causeway, Mariana County."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "Permit Causeway: PowerPyx (tier A), bridge 002 in PowerPyx's route order, Mariana County. The Click prints the same name (under its travel heading Key Lento, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: a marker of its own, a first-run tip for its clear view over water. Area: leonida-keys; precedent flamingo-002 (Permit Keys). Gate: gone-fishing, the set's gate; no source read locks this bridge behind a mission. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-003
+        area: mariana-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Keylime Causeway, Mariana County."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "Keylime Causeway: PowerPyx (tier A), bridge 003 in PowerPyx's route order, Mariana County. The Click prints the same name (under its travel heading Key Lento, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: a marker of its own, a first-run tip for its clear view over water. Area: mariana-county. The Click alone ties it to Key Lento or the Keys (travel heading and prose), so the county. Gate: gone-fishing, the set's gate; no source read locks this bridge behind a mission. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-004
+        area: mariana-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Old Fort Road Bridge, Mariana County."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "Old Fort Road Bridge: PowerPyx (tier A), bridge 004 in PowerPyx's route order, Mariana County. The Click prints the same name (under its travel heading Key Lento, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. No guide prose names this bridge. Area: mariana-county. The Click alone ties it to Key Lento or the Keys (travel heading and prose), so the county. Gate: gone-fishing, the set's gate; no source read locks this bridge behind a mission. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-005
+        area: mariana-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Lento Causeway, Mariana County."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "Lento Causeway: PowerPyx (tier A), bridge 005 in PowerPyx's route order, Mariana County. The Click prints the same name (under its travel heading Key Lento, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: a marker of its own, a first-run tip for its clear view over water, that it counts apart from its neighbouring span. Area: mariana-county. The Click alone ties it to Key Lento or the Keys (travel heading and prose), so the county. Gate: gone-fishing, the set's gate; no source read locks this bridge behind a mission. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-006
+        area: key-lento
+        section: "Under the Bridges"
+        location: "Under the bridge: North Key Lento, Mariana County."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "North Key Lento: PowerPyx (tier A), bridge 006 in PowerPyx's route order, Mariana County. The Click prints the same name (under its travel heading Key Lento, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: that it counts apart from its neighbouring span. Area: key-lento, by the in-game name; precedent stunt-jump-007. Gate: gone-fishing, the set's gate; no source read locks this bridge behind a mission. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-007
+        area: mariana-county
+        section: "Under the Bridges"
+        location: "Under the bridge: South Isla Maldia, Mariana County."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "South Isla Maldia: PowerPyx (tier A), bridge 007 in PowerPyx's route order, Mariana County. The Click prints the same name (under its travel heading Key Lento, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. No guide prose names this bridge. Area: mariana-county. The Click alone ties it to Key Lento or the Keys (travel heading and prose), so the county. Gate: gone-fishing, the set's gate; no source read locks this bridge behind a mission. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-008
+        area: mariana-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Isla Maldia, Mariana County."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "Isla Maldia: PowerPyx (tier A), bridge 008 in PowerPyx's route order, Mariana County. The Click prints the same name (under its travel heading Hamlet, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. No guide prose names this bridge. Area: mariana-county; PowerPyx gives the county and no district. Gate: gone-fishing, the set's gate; no source read locks this bridge behind a mission. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-009
+        area: mariana-county
+        section: "Under the Bridges"
+        location: "Under the bridge: North Isla Maldia, Mariana County."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "North Isla Maldia: PowerPyx (tier A), bridge 009 in PowerPyx's route order, Mariana County. The Click prints the same name (under its travel heading Gloriana Key, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. No guide prose names this bridge. Area: mariana-county; PowerPyx gives the county and no district. Gate: gone-fishing, the set's gate; no source read locks this bridge behind a mission. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-010
+        area: mariana-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Atlee River, Mariana County."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "Atlee River: PowerPyx (tier A), bridge 010 in PowerPyx's route order, Mariana County. The Click prints the same name (under its travel heading Hamlet, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. No guide prose names this bridge. Area: mariana-county; PowerPyx gives the county and no district. Gate: gone-fishing, the set's gate; no source read locks this bridge behind a mission. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-011
+        area: mariana-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Bluegrass South, Mariana County."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "Bluegrass South: PowerPyx (tier A), bridge 011 in PowerPyx's route order, Mariana County. The Click prints the same name (under its travel heading Hamlet, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: that Bluegrass has several crossings. Area: mariana-county. PowerPyx lists it under Mariana County, though live Bluegrass rows are in Vice-Dale County (flamingo-042); the row follows PowerPyx's county. Gate: gone-fishing, the set's gate; no source read locks this bridge behind a mission. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-012
+        area: mariana-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Fuzzard Drain Canal Railroad West, Mariana County."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "Fuzzard Drain Canal Railroad West: PowerPyx (tier A), bridge 012 in PowerPyx's route order, Mariana County. The Click prints the same name (under its travel heading Hamlet, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: that it belongs to a useful nearby group. Area: mariana-county; PowerPyx gives the county and no district. Gate: gone-fishing, the set's gate; no source read locks this bridge behind a mission. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-013
+        area: mariana-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Bluegrass North, Mariana County."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "Bluegrass North: PowerPyx (tier A), bridge 013 in PowerPyx's route order, Mariana County. The Click prints the same name (under its travel heading Hamlet, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: that Bluegrass has several crossings. Area: mariana-county. PowerPyx lists it under Mariana County, though live Bluegrass rows are in Vice-Dale County (flamingo-042); the row follows PowerPyx's county. Gate: gone-fishing, the set's gate; no source read locks this bridge behind a mission. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-014
+        area: mariana-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Seabell Avenue, Mariana County."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "Seabell Avenue: PowerPyx (tier A), bridge 014 in PowerPyx's route order, Mariana County. The Click prints the same name (under its travel heading Hamlet, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. No guide prose names this bridge. Area: mariana-county; PowerPyx gives the county and no district. Gate: gone-fishing, the set's gate; no source read locks this bridge behind a mission. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-015
+        area: mariana-county
+        section: "Under the Bridges"
+        location: "Under the bridge: North Mariana County Railroad Southeast, Mariana County."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "North Mariana County Railroad Southeast: PowerPyx (tier A), bridge 015 in PowerPyx's route order, Mariana County. The Click prints the same name (under its travel heading Hamlet, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: that it belongs to a useful nearby group. Area: mariana-county; PowerPyx gives the county and no district. Gate: gone-fishing, the set's gate; no source read locks this bridge behind a mission. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-016
+        area: mariana-county
+        section: "Under the Bridges"
+        location: "Under the bridge: North Mariana County Railroad Southwest, Mariana County."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "North Mariana County Railroad Southwest: PowerPyx (tier A), bridge 016 in PowerPyx's route order, Mariana County. The Click prints the same name (under its travel heading Hamlet, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: that it belongs to a useful nearby group. Area: mariana-county; PowerPyx gives the county and no district. Gate: gone-fishing, the set's gate; no source read locks this bridge behind a mission. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-017
+        area: mariana-county
+        section: "Under the Bridges"
+        location: "Under the bridge: North Mariana County Overpass, Mariana County."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "North Mariana County Overpass: PowerPyx (tier A), bridge 017 in PowerPyx's route order, Mariana County. The Click prints the same name (under its travel heading Hamlet, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. No guide prose names this bridge. Area: mariana-county; PowerPyx gives the county and no district. Gate: gone-fishing, the set's gate; no source read locks this bridge behind a mission. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-018
+        area: grassrivers
+        section: "Under the Bridges"
+        location: "Under the bridge: East Big Pine, Mariana County."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "East Big Pine: PowerPyx (tier A), bridge 018 in PowerPyx's route order, Mariana County. The Click prints the same name (under its travel heading Hamlet, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. No guide prose names this bridge. Area: grassrivers; precedent flamingo-021 (Big Pine). Gate: gone-fishing, the set's gate; no source read locks this bridge behind a mission. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-019
+        area: watson-bay
+        section: "Under the Bridges"
+        location: "Under the bridge: East Watson Bay, Mariana County."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "East Watson Bay: PowerPyx (tier A), bridge 019 in PowerPyx's route order, Mariana County. The Click prints the same name (under its travel heading Watson Bay, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. No guide prose names this bridge. Area: watson-bay, by the in-game name; precedent flamingo-020. Gate: gone-fishing, the set's gate; no source read locks this bridge behind a mission. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-020
+        area: watson-bay
+        section: "Under the Bridges"
+        location: "Under the bridge: Watson Bay, Mariana County."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "Watson Bay: PowerPyx (tier A), bridge 020 in PowerPyx's route order, Mariana County. The Click prints the same name (under its travel heading Watson Bay, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. No guide prose names this bridge. Area: watson-bay, by the in-game name; precedent flamingo-020. Gate: gone-fishing, the set's gate; no source read locks this bridge behind a mission. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-021
+        area: mariana-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Gavin's Creek East, Mariana County."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "Gavin's Creek East: PowerPyx (tier A), bridge 021 in PowerPyx's route order, Mariana County. The Click prints the same name (under its travel heading Watson Bay, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: that its group forms short flying routes. Area: mariana-county; PowerPyx gives the county and no district. Gate: gone-fishing, the set's gate; no source read locks this bridge behind a mission. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-022
+        area: watson-bay
+        section: "Under the Bridges"
+        location: "Under the bridge: North Watson Bay, Mariana County."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "North Watson Bay: PowerPyx (tier A), bridge 022 in PowerPyx's route order, Mariana County. The Click prints the same name (under its travel heading Watson Bay, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. No guide prose names this bridge. Area: watson-bay, by the in-game name; precedent flamingo-020. Gate: gone-fishing, the set's gate; no source read locks this bridge behind a mission. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-023
+        area: mariana-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Gavin's Creek West, Mariana County."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "Gavin's Creek West: PowerPyx (tier A), bridge 023 in PowerPyx's route order, Mariana County. The Click prints the same name (under its travel heading Watson Bay, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: that its group forms short flying routes. Area: mariana-county; PowerPyx gives the county and no district. Gate: gone-fishing, the set's gate; no source read locks this bridge behind a mission. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-024
+        area: leonida-keys
+        section: "Under the Bridges"
+        location: "Under the bridge: Bobcat Key South, Mariana County."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "Bobcat Key South: PowerPyx (tier A), bridge 024 in PowerPyx's route order, Mariana County. The Click prints the same name (under its travel heading Watson Bay, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: that its group forms short flying routes. Area: leonida-keys; precedent waink-bobcat-key-experimental-home (Bobcat Key). Gate: gone-fishing, the set's gate; no source read locks this bridge behind a mission. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-025
+        area: leonida-keys
+        section: "Under the Bridges"
+        location: "Under the bridge: Bobcat Key Central, Mariana County."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "Bobcat Key Central: PowerPyx (tier A), bridge 025 in PowerPyx's route order, Mariana County. The Click prints the same name (under its travel heading Watson Bay, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: that its group forms short flying routes. Area: leonida-keys; precedent waink-bobcat-key-experimental-home (Bobcat Key). Gate: gone-fishing, the set's gate; no source read locks this bridge behind a mission. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-026
+        area: mariana-county
+        section: "Under the Bridges"
+        location: "Under the bridge: SND Station Footbridge, Mariana County."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "SND Station Footbridge: PowerPyx (tier A), bridge 026 in PowerPyx's route order, Mariana County. The Click prints the same name (under its travel heading Watson Bay, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: that it is one more to find besides the short routes. Area: mariana-county; PowerPyx gives the county and no district. Gate: gone-fishing, the set's gate; no source read locks this bridge behind a mission. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-027
+        area: mariana-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Goliath Global Quarry, Mariana County."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "Goliath Global Quarry: PowerPyx (tier A), bridge 027 in PowerPyx's route order, Mariana County. The Click prints the same name (under its travel heading Hamlet, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: that its group forms short flying routes. Area: mariana-county; precedent stunt-jump-012 (Goliath Global Quarry). Gate: gone-fishing, the set's gate; no source read locks this bridge behind a mission. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-028
+        area: mariana-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Caprice City Canal, Mariana County."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "Caprice City Canal: PowerPyx (tier A), bridge 028 in PowerPyx's route order, Mariana County. The Click prints the same name (under its travel heading Hamlet, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. No guide prose names this bridge. Area: mariana-county; PowerPyx gives the county and no district. Gate: gone-fishing, the set's gate; no source read locks this bridge behind a mission. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-029
+        area: mariana-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Breakwater Quarry, Mariana County."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "Breakwater Quarry: PowerPyx (tier A), bridge 029 in PowerPyx's route order, Mariana County. The Click prints the same name (under its travel heading Watson Bay, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: that its group forms short flying routes. Area: mariana-county; precedent cards-jack-of-hearts-01 (Breakwater Quarry). Gate: gone-fishing, the set's gate; no source read locks this bridge behind a mission. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-030
+        area: mariana-county
+        section: "Under the Bridges"
+        location: "Under the bridge: North Mariana County Railroad West, Mariana County."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "North Mariana County Railroad West: PowerPyx (tier A), bridge 030 in PowerPyx's route order, Mariana County. The Click prints the same name (under its travel heading Capri, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: that it belongs to a useful nearby group. Area: mariana-county; PowerPyx gives the county and no district. Gate: gone-fishing, the set's gate; no source read locks this bridge behind a mission. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-031
+        area: leonida-keys
+        section: "Under the Bridges"
+        location: "Under the bridge: Bobcat Key North, Mariana County."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "Bobcat Key North: PowerPyx (tier A), bridge 031 in PowerPyx's route order, Mariana County. The Click prints the same name (under its travel heading Capri, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: that its group forms short flying routes. Area: leonida-keys; precedent waink-bobcat-key-experimental-home (Bobcat Key). Gate: gone-fishing, the set's gate; no source read locks this bridge behind a mission. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-032
+        area: mariana-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Nehrling River West, Mariana County."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "Nehrling River West: PowerPyx (tier A), bridge 032 in PowerPyx's route order, Mariana County. The Click prints the same name (under its travel heading Capri, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: that its river group rounds off the Capri list. Area: mariana-county; precedent stunt-jump-017 (Nehrling River). Gate: gone-fishing, the set's gate; no source read locks this bridge behind a mission. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-033
+        area: mariana-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Nehrling River Railroad, Mariana County."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "Nehrling River Railroad: PowerPyx (tier A), bridge 033 in PowerPyx's route order, Mariana County. The Click prints the same name (under its travel heading Capri, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: that its river group rounds off the Capri list. Area: mariana-county; precedent stunt-jump-017 (Nehrling River). Gate: gone-fishing, the set's gate; no source read locks this bridge behind a mission. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-034
+        area: mariana-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Nehrling River East, Mariana County."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "Nehrling River East: PowerPyx (tier A), bridge 034 in PowerPyx's route order, Mariana County. The Click prints the same name (under its travel heading Capri, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: that its river group rounds off the Capri list. Area: mariana-county; precedent stunt-jump-017 (Nehrling River). Gate: gone-fishing, the set's gate; no source read locks this bridge behind a mission. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-035
+        area: capri
+        section: "Under the Bridges"
+        location: "Under the bridge: Capri Island, Mariana County."
+        visible_after_mission: gone-fishing
+        evidence:
+          basis: best-guess
+          note: "Capri Island: PowerPyx (tier A), bridge 035 in PowerPyx's route order, Mariana County. The Click prints the same name (under its travel heading Capri, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. No guide prose names this bridge. Area: capri (Capri Island), by the in-game name. Capri is also a word of the optional mission Capri Cops (By Invitation Only); here it is the area's own name, open from the start. Gate: gone-fishing, the set's gate; no source read locks this bridge behind a mission. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
   - id: vehicles
     name: Vehicles discovered
     group: discovery
