@@ -22279,7 +22279,7 @@ sets:
     visible_after_mission: gone-fishing
     evidence:
       basis: best-guess
-      note: 'One counter for all four types (130 stunt jumps, 202 under-the-bridges, 40 knife flights, 25 base jumps), because the 100% figure and the trophy count any mix (PowerPyx, KeenGamer). No source gates stunts to a mission, so the first free-roam mission is used. Cunning Stunts is already visible from the prologue in trophies.yaml. The VI Field Guide route row "free roam, after the credits" is route advice, not a gate. Trophy wording varies between 250 stunt jumps and 250 unique stunts. Every stunt has an in-game name, shown on Map > Exploration > Stunt Spots by type (PowerPyx). Owner rulings (2026-12-20): 1 spots, section by type (`total: 397`, `completion_target: 300` unchanged, no `counts`, no `unit`; each spot''s `section` is Stunt Jumps, Under the Bridges, Knife Flights or Base Jumps; ids `stunt-jump-NNN`, `bridge-NNN`, `knife-flight-NN`, `base-jump-NN` in PowerPyx''s order, the bridges in its route order, 001 to 202; `area` per row); 2 name and county, best-guess (each row rests on PowerPyx plus one other guide, The Click, MapMaster or gta.wiki, agreeing on the name; basis best-guess since The Click copies PowerPyx; the line is type, in-game name and district or county, with no description unless two guides agree on it); 3 about 12 PRs: jumps 4 by county (Mariana and Leonard 30, Vice-Dale 55 in two, Kelly and Lummox 45), bridges 6 (about 34 each), knife flights 1 (40), base jumps 1 (25); a PR may exceed 40. Ruling 4 (2026-12-23, popup, "Reword the name"): the ten in-game names that hold VCIA or Ocean Beach, from later main mission titles, are reworded in the line, and the rows keep their Vice-Dale gate; the four VCIA names (031 to 033 and 036; VCIA Takedown) drop VCIA and say Vice City airport, and the six Ocean Beach names, in Vice-Dale''s second half, say Vice Beach. The VI Field Guide has no stunt pages, so there is no second independent source. Listed so far: all 130 stunt jumps, Mariana County''s 35 bridges and Vice-Dale County''s 67 (232 of 397); until all 397 are listed the set keeps its hand counter.'
+      note: 'One counter for all four types (130 stunt jumps, 202 under-the-bridges, 40 knife flights, 25 base jumps), because the 100% figure and the trophy count any mix (PowerPyx, KeenGamer). No source gates stunts to a mission, so the first free-roam mission is used. Cunning Stunts is already visible from the prologue in trophies.yaml. The VI Field Guide route row "free roam, after the credits" is route advice, not a gate. Trophy wording varies between 250 stunt jumps and 250 unique stunts. Every stunt has an in-game name, shown on Map > Exploration > Stunt Spots by type (PowerPyx). Owner rulings (2026-12-20): 1 spots, section by type (`total: 397`, `completion_target: 300` unchanged, no `counts`, no `unit`; each spot''s `section` is Stunt Jumps, Under the Bridges, Knife Flights or Base Jumps; ids `stunt-jump-NNN`, `bridge-NNN`, `knife-flight-NN`, `base-jump-NN` in PowerPyx''s order, the bridges in its route order, 001 to 202; `area` per row); 2 name and county, best-guess (each row rests on PowerPyx plus one other guide, The Click, MapMaster or gta.wiki, agreeing on the name; basis best-guess since The Click copies PowerPyx; the line is type, in-game name and district or county, with no description unless two guides agree on it); 3 about 12 PRs: jumps 4 by county (Mariana and Leonard 30, Vice-Dale 55 in two, Kelly and Lummox 45), bridges 6 (about 34 each), knife flights 1 (40), base jumps 1 (25); a PR may exceed 40. Ruling 4 (2026-12-23, popup, "Reword the name"): the ten in-game names that hold VCIA or Ocean Beach, from later main mission titles, are reworded in the line, and the rows keep their Vice-Dale gate; the four VCIA names (031 to 033 and 036; VCIA Takedown) drop VCIA and say Vice City airport, and the six Ocean Beach names, in Vice-Dale''s second half, say Vice Beach. The VI Field Guide has no stunt pages, so there is no second independent source. Listed so far: all 130 stunt jumps, Mariana County''s 35 bridges, Vice-Dale County''s 67 and Leonard County''s 32 (264 of 397); until all 397 are listed the set keeps its hand counter.'
     sources:
       - url: https://www.powerpyx.com/gta-6-all-stunt-jump-locations/
         title: "PowerPyx: all stunt jump locations"
@@ -26160,6 +26160,486 @@ sets:
         evidence:
           basis: best-guess
           note: "S-17 Canal Drawbridge South: PowerPyx (tier A), bridge 102 in PowerPyx's route order, Vice-Dale County. The Click prints the same name (under its travel heading Vice City, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: a tip to start with its cluster, and that each canal drawbridge is checked separately. Area: vice-dale-county; PowerPyx gives the county and no district. Gate: welcome-to-vice-city, the county's gate, as its stunt jump rows (precedent hoop-025). Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-103
+        area: leonard-county
+        section: "Under the Bridges"
+        location: "Under the bridge: S-17 Canal Drawbridge North, Leonard County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "S-17 Canal Drawbridge North: PowerPyx (tier A), bridge 103 in PowerPyx's route order, Leonard County. The Click prints the same name (under its travel heading Vice City, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: a tip to start with its cluster and that each canal drawbridge is checked separately. Area: leonard-county; PowerPyx gives the county and no district. Gate: welcome-to-vice-city, the county's gate, as its stunt jump rows. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-104
+        area: belville
+        section: "Under the Bridges"
+        location: "Under the bridge: Belville Canal East, Leonard County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Belville Canal East: PowerPyx (tier A), bridge 104 in PowerPyx's route order, Leonard County. The Click prints the same name (under its travel heading Vice City, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. No guide prose names this bridge. Area: belville, by the in-game name; precedent cards-flamingos-05 (Belville). Gate: welcome-to-vice-city, the county's gate, as its stunt jump rows. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-105
+        area: leonard-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Caledonia Boulevard, Leonard County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Caledonia Boulevard: PowerPyx (tier A), bridge 105 in PowerPyx's route order, Leonard County. The Click prints the same name (under its travel heading Vice City, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. No guide prose names this bridge. Area: leonard-county. Live Caledonia Blvd rows split between belville (cards-futbol-12, cards-jack-of-hearts-06) and la-perle (cards-delights-13, a card on the street, which that row spells Caldonia Blvd), so the county. Gate: welcome-to-vice-city, the county's gate, as its stunt jump rows. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-106
+        area: belville
+        section: "Under the Bridges"
+        location: "Under the bridge: Belville Town Overpass, Leonard County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Belville Town Overpass: PowerPyx (tier A), bridge 106 in PowerPyx's route order, Leonard County. The Click prints the same name (under its travel heading Waning Sands, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: a tip to check its district's overpasses after the channel run. Area: belville, by the in-game name; precedent cards-flamingos-05 (Belville). Gate: welcome-to-vice-city, the county's gate, as its stunt jump rows. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-107
+        area: belville
+        section: "Under the Bridges"
+        location: "Under the bridge: Belville East Overpass, Leonard County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Belville East Overpass: PowerPyx (tier A), bridge 107 in PowerPyx's route order, Leonard County. The Click prints the same name (under its travel heading Waning Sands, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: a tip to check its district's overpasses after the channel run. Area: belville, by the in-game name; precedent cards-flamingos-05 (Belville). Gate: welcome-to-vice-city, the county's gate, as its stunt jump rows. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-108
+        area: belville
+        section: "Under the Bridges"
+        location: "Under the bridge: Belville East Railroad, Leonard County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Belville East Railroad: PowerPyx (tier A), bridge 108 in PowerPyx's route order, Leonard County. The Click prints the same name (under its travel heading Waning Sands, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. No guide prose names this bridge. Area: belville, by the in-game name; precedent cards-flamingos-05 (Belville). Gate: welcome-to-vice-city, the county's gate, as its stunt jump rows. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-109
+        area: belville
+        section: "Under the Bridges"
+        location: "Under the bridge: Belville North Railroad, Leonard County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Belville North Railroad: PowerPyx (tier A), bridge 109 in PowerPyx's route order, Leonard County. The Click prints the same name (under its travel heading Waning Sands, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. No guide prose names this bridge. Area: belville, by the in-game name; precedent cards-flamingos-05 (Belville). Gate: welcome-to-vice-city, the county's gate, as its stunt jump rows. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-110
+        area: leonard-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Tybee Channel Mouth East, Leonard County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Tybee Channel Mouth East: PowerPyx (tier A), bridge 110 in PowerPyx's route order, Leonard County. The Click prints the same name (under its travel heading Waning Sands, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: that its channel's road and rail bridges chain together and a tip to visit it next for several passes before landing. Area: leonard-county; PowerPyx gives the county and no district. Gate: welcome-to-vice-city, the county's gate, as its stunt jump rows. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-111
+        area: leonard-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Tybee Channel South, Leonard County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Tybee Channel South: PowerPyx (tier A), bridge 111 in PowerPyx's route order, Leonard County. The Click prints the same name (under its travel heading Waning Sands, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: that its channel's road and rail bridges chain together and a tip to visit it next for several passes before landing. Area: leonard-county; PowerPyx gives the county and no district. Gate: welcome-to-vice-city, the county's gate, as its stunt jump rows. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-112
+        area: leonard-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Evergreen Mall Bridge, Leonard County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Evergreen Mall Bridge: PowerPyx (tier A), bridge 112 in PowerPyx's route order, Leonard County. The Click prints the same name (under its travel heading Waning Sands, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. No guide prose names this bridge. Area: leonard-county; precedent the POI this-that-waning-sands (its note puts it in Evergreen Mall, Waning Sands). Gate: welcome-to-vice-city, the county's gate, as its stunt jump rows. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-113
+        area: leonard-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Tybee Channel Railroad South, Leonard County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Tybee Channel Railroad South: PowerPyx (tier A), bridge 113 in PowerPyx's route order, Leonard County. The Click prints the same name (under its travel heading Waning Sands, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: that its channel's road and rail bridges chain together and a tip to visit it next for several passes before landing. Area: leonard-county; PowerPyx gives the county and no district. Gate: welcome-to-vice-city, the county's gate, as its stunt jump rows. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-114
+        area: leonard-county
+        section: "Under the Bridges"
+        location: "Under the bridge: West Mall Drive, Leonard County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "West Mall Drive: PowerPyx (tier A), bridge 114 in PowerPyx's route order, Leonard County. The Click prints the same name (under its travel heading Waning Sands, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. No guide prose names this bridge. Area: leonard-county; PowerPyx gives the county and no district. Gate: welcome-to-vice-city, the county's gate, as its stunt jump rows. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-115
+        area: leonard-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Tybee Channel Central, Leonard County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Tybee Channel Central: PowerPyx (tier A), bridge 115 in PowerPyx's route order, Leonard County. The Click prints the same name (under its travel heading Waning Sands, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: that its channel's road and rail bridges chain together and a tip to visit it next for several passes before landing. Area: leonard-county; PowerPyx gives the county and no district. Gate: welcome-to-vice-city, the county's gate, as its stunt jump rows. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-116
+        area: leonard-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Waning Sands Central, Leonard County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Waning Sands Central: PowerPyx (tier A), bridge 116 in PowerPyx's route order, Leonard County. The Click prints the same name (under its travel heading Waning Sands, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. No guide prose names this bridge. Area: leonard-county; precedent cards-narcos-04 (Waning Sands). Gate: welcome-to-vice-city, the county's gate, as its stunt jump rows. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-117
+        area: leonard-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Leith River South, Leonard County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Leith River South: PowerPyx (tier A), bridge 117 in PowerPyx's route order, Leonard County. The Click prints the same name (under its travel heading Waning Sands, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: a tip to check its river after the channel run. Area: leonard-county; PowerPyx gives the county and no district. Gate: welcome-to-vice-city, the county's gate, as its stunt jump rows. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-118
+        area: leonard-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Leith River Central, Leonard County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Leith River Central: PowerPyx (tier A), bridge 118 in PowerPyx's route order, Leonard County. The Click prints the same name (under its travel heading Waning Sands, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: a tip to check its river after the channel run. Area: leonard-county; PowerPyx gives the county and no district. Gate: welcome-to-vice-city, the county's gate, as its stunt jump rows. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-119
+        area: leonard-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Leith River North, Leonard County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Leith River North: PowerPyx (tier A), bridge 119 in PowerPyx's route order, Leonard County. The Click prints the same name (under its travel heading Waning Sands, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: a tip to check its river after the channel run. Area: leonard-county; PowerPyx gives the county and no district. Gate: welcome-to-vice-city, the county's gate, as its stunt jump rows. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-120
+        area: leonard-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Waning Sands Overpass, Leonard County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Waning Sands Overpass: PowerPyx (tier A), bridge 120 in PowerPyx's route order, Leonard County. The Click prints the same name (under its travel heading Waning Sands, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. No guide prose names this bridge. Area: leonard-county; precedent cards-narcos-04 (Waning Sands). Gate: welcome-to-vice-city, the county's gate, as its stunt jump rows. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-121
+        area: leonard-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Waning Sands Railroad, Leonard County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Waning Sands Railroad: PowerPyx (tier A), bridge 121 in PowerPyx's route order, Leonard County. The Click prints the same name (under its travel heading Waning Sands, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. No guide prose names this bridge. Area: leonard-county; precedent cards-narcos-04 (Waning Sands). Gate: welcome-to-vice-city, the county's gate, as its stunt jump rows. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-122
+        area: leonard-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Richard Barebone Overpass West, Leonard County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Richard Barebone Overpass West: PowerPyx (tier A), bridge 122 in PowerPyx's route order, Leonard County. The Click prints the same name (under its travel heading Waning Sands, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. No guide prose names this bridge. Area: leonard-county; precedent stunt-jump-082 (Richard Barebone Overpass). Gate: welcome-to-vice-city, the county's gate, as its stunt jump rows. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-123
+        area: leonard-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Richard Barebone Overpass East, Leonard County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Richard Barebone Overpass East: PowerPyx (tier A), bridge 123 in PowerPyx's route order, Leonard County. The Click prints the same name (under its travel heading Waning Sands, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. No guide prose names this bridge. Area: leonard-county; precedent stunt-jump-082 (Richard Barebone Overpass). Gate: welcome-to-vice-city, the county's gate, as its stunt jump rows. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-124
+        area: leonard-county
+        section: "Under the Bridges"
+        location: "Under the bridge: North Leonard County Overpass, Leonard County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "North Leonard County Overpass: PowerPyx (tier A), bridge 124 in PowerPyx's route order, Leonard County. The Click prints the same name (under its travel heading Waning Sands, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. No guide prose names this bridge. Area: leonard-county; precedent cards-jack-of-hearts-25 (North Leonard County). Gate: welcome-to-vice-city, the county's gate, as its stunt jump rows. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-125
+        area: leonard-county
+        section: "Under the Bridges"
+        location: "Under the bridge: North Leonard County Railway, Leonard County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "North Leonard County Railway: PowerPyx (tier A), bridge 125 in PowerPyx's route order, Leonard County. The Click prints the same name (under its travel heading Ambrosia, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. No guide prose names this bridge. Area: leonard-county; precedent cards-jack-of-hearts-25 (North Leonard County). Gate: welcome-to-vice-city, the county's gate, as its stunt jump rows. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-126
+        area: leonard-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Tybee Channel North, Leonard County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Tybee Channel North: PowerPyx (tier A), bridge 126 in PowerPyx's route order, Leonard County. The Click prints the same name (under its travel heading Waning Sands, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: that its channel's road and rail bridges chain together and a tip to visit it next for several passes before landing. Area: leonard-county; PowerPyx gives the county and no district. Gate: welcome-to-vice-city, the county's gate, as its stunt jump rows. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-127
+        area: leonard-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Tybee Channel Railroad North, Leonard County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Tybee Channel Railroad North: PowerPyx (tier A), bridge 127 in PowerPyx's route order, Leonard County. The Click prints the same name (under its travel heading Waning Sands, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. Left out, The Click only: that its channel's road and rail bridges chain together and a tip to visit it next for several passes before landing. Area: leonard-county; PowerPyx gives the county and no district. Gate: welcome-to-vice-city, the county's gate, as its stunt jump rows. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-128
+        area: belville
+        section: "Under the Bridges"
+        location: "Under the bridge: Belville Canal North, Leonard County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Belville Canal North: PowerPyx (tier A), bridge 128 in PowerPyx's route order, Leonard County. The Click prints the same name (under its travel heading Ambrosia, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. No guide prose names this bridge. Area: belville, by the in-game name; precedent cards-flamingos-05 (Belville). Gate: welcome-to-vice-city, the county's gate, as its stunt jump rows. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-129
+        area: belville
+        section: "Under the Bridges"
+        location: "Under the bridge: Belville Canal Railroad, Leonard County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Belville Canal Railroad: PowerPyx (tier A), bridge 129 in PowerPyx's route order, Leonard County. The Click prints the same name (under its travel heading Ambrosia, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. No guide prose names this bridge. Area: belville, by the in-game name; precedent cards-flamingos-05 (Belville). Gate: welcome-to-vice-city, the county's gate, as its stunt jump rows. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-130
+        area: belville
+        section: "Under the Bridges"
+        location: "Under the bridge: Belville Canal South, Leonard County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Belville Canal South: PowerPyx (tier A), bridge 130 in PowerPyx's route order, Leonard County. The Click prints the same name (under its travel heading Ambrosia, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. No guide prose names this bridge. Area: belville, by the in-game name; precedent cards-flamingos-05 (Belville). Gate: welcome-to-vice-city, the county's gate, as its stunt jump rows. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-131
+        area: leonard-county
+        section: "Under the Bridges"
+        location: "Under the bridge: County Route 62, Leonard County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "County Route 62: PowerPyx (tier A), bridge 131 in PowerPyx's route order, Leonard County. The Click prints the same name (under its travel heading Ambrosia, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. No guide prose names this bridge. Area: leonard-county. The live stunt jump on County Route 62 is in Kelly County (stunt-jump-101); PowerPyx lists the bridge under Leonard County, and the row follows PowerPyx's county. Gate: welcome-to-vice-city, the county's gate, as its stunt jump rows. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-132
+        area: leonard-county
+        section: "Under the Bridges"
+        location: "Under the bridge: Ambrosia East Railroad South, Leonard County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "Ambrosia East Railroad South: PowerPyx (tier A), bridge 132 in PowerPyx's route order, Leonard County. The Click prints the same name (under its travel heading Ambrosia, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. No guide prose names this bridge. Area: leonard-county. Our Ambrosia area is a region of Kelly County; PowerPyx lists the bridge under Leonard County, and the row follows PowerPyx's county. Gate: welcome-to-vice-city, the county's gate, as its stunt jump rows. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-133
+        area: leonard-county
+        section: "Under the Bridges"
+        location: "Under the bridge: South Leonard County Railroad North, Leonard County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "South Leonard County Railroad North: PowerPyx (tier A), bridge 133 in PowerPyx's route order, Leonard County. The Click prints the same name (under its travel heading Ambrosia, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. No guide prose names this bridge. Area: leonard-county; precedent cards-delights-05 (South Leonard County). Gate: welcome-to-vice-city, the county's gate, as its stunt jump rows. Line: type, name and county only. (2026-12-23)"
+        sources:
+          - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+            title: "PowerPyx: all under the bridges locations"
+            accessed: 2026-12-20
+          - url: https://www.theclick.gg/gta-6-under-the-bridges-locations/
+            title: "The Click: GTA 6 under the bridges locations"
+            accessed: 2026-12-23
+      - id: bridge-134
+        area: leonard-county
+        section: "Under the Bridges"
+        location: "Under the bridge: South Leonard County Railroad South, Leonard County."
+        visible_after_mission: welcome-to-vice-city
+        evidence:
+          basis: best-guess
+          note: "South Leonard County Railroad South: PowerPyx (tier A), bridge 134 in PowerPyx's route order, Leonard County. The Click prints the same name (under its travel heading Ambrosia, which is not a county). The Click is a PowerPyx-chain copy, so best-guess (owner ruling 2, 2026-12-20). The county rests on PowerPyx; The Click gives the same five county totals. No guide prose names this bridge. Area: leonard-county; precedent cards-delights-05 (South Leonard County). Gate: welcome-to-vice-city, the county's gate, as its stunt jump rows. Line: type, name and county only. (2026-12-23)"
         sources:
           - url: https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
             title: "PowerPyx: all under the bridges locations"

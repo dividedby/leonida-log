@@ -8223,4 +8223,151 @@ export const SPOT_SUMMARY_LINES: Record<string, string[]> = {
     "Its cluster is suggested as a place to start (The Click).",
     "One of several lifting spans on its canal, each to be ticked off on its own (The Click).",
   ],
+  "bridge-103": [
+    "Leonard County, in the route list (PowerPyx).",
+    "Under the Vice City travel heading (The Click).",
+    "Its cluster is suggested as a place to start (The Click).",
+    "One of several lifting spans on its canal, each to be ticked off on its own (The Click).",
+  ],
+  "bridge-104": [
+    "Leonard County, in the route list (PowerPyx).",
+    "Under the Vice City travel heading (The Click).",
+  ],
+  "bridge-105": [
+    "Leonard County, in the route list (PowerPyx).",
+    "Under the Vice City travel heading (The Click).",
+  ],
+  "bridge-106": [
+    "Leonard County, in the route list (PowerPyx).",
+    "Under the Waning Sands travel heading (The Click).",
+    "The overpasses of its district are named as something to check once the channel run has been flown (The Click).",
+  ],
+  "bridge-107": [
+    "Leonard County, in the route list (PowerPyx).",
+    "Under the Waning Sands travel heading (The Click).",
+    "The overpasses of its district are named as something to check once the channel run has been flown (The Click).",
+  ],
+  "bridge-108": [
+    "Leonard County, in the route list (PowerPyx).",
+    "Under the Waning Sands travel heading (The Click).",
+  ],
+  "bridge-109": [
+    "Leonard County, in the route list (PowerPyx).",
+    "Under the Waning Sands travel heading (The Click).",
+  ],
+  "bridge-110": [
+    "Leonard County, in the route list (PowerPyx).",
+    "Under the Waning Sands travel heading (The Click).",
+    "The group introduction says its channel has road and rail spans that can be flown one after another (The Click).",
+    "Recommended as a follow-up stop, since structures close together allow a number of fly-throughs before touching down (The Click).",
+  ],
+  "bridge-111": [
+    "Leonard County, in the route list (PowerPyx).",
+    "Under the Waning Sands travel heading (The Click).",
+    "The group introduction says its channel has road and rail spans that can be flown one after another (The Click).",
+    "Recommended as a follow-up stop, since structures close together allow a number of fly-throughs before touching down (The Click).",
+  ],
+  "bridge-112": [
+    "Leonard County, in the route list (PowerPyx).",
+    "Under the Waning Sands travel heading (The Click).",
+  ],
+  "bridge-113": [
+    "Leonard County, in the route list (PowerPyx).",
+    "Under the Waning Sands travel heading (The Click).",
+    "The group introduction says its channel has road and rail spans that can be flown one after another (The Click).",
+    "Recommended as a follow-up stop, since structures close together allow a number of fly-throughs before touching down (The Click).",
+  ],
+  "bridge-114": [
+    "Leonard County, in the route list (PowerPyx).",
+    "Under the Waning Sands travel heading (The Click).",
+  ],
+  "bridge-115": [
+    "Leonard County, in the route list (PowerPyx).",
+    "Under the Waning Sands travel heading (The Click).",
+    "The group introduction says its channel has road and rail spans that can be flown one after another (The Click).",
+    "Recommended as a follow-up stop, since structures close together allow a number of fly-throughs before touching down (The Click).",
+  ],
+  "bridge-116": [
+    "Leonard County, in the route list (PowerPyx).",
+    "Under the Waning Sands travel heading (The Click).",
+  ],
+  "bridge-117": [
+    "Leonard County, in the route list (PowerPyx).",
+    "Under the Waning Sands travel heading (The Click).",
+    "Its river is named as something to check once the channel run has been flown (The Click).",
+  ],
+  "bridge-118": [
+    "Leonard County, in the route list (PowerPyx).",
+    "Under the Waning Sands travel heading (The Click).",
+    "Its river is named as something to check once the channel run has been flown (The Click).",
+  ],
+  "bridge-119": [
+    "Leonard County, in the route list (PowerPyx).",
+    "Under the Waning Sands travel heading (The Click).",
+    "Its river is named as something to check once the channel run has been flown (The Click).",
+  ],
+  "bridge-120": [
+    "Leonard County, in the route list (PowerPyx).",
+    "Under the Waning Sands travel heading (The Click).",
+  ],
+  "bridge-121": [
+    "Leonard County, in the route list (PowerPyx).",
+    "Under the Waning Sands travel heading (The Click).",
+  ],
+  "bridge-122": [
+    "Leonard County, in the route list (PowerPyx).",
+    "Under the Waning Sands travel heading (The Click).",
+  ],
+  "bridge-123": [
+    "Leonard County, in the route list (PowerPyx).",
+    "Under the Waning Sands travel heading (The Click).",
+  ],
+  "bridge-124": [
+    "Leonard County, in the route list (PowerPyx).",
+    "Under the Waning Sands travel heading (The Click).",
+  ],
+  "bridge-125": [
+    "Leonard County, in the route list (PowerPyx).",
+    "Under the Ambrosia travel heading (The Click).",
+  ],
+  "bridge-126": [
+    "Leonard County, in the route list (PowerPyx).",
+    "Under the Waning Sands travel heading (The Click).",
+    "The group introduction says its channel has road and rail spans that can be flown one after another (The Click).",
+    "Recommended as a follow-up stop, since structures close together allow a number of fly-throughs before touching down (The Click).",
+  ],
+  "bridge-127": [
+    "Leonard County, in the route list (PowerPyx).",
+    "Under the Waning Sands travel heading (The Click).",
+    "The group introduction says its channel has road and rail spans that can be flown one after another (The Click).",
+    "Recommended as a follow-up stop, since structures close together allow a number of fly-throughs before touching down (The Click).",
+  ],
+  "bridge-128": [
+    "Leonard County, in the route list (PowerPyx).",
+    "Under the Ambrosia travel heading (The Click).",
+  ],
+  "bridge-129": [
+    "Leonard County, in the route list (PowerPyx).",
+    "Under the Ambrosia travel heading (The Click).",
+  ],
+  "bridge-130": [
+    "Leonard County, in the route list (PowerPyx).",
+    "Under the Ambrosia travel heading (The Click).",
+  ],
+  "bridge-131": [
+    "Leonard County, in the route list (PowerPyx).",
+    "Under the Ambrosia travel heading (The Click).",
+  ],
+  "bridge-132": [
+    "Leonard County, in the route list (PowerPyx).",
+    "Under the Ambrosia travel heading (The Click).",
+  ],
+  "bridge-133": [
+    "Leonard County, in the route list (PowerPyx).",
+    "Under the Ambrosia travel heading (The Click).",
+  ],
+  "bridge-134": [
+    "Leonard County, in the route list (PowerPyx).",
+    "Under the Ambrosia travel heading (The Click).",
+  ],
 };

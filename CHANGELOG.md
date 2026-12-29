@@ -69,6 +69,10 @@ All notable changes to this project are documented in this file. The format is b
   - Areas: Downtown Vice City (072, 073), Vice City (071, 074, 079, 080), Vice Beach (084 to 093), La Perle (100), otherwise Vice-Dale County. Lines: type, name and county only. Flamingo Parkway South and North (094, 095) follow PowerPyx's Vice-Dale County, though the earlier card rows on Flamingo Pkwy are in Leonard County. Delamore Bridge (097) and Catalan Boulevard (099) take the county, since earlier rows about those roads sit in different areas.
   - Sources: PowerPyx and The Click on every row; `lib/test-fixtures/spot-summaries.ts` gains their research notes. The source-text check flags 0 of 33 against each bridge's county, travel heading and the guide sentences that name it or its group, with in-game names and their short forms taken out of the source. It leaves out guide sentences that describe a region's bridges and name none.
   - Evidence notes only: bridge 051 says which remark of The Click's doesn't apply to it, 058 and 059 separate two remarks, and 065 cites a second row by the Pelican River. No area or line changes.
+- Stunts lists Leonard County's 32 under-the-bridges stunts (`bridge-103` to `bridge-134`; eighth of about 12 PRs), in PowerPyx's route order: 264 of 397 listed, all best-guess and gated at Welcome to Vice City.
+  - Second source: The Click, a PowerPyx-chain copy, which prints the same 32 names and the same five county totals, so best-guess.
+  - Areas: Belville (104, 106 to 109, 128 to 130), otherwise Leonard County. Lines: type, name and county only. Caledonia Boulevard (105) takes the county, since earlier rows about that road sit in Belville and La Perle. County Route 62 (131) and Ambrosia East Railroad South (132) follow PowerPyx's Leonard County, though the earlier stunt jump on County Route 62 is in Kelly County, as is our Ambrosia area.
+  - Sources: PowerPyx and The Click on every row; `lib/test-fixtures/spot-summaries.ts` gains their research notes. The source-text check flags 0 of 32 against each bridge's county, travel heading and the guide sentences that name it or its group, with in-game names and their short forms taken out of the source. It leaves out guide sentences that describe a region's bridges and name none.
 
 ### Fixed
 
@@ -81,6 +85,7 @@ All notable changes to this project are documented in this file. The format is b
   - Romance: the stakes lines and `relationship-before-sunset` say the couple can already split in the first talk at a low level, and can be refused at level 1 or 2.
   - Background only: evidence, comments and sources for the story recap counts, the Sunset free roam and manual save facts, the Key Lento shops, the not-seen-together window, Missing Person and the garage trophy. docs/design.md follows.
 - Three location lines named Crosstown, part of the later main mission title Crosstown Traffic, before that mission: flamingo spots 065 and 066 and the fifth mural in `1010-murals` (shown from Dealer's Choice). Owner ruling 5 (2026-12-04) keeps the district out of lines gated earlier, as the Crosstown card rows already do. The flamingo lines drop the district; the mural's stop is named by its subway line instead. The text tests catch only a whole mission title, so they missed it.
+- The Places leak test no longer times out on a slow CI runner: it gathers the hidden text once per mission instead of once per area. It checks the same text.
 
 ## [0.7.0] - 2026-12-18
 
