@@ -8077,4 +8077,150 @@ export const SPOT_SUMMARY_LINES: Record<string, string[]> = {
     "Vice-Dale County, in the route list (PowerPyx).",
     "Under the Hamlet travel heading (The Click).",
   ],
+  "bridge-070": [
+    "Vice-Dale County, in the route list (PowerPyx).",
+    "Under the Gloriana Key travel heading (The Click).",
+    "Its island's crossings are the first its group introduction says to seek out (The Click).",
+  ],
+  "bridge-071": [
+    "Vice-Dale County, in the route list (PowerPyx).",
+    "Under the Gloriana Key travel heading (The Click).",
+    "To be sought after the two island groups, heading for the city shoreline (The Click).",
+  ],
+  "bridge-072": [
+    "Vice-Dale County, in the route list (PowerPyx).",
+    "Under the Gloriana Key travel heading (The Click).",
+  ],
+  "bridge-073": [
+    "Vice-Dale County, in the route list (PowerPyx).",
+    "Under the Vice City travel heading (The Click).",
+  ],
+  "bridge-074": [
+    "Vice-Dale County, in the route list (PowerPyx).",
+    "Under the Gloriana Key travel heading (The Click).",
+    "To be sought after the two island groups, heading for the city shoreline (The Click).",
+  ],
+  "bridge-075": [
+    "Vice-Dale County, in the route list (PowerPyx).",
+    "Under the Gloriana Key travel heading (The Click).",
+    "Its island's crossings are the first its group introduction says to seek out (The Click).",
+  ],
+  "bridge-076": [
+    "Vice-Dale County, in the route list (PowerPyx).",
+    "Under the Gloriana Key travel heading (The Click).",
+    "Its island's crossings are the first its group introduction says to seek out (The Click).",
+  ],
+  "bridge-077": [
+    "Vice-Dale County, in the route list (PowerPyx).",
+    "Under the Gloriana Key travel heading (The Click).",
+    "Its island's crossings are the first its group introduction says to seek out (The Click).",
+  ],
+  "bridge-078": [
+    "Vice-Dale County, in the route list (PowerPyx).",
+    "Under the Gloriana Key travel heading (The Click).",
+    "Its island's crossings are the first its group introduction says to seek out (The Click).",
+  ],
+  "bridge-079": [
+    "Vice-Dale County, in the route list (PowerPyx).",
+    "Under the Vice Beach travel heading (The Click).",
+  ],
+  "bridge-080": [
+    "Vice-Dale County, in the route list (PowerPyx).",
+    "Under the Vice Beach travel heading (The Click).",
+  ],
+  "bridge-081": [
+    "Vice-Dale County, in the route list (PowerPyx).",
+    "Under the Vice City travel heading (The Click).",
+  ],
+  "bridge-082": [
+    "Vice-Dale County, in the route list (PowerPyx).",
+    "Under the Vice City travel heading (The Click).",
+  ],
+  "bridge-083": [
+    "Vice-Dale County, in the route list (PowerPyx).",
+    "Under the Vice Beach travel heading (The Click).",
+  ],
+  "bridge-084": [
+    "Vice-Dale County, in the route list (PowerPyx).",
+    "Under the Vice Beach travel heading (The Click).",
+  ],
+  "bridge-085": [
+    "Vice-Dale County, in the route list (PowerPyx).",
+    "Under the Vice Beach travel heading (The Click).",
+    "The group introduction says it has an entry to itself (The Click).",
+  ],
+  "bridge-086": [
+    "Vice-Dale County, in the route list (PowerPyx).",
+    "Under the Vice Beach travel heading (The Click).",
+  ],
+  "bridge-087": [
+    "Vice-Dale County, in the route list (PowerPyx).",
+    "Under the Vice Beach travel heading (The Click).",
+    "The group introduction says it has an entry to itself (The Click).",
+  ],
+  "bridge-088": [
+    "Vice-Dale County, in the route list (PowerPyx).",
+    "Under the Vice Beach travel heading (The Click).",
+  ],
+  "bridge-089": [
+    "Vice-Dale County, in the route list (PowerPyx).",
+    "Under the Vice Beach travel heading (The Click).",
+    "The group introduction says it has an entry to itself (The Click).",
+  ],
+  "bridge-090": [
+    "Vice-Dale County, in the route list (PowerPyx).",
+    "Under the Vice Beach travel heading (The Click).",
+  ],
+  "bridge-091": [
+    "Vice-Dale County, in the route list (PowerPyx).",
+    "Under the Vice Beach travel heading (The Click).",
+  ],
+  "bridge-092": [
+    "Vice-Dale County, in the route list (PowerPyx).",
+    "Under the Vice Beach travel heading (The Click).",
+  ],
+  "bridge-093": [
+    "Vice-Dale County, in the route list (PowerPyx).",
+    "Under the Vice Beach travel heading (The Click).",
+  ],
+  "bridge-094": [
+    "Vice-Dale County, in the route list (PowerPyx).",
+    "Under the Waning Sands travel heading (The Click).",
+  ],
+  "bridge-095": [
+    "Vice-Dale County, in the route list (PowerPyx).",
+    "Under the Waning Sands travel heading (The Click).",
+  ],
+  "bridge-096": [
+    "Vice-Dale County, in the route list (PowerPyx).",
+    "Under the Waning Sands travel heading (The Click).",
+  ],
+  "bridge-097": [
+    "Vice-Dale County, in the route list (PowerPyx).",
+    "Under the Waning Sands travel heading (The Click).",
+  ],
+  "bridge-098": [
+    "Vice-Dale County, in the route list (PowerPyx).",
+    "Under the Waning Sands travel heading (The Click).",
+  ],
+  "bridge-099": [
+    "Vice-Dale County, in the route list (PowerPyx).",
+    "Under the Waning Sands travel heading (The Click).",
+  ],
+  "bridge-100": [
+    "Vice-Dale County, in the route list (PowerPyx).",
+    "Under the Vice City travel heading (The Click).",
+  ],
+  "bridge-101": [
+    "Vice-Dale County, in the route list (PowerPyx).",
+    "Under the Vice City travel heading (The Click).",
+    "Its cluster is suggested as a place to start (The Click).",
+    "One of several lifting spans on its canal, each to be ticked off on its own (The Click).",
+  ],
+  "bridge-102": [
+    "Vice-Dale County, in the route list (PowerPyx).",
+    "Under the Vice City travel heading (The Click).",
+    "Its cluster is suggested as a place to start (The Click).",
+    "One of several lifting spans on its canal, each to be ticked off on its own (The Click).",
+  ],
 };
