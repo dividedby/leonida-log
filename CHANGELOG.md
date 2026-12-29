@@ -82,6 +82,7 @@ All notable changes to this project are documented in this file. The format is b
   - Second source: The Click, a PowerPyx-chain copy, which prints the same 34 names and the same five county totals, so best-guess.
   - Areas: Port Gellhorn (171, 174, 176), Mount Kalaga (193) and Millport (202), otherwise the county. Lines: type, name and county only. The Muspachee River West, Terrapin Road, Capri Bay Railroad and Kalaga River South bridges follow PowerPyx's county, though our data already puts the same river or road, or the Capri district, in another county.
   - Sources: PowerPyx and The Click on every row; `lib/test-fixtures/spot-summaries.ts` gains their research notes. The source-text check flags 0 of 34 against each bridge's county, travel heading and the guide sentences that name it or its group, with in-game names and their short forms taken out of the source. It leaves out guide sentences that describe a region's bridges and name none.
+  - Evidence notes only: bridges 140, 142, 158 to 160 and 163 to 166 say which of The Click's introductions a remark comes from, and 139 and 143 record that another North Kelly County place sits on Lummox County. No area or line changes.
 
 ### Fixed
 

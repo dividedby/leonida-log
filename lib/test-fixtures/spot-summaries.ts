@@ -8397,7 +8397,7 @@ export const SPOT_SUMMARY_LINES: Record<string, string[]> = {
     "Kelly County, in the route list (PowerPyx).",
     "Under the Ambrosia travel heading (The Click).",
     "Its waterway is among those suggested for working along before moving out to remoter overpasses (The Click).",
-    "The group introduction counts its river as one of a pair of convenient clusters (The Click).",
+    "The Port Gellhorn introduction counts its river as one of a pair of convenient clusters (The Click).",
   ],
   "bridge-141": [
     "Kelly County, in the route list (PowerPyx).",
@@ -8407,7 +8407,7 @@ export const SPOT_SUMMARY_LINES: Record<string, string[]> = {
     "Kelly County, in the route list (PowerPyx).",
     "Under the Ambrosia travel heading (The Click).",
     "Its waterway is among those suggested for working along before moving out to remoter overpasses (The Click).",
-    "The group introduction counts its river as one of a pair of convenient clusters (The Click).",
+    "The Port Gellhorn introduction counts its river as one of a pair of convenient clusters (The Click).",
   ],
   "bridge-143": [
     "Kelly County, in the route list (PowerPyx).",
@@ -8480,18 +8480,18 @@ export const SPOT_SUMMARY_LINES: Record<string, string[]> = {
   "bridge-158": [
     "Kelly County, in the route list (PowerPyx).",
     "Under the Port Gellhorn travel heading (The Click).",
-    "Its waterway is among those suggested for working along before moving out to remoter overpasses (The Click).",
+    "Its waterway is among those the Ambrosia introduction suggests working along before moving out to remoter overpasses (The Click).",
   ],
   "bridge-159": [
     "Kelly County, in the route list (PowerPyx).",
     "Under the Port Gellhorn travel heading (The Click).",
-    "Its waterway is among those suggested for working along before moving out to remoter overpasses (The Click).",
+    "Its waterway is among those the Ambrosia introduction suggests working along before moving out to remoter overpasses (The Click).",
     "The group introduction counts its river as one of a pair of convenient clusters (The Click).",
   ],
   "bridge-160": [
     "Kelly County, in the route list (PowerPyx).",
     "Under the Port Gellhorn travel heading (The Click).",
-    "Its waterway is among those suggested for working along before moving out to remoter overpasses (The Click).",
+    "Its waterway is among those the Ambrosia introduction suggests working along before moving out to remoter overpasses (The Click).",
     "The group introduction counts its river as one of a pair of convenient clusters (The Click).",
   ],
   "bridge-161": [
@@ -8506,25 +8506,25 @@ export const SPOT_SUMMARY_LINES: Record<string, string[]> = {
   "bridge-163": [
     "Kelly County, in the route list (PowerPyx).",
     "Under the Port Gellhorn travel heading (The Click).",
-    "Its waterway is among those suggested for working along before moving out to remoter overpasses (The Click).",
+    "Its waterway is among those the Ambrosia introduction suggests working along before moving out to remoter overpasses (The Click).",
     "The group introduction counts its river as one of a pair of convenient clusters (The Click).",
   ],
   "bridge-164": [
     "Kelly County, in the route list (PowerPyx).",
     "Under the Port Gellhorn travel heading (The Click).",
-    "Its waterway is among those suggested for working along before moving out to remoter overpasses (The Click).",
+    "Its waterway is among those the Ambrosia introduction suggests working along before moving out to remoter overpasses (The Click).",
     "The group introduction counts its river as one of a pair of convenient clusters (The Click).",
   ],
   "bridge-165": [
     "Kelly County, in the route list (PowerPyx).",
     "Under the Port Gellhorn travel heading (The Click).",
-    "Its waterway is among those suggested for working along before moving out to remoter overpasses (The Click).",
+    "Its waterway is among those the Ambrosia introduction suggests working along before moving out to remoter overpasses (The Click).",
     "The group introduction counts its river as one of a pair of convenient clusters (The Click).",
   ],
   "bridge-166": [
     "Kelly County, in the route list (PowerPyx).",
     "Under the Port Gellhorn travel heading (The Click).",
-    "Its waterway is among those suggested for working along before moving out to remoter overpasses (The Click).",
+    "Its waterway is among those the Ambrosia introduction suggests working along before moving out to remoter overpasses (The Click).",
     "The group introduction counts its river as one of a pair of convenient clusters (The Click).",
   ],
   "bridge-167": [
