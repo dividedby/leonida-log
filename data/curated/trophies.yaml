@@ -313,38 +313,52 @@ trophies:
       - the-last-mile-over-and-out
       - the-final-flush
       - retest-freddies-defenses
-      - audacity-stunts
+      - the-audacity
       - dodo-rise
+      - by-invitation-only
     evidence:
       basis: two-sources
-      note: Shown from the start. Links are the last quest of the nine strands PowerPyx counts (Kirk, Kyle, Alvan, Yago, Pete, Merle, Freddie, Papa AudaCity, Dodos Rising); 8 are needed. A strand counts only after its last quest. The AudaCity strand has two later quests not in the repo, so audacity-stunts is the last one entered. Dodos Rising counting is also first-hand from three Reddit players in 1y458ut. gtabase still says exactly eight; it copies PowerPyx's older text. VI Field Guide names only the first eight. Round 10 research.
+      note: Shown from the start. Links are the last quest of the ten strands PowerPyx counts (Kirk, Kyle, Alvan, Yago, Pete, Merle, Freddie, Papa AudaCity, Dodos Rising, Capri Police); 8 are needed. A strand counts only after its last quest. Dodos Rising counting is also first-hand from three Reddit players in 1y458ut. Capri Police was added by PowerPyx in December 2026; KeenGamer (2026-12-14) offers it as an extra option, three Reddit players report it counting (1yl6asb, 1yt1394, 1y458ut) and one says it did not count (1yj31ig). gtabase still says exactly eight; it copies PowerPyx's older text. VI Field Guide names only the first eight. Rounds 10 and 13 research.
     sources:
       - url: https://psnprofiles.com/trophies/43531-grand-theft-auto-vi
         title: "PSNProfiles: Grand Theft Auto VI trophies"
         accessed: 2026-11-29
       - url: https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/
         title: "PowerPyx: GTA 6 trophy guide and roadmap"
-        accessed: 2026-12-10
+        accessed: 2026-12-31
       - url: https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/
         title: "PowerPyx: all Strangers & Freaks side missions (which strands count)"
-        accessed: 2026-12-10
+        accessed: 2026-12-31
       - url: https://redd.it/1y458ut
         title: "r/Trophies: which Strangers and Freaks missions count"
         accessed: 2026-11-29
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/
+        title: "KeenGamer: all Strangers and Freaks missions list"
+        accessed: 2026-12-31
+      - url: https://www.reddit.com/comments/1yl6asb/_/19ue3jyjn25k1/
+        title: "Reddit r/GTA6: first-hand, trophy counter went from 6/8 to 7/8"
+        accessed: 2026-12-31
+      - url: https://www.reddit.com/comments/1yt1394/
+        title: "Reddit: trophy progress from By Invitation Only (first-hand)"
+        accessed: 2026-12-31
+      - url: https://www.reddit.com/comments/1yj31ig/
+        title: "Reddit r/Trophies: a player says it did not count"
+        accessed: 2026-12-31
   - id: supply-and-demand
     name: Supply & Demand
     grade: Bronze
     kind: side
     requirement: See Randy's string of jobs through to the end.
-    visible_after_mission: steal-the-zorrusso-for-randy
+    visible_after_mission: making-gainz
     links:
       - randys-wish-list
+      - steal-the-coquette-d10
       - dale-mamba
       - mansion-thrax
       - delivery-day
     evidence:
       basis: two-sources
-      note: Awarded by delivery-day; Randy's chain opens after steal-the-zorrusso-for-randy, the gate.
+      note: Awarded by delivery-day, whose chain can't pass dale-mamba before making-gainz is reached, so that is the gate. The Wish List itself opens a chapter earlier.
     sources:
       - url: https://psnprofiles.com/trophies/43531-grand-theft-auto-vi
         title: "PSNProfiles: Grand Theft Auto VI trophies"
@@ -352,6 +366,9 @@ trophies:
       - url: https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/
         title: "PowerPyx: GTA 6 trophy guide and roadmap"
         accessed: 2026-11-29
+      - url: https://www.powerpyx.com/gta-6-dale-mamba-steal-the-declasse-mamba-gt-walkthrough/
+        title: "PowerPyx: ¡Dale Mamba! walkthrough"
+        accessed: 2026-12-31
   - id: spin-on-this-trophy
     name: Spin On This!
     grade: Bronze
@@ -483,12 +500,12 @@ trophies:
     grade: Bronze
     kind: side
     requirement: Leave the Kingpin bowling alley job carrying all three of its valuables.
-    visible_after_mission: coffee-break
+    visible_after_mission: afternoon-delight
     links:
       - kingpin-bowling-job
     evidence:
       basis: two-sources
-      note: "VI Field Guide and PowerPyx: after coffee-break; explicitly not missable."
+      note: "VI Field Guide and PowerPyx: after coffee-break, so under the reached rule the gate is the next main mission, the anchor of kingpin-bowling-job (owner ruling 2026-12-31); explicitly not missable."
     sources:
       - url: https://psnprofiles.com/trophies/43531-grand-theft-auto-vi
         title: "PSNProfiles: Grand Theft Auto VI trophies"

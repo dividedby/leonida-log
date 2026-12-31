@@ -17,13 +17,15 @@
 # the next chapter's first mission.
 # Spoiler rule (ADR 0002, 2026-11-26): text never names a later mission;
 # cutoffs live in lost_at_mission.
-# Race Against Yago: a short timer ends it, not a chapter (round 9: first-hand
-# players ran it in Chapter 4 after starting Yago's chain late; Game8 JP, GameWith,
-# gtabase and The Click say it vanishes partway through Chapter 3). No source names
-# a closing mission, so the heist is kept as the earliest plausible bound. Reward settled by
-# footage: $3,800 for first (Freeway Run), $1,500 for second; The Tab's pistol
-# claim is an outlier. The item stays unverified.
+# Race Against Yago: a timer of unknown length ends it, not a chapter (GameWith,
+# Game8 JP's race page, KeenGamer, and first-hand players who ran it in Chapter 4;
+# Game8 JP's missables page says it vanishes partway through Chapter 3). No source
+# names a closing mission, so the heist is kept as the earliest plausible bound.
+# Reward settled by footage: $3,800 for first (Freeway Run), $1,500 for second;
+# The Tab's pistol claim is an outlier. The item stays unverified.
 # Not listed, on purpose: the Y Hotel driveway cars (round 11, owner ruling 2026-12-17). Their only origin, Game8 638531 (2026-11-23), listed them as lost at the Chapter 4 move-in and withdrew that on 2026-12-02: the live revision says the cars can be stolen again once the hotel stops being the safehouse. Beebom, Wanted State, Stealthy Gaming, MetaForge, ofzenandcomputing and gtabase copy the withdrawn text, and no first-hand report confirms even the lock. A lock that ends is not a loss (as relationship-before-sunset).
+# One scripted car outside the hotel, the Dragon Gate Furia, is listed in
+# sunset.yaml with no cutoff (owner ruling 2026-12-31); the driveway cars stay out.
 # Heist prep (crates, Monty, safe practice, towers) is listed by owner ruling
 # 2026-12-28; the text says 'the heist' and gives no vault time or crate count.
 # Not listed, on purpose: what happens in The Cartel Heist itself, the bank-job
@@ -172,7 +174,7 @@ items:
     verified: false
     evidence:
       basis: safe-bound
-      note: "A timer ends it, not a chapter, per first-hand play. The race arrives after Bumper to Bumper, sometimes within minutes (1y16afs), and one player found it gone in under an hour (1y50ev3). Five players ran it in Chapter 4 after starting Yago's chain late (1y6ry6u), which outweighs the Game8 JP, GameWith, gtabase and The Click reading that it vanishes partway through Chapter 3. No source names a closing mission; the-cartel-heist stays as lost_at_mission, the earliest plausible bound (ADR 0008). Round 9 (3-hourglass-timer-missions#14). The text says you still get Yago's last job after missing the race; that is from players who never ran it."
+      note: "A timer ends it, not a chapter or a mission: GameWith, Game8 JP's race page and side-mission list, and KeenGamer all say it goes once enough time has passed, The Click describes a limited window and ties it to no chapter, and first-hand play agrees. The race arrives after Bumper to Bumper, sometimes within minutes (1y16afs). No source gives the timer's length and players differ: one found it gone in under an hour (1y50ev3), another says it lasts a long time (1y6ry6u). Five players ran it in Chapter 4 (1y6ry6u), at least one after starting Yago's chain late, which outweighs the reading on Game8 JP's missables page that it vanishes partway through Chapter 3. gtabase says it goes when the hourglass runs out, but also says story progress can end it. the-cartel-heist stays as lost_at_mission, the earliest plausible bound (ADR 0008). Rounds 9 (3-hourglass-timer-missions#14) and 13 (3-new-source-types#3). The text says you still get Yago's last job after missing the race; that is from players who never ran it."
     how_to: "It's a timed hourglass job in Vice City that Yago sends once you finish his first job, sometimes within minutes. Pick the Freeway Run race; the payout depends on where you finish, $3,800 for first and $1,500 for second. Race it as soon as the hourglass shows up: the timer is short, and quitting the race also ends it for good. Missing it doesn't end Yago's line: you still get his last job later. Missing it won't cost you the Strangers & Freaks trophy: Yago's line still finishes, and even without him enough strands count to reach 8."
     area: vice-city
     sources:
@@ -236,6 +238,15 @@ items:
       - url: https://gta.wiki/w/Salton
         title: "gta.wiki: Salton"
         accessed: "2026-11-28"
+      - url: https://game8.jp/gta6/844738
+        title: "Game8 JP: Race Against Yago (Japanese)"
+        accessed: "2026-12-31"
+      - url: https://game8.jp/gta6/843914
+        title: "Game8 JP: sub-mission list (Japanese)"
+        accessed: "2026-12-31"
+      - url: https://www.keengamer.com/articles/guides/gta-6-chapter-3-guide-all-missables-and-things-to-do-before-the-cartel-heist/
+        title: "KeenGamer: Chapter 3 missables before The Cartel Heist"
+        accessed: "2026-12-31"
 
   - id: montys-pistol
     title: Grab Monty's 1922 Pistol in The Missing Link

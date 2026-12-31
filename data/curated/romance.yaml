@@ -82,11 +82,11 @@ levels:
   - id: romance-level-3
     level: 3
     name: "Crazy in Love"
-    summary: "Keep the meter here or higher."
+    summary: "Keep the meter here or higher. Optional intimate scenes open up."
     visible_after_mission: coming-home
     evidence:
       basis: two-sources
-      note: "KeenGamer and VGC name it. The 3-or-higher advice is the threshold relationship-building and relationship-before-sunset already give (IGN, PowerPyx). Gate: Coming Home, by owner ruling (ADR 0019); no source says when the meter first shows."
+      note: "KeenGamer and VGC name it. The 3-or-higher advice is the threshold relationship-building and relationship-before-sunset already give (IGN, PowerPyx). Optional intimate scenes open here: IGN (levels 3 and 4), KeenGamer's scenes guide (at least 3 of 4) and Vandal (level 3 as the minimum); gtabase agrees. Gate: Coming Home, by owner ruling (ADR 0019); no source says when the meter first shows. Round 13."
     sources:
       - url: https://www.keengamer.com/articles/guides/gta-6-relationship-guide-how-to-raise-jason-and-lucias-bond/
         title: "KeenGamer: how to raise Jason and Lucia's bond"
@@ -97,14 +97,26 @@ levels:
       - url: https://www.ign.com/wikis/gta-6/Starting_From_Zero_Walkthrough
         title: "IGN: Starting From Zero walkthrough"
         accessed: "2026-11-26"
+      - url: https://www.ign.com/wikis/gta-6/Sex_and_Romance
+        title: "IGN: sex and romance"
+        accessed: "2026-12-31"
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-nude-scenes-and-trigger-all-sex-scenes/
+        title: "KeenGamer: romance scenes guide"
+        accessed: "2026-12-31"
+      - url: https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/sexo-con-lucia-y-jason
+        title: "Vandal: Jason and Lucia's intimate scenes (Spanish)"
+        accessed: "2026-12-31"
+      - url: https://www.gtabase.com/articles/gta-6/gta-6-jason-and-lucia-s-relationship-system-explained
+        title: "gtabase: Jason and Lucia's relationship system explained"
+        accessed: "2026-12-31"
   - id: romance-level-4
     level: 4
     name: "Hot Together"
-    summary: "The top level. Optional intimate scenes open up."
+    summary: "The top level. Intimate scenes show more, and both of them have to put in the effort to get here."
     visible_after_mission: coming-home
     evidence:
-      basis: explicit-source
-      note: "KeenGamer says level 4 unlocks optional intimate scenes. gtabase says Hot Together is needed for the best ending; not shown, since which ending a level affects is unconfirmed and a spoiler (PowerPyx's hub says relationship status doesn't matter for trophies). Gate: Coming Home, by owner ruling (ADR 0019); no source says when the meter first shows."
+      basis: two-sources
+      note: "Optional intimate scenes open at level 3, not here (corrected in round 13; the earlier line rested on KeenGamer's relationship guide). At level 4 IGN says the scene is more explicit where level 3 can fade to black, and KeenGamer's scenes guide says it adds variations. A first-hand player reports the same split: cutaways at 3/4, some nudity at 4/4 (r/GTAVI 1yk1j05). Both characters have to contribute: IGN, with VI Field Guide. gtabase says Hot Together is needed for the best ending; not shown, since which ending a level affects is unconfirmed and a spoiler (PowerPyx's hub says relationship status doesn't matter for trophies). Gate: Coming Home, by owner ruling (ADR 0019); no source says when the meter first shows."
     sources:
       - url: https://www.keengamer.com/articles/guides/gta-6-relationship-guide-how-to-raise-jason-and-lucias-bond/
         title: "KeenGamer: how to raise Jason and Lucia's bond"
@@ -115,6 +127,18 @@ levels:
       - url: https://www.gtabase.com/articles/gta-6/gta-6-jason-and-lucia-s-relationship-system-explained
         title: "gtabase: Jason and Lucia's relationship system explained"
         accessed: "2026-11-30"
+      - url: https://www.ign.com/wikis/gta-6/Sex_and_Romance
+        title: "IGN: sex and romance"
+        accessed: "2026-12-31"
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-nude-scenes-and-trigger-all-sex-scenes/
+        title: "KeenGamer: romance scenes guide"
+        accessed: "2026-12-31"
+      - url: https://vifieldguide.com/guides/relationship/
+        title: "VI Field Guide: Jason and Lucia's relationship"
+        accessed: "2026-12-31"
+      - url: https://www.reddit.com/comments/1yk1j05/
+        title: "r/GTAVI: intimate scenes at levels 3 and 4 (first-hand)"
+        accessed: "2026-12-31"
 
 raises:
   - id: romance-raise-hands-kisses
@@ -202,6 +226,28 @@ raises:
       - url: https://www.keengamer.com/articles/guides/gta-6-relationship-guide-how-to-raise-jason-and-lucias-bond/
         title: "KeenGamer: how to raise Jason and Lucia's bond"
         accessed: "2026-11-30"
+  - id: romance-raise-mission-choices
+    text: "In missions, do things together when you get the choice, and order what she suggests."
+    visible_after_mission: coming-home
+    evidence:
+      basis: two-sources
+      note: "Ordering Lucia's pick (the Surf and Turf in Meet the Heders): IGN and PowerPyx, with KeenGamer. Doing things together in Day Release: KeenGamer and PowerPyx, both for sharing the jet ski and for holding hands. Small bonuses, so one generic line and no rows; the missions are not named. VI Field Guide's photo at the bow rests on it alone and is left out. Gate: Coming Home, by owner ruling (ADR 0019); no source says when the meter first shows. Round 13."
+    sources:
+      - url: https://www.ign.com/wikis/gta-6/Meet_the_Heders_Walkthrough
+        title: "IGN: Meet the Heders walkthrough"
+        accessed: "2026-12-31"
+      - url: https://www.powerpyx.com/gta-6-meet-the-heders-walkthrough/
+        title: "PowerPyx: Meet the Heders walkthrough"
+        accessed: "2026-12-31"
+      - url: https://www.powerpyx.com/gta-6-day-release-meet-mattia-kat-walkthrough/
+        title: "PowerPyx: Day Release walkthrough"
+        accessed: "2026-12-31"
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-story-mission-choices-and-consequences/
+        title: "KeenGamer: all story mission choices and consequences"
+        accessed: "2026-12-31"
+      - url: https://vifieldguide.com/walkthrough/day-release/
+        title: "VI Field Guide: Day Release"
+        accessed: "2026-12-31"
 
 lowers:
   - id: romance-lower-ignored-calls
@@ -260,12 +306,15 @@ lowers:
     text: "Make mission choices she dislikes."
     visible_after_mission: coming-home
     evidence:
-      basis: explicit-source
-      note: "KeenGamer only (tier A). Gate: Coming Home, by owner ruling (ADR 0019); no source says when the meter first shows."
+      basis: two-sources
+      note: "KeenGamer lists choices the partner dislikes; IGN says selfish choices in story missions reduce the level. Gate: Coming Home, by owner ruling (ADR 0019); no source says when the meter first shows."
     sources:
       - url: https://www.keengamer.com/articles/guides/gta-6-relationship-guide-how-to-raise-jason-and-lucias-bond/
         title: "KeenGamer: how to raise Jason and Lucia's bond"
         accessed: "2026-11-30"
+      - url: https://www.ign.com/wikis/gta-6/Sex_and_Romance
+        title: "IGN: sex and romance"
+        accessed: "2026-12-31"
   - id: romance-lower-strip-club
     text: "Visit a strip club without her."
     visible_after_mission: coming-home

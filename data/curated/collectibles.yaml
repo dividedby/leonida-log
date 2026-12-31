@@ -2264,11 +2264,11 @@ sets:
       - id: cards-futbol-28
         area: lummox-county
         section: "Vice City Club De Futbol"
-        location: "#28 Badge: Tallaloko's lakeside campground, west shore. Walk into a cabin's living room: bookshelf, bottom shelf, TV to its right."
+        location: "#28 Badge: Evergreen cabin, Lake Tallaloko's west shore. Living room, bottom shelf by the TV. Photograph two emails first."
         visible_after_mission: welcome-to-vice-city
         evidence:
           basis: two-sources
-          note: "Tallaloko, the bottom shelf left of the TV in the living room of a cabin at the campground on the west shore of the lake: the VI Field Guide (a cabin at the campground on the west shore of the lake in Tallaloko; the card on the bottom shelf to the left of the TV), PowerPyx (on the bottom of the shelf left of the TV in the house) and IGN (on the bottom shelf of a bookshelf in the living room of a cabin in the campgrounds west of Lake Tallaloko). gta.wiki's Badge (Gold) pin (Leonida) has no description. Tallaloko has no area of its own, so the row sits on Lummox County, as Corkers 7 does. This is the Gold card (VI Field Guide, PowerPyx, IGN). Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Lummox County under Chapter 2, but no source ties the card to a mission, and the reading material's and POIs' Leonard and Lummox rows use this gate. Line (owner ruling 5, 2026-12-04): the bookshelf is IGN's; the lakeside campground on the west shore is the VI Field Guide's west shore of the lake and IGN's west of Lake Tallaloko. (2026-12-04)"
+          note: "Tallaloko, the bottom shelf left of the TV in the living room of a cabin at the campground on the west shore of the lake: the VI Field Guide (a cabin at the campground on the west shore of the lake in Tallaloko; the card on the bottom shelf to the left of the TV), PowerPyx (on the bottom of the shelf left of the TV in the house) and IGN (on the bottom shelf of a bookshelf in the living room of a cabin in the campgrounds west of Lake Tallaloko). gta.wiki's Badge (Gold) pin (Leonida) has no description. Tallaloko has no area of its own, so the row sits on Lummox County, as Corkers 7 does. This is the Gold card (VI Field Guide, PowerPyx, IGN). Gate: Welcome to Vice City, a stated safe bound: the VI Field Guide files Lummox County under Chapter 2, but no source ties the card to a mission, and the reading material's and POIs' Leonard and Lummox rows use this gate. Line (owner ruling 5, 2026-12-04; rewritten in round 13): the west shore of Lake Tallaloko is the VI Field Guide's west shore of the lake and IGN's west of Lake Tallaloko; the living room and the shelf by the TV are the three guides' above. Round 13: PowerPyx and Vandal put this card inside the locked Evergreen cabin. PowerPyx and VGC say both emails must be photographed; a first-hand Reddit test on an early Chapter 3 save found the Poppers photo alone unlocked the cabin."
         sources:
           - url: https://vifieldguide.com/collectibles/collectible-cards/vice-city-club-de-futbol/
             title: "VI Field Guide: Vice City Club De Futbol cards"
@@ -2279,6 +2279,18 @@ sets:
           - url: https://www.ign.com/wikis/gta-6/All_Vice_City_Club_de_Futbol_Soccer_Card_Locations
             title: "IGN: all Vice City Club de Futbol soccer card locations"
             accessed: 2026-12-04
+          - url: https://www.powerpyx.com/gta-6-lake-tallaloko-locked-cabin-easter-egg-walkthrough/
+            title: "PowerPyx: Lake Tallaloko Locked Cabin walkthrough"
+            accessed: 2026-12-31
+          - url: https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/variantes
+            title: "Vandal: weapon variants (Spanish)"
+            accessed: 2026-12-31
+          - url: https://www.videogameschronicle.com/guide/how-to-open-the-evergreen-cabin-and-get-the-tallaloko-knife-in-gta-6/
+            title: "VGC: how to open the Evergreen cabin"
+            accessed: 2026-12-31
+          - url: https://www.reddit.com/comments/1yvmj67/_/19uwelk5z9h44/
+            title: "Reddit: Poppers photo alone unlocked the cabin (first-hand)"
+            accessed: 2026-12-31
       - id: cards-futbol-27
         area: mount-kalaga
         section: "Vice City Club De Futbol"

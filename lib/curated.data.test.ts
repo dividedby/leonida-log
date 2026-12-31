@@ -754,6 +754,7 @@ describe("real curated data", () => {
         "supply-and-demand": "delivery-day",
         "spin-on-this-trophy": "spin-on-this",
         "fair-game": "veteran-hunted",
+        "lets-go-bowling": "kingpin-bowling-job",
       };
       for (const [id, optional] of Object.entries(finale)) {
         const mission = data.optionalMissions.find((o) => o.slug === optional);
@@ -1350,6 +1351,7 @@ describe("real curated data", () => {
         "house-repairs",
         "relationship-before-sunset",
         "relationship-building",
+        "share-news-with-lucia",
       ]);
       expect(
         data.optionalMissions.filter((o) => o.romance).map((o) => o.slug),
@@ -1360,7 +1362,7 @@ describe("real curated data", () => {
           .filter((m) => m.romance)
           .map((m) => [m.slug, m.evidence]),
       ] as [string, { note?: string } | undefined][];
-      expect(flagged).toHaveLength(4);
+      expect(flagged).toHaveLength(5);
       for (const [id, evidence] of flagged) {
         expect(evidence?.note, id).toMatch(/romance: true/);
       }

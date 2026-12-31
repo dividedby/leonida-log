@@ -516,7 +516,8 @@ missions:
   #   - Kept as items: Donnie's Drop-Off, Meditate with Lucia (balcony-meditation),
   #     Race Against Yago, Collect Felipe's Gift (lost at Power Play, like Bad Driver!),
   #     Hit Avery Pawn (avery-pawn-job, lost at Afternoon Delight).
-  #   - Hit Kingpin Bowling is an optional mission (kingpin-bowling-job, never closes; owner ruling 2026-12-17).
+  #   - Hit Kingpin Bowling is an optional mission (kingpin-bowling-job, never closes; owner ruling 2026-12-17;
+  #     opens at Afternoon Delight, owner ruling 2026-12-31).
   #   - Story-tab steps, not optional and not numbered here: Send Money to Lorena
   #     and Send More Money to Lorena (Chapter 3 BuckMe transfers of $5,000 each, no
   #     deadline). PowerPyx calls them main; IGN tracks them in the story missions
@@ -1064,6 +1065,52 @@ missions:
       - url: https://www.gtabase.com/gta-6/strangers/retest-freddies-defenses
         title: "gtabase: Retest Freddie's Defenses stranger mission"
         accessed: "2026-11-29"
+  - slug: pelican-valley-outpost
+    title: Pelican Valley Outpost
+    chapter: just-like-paradise
+    kind: optional
+    character: both
+    opens_after: gear-up
+    closes_at: never
+    note: "A secret with no map marker until you get there, at the abandoned research outpost on an island southwest of the Pelican Valley label. Take a boat, and save before you go in, because the computer can get stuck. Go in order: switch on the power outside the main building, read the bedroom floorboards, log on with CLEAVES, then open the safe with 0072. Follow the prompts if something drops on you. Code 0212 opens the boathouse at the end of the dock, which holds the Crabshack VF5 and a bag of marked bills to sell to a fence. Take both before you leave, as they may not be there later."
+    area: grassrivers
+    evidence:
+      basis: safe-bound
+      note: "Steps and the gun: PowerPyx, IGN and KeenGamer (tier A); codes from PowerPyx, KeenGamer and a first-hand Reddit solve. Bills: PowerPyx about $22,000, KeenGamer around $10,000, VGC up to $30,000, so no figure. Opening: PowerPyx says any chapter and GameWith lists it under Chapter 1; a first-hand Reddit report has the bag collected before Chapter 2. Gear Up is the latest plausible Chapter 1 bound, the gate used for Mariana County (ADR 0008). Marker: GameWith and allthings.how say the outpost is added to the map once you reach it or log on. closes_at never: listed unmarked on PowerPyx's index, one player found it after finishing the story, and no source names a cutoff. First-hand Reddit reports: computer, floorboards or power switch stuck; no crab scene when the safe is opened before the computer; gun or bag missing after a reload. Round 13 (r13-new-pelican-valley-outpost)."
+    sources:
+      - url: https://www.powerpyx.com/gta-6-pelican-valley-outpost-walkthrough/
+        title: "PowerPyx: Pelican Valley Outpost walkthrough"
+        accessed: "2026-12-31"
+      - url: https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/
+        title: "PowerPyx: all Strangers & Freaks side missions"
+        accessed: "2026-12-31"
+      - url: https://www.ign.com/wikis/gta-6/Crabshack_VF5
+        title: "IGN: Crabshack VF5"
+        accessed: "2026-12-31"
+      - url: https://www.keengamer.com/articles/guides/gta-6-giant-crab-location-and-safe-code/
+        title: "KeenGamer: giant crab location and safe code"
+        accessed: "2026-12-31"
+      - url: https://gamewith.jp/gta6/590538
+        title: "GameWith: Pelican Valley Outpost (JP)"
+        accessed: "2026-12-31"
+      - url: https://videogameschronicle.com/guide/gta-6-giant-karkinos-crab-walkthrough-secret-unique-animal
+        title: "VGC: giant Karkinos crab walkthrough"
+        accessed: "2026-12-31"
+      - url: https://allthings.how/gta-6-giant-crab-pelican-valley-outpost/
+        title: "allthings.how: giant crab and Pelican Valley Outpost"
+        accessed: "2026-12-31"
+      - url: https://www.reddit.com/comments/1y0l7ev/
+        title: "Reddit: outpost solve, with stuck-computer and missing-loot reports (first-hand)"
+        accessed: "2026-12-31"
+      - url: https://www.reddit.com/comments/1y0l7ev/_/19tpeh8etep5u/
+        title: "Reddit: outpost found after finishing the story (first-hand)"
+        accessed: "2026-12-31"
+      - url: https://www.reddit.com/comments/1ys804q/_/19uqmkxnxt8bl/
+        title: "Reddit: no crab scene when the safe is opened before the computer (first-hand)"
+        accessed: "2026-12-31"
+      - url: https://www.reddit.com/comments/1y2rfq3/_/19tac1eald0pw/
+        title: "Reddit: marked bills collected before Chapter 2 (first-hand)"
+        accessed: "2026-12-31"
   # Chapter 2
   - slug: brets-target-decks
     title: Bret's Target Decks
@@ -1128,7 +1175,7 @@ missions:
     area: kelly-county
     evidence:
       basis: first-hand
-      note: "The warning rests on separate first-hand Reddit reports of Kyle dying to the plane and his strand ending (1yfyanj, 1yj31ig, 1yn86pm), so it reads 'can', like the Kirk warning. closes_at stays never: a death ends the strand, not a story mission. The Strangers & Freaks trophy is still reachable, because nine strands count and 8 are needed. Rounds 11 and 12 (6-missable-trophies#3), owner ruling 2026-12-28."
+      note: "The warning rests on separate first-hand Reddit reports of Kyle dying to the plane and his strand ending (1yfyanj, 1yj31ig, 1yn86pm), so it reads 'can', like the Kirk warning. closes_at stays never: a death ends the strand, not a story mission. The Strangers & Freaks trophy is still reachable, because ten strands count and 8 are needed. Rounds 11 and 12 (6-missable-trophies#3), owner ruling 2026-12-28."
     sources:
       - url: https://www.ign.com/wikis/gta-6/McKittrick_Farm_Walkthrough
         title: "IGN: McKittrick Farm walkthrough"
@@ -1207,13 +1254,13 @@ missions:
     chapter: paradise-lost
     kind: side-job
     character: both
-    opens_after: coffee-break
+    opens_after: afternoon-delight
     closes_at: never
-    note: A robbery rather than a stranger job, and it pays plenty of cash and unique gear. Kingpin Bowling is a Kolt & Associates operation with three key valuables. The Crowex Octane 'Orca' luxury watch (a Style collectible) sits on a small corner table in the south-east room beside the lanes. The Gutterball Moreland 850 lies on the north-east pool table. The safe is in the small north-east office, through the Storage door by the staff counter. It holds cash; key in 0300, or blow it with a sticky bomb from Ammu-Nation, though the blast burns some of the cash. Taking all three earns the Let's Go Bowling trophy, which pops shortly after you drive away. Anything you leave behind can be collected later, because the alley can be hit again after a cooldown.
+    note: A robbery rather than a stranger job, and it pays plenty of cash and unique gear. Kingpin Bowling is a Kolt & Associates operation with three key valuables. The Crowex Octane 'Orca' luxury watch (a Style collectible) sits on a small corner table in the south-east room beside the lanes. The Gutterball Moreland 850 lies on the north-east pool table. The safe is in the small north-east office, through the Storage door by the staff counter. It holds cash; key in 0300, or blow it with a sticky bomb from Ammu-Nation, though the blast burns some of the cash. Taking all three earns the Let's Go Bowling trophy, which pops shortly after you drive away. Anything you leave behind can be collected later, because the alley can be hit again after a cooldown. A secret job in Port Gellhorn can't start while the alley is on cooldown, so robbing it can delay that job.
     area: port-gellhorn
     evidence:
       basis: best-guess
-      note: "Moved from items/checking-out.yaml to 'safe to leave' by owner ruling 2026-12-17. Not lost at the gate: Kingpin Bowling is a Kolt & Associates gang operation, and IGN's illegal operations page says these can be done at any time and aren't tied to a chapter, while PowerPyx says a cleared operation respawns after a while (Game8 JP and GameWith also say the alley comes back; KeenGamer agrees, possibly copying PowerPyx). No source says whether the job card itself, with its scenes, lasts after the story, so closes_at never is a best guess. Valuables: IGN (editor played it) and Game8 JP both name the Crowex Octane 'Orca' watch and cash in the safe (PowerPyx calls the watch a Style collectible), and the owner's own play (first-hand) confirms the three valuables. IGN and Game8 JP say a code opens the safe without a bomb; the value 0300 is from Game8 JP. The sticky-bomb wording comes from PowerPyx and is contradicted by IGN and Game8 JP. The roof hatch tip (one player's report) is left out. No source gives a cash amount. Round 11 (1-disputed-windows#6)."
+      note: "Moved from items/checking-out.yaml to 'safe to leave' by owner ruling 2026-12-17. Not lost at the gate: Kingpin Bowling is a Kolt & Associates gang operation, and IGN's illegal operations page says these can be done at any time and aren't tied to a chapter, while PowerPyx says a cleared operation respawns after a while (Game8 JP and GameWith also say the alley comes back; KeenGamer agrees, possibly copying PowerPyx). No source says whether the job card itself, with its scenes, lasts after the story, so closes_at never is a best guess. Valuables: IGN (editor played it) and Game8 JP both name the Crowex Octane 'Orca' watch and cash in the safe (PowerPyx calls the watch a Style collectible), and the owner's own play (first-hand) confirms the three valuables. IGN and Game8 JP say a code opens the safe without a bomb; the value 0300 is from Game8 JP. The sticky-bomb wording comes from PowerPyx and is contradicted by IGN and Game8 JP. The roof hatch tip (one player's report) is left out. No source gives a cash amount. Round 11 (1-disputed-windows#6). Cooldown holding back a secret job: PowerPyx's One For the Road page, plus one first-hand report; a delay, not a loss (KeenGamer and several players met Sal after robbing the alley). The note doesn't name the job. Round 13. Anchor (owner ruling 2026-12-31): PowerPyx marks the alley once Coffee Break is finished, so under the reached rule it opens at the next main mission."
     sources:
       - url: https://www.powerpyx.com/gta-6-hit-kingpin-bowling-walkthrough/
         title: "PowerPyx: Hit Kingpin Bowling walkthrough"
@@ -1233,6 +1280,70 @@ missions:
       - url: https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants
         title: "IGN: unique weapon variants"
         accessed: "2026-11-25"
+      - url: https://www.powerpyx.com/gta-6-one-for-the-road-walkthrough/
+        title: "PowerPyx: One For the Road walkthrough"
+        accessed: "2026-12-31"
+      - url: https://www.keengamer.com/articles/guides/gta-6-how-to-get-dundreary-65-chino-and-all-standout-variants/
+        title: "KeenGamer: Dundreary '65 Chino and all standout variants"
+        accessed: "2026-12-31"
+      - url: https://www.reddit.com/comments/1y3rt4y/_/19tc9mjr1daud/
+        title: "Reddit: waited for the alley to refresh; no return and an empty garage after failing (first-hand)"
+        accessed: "2026-12-31"
+      - url: https://www.reddit.com/comments/1y3rt4y/_/19ta3f303y2p1/
+        title: "Reddit: robbed the alley first and still met Sal later (first-hand)"
+        accessed: "2026-12-31"
+  - slug: one-for-the-road
+    title: One For the Road
+    chapter: paradise-lost
+    kind: optional
+    character: both
+    opens_after: afternoon-delight
+    closes_at: never
+    note: "A secret job with no map marker. Drive around Port Gellhorn alone, as Jason or Lucia, and listen for gunshots beside a building; Focus helps you find the wounded man, Sal. It can't start while Kingpin Bowling is on cooldown after a robbery. Save before you look for him, because a failed try may not come back. Agree to help, get him a rifle from Ammu-Nation (a Duke 556 works, and so can one from your locker), then protect him at the alley and drive him home. Don't pick Quit when you talk to him, as that can end the job. Pays Sal's Chino, a Retro standout car. If the job fails, check the garage at his house in the south of town; the car may still be there."
+    area: port-gellhorn
+    evidence:
+      basis: safe-bound
+      note: "The job, its steps, the solo rule and the car: PowerPyx (tier A) is explicit; KeenGamer describes the same encounter with details of its own. IGN lists the car as Sal's gift, but in the same words as gtabase, so it isn't counted as separate; players report finishing the job. Opener: PowerPyx says Chapter 2 or later and needs Kingpin Bowling available as a robbery, which it says is marked once Coffee Break is finished; no source names a mission for this job, so it takes the same anchor as that robbery, afternoon-delight (ADR 0008). Never: PowerPyx's index lists it under Secret Missions with no Missable tag, and players report doing it in Chapters 3 and 4 and after the story. Cooldown: PowerPyx, plus one player who had to wait for the alley to refresh; KeenGamer and several players say an earlier robbery doesn't block it for good. Failure: PowerPyx says it can trigger and fail; two players never saw it again, and no respawn after a failure is confirmed. Quit ending the job: two player reports only (one saw no return after more than 20 hours). Garage after a failure is split: PowerPyx and some players say the car can be there, others found it empty. gtabase calls the event Revenge on Kolt Associates. No source says it counts toward Strangers and Freaks. Round 13 (r13-new-one-for-the-road)."
+    sources:
+      - url: https://www.powerpyx.com/gta-6-one-for-the-road-walkthrough/
+        title: "PowerPyx: One For the Road walkthrough"
+        accessed: "2026-12-31"
+      - url: https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/
+        title: "PowerPyx: all Strangers & Freaks side missions"
+        accessed: "2026-12-31"
+      - url: https://www.powerpyx.com/gta-6-hit-kingpin-bowling-walkthrough/
+        title: "PowerPyx: Hit Kingpin Bowling walkthrough"
+        accessed: "2026-12-31"
+      - url: https://www.keengamer.com/articles/guides/gta-6-how-to-get-dundreary-65-chino-and-all-standout-variants/
+        title: "KeenGamer: Dundreary '65 Chino and all standout variants"
+        accessed: "2026-12-31"
+      - url: https://www.ign.com/wikis/gta-6/Dundreary_Sal%27s_Chino
+        title: "IGN: Dundreary Sal's Chino"
+        accessed: "2026-12-31"
+      - url: https://www.reddit.com/comments/1ynjslz/_/19uae9vfpdef5/
+        title: "Reddit: Sal's job met right after the story (first-hand)"
+        accessed: "2026-12-31"
+      - url: https://www.reddit.com/comments/1ykvonm/_/19udjpnhkxsxv/
+        title: "Reddit: Sal's job done in Chapter 4 (first-hand)"
+        accessed: "2026-12-31"
+      - url: https://www.reddit.com/comments/1y3rt4y/_/19tc9mjr1daud/
+        title: "Reddit: waited for the alley to refresh; no return and an empty garage after failing (first-hand)"
+        accessed: "2026-12-31"
+      - url: https://www.reddit.com/comments/1y3rt4y/_/19ta3f303y2p1/
+        title: "Reddit: robbed the alley first and still met Sal later (first-hand)"
+        accessed: "2026-12-31"
+      - url: https://www.reddit.com/comments/1y3moxr/_/19ui3gvi6xw00/
+        title: "Reddit: job never came back after failing (first-hand)"
+        accessed: "2026-12-31"
+      - url: https://www.reddit.com/comments/1y3moxr/_/19thfm3zmoh1g/
+        title: "Reddit: choosing Quit ended the job (first-hand)"
+        accessed: "2026-12-31"
+      - url: https://www.reddit.com/comments/1y3moxr/_/19tkeutolg479/
+        title: "Reddit: also chose Quit, no return after 20 hours (first-hand)"
+        accessed: "2026-12-31"
+      - url: https://www.gtabase.com/gta-6/vehicles/sals-chino
+        title: "gtabase: Sal's Chino"
+        accessed: "2026-12-31"
   - slug: circles-of-hell
     title: Circles of Hell encounter
     chapter: paradise-lost
@@ -1423,6 +1534,42 @@ missions:
       - url: https://www.reddit.com/comments/1y81i3i/_/19thvmwtjcu01/
         title: "Reddit: remaining labs locked after Tyrone's last mission"
         accessed: "2026-12-24"
+  - slug: collect-tyrones-gift
+    title: Collect Tyrone's Gift
+    chapter: tits-ass-drug-money
+    kind: optional
+    character: jason
+    opens_after: spin-on-this
+    closes_at: never
+    note: "Dook calls about an in-game day after Spin On This. Go to Tyrone's apartment as Jason, whenever you like, for his unique gold W-10. Tyrone also starts paying his top rate for narcotics around then."
+    aliases:
+      - "Tyrone's Gift"
+    area: la-perle
+    evidence:
+      basis: two-sources
+      note: "The separate pickup after Spin On This: PowerPyx, IGN and Vandal, plus a first-hand Reddit report (round 13). KeenGamer says Spin On This itself hands over the W-10, against PowerPyx, IGN, Vandal and the player. Jason only: PowerPyx and Vandal. Optional, not Strangers & Freaks, and no Missable tag: PowerPyx's index, so never (ADR 0008). The higher narcotics rate is agreed but its trigger is split: PowerPyx has a text after the gift, KeenGamer ties it to Spin On This, and one player thinks the text came before the pickup, so the note names no trigger. The title is the en-US game text."
+    sources:
+      - url: https://www.powerpyx.com/gta-6-collect-tyrones-gift-walkthrough/
+        title: "PowerPyx: Collect Tyrone's Gift walkthrough"
+        accessed: "2026-12-31"
+      - url: https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/
+        title: "PowerPyx: all Strangers & Freaks side missions"
+        accessed: "2026-12-31"
+      - url: https://www.ign.com/wikis/gta-6/Tyrone%27s_W-10
+        title: "IGN: Tyrone's W-10"
+        accessed: "2026-12-31"
+      - url: https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/misiones-de-tyrone
+        title: "Vandal: Tyrone missions (Spanish)"
+        accessed: "2026-12-31"
+      - url: https://www.keengamer.com/articles/guides/how-to-raise-tyrone-and-yasmanis-cuts-in-gta-6/
+        title: "KeenGamer: how to raise Tyrone and Yasmani's cuts"
+        accessed: "2026-12-31"
+      - url: https://www.reddit.com/comments/1yo9vw6/_/19uc3shte8f9c/
+        title: "Reddit: first-hand report of Dook's call and the gift"
+        accessed: "2026-12-31"
+      - url: https://github.com/psviethoa/gta6-text-lang
+        title: "psviethoa/gta6-text-lang: en-US text, build 1.0.2.1"
+        accessed: "2026-12-31"
   - slug: mall-rats
     title: Mall Rats
     chapter: tits-ass-drug-money
@@ -1510,12 +1657,12 @@ missions:
     chapter: tits-ass-drug-money
     kind: side-job
     character: both
-    opens_after: steal-the-zorrusso-for-randy
+    opens_after: sinfrontera-national-bank
     closes_at: never
     note: Randy gives cars one at a time from his whiteboard, under Map > Robberies. Hinted cars only appear after Randy's hint.
     evidence:
       basis: best-guess
-      note: "Guides count 15 to 24 cars."
+      note: "Guides count 15 to 24 cars. Anchor (owner ruling 2026-12-31): PowerPyx opens it once steal-the-zorrusso-for-randy is finished, so under the reached rule it opens at the next main mission."
     sources:
       - url: https://www.ign.com/wikis/gta-6/Clonin%27_Keys,_Makin%27_Gs_Walkthrough
         title: "IGN: Clonin' Keys, Makin' Gs walkthrough"
@@ -1682,7 +1829,7 @@ missions:
     character: both
     opens_after: daily-driver
     closes_at: never
-    note: Alvan's first case, started through the Kelly County tip line once you've met Moses. The follow-up case needs both Jason and Lucia playable.
+    note: Alvan's first case, started through the Kelly County tip line once you've met Moses. The follow-up case needs both Jason and Lucia playable, but they don't have to go together.
     area: port-gellhorn
     evidence:
       basis: best-guess
@@ -1707,11 +1854,11 @@ missions:
     character: both
     opens_after: gellhorns-missing-tourists
     closes_at: never
-    note: Alvan's second case; the tip line calls after all three bodies are found. Finish it in Chapter 2 if you can, because early in Chapter 3 a bug can leave Jason greyed out; save by hand before the final warehouse meeting.
+    note: Alvan's second case; the tip line calls after all three bodies are found. If Jason and Lucia go to the final warehouse meeting together, it ends right there; go alone and the case carries on with the other lead. Only Jason can pick up Alvan's unique glasses at the end, so send Lucia alone for the long version, or go as Jason with Lucia along for the short one. Finish it in Chapter 2 if you can, because early in Chapter 3 a bug can leave Jason greyed out; save by hand before the meeting.
     area: port-gellhorn
     evidence:
       basis: two-sources
-      note: "The game's own title is singular: the en-US text dump (tier A for exact wording, cited by repository) has 'Missing Person' under label css_miscl, whose description label covers the mine objective, and a screenshot on allthings.how shows the same title on the pause-map card. PowerPyx, Vandal, IGN's ending heading and gta.wiki agree. The earlier bunker marker card reads Return to the Trophy Room (allthings.how). Output Lag, Polygon, KeenGamer and GTA6Bugs say Missing Persons, likely from the 'missing persons tip line'. The slug stays missing-persons because trophy and tick keys use it. Rounds 9 and 12 (1-never-exploration#9, 5-save-table-mission-ids#12)."
+      note: "The game's own title is singular: the en-US text dump (tier A for exact wording, cited by repository) has 'Missing Person' under label css_miscl, whose description label covers the mine objective, and a screenshot on allthings.how shows the same title on the pause-map card. PowerPyx, Vandal, IGN's ending heading and gta.wiki agree. The earlier bunker marker card reads Return to the Trophy Room (allthings.how). Output Lag, Polygon, KeenGamer and GTA6Bugs say Missing Persons, likely from the 'missing persons tip line'. The slug stays missing-persons because trophy and tick keys use it. Rounds 9 and 12 (1-never-exploration#9, 5-save-table-mission-ids#12). Pair or alone: PowerPyx and IGN both say arriving with both leads ends the mission at the meeting; Vandal, kamigame and VI Field Guide agree. GameWith ties it to being together from the first warehouse visit. kamigame says the short ending is a clear and still raises the relationship; trophy credit for it is unconfirmed. Glasses: first-hand Reddit reports (1yeqj1n, 1y7mjfs) and VI Field Guide say only Jason can take them. They were taken with Lucia sent alone and with Jason plus Lucia; Lucia could not take them after Jason went alone, or when she went in with Jason along. In the long version player reports say they are lost if Alvan falls into the pit. Round 13 (r13-new-missing-person-go-alone)."
     sources:
       - url: https://www.powerpyx.com/gta-6-missing-person-return-to-the-trophy-room-walkthrough/
         title: "PowerPyx: Missing Person (Return to the Trophy Room) walkthrough"
@@ -1734,6 +1881,30 @@ missions:
       - url: https://allthings.how/gta-6-missing-person-walkthrough/
         title: "allthings.how: Missing Person walkthrough (map card screenshot)"
         accessed: "2026-12-24"
+      - url: https://www.ign.com/wikis/gta-6/Gellhorn%27s_Missing_Tourists_Walkthrough_Part_3
+        title: "IGN: Gellhorn's Missing Tourists walkthrough, part 3"
+        accessed: "2026-12-31"
+      - url: https://gamewith.jp/gta6/589973
+        title: "GameWith: Gellhorn's Missing Tourists (Japanese)"
+        accessed: "2026-12-31"
+      - url: https://kamigame.jp/gta6/page/451685794344631199.html
+        title: "kamigame: Missing Person walkthrough (Japanese)"
+        accessed: "2026-12-31"
+      - url: https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/misiones-de-alvan
+        title: "Vandal: Alvan's missions (Spanish)"
+        accessed: "2026-12-31"
+      - url: https://www.reddit.com/comments/1y7mjfs/
+        title: "r/GTA6: Missing Persons conclusion, alternate path (first-hand reports)"
+        accessed: "2026-12-31"
+      - url: https://www.reddit.com/comments/1yeqj1n/_/19u4m22ws129t/
+        title: "Reddit r/GTAVI: player report of all three meeting set-ups and the glasses"
+        accessed: "2026-12-31"
+      - url: https://www.reddit.com/comments/1y7mjfs/_/19tfpg76q9b0h/
+        title: "Reddit r/GTA6: player report, Jason with Lucia along, glasses collected"
+        accessed: "2026-12-31"
+      - url: https://vifieldguide.com/guides/side-contacts/
+        title: "VI Field Guide: side contacts"
+        accessed: "2026-12-31"
   # -- Moses --
   - slug: collect-moses-gift
     title: Collect Moses' Gift
@@ -2290,7 +2461,7 @@ missions:
     character: both
     opens_after: the-unknown-stuntman
     closes_at: never
-    note: The AudaCity crew gets in touch a few in-game days later. Play it with the same protagonist who met the stuntman.
+    note: Papa Audacity's crew gets in touch a few in-game days later. Play it with the same protagonist who met the stuntman.
     area: la-perle
     evidence:
       basis: explicit-source
@@ -2330,6 +2501,73 @@ missions:
       - url: https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/
         title: "PowerPyx: all Strangers & Freaks side missions"
         accessed: "2026-11-26"
+  - slug: catching-a-whale
+    title: Catching a Whale
+    chapter: tits-ass-drug-money
+    kind: strangers-and-freaks
+    character: both
+    opens_after: audacity-stunts
+    closes_at: never
+    note: "Papa Audacity gets in touch once all seven stunts are done. Meet him at Sundown Airfield in Waning Sands, fly his plane around the city, then parachute onto a yacht. It pays DacityCoin, not cash."
+    area: leonard-county
+    evidence:
+      basis: two-sources
+      note: "Opener and start: PowerPyx, Vandal, KeenGamer and GameWith. Reward: GameWith gives 1,500 DCTY and Vandal says more coins; PowerPyx lists no reward. No Missable tag on PowerPyx's index, so never (ADR 0008). Round 13."
+    sources:
+      - url: https://www.powerpyx.com/gta-6-catching-a-whale-help-papa-audacity-walkthrough/
+        title: "PowerPyx: Catching a Whale walkthrough"
+        accessed: "2026-12-31"
+      - url: https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/
+        title: "PowerPyx: all Strangers & Freaks side missions"
+        accessed: "2026-12-31"
+      - url: https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/misiones-de-papa-audacity
+        title: "Vandal: Papa AudaCity missions (Spanish)"
+        accessed: "2026-12-31"
+      - url: https://www.keengamer.com/articles/guides/gta-6-papa-audacity-missions-and-best-time-to-sell-dacitycoin/
+        title: "KeenGamer: Papa Audacity missions and when to sell DacityCoin"
+        accessed: "2026-12-31"
+      - url: https://gamewith.jp/gta6/594060
+        title: "GameWith: Catching a Whale walkthrough (Japanese)"
+        accessed: "2026-12-31"
+  - slug: the-audacity
+    title: The AudaCity
+    chapter: tits-ass-drug-money
+    kind: strangers-and-freaks
+    character: both
+    opens_after: catching-a-whale
+    closes_at: never
+    note: "The launch party invitation can take a few in-game days. Make a manual save first. Sell all your DacityCoin in the phone app after the helicopter ride and before the bike jump, for about $25,000; once you jump it's worth nothing. This is the last job in the strand, the one that counts toward the Strangers & Freaks trophy."
+    aliases:
+      - "Attend the Launch Party"
+    area: vice-city
+    evidence:
+      basis: two-sources
+      note: "Opener, start at Neo Paloma Apartments in Tequesta (no area of its own) and the sale: PowerPyx, KeenGamer, Vandal and GameWith. Wait: PowerPyx and KeenGamer say about a day, Vandal two to four in all, so the note allows the longer one. Payout: $5.05 a coin, $25,250 for 5,000, after the helicopter ride (KeenGamer, GTABoom hands-on); GameWith says $22,000 to $25,000, Vandal about $20,000. PowerPyx says this mission counts for the trophy. No Missable tag on its index, so never (ADR 0008), and a first-hand Reddit report has the strand finished after the story. Title: GTABoom's spelling, which matches a string in the en-US game text; PowerPyx writes The Audacity. Round 13."
+    sources:
+      - url: https://www.powerpyx.com/gta-6-the-audacity-attend-the-launch-party-walkthrough/
+        title: "PowerPyx: The Audacity (Attend the Launch Party) walkthrough"
+        accessed: "2026-12-31"
+      - url: https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/
+        title: "PowerPyx: all Strangers & Freaks side missions"
+        accessed: "2026-12-31"
+      - url: https://www.keengamer.com/articles/guides/gta-6-papa-audacity-missions-and-best-time-to-sell-dacitycoin/
+        title: "KeenGamer: Papa Audacity missions and when to sell DacityCoin"
+        accessed: "2026-12-31"
+      - url: https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/misiones-de-papa-audacity
+        title: "Vandal: Papa AudaCity missions (Spanish)"
+        accessed: "2026-12-31"
+      - url: https://gamewith.jp/gta6/594208
+        title: "GameWith: The AudaCity walkthrough (Japanese)"
+        accessed: "2026-12-31"
+      - url: https://www.gtaboom.com/gta-6-the-audacity-when-to-sell-dacitycoin-a1e4
+        title: "GTABoom: when to sell DacityCoin"
+        accessed: "2026-12-31"
+      - url: https://redd.it/1yuvehx
+        title: "Reddit: first-hand reports of the strand finished after the story"
+        accessed: "2026-12-31"
+      - url: https://github.com/psviethoa/gta6-text-lang
+        title: "psviethoa/gta6-text-lang: en-US text, build 1.0.2.1"
+        accessed: "2026-12-31"
   - slug: pay-the-cellerica-fee
     title: Pay the Cellerica Fee
     chapter: tits-ass-drug-money
@@ -2399,53 +2637,131 @@ missions:
       - url: https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/
         title: "PowerPyx: all Strangers & Freaks side missions"
         accessed: "2026-11-26"
-  - slug: dale-mamba
-    title: "¡Dale Mamba!"
+  - slug: steal-the-coquette-d10
+    title: Steal the Coquette D10
     chapter: tits-ass-drug-money
     kind: optional
     character: both
     opens_after: randys-wish-list
     closes_at: never
-    note: Randy's next job after the Wish List.
+    note: "Randy asks for this one after you deliver a few Wish List cars. Take the marked gold car by the water on Waxman Island, not one off the street. It pays about $8,500 plus a bonus for condition."
+    area: vice-city
     evidence:
       basis: explicit-source
-      note: "Separate records after Randy's Wish List, not parts of it (7-optional-mission-census#7). PowerPyx doesn't count Randy's givers for the S&F trophy, so kind is optional."
+      note: "PowerPyx files it as its own Chapter 3 job after a few deliveries, unmarked on its index, so it never closes. Vandal also lists it as its own Randy job. IGN counts the car as part of the Wish List. First-hand Reddit reports (1ykcjoy, 1y16b3w) got the Mamba call only after taking the marked car, but others report it did not trigger the call (1y8yhaf, 1y2cnd9), so it is not entered as a requirement."
     sources:
+      - url: https://www.powerpyx.com/gta-6-steal-the-coquette-d10-walkthrough/
+        title: "PowerPyx: Steal the Coquette D10 walkthrough"
+        accessed: "2026-12-31"
+      - url: https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/misiones-de-randy
+        title: "Vandal: Randy's missions"
+        accessed: "2026-12-31"
+      - url: https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/
+        title: "PowerPyx: all Strangers & Freaks side missions"
+        accessed: "2026-12-31"
+      - url: https://www.reddit.com/comments/1ykcjoy/
+        title: "Reddit: the Mamba call after the marked car (first-hand)"
+        accessed: "2026-12-31"
+      - url: https://www.reddit.com/comments/1y16b3w/
+        title: "Reddit: the Mamba call after the marked car, second report (first-hand)"
+        accessed: "2026-12-31"
+      - url: https://www.reddit.com/comments/1y8yhaf/
+        title: "Reddit: the marked car did not bring the call (first-hand)"
+        accessed: "2026-12-31"
+      - url: https://redd.it/1y2cnd9
+        title: "r/GTA6: how to unlock the Advanced Tracker job from Randy"
+        accessed: "2026-12-31"
+      - url: https://www.ign.com/wikis/gta-6/Coquette_D10
+        title: "IGN: Coquette D10"
+        accessed: "2026-12-31"
+  - slug: dale-mamba
+    title: "¡Dale Mamba!"
+    chapter: vice-city-baby
+    kind: optional
+    character: both
+    opens_after: making-gainz
+    closes_at: never
+    note: "Randy calls once you have delivered about six Wish List cars; you don't need the whole list. Finishing it lets you register and sell cars that have an Advanced Tracker."
+    evidence:
+      basis: two-sources
+      note: "Separate records after Randy's Wish List, not parts of it (7-optional-mission-census#7). PowerPyx doesn't count Randy's givers for the S&F trophy, so kind is optional. Opens when Photo/Shoot ends, so the anchor is the next main mission: KeenGamer and Sirus Gaming (own play) name Photo/Shoot, PowerPyx says all Chapter 4 main missions up to Making Gainz, and first-hand Reddit reports got the call right after Photo/Shoot (1yjyqap, 1y2cnd9). Vandal lists it under Chapter 4. Car counts run from about 5 (PowerPyx) to at least 6 (Sirus). VI Field Guide puts it in Chapter 3. Some players never get the call, which looks like a bug (1yumh3j, 1y8yhaf)."
+    sources:
+      - url: https://www.powerpyx.com/gta-6-dale-mamba-steal-the-declasse-mamba-gt-walkthrough/
+        title: "PowerPyx: ¡Dale Mamba! walkthrough"
+        accessed: "2026-12-31"
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-randys-wish-list-car-locations-and-rewards/
+        title: "KeenGamer: all Randy's Wish List car locations and rewards"
+        accessed: "2026-12-31"
+      - url: https://sirusgaming.com/gta-6-dale-mamba-walkthrough/
+        title: "Sirus Gaming: ¡Dale Mamba! walkthrough"
+        accessed: "2026-12-31"
+      - url: https://redd.it/1yjyqap
+        title: "r/GTAVI: when Randy calls about the Mamba"
+        accessed: "2026-12-31"
       - url: https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/
         title: "PowerPyx: all Strangers & Freaks side missions"
         accessed: "2026-11-26"
+      - url: https://redd.it/1y2cnd9
+        title: "r/GTA6: how to unlock the Advanced Tracker job from Randy"
+        accessed: "2026-12-31"
+      - url: https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/misiones-secundarias-del-capitulo-4
+        title: "Vandal: Chapter 4 side missions"
+        accessed: "2026-12-31"
+      - url: https://www.reddit.com/comments/1yumh3j/
+        title: "Reddit: the Mamba call never came (first-hand)"
+        accessed: "2026-12-31"
+      - url: https://www.reddit.com/comments/1y8yhaf/
+        title: "Reddit: the marked car did not bring the call (first-hand)"
+        accessed: "2026-12-31"
+      - url: https://vifieldguide.com/guides/cars/
+        title: "VI Field Guide: cars"
+        accessed: "2026-12-31"
   - slug: mansion-thrax
     title: Mansion Thrax
-    chapter: tits-ass-drug-money
+    chapter: vice-city-baby
     kind: optional
     character: both
     opens_after: dale-mamba
     closes_at: never
-    note: Randy's next job.
+    note: "Randy calls about a day after you have delivered every other car on the Wish List and finished the Mamba job. It pays about $31,500."
     evidence:
-      basis: explicit-source
+      basis: two-sources
+      note: "PowerPyx (Chapter 4) and KeenGamer both need the rest of the Wish List and Dale Mamba first."
     sources:
+      - url: https://www.powerpyx.com/gta-6-mansion-thrax-steal-the-truffade-thrax-walkthrough/
+        title: "PowerPyx: Mansion Thrax walkthrough"
+        accessed: "2026-12-31"
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-randys-wish-list-car-locations-and-rewards/
+        title: "KeenGamer: all Randy's Wish List car locations and rewards"
+        accessed: "2026-12-31"
       - url: https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/
         title: "PowerPyx: all Strangers & Freaks side missions"
         accessed: "2026-11-26"
   - slug: delivery-day
     title: Delivery Day
-    chapter: tits-ass-drug-money
+    chapter: vice-city-baby
     kind: optional
     character: both
     opens_after: mansion-thrax
     closes_at: never
-    note: Randy calls within a day once the Wish List is done. It pays $25,000 and unlocks a trophy.
+    note: "Randy calls within a day once the Wish List and the Thrax job are done. It pays $25,000 and unlocks a trophy."
     area: vice-city
     evidence:
-      basis: explicit-source
+      basis: two-sources
+      note: "PowerPyx (Chapter 4) and KeenGamer both put it after the Wish List, Dale Mamba and Mansion Thrax. A few Reddit players waited longer, one until VCIA Takedown was done (1ystatz), but no guide gives a later story gate."
     sources:
       - url: https://www.powerpyx.com/gta-6-delivery-day-meet-randy-walkthrough/
         title: "PowerPyx: Delivery Day walkthrough"
-        accessed: "2026-11-26"
+        accessed: "2026-12-31"
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-randys-wish-list-car-locations-and-rewards/
+        title: "KeenGamer: all Randy's Wish List car locations and rewards"
+        accessed: "2026-12-31"
+      - url: https://www.reddit.com/comments/1ystatz/
+        title: "Reddit: the call came only after a later mission (first-hand)"
+        accessed: "2026-12-31"
   - slug: collect-the-tempesta
     title: Collect the Tempesta
-    chapter: tits-ass-drug-money
+    chapter: vice-city-baby
     kind: optional
     character: both
     opens_after: delivery-day
@@ -2457,7 +2773,7 @@ missions:
     sources:
       - url: https://www.powerpyx.com/gta-6-collect-the-tempesta-walkthrough/
         title: "PowerPyx: Collect the Tempesta walkthrough"
-        accessed: "2026-11-26"
+        accessed: "2026-12-31"
   # -- Other optional missions with no sourced cutoff: the chapter's gate is the structural bound --
   - slug: impounded-vehicle
     title: Impounded Vehicle
@@ -2723,22 +3039,67 @@ missions:
   - slug: by-invitation-only
     title: Capri Cops (By Invitation Only)
     chapter: tits-ass-drug-money
-    kind: optional
+    kind: strangers-and-freaks
     character: both
     opens_after: welcome-to-vice-city
-    closes_at: the-cartel-heist
-    note: "A secret Chapter 3 job that starts when a crooked Capri cop arrests you near Beacon Circle, or when you surrender at one or two stars. Do it before the chapter ends."
+    closes_at: never
+    note: "A secret job with no map marker. Go up to the officers outside the Capri police station, keep interrupting when they talk to you, then let them arrest you. Surrendering in Capri at one or two stars can work too, but it may end in a normal bust if the local cops don't know you yet. A black screen instead of the usual busted one means it has started. Do it before your criminal profile gets too violent: at Irredeemable, which is permanent, police shoot on sight and you can't surrender. Take the CPD Moreland 850 from the open police car trunk before you leave. Counts toward the Strangers & Freaks trophy."
     area: capri
     evidence:
-      basis: safe-bound
-      note: "IGN's CPD Moreland 850 page confirms the mission, the surrender trigger in Capri and the shotgun in the police car's trunk. Only gtabase gives Chapter 3 and both characters; no source gives a missable or post-story statement, so the chapter gate is used instead of never. Round 11, owner ruling 2026-12-17."
+      basis: explicit-source
+      note: "Never closes and counts as a Strangers & Freaks strand (owner ruling 2026-12-31). This replaces the 2026-12-17 chapter gate, whose reason (no source with a post-story statement) no longer holds: PowerPyx's Strangers & Freaks index (2026-12-27) lists it under Any Chapter with no missable mark and says trophy strands stay after the story, which is enough under ADR 0008. KeenGamer leaves it off its missable list, and one Reddit player reports doing it in Chapter 4 (1y1hupe). No completion after the story is on record; one Reddit player says it can be done then (1yofa25), without describing their own run. Opener: PowerPyx says any chapter, gtabase says Chapter 3, so the later opening is kept. Trophy: PowerPyx (walkthrough 2026-12-25) says it counts; KeenGamer (2026-12-14) offers it as an extra option; three Reddit players report it counting (1yl6asb, 1yt1394, 1y458ut) and one says it did not count (1yj31ig). VI Field Guide disagrees: its secret missions page gives none of its listed missions a trophy, and its 100% route names eight counting strands without this one. Trigger: PowerPyx gives the police station; IGN and gtabase say a surrender works once the cops know you. Profile: KeenGamer's police guide says Surrender disappears at Psycho and Irredeemable, and PowerPyx says police shoot on sight at Irredeemable, which is permanent; postgame players at Irredeemable report being locked out (1yl6asb, 1ycpi6o). Shotgun: PowerPyx says it can be collected later in the backyard; VI Field Guide says it is gone and gtabase says it may be, so the safe advice is kept. Round 13."
     sources:
+      - url: https://www.powerpyx.com/gta-6-by-invitation-only-walkthrough/
+        title: "PowerPyx: By Invitation Only walkthrough"
+        accessed: "2026-12-31"
+      - url: https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/
+        title: "PowerPyx: all Strangers & Freaks side missions"
+        accessed: "2026-12-31"
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/
+        title: "KeenGamer: all Strangers and Freaks missions list"
+        accessed: "2026-12-31"
       - url: https://www.gtabase.com/gta-6/strangers/by-invitation-only
         title: "gtabase: By Invitation Only (Capri Cops)"
-        accessed: "2026-11-26"
+        accessed: "2026-12-31"
       - url: https://www.ign.com/wikis/gta-6/CPD_Moreland_850
         title: "IGN: CPD Moreland 850"
-        accessed: "2026-12-17"
+        accessed: "2026-12-31"
+      - url: https://www.keengamer.com/articles/guides/gta-6-police-guide-agencies-capri-cops-and-robbery-escapes/
+        title: "KeenGamer: police guide (Capri cops, surrender by profile tier)"
+        accessed: "2026-12-31"
+      - url: https://www.powerpyx.com/gta-6-criminal-profile-explained/
+        title: "PowerPyx: GTA 6 criminal profile explained"
+        accessed: "2026-11-30"
+      - url: https://vifieldguide.com/guides/secret-missions/
+        title: "VI Field Guide: secret missions"
+        accessed: "2026-12-31"
+      - url: https://vifieldguide.com/guides/100-percent-route/
+        title: "VI Field Guide: 100% route"
+        accessed: "2026-12-31"
+      - url: https://vifieldguide.com/guides/missables/
+        title: "VI Field Guide: missables"
+        accessed: "2026-12-31"
+      - url: https://www.reddit.com/comments/1y1hupe/_/19uk1bn4i485d/
+        title: "Reddit r/GTA6unmoderated: first-hand, done in Chapter 4"
+        accessed: "2026-12-31"
+      - url: https://www.reddit.com/comments/1yl6asb/_/19ue3jyjn25k1/
+        title: "Reddit r/GTA6: first-hand, trophy counter went from 6/8 to 7/8"
+        accessed: "2026-12-31"
+      - url: https://www.reddit.com/comments/1yofa25/
+        title: "Reddit: a player says it can be done after the story"
+        accessed: "2026-12-31"
+      - url: https://www.reddit.com/comments/1yt1394/
+        title: "Reddit: trophy progress from By Invitation Only (first-hand)"
+        accessed: "2026-12-31"
+      - url: https://redd.it/1y458ut
+        title: "r/Trophies: which Strangers and Freaks missions count"
+        accessed: "2026-12-31"
+      - url: https://www.reddit.com/comments/1yj31ig/
+        title: "Reddit r/Trophies: a player says it did not count"
+        accessed: "2026-12-31"
+      - url: https://www.reddit.com/comments/1ycpi6o/
+        title: "Reddit: locked out at Irredeemable after the story"
+        accessed: "2026-12-31"
   - slug: no-paws-clause
     title: No Paws Clause
     chapter: tits-ass-drug-money
@@ -2773,3 +3134,212 @@ missions:
       - url: https://www.reddit.com/comments/1yozww1/
         title: "Reddit: never came back after Chase died in a crash (first-hand)"
         accessed: "2026-12-24"
+  - slug: president-russos-bunkers
+    title: President Russo's Bunkers
+    chapter: tits-ass-drug-money
+    kind: optional
+    character: both
+    opens_after: welcome-to-vice-city
+    closes_at: never
+    note: "A secret job with no map marker. By day, talk to the man sitting at the Friends of Freedom memorial in Downtown, then search his apartment in Little Cuba. The clues lead to a bunker on Sharktooth Island (door 010317, safe 2975) and a hatch in the woods by Big Pine (keypad 085355). Whoever sits in the chair in the second bunker and sees it through gets a permanent max Focus boost, so switch first if you want it on the other character. Pick up the Russo's 1922, Cold War 556 and Brainwasher 1922 along the way."
+    area: vice-city
+    evidence:
+      basis: two-sources
+      note: "Steps, codes and guns: PowerPyx, Vandal and GameWith. IGN backs the start and the Focus boost, and found the man absent at 3:00 AM and present at 7:30 AM. Opener: PowerPyx says any chapter; GameWith files it under Chapter 2 but its info box says after the story, marked under investigation; KeenGamer, gtabase and VI Field Guide say Chapter 3. The Chapter 3 opener is used (ADR 0008) and GameWith's provisional value is set aside. closes_at never: PowerPyx's index lists it with no Missable tag and says untagged quests stay available after the story. Boost for one character: Vandal and VI Field Guide. Tank: PowerPyx says it seems to vanish after one drive, but Vandal and GameWith say it respawns, so the note leaves it out. Round 13."
+    sources:
+      - url: https://www.powerpyx.com/gta-6-president-russo-brainwashing-easter-egg-walkthrough/
+        title: "PowerPyx: President Russo (Brainwashing) walkthrough"
+        accessed: "2026-12-31"
+      - url: https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/
+        title: "PowerPyx: all Strangers & Freaks side missions"
+        accessed: "2026-12-31"
+      - url: https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/bunker-presidencial
+        title: "Vandal: presidential bunker (Spanish)"
+        accessed: "2026-12-31"
+      - url: https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/mejoras-permanentes
+        title: "Vandal: permanent upgrades (Spanish)"
+        accessed: "2026-12-31"
+      - url: https://gamewith.jp/gta6/590083
+        title: "GameWith JP: President Russo event (Japanese)"
+        accessed: "2026-12-31"
+      - url: https://www.ign.com/wikis/gta-6/Russo%27s_1922
+        title: "IGN: Russo's 1922"
+        accessed: "2026-12-31"
+      - url: https://www.ign.com/wikis/gta-6/Permanent_Stat_Boosts
+        title: "IGN: permanent stat boosts"
+        accessed: "2026-12-31"
+      - url: https://vifieldguide.com/guides/mysteries/
+        title: "VI Field Guide: mysteries"
+        accessed: "2026-12-31"
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/
+        title: "KeenGamer: all Strangers and Freaks missions list"
+        accessed: "2026-12-31"
+      - url: https://www.gtabase.com/gta-6/strangers/president-russos-bunkers
+        title: "gtabase: President Russo's Bunkers"
+        accessed: "2026-12-31"
+  - slug: lake-tallaloko-cabin
+    title: Lake Tallaloko Cabin
+    chapter: tits-ass-drug-money
+    kind: optional
+    character: both
+    opens_after: welcome-to-vice-city
+    closes_at: never
+    note: "A secret job with no map marker. Photograph two emails with the on-screen prompt, because reading them isn't enough. One is on the office computer at Poppers in Watson Bay. The other is in the Burg facility underwater west of Mile Zero Air Station, so bring scuba gear. Make a manual save before you go in. Then slip into the guarded resort on the west shore of Lake Tallaloko, get into the Evergreen cabin and enter 7304 at the locked door upstairs. Take the Tallaloko Knife and the jewelry. The Beast Chino should be outside afterwards. Don't park in front of the cabin, or it may not appear. Take it and register it right away, as it may not come back."
+    area: lummox-county
+    evidence:
+      basis: two-sources
+      note: "Photo step and code: PowerPyx and VGC (its own testing); KeenGamer agrees but may follow VGC. Knife in the Evergreen cabin: also IGN and Vandal. Opener: PowerPyx says during or after Chapter 2; VGC, KeenGamer and gtabase need Chapter 2 finished, so the later opening is used (ADR 0008). closes_at never: PowerPyx's index lists it with no Missable tag and says untagged quests stay available after the story. Facility: PowerPyx says Burg Facility 1, and VGC, KeenGamer and gtabase put it west of Mile Zero Air Station, which matches; VI Field Guide says Burg Facility 5, east of Key Lento. PowerPyx's title is Lake Tallaloko Locked Cabin; 'Locked' is dropped because area-sheet text may not say it. Beast Chino loss: PowerPyx tags it MISSABLE and says it might not respawn; gtabase relays members saying it never returns; three Reddit players in one thread say it no longer appears for them, one after many reloads. KeenGamer gives no loss warning. Blocked spawn: one Reddit player. First-hand Reddit: one player saw it appear after taking the knife, one finished the job and never saw it, one missed it and could not get it to spawn again. Front door: a first-hand test found the Poppers photo alone unlocks it; whether the keypad needs both is untested, so both are kept. Jewelry value is split (IGN over $7,000, others over $60,000), so no figure. Round 13."
+    sources:
+      - url: https://www.powerpyx.com/gta-6-lake-tallaloko-locked-cabin-easter-egg-walkthrough/
+        title: "PowerPyx: Lake Tallaloko Locked Cabin walkthrough"
+        accessed: "2026-12-31"
+      - url: https://www.powerpyx.com/gta-6-retro-standout-vehicle-locations/
+        title: "PowerPyx: Retro standout vehicle locations"
+        accessed: "2026-12-31"
+      - url: https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/
+        title: "PowerPyx: all Strangers & Freaks side missions"
+        accessed: "2026-12-31"
+      - url: https://www.videogameschronicle.com/guide/how-to-open-the-evergreen-cabin-and-get-the-tallaloko-knife-in-gta-6/
+        title: "VGC: how to open the Evergreen cabin"
+        accessed: "2026-12-31"
+      - url: https://www.keengamer.com/articles/guides/gta-6-how-to-get-the-tallaloko-knife/
+        title: "KeenGamer: how to get the Tallaloko Knife"
+        accessed: "2026-12-31"
+      - url: https://www.ign.com/wikis/gta-6/Tallaloko_Knife
+        title: "IGN: Tallaloko Knife"
+        accessed: "2026-12-31"
+      - url: https://www.gtabase.com/gta-6/vehicles/beast-chino
+        title: "gtabase: Beast Chino"
+        accessed: "2026-12-31"
+      - url: https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/variantes
+        title: "Vandal: weapon variants (Spanish)"
+        accessed: "2026-12-31"
+      - url: https://vifieldguide.com/guides/mysteries/
+        title: "VI Field Guide: mysteries"
+        accessed: "2026-12-31"
+      - url: https://www.reddit.com/comments/1yvmj67/_/19uwelk5z9h44/
+        title: "Reddit: Poppers photo alone unlocked the cabin (first-hand)"
+        accessed: "2026-12-31"
+      - url: https://www.reddit.com/comments/1ymh1xd/
+        title: "Reddit: Beast Chino never appeared after the cabin (first-hand)"
+        accessed: "2026-12-31"
+      - url: https://www.reddit.com/comments/1yho6dw/_/19u8ewdoc8z6o/
+        title: "Reddit: Beast Chino appeared after taking the knife (first-hand)"
+        accessed: "2026-12-31"
+      - url: https://www.reddit.com/comments/1yho6dw/_/19ujz09ol46qr/
+        title: "Reddit: missed the Beast Chino and it won't spawn (first-hand)"
+        accessed: "2026-12-31"
+      - url: https://www.reddit.com/comments/1ya1nid/_/19tt9vb4bpgcl/
+        title: "Reddit: Beast Chino never reappeared after many reloads (first-hand)"
+        accessed: "2026-12-31"
+      - url: https://www.reddit.com/comments/1yvue1r/_/19uuiym782xc4/
+        title: "Reddit: Beast Chino does not spawn if its spot is blocked (first-hand)"
+        accessed: "2026-12-31"
+  - slug: mushroom-trip
+    title: Mushroom Trip
+    chapter: tits-ass-drug-money
+    kind: optional
+    character: both
+    opens_after: welcome-to-vice-city
+    closes_at: never
+    note: "A secret with no map marker. At the work site on the southeast shore of Lake Tallaloko, just north of Millport, walk into the open orange shipping container and eat what's on the table. Reach the end of the strange obstacle course for a permanent max stamina boost and a new tattoo to buy. Only the one who eats it gets the boost, so do it once as Jason and once as Lucia. Giving up partway pays nothing. Finish raiding the weed farm next door first, because it can vanish from the map for a while after the trip."
+    area: millport
+    evidence:
+      basis: safe-bound
+      note: "Place, trigger and reward: PowerPyx and IGN (tier A, independent; IGN says the east side of the lake). Opening: PowerPyx says any chapter; KeenGamer, gtabase's text and GTABoom's own run as Jason say free roam; gtabase's stat-boost article says Chapter 1 and only its info box says Chapter 2. Welcome to Vice City is the conservative gate already used for Lummox County and Millport entries (ADR 0008). closes_at never: listed unmarked on PowerPyx's index; no source names a cutoff. Boost for the eater only: PowerPyx, gtabase, VI Field Guide. Each lead can earn it once: KeenGamer says so outright, GTABoom ran it with both, and IGN's 'Jason or Lucia' doesn't settle it. Whether one lead can repeat it is unknown (KeenGamer). Weed farm: several first-hand players in one Reddit thread lost it after the trip; two saw it come back. Round 13 (r13-new-mushroom-trip)."
+    sources:
+      - url: https://www.powerpyx.com/gta-6-mushroom-easter-egg/
+        title: "PowerPyx: mushroom easter egg"
+        accessed: "2026-12-31"
+      - url: https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/
+        title: "PowerPyx: all Strangers & Freaks side missions"
+        accessed: "2026-12-31"
+      - url: https://www.ign.com/wikis/gta-6/Permanent_Stat_Boosts
+        title: "IGN: permanent stat boosts"
+        accessed: "2026-12-31"
+      - url: https://www.gtabase.com/gta-6/strangers/mushroom-trip
+        title: "gtabase: Mushroom Trip"
+        accessed: "2026-12-31"
+      - url: https://www.gtabase.com/gta-6/articles/all-permanent-stat-boost-missions-in-gta-6
+        title: "gtabase: all permanent stat boost missions"
+        accessed: "2026-12-31"
+      - url: https://vifieldguide.com/guides/stat-boosts/
+        title: "VI Field Guide: stat boosts"
+        accessed: "2026-12-31"
+      - url: https://www.reddit.com/comments/1ybd4ks/
+        title: "Reddit: the weed farm vanished after the trip (first-hand)"
+        accessed: "2026-12-31"
+      - url: https://www.keengamer.com/articles/guides/gta-6-how-to-enter-and-escape-the-backrooms/
+        title: "KeenGamer: how to enter and escape the Backrooms"
+        accessed: "2026-12-31"
+      - url: https://www.gtaboom.com/gta-6-mushroom-trip-location-and-rewards-how-to-get-a-permanent-stamina-boost-467c
+        title: "GTABoom: Mushroom Trip location and rewards"
+        accessed: "2026-12-31"
+  - slug: ghost-ship
+    title: Ghost Ship
+    chapter: tits-ass-drug-money
+    kind: optional
+    character: both
+    opens_after: welcome-to-vice-city
+    closes_at: never
+    note: "A secret with no map marker. Go alone by boat to St. Lucia Lighthouse on Little Hardin Island and be there just before midnight, with a metal detector and binoculars. Climb to the top to see the two ghosts, look at the photo by the stairs, then read the log book in the house on the islet to the northwest. Take the scuba gear from the boat at the north dock and head just east of the lighthouse until fog closes in. Dive there for the Cursed Knife, in a small sunken boat. Back at the top, your binoculars pick out the ship. Try to finish before sunrise, as the knife may not show up on a later night. If you do have to come back and the log book is gone, follow the shore to the east side at night anyway and dive where the fog closes in."
+    area: leonard-county
+    evidence:
+      basis: safe-bound
+      note: "Steps and the knife: PowerPyx, IGN and KeenGamer (tier A), plus first-hand Reddit play. Time: PowerPyx 10 pm to 5 am, IGN about 11:30 PM, KeenGamer around midnight, with the dive about 1:30 AM. Alone: PowerPyx only ('solo only'); one player with both leads there found the boat but no knife (Reddit 1ybwz6o). Later nights are split: several players got no knife on return (1yxh60z, 1y69e8m), others came back without the ghosts or journal and still got it (1yxh60z comment 19uwylzex5mw5, 1y69e8m comment 19u8c46sh90zk), and VI Field Guide says nothing is lost. Opening: PowerPyx says any chapter; Welcome to Vice City is the latest plausible bound and the lighthouse's own gate (ADR 0008). closes_at never: listed unmarked on PowerPyx's index; no source names a cutoff. Round 13 (r13-new-ghost-ship)."
+    sources:
+      - url: https://www.powerpyx.com/gta-6-ghost-ship-easter-egg-walkthrough/
+        title: "PowerPyx: Ghost Ship walkthrough"
+        accessed: "2026-12-31"
+      - url: https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/
+        title: "PowerPyx: all Strangers & Freaks side missions"
+        accessed: "2026-12-31"
+      - url: https://www.ign.com/wikis/gta-6/Unique_Melee_Weapon_Variants
+        title: "IGN: unique melee weapon variants"
+        accessed: "2026-12-31"
+      - url: https://www.keengamer.com/articles/guides/gta-6-ghost-ship-walkthrough-and-cursed-knife-location/
+        title: "KeenGamer: Ghost Ship walkthrough and Cursed Knife location"
+        accessed: "2026-12-31"
+      - url: https://www.reddit.com/comments/1yxh60z/
+        title: "Reddit: the knife on a later night (first-hand, mixed)"
+        accessed: "2026-12-31"
+      - url: https://www.reddit.com/comments/1yxh60z/_/19uwylzex5mw5/
+        title: "Reddit: came back and still got the knife (first-hand)"
+        accessed: "2026-12-31"
+      - url: https://vifieldguide.com/guides/mysteries/
+        title: "VI Field Guide: mysteries"
+        accessed: "2026-12-31"
+      - url: https://www.reddit.com/comments/1y69e8m/_/19u8c46sh90zk/
+        title: "Reddit: got the knife on a later night without the journal (first-hand)"
+        accessed: "2026-12-31"
+      - url: https://www.reddit.com/comments/1ybwz6o/
+        title: "Reddit: boat but no knife with both leads there (first-hand)"
+        accessed: "2026-12-31"
+  - slug: drug-deal-sniper
+    title: Drug Deal Sniper
+    chapter: tits-ass-drug-money
+    kind: optional
+    character: both
+    opens_after: welcome-to-vice-city
+    closes_at: never
+    note: "A secret with no map marker. Go after about 9:30 pm, ideally alone, to the open top floor of the parking garage by Aichi Condominiums, at the north end of Washington Beach. If the man in the blue convertible isn't there, try again around midnight. Wait near him until he is shot, empty his trunk and leave before the police come. Three unique sniper rifles are then on nearby roofs: the top of Aichi, the red-lit tower with the helipad and the tower south of that. You can collect them later. You only carry two long guns, so the third swaps one out."
+    area: vice-beach
+    evidence:
+      basis: safe-bound
+      note: "Event, place and the three rifles: PowerPyx and IGN (tier A, independent). Time: PowerPyx right around midnight, IGN about 9:30 PM, VI Field Guide and GTABoom after 9 PM. Alone: PowerPyx only ('solo'); GTABoom's author had both leads there, so it may not be needed. Collect later: PowerPyx. Two long guns: GTABoom and VI Field Guide. Trunk value is split (IGN $1,295), so no figure. Opening: PowerPyx says any chapter; Welcome to Vice City is the latest plausible bound for Vice City (ADR 0008). closes_at never: PowerPyx's index says quests stay available after the story unless marked missable, and this one is unmarked; no source names a cutoff. The title is PowerPyx's label; no in-game name is known. A separate street shooting of a man with a ferry ticket is not this event. Round 13 (r13-new-drug-deal-sniper)."
+    sources:
+      - url: https://www.powerpyx.com/gta-6-drug-deal-sniper-random-encounter-walkthrough/
+        title: "PowerPyx: Drug Deal Sniper walkthrough"
+        accessed: "2026-12-31"
+      - url: https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/
+        title: "PowerPyx: all Strangers & Freaks side missions"
+        accessed: "2026-12-31"
+      - url: https://www.ign.com/wikis/gta-6/IAA_SMS-01
+        title: "IGN: IAA SMS-01"
+        accessed: "2026-12-31"
+      - url: https://www.gtaboom.com/gta-6-sniper-alien-abduction-easter-egg-cc23
+        title: "GTABoom: sniper and UFO easter egg"
+        accessed: "2026-12-31"
+      - url: https://vifieldguide.com/guides/secret-missions/
+        title: "VI Field Guide: secret missions"
+        accessed: "2026-12-31"

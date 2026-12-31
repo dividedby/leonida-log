@@ -270,8 +270,8 @@ items:
     verified: true
     evidence:
       basis: best-guess
-      note: "PowerPyx and gtabase say the cooldown between sales is about 1-2 minutes, GazzaMontana says a few seconds and HarmNone about 5 minutes; nobody timed it or said whether it is real or in-game time."
-    how_to: "Steal cars with no tracker and sell them to Moses. Pay varies a lot with the car: the scan card shows the sell value, such as $1,150 for an Imponte '77 Phoenix and $7,645 for a Vapid Firebug Dominator. Most early cars fetch only around $400, better ones $1,000 to $3,000. Expect a cooldown of a minute or two between sales. Take them from the main road in Port Gellhorn rather than near his garage. It's slow for big money but fine for reaching $15,000."
+      note: "Best guess is the cooldown length only: PowerPyx and gtabase say about 1-2 minutes between sales, GazzaMontana says a few seconds and HarmNone about 5 minutes; nobody timed it or said whether it is real or in-game time. The game's own text confirms both a wait after each sale and a separate daily budget. The daily budget is two-source: the game text, and first-hand play (the same notice in a clip of an alanzoka livestream; the clip's narration is an AI voice, so only the footage counts). No source gives the amount or what raises it."
+    how_to: "Steal cars with no tracker and sell them to Moses. Pay varies a lot with the car: the scan card shows the sell value, such as $1,150 for an Imponte '77 Phoenix and $7,645 for a Vapid Firebug Dominator. Most early cars fetch only around $400, better ones $1,000 to $3,000. Expect a cooldown of a minute or two between sales. He also has a daily spending limit: once he reaches it, he won't buy again until the next day. Take them from the main road in Port Gellhorn rather than near his garage. It's slow for big money but fine for reaching $15,000."
     location: Moses' auto shop, Port Gellhorn.
     poi: moses-auto-shop
     sources:
@@ -293,6 +293,15 @@ items:
       - url: https://www.gtabase.com/gta-6/strangers/collect-moses-gift
         title: "gtabase: Collect Moses' Gift stranger mission"
         accessed: "2026-11-29"
+      - url: https://www.youtube.com/watch?v=LPUK09fRzv4
+        title: "Mercado Pixel (YouTube): alanzoka livestream clip, Moses' daily limit notice at 00:07"
+        accessed: "2026-12-31"
+      - url: https://www.youtube.com/watch?v=ayLjBDKcS7A
+        title: "Happy Albert Plays (YouTube): selling cars to Moses, daily limit"
+        accessed: "2026-12-31"
+      - url: https://github.com/psviethoa/gta6-text-lang
+        title: "psviethoa/gta6-text-lang: en-US text, build 1.0.2.1"
+        accessed: "2026-12-31"
 
   - id: range-focus
     title: Train Focus at Rodgers Ranch
