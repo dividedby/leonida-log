@@ -260,14 +260,14 @@ describe("romanceView", () => {
       expect(romanceView(placed, "m5", none)?.locked).toBeNull();
     });
 
-    it("on the real data, shows three rows and one locked at Coming Home, unlocking at Ocean Beach", () => {
+    it("on the real data, shows three rows and two locked at Coming Home, the first unlocking at Swamped", () => {
       const view = romanceView(real, "coming-home", none);
       expect(rowIds(view)).toEqual([
         "house-repairs",
         "relationship-building",
         "buy-lucia-a-necklace",
       ]);
-      expect(view?.locked).toEqual({ count: 1, unlockTitle: "Ocean Beach" });
+      expect(view?.locked).toEqual({ count: 2, unlockTitle: "Swamped" });
     });
   });
 });

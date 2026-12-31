@@ -808,3 +808,46 @@ items:
       - url: https://www.vicecitytracker.com/missables
         title: "Vice City Tracker: missables"
         accessed: "2026-11-26"
+  - id: share-news-with-lucia
+    title: Share the news with Lucia back home
+    category: Romance
+    before_gate: tourist-trap
+    visible_after_mission: swamped
+    lost_at_mission: don-gone
+    verified: true
+    romance: true
+    evidence:
+      basis: two-sources
+      note: "romance: true (ADR 0019): the prompt moves the meter. The prompt is Mention Brian's Retirement, at home a week after the job, inside Swamped's closing scene, so lost_at is the next main mission (in-mission choice). Rise: IGN, PowerPyx and KeenGamer. Later drop if silent: KeenGamer (tier A, two pages: Cal lets it slip in Recalibration), with NoobFeed, TechWiser and VI Field Guide agreeing; PowerPyx says only that the boost is skipped. Timed: NoobFeed, TechWiser and VI Field Guide. NoobFeed and TechWiser say a timeout counts as silence, but what a timeout does is unsettled: one player who missed the prompt got the argument (r/GTA6 1yrlkor), while others there say or assume it auto-presses to telling her, so the text leaves the timeout out. First-hand, keeping quiet lowered the meter: one player saw it drop (Reddit, 2026-12-23), and another lost a whole relationship level on a second playthrough (r/GirlsGTA 1ythmfr). Footage transcripts (Dan Allen Gaming) show she leaves the later meal either way; the argument is reported only after silence, so the text does not say telling her avoids a row. The size of the change is unsettled and left out. The text names neither the news nor the later scene. Round 13."
+    how_to: "When you're back home with Lucia at the end of the job, take the prompt to tell her the news. It raises the relationship meter. The prompt is only up for a short time, and keeping quiet lowers the meter later."
+    sources:
+      - url: https://www.ign.com/wikis/gta-6/Swamped_Walkthrough
+        title: "IGN: Swamped walkthrough"
+        accessed: "2026-12-31"
+      - url: https://www.powerpyx.com/gta-6-swamped-walkthrough/
+        title: "PowerPyx: Swamped walkthrough"
+        accessed: "2026-12-31"
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-major-story-choices-and-their-consequences/
+        title: "KeenGamer: all major story choices and their consequences"
+        accessed: "2026-12-31"
+      - url: https://www.keengamer.com/articles/guides/gta-6-all-story-mission-choices-and-consequences/
+        title: "KeenGamer: all story mission choices and consequences"
+        accessed: "2026-12-31"
+      - url: https://www.noobfeed.com/articles/gta-6-mention-brians-retirement-to-lucia
+        title: "NoobFeed: the retirement prompt and both outcomes"
+        accessed: "2026-12-31"
+      - url: https://techwiser.com/should-you-mention-brians-retirement-in-gta-6/
+        title: "TechWiser: the retirement prompt and both outcomes"
+        accessed: "2026-12-31"
+      - url: https://vifieldguide.com/walkthrough/swamped/
+        title: "VI Field Guide: Swamped"
+        accessed: "2026-12-31"
+      - url: https://www.reddit.com/comments/1yrlkor/_/19ukiq9e1c8yo/
+        title: "Reddit: player who kept quiet saw the relationship drop"
+        accessed: "2026-12-31"
+      - url: https://www.reddit.com/comments/1ythmfr/
+        title: "Reddit r/GirlsGTA (first-hand): silence on a second playthrough cost a relationship level"
+        accessed: "2026-12-31"
+      - url: https://www.youtube.com/watch?v=Ad6M80lotys
+        title: "Dan Allen Gaming (YouTube): footage of the later meal"
+        accessed: "2026-12-31"

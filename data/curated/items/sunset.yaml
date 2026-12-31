@@ -191,13 +191,12 @@ items:
     category: Vehicles
     before_gate: sunset
     visible_after_mission: ocean-beach
-    lost_at_mission: sunset
-    verified: false
+    verified: true
     requires: ultimate
     evidence:
-      basis: safe-bound
-      note: "PowerPyx says it is only available during Chapter 4 (copied by Tech4Gamers, egamers, Consolyte and gtabase); GameSpot, GamesRadar+, VGC, Red Bull and Game8 EN give no expiry, and no source names a closing mission, so the chapter gate is used. Location and opening are settled; first-hand Reddit players say the map icon may not show until you are near the Y Hotel (round 10 research)."
-    how_to: If you own the Ultimate Edition, claim the Shitzu Squalo from the canal dock just left of the Y Hotel on Washington Beach during this chapter, before the gate. Its map icon may not appear until you are close to the Y Hotel.
+      basis: first-hand
+      note: "Not lost at the gate. Under YouTube VhyZ4SkXH1o one player who bought the Ultimate Edition after reaching Chapter 5 got the boat by reloading near the dock, and two more got it after finishing the story; the video's creator also reports it after the story. Reddit players report it in Chapter 5 and after the story (1yjcoiv, 1yqpmak). PowerPyx's Ultra Luxe page (modified 2026-12-20) says it can still be found there after the story, against its older rewards page (2026-11-30), which says Chapter 4 only and was copied by Tech4Gamers, egamers, Consolyte and gtabase. Dissent: some players can't find it later (1yxccke, 1yqpmak, 1ybb2ud), and one player under the same video says the in-game edition description limits it to Chapter 4 (not confirmed), but it also goes missing during Chapter 4 (1y4sogw, 1y7utre), and a reload or full restart often brings it back, so a loading fault is likelier than a cutoff. Location and opening are settled; the map icon may not show until you are near the Y Hotel."
+    how_to: If you own the Ultimate Edition, take the Shitzu Squalo from the canal dock just left of the Y Hotel on Washington Beach. It isn't lost at the gate. Its map icon may not appear until you are close to the Y Hotel. If the boat isn't there, save near the dock and load that save, or close the game fully and restart it.
     location: Washington Beach canal, just left of the Y Hotel.
     area: vice-beach
     sources:
@@ -225,6 +224,27 @@ items:
       - url: https://www.reddit.com/comments/1ybb2ud/_/19tk25p0z0rt1/
         title: "r/gtaonlinecommunity (first-hand): the Squalo doesn't always show on the map"
         accessed: "2026-12-10"
+      - url: https://www.powerpyx.com/gta-6-ultra-luxe-standout-vehicle-locations/
+        title: "PowerPyx: Ultra-Luxe standout vehicle locations"
+        accessed: "2026-12-31"
+      - url: https://www.youtube.com/watch?v=VhyZ4SkXH1o
+        title: "Thomas Trophy Tutorials: Shitzu Squalo (video; first-hand comments)"
+        accessed: "2026-12-31"
+      - url: https://www.reddit.com/comments/1yjcoiv/
+        title: "r/GTA6 (first-hand): the Squalo is still usable after Chapter 4"
+        accessed: "2026-12-31"
+      - url: https://www.reddit.com/comments/1yqpmak/_/19uhlqnz93h2a/
+        title: "Reddit 1yqpmak: first-hand, the Squalo in Chapter 5 and after the story"
+        accessed: "2026-12-31"
+      - url: https://www.reddit.com/comments/1yxccke/
+        title: "Reddit: the Squalo could not be found later (first-hand)"
+        accessed: "2026-12-31"
+      - url: https://www.reddit.com/comments/1y4sogw/
+        title: "Reddit: the Squalo missing during Chapter 4 (first-hand)"
+        accessed: "2026-12-31"
+      - url: https://www.reddit.com/comments/1y7utre/
+        title: "Reddit: the Squalo missing during Chapter 4, second report (first-hand)"
+        accessed: "2026-12-31"
 
   - id: dwnplys-k17
     title: Grab DWNPLY's K17 at the end of Headliners
