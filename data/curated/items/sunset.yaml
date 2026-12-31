@@ -4,7 +4,8 @@
 # states it outright. A single source that is AI-drafted or AI-assisted (The
 # Games Wiki says so in its footer; gaming.net too) never counts as that one
 # explicit source, so items resting only on it stay verified: false.
-# Items here close before the gate in Chapter 4 or advise on the gate itself.
+# Items here close before the gate in Chapter 4, advise on the gate itself or, like
+# dragon-gate-furia, have no cutoff.
 # Manual saving is blocked after the front-desk note (first-hand, several players;
 # see sunset-manual-save) and is folded into that item's how_to, not a separate
 # entry. Saving returns between missions later in the closed stretch (see the
@@ -244,6 +245,47 @@ items:
         accessed: "2026-12-31"
       - url: https://www.reddit.com/comments/1y7utre/
         title: "Reddit: the Squalo missing during Chapter 4, second report (first-hand)"
+        accessed: "2026-12-31"
+
+  - id: dragon-gate-furia
+    title: Take the Dragon Gate Furia outside the Y Hotel
+    category: Vehicles
+    before_gate: sunset
+    visible_after_mission: adventures-in-babysitting
+    verified: true
+    evidence:
+      basis: first-hand
+      note: "Listed with no cutoff (owner ruling 2026-12-31). Not lost at the gate: PowerPyx and VI Field Guide say Chapter 4 only (they agree fact for fact, so counted once), but eight accounts report the encounter later, six after the story and two in Chapter 5 (Reddit 1ytacs2, 1y5f5h0 and 1ynznfl; a comment under YouTube VlcL97XeED4). At least three had not seen the driver before. One of the eight has used a save editor and one has no visible history. The trigger is unreliable in either chapter: one player failed repeatedly in Chapter 5 (1ynznfl) and another about 60 to 100 times in Chapter 4 (1yum8ae). Handing the car to a buyer took it with no choice offered (1y5f5h0, 1ynznfl). Several players who sold, wrecked or lost the car say it never came back, but one who failed to reach a garage got a second encounter (1ytacs2); permanent loss is not proven. Visibility: three first-hand players met the driver at the start of Chapter 4 (1ynznfl), PowerPyx says it seems to happen later in the chapter, and its author saw it after Dirty Work. That is one sighting, not a stated opening, so the next main mission is kept as the latest plausible value (ADR 0008). VI Field Guide alone says it isn't needed for 100%. Round 13 (r12-new-dragon-gate-furia)."
+    how_to: "Walk into the Y Hotel, then leave through the front door. At some point a driver races up and parks a Dragon Gate Furia outside, and you can take it. The timing is random, so if nobody shows, save, reload and try again, or come back another day. To keep it, register it straight away. Don't sell it or take it to a buyer such as Randy, who can buy it on the spot, and don't leave it unregistered, as it may not come back."
+    location: Outside the front entrance of the Y Hotel, Washington Beach.
+    area: vice-beach
+    sources:
+      - url: https://www.powerpyx.com/gta-6-ultra-luxe-standout-vehicle-locations/
+        title: "PowerPyx: Ultra-Luxe standout vehicle locations"
+        accessed: "2026-12-31"
+      - url: https://vifieldguide.com/guides/missables/
+        title: "VI Field Guide: missables"
+        accessed: "2026-12-31"
+      - url: https://www.reddit.com/comments/1ytacs2/
+        title: "Reddit 1ytacs2: first-hand, the Furia driver after the story"
+        accessed: "2026-12-31"
+      - url: https://www.reddit.com/comments/1y5f5h0/_/19tqsfk80a484/
+        title: "Reddit 1y5f5h0: first-hand, the Furia driver in Chapter 5"
+        accessed: "2026-12-31"
+      - url: https://www.reddit.com/comments/1y5f5h0/_/19tmfliatmwo1/
+        title: "Reddit 1y5f5h0: first-hand, the Furia driver after the story"
+        accessed: "2026-12-31"
+      - url: https://www.reddit.com/comments/1ynznfl/
+        title: "Reddit 1ynznfl: first-hand, the Furia driver from the start of Chapter 4 and after the story"
+        accessed: "2026-12-31"
+      - url: https://www.reddit.com/comments/1ynznfl/_/19ueytngaa6xs/
+        title: "Reddit 1ynznfl: first-hand, the Furia driver after the story"
+        accessed: "2026-12-31"
+      - url: https://www.reddit.com/comments/1yum8ae/
+        title: "Reddit 1yum8ae: first-hand, many failed tries in Chapter 4"
+        accessed: "2026-12-31"
+      - url: https://www.youtube.com/watch?v=VlcL97XeED4
+        title: "LaazrGaming: Dragon Gate Furia (video; first-hand comments)"
         accessed: "2026-12-31"
 
   - id: dwnplys-k17

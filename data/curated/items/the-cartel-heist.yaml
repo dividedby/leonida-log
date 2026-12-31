@@ -24,6 +24,8 @@
 # Reward settled by footage: $3,800 for first (Freeway Run), $1,500 for second;
 # The Tab's pistol claim is an outlier. The item stays unverified.
 # Not listed, on purpose: the Y Hotel driveway cars (round 11, owner ruling 2026-12-17). Their only origin, Game8 638531 (2026-11-23), listed them as lost at the Chapter 4 move-in and withdrew that on 2026-12-02: the live revision says the cars can be stolen again once the hotel stops being the safehouse. Beebom, Wanted State, Stealthy Gaming, MetaForge, ofzenandcomputing and gtabase copy the withdrawn text, and no first-hand report confirms even the lock. A lock that ends is not a loss (as relationship-before-sunset).
+# One scripted car outside the hotel, the Dragon Gate Furia, is listed in
+# sunset.yaml with no cutoff (owner ruling 2026-12-31); the driveway cars stay out.
 # Heist prep (crates, Monty, safe practice, towers) is listed by owner ruling
 # 2026-12-28; the text says 'the heist' and gives no vault time or crate count.
 # Not listed, on purpose: what happens in The Cartel Heist itself, the bank-job

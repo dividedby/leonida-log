@@ -754,6 +754,7 @@ describe("real curated data", () => {
         "supply-and-demand": "delivery-day",
         "spin-on-this-trophy": "spin-on-this",
         "fair-game": "veteran-hunted",
+        "lets-go-bowling": "kingpin-bowling-job",
       };
       for (const [id, optional] of Object.entries(finale)) {
         const mission = data.optionalMissions.find((o) => o.slug === optional);

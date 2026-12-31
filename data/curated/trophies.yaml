@@ -500,12 +500,12 @@ trophies:
     grade: Bronze
     kind: side
     requirement: Leave the Kingpin bowling alley job carrying all three of its valuables.
-    visible_after_mission: coffee-break
+    visible_after_mission: afternoon-delight
     links:
       - kingpin-bowling-job
     evidence:
       basis: two-sources
-      note: "VI Field Guide and PowerPyx: after coffee-break; explicitly not missable."
+      note: "VI Field Guide and PowerPyx: after coffee-break, so under the reached rule the gate is the next main mission, the anchor of kingpin-bowling-job (owner ruling 2026-12-31); explicitly not missable."
     sources:
       - url: https://psnprofiles.com/trophies/43531-grand-theft-auto-vi
         title: "PSNProfiles: Grand Theft Auto VI trophies"

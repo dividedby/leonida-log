@@ -516,7 +516,8 @@ missions:
   #   - Kept as items: Donnie's Drop-Off, Meditate with Lucia (balcony-meditation),
   #     Race Against Yago, Collect Felipe's Gift (lost at Power Play, like Bad Driver!),
   #     Hit Avery Pawn (avery-pawn-job, lost at Afternoon Delight).
-  #   - Hit Kingpin Bowling is an optional mission (kingpin-bowling-job, never closes; owner ruling 2026-12-17).
+  #   - Hit Kingpin Bowling is an optional mission (kingpin-bowling-job, never closes; owner ruling 2026-12-17;
+  #     opens at Afternoon Delight, owner ruling 2026-12-31).
   #   - Story-tab steps, not optional and not numbered here: Send Money to Lorena
   #     and Send More Money to Lorena (Chapter 3 BuckMe transfers of $5,000 each, no
   #     deadline). PowerPyx calls them main; IGN tracks them in the story missions
@@ -1253,13 +1254,13 @@ missions:
     chapter: paradise-lost
     kind: side-job
     character: both
-    opens_after: coffee-break
+    opens_after: afternoon-delight
     closes_at: never
     note: A robbery rather than a stranger job, and it pays plenty of cash and unique gear. Kingpin Bowling is a Kolt & Associates operation with three key valuables. The Crowex Octane 'Orca' luxury watch (a Style collectible) sits on a small corner table in the south-east room beside the lanes. The Gutterball Moreland 850 lies on the north-east pool table. The safe is in the small north-east office, through the Storage door by the staff counter. It holds cash; key in 0300, or blow it with a sticky bomb from Ammu-Nation, though the blast burns some of the cash. Taking all three earns the Let's Go Bowling trophy, which pops shortly after you drive away. Anything you leave behind can be collected later, because the alley can be hit again after a cooldown. A secret job in Port Gellhorn can't start while the alley is on cooldown, so robbing it can delay that job.
     area: port-gellhorn
     evidence:
       basis: best-guess
-      note: "Moved from items/checking-out.yaml to 'safe to leave' by owner ruling 2026-12-17. Not lost at the gate: Kingpin Bowling is a Kolt & Associates gang operation, and IGN's illegal operations page says these can be done at any time and aren't tied to a chapter, while PowerPyx says a cleared operation respawns after a while (Game8 JP and GameWith also say the alley comes back; KeenGamer agrees, possibly copying PowerPyx). No source says whether the job card itself, with its scenes, lasts after the story, so closes_at never is a best guess. Valuables: IGN (editor played it) and Game8 JP both name the Crowex Octane 'Orca' watch and cash in the safe (PowerPyx calls the watch a Style collectible), and the owner's own play (first-hand) confirms the three valuables. IGN and Game8 JP say a code opens the safe without a bomb; the value 0300 is from Game8 JP. The sticky-bomb wording comes from PowerPyx and is contradicted by IGN and Game8 JP. The roof hatch tip (one player's report) is left out. No source gives a cash amount. Round 11 (1-disputed-windows#6). Cooldown holding back a secret job: PowerPyx's One For the Road page, plus one first-hand report; a delay, not a loss (KeenGamer and several players met Sal after robbing the alley). The job isn't named in the note because its entry opens one mission later. Round 13."
+      note: "Moved from items/checking-out.yaml to 'safe to leave' by owner ruling 2026-12-17. Not lost at the gate: Kingpin Bowling is a Kolt & Associates gang operation, and IGN's illegal operations page says these can be done at any time and aren't tied to a chapter, while PowerPyx says a cleared operation respawns after a while (Game8 JP and GameWith also say the alley comes back; KeenGamer agrees, possibly copying PowerPyx). No source says whether the job card itself, with its scenes, lasts after the story, so closes_at never is a best guess. Valuables: IGN (editor played it) and Game8 JP both name the Crowex Octane 'Orca' watch and cash in the safe (PowerPyx calls the watch a Style collectible), and the owner's own play (first-hand) confirms the three valuables. IGN and Game8 JP say a code opens the safe without a bomb; the value 0300 is from Game8 JP. The sticky-bomb wording comes from PowerPyx and is contradicted by IGN and Game8 JP. The roof hatch tip (one player's report) is left out. No source gives a cash amount. Round 11 (1-disputed-windows#6). Cooldown holding back a secret job: PowerPyx's One For the Road page, plus one first-hand report; a delay, not a loss (KeenGamer and several players met Sal after robbing the alley). The note doesn't name the job. Round 13. Anchor (owner ruling 2026-12-31): PowerPyx marks the alley once Coffee Break is finished, so under the reached rule it opens at the next main mission."
     sources:
       - url: https://www.powerpyx.com/gta-6-hit-kingpin-bowling-walkthrough/
         title: "PowerPyx: Hit Kingpin Bowling walkthrough"
@@ -1302,7 +1303,7 @@ missions:
     area: port-gellhorn
     evidence:
       basis: safe-bound
-      note: "The job, its steps, the solo rule and the car: PowerPyx (tier A) is explicit; KeenGamer describes the same encounter with details of its own. IGN lists the car as Sal's gift, but in the same words as gtabase, so it isn't counted as separate; players report finishing the job. Opener: PowerPyx says Chapter 2 or later and needs Kingpin Bowling available as a robbery, which it says is marked once Coffee Break is finished; no source names a mission for this job, so afternoon-delight is the latest plausible bound (ADR 0008), and it may turn up sooner. Never: PowerPyx's index lists it under Secret Missions with no Missable tag, and players report doing it in Chapters 3 and 4 and after the story. Cooldown: PowerPyx, plus one player who had to wait for the alley to refresh; KeenGamer and several players say an earlier robbery doesn't block it for good. Failure: PowerPyx says it can trigger and fail; two players never saw it again, and no respawn after a failure is confirmed. Quit ending the job: two player reports only (one saw no return after more than 20 hours). Garage after a failure is split: PowerPyx and some players say the car can be there, others found it empty. gtabase calls the event Revenge on Kolt Associates. No source says it counts toward Strangers and Freaks. Round 13 (r13-new-one-for-the-road)."
+      note: "The job, its steps, the solo rule and the car: PowerPyx (tier A) is explicit; KeenGamer describes the same encounter with details of its own. IGN lists the car as Sal's gift, but in the same words as gtabase, so it isn't counted as separate; players report finishing the job. Opener: PowerPyx says Chapter 2 or later and needs Kingpin Bowling available as a robbery, which it says is marked once Coffee Break is finished; no source names a mission for this job, so it takes the same anchor as that robbery, afternoon-delight (ADR 0008). Never: PowerPyx's index lists it under Secret Missions with no Missable tag, and players report doing it in Chapters 3 and 4 and after the story. Cooldown: PowerPyx, plus one player who had to wait for the alley to refresh; KeenGamer and several players say an earlier robbery doesn't block it for good. Failure: PowerPyx says it can trigger and fail; two players never saw it again, and no respawn after a failure is confirmed. Quit ending the job: two player reports only (one saw no return after more than 20 hours). Garage after a failure is split: PowerPyx and some players say the car can be there, others found it empty. gtabase calls the event Revenge on Kolt Associates. No source says it counts toward Strangers and Freaks. Round 13 (r13-new-one-for-the-road)."
     sources:
       - url: https://www.powerpyx.com/gta-6-one-for-the-road-walkthrough/
         title: "PowerPyx: One For the Road walkthrough"
@@ -1656,12 +1657,12 @@ missions:
     chapter: tits-ass-drug-money
     kind: side-job
     character: both
-    opens_after: steal-the-zorrusso-for-randy
+    opens_after: sinfrontera-national-bank
     closes_at: never
     note: Randy gives cars one at a time from his whiteboard, under Map > Robberies. Hinted cars only appear after Randy's hint.
     evidence:
       basis: best-guess
-      note: "Guides count 15 to 24 cars."
+      note: "Guides count 15 to 24 cars. Anchor (owner ruling 2026-12-31): PowerPyx opens it once steal-the-zorrusso-for-randy is finished, so under the reached rule it opens at the next main mission."
     sources:
       - url: https://www.ign.com/wikis/gta-6/Clonin%27_Keys,_Makin%27_Gs_Walkthrough
         title: "IGN: Clonin' Keys, Makin' Gs walkthrough"
@@ -3038,15 +3039,15 @@ missions:
   - slug: by-invitation-only
     title: Capri Cops (By Invitation Only)
     chapter: tits-ass-drug-money
-    kind: optional
+    kind: strangers-and-freaks
     character: both
     opens_after: welcome-to-vice-city
-    closes_at: the-cartel-heist
-    note: "A secret job with no map marker. Go up to the officers outside the Capri police station, keep interrupting when they talk to you, then let them arrest you. Surrendering in Capri at one or two stars can work too, but it may end in a normal bust if the local cops don't know you yet. A black screen instead of the usual busted one means it has started. Do it before the chapter ends, and before your criminal profile gets too violent: at Irredeemable, which is permanent, police shoot on sight and you can't surrender. Take the CPD Moreland 850 from the open police car trunk before you leave. Counts toward the Strangers & Freaks trophy."
+    closes_at: never
+    note: "A secret job with no map marker. Go up to the officers outside the Capri police station, keep interrupting when they talk to you, then let them arrest you. Surrendering in Capri at one or two stars can work too, but it may end in a normal bust if the local cops don't know you yet. A black screen instead of the usual busted one means it has started. Do it before your criminal profile gets too violent: at Irredeemable, which is permanent, police shoot on sight and you can't surrender. Take the CPD Moreland 850 from the open police car trunk before you leave. Counts toward the Strangers & Freaks trophy."
     area: capri
     evidence:
-      basis: safe-bound
-      note: "Chapter gate by owner ruling 2026-12-17 (round 11). PowerPyx (walkthrough 2026-12-25, Strangers & Freaks index 2026-12-27) now lists it under any chapter, unmarked and counting for the trophy, which would support never (ADR 0008); the chapter-gate bound stays until the owner rules. KeenGamer leaves it off its missable list, and one Reddit player reports doing it in Chapter 4 (1y1hupe). One Reddit player says it can be done after the story (1yofa25), without describing their own run. Opener: PowerPyx says any chapter, gtabase says Chapter 3, so the later opening is kept. Trophy: PowerPyx says it counts; KeenGamer (2026-12-14) offers it as an extra option; three Reddit players report it counting (1yl6asb, 1yt1394, 1y458ut) and one says it did not count (1yj31ig). Trigger: PowerPyx gives the police station; IGN and gtabase say a surrender works once the cops know you. Profile: KeenGamer's police guide says Surrender disappears at Psycho and Irredeemable, and PowerPyx says police shoot on sight at Irredeemable, which is permanent; postgame players at Irredeemable report being locked out (1yl6asb, 1ycpi6o). Shotgun: PowerPyx says it can be collected later in the backyard; VI Field Guide says it is gone and gtabase says it may be, so the safe advice is kept. Round 13."
+      basis: explicit-source
+      note: "Never closes and counts as a Strangers & Freaks strand (owner ruling 2026-12-31). This replaces the 2026-12-17 chapter gate, whose reason (no source with a post-story statement) no longer holds: PowerPyx's Strangers & Freaks index (2026-12-27) lists it under Any Chapter with no missable mark and says trophy strands stay after the story, which is enough under ADR 0008. KeenGamer leaves it off its missable list, and one Reddit player reports doing it in Chapter 4 (1y1hupe). No completion after the story is on record; one Reddit player says it can be done then (1yofa25), without describing their own run. Opener: PowerPyx says any chapter, gtabase says Chapter 3, so the later opening is kept. Trophy: PowerPyx (walkthrough 2026-12-25) says it counts; KeenGamer (2026-12-14) offers it as an extra option; three Reddit players report it counting (1yl6asb, 1yt1394, 1y458ut) and one says it did not count (1yj31ig). VI Field Guide disagrees: its secret missions page gives none of its listed missions a trophy, and its 100% route names eight counting strands without this one. Trigger: PowerPyx gives the police station; IGN and gtabase say a surrender works once the cops know you. Profile: KeenGamer's police guide says Surrender disappears at Psycho and Irredeemable, and PowerPyx says police shoot on sight at Irredeemable, which is permanent; postgame players at Irredeemable report being locked out (1yl6asb, 1ycpi6o). Shotgun: PowerPyx says it can be collected later in the backyard; VI Field Guide says it is gone and gtabase says it may be, so the safe advice is kept. Round 13."
     sources:
       - url: https://www.powerpyx.com/gta-6-by-invitation-only-walkthrough/
         title: "PowerPyx: By Invitation Only walkthrough"
@@ -3069,6 +3070,12 @@ missions:
       - url: https://www.powerpyx.com/gta-6-criminal-profile-explained/
         title: "PowerPyx: GTA 6 criminal profile explained"
         accessed: "2026-11-30"
+      - url: https://vifieldguide.com/guides/secret-missions/
+        title: "VI Field Guide: secret missions"
+        accessed: "2026-12-31"
+      - url: https://vifieldguide.com/guides/100-percent-route/
+        title: "VI Field Guide: 100% route"
+        accessed: "2026-12-31"
       - url: https://vifieldguide.com/guides/missables/
         title: "VI Field Guide: missables"
         accessed: "2026-12-31"
