@@ -459,6 +459,8 @@ missions:
   - slug: vcia-takedown
     title: VCIA Takedown
     chapter: vice-city-baby
+    # VCIA is also the Vice City airport; the text rules ban it before this mission (ADR 0002, amended 2026-12-20; owner ruling 4, 2026-12-23).
+    title_words: [VCIA]
   - slug: sunset
     title: Sunset
     chapter: vice-city-baby
